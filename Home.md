@@ -12,8 +12,8 @@ Welcome to the Cuadernos-tecnicos-FPGAs-libres wiki!
 - [x] Calcular el número bits necesarios
 - [x] Implementar un contador del sistema de ese tamaño y medir señal obtenido
 - [x] Implementar un prescaler tal que al multiplicarlo por 256 (niveles) nos de un pulso de anchura el periodo de 100Hz (ciclo de trabajo del 100%)
-- [ ] primera prueba con w mediante constante. Observar los niveles de brillo... ¿Funciona?
-- [ ] Implementar la interfaz (write, registro temp...)
+- [x] primera prueba con w mediante constante. Observar los niveles de brillo... ¿Funciona?
+- [x] Implementar la interfaz (write, registro temp...)
 
 ### Ejecución
 
