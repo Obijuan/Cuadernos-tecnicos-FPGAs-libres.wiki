@@ -9,7 +9,7 @@ Welcome to the Cuadernos-tecnicos-FPGAs-libres wiki!
 
 ### Roadmap
 - [x] Calcular el divisor necesario para obtener señal de 100Hz
-- [ ] Calcular el número bits necesarios
+- [x] Calcular el número bits necesarios
 - [ ] Implementar un contador del sistema de ese tamaño y medir señal obtenido
 - [ ] Implementar un prescaler tal que al multiplicarlo por 256 (niveles) nos de un pulso de anchura el periodo de 100Hz (ciclo de trabajo del 100%)
 - [ ] primera prueba con w mediante constante. Observar los niveles de brillo... ¿Funciona?
@@ -25,8 +25,17 @@ Welcome to the Cuadernos-tecnicos-FPGAs-libres wiki!
 import math
 
 MHZ = 1_000_000
-math.log2(12*MHZ / 100)
+math.ceil(math.log2(12*MHZ / 100))
 ```
+
+Esto nos devuelve el número de bits necesarios para esa frecuencia. No es estrictamente necesario usar exactamente esa frecuencia en esta aplicación, por lo que para simplificar el circuito y consumir menos recursos utilizaremos todo el rango del contador de 17 bits. La salida más significativa de este contador nos dará una señal del 50% de una frecuencia cercana a 100Hz. Esto lo calculamos así:
+
+```python
+12*MHZ / (2 ** 17)
+```
+
+Lo que nos da una frecuencia de **91.55Hz**
+
 
 
 
