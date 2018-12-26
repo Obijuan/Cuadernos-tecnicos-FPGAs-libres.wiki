@@ -10,7 +10,7 @@ Welcome to the Cuadernos-tecnicos-FPGAs-libres wiki!
 ### Roadmap
 - [x] Calcular el divisor necesario para obtener señal de 100Hz
 - [x] Calcular el número bits necesarios
-- [ ] Implementar un contador del sistema de ese tamaño y medir señal obtenido
+- [x] Implementar un contador del sistema de ese tamaño y medir señal obtenido
 - [ ] Implementar un prescaler tal que al multiplicarlo por 256 (niveles) nos de un pulso de anchura el periodo de 100Hz (ciclo de trabajo del 100%)
 - [ ] primera prueba con w mediante constante. Observar los niveles de brillo... ¿Funciona?
 - [ ] Implementar la interfaz (write, registro temp...)
