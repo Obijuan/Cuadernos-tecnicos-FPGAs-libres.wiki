@@ -18,4 +18,15 @@ Welcome to the Cuadernos-tecnicos-FPGAs-libres wiki!
 ### Ejecución
 
 * Obtenemos el divisor necesario para tener una frec de 100Hz:  12MHZ / 100Hz = 120000
+* Obtenemos el número de bits: log en base 2 de 120000 = 16.87 --> 17 bits
+* La operación en python es:
+
+```python
+import math
+
+MHZ = 1_000_000
+math.log2(12*MHZ / 100)
+```
+
+
 
