@@ -36,6 +36,9 @@ Esto nos devuelve el número de bits necesarios para esa frecuencia. No es estri
 
 Lo que nos da una frecuencia de **91.55Hz**
 
+Implementamos el contador de 17 bits, y medimos una señal de 91.53Hz.... ¡Bien!. En los LEDs, por supuesto, no se aprecia ningún tipo de parpadeo
+
+
 
 
 
