@@ -104,11 +104,9 @@ En el **montaje** colocamos el analizador, con cuatro canales conectados
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/contador-03.png)
 
-Y realizamos la **medición**
+Y realizamos la **medición**. comprobamos empíricamente que las señales del contador efetivamente son divisores de la señal de reloj del sistema
 
-(screenshot)
-
-(TODO)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/contador-04.png)
 
 # Estructura de la unidad PWM
 
