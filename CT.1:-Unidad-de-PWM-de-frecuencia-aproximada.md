@@ -12,6 +12,7 @@ TODO
 
 * [Introducción](#introducci%C3%B3n)
   * [Parámetros del PWM](#par%C3%A1metros-del-pwm)
+* [Frecuencia](#frecuencia)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
