@@ -16,6 +16,7 @@ TODO
   * [Experimento 1: Parpadeo de un led a 10Hz](#experimento-1-parpadeo-de-un-led-a-10hz)
   * [Experimento 2: Encontrar la frecuencia a la que no hay parpadeo](#experimento-2-encontrar-la-frecuencia-a-la-que-no-hay-parpadeo)
   * [Criterio de selección de frecuencia](#criterio-de-selecci%C3%B3n-de-frecuencia)
+* [Contadores: Divisores de frecuencia](#contadores-divisores-de-frecuencia)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
