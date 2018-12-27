@@ -65,7 +65,14 @@ Este es el **circuito** que estoy usando:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/freq-03.png)
 
-Y este es el **nuevo escenario**, con el analizador conectado al canal 0 para realizar la medición
+Y este es el **nuevo escenario**, con el analizador conectado al **canal 1** para realizar la medición
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/freq-04.png)
+
+Tomamos las medidas con el [PulseView](https://sigrok.org/wiki/PulseView). Este es el **resultado** obtenido:
+
+(Pantallazo)
+
 
 (TODO)
 
