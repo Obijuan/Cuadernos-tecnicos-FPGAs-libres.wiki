@@ -17,7 +17,9 @@ TODO
 
 # Introducción
 
-La [Modulación por anchura de pulsos](https://es.wikipedia.org/wiki/Modulaci%C3%B3n_por_ancho_de_pulsos) (PWM) nos permite generar **salidas analógicas** facilmente en **sistemas digitales**. Por ejemplo, con PWM podemos mover un **motor de corriente contínua** a diferentes **velocidades** o modificar el **brillo** de un LED
+En los **sistemas digitales** sólo tenemos dos niveles de tensión: **0** y **1**. Si lo aplicamos a un **LED**, en principio sólo podríamos hacer que el LED esté apagado (0) o luciendo a su máxima intensidad (1)
+
+La [Modulación por anchura de pulsos](https://es.wikipedia.org/wiki/Modulaci%C3%B3n_por_ancho_de_pulsos) (PWM) nos permite generar **salidas analógicas** facilmente en **sistemas digitales**. Por ejemplo, mover un **motor de corriente contínua** a diferentes **velocidades** o modificar el **brillo** de un LED
 
 (TODO)
 
