@@ -75,11 +75,14 @@ Tomamos las **medidas** con el [PulseView](https://sigrok.org/wiki/PulseView). E
 
 Comprobamos que efectivamente **la señal que llega al LED** es de **40Hz**
 
-A esta **frecuencia mínima**, a partir de la cual ya no se aprecia parpadeo la denominaremos **Fmin**. El **criterio** para elegir la frecuencia de la señal PWM aplicada a un LED será
+## Criterio de selección de frecuencia
 
-```
-La frecuencia F del PWM para modificar la intensidad de un LED sin apreciar parpadeo debe cumplir que F > Fmin
-```
+A esta **frecuencia mínima**, a partir de la cual ya no se aprecia parpadeo la denominaremos **Fmin**. El **criterio** para elegir la frecuencia de la señal PWM aplicada a un LED será:
+
+* *La frecuencia F del PWM para modificar la intensidad de un LED sin apreciar parpadeo debe cumplir que F > Fmin*
+
+En nuestro caso **Fmin = 40Hz**, así que cualquier **frecuencia superior a 40Hz** nos servirá
+
 
 # Frecuencia aproximada
 
