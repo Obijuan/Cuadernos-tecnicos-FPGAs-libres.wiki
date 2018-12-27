@@ -19,15 +19,23 @@ TODO
 
 En los **sistemas digitales** sólo tenemos dos niveles de tensión: **0** y **1**. Si lo aplicamos a un **LED**, en principio sólo podríamos hacer que el LED esté apagado (0) o luciendo a su máxima intensidad (1)
 
-La [Modulación por anchura de pulsos](https://es.wikipedia.org/wiki/Modulaci%C3%B3n_por_ancho_de_pulsos) (PWM) nos permite generar **salidas analógicas** facilmente en **sistemas digitales**. Por ejemplo, mover un **motor de corriente contínua** a diferentes **velocidades** o modificar el **brillo** de un LED
+La [Modulación por anchura de pulsos](https://es.wikipedia.org/wiki/Modulaci%C3%B3n_por_ancho_de_pulsos) (PWM) nos permite generar **salidas analógicas** facilmente en **sistemas digitales**. Por ejemplo, para mover un **motor de corriente contínua** a diferentes **velocidades** o modificar el **brillo** de un LED
 
 En este **cuaderno técnico** veremos cómo implementar un **PWM** sencillo, de **frecuencia aproximada**. Nos servirá para generar una **salida analógica** en sistemas donde **la frecuencia no es un parámetro crítico**. Existen otros sistemas donde la frecuencia tiene que tener un valor exacto, como el control de un servo. Eso lo veremos en otro cuaderno
+
+## Parámetros del PWM
+
+Las señales PWM son **periódicas**, y tienen dos parámetros: la **frecuencia** y la **anchura del pulso**
+
+(Dibujo señal PWM)
+
+(TODO)
 
 # Frecuencia aproximada
 
 Según la aplicación, necesitamos seleccionar la **frecuencia del PWM**. Así, por ejemplo, para cambiar la intesidad de brillo de un LED basta con usar cualquier **frecuencia mayor de 25Hz**. A partir de ahí el ojo no nota el parpadeo. Si usamos 10Hz, notaremos cómo el LED parpadea. Pero si usamos 60Hz NO
 
-
+Usando un **contador** generamos muy fácilmente una señal periódica de una frecuencia determinada. Es un método muy sencillo, pero tiene el inconveniente de que sólo podemos elegir entre un rango
 
 (TODO)
 
