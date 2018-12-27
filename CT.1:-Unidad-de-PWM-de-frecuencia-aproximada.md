@@ -32,7 +32,9 @@ Las **señales PWM** son **periódicas**, y tienen dos parámetros: la **frecuen
 
 El **periodo** lo denotamos por **T** (el inverso de la frecuencia) y la **anchura** del pulso por **W**. La **frecuencia** (periodo) es un **parámetro fijo**: siempre es el mismo durante toda el funcionamiento del circuito, mientras que **la anchura es variable**: en cada ciclo puede tener un valor diferente
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/pwm-02.png)
+
+En esta figura vemos tres ciclos. Todos con el **mismo periodo T**, pero **la anchura cambia** en cada uno de ellos: **W1**, **W2**, **W3**...
 
 
 (TODO)
