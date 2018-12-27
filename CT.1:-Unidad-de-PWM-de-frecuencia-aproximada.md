@@ -69,12 +69,17 @@ Y este es el **nuevo escenario**, con el analizador conectado al **canal 1** par
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/freq-04.png)
 
-Tomamos las medidas con el [PulseView](https://sigrok.org/wiki/PulseView). Este es el **resultado** obtenido:
+Tomamos las **medidas** con el [PulseView](https://sigrok.org/wiki/PulseView). Este es el **resultado** obtenido:
 
-(Pantallazo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/freq-05.png)
 
+Comprobamos que efectivamente **la señal que llega al LED** es de **40Hz**
 
-(TODO)
+A esta **frecuencia mínima**, a partir de la cual ya no se aprecia parpadeo la denominaremos **Fmin**. El **criterio** para elegir la frecuencia de la señal PWM aplicada a un LED será
+
+```
+La frecuencia F del PWM para modificar la intensidad de un LED sin apreciar parpadeo debe cumplir que F > Fmin
+```
 
 # Frecuencia aproximada
 
