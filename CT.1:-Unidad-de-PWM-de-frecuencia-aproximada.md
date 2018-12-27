@@ -102,7 +102,11 @@ Comprobaremos lo dicho anteriormente experimentalmente: Colocamos un **contador 
 
 En el **montaje** colocamos el analizador, con cuatro canales conectados
 
-(Foto)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/contador-03.png)
+
+Y realizamos la **medición**
+
+(screenshot)
 
 (TODO)
 
