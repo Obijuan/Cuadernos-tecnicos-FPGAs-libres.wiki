@@ -104,9 +104,13 @@ En el **montaje** colocamos el analizador, con cuatro canales conectados
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/contador-03.png)
 
-Y realizamos la **medición**. comprobamos empíricamente que las señales del contador efetivamente son divisores de la señal de reloj del sistema
+Y realizamos la **medición**. comprobamos empíricamente que las señales del contador efetivamente son divisores de la señal de reloj del sistema. En F_C2 podemos ver las medidas de la señal C2, que coincide con la frecuencia S/8, de 1.5Mhz
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/contador-04.png)
+
+## Tabla de frecuencias
+
+(TODO)
 
 # Estructura de la unidad PWM
 
