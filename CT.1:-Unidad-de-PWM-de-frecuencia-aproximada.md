@@ -84,10 +84,11 @@ A esta **frecuencia mínima**, a partir de la cual ya no se aprecia parpadeo la 
 
 En nuestro caso **Fmin = 40Hz**, así que cualquier **frecuencia superior a 40Hz** nos servirá
 
+# Contadores: Divisores de frecuencia
+
+(TODO)
 
 # Frecuencia aproximada
-
-
 
 Usando un **contador** generamos muy fácilmente una señal periódica de una frecuencia determinada. Es un método muy sencillo, pero tiene el inconveniente de que sólo podemos elegir entre valores discretos de la frecuencia
 
