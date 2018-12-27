@@ -25,7 +25,7 @@ En este **cuaderno técnico** veremos cómo implementar un **PWM** sencillo, de 
 
 ## Parámetros del PWM
 
-Las señales PWM son **periódicas**, y tienen dos parámetros: la **frecuencia** y la **anchura del pulso**
+Las **señales PWM** son **periódicas**, y tienen dos parámetros: la **frecuencia** y la **anchura del pulso**
 
 (Dibujo señal PWM)
 
