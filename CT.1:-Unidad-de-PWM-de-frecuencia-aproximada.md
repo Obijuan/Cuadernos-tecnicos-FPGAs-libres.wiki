@@ -63,9 +63,9 @@ Sólo queda un cabo suelto. **Asegurarnos** que efectivamente la frecuencia de p
 
 Este es el **circuito** que estoy usando:
 
-(foto)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/freq-03.png)
 
-
+Y este es el **nuevo escenario**, con el analizador conectado al canal 0 para realizar la medición
 
 (TODO)
 
