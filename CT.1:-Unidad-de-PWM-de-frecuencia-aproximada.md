@@ -98,9 +98,11 @@ Así, si tenemos un **contador del sistema de 3 bits**, las frecuencias que obte
 
 Comprobaremos lo dicho anteriormente experimentalmente: Colocamos un **contador del sistema de 3 bits** con sus salidas conectadas al **analizador lógico**
 
-(Dibujo) 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/contador-02.png)
 
+En el **montaje** colocamos el analizador, con cuatro canales conectados
 
+(Foto)
 
 (TODO)
 
