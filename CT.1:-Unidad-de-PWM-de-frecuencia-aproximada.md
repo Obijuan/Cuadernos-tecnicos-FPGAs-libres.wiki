@@ -87,6 +87,18 @@ En nuestro caso **Fmin = 40Hz**, así que cualquier **frecuencia superior a 40Hz
 
 # Contadores: Divisores de frecuencia
 
+Los sistemas digitales están gobernados por un reloj, que llamamos el **reloj del sistema**, que tiene una frecuencia **S**. En las placas **Alhambra** esta frecuencia es de **12Mhz**. La forma más sencilla de obtener señales de menor frecuencia es usando **contadores del sistema** de N bits: son aquellos que se incrementan en una unidad con cada flanco de subida del reloj del sistema. Por el bit menos significativo del contador, c0, se obtiene una señal de frecuencia S/2, por c1 de S/4, por c2 de S/8, etc.
+
+Así, si tenemos un **contador del sistema de 3 bits**, las frecuencias que obtendremos serán **S/2**, **S/4** y **S/8**. Como S es de 12MHz, las frecuencias serán de **6Mhz**, **3Mhz** y **1.5Mhz**
+
+(Dibujo)
+
+## Experimento 3: Midiendo un contador del sistema de 3 bits
+
+(Dibujo) 
+
+
+
 (TODO)
 
 # Estructura de la unidad PWM
