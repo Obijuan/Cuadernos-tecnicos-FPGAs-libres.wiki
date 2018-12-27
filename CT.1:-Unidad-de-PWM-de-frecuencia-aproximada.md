@@ -44,6 +44,14 @@ Según la aplicación, necesitamos seleccionar la **frecuencia del PWM**. Así, 
 
 ## Experimento 1: Parpadeo de un LED a 10Hz
 
+**Cargar** este circuito en la placa Alhambra: [Ej-01-LED-10Hz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/ejemplos/Ej-01-LED-10Hz.ice)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/freq-01.png)
+
+El **escenario** está compuesto sólo por la placa **Alhambra** conectada al PC. Nada más
+
+(Escenario)
+
 (TODO)
 
 ## Experimento 2: Encontrar la frecuencia a la que no hay parpadeo
