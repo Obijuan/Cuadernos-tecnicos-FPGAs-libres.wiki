@@ -21,6 +21,8 @@ En los **sistemas digitales** sólo tenemos dos niveles de tensión: **0** y **1
 
 La [Modulación por anchura de pulsos](https://es.wikipedia.org/wiki/Modulaci%C3%B3n_por_ancho_de_pulsos) (PWM) nos permite generar **salidas analógicas** facilmente en **sistemas digitales**. Por ejemplo, mover un **motor de corriente contínua** a diferentes **velocidades** o modificar el **brillo** de un LED
 
+En este **cuaderno técnico** veremos cómo implementar un **PWM** sencillo, de **frecuencia aproximada**. Nos servirá para generar una **salida analógica** en sistemas donde **la frecuencia no es un parámetro crítico**. Existen otros sistemas donde la frecuencia tiene que tener un valor exacto, como el control de un servo. Eso lo veremos en otro cuaderno
+
 (TODO)
 
 [PWM](https://es.wikipedia.org/wiki/Modulaci%C3%B3n_por_ancho_de_pulsos)
