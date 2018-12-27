@@ -23,6 +23,12 @@ La [Modulación por anchura de pulsos](https://es.wikipedia.org/wiki/Modulaci%C3
 
 En este **cuaderno técnico** veremos cómo implementar un **PWM** sencillo, de **frecuencia aproximada**. Nos servirá para generar una **salida analógica** en sistemas donde **la frecuencia no es un parámetro crítico**. Existen otros sistemas donde la frecuencia tiene que tener un valor exacto, como el control de un servo. Eso lo veremos en otro cuaderno
 
+# Frecuencia aproximada
+
+Según la aplicación, necesitamos seleccionar la **frecuencia del PWM**. Así, por ejemplo, para cambiar la intesidad de brillo de un LED basta con usar cualquier **frecuencia mayor de 25Hz**. A partir de ahí el ojo no nota el parpadeo. Si usamos 10Hz, notaremos cómo el LED parpadea. Pero si usamos 60Hz NO
+
+
+
 (TODO)
 
 [PWM](https://es.wikipedia.org/wiki/Modulaci%C3%B3n_por_ancho_de_pulsos)
