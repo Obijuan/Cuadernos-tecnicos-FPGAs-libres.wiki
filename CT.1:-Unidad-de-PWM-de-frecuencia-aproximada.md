@@ -89,6 +89,10 @@ En nuestro caso **Fmin = 40Hz**, así que cualquier **frecuencia superior a 40Hz
 
 (TODO)
 
+# Estructura de la unidad PWM
+
+(TODO)
+
 # Frecuencia aproximada
 
 Usando un **contador** generamos muy fácilmente una señal periódica de una frecuencia determinada. Es un método muy sencillo, pero tiene el inconveniente de que sólo podemos elegir entre valores discretos de la frecuencia
