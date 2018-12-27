@@ -13,6 +13,7 @@ TODO
 * [Introducción](#introducci%C3%B3n)
   * [Parámetros del PWM](#par%C3%A1metros-del-pwm)
 * [Frecuencia](#frecuencia)
+  * [Experimento 1: Parpadeo de un led a 10Hz](#experimento-1-parpadeo-de-un-led-a-10hz)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
