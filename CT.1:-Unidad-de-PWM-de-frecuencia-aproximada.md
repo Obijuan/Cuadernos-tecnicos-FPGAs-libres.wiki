@@ -96,6 +96,8 @@ Así, si tenemos un **contador del sistema de 3 bits**, las frecuencias que obte
 
 ## Experimento 3: Midiendo un contador del sistema de 3 bits
 
+Comprobaremos lo dicho anteriormente experimentalmente: Colocamos un **contador del sistema de 3 bits** con sus salidas conectadas al **analizador lógico**
+
 (Dibujo) 
 
 
