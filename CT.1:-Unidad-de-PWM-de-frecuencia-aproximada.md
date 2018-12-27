@@ -33,9 +33,9 @@ Las **señales PWM** son **periódicas**, y tienen dos parámetros: la **frecuen
 
 # Frecuencia aproximada
 
-Según la aplicación, necesitamos seleccionar la **frecuencia del PWM**. Así, por ejemplo, para cambiar la intesidad de brillo de un LED basta con usar cualquier **frecuencia mayor de 25Hz**. A partir de ahí el ojo no nota el parpadeo. Si usamos 10Hz, notaremos cómo el LED parpadea. Pero si usamos 60Hz NO
+Según la aplicación, necesitamos seleccionar la **frecuencia del PWM**. Así, por ejemplo, para cambiar la intesidad de brillo de un LED basta con usar cualquier **frecuencia mayor de 30Hz aproximadamente**. A partir de ahí el ojo no nota el parpadeo. Si usamos 10Hz, notaremos cómo el LED parpadea. Pero si usamos 60Hz NO. La frontera depende del ojo de cada uno, y del tipo de LED
 
-Usando un **contador** generamos muy fácilmente una señal periódica de una frecuencia determinada. Es un método muy sencillo, pero tiene el inconveniente de que sólo podemos elegir entre un rango
+Usando un **contador** generamos muy fácilmente una señal periódica de una frecuencia determinada. Es un método muy sencillo, pero tiene el inconveniente de que sólo podemos elegir entre valores discretos de la frecuencia
 
 (TODO)
 
