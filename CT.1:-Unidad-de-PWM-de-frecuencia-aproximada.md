@@ -50,11 +50,21 @@ Según la aplicación, necesitamos seleccionar la **frecuencia del PWM**. Así, 
 
 El **escenario** está compuesto sólo por la placa **Alhambra** conectada al PC. Nada más
 
-(Escenario)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/freq-02.png)
 
-(TODO)
+Veremos cómo el **LED7 parpadea**, de una forma perfectamente **apreciable**
 
 ## Experimento 2: Encontrar la frecuencia a la que no hay parpadeo
+
+Partimos el ejemplo anterior, y **aumentamos la frecuencia** hasta que **NO apreciemos el parpadeo**. Probar con 20Hz, 25Hz, 30Hz, 40Hz... En mi caso, al llegar a **40Hz** soy incapaz de apreciarlo
+
+Sólo queda un cabo suelto. **Asegurarnos** que efectivamente la frecuencia de parpadeo del LED es la que le estamos indicando. Os lo podéis creer, o lo podéis medir. Para ello sólo hay que sacar la señal del parpadeo hacia el exterior (por el **pin D0** por ejemplo) y usar el **analizador** compatible Saleae para medir
+
+Este es el **circuito** que estoy usando:
+
+(foto)
+
+
 
 (TODO)
 
