@@ -14,6 +14,7 @@ TODO
   * [Parámetros del PWM](#par%C3%A1metros-del-pwm)
 * [Frecuencia](#frecuencia)
   * [Experimento 1: Parpadeo de un led a 10Hz](#experimento-1-parpadeo-de-un-led-a-10hz)
+  * [Experimento 2: Encontrar la frecuencia a la que no hay parpadeo](#experimento-2-encontrar-la-frecuencia-a-la-que-no-hay-parpadeo)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
