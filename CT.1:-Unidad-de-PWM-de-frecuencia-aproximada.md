@@ -40,7 +40,7 @@ En esta figura vemos tres ciclos. Todos con el **mismo periodo T**, pero **la an
 
 # Frecuencia
 
-Según la aplicación, necesitamos seleccionar la **frecuencia del PWM**. Así, por ejemplo, para cambiar la **intesidad de brillo de un LED** basta con usar cualquier **frecuencia mayor de 30Hz aproximadamente**. A partir de ahí el ojo no nota el parpadeo. Si usamos 10Hz, notaremos cómo el LED parpadea. Pero si usamos 60Hz NO. La frontera depende del ojo de cada uno, y del tipo de LED. Ahora algunos **experimentos** para entender esto mejor y practicar
+Según la aplicación, necesitamos seleccionar la **frecuencia del PWM**. Así, por ejemplo, para cambiar la **intesidad de brillo de un LED** basta con usar cualquier **frecuencia mayor de 30Hz aproximadamente**. A partir de ahí el ojo no nota el parpadeo. Si usamos 10Hz, notaremos cómo el LED parpadea. Pero si usamos 60Hz NO. La frontera depende del ojo de cada uno, y del tipo de LED. Haremos algunos **experimentos** para entender esto mejor y practicar
 
 ## Experimento 1: Parpadeo de un LED a 10Hz
 
