@@ -91,7 +91,7 @@ Los sistemas digitales están gobernados por un reloj, que llamamos el **reloj d
 
 Así, si tenemos un **contador del sistema de 3 bits**, las frecuencias que obtendremos serán **S/2**, **S/4** y **S/8**. Como S es de 12MHz, las frecuencias serán de **6Mhz**, **3Mhz** y **1.5Mhz**
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/contador-01.png)
 
 ## Experimento 3: Midiendo un contador del sistema de 3 bits
 
