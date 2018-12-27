@@ -19,6 +19,7 @@ TODO
 
 (TODO)
 
+[PWM](https://es.wikipedia.org/wiki/Modulaci%C3%B3n_por_ancho_de_pulsos)
 
 
 # Autor
