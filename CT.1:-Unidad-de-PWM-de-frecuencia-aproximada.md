@@ -27,7 +27,12 @@ En este **cuaderno técnico** veremos cómo implementar un **PWM** sencillo, de 
 
 Las **señales PWM** son **periódicas**, y tienen dos parámetros: la **frecuencia** y la **anchura del pulso**
 
-(Dibujo señal PWM)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/pwm-01.png)
+
+El **periodo** lo denotamos por **T** (el inverso de la frecuencia) y la **anchura** del pulso por **W**. La **frecuencia** (periodo) es un **parámetro fijo**: siempre es el mismo durante toda el funcionamiento del circuito, mientras que **la anchura es variable**: en cada ciclo puede tener un valor diferente
+
+(Dibujo)
+
 
 (TODO)
 
