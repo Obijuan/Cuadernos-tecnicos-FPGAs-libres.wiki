@@ -146,7 +146,7 @@ Hay dos valores fronteras. Para contadores con **9 ó menos bits** se obtiene fr
 
  Para contadores con **18 o menos bits**, se tienen frecuencias mayores a **46Hz**, por lo que si se aplican para el control del brillo de LEDs **NO** se apreciará el parpadeo
 
-La tabla se genera fácilmente (en HZ) con este programa en **python**: [frec_list.py](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/python/frec_list.py)
+La **tabla** se genera fácilmente (en HZ) con este programa en **python**: [frec_list.py](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/python/frec_list.py)
 
 ```python
 # Definir la unidad MHZ
