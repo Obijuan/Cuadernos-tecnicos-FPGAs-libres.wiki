@@ -155,6 +155,11 @@ La **regla** es muy sencilla:
 
 # Estructura de la unidad PWM
 
+La **estructura básica** de la **unidad PWM** consta de **3 elementos**:
+* **Contador de N bits**, donde N determina la frecuencia, y se elige en función de la tabla mostrada en apartado anterior
+* **Registro de anchura, de W bits**: Contiene el valor de la anchura del pulso
+* **Comparador de W bits**: Compara el registro de anchura con el contador principal, para determinar si la señal de salida debe estar a 1 ó 0
+
 (TODO)
 
 # Frecuencia aproximada
