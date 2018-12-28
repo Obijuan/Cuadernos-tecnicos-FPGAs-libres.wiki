@@ -18,6 +18,7 @@ TODO
   * [Criterio de selección de frecuencia](#criterio-de-selecci%C3%B3n-de-frecuencia)
 * [Contadores: Divisores de frecuencia](#contadores-divisores-de-frecuencia)
   * [Experimento 3: Midiendo un contador del sistema de 3 bits](#experimento-3-midiendo-un-contador-del-sistema-de-3-bits)
+  * [Tabla de frecuencias](#tabla-de-frecuencias)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
