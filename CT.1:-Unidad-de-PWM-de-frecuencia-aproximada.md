@@ -183,7 +183,17 @@ La comparación se realiza entre el **registro de anchura** y los **W bits más 
 
 En esta figura se representan **dos ciclos del PWM**, con anchuras de pulsos distintas: **W1** y **W2**. El contador está constantemente incrementándose, desde 0 (comienzo del ciclo) hasta su máximo valor (T). En el primer ciclo, cuando el contador es menor que W1, la señal está a 1. En El segundo ciclo es igual pero con otro valor: W2. Esto hace que **el periodo sea el mismo para ambos ciclos** (T), pero que las **anchuras sean diferentes**
 
+## Parámetro: Anchura del pulso
 
+El **parámetro W** es el **número de bits del registro de anchura**. Este valor lo establecemos según los niveles que queramos para el PWM. Así por ejemplo, para el control de brillo de un LED podríamos establecer 256 niveles,  o sólo 4. Es un valor que **depende de la aplicación** y lo determina el **diseñador**. Cuantos **más niveles** usemos, mayor será la **resolución**
+
+Así, el **contador principal** está dividido en **dos partes**: la de **mayor peso** de **W bits** que determina el **número de niveles**, y la de **menor peso**, de **N-W bits**, que nos da la **resolución**
+
+(Dibujo registro)
+
+El número de niveles depende de la aplicación. Pero **típicamente** usaremos **8 bits** (256 niveles)
+
+# ssss
 
 (TODO)
 
