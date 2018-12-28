@@ -111,11 +111,11 @@ Y realizamos la **medición**. comprobamos empíricamente que las señales del c
 
 ## Tabla de frecuencias
 
-En esta **tabla** se muestran todas las frecuencias que se pueden conseguir usando un **contador de N bits** conectado a un **reloj del sistema de 12MHz**. Están redondeadas al HZ.
+En esta **tabla** se muestran todas las frecuencias que se pueden conseguir usando un **contador de N bits** conectado a un **reloj del sistema de 12MHz**
 
 | Bits (N) | Frecuencia | Descripción |
 |----------|------------|-------------|
-|0         | 12 MHZ     | Reloj del sistema (S)|
+|0         | **12 MHZ**     | **Reloj del sistema** (S)|
 |1         |  6 MHZ     | S/2 |
 |2         |  3 MHZ     | S/4 |
 | 3        |  1.5 MHZ   | S/8 |
@@ -124,7 +124,7 @@ En esta **tabla** se muestran todas las frecuencias que se pueden conseguir usan
 | 6        |  187.5 KHZ | S/64 |
 | 7        |  93.8 KHZ  | S/128 |
 | 8        |  46.9 KHZ  | S/256 |
-| 9        |  **23.4 KHZ**  | S/512. Frecuencia NO audible |
+| 9        |  **23.4 KHZ**  | S/512. **Frecuencias NO audible** |
 | 10       |  11.7 KHZ  | S/1024. Frecuencia Audible |  
 | 11       |   5.9 KHZ  | S/2048 |
 | 12       |   2.9 KHZ  | S/4096 |
@@ -133,7 +133,7 @@ En esta **tabla** se muestran todas las frecuencias que se pueden conseguir usan
 | 15       |   366 Hz   | S/32768 |
 | 16       |   183 Hz   | S/65536 |
 | 17       |   92 Hz    | S/31072 |
-| 18       |   **46 Hz**    | S/262144. Parpadeo NO aprecible |
+| 18       |   **46 Hz**    | S/262144. **Parpadeo NO aprecible** |
 | 19       |   23 Hz    | S/524288. Parpadeo apreciable |
 | 20       |  11 Hz     | S/1048576 |
 | 21       |   5.7 Hz     | S/2097152 |
