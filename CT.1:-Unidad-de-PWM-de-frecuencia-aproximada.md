@@ -175,15 +175,13 @@ La **estructura básica** de la **unidad PWM** consta de **3 elementos**:
 * **Registro de anchura, de W bits**: Contiene el valor de la anchura del pulso
 * **Comparador de W bits**: Compara el registro de anchura con el contador principal, para determinar si la señal de salida debe estar a 1 ó 0
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/unidad-pwm-01.png)
+
+La comparación se realiza entre el **registro de anchura** y los **W bits más significativos** del contador principal. Si representamos un único ciclo de PWM, observamos estas **dos zonas**: una donde el **contador es menor** al registro de anchura, y por tanto la **salida** está a **1**, y otra donde el **contador es mayor**, cuya **salida** debe ser **0**
+
+(Dibujo zonas) 
+
 (TODO)
-
-# Frecuencia aproximada
-
-Usando un **contador** generamos muy fácilmente una señal periódica de una frecuencia determinada. Es un método muy sencillo, pero tiene el inconveniente de que sólo podemos elegir entre valores discretos de la frecuencia
-
-(TODO)
-
-[PWM](https://es.wikipedia.org/wiki/Modulaci%C3%B3n_por_ancho_de_pulsos)
 
 
 # Autor
