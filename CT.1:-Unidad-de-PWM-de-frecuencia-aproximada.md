@@ -212,7 +212,9 @@ El circuito consta del **contador del sistema** de 2 bits. Se incrementa en una 
 
 En el **montaje** tenemos el **pulsador exerno** y el **analizador lógico**, con el **canal 1** conectado
 
-(Foto escenario)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/ej4-02.png)
+
+Lo **cargamos** y lo probamos. Al apretar el pulsador cambiamos la luminosidad del LED. En este **vídeo** se muestra en funcionamiento
 
 (Vídeo)
 
