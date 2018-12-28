@@ -210,7 +210,7 @@ El circuito consta del **contador del sistema** de 2 bits. Se incrementa en una 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/ej4-01.png)
 
-En el **montaje** tenemos el **pulsador exerno** y el analizador lógico, con el canal 1 conectado
+En el **montaje** tenemos el **pulsador exerno** y el **analizador lógico**, con el **canal 1** conectado
 
 (Foto escenario)
 
