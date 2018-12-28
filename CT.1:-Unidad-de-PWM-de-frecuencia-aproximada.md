@@ -208,7 +208,9 @@ Empezaremos por el ejemplo más básico: implementar **4 niveles de brillo** en 
 
 El circuito consta del **contador del sistema** de 2 bits. Se incrementa en una unidad por cada ciclo de reloj del sistema (12MHZ). Para establecer el **valor de la anchura** utilizaremos otro contador de 2 bits, que se modificaremos con un **pulsador externo**. Cada vez que apretemos el pulsador **incrementaremos** el brillo del LED en un nivel. La **señal de PWM** se obtiene a la salida del **comparador de 2 bits**. Por un lado lo sacamos al **LED7**, que es el que queremos **controlar su brillo**. Por otro lado lo llevamos al **pin D0** para **medir** la señal con el **analizador lógico**
 
-(Foto circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/ej4-01.png)
+
+En el **montaje** tenemos el **pulsador exerno** y el analizador lógico, con el canal 1 conectado
 
 (Foto escenario)
 
