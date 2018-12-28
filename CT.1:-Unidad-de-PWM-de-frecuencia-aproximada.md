@@ -203,7 +203,7 @@ Como ejemplo de diseño de nuestra **unidad de PWM**, realizaremos una para **co
 
 ## Ejemplo 4: Cuatro niveles de brillo en el LED
 
-Empezaremos por el ejemplo más básico: implementar 4 niveles de brillo en el LED. Como queremos **4 niveles**, tenemos que **W = 4**. Y como no hay restricciones adicionales, haremos que **N = W = 4**. Por tanto, según la **tabla de frecuencias**, tendremos una señal de PWM de 4 niveles a la **máxima frecuencia**: 
+Empezaremos por el ejemplo más básico: implementar 4 niveles de brillo en el LED. Como queremos **4 niveles**, tenemos que **W = 4**. Y como no hay restricciones adicionales, haremos que **N = W = 4**. Por tanto, según la **tabla de frecuencias**, tendremos una señal de PWM de 4 niveles a la **máxima frecuencia**: 750 KHz
 
 (TODO)
 
