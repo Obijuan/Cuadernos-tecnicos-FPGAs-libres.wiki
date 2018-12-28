@@ -216,7 +216,7 @@ En el **montaje** tenemos el **pulsador exerno** y el **analizador lógico**, co
 
 Lo **cargamos** y lo probamos. Al apretar el pulsador cambiamos la luminosidad del LED. En este **vídeo** se muestra en funcionamiento
 
-(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi/vTHnisen1zc/0.jpg)](https://www.youtube.com/watch?v=vTHnisen1zc)
 
 (Pantallazos del Pulseview)
 
