@@ -203,7 +203,17 @@ Como ejemplo de diseño de nuestra **unidad de PWM**, realizaremos una para **co
 
 ## Ejemplo 4: Cuatro niveles de brillo en el LED
 
-Empezaremos por el ejemplo más básico: implementar 4 niveles de brillo en el LED. Como queremos **4 niveles**, tenemos que **W = 4**. Y como no hay restricciones adicionales, haremos que **N = W = 4**. Por tanto, según la **tabla de frecuencias**, tendremos una señal de PWM de 4 niveles a la **máxima frecuencia**: 750 KHz
+Empezaremos por el ejemplo más básico: implementar **4 niveles de brillo** en el LED. Como queremos **4 niveles**, tenemos que **W = 2**. Y como no hay restricciones adicionales, haremos que **N = W = 2**. Por tanto, según la **tabla de frecuencias**, tendremos una señal de PWM de 4 niveles a la **máxima frecuencia**: 3 MHZ
+
+El circuito consta del **contador del sistema** de 2 bits. Se incrementa en una unidad por cada ciclo de reloj del sistema (12MHZ). Para establecer el **valor de la anchura** utilizaremos otro contador de 2 bits, que se modificaremos con un **pulsador externo**. Cada vez que apretemos el pulsador **incrementaremos** el brillo del LED en un nivel. La **señal de PWM** se obtiene a la salida del **comparador de 2 bits**. Por un lado lo sacamos al **LED7**, que es el que queremos **controlar su brillo**. Por otro lado lo llevamos al **pin D0** para **medir** la señal con el **analizador lógico**
+
+(Foto circuito)
+
+(Foto escenario)
+
+(Vídeo)
+
+(Pantallazos del Pulseview)
 
 (TODO)
 
