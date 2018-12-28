@@ -140,8 +140,16 @@ En esta **tabla** se muestran todas las frecuencias que se pueden conseguir usan
 | 22       |   2.9 Hz     | S/4194304 |
 | 23       |   1.4 Hz     | S/8388608 |
 
+Hay dos valores fronteras. Para contadores con **9 ó menos bits** se obtiene frecuencias mayores a **20KHz**, que es el máximo audible por el oído humano. Cuando se controlan **sistemas mecánicos**, si se usan para el PWM frecuencias menores de 20Khz se podrían oir pitidos o zumbidos
 
-(TODO)
+ Para contadores con **18 o menos bits**, se tienen frecuencias mayores a **46Hz**, por lo que si se aplican para el control del brillo de LEDs **NO** se apreciará el parpadeo
+
+### Resumen criterio de selección de frecuencias
+
+La **regla** es muy sencilla:
+
+* **Señales PWM para control de motores**: Frecuencias superiores a **20KHz**. Usar contadores de **9 ó menos bits**
+* **Señales PWM para control del brillo de LEDs**: Frecuencias superiores a **40Hz**. Usar contadores de **18 o menos bits**
 
 # Estructura de la unidad PWM
 
