@@ -190,7 +190,7 @@ El **parámetro W** es el **número de bits del registro de anchura**. Este valo
 
 Así, el **contador principal** está dividido en **dos partes**: la de **mayor peso** de **W bits** que determina el **número de niveles**, y la de **menor peso**, de **N-W bits**, que nos da la **resolución**
 
-(Dibujo registro)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/unidad-pwm-03.png)
 
 El número de niveles depende de la aplicación. Pero **típicamente** usaremos **8 bits** (256 niveles)
 
