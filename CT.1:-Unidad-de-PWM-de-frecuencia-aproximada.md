@@ -194,7 +194,7 @@ Así, el **contador principal** está dividido en **dos partes**: la de **mayor 
 
 El número de niveles depende de la aplicación. Pero **típicamente** usaremos **8 bits** (256 niveles)
 
-# ssss
+# Aplicación: Control del brillo de un LED
 
 (TODO)
 
