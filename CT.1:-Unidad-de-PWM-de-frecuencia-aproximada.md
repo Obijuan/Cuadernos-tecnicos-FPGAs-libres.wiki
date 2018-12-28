@@ -189,11 +189,9 @@ En esta figura se representan **dos ciclos del PWM**, con anchuras de pulsos dis
 
 El **parámetro W** es el **número de bits del registro de anchura**. Este valor lo establecemos según los niveles que queramos para el PWM. Así por ejemplo, para el control de brillo de un LED podríamos establecer 256 niveles,  o sólo 4. Es un valor que **depende de la aplicación** y lo determina el **diseñador**. Cuantos **más niveles** usemos, mayor será la **resolución**
 
-Así, el **contador principal** está dividido en **dos partes**: la de **mayor peso** de **W bits** que determina el **número de niveles**, y la de **menor peso**, de **N-W bits**, que nos da la **resolución**
+Así, el **contador principal** está dividido en **dos partes**: la de **mayor peso** de **W bits** que determina el **número de niveles**, y la de **menor peso**, de **N-W bits**, que hace un **preescalado**. Nos permite tener el PWM con los mismos niveles pero a una frecuencia menor. En la mayoría de las veces tendremos que N = W, por lo que no se usa la parte de preescalado
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/unidad-pwm-03.png)
-
-El número de niveles depende de la aplicación. Pero **típicamente** usaremos **8 bits** (256 niveles)
 
 # Aplicación: Control del brillo de un LED
 
