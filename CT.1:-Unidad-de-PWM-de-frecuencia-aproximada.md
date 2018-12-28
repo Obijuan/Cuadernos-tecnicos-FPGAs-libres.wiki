@@ -193,7 +193,17 @@ Así, el **contador principal** está dividido en **dos partes**: la de **mayor 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/unidad-pwm-03.png)
 
+En general, en las **aplicaciones de FPGA** cuanto **mayores** sean las** frecuencias**, **menos recursos** se gastarán. Así que, si no hay otras restricciones, intentaremos siempre **usar la máxima frecuencia**, y que N = W (sin prescalado)
+
 # Aplicación: Control del brillo de un LED
+
+Como ejemplo de diseño de nuestra **unidad de PWM**, realizaremos una para **controlar el brillo de un LED**. Sabemos que la **frecuencia deberá** ser **mayor de 40Hz** para **eliminar el parpadeo**
+
+
+
+## Ejemplo 4: Cuatro niveles de brillo en el LED
+
+Empezaremos por el ejemplo más básico: implementar 4 niveles de brillo en el LED. Como queremos **4 niveles**, tenemos que **W = 4**. Y como no hay restricciones adicionales, haremos que **N = W = 4**. Por tanto, según la **tabla de frecuencias**, tendremos una señal de PWM de 4 niveles a la **máxima frecuencia**: 
 
 (TODO)
 
