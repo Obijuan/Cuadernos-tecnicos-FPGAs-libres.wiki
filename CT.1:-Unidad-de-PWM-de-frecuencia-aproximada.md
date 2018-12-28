@@ -179,7 +179,11 @@ La **estructura básica** de la **unidad PWM** consta de **3 elementos**:
 
 La comparación se realiza entre el **registro de anchura** y los **W bits más significativos** del contador principal. Si representamos un único ciclo de PWM, observamos estas **dos zonas**: una donde el **contador es menor** al registro de anchura, y por tanto la **salida** está a **1**, y otra donde el **contador es mayor**, cuya **salida** debe ser **0**
 
-(Dibujo zonas) 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/unidad-pwm-02.png)
+
+En esta figura se representan **dos ciclos del PWM**, con anchuras de pulsos distintas: **W1** y **W2**. El contador está constantemente incrementándose, desde 0 (comienzo del ciclo) hasta su máximo valor (T). En el primer ciclo, cuando el contador es menor que W1, la señal está a 1. En El segundo ciclo es igual pero con otro valor: W2. Esto hace que **el periodo sea el mismo para ambos ciclos** (T), pero que las **anchuras sean diferentes**
+
+
 
 (TODO)
 
