@@ -21,6 +21,7 @@ TODO
   * [Tabla de frecuencias](#tabla-de-frecuencias)
   * [Resumen criterio de selección de frecuencias](#resumen-criterio-de-selecci%C3%B3n-de-frecuencias)
 * [Estructura de la unidad PWM](#estructura-de-la-unidad-pwm)
+  * [Parámetro anchura del pulso](#par%C3%A1metro-anchura-del-pulso)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
