@@ -20,6 +20,7 @@ TODO
   * [Experimento 3: Midiendo un contador del sistema de 3 bits](#experimento-3-midiendo-un-contador-del-sistema-de-3-bits)
   * [Tabla de frecuencias](#tabla-de-frecuencias)
   * [Resumen criterio de selección de frecuencias](#resumen-criterio-de-selecci%C3%B3n-de-frecuencias)
+* [Estructura de la unidad PWM](#estructura-de-la-unidad-pwm)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
