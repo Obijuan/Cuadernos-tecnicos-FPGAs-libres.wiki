@@ -242,14 +242,9 @@ El escenario es el mismo, pero ahora usando un **LED externo**. Lo **cargamos** 
 
 [![Click to see the youtube video](http://img.youtube.com/vi/-TgePFm8woo/0.jpg)](https://www.youtube.com/watch?v=-TgePFm8woo)
 
-91.53
+Al realizar la **medición**, comprobamos que la frecuencia es de **91.53Hz** (En la tabla de frecuencias es 92Hz, porque se ha redondeado al hz). El circuito hace lo mismo que en el ejemplo anterior, pero a una frecuencia menor
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/ej4-05.png)
-
-(pantallazo nueva frecuencia)
-
-
-(TODO)
 
 ## Ejemplo 7: 16 niveles de brillo, sin prescalado
 
