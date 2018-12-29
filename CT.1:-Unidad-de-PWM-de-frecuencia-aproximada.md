@@ -227,9 +227,9 @@ En el ejemplo anterior, el caso del brillo máximo, el **100%**, **NO está cont
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/ej4-03.png)
 
-(Vídeo)
+Lo **cargamos** y lo **probamos**. Ahora hay **4 niveles** donde el LED está **iluminado** (25%, 50%, 75%, 100%) y uno en el que está **apagado**
 
-(TODO)
+![](https://www.youtube.com/watch?v=w3lj4h_WbOI)
 
 ## Ejemplo 6: 4+1 niveles de brillo con prescalado de 15 bits
 
