@@ -139,7 +139,7 @@ En esta **tabla** se muestran todas las frecuencias que se pueden conseguir usan
 | 14       |   732 Hz   | S/16384 |
 | 15       |   366 Hz   | S/32768 |
 | 16       |   183 Hz   | S/65536 |
-| 17       |   92 Hz    | S/31072 |
+| 17       |   92 Hz    | S/131072 |
 | 18       |   **46 Hz**    | S/262144. **Parpadeo NO aprecible** |
 | 19       |   23 Hz    | S/524288. Parpadeo apreciable |
 | 20       |  11 Hz     | S/1048576 |
