@@ -234,6 +234,17 @@ Lo **cargamos** y lo **probamos**. Ahora hay **4 niveles** donde el LED está **
 
 ## Ejemplo 6: 4+1 niveles de brillo con prescalado de 15 bits
 
+En el ejemplo 5, la frecuencia del PWM es de 3 MHz. ¿Cómo podemos modificarlo para que funcione a **otra frecuencia**? Elegimos de la **tabla de frecuencia** la nueva frecuencia. Por ejemplo **92Hz**. Tenemos que ampliar el contador principal para que ahora tenga **17 bits**: los **dos bits** más significativos son para determinar el **nivel de brillo**, y los **15 restantes** para el **prescalado**. El **circuito** es el siguiente:
+
+(circuito)
+
+El escenario es el mismo, pero ahora usando un **LED externo**. Lo **cargamos** y lo **probamos**
+
+(Vídeo)
+
+(pantallazo nueva frecuencia)
+
+
 (TODO)
 
 ## Ejemplo 7: 16 niveles de brillo, sin prescalado
