@@ -233,7 +233,13 @@ En este **pantallazo** se muestran las **medidas tomadas**. Se han tomado de for
 
 (TODO)
 
+# Bloque de PWM
 
+(TODO)
+
+# Ejemplos de uso del bloque PWM
+
+(TODO)
 
 
 # Autor
