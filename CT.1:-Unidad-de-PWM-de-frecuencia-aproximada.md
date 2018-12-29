@@ -218,7 +218,9 @@ Lo **cargamos** y lo probamos. Al apretar el pulsador cambiamos la luminosidad d
 
 [![Click to see the youtube video](http://img.youtube.com/vi/vTHnisen1zc/0.jpg)](https://www.youtube.com/watch?v=vTHnisen1zc)
 
-(Pantallazos del Pulseview)
+En este **pantallazo** se muestran las **medidas tomadas**. Se han tomado de forma individual: una medida para cada nivel y se ha agrupado en una única igura. La medida del nivel 0 no se ha tomado, ya que la señal está siempre a 0. La captura de la señal está a al derecha de la linea vertical azul. Comprobamos cómo el ancho es **0**, **25%**, **50%** y **75%**, para los niveles 0, 1, 2 y 3. También comprobamos que la **frecuencia es fija: 3MHz**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/contador-05.png)
 
 (TODO)
 
