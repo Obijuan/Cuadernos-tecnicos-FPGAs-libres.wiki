@@ -236,7 +236,7 @@ Lo **cargamos** y lo **probamos**. Ahora hay **4 niveles** donde el LED está **
 
 En el ejemplo 5, la frecuencia del PWM es de 3 MHz. ¿Cómo podemos modificarlo para que funcione a **otra frecuencia**? Elegimos de la **tabla de frecuencia** la nueva frecuencia. Por ejemplo **92Hz**. Tenemos que ampliar el contador principal para que ahora tenga **17 bits**: los **dos bits** más significativos son para determinar el **nivel de brillo**, y los **15 restantes** para el **prescalado**. El **circuito** es el siguiente:
 
-(circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/ej4-04.png)
 
 El escenario es el mismo, pero ahora usando un **LED externo**. Lo **cargamos** y lo **probamos**
 
