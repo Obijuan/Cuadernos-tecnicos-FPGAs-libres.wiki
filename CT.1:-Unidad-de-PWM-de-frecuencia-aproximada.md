@@ -225,7 +225,9 @@ En este **pantallazo** se muestran las **medidas tomadas**. Se han tomado de for
 
 En el ejemplo anterior, el caso del brillo máximo, el **100%**, **NO está contemplado**. Si lo queremos incluir, tenemos que añadir ese caso por separado. Es el caso en el **la señal de pwm está siempre a 1**. Hay que usar un **contador módulo 5**, y usar el bit de mayor peso para conmutar un multiplexor entre la señal PWM y la señal constante 1. Este es el circuito:
 
-(circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/ej4-03.png)
+
+(Vídeo)
 
 (TODO)
 
