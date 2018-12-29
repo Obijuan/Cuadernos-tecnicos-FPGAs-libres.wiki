@@ -240,7 +240,11 @@ En el ejemplo 5, la frecuencia del PWM es de 3 MHz. ¿Cómo podemos modificarlo 
 
 El escenario es el mismo, pero ahora usando un **LED externo**. Lo **cargamos** y lo **probamos**
 
+[![Click to see the youtube video](http://img.youtube.com/vi/-TgePFm8woo/0.jpg)](https://www.youtube.com/watch?v=-TgePFm8woo)
+
 (Vídeo)
+
+
 
 (pantallazo nueva frecuencia)
 
