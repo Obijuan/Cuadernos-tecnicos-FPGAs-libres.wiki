@@ -223,6 +223,10 @@ En este **pantallazo** se muestran las **medidas tomadas**. Se han tomado de for
 
 ## Ejemplo 5: 4+1 niveles de brillo en el LED
 
+En el ejemplo anterior, el caso del brillo máximo, el **100%**, **NO está contemplado**. Si lo queremos incluir, tenemos que añadir ese caso por separado. Es el caso en el **la señal de pwm está siempre a 1**. Hay que usar un **contador módulo 5**, y usar el bit de mayor peso para conmutar un multiplexor entre la señal PWM y la señal constante 1. Este es el circuito:
+
+(circuito)
+
 (TODO)
 
 ## Ejemplo 6: 4+1 niveles de brillo con prescalado de 15 bits
