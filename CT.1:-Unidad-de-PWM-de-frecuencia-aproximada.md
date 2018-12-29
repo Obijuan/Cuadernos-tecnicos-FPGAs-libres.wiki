@@ -200,8 +200,6 @@ En general, en las **aplicaciones de FPGA** cuanto **mayores** sean las** frecue
 
 Como ejemplo de diseño de nuestra **unidad de PWM**, realizaremos una para **controlar el brillo de un LED**. Sabemos que la **frecuencia deberá** ser **mayor de 40Hz** para **eliminar el parpadeo**
 
-
-
 ## Ejemplo 4: Cuatro niveles de brillo en el LED
 
 Empezaremos por el ejemplo más básico: implementar **4 niveles de brillo** en el LED. Como queremos **4 niveles**, tenemos que **W = 2**. Y como no hay restricciones adicionales, haremos que **N = W = 2**. Por tanto, según la **tabla de frecuencias**, tendremos una señal de PWM de 4 niveles a la **máxima frecuencia**: 3 MHZ
@@ -222,7 +220,19 @@ En este **pantallazo** se muestran las **medidas tomadas**. Se han tomado de for
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/contador-05.png)
 
+## Ejemplo 5: Cinco niveles de brillo en el LED
+
 (TODO)
+
+## Ejemplo 6: Cinco niveles de brillo más prescalado de 15 bits
+
+(TODO)
+
+## Ejemplo 7: Dieciséis niveles de brillo, sin prescalado
+
+(TODO)
+
+
 
 
 # Autor
