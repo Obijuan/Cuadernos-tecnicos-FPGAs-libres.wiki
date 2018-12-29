@@ -25,6 +25,7 @@ TODO
 * [Aplicación: control del brillo de un LED](#aplicaci%C3%B3n-control-del-brillo-de-un-led)
   * [Ejemplo 4: Cuatro niveles de brillo en el LED](#ejemplo-4-cuatro-niveles-de-brillo-en-el-led)
   * [Ejemplo 5: 4+1 niveles de brillo en el LED](#ejemplo-5-41-niveles-de-brillo-en-el-led)
+  * [Ejemplo 6: 4+1 niveles de brillo con prescalado de 15 bits](#ejemplo-6-41-niveles-de-brillo-con-prescalado-de-15-bits)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
