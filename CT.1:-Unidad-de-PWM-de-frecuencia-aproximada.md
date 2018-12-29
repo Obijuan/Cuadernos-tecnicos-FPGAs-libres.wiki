@@ -229,7 +229,7 @@ En el ejemplo anterior, el caso del brillo máximo, el **100%**, **NO está cont
 
 Lo **cargamos** y lo **probamos**. Ahora hay **4 niveles** donde el LED está **iluminado** (25%, 50%, 75%, 100%) y uno en el que está **apagado**
 
-![](https://www.youtube.com/watch?v=w3lj4h_WbOI)
+[![Click to see the youtube video](http://img.youtube.com/vi/w3lj4h_WbOI/0.jpg)](https://www.youtube.com/watch?v=w3lj4h_WbOI)
 
 ## Ejemplo 6: 4+1 niveles de brillo con prescalado de 15 bits
 
