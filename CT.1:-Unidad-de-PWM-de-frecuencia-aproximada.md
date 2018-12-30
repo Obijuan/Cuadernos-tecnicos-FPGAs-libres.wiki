@@ -263,7 +263,7 @@ Y este es el **circuito**
 
 Lo **cargamos** y lo **probamos**. Con el pulsador izquierdo incrementamos el nivel en una unidad, y con el derecho lo decrementamos. En el vídeo no se aprecian bien los 16 niveles, pero en real sí se ve la diferencia, especialmente en los niveles bajos. El nivel actual se muestra en binario en los LEDs de menor peso
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/FaMuqZrrD1Y/0.jpg)](https://www.youtube.com/watch?v=FaMuqZrrD1Y)
 
 # Bloque de PWM
 
