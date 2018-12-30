@@ -29,6 +29,7 @@ TODO
   * [Ejemplo 7: 16 niveles de brillo sin prescalado](#ejemplo-7-16-niveles-de-brillo-sin-prescalado)
 * [Bloque de PWM](#bloque-de-pwm)
   * [Funcionamiento interno, por bloques](#funcionamiento-interno-por-bloques)
+  * [Código verilog](#c%C3%B3digo-verilog)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
