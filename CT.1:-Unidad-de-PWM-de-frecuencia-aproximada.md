@@ -272,6 +272,10 @@ En este pantallazo se muestran las **medidas** tomadas para los niveles **4** (2
 
 # Bloque de PWM
 
+Las **unidades de PWM** se encuentra en la **colección Jedi**, en el menú **Varios/PWM**, y tienen esta pinta:
+
+(dibujo)
+
 (Bloques: unidad pwm de 16 niveles con prescalado. Otra de 4 niveles sin prescalado)
 
 (Bloque verilog: 8 bits con prescaler genérico)
@@ -281,6 +285,13 @@ En este pantallazo se muestran las **medidas** tomadas para los niveles **4** (2
 (TODO)
 
 # Ejemplos de uso del bloque PWM
+
+(4 niveles, 1 pulsador)
+(16 niveles, 2 pulsadores)
+(256 niveles, potenciómetro)
+(256 niveles, puerto serie)
+(256 niveles jupyter)
+(256 niveles, python led pulsante)
 
 (TODO)
 
