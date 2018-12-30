@@ -31,6 +31,7 @@ TODO
   * [Funcionamiento interno, por bloques](#funcionamiento-interno-por-bloques)
   * [Código verilog](#c%C3%B3digo-verilog)
 * [Ejemplos de uso del bloque PWM](#ejemplos-de-uso-del-bloque-pwm)
+  * [Ejemplo 1: Cuatro niveles de brillo en LED, con pulsador](#ejemplo-1-cuatro-niveles-de-brillo-en-led-con-pulsador)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
