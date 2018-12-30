@@ -287,7 +287,9 @@ Como **ejemplo** de funcionamiento veremos cómo está hecho el bloque pwm de **
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-02.png)
 
-Veremos su funcionamiento detenidamente. 
+Veremos su funcionamiento detenidamente. Como es una unidad de **92Hz**, necesitamos un **contador principal de 17 bits**. El esquema es como el general que ya conocemos: el **contador principal**, el **registro de anchura w**, de 8 bits y el **comparador de 8 bits**. Los 8 bits más significativos del contador los **extraemos** (usando el bloque extractor) y los comparamos con los 8 bits del **registro w**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-03.png)
 
 (TODO)
 
