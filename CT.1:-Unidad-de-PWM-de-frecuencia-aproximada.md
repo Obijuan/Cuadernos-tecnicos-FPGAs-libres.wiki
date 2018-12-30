@@ -28,6 +28,7 @@ TODO
   * [Ejemplo 6: 4+1 niveles de brillo con prescalado de 15 bits](#ejemplo-6-41-niveles-de-brillo-con-prescalado-de-15-bits)
   * [Ejemplo 7: 16 niveles de brillo sin prescalado](#ejemplo-7-16-niveles-de-brillo-sin-prescalado)
 * [Bloque de PWM](#bloque-de-pwm)
+  * [Funcionamiento interno, por bloques](#funcionamiento-interno-por-bloques)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
