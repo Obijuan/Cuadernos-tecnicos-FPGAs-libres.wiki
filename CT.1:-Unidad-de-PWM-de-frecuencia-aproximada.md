@@ -293,7 +293,15 @@ Veremos su funcionamiento detenidamente. Como es una unidad de **92Hz**, necesit
 
 El valor de la anchura se debe introducir en el **registro w**, sin embargo, **NO se puede hacer en cualquier momento**. Si queremos tener una señal PWM correcta, en la que la frecuencia se mantiene fija, el registro w **sólo** se puede **actualizar al comienzo** de cada ciclo pwm. Si el usuario puede escribir en cualquier momento la nueva anchura, aparecerán **pulsos indeseados**
 
+Este efecto se muestra en la siguiente **figura**. Partimos de una anchura **W1** que es estable (ciclo 1). Queremos escribir uan nueva anchura, **w2**, como la que aparece en el **ciclo 3**, que es estable. La transición se realiza en mitad del ciclo 2. Como el valor que estaba escrito era el w1, el ciclo comienza igual que el ciclo anterio: con un pulso de anchura w1
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-04.png)
+
+Sin embargo, al escribirse el **nuevo valor w2**, se cumple que el contador en ese instante es menor que w2, por lo que **la señal de pwm se pone a 1**: aparece un segundo pulso **NO deseado**. La frecuencia en el ciclo 2 ha cambiado. En el ciclo 3 la situación vuelve a la normalidad
+
+La manera de solucionarlo es haciendo que **el registro w sólo se pueda actualizar al comienzo de cada ciclo**. La señal **load** del registro w la controla nuestra unidad pwm, y no el usuario:
+
+(dibujo) 
 
 (TODO)
 
