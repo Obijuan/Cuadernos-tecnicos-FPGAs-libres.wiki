@@ -266,9 +266,9 @@ Lo **cargamos** y lo **probamos**. Con el pulsador izquierdo incrementamos el ni
 
 [![Click to see the youtube video](http://img.youtube.com/vi/FaMuqZrrD1Y/0.jpg)](https://www.youtube.com/watch?v=FaMuqZrrD1Y)
 
-En este pantallazo se muestran las **medidas** tomadas para los niveles **4** (25%), **10** (xx) y **15** (xx)
+En este pantallazo se muestran las **medidas** tomadas para los niveles **4** (25%), **10** (62.5%) y **15** (93.75%). Se han tomado por separado y se han unido en la figura. Se comprueba que la frecuencia es de 750Khz en todos los casos
 
-(Pantallazo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/ej4-08.png)
 
 # Bloque de PWM
 
