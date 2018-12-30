@@ -316,9 +316,71 @@ Para terminar nuestra unidad, sólo necesitamos **registrar la salida del pwm**,
 
 ## Código verilog
 
+Las **unidades PWM** que está fuera del directorio blocks están implementadas en **Verilog**, e incluyen el **parámetro del prescalado**. En los bloques de icestudio la entrada de la anchura es fija, pero en Verilog es genérica. El diseño es el mismo mostrado en el apartado anterior, pero descrito en verilog:
 
+```verilog
+//-- Parámetro P: Número de bits del prescaler
+//-- (P = 0 para no usar prescaler)
+
+//-- Bits para el nivel
+localparam N = 8;
+
+//-- Contador principal
+//-- Tamaño: Bits anchura + Prescaler (P)
+localparam C = N + P;
+
+reg [C-1:0] counter = 0;
+always @(posedge clk)
+  counter <= counter + 1;
+
+//-- Detectar el comienzo de un ciclo nuevo:
+//-- cuando hay un flanco de bajada en el bit de  
+//-- mayor peso (C-1)
+
+reg q = 0;
+always @(posedge clk)
+  q <= counter[C-1];
+ 
+//-- Cuando cycle_begin es 1, indica que comienza
+//-- un nuevo ciclo
+wire cycle_begin = q & ~counter[C-1];
+  
+//-- Registro W: Almacena la anchura actual
+reg [N-1:0] reg_w = 0;
+
+always @(posedge clk)
+  //-- Se carga en cada nuevo ciclo de pwm
+  if (cycle_begin)
+    reg_w <= reg_buf;
+
+//-- Registro buffer. Es donde se almacena la anchura
+//-- introducida por el usuario mientras llega un  
+//-- nuevo ciclo de pwm, y se pueda cargar en el  
+//-- registro w
+reg [N-1:0] reg_buf = 0;
+
+always @(posedge clk)
+  //-- Se actualiza cuando llega un dato nuevo
+  if (write)
+    reg_buf <= w;
+
+//-- Salida del pwm: comparador
+wire pwm_t = (counter[C-1:C-N] < w);
+
+reg pwm = 0;
+//-- Registrar la salida del pwm
+always @(posedge clk)
+  pwm <= pwm_t;
+
+```
 
 # Ejemplos de uso del bloque PWM
+
+Ya hemos usado el PWM en varios ejemplo, pero aquí haremos ejemplos usando el bloque PWM. Todos estos ejemplos se encuentran en la colección Jedi
+
+## Ejemplo 1: Cuatro niveles de brillo en LED, con pulsador
+
+
 
 (4 niveles, 1 pulsador)
 (16 niveles, 2 pulsadores)
