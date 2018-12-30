@@ -307,9 +307,11 @@ Para **detectar** cuando empieza un **ciclo nuevo**, extraemos el **bit de mayor
 
 ¿Y cómo hacemos ahora para que el **usuario** pueda escribir valores en el **registo w**? Usamos un **registro buffer**. Es un **registro temporal** en el que el usuario escribe el valor de la anchura cuando quiera. Este valor del buffer se **transfiere al registro w** en el **comienzo** de cada ciclo
 
-(dibujo) 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-06.png)
 
-(TODO)
+Para terminar nuestra unidad, sólo necesitamos **registrar la salida del pwm**, usando un **biestable del sistema**, para cumplir con las **normas del diseño síncrono**. Al colocar un registro, **eliminamos los glitches** que pudiesen aparecen en la señal, antes de sacarla por el **pin**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-07.png)
 
 ## Código verilog
 
