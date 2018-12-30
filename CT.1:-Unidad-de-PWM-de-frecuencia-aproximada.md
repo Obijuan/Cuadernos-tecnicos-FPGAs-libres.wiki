@@ -291,6 +291,8 @@ Veremos su funcionamiento detenidamente. Como es una unidad de **92Hz**, necesit
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-03.png)
 
+El valor de la anchura se debe introducir en el **registro w**, sin embargo, **NO se puede hacer en cualquier momento**. Si queremos tener una señal PWM correcta, en la que la frecuencia se mantiene fija, el registro w **sólo** se puede **actualizar al comienzo** de cada ciclo pwm
+
 (TODO)
 
 ## Código verilog
