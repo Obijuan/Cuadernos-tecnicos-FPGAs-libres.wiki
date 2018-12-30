@@ -255,7 +255,9 @@ Usamos **dos pulsadores**, uno para **incrementar el brillo** y otro para **dism
 
 El **escenario** es el siguiente:
 
-(Foto escenario)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/ej4-06.png)
+
+Y este es el **circuito**
 
 (foto circuito)
 
