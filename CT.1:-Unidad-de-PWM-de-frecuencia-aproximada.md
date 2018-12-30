@@ -280,8 +280,11 @@ Este bloque funciona como un registro: Se le introduce el **valor de la anchura 
 
 La **frecuencia** de funcionamiento es la **máxima por defecto**. Para calcular la frecuencia que tiene basta con sumar los **bits de prescalado** y los **bits de la anchura**, y acudir a la **tabla de frecuencias**. Cambiando los bits de prescalado podemos bajar la frecuencia
 
+## Funcionamiento interno, por bloques
 
 (TODO)
+
+## Código verilog
 
 # Ejemplos de uso del bloque PWM
 
