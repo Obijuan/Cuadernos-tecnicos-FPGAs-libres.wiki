@@ -315,6 +315,8 @@ Para terminar nuestra unidad, sólo necesitamos **registrar la salida del pwm**,
 
 ## Código verilog
 
+
+
 # Ejemplos de uso del bloque PWM
 
 (4 niveles, 1 pulsador)
