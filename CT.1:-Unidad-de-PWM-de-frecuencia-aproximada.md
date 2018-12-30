@@ -272,6 +272,12 @@ En este pantallazo se muestran las **medidas** tomadas para los niveles **4** (2
 
 # Bloque de PWM
 
+(Bloques: unidad pwm de 16 niveles con prescalado. Otra de 4 niveles sin prescalado)
+
+(Bloque verilog: 8 bits con prescaler genérico)
+
+(Completar la arquitectura: registros w y registro t)
+
 (TODO)
 
 # Ejemplos de uso del bloque PWM
