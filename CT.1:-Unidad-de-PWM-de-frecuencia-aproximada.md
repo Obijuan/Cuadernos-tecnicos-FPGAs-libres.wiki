@@ -301,6 +301,12 @@ Sin embargo, al escribirse el **nuevo valor w2**, se cumple que el contador en e
 
 La manera de solucionarlo es haciendo que **el registro w sólo se pueda actualizar al comienzo de cada ciclo**. La señal **load** del registro w la controla nuestra unidad pwm, y no el usuario:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-05.png)
+
+Para **detectar** cuando empieza un **ciclo nuevo**, extraemos el **bit de mayor peso** del contador (bit 16) y emitimos un **tic en el flanco de bajada**: al pasar de 1 a 0. Eso sólo ocurre cuando ha transcurrido un periodo completo. Ese tic es el que usamos para capturar el nuevo valor del registro w. Y así garantizamos que no aparezcan pulsos no deseados
+
+¿Y cómo hacemos ahora para que el **usuario** pueda escribir valores en el **registo w**? Usamos un **registro buffer**. Es un **registro temporal** en el que el usuario escribe el valor de la anchura cuando quiera. Este valor del buffer se **transfiere al registro w** en el **comienzo** de cada ciclo
+
 (dibujo) 
 
 (TODO)
