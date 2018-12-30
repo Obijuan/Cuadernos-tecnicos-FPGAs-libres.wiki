@@ -249,7 +249,7 @@ Al realizar la **medición**, comprobamos que la frecuencia es de **91.53Hz** (E
 
 ## Ejemplo 7: 16 niveles de brillo, sin prescalado
 
-Para aumentar el número de niveles, basta con usar un contador principal de mayor número de bits. Así, para tener 16 niveles de brillo, usamos un contador de 4 bits. No usaremos bits adicionales de prescalado, por lo que la frecuencia de este PWM será de 750Khz, según la tabla de frecuencias
+Para **aumentar el número de niveles**, basta con usar un **contador principal** de mayor número de bits. Así, para tener **16 niveles de brillo**, usamos un contador de **4 bits**. No usaremos bits adicionales de prescalado, por lo que la frecuencia de este PWM será de **750Khz**, según la **tabla de frecuencias**
 
 Usamos **dos pulsadores**, uno para **incrementar el brillo** y otro para **disminuirlo**. Se usa un **contador con incremento/decremento**, que NO permite rebasar los límites: cuando se llega al **valor máximo (15)** no se puede seguir incrementándolo. Y al llegar al **valor mínimo (0)** no se puede decrementar más
 
