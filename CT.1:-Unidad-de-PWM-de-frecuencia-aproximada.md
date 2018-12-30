@@ -283,9 +283,11 @@ La **frecuencia** de funcionamiento es la **máxima por defecto**. Para calcular
 
 ## Funcionamiento interno, por bloques
 
-Como **ejemplo** de funcionamiento veremos cómo está hecho el bloque pwm de **8 bits** y frecuencia de **92Hz**. Este bloque, compuesto por otros bloques, se encuentra en el menú **Varios/PWM/08-bits/blocks/pwm-92Hz**
+Como **ejemplo** de funcionamiento veremos cómo está hecho el bloque pwm de **8 bits** y frecuencia de **92Hz**. Este bloque, compuesto por otros **bloques**, se encuentra en el menú **Varios/PWM/08-bits/blocks/pwm-92Hz**
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-02.png)
+
+Veremos su funcionamiento detenidamente. 
 
 (TODO)
 
