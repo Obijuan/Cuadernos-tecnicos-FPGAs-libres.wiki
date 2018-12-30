@@ -272,15 +272,14 @@ En este pantallazo se muestran las **medidas** tomadas para los niveles **4** (2
 
 # Bloque de PWM
 
-Las **unidades de PWM** se encuentra en la **colección Jedi**, en el menú **Varios/PWM**, y tienen esta pinta:
+Las **unidades de PWM** se encuentra en la **colección Jedi**, en el menú **Varios/PWM**. Como **parámetro** se especifica el **número bits de prescalado**, que por defecto es de **0** (sin prescalado, máxima frecuencia)
 
-(dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-01.png)
 
-(Bloques: unidad pwm de 16 niveles con prescalado. Otra de 4 niveles sin prescalado)
+Este bloque funciona como un registro: Se le introduce el **valor de la anchura del pulso** en el bus de entrada y se emite un **tic de escritura** en **write** para que lo capture. Por la salida se obtiene la señal PWM. Existen diferntes unidades de pwm según el número de niveles. El que se muestra en la figura es de 8bits: 256 niveles
 
-(Bloque verilog: 8 bits con prescaler genérico)
+La **frecuencia** de funcionamiento es la **máxima por defecto**. Para calcular la frecuencia que tiene basta con sumar los **bits de prescalado** y los **bits de la anchura**, y acudir a la **tabla de frecuencias**. Cambiando los bits de prescalado podemos bajar la frecuencia
 
-(Completar la arquitectura: registros w y registro t)
 
 (TODO)
 
