@@ -30,6 +30,7 @@ TODO
 * [Bloque de PWM](#bloque-de-pwm)
   * [Funcionamiento interno, por bloques](#funcionamiento-interno-por-bloques)
   * [Código verilog](#c%C3%B3digo-verilog)
+* [Ejemplos de uso del bloque PWM](#ejemplos-de-uso-del-bloque-pwm)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
