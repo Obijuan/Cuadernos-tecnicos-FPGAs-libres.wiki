@@ -431,11 +431,11 @@ Señal **PWM de 16** niveles: 0, 6.2% ... 93.75% y frecuencia de 91.5 Hz (Presca
 
 * **Fichero**: [02-Brillo-LED-pulsadores-4bits.ice](https://github.com/FPGAwars/Collection-Jedi/raw/master/examples/PWM/02-Brillo-LED-pulsadores-4bits.ice)
 
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-ej-05.png)
 
 ### Escenario
 
-* **Elementos**: 
+* **Elementos**: Dos pulsadores externos y el analizador lógico para medir
 
 ![]()
 
