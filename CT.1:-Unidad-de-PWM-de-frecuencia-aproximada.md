@@ -422,6 +422,18 @@ Señal PWM de **4 niveles**: 0, 25%, 50% y 75% y **frecuencia de 3 MHz** para co
 
 [![Click to see the youtube video](http://img.youtube.com/vi/SfixjIhfQ2c/0.jpg)](https://www.youtube.com/watch?v=SfixjIhfQ2c)
 
+## Ejemplo 2: 16 niveles de brillo en LED, con prescalado
+
+## Ejemplo 3: 256 niveles de brillo en LEDs, con potenciómetro
+
+## Ejemplo 4: Servidor hardware de 256 niveles de brillo en LED
+
+### Cliente: scriptcomunicator
+
+### Cliente: Python notebook (Jupyter)
+
+### Cliente: Python script
+
 (TODO)
 
 (16 niveles, 2 pulsadores)
