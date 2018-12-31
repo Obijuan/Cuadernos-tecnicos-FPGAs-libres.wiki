@@ -425,7 +425,7 @@ Señal PWM de **4 niveles**: 0, 25%, 50% y 75% y **frecuencia de 3 MHz** para co
 
 ## Ejemplo 2: 16 niveles de brillo en LED, con prescalado
 
-(TODO)
+Señal **PWM de 16** niveles: 0, 6.2% ... 93.75% y frecuencia de 91.5 Hz (Prescalado de 13 bits) para controlar el brillo de un LED con **dos pulsadores**, uno para incrementar el brillo y otro para disminuirlo. El nivel de brillo actual se muestra en los **LEDs 3-0** (4 bits). El LED controlado es el **LED 7**
 
 ### Circuito
 
