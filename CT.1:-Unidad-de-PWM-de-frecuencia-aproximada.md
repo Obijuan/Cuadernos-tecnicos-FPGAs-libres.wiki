@@ -457,7 +457,7 @@ Señal **PWM de 16** niveles: 0, 6.2% ... 93.75% y frecuencia de 91.5 Hz (Presca
 
 ### Vídeo
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/FaMuqZrrD1Y/0.jpg)](https://www.youtube.com/watch?v=FaMuqZrrD1Y)
 
 ## Ejemplo 3: 256 niveles de brillo en LEDs, con potenciómetro
 
@@ -492,6 +492,8 @@ Señal **PWM de 16** niveles: 0, 6.2% ... 93.75% y frecuencia de 91.5 Hz (Presca
 | BRAMs      |     | 16    | Bloques de memoria |
 
 ### Vídeo
+
+
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
