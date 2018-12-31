@@ -398,6 +398,16 @@ Señal PWM de **4 niveles**: 0, 25%, 50% y 75% y **frecuencia de 3 MHz** para co
 
 ### Mediciones
 
+* **Medición del nivel 1** (PWM 25%): 100 muestras. Frecuencia muestreo: 24MHz
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-ej-03.png)
+
+* **Medición de los 4 niveles**: Se han tomado por separado y juntado en esta figura
+
+(Dibujo)
+
+* **Resultados**: Se comprueba que la frecuencia del PWM es de 3 MHz y que los niveles son el 0%, 25%, 50% y 75%
+
 ### Recursos
 
 ### Vídeo
