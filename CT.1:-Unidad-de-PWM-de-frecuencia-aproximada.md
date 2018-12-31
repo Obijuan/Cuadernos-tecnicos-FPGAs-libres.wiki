@@ -412,9 +412,10 @@ Señal PWM de **4 niveles**: 0, 25%, 50% y 75% y **frecuencia de 3 MHz** para co
 
 ### Vídeo
 
+[![Click to see the youtube video](http://img.youtube.com/vi/SfixjIhfQ2c/0.jpg)](https://www.youtube.com/watch?v=SfixjIhfQ2c)
 
+(TODO)
 
-(4 niveles, 1 pulsador)
 (16 niveles, 2 pulsadores)
 (256 niveles, potenciómetro)
 (256 niveles, puerto serie)
