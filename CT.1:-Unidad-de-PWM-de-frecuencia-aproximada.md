@@ -455,11 +455,11 @@ Señal **PWM de 16** niveles: 0, 6.2% ... 93.75% y frecuencia de 91.5 Hz (Presca
 
 | Recurso    | Usado | Total | Descripción |
 |------------|-------|-------|-------------|
-| FFs        |     | 1280  | Biestables  |
-| LUTs       |     | 1280  | Tablas combinacionales |
-| PIOs       |     | 96    | Bloques de entrada/salida |
-| PLBs       |     | 160   | Bloques lógicos |
-| BRAMs      |     | 16    | Bloques de memoria |
+| FFs        | 24    | 1280  | Biestables  |
+| LUTs       | 124    | 1280  | Tablas combinacionales |
+| PIOs       | 12    | 96    | Bloques de entrada/salida |
+| PLBs       | 38    | 160   | Bloques lógicos |
+| BRAMs      | 0    | 16    | Bloques de memoria |
 
 ### Vídeo
 
