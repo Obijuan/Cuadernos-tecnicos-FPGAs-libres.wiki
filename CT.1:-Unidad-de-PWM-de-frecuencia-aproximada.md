@@ -441,9 +441,15 @@ Señal **PWM de 16** niveles: 0, 6.2% ... 93.75% y frecuencia de 91.5 Hz (Presca
 
 ### Mediciones
 
-* **Medición** 
+* **Medición nivel 1:** (PWM 6.25%): 2M muestras. Frecuencia muestreo: 24MHz 
 
-* **Resultados**: 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-ej-06.png)
+
+* **Medición niveles 4, 10 y 15**: Se han tomado por separado y juntado en esta figura
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-ej-07.png)
+
+* **Resultados**: Se comprueba que la **frecuencia** del PWM es de **92.5 Hz** y que los niveles medidos efectivamente representan el 6.25%, 25%, 62.5% y 93.75%
 
 ### Recursos
 
