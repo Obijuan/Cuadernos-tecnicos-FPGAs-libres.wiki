@@ -425,9 +425,111 @@ Señal PWM de **4 niveles**: 0, 25%, 50% y 75% y **frecuencia de 3 MHz** para co
 
 ## Ejemplo 2: 16 niveles de brillo en LED, con prescalado
 
+(TODO)
+
+### Circuito
+
+* **Fichero**: []()
+
+![]()
+
+### Escenario
+
+* **Elementos**: 
+
+![]()
+
+### Mediciones
+
+* **Medición** 
+
+* **Resultados**: 
+
+### Recursos
+
+| Recurso    | Usado | Total | Descripción |
+|------------|-------|-------|-------------|
+| FFs        |     | 1280  | Biestables  |
+| LUTs       |     | 1280  | Tablas combinacionales |
+| PIOs       |     | 96    | Bloques de entrada/salida |
+| PLBs       |     | 160   | Bloques lógicos |
+| BRAMs      |     | 16    | Bloques de memoria |
+
+### Vídeo
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 ## Ejemplo 3: 256 niveles de brillo en LEDs, con potenciómetro
 
+(TODO)
+
+### Circuito
+
+* **Fichero**: []()
+
+![]()
+
+### Escenario
+
+* **Elementos**: 
+
+![]()
+
+### Mediciones
+
+* **Medición** 
+
+* **Resultados**: 
+
+### Recursos
+
+| Recurso    | Usado | Total | Descripción |
+|------------|-------|-------|-------------|
+| FFs        |     | 1280  | Biestables  |
+| LUTs       |     | 1280  | Tablas combinacionales |
+| PIOs       |     | 96    | Bloques de entrada/salida |
+| PLBs       |     | 160   | Bloques lógicos |
+| BRAMs      |     | 16    | Bloques de memoria |
+
+### Vídeo
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 ## Ejemplo 4: Servidor hardware de 256 niveles de brillo en LED
+
+(TODO)
+
+### Circuito
+
+* **Fichero**: []()
+
+![]()
+
+### Escenario
+
+* **Elementos**: 
+
+![]()
+
+### Mediciones
+
+* **Medición** 
+
+* **Resultados**: 
+
+### Recursos
+
+| Recurso    | Usado | Total | Descripción |
+|------------|-------|-------|-------------|
+| FFs        |     | 1280  | Biestables  |
+| LUTs       |     | 1280  | Tablas combinacionales |
+| PIOs       |     | 96    | Bloques de entrada/salida |
+| PLBs       |     | 160   | Bloques lógicos |
+| BRAMs      |     | 16    | Bloques de memoria |
+
+### Vídeo
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ### Cliente: scriptcomunicator
 
