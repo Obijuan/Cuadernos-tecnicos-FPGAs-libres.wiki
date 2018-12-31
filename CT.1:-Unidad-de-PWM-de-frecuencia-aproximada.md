@@ -386,6 +386,8 @@ Señal PWM de **4 niveles**: 0, 25%, 50% y 75% y **frecuencia de 3 MHz** para co
 
 ### Circuito
 
+* **Fichero**: [01-Brillo-LED-pulsador-2bits.ice](https://github.com/FPGAwars/Collection-Jedi/raw/master/examples/PWM/01-Brillo-LED-pulsador-2bits.ice)
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-ej-01.png)
 
 ### Escenario
