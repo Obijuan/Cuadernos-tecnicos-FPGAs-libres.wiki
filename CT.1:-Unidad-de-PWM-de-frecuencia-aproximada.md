@@ -382,7 +382,7 @@ Ya hemos usado el PWM en varios ejemplo, pero aquí haremos ejemplos usando el b
 
 ## Ejemplo 1: Cuatro niveles de brillo en LED, con pulsador
 
-Señal PWM de **4 niveles**: 0, 25%, 50% y 75% y **frecuencia de 3 MHz** para controlar el brillo de un **LED** con el **pulsador**
+Señal PWM de **4 niveles**: 0, 25%, 50% y 75% y **frecuencia de 3 MHz** para controlar el brillo de un **LED** con el **pulsador**. El nivel de brillo actual se muestra en los LEDs 1 y 2 (2 bits). El LED controlado es el LED 7
 
 ### Circuito
 
@@ -391,6 +391,10 @@ Señal PWM de **4 niveles**: 0, 25%, 50% y 75% y **frecuencia de 3 MHz** para co
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-ej-01.png)
 
 ### Escenario
+
+* **Elementos**: Pulsador externo y analizador lógico para las mediciones
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-ej-02.png)
 
 ### Mediciones
 
