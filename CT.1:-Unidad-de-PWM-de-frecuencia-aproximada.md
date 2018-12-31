@@ -437,7 +437,7 @@ Señal **PWM de 16** niveles: 0, 6.2% ... 93.75% y frecuencia de 91.5 Hz (Presca
 
 * **Elementos**: Dos pulsadores externos y el analizador lógico para medir
 
-![]()
+![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT1-PWM-LED/ej4-06.png)
 
 ### Mediciones
 
