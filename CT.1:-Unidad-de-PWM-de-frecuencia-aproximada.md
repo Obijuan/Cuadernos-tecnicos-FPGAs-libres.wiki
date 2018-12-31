@@ -410,6 +410,14 @@ Señal PWM de **4 niveles**: 0, 25%, 50% y 75% y **frecuencia de 3 MHz** para co
 
 ### Recursos
 
+| Recurso    | Usado | Total | Descripción |
+|------------|-------|-------|-------------|
+| FFs        | 13    | 1280  | Biestables  |
+| LUTs       | 36    | 1280  | Tablas combinacionales |
+| PIOs       | 10    | 96    | Bloques de entrada/salida |
+| PLBs       | 14    | 160   | Bloques lógicos |
+| BRAMs      | 0     | 16    | Bloques de memoria |
+
 ### Vídeo
 
 [![Click to see the youtube video](http://img.youtube.com/vi/SfixjIhfQ2c/0.jpg)](https://www.youtube.com/watch?v=SfixjIhfQ2c)
