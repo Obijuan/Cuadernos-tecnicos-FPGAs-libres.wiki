@@ -32,6 +32,7 @@ TODO
   * [Código verilog](#c%C3%B3digo-verilog)
 * [Ejemplos de uso del bloque PWM](#ejemplos-de-uso-del-bloque-pwm)
   * [Ejemplo 1: Cuatro niveles de brillo en LED, con pulsador](#ejemplo-1-cuatro-niveles-de-brillo-en-led-con-pulsador)
+  * [Ejemplo 2: 16 niveles de brillo en LED, con prescalado](#ejemplo-2-16-niveles-de-brillo-en-led-con-prescalado)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
