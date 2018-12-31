@@ -404,7 +404,7 @@ Señal PWM de **4 niveles**: 0, 25%, 50% y 75% y **frecuencia de 3 MHz** para co
 
 * **Medición de los 4 niveles**: Se han tomado por separado y juntado en esta figura
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-ej-04.png)
 
 * **Resultados**: Se comprueba que la frecuencia del PWM es de 3 MHz y que los niveles son el 0%, 25%, 50% y 75%
 
