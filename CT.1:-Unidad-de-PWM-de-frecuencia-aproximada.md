@@ -37,6 +37,7 @@ TODO
   * [Ejemplo 4: Servidor hardware de 256 niveles de brillo en los LEDs](#ejemplo-4-servidor-hardware-de-256-niveles-de-brillo-en-led)
     * [Cliente 1: Script Communicator](#cliente-1-script-communicator)
     * [Cliente 2: Python script](#cliente-2-python-script)
+    * [Cliente 3: Python-notebook-jupyter](#cliente-3-python-notebook-jupyter)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
