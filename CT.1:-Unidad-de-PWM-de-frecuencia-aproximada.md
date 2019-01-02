@@ -510,7 +510,7 @@ Señal **PWM de 256** niveles: 0, 0.39%, ..., %99.8 y frecuencia de **46.87 KHz*
 
 ## Ejemplo 4: Servidor hardware de 256 niveles de brillo en LED
 
-(TODO)
+Misma señal PWM del ejemplo anterior: **Señal PWM de 256 niveles**: 0, 0.39%, ..., %99.8 y frecuencia de **46.87 KHz** (No hay prescalado) para controlar el **brillo de los 8 LEDs**. El nivel de brillo (0-255) se envía desde el PC a través del **puerto serie**. El circuito, por tanto, es un **Servidor Hardware** que ofrece el servicio de establecimiento del brillo de los LEDs
 
 ### Circuito
 
