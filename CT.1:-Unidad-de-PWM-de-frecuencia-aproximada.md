@@ -498,17 +498,15 @@ Señal **PWM de 256** niveles: 0, 0.39%, ..., %99.8 y frecuencia de **46.87 KHz*
 
 | Recurso    | Usado | Total | Descripción |
 |------------|-------|-------|-------------|
-| FFs        |     | 1280  | Biestables  |
-| LUTs       |     | 1280  | Tablas combinacionales |
-| PIOs       |     | 96    | Bloques de entrada/salida |
-| PLBs       |     | 160   | Bloques lógicos |
-| BRAMs      |     | 16    | Bloques de memoria |
+| FFs        | 116  | 1280  | Biestables  |
+| LUTs       | 309  | 1280  | Tablas combinacionales |
+| PIOs       | 14  | 96    | Bloques de entrada/salida |
+| PLBs       | 92  | 160   | Bloques lógicos |
+| BRAMs      | 0   | 16    | Bloques de memoria |
 
 ### Vídeo
 
-
-
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/ln9it85tJiM/0.jpg)](https://www.youtube.com/watch?v=ln9it85tJiM)
 
 ## Ejemplo 4: Servidor hardware de 256 niveles de brillo en LED
 
