@@ -490,9 +490,9 @@ Señal **PWM de 256** niveles: 0, 0.39%, ..., %99.8 y frecuencia de **46.87 KHz*
 
 * **Medición de tres anchuras**: Se han medido por separado y juntado en esta figura
 
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-ej-11.png)
 
-* **Resultados**: 
+* **Resultados**: Se comprueba que la **frecuencia** del PWM es de **46.87 Khz** y que los niveles medidos efectivamente van desde el 0.39% hasta el 99.85
 
 ### Recursos
 
