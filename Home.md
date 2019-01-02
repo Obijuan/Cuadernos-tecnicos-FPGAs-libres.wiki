@@ -2,7 +2,7 @@
 
 # Cuadernos técnicos sobre FPGAs Libres
 
-Notas técnicas sobre FPGAs libres. En estos cuadernos iré documentando los periféricos, circuitos y bloques que voy creando para usar en FPGAs libres
+**Notas técnicas** sobre **FPGAs libres**. En estos cuadernos iré documentando los periféricos, circuitos y bloques que voy creando para usar en FPGAs libres
 
 Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los fundamentos y nuestra sociedad digital, te recomiendo que empieces primero por estos tutoriales: [Electrónica digital para makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki).  Estos cuadernos tecnicos los he empezado a crear al terminar la I temporada de los tutoriales, y será el nivel de partida
 
