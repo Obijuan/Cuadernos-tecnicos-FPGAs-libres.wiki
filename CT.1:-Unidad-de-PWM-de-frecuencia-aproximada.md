@@ -538,7 +538,7 @@ Desde el **script Communicator** podemos enviar directamente los niveles (0-255)
 
 En este **vídeo** lo vemos en **acción**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/Im8lueRn09U/0.jpg)](https://www.youtube.com/watch?v=Im8lueRn09U)
 
 ### Cliente 2: Python script
 
