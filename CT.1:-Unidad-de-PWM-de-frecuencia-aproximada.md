@@ -514,7 +514,7 @@ Misma señal PWM del ejemplo anterior: **Señal PWM de 256 niveles**: 0, 0.39%, 
 
 ### Circuito
 
-* **Fichero**: []()
+* **Fichero**: [04-Brillo-LEDs-serial-8bits.ice](https://github.com/FPGAwars/Collection-Jedi/raw/master/examples/PWM/04-Brillo-LEDs-serial-8bits.ice)
 
 ![]()
 
