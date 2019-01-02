@@ -36,6 +36,7 @@ TODO
   * [Ejemplo 3: 256 niveles de Brillo en LEDs, con potenciómetro](#ejemplo-3-256-niveles-de-brillo-en-leds-con-potenci%C3%B3metro)
   * [Ejemplo 4: Servidor hardware de 256 niveles de brillo en los LEDs](#ejemplo-4-servidor-hardware-de-256-niveles-de-brillo-en-led)
     * [Cliente 1: Script Communicator](#cliente-1-script-communicator)
+    * [Cliente 2: Python script](#cliente-2-python-script)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
