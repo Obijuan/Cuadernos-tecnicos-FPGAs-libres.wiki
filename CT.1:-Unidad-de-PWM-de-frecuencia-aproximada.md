@@ -542,11 +542,52 @@ En este **vídeo** lo vemos en **acción**
 
 ### Cliente 2: Python script
 
-(TODO)
+Este es un ejemplo de cliente escrito en **python**, que recorre todas las instensidades, primero desde 0 a 255 y luego al revés, haciendo que los LEDs lleguen a su máximo brillo y luego lo bajen hasta que se apaguen. El patrón se repite varios haciendo
+
+```python
+import time
+import serial
+
+#-- Poner el nombre del puerto serie aquí
+#-- En windows será COMx
+SERIAL_PORT = "/dev/ttyUSB2"
+
+#-- Periodo del pulso en segundos (apagado - maximo - apagado)
+T = 0.5
+
+#-- Numero de repeticiones
+REPETICIONES = 10
+
+#-- Abrir el puerto serie
+with serial.Serial(SERIAL_PORT, 115200) as sp:
+
+    #-- Imprimir la información del pueto serie
+    print("Puerto serie: {}".format(sp.portstr))
+
+    #-- Relizar dos iteraciones
+    for i in range(REPETICIONES):
+        #-- Aumentar brillo de 0 a 255
+        for brillo in range(255):
+            sp.write(bytes([brillo]))
+            time.sleep(T/256)
+
+        #-- Disminuir el brillo
+        for brillo in reversed(range(255)):
+            sp.write(bytes([brillo]))
+            time.sleep(T/256)
+
+        #-- Tiempo de espera hasta el siguiente pulso
+        time.sleep(1)
+```
+
+Y en este **vídeo** lo vemos en **acción**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 
 ### Cliente 3: Python notebook (Jupyter)
 
-
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 (TODO)
 
