@@ -511,7 +511,7 @@ Señal **PWM de 256** niveles: 0, 0.39%, ..., %99.8 y frecuencia de **46.87 KHz*
 
 ## Ejemplo 4: Servidor hardware de 256 niveles de brillo en LED
 
-Misma señal PWM del ejemplo anterior: **Señal PWM de 256 niveles**: 0, 0.39%, ..., %99.8 y frecuencia de **46.87 KHz** (No hay prescalado) para controlar el **brillo de los 8 LEDs**. El nivel de brillo (0-255) se envía desde el PC a través del **puerto serie**. El circuito, por tanto, es un **Servidor Hardware** que ofrece el servicio de establecimiento del brillo de los LEDs
+Misma señal PWM del ejemplo anterior: **Señal PWM de 256 niveles**: 0, 0.39%, ..., %99.8 y frecuencia de **46.87 KHz** (No hay prescalado) para controlar el **brillo de los 8 LEDs**. El nivel de brillo (0-255) se envía desde el PC a través del **puerto serie**. El circuito, por tanto, es un **Servidor Hardware** que ofrece el servicio de establecimiento del brillo de los LEDs. Lo probaremos desde **3 clientes** diferentes: El **script Communicator**, un programa en **python**, y un **Cuaderno interactivo** de **Jupyter**
 
 ### Circuito
 
@@ -523,11 +523,11 @@ Misma señal PWM del ejemplo anterior: **Señal PWM de 256 niveles**: 0, 0.39%, 
 
 | Recurso    | Usado | Total | Descripción |
 |------------|-------|-------|-------------|
-| FFs        |     | 1280  | Biestables  |
-| LUTs       |     | 1280  | Tablas combinacionales |
-| PIOs       |     | 96    | Bloques de entrada/salida |
-| PLBs       |     | 160   | Bloques lógicos |
-| BRAMs      |     | 16    | Bloques de memoria |
+| FFs        | 34  | 1280  | Biestables  |
+| LUTs       | 106  | 1280  | Tablas combinacionales |
+| PIOs       | 12  | 96    | Bloques de entrada/salida |
+| PLBs       | 31  | 160   | Bloques lógicos |
+| BRAMs      | 0  | 16    | Bloques de memoria |
 
 ### Cliente 1: Script Communicator
 
