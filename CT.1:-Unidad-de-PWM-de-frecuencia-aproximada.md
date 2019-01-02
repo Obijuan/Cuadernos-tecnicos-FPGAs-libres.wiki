@@ -616,5 +616,5 @@ En este **vídeo** se muestra en **acción**
 
 * [Tutoriales: Electrónica digital para makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
 * [VideoBlog 26: Probando el analizador lógico compatible Salee, con la FPGA](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-26:-Probando-el-analizador-l%C3%B3gico-compatible-Saleae-con-la-FPGA)
-
+* [Tutoriales Verilog: Diseño Digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki)
 
