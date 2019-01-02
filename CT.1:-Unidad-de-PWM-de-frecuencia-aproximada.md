@@ -6,7 +6,7 @@ Las **señales PWM** nos permite tener **salidas analógicos** a partir de pines
 
 # Colección
 
-**Colection-Jedi-x-x-x.zip**: Colección para este cuaderno técnico. Descargar e instalar 
+[Colection-Jedi-v1.1.0.zip](https://github.com/FPGAwars/Collection-Jedi/archive/v1.1.0.zip): Colección para este cuaderno técnico. Descargar e instalar 
 
 # Contenido
 
