@@ -594,7 +594,7 @@ En el tercer cliente usaremos una **barra deslizante** en un **cuaderno de Jupyt
 
 * [brillo-fpga.ipynb](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/python/brillo-fpga.ipynb)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT1-PWM-LED/bloque-ej-13.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT1-PWM-LED/bloque-ej-14.png)
 
 En este **vídeo** se muestra en **acción**
 
