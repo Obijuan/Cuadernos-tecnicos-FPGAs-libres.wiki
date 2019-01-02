@@ -545,6 +545,8 @@ En este **vídeo** lo vemos en **acción**
 
 Este es un ejemplo de cliente escrito en **python**, que recorre todas las instensidades, primero desde 0 a 255 y luego al revés, haciendo que los LEDs lleguen a su máximo brillo y luego lo bajen hasta que se apaguen. El patrón se repite varios haciendo
 
+* **Programa ejemplo**: [pulse-LEDs.py](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/python/pulse-LEDs.py)
+
 ```python
 import time
 import serial
@@ -581,9 +583,9 @@ with serial.Serial(SERIAL_PORT, 115200) as sp:
         time.sleep(1)
 ```
 
-Y en este **vídeo** lo vemos en **acción**:
+Y en este **vídeo** lo vemos en **acción**. El programa se interrumpe pulsando control-c (o bien esperando a que se terminen todos los ciclos)
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/iz_D5AoCLvs/0.jpg)](https://www.youtube.com/watch?v=iz_D5AoCLvs)
 
 
 ### Cliente 3: Python notebook (Jupyter)
