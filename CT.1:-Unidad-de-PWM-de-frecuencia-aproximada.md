@@ -478,7 +478,7 @@ Señal **PWM de 256** niveles: 0, 0.39%, ..., %99.8 y frecuencia de **46.87 KHz*
 
 ### Escenario
 
-* **Elementos**: **Potenciómetro** y **analizador lógico** para hacer las medidicones
+* **Elementos**: **Potenciómetro** y **analizador lógico** para hacer las medicicones
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-ej-09.png)
 
