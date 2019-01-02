@@ -531,6 +531,12 @@ Misma señal PWM del ejemplo anterior: **Señal PWM de 256 niveles**: 0, 0.39%, 
 
 ### Cliente 1: Script Communicator
 
+Desde el **script Communicator** podemos enviar directamente los niveles (0-255) a los que queremos que estén los LEDs. Hay que **configurar** el envío para que sea de tipo **uint8**. Se introduce el valor decimal en el recuadro inferior y se aprieta el **botón de send**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-ej-13.png)
+
+En este **vídeo** lo vemos en **acción**
+
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ### Cliente 2: Python script
