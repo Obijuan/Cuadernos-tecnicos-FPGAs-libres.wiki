@@ -517,19 +517,7 @@ Misma señal PWM del ejemplo anterior: **Señal PWM de 256 niveles**: 0, 0.39%, 
 
 * **Fichero**: [04-Brillo-LEDs-serial-8bits.ice](https://github.com/FPGAwars/Collection-Jedi/raw/master/examples/PWM/04-Brillo-LEDs-serial-8bits.ice)
 
-![]()
-
-### Escenario
-
-* **Elementos**: 
-
-![]()
-
-### Mediciones
-
-* **Medición** 
-
-* **Resultados**: 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/bloque-ej-12.png)
 
 ### Recursos
 
@@ -541,20 +529,20 @@ Misma señal PWM del ejemplo anterior: **Señal PWM de 256 niveles**: 0, 0.39%, 
 | PLBs       |     | 160   | Bloques lógicos |
 | BRAMs      |     | 16    | Bloques de memoria |
 
-### Vídeo
+### Cliente 1: Script Communicator
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-### Cliente: scriptcomunicator
-
-### Cliente: Python notebook (Jupyter)
-
-### Cliente: Python script
+### Cliente 2: Python script
 
 (TODO)
 
-(16 niveles, 2 pulsadores)
-(256 niveles, potenciómetro)
+### Cliente 3: Python notebook (Jupyter)
+
+
+
+(TODO)
+
 (256 niveles, puerto serie)
 (256 niveles jupyter)
 (256 niveles, python led pulsante)
