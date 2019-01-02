@@ -34,6 +34,7 @@ TODO
   * [Ejemplo 1: Cuatro niveles de brillo en LED, con pulsador](#ejemplo-1-cuatro-niveles-de-brillo-en-led-con-pulsador)
   * [Ejemplo 2: 16 niveles de brillo en LED, con prescalado](#ejemplo-2-16-niveles-de-brillo-en-led-con-prescalado)
   * [Ejemplo 3: 256 niveles de Brillo en LEDs, con potenciómetro](#ejemplo-3-256-niveles-de-brillo-en-leds-con-potenci%C3%B3metro)
+  * [Ejemplo 4: Servidor hardware de 256 niveles de brillo en los LEDs](#ejemplo-4-servidor-hardware-de-256-niveles-de-brillo-en-led)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
