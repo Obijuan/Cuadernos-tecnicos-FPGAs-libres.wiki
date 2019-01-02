@@ -204,7 +204,7 @@ Así, el **contador principal** está dividido en **dos partes**: la de **mayor 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/unidad-pwm-03.png)
 
-En general, en las **aplicaciones de FPGA** cuanto **mayores** sean las** frecuencias**, **menos recursos** se gastarán. Así que, si no hay otras restricciones, intentaremos siempre **usar la máxima frecuencia**, y que N = W (sin prescalado)
+En general, en las **aplicaciones de FPGA** cuanto **mayores** sean las **frecuencias**, **menos recursos** se gastarán. Así que, si no hay otras restricciones, intentaremos siempre **usar la máxima frecuencia**, y que N = W (sin prescalado)
 
 # Aplicación: Control del brillo de un LED
 
