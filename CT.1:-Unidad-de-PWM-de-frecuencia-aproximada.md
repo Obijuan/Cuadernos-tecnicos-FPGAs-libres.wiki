@@ -587,19 +587,17 @@ Y en este **vídeo** lo vemos en **acción**. El programa se interrumpe pulsando
 
 [![Click to see the youtube video](http://img.youtube.com/vi/iz_D5AoCLvs/0.jpg)](https://www.youtube.com/watch?v=iz_D5AoCLvs)
 
-
 ### Cliente 3: Python notebook (Jupyter)
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+En el tercer cliente usaremos una **barra deslizante** en un **cuaderno de Jupyter**, en Python, para establecer el brillo de los LEDs
 
-(TODO)
+* [brillo-fpga.ipynb](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT1-PWM-LED/python/brillo-fpga.ipynb)
 
-(256 niveles, puerto serie)
-(256 niveles jupyter)
-(256 niveles, python led pulsante)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT1-PWM-LED/bloque-ej-13.png)
 
-(TODO)
+En este **vídeo** se muestra en **acción**
 
+[![Click to see the youtube video](http://img.youtube.com/vi/27mmxKMBM-w/0.jpg)](https://www.youtube.com/watch?v=27mmxKMBM-w)
 
 # Autor
 
