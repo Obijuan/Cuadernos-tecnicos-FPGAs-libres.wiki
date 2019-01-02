@@ -468,7 +468,7 @@ Señal **PWM de 16** niveles: 0, 6.2% ... 93.75% y frecuencia de 91.5 Hz (Presca
 
 ## Ejemplo 3: 256 niveles de brillo en LEDs, con potenciómetro
 
-(TODO)
+Señal **PWM de 256** niveles: 0, ....% y frecuencia de xxx Hz (No hay prescalado) para controlar el brillo de los 8 LEDs con **un potenciómetro**. Al girar el potenciómetro a un extremo todos LEDs se apagarán. En el extremo contrario los LEDs brillarán a su máxima intensidad.  Variando el potenciómetro ajustamos la intensidad de todos los LEDs. El potenciómetro se lee a una frecuencia de 20Hz
 
 ### Circuito
 
