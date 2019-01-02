@@ -380,7 +380,7 @@ always @(posedge clk)
 
 # Ejemplos de uso del bloque PWM
 
-Ya hemos usado el PWM en varios ejemplo, pero aquí haremos ejemplos usando el bloque PWM. Todos estos ejemplos se encuentran en la colección Jedi
+Ya hemos usado el PWM en varios ejemplo, pero aquí haremos ejemplos usando el **bloque PWM**. Todos estos ejemplos se encuentran en la **colección Jedi**
 
 ## Ejemplo 1: Cuatro niveles de brillo en LED, con pulsador
 
