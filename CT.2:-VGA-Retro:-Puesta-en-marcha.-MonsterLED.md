@@ -12,6 +12,19 @@ TODO
 
 TODO
 
+# Roadmap:
+
+* Probar ejemplos VGA retro en más monitores
+* Probar vga-retro en proyectores
+* Puesta en marcha hardware: para A1 y A2
+* Ej1: green screen
+* Ej2: Ajuste fino: marco
+* MonsterLED: mega-pixel
+* Bloque MonsterLED
+* Ejemplos monsterLED
+
+Primer cuaderno técnico de introducción a la VGA para ponerla en marcha. Sólo llegamos a implementar el MonsterLED y a usarlo en nuesros proyectos
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
