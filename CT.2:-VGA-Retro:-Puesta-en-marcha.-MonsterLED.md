@@ -14,7 +14,6 @@ TODO
 
 # Roadmap:
 
-* Probar ejemplos VGA retro en más monitores
 * Probar vga-retro en proyectores
 * Puesta en marcha hardware: para A1 y A2
 * Ej1: green screen
@@ -24,6 +23,11 @@ TODO
 * Ejemplos monsterLED
 
 Primer cuaderno técnico de introducción a la VGA para ponerla en marcha. Sólo llegamos a implementar el MonsterLED y a usarlo en nuesros proyectos
+
+# Log
+
+* Probar LEDs. 
+* Circuito de multiplexión de un LEDs: probar
 
 # Autor
 
