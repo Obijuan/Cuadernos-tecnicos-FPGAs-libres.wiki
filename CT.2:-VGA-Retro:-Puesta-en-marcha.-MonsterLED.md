@@ -60,7 +60,11 @@ Hay dos **tipos de señales**: las que llevan la **información del color**: R, 
 
 ## Conexión de un sistema digital a la VGA
 
+Podemos conectar cualquier **sistema digital**, como un arduino o la FPGA, a la **VGA** mediante el siguiente **esquema**
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-04.png)
+
+Utilizamos los **pines de 3.3v**. Las señales **HS** y **VS** se conectan directamente, ya que son digitales. Sin embargo, para las **señales de color** tenemos que usar una **resistencia r1** que debe ser mayor o igual a **270 ohm**
 
 TODO
 
