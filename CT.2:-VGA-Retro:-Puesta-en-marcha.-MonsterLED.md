@@ -37,6 +37,8 @@ La disposición de los pines del **conector VGA macho** se muestra en esta figur
 | 13  |  **HS** (Horizontal sync)    | Señal de sincronismo horizontal |Digital|
 | 14  |  **VS** (Vertical Sync) | Señal de sincronismo vertical | Digital |
 
+## Nivel físico
+
 TODO
 
 # Roadmap:
