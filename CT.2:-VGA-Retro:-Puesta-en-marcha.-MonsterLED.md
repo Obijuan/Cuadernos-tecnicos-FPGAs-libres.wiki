@@ -95,6 +95,10 @@ En esta foto está **conectada** a una Icezum Alhambra usando un cable plano de 
 
 Cualquier resistencia **mayor o igual** a **270ohm** nos vale. Pero ¿De donde sale ese valor?. El **estándar VGA** especifica que la **impedancia** de los pines es de **75 ohm**. Al conectar nuestra **resistencia r** en serie tenemos un circuito **divisor de tensión** como el siguiente:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-11.png)
+
+Cuya **ecuación** es:
+
 (Dibujo)
 
 (TODO)
