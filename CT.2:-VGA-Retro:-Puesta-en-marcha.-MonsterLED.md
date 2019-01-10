@@ -18,6 +18,10 @@ TODO
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-01.png)
 
+Los **dispositivos** que se conectan al monitor VGA (Ordenadores, placas, etc...) llevan también un **conector Hembra**. Para conectarlos usamos un **cable VGA Macho - Macho**. Es un cable que tiene **conectores DE-15M** (macho) en sus dos extremos
+
+(Foto)
+
 (TODO)
 
 # Roadmap:
