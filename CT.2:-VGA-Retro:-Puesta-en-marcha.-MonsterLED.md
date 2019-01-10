@@ -50,7 +50,7 @@ Hay dos **tipos de señales**: las que llevan la **información del color**: R, 
 
 ### Señales de color
 
-* Son **señales analógicas** entre **0** y **0.7v**
+* Son **señales analógicas** entre **0** y **0.7v**. Es necesario conectar **una resistencia en serie** entre el pin de la FPGA y el pin del color, para no sobrepasar la tensión máxima de 0.7v
 * 0v indica ausencia de color (negro) y **0.7v** es la **máxima intensidad** del color
 * Los tres colores se transmiten en paralelo: Rojo, verde y azul. Son canales independientes
 
