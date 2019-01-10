@@ -102,7 +102,7 @@ Cuya **ecuación** es:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-12.png)
 
-Por la norma de la VGA sabemos que la tensión Vi tiene que ser menor o igual a 0.7v, y que V1 es de 3.3v. Usando una resistencia de 270ohm tenemos un valor de Vi de 0.72 (no es problema pasarse en 0.02v). Cualquier resistencia mayor hará que vi sea menor a su valor máximo
+Por la **especificación** de la **VGA** sabemos que la tensión **Vi** tiene que ser menor o igual a **0.7v**. En nuestro sistema digital tenemos que **V1** es de **3.3v**. Usando una resistencia de 270ohm tenemos un valor de Vi de 0.72 (no es problema pasarse en 0.02v). Cualquier resistencia mayor hará que vi sea menor a su valor máximo
 
 # La placa AP-VGA
 
