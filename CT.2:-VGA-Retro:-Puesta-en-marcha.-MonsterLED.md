@@ -93,9 +93,13 @@ En esta foto está **conectada** a una Icezum Alhambra usando un cable plano de 
 
 ## Cálculo de la resistencia de conexión
 
+Cualquier resistencia **mayor o igual** a **270ohm** nos vale. Pero ¿De donde sale ese valor?
+
 (TODO)
 
 # La placa AP-VGA
+
+
 
 (TODO)
 
