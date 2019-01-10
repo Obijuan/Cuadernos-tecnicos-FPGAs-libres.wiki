@@ -11,7 +11,7 @@ TODO
 # Contenido
 
 * [Monitores VGA](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.2:-VGA-Retro:-Puesta-en-marcha.-MonsterLED#monitores-vga)
-* [Pines del conector VGA](#pines-del-conector-vga)
+  * [Pines del conector VGA](#pines-del-conector-vga)
 
 # Monitores VGA
 
