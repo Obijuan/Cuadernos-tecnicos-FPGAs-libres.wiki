@@ -70,6 +70,10 @@ Este conexionado se puede hacer de **múltiples maneras**. Una forma muy rápida
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-05.jpg)
 
+Y por el otro lado conectados a las **resistencias de 270ohm**. Desde ellas tiramos otros cables hacia nuestro **sistema digital**
+
+(Foto)
+
 TODO
 
 # Roadmap:
