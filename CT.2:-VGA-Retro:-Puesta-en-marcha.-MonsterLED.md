@@ -106,6 +106,9 @@ Por la **especificación** de la **VGA** sabemos que la tensión **Vi** tiene qu
 
 # La placa AP-VGA
 
+En este cuaderno técnico vamos a usar la placa [AP-VGA](https://github.com/Alhambra-bits/AP-VGA): es un **periférico** para las placas Alhambra (I y II) que tiene un conector VGA hembra, para poder conectar fácilmente el monitor a la FPGA
+
+![](https://raw.githubusercontent.com/Alhambra-bits/AP-VGA/master/img/DSC06802_.jpg)
 
 
 (TODO)
