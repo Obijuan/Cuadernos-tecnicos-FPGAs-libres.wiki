@@ -10,11 +10,11 @@ TODO
 
 # Contenido
 
-* [Monitores VGA](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.2:-VGA-Retro:-Puesta-en-marcha.-MonsterLED#monitores-vga)
-  * [Pines del conector VGA](#pines-del-conector-vga)
+* [VGA](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.2:-VGA-Retro:-Puesta-en-marcha.-MonsterLED#monitores-vga)
+  * [Pines del conector VGA](#vga)
   * [Nivel físico](#nivel-f%C3%ADsico)
 
-# Monitores VGA
+# VGA
 
 [VGA](https://es.wikipedia.org/wiki/Video_Graphics_Array) es un **estándar de vídeo**, creado para los ordenadores PC, a finales de los 80. Los monitores con entrada VGA disponen de un [conector DE-15F](https://es.wikipedia.org/wiki/D-sub). Es un **conector hembra** con **15 pines**, distribuidos en **tres filas** de 5 pines cada una
 
