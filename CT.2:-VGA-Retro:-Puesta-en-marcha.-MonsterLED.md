@@ -16,6 +16,7 @@ TODO
   * [Conexión de un sistema digital a la vga](#conexi%C3%B3n-de-un-sistema-digital-a-la-vga)
   * [Cálculo de la resistencia de conexión](#c%C3%A1lculo-de-la-resistencia-de-conexi%C3%B3n)
 * [La placa AP-VGA](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.2:-VGA-Retro:-Puesta-en-marcha.-MonsterLED#la-placa-ap-vga)
+  * [Preparación](#preparaci%C3%B3n)
 
 # VGA
 
@@ -115,6 +116,7 @@ La **placa AP-VGA** tiene todos los componentes soldados excepto los **pines de 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-01.jpg)
 
 ## Preparación
+
 
 
 
