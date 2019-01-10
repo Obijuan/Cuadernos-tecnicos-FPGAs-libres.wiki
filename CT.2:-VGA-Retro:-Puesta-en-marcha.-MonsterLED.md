@@ -14,7 +14,7 @@ TODO
 
 # Monitores VGA
 
-[VGA](https://es.wikipedia.org/wiki/Video_Graphics_Array) es un **estándar de vídeo**, creado para los ordenadores PC. Los monitores con entrada VGA disponen de un [conector DE-15F](https://es.wikipedia.org/wiki/D-sub). Es un **conector hembra**, de **15 pines**, distribuidos en **tres filas** de 5 pines cada una
+[VGA](https://es.wikipedia.org/wiki/Video_Graphics_Array) es un **estándar de vídeo**, creado para los ordenadores PC, a finales de los 80. Los monitores con entrada VGA disponen de un [conector DE-15F](https://es.wikipedia.org/wiki/D-sub). Es un **conector hembra**, de **15 pines**, distribuidos en **tres filas** de 5 pines cada una
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-01.png)
 
