@@ -14,6 +14,7 @@ TODO
   * [Pines del conector VGA](#vga)
   * [Nivel físico](#nivel-f%C3%ADsico)
   * [Conexión de un sistema digital a la vga](#conexi%C3%B3n-de-un-sistema-digital-a-la-vga)
+* [La placa AP-VGA](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.2:-VGA-Retro:-Puesta-en-marcha.-MonsterLED#la-placa-ap-vga)
 
 # VGA
 
