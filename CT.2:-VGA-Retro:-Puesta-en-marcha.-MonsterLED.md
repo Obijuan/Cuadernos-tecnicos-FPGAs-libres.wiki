@@ -88,9 +88,11 @@ También podemos **soldar las resistencias** y un **conector VGA hembra** en nue
 
 En esta foto está **conectada** a una Icezum Alhambra usando un cable plano de bus
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-09.jpg)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-10.jpg)
 
-## fffff
+# La placa AP-VGA
+
+(TODO)
 
 # Roadmap:
 
