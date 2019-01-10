@@ -55,4 +55,6 @@ Primer cuaderno técnico de introducción a la VGA para ponerla en marcha. Sólo
 * TODO: ipx, juanma,8bitworkshop
 
 # Enlaces
- * TODO: MonsterLED
+
+* [MonsterLED](https://github.com/Obijuan/MonsterLED/wiki)
+* [AP-VGA](https://github.com/Alhambra-bits/AP-VGA)
