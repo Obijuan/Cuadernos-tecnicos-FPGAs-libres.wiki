@@ -10,7 +10,7 @@ TODO
 
 # Contenido
 
-* [VGA](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.2:-VGA-Retro:-Puesta-en-marcha.-MonsterLED#monitores-vga)
+* [VGA](#vga)
   * [Pines del conector VGA](#vga)
   * [Nivel físico](#nivel-f%C3%ADsico)
 
