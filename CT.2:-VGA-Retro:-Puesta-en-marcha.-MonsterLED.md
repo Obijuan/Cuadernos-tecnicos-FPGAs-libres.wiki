@@ -78,7 +78,19 @@ En este foto se puede ver la conexión de la **Icezum Alhambra** con la VGA, usa
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-07.jpg)
 
-TODO
+Otra opción es usar una **placa de entrenamiento**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-08.jpg)
+
+También podemos **soldar las resistencias** y un **conector VGA hembra** en nuestra **propia placa**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-09.jpg)
+
+En esta foto está **conectada** a una Icezum Alhambra usando un cable plano de bus
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-09.jpg)
+
+## fffff
 
 # Roadmap:
 
