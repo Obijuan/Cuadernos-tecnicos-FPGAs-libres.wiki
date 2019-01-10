@@ -24,6 +24,14 @@ Los **dispositivos** que se conectan al monitor VGA (Ordenadores, placas, etc...
 
 ## Pines del conector VGA
 
+La disposición de los pines del **conector VGA macho** se muestra en esta figura. Sólo nos interesan **5 pines**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-03.png)
+
+| Pin | Nombre | Descripción |
+|-----|--------|-------------|
+
+
 (TODO)
 
 # Roadmap:
