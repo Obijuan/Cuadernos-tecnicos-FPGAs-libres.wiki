@@ -13,6 +13,7 @@ TODO
 * [VGA](#vga)
   * [Pines del conector VGA](#vga)
   * [Nivel físico](#nivel-f%C3%ADsico)
+  * [Conexión de un sistema digital a la vga](#conexi%C3%B3n-de-un-sistema-digital-a-la-vga)
 
 # VGA
 
