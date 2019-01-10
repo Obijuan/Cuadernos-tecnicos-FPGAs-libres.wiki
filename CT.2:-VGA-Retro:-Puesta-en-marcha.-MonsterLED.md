@@ -22,7 +22,7 @@ Los **dispositivos** que se conectan al monitor VGA (Ordenadores, placas, etc...
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-02.jpg)
 
-
+## Pines del conector VGA
 
 (TODO)
 
