@@ -60,7 +60,7 @@ Hay dos **tipos de señales**: las que llevan la **información del color**: R, 
 
 ## Conexión de un sistema digital a la VGA
 
-Podemos conectar cualquier **sistema digital**, como un arduino o la FPGA, a la **VGA** mediante el siguiente **esquema**
+Podemos conectar cualquier **sistema digital** a la **VGA**, como por ejemplo un arduino o una FPGA, mediante el siguiente **esquema**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-04.png)
 
