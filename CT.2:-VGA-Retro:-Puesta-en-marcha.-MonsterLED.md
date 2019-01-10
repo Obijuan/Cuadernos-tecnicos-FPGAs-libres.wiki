@@ -110,6 +110,13 @@ En este cuaderno técnico vamos a usar la placa [AP-VGA](https://github.com/Alha
 
 ![](https://raw.githubusercontent.com/Alhambra-bits/AP-VGA/master/img/DSC06802_.jpg)
 
+La **placa AP-VGA** tiene todos los componentes soldados excepto los **pines de conexión**. Esto nos permite soldarlos según mejor nos convenga. Es lo primero que haremos
+
+(Foto)
+
+## Preparación
+
+
 
 (TODO)
 
