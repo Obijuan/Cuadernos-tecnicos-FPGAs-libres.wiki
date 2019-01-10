@@ -91,6 +91,10 @@ En esta foto está **conectada** a una Icezum Alhambra usando un cable plano de 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-10.jpg)
 
+## Cálculo de la resistencia de conexión
+
+(TODO)
+
 # La placa AP-VGA
 
 (TODO)
