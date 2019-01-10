@@ -74,6 +74,9 @@ Y por el otro lado conectados a las **resistencias de 270ohm**. Desde ellas tira
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-06.jpg)
 
+En este foto se puede ver la conexión de la **Icezum Alhambra** con la VGA, usando este método:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-07.jpg)
 
 TODO
 
