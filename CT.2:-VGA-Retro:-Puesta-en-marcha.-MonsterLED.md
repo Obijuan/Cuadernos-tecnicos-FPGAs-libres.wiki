@@ -12,6 +12,10 @@ TODO
 
 TODO
 
+# Conector VGA
+
+(TODO)
+
 # Roadmap:
 
 * Probar vga-retro en proyectores
