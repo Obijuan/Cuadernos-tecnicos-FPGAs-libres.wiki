@@ -30,12 +30,12 @@ La disposición de los pines del **conector VGA macho** se muestra en esta figur
 
 | Pin | Nombre | Descripción | Tipo pin |
 |-----|--------|-------------|-------|
-| 1   |  R (Red)    | Señal de vídeo. Canal Rojo | Analógico |
-| 2   |  G (Green)    | Señal de vídeo. Canal verde| Analógico |
-| 3   |  B (Blue)    | Señal de vídeo. Canal Azul | Analógico |
-| 5,6,7,8 | GND | Masa (0 v) | |
-| 13  |  HS (Horizontal sync)    | Señal de sincronismo horizontal |Digital|
-| 14  |  VS (Vertical Sync) | Señal de sincronismo vertical | Digital |
+| 1   |  **R** (Red)    | Señal de vídeo. Canal Rojo | Analógico |
+| 2   |  **G** (Green)    | Señal de vídeo. Canal verde| Analógico |
+| 3   |  **B** (Blue)    | Señal de vídeo. Canal Azul | Analógico |
+| 5,6,7,8 | **GND** | Masa (0 v) | |
+| 13  |  **HS** (Horizontal sync)    | Señal de sincronismo horizontal |Digital|
+| 14  |  **VS** (Vertical Sync) | Señal de sincronismo vertical | Digital |
 (TODO)
 
 # Roadmap:
