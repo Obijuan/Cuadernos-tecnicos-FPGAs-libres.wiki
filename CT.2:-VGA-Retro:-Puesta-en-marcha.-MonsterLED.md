@@ -45,6 +45,7 @@ Hay dos **tipos de señales**: las que llevan la **información del color**: R, 
 
 ### Señales de sincronismo
 * Son **señales digitales** (0, 1). Las podemos generar directamente desde los pines de la FPGA (0 - 3.3v)
+* Son **señales periódicas**. Su frecuencia está fijada por el estándar VGA
 * **HS**: Sincronismo horizontal. Normalmente está a 1. Emite un pulso (0) al final de una línea
 * **VS**: Sincronismo vertical. Normalmente está a 1. Emite un pulso (0) al final de la última línea (Nos indica cuando ha terminado el frame actual)
 
