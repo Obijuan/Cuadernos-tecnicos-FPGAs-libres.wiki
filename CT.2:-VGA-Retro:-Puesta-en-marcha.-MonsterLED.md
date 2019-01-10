@@ -44,7 +44,7 @@ La disposición de los pines del **conector VGA macho** se muestra en esta figur
 Hay dos **tipos de señales**: las que llevan la **información del color**: R, G, B, y las de **sincronismo**: HS, VS
 
 ### Señales de sincronismo
-* Son **señales digitales** (0, 1). Las podemos emitir directamente desde la FPGA (0 - 3.3v)**
+* Son **señales digitales** (0, 1). Las podemos generar directamente desde los pines de la FPGA (0 - 3.3v)
 * **HS**: Sincronismo horizontal. Normalmente está a 1. Emite un pulso (0) al final de una línea
 * **VS**: Sincronismo vertical. Normalmente está a 1. Emite un pulso (0) al final de la última línea (Nos indica cuando ha terminado el frame actual)
 
