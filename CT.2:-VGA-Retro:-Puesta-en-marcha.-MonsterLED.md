@@ -66,6 +66,10 @@ Podemos conectar cualquier **sistema digital** a la **VGA**, como por ejemplo un
 
 Utilizamos los **pines de 3.3v**. Las señales **HS** y **VS** se conectan directamente, ya que son digitales. Sin embargo, para las **señales de color** tenemos que usar una **resistencia r1** que debe ser mayor o igual a **270 ohm**
 
+Este conexionado se puede hacer de **múltiples maneras**. Una forma muy rápida, para hacer las primeras pruebas es usar **cables hembra-hembra** conectados directamente a los **pines machos** del **conector VGA**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-05.jpg)
+
 TODO
 
 # Roadmap:
