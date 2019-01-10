@@ -60,6 +60,8 @@ Hay dos **tipos de señales**: las que llevan la **información del color**: R, 
 
 ## Conexión de un sistema digital a la VGA
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-04.png)
+
 TODO
 
 # Roadmap:
