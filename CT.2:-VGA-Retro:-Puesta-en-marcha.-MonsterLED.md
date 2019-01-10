@@ -110,7 +110,7 @@ En este cuaderno técnico vamos a usar la placa [AP-VGA](https://github.com/Alha
 
 ![](https://raw.githubusercontent.com/Alhambra-bits/AP-VGA/master/img/DSC06802_.jpg)
 
-La **placa AP-VGA** tiene todos los componentes soldados excepto los **pines de conexión**. Esto nos permite soldarlos según mejor nos convenga. Es lo primero que haremos
+La **placa AP-VGA** tiene todos los componentes soldados excepto los **pines de conexión**. Esto nos permite **soldarlos** según mejor nos convenga. Es lo primero que haremos
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-01.jpg)
 
