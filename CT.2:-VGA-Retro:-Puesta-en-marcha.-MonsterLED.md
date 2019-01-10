@@ -10,6 +10,8 @@ TODO
 
 # Contenido
 
+* [Monitores VGA](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.2:-VGA-Retro:-Puesta-en-marcha.-MonsterLED#monitores-vga)
+
 TODO
 
 # Monitores VGA
