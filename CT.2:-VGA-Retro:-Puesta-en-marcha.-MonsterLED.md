@@ -57,6 +57,8 @@ Hay dos **tipos de señales**: las que llevan la **información del color**: R, 
 * 0v indica ausencia de color (negro) y **0.7v** es la **máxima intensidad** del color
 * Los tres colores se transmiten en paralelo: Rojo, verde y azul. Son canales independientes
 
+## Conexión de un sistema digital a la VGA
+
 TODO
 
 # Roadmap:
