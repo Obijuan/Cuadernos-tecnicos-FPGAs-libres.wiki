@@ -136,6 +136,12 @@ Otra **configuración** muy útil es colocar los pines de **GND** en la **cara s
 
 ## Conexión a la Alhambra-II
 
+Para usar la **AP-VGA** con la **Alhambra-II** elegimos la **configuración 1**: dos tiras de **pines hembra** soldadas en la **cara superior**
+
+(Foto)
+
+
+
 (TODO)
 
 # Roadmap:
