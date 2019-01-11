@@ -121,6 +121,9 @@ La placa viene con dos tiras de **8 pines hembra** y dos **tiras macho**, sin so
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-02.jpg)
 
+Hay **multitud de combinaciones posibles**. Podemos soldar los pines **hembras** o los **machos**, por la cara de **arriba** o la de **abajo**, o incluso combinar machos con hembras. En este **cuaderno técnico** utilizaremos las **dos** siguientes
+
+(Foto)
 
 
 (TODO)
