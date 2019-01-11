@@ -144,6 +144,10 @@ Esta es la placa vista por su **cara inferior**, y colocada con la orientación 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-06.png)
 
+La **conectamos** a la Alhambra II. Esta es la **vista superior**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-07.png)
+
 (TODO)
 
 # Roadmap:
