@@ -117,6 +117,9 @@ La **placa AP-VGA** tiene todos los componentes soldados excepto los **pines de 
 
 ## Preparación
 
+La placa viene con dos tiras de **8 pines hembra** y dos **tiras macho**, sin soldar. En la placa sólo hay que soldar dos: una para los pines de GND, y otra para los **8 bits** que usaremos con la VGA
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-02.jpg)
 
 
 
