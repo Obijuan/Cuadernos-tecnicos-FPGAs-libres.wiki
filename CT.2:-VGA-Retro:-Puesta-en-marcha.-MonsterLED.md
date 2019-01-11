@@ -133,6 +133,8 @@ Otra **configuración** muy útil es colocar los pines de **GND** en la **cara s
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-04.png)
 
+## Conexión a la Alhambra-II
+
 (TODO)
 
 # Roadmap:
