@@ -125,6 +125,13 @@ Hay **multitud de combinaciones posibles**. Podemos soldar los pines **hembras**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-03.png)
 
+* **Configuración 1**: La usaremos con la [Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki). Permite acoplar directamente la AP-VGA a la Alhambra II, quedando un bloque muy compacto
+
+* **Configuración 2**: La usaremos con la [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki). Para su conexión emplearemos cables hembra-hembra
+
+Otra **configuración** muy útil es colocar los pines de **GND** en la **cara superior**, y los **pines amarillo** en la inferior. De esta forma se puede pinchar en una **protoboard**
+
+(Foto)
 
 (TODO)
 
