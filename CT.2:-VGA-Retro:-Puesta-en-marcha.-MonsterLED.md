@@ -131,7 +131,7 @@ Hay **multitud de combinaciones posibles**. Podemos soldar los pines **hembras**
 
 Otra **configuración** muy útil es colocar los pines de **GND** en la **cara superior**, y los **pines amarillo** en la inferior. De esta forma se puede pinchar en una **protoboard**
 
-(Foto)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-04.png)
 
 (TODO)
 
