@@ -148,6 +148,10 @@ La **conectamos** a la Alhambra II. Esta es la **vista superior**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-07.png)
 
+Por último conectamos el cable del **monitor VGA** y el USB del PC. **¡Ya estamos listos para probar la VGA!**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-08.png)
+
 (TODO)
 
 # Roadmap:
