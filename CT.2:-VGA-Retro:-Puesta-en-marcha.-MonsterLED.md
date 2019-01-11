@@ -138,7 +138,7 @@ Otra **configuración** muy útil es colocar los pines de **GND** en la **cara s
 
 Para usar la **AP-VGA** con la **Alhambra-II** elegimos la **configuración 1**: dos tiras de **pines hembra** soldadas en la **cara superior**
 
-(Foto)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-05.png)
 
 
 
