@@ -171,14 +171,10 @@ Primer cuaderno técnico de introducción a la VGA para ponerla en marcha. Sólo
 
 # Log
 
-* Nivel Físico: VGA. Conectores y pines
 * Conexión a Icezum Alhambra
   * Directa
   * Protoboard
   * PCB
-* Conexión a Alhambra-II
-  * PCB casero
-  * AP-VGA
 
 * Pruebas:
   * Pantalla verde: hola mundo
