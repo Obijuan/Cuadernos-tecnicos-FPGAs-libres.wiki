@@ -140,7 +140,9 @@ Para usar la **AP-VGA** con la **Alhambra-II** elegimos la **configuración 1**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-05.png)
 
+Esta es la placa vista por su **cara inferior**, y colocada con la orientación necesaria para su **conexión** a la Alhambra II
 
+(Foto)
 
 (TODO)
 
