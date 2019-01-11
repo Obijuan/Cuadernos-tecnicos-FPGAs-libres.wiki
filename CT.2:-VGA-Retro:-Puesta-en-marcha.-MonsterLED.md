@@ -152,6 +152,8 @@ Por último conectamos el cable del **monitor VGA** y el USB del PC. **¡Ya esta
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-08.png)
 
+## Conexión a la Icezum Alhambra
+
 (TODO)
 
 # Roadmap:
