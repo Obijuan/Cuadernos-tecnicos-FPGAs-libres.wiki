@@ -18,6 +18,7 @@ TODO
 * [La placa AP-VGA](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.2:-VGA-Retro:-Puesta-en-marcha.-MonsterLED#la-placa-ap-vga)
   * [Preparación](#preparaci%C3%B3n)
   * [Conexión a la Alhambra-II](#conexi%C3%B3n-a-la-alhambra-ii)
+  * [Conexión a la Icezum Alhambra](#conexi%C3%B3n-a-la-icezum-alhambra)
 
 # VGA
 
