@@ -19,6 +19,7 @@ TODO
   * [Preparación](#preparaci%C3%B3n)
   * [Conexión a la Alhambra-II](#conexi%C3%B3n-a-la-alhambra-ii)
   * [Conexión a la Icezum Alhambra](#conexi%C3%B3n-a-la-icezum-alhambra)
+* [Puesta en marcha](#puesta-en-marcha)
 
 # VGA
 
