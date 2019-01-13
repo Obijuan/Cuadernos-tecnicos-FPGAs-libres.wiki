@@ -165,7 +165,7 @@ La conexión la hacemos a través de los **pines de 3.3v** (los GPx). En este cu
 
 Usamos en total **9 cables hembra-hembra**, 8 conectados a la tira inferior y uno para **GND**
 
-(Foto)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-11.png)
 
 (Foto escenario)
 
