@@ -167,6 +167,8 @@ Usamos en total **9 cables hembra-hembra**, 8 conectados a la tira inferior y un
 
 (Foto)
 
+(Foto escenario)
+
 (TODO)
 
 # Roadmap:
