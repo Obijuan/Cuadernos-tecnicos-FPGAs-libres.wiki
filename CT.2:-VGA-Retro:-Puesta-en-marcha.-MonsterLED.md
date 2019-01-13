@@ -155,6 +155,10 @@ Por último conectamos el cable del **monitor VGA** y el USB del PC. **¡Ya esta
 
 ## Conexión a la Icezum Alhambra
 
+Para usar la **AP-VGA** con la **Icezum Alhambra** elegimos la **configuración 2**: dos tiras de **pines machos** soldadas en la **cara superior**. La tira superior son **pines de GND**. La inferior son los **8 pines** con de conexión a la Icezum Alhambra: 2 señales de sincronismo (HS, VS) y 6 de colores (2 bits por color)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-09.png)
+
 (TODO)
 
 # Roadmap:
