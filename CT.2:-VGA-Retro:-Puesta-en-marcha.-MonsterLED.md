@@ -169,6 +169,21 @@ Usamos en total **9 cables hembra-hembra**, 8 conectados a la tira inferior y un
 
 (Foto escenario)
 
+# Puesta en marcha
+
+(Cargar el ejemplo 1: VGA-retro test: Icezum alhambra y Alhambra II)
+
+(Ajuste de la posición)
+
+# VGA retro
+
+(Resolución 256 x 240)  
+(Canales de colores)
+
+TODO
+
+# MonsterLED
+
 (TODO)
 
 # Roadmap:
