@@ -159,6 +159,10 @@ Para usar la **AP-VGA** con la **Icezum Alhambra** elegimos la **configuración 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-09.png)
 
+La conexión la hacemos a través de los **pines de 3.3v** (los GPx). En este cuaderno técnico usaremos la conexión mostrada en esta figura
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-10.png)
+
 (TODO)
 
 # Roadmap:
