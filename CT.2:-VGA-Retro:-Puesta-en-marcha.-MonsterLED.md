@@ -6,7 +6,7 @@ TODO
 
 # Colección
 
-**Colection-Jedi-v1.2.0.zip**: Colección para este cuaderno técnico. Descargar e instalar 
+**Colection-Jedi-v1.3.0.zip**: Colección para este cuaderno técnico. Descargar e instalar 
 
 # Contenido
 
