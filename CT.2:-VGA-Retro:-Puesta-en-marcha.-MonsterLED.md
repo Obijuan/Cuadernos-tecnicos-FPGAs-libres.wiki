@@ -192,6 +192,8 @@ Las **comprobaciones** a realizar son las siguientes:
 
 Este es el circuito que hay que cargar la placa **Alhambra-II**, con la **AP-VGA** conectada. Realizar las **comprobaciones indicadas** para asegurarse de que todo está funcionamiento bien, y de que nuestro monitor muestra **correctamente** la señal VGA
 
+(TODO: Nombre del ejemplo a descargar o lugar donde encontrarlo en la colección Jedi)
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/test-vga-04.png)
 
 Con esta configuración, los pines usados para la conexión de la VGA son del **D0 al D7**. Se resumen en esta **tabla**:
