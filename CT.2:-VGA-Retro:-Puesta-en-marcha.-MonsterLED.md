@@ -172,7 +172,7 @@ Usamos en total **9 cables hembra-hembra**, 8 conectados a la tira inferior y un
 
 # Puesta en marcha
 
-Antes de comenzar vamos a comprobar que **todas las conexiones** están bien hechas y que podemos visualizar una **imagen de prueba** en el monitor. Esta imagen de prueba tiene una resolución de 256x240 píxeles y se muestran elementos con los 3 colores básicos: azul, verde y rojo. La imagen que debemos obtener es esta:
+Antes de comenzar vamos a comprobar que **todas las conexiones** están bien hechas y que podemos visualizar una **imagen de prueba** en el monitor. Esta imagen de prueba tiene una resolución de **256x240 píxeles** y se muestran **elementos** con los 3 colores básicos: **azul**, **verde** y **rojo**. La imagen que debemos obtener es esta:
 
 (Imagen)
 
