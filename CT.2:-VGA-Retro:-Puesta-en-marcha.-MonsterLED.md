@@ -178,7 +178,15 @@ Antes de comenzar vamos a comprobar que **todas las conexiones** están bien hec
 
 En el **monitor** en el que lo estoy probando se ve así:
 
-(Foto)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/test-vga-02.png)
+
+En estas imágenes no se aprecia bien, pero hay un **marco azul** bordeando toda la imagen: es el que determina el tamaño de la imagen, y se debe ver completo
+
+Las **comprobaciones** a realizar son las siguientes:
+
+* Comprobar que la imagen **aparece en el monitor**, con los mismos colores
+* Comprobar que el **recuadro azul se está completo**. Usar los **controles de desplazamiento** de la imagen en el monitor, hasta que se vea completamente el recuadro, si no se viese
+
 
 ## Placa Alhambra-II
 
