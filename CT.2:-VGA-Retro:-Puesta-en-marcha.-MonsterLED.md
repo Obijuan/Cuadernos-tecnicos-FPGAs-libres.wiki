@@ -20,6 +20,7 @@ TODO
   * [Conexión a la Alhambra-II](#conexi%C3%B3n-a-la-alhambra-ii)
   * [Conexión a la Icezum Alhambra](#conexi%C3%B3n-a-la-icezum-alhambra)
 * [Puesta en marcha](#puesta-en-marcha)
+  * [Placa: Alhambra II](#placa-alhambra-ii)
 
 # VGA
 
