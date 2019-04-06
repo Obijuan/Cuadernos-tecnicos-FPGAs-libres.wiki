@@ -191,6 +191,8 @@ Las **comprobaciones** a realizar son las siguientes:
 
 ## Placa Alhambra-II
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/test-vga-04.png)
+
 (Circuito)
 
 (Cargar el ejemplo 1: VGA-retro test: Icezum alhambra y Alhambra II)
