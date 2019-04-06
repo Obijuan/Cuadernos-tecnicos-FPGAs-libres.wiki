@@ -176,7 +176,7 @@ Antes de comenzar vamos a comprobar que **todas las conexiones** están bien hec
 
 (Imagen)
 
-En el monitor en el que lo estoy probando se ve así:
+En el **monitor** en el que lo estoy probando se ve así:
 
 (Foto)
 
