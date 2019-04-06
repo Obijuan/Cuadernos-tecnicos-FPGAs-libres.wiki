@@ -174,7 +174,7 @@ Usamos en total **9 cables hembra-hembra**, 8 conectados a la tira inferior y un
 
 Antes de comenzar vamos a comprobar que **todas las conexiones** están bien hechas y que podemos visualizar una **imagen de prueba** en el monitor. Esta imagen de prueba tiene una resolución de **256x240 píxeles** y se muestran **elementos** con los 3 colores básicos: **azul**, **verde** y **rojo**. La imagen que debemos obtener es esta:
 
-(Imagen)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/test-vga-01.png)
 
 En el **monitor** en el que lo estoy probando se ve así:
 
@@ -189,6 +189,8 @@ En el **monitor** en el que lo estoy probando se ve así:
 (Ajuste de la posición)
 
 # VGA retro
+
+
 
 (Resolución 256 x 240)  
 (Canales de colores)
