@@ -23,6 +23,7 @@ TODO
   * [Placa: Alhambra II](#placa-alhambra-ii)
   * [Placa Icezum Alhambra](#placa-icezum-alhambra)
 * [VGA retro](#vga-retro)
+  * [El bloque sync](#el-bloque-sync)
 
 # VGA
 
