@@ -219,6 +219,8 @@ Con esta configuración, los **pines** usados para la conexión de la VGA son de
 
 # VGA retro
 
+Resolución VGA: 640 × 480 píxeles.
+
 Resolución atari: 192 x 160
 
 (Resolución 256 x 240)  
