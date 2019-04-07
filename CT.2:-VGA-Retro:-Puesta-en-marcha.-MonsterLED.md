@@ -230,7 +230,7 @@ Sólo utilizaremos **un canal** de color: el **verde**. Vamos a aprender primero
 
 ## El bloque SYNC
 
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-01.png)
 
 TODO
 
