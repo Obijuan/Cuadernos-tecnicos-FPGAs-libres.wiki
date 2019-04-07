@@ -199,15 +199,22 @@ El ejemplo se encuentra en la **colección Jedi 1.2.0**, en el menú **Archivos/
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/test-vga-04.png)
 
-Con esta configuración, los pines usados para la conexión de la VGA son del **D0 al D7**. Se resumen en esta **tabla**:
+Con esta configuración, los **pines** usados para la conexión de la VGA son del **D0 al D7**. Se resumen en esta **tabla**:
 
-(tabla del pinout de la AP-VGA cuando se conecta a la Alhambra-II)
+| AP-VGA | Alhambra-II | Descripción |
+|--------|-------------|-------------|
+|  VS    |   D7        | Sincronismo vertical |
+|  HS    |   D6        | Sincronismo horizontal |
+|  B0    |   D5        | Canal azul. Bit 0 |
+|  B1    |   D4        | Canal azul. Bit 1 |
+|  G0    |   D3        | Canal Verde. Bit 0 |
+|  G1    |   D2        | Canal Verde. Bit 1 |
+|  R0    |   D1        | Canal Rojo. Bit 0 |
+|  R1    |   D0        | Canal Rojo. Bit 1 |     
 
 ## Placa Icezum Alhambra
 
-(Cargar el ejemplo 1: VGA-retro test: Icezum alhambra y Alhambra II)
-
-(Ajuste de la posición)
+(TODO)
 
 # VGA retro
 
