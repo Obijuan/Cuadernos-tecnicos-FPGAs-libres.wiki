@@ -193,7 +193,7 @@ Las **comprobaciones** a realizar son las siguientes:
 
 Este es el circuito que hay que cargar la placa **Alhambra-II**, con la **AP-VGA** conectada. Realizar las **comprobaciones indicadas** para asegurarse de que todo está funcionamiento bien, y de que nuestro monitor muestra **correctamente** la señal VGA
 
-El ejemplo se encuentra en la **colección Jedi 1.2.0**, en el menú **Archivos/Ejemplos/VGA/VGA-retro/01-Test-and-Adjust-VGA**
+El ejemplo se encuentra en la **colección Jedi 1.3.0**, en el menú **Archivos/Ejemplos/VGA/VGA-retro/01-Test-and-Adjust-VGA**
 
 [01-Test-and-Adjust-VGA.ice](https://github.com/FPGAwars/Collection-Jedi/raw/master/examples/VGA/VGA-retro/01-Test-and-Adjust-VGA.ice)
 
