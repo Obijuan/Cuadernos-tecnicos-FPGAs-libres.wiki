@@ -219,7 +219,14 @@ Con esta configuración, los **pines** usados para la conexión de la VGA son de
 
 # VGA retro
 
-Resolución VGA: 640 × 480 píxeles.
+El [estándar VGA](https://es.wikipedia.org/wiki/Video_Graphics_Array) especifica una resolución de 640 x 480 píxeles. Sin embargo nosotros empezaremos con una **resolución** menor: **256 x 240** que es muy cercana a la que tenían las consolas [Atari 2600](https://es.wikipedia.org/wiki/Atari_2600): **192 x 160** píxles. En ambas usamos coordenadas x,y de **8 bits** para los píxeles
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Atari-2600-Heavy-Sixer-FL.png/1920px-Atari-2600-Heavy-Sixer-FL.png)
+
+
+Y sólo utilizaremos **un canal** de color: el **verde**. Vamos a aprender primero lo básico, y luego iremos complicándolo
+
+El usar sólo el **color verde** es un tributo a los [monitores retro de fósforo verde](https://es.wikipedia.org/wiki/Monitor_monocromo). 
 
 Resolución atari: 192 x 160
 
