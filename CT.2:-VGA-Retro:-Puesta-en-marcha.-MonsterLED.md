@@ -22,6 +22,7 @@ TODO
 * [Puesta en marcha](#puesta-en-marcha)
   * [Placa: Alhambra II](#placa-alhambra-ii)
   * [Placa Icezum Alhambra](#placa-icezum-alhambra)
+* [VGA retro](#vga-retro)
 
 # VGA
 
