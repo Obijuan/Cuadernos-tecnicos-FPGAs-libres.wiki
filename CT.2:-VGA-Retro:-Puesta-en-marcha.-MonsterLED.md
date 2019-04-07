@@ -223,15 +223,9 @@ El [estándar VGA](https://es.wikipedia.org/wiki/Video_Graphics_Array) especific
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Atari-2600-Heavy-Sixer-FL.png/1920px-Atari-2600-Heavy-Sixer-FL.png)
 
+Sólo utilizaremos **un canal** de color: el **verde**. Vamos a aprender primero lo básico, y luego iremos complicándolo. El usar sólo el **color verde** es un tributo a los [monitores retro de fósforo verde](https://es.wikipedia.org/wiki/Monitor_monocromo)
 
-Y sólo utilizaremos **un canal** de color: el **verde**. Vamos a aprender primero lo básico, y luego iremos complicándolo
-
-El usar sólo el **color verde** es un tributo a los [monitores retro de fósforo verde](https://es.wikipedia.org/wiki/Monitor_monocromo). 
-
-Resolución atari: 192 x 160
-
-(Resolución 256 x 240)  
-(Canales de colores)
+![](https://en.wikipedia.org/wiki/Monochrome_monitor#/media/File:IBM_PC_5150.jpg)
 
 TODO
 
