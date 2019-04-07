@@ -227,6 +227,10 @@ Sólo utilizaremos **un canal** de color: el **verde**. Vamos a aprender primero
 
 ![](https://upload.wikimedia.org/wikipedia/commons/6/69/IBM_PC_5150.jpg)
 
+## El bloque SYNC
+
+
+
 TODO
 
 # MonsterLED
