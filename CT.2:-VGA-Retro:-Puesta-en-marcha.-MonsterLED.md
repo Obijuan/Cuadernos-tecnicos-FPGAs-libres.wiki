@@ -269,7 +269,9 @@ Primer cuaderno técnico de introducción a la VGA para ponerla en marcha. Sólo
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
 
 # Créditos y agradecimientos
-* TODO: ipx, juanma,8bitworkshop
+
+* [Imagen de la consola Atari 2600](https://es.wikipedia.org/wiki/Atari_2600#/media/File:Atari-2600-Heavy-Sixer-FL.png): wikipedia. De Evan-Amos - Trabajo propio, Dominio público, https://commons.wikimedia.org/w/index.php?curid=18549122
+* [Imagen del monitor monocromo verde](https://en.wikipedia.org/wiki/Monochrome_monitor#/media/File:IBM_PC_5150.jpg): Wikipedia. CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=51833
 
 # Enlaces
 
