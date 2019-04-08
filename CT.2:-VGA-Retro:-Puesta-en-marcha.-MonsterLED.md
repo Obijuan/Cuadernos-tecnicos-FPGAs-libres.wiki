@@ -278,6 +278,10 @@ Nuestros proyectos de **VGA-retro** tienen una resolución de **256x240** píxel
 
 ## Ejemplos
 
+Aprenderemos el funcionamiento de la **VGA** mediante **ejemplos**. En todos ellos partimos de la **Plantilla VGA-retro** y añadimos nuestros componentes digitales
+
+### Ejemplo 2: Fondo verde fijo
+
 xxx
 
 
