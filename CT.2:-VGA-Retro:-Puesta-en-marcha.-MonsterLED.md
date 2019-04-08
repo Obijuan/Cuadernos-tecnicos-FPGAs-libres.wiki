@@ -283,7 +283,20 @@ Aprenderemos el funcionamiento de la **VGA** mediante **ejemplos**. En todos ell
 
 ### Ejemplo 2: Fondo verde fijo
 
-Empezamos por un circuito que pone el **fondo de la zona visible** de color **verde**. Para ello usamos la salida **visible** del bloque SYNC, cuyo valor es **1** cuando el haz está recorriendo la **zona visible** y 0 en caso contrario. En el momento en que pasa de 0 a 1, el haz se encuentra apuntando al **pixel (0,0)**, que es el que está en la **esquina superior izquierda**. El **último pixel** es el **(255, 239)**, que se encuentra en la **esquina inferior derecha**. Cuando el haz llega a ese pixel, la señal visible se pone a **0** otra vez
+Empezamos por un circuito que pone el **fondo de la zona visible** de color **verde**. Para ello usamos la salida **visible** del bloque SYNC, cuyo valor es **1** cuando el haz está en la **zona visible** y 0 en caso contrario
+
+El **modelo** para entender la VGA se muestra en la siguiente **figura**. Hay que imaginárselo como un monitor "Virtual" que es más grande que el visible. Hay un haz que recorre este monitor virtual de izquierda a derecha y de arriba a abajo. 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-07.png)
+
+Empieza en la esquina superior izquierda. Con cada tic del reloj del sistema, apunta a la siguiente posición. Al llegar a la derecha del monitor virtual, pasa a la siguiete línea y empieza por la izquierda
+
+
+
+ç
+
+
+ En el momento en que pasa de 0 a 1, el haz se encuentra apuntando al **pixel (0,0)**, que es el que está en la **esquina superior izquierda**. El **último pixel** es el **(255, 239)**, que se encuentra en la **esquina inferior derecha**. Cuando el haz llega a ese pixel, la señal visible se pone a **0** otra vez
 
 
 
