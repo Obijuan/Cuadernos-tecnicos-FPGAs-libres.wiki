@@ -318,11 +318,15 @@ En este ejemplo haremos que el **fondo** de la pantalla **parpadee**. Usamos un 
 
 La pantalla parpadea a **1Hz** 😃. Esta frecuencia se puede cambiar sin más que modificar el parámetro del corazón 
 
-(TODO)
-
 # MonsterLED
 
 (TODO)
+
+# Dos VGA-LEDs
+
+(TODO)
+
+(Ejemplo de uso de la posicion hpos para introducir una restricción)
 
 # Roadmap:
 
