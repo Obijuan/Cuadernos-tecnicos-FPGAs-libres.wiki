@@ -273,6 +273,7 @@ Nuestros proyectos de **VGA-retro** tienen una resolución de **256x240** píxel
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-06.png)
 
+¡Que empiece la acción! :-)
 
 TODO
 
