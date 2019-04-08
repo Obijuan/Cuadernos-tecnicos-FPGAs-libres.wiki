@@ -289,7 +289,7 @@ El **modelo** para entender la VGA se muestra en la siguiente **figura**. Hay qu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-07.png)
 
-Empieza en la esquina superior izquierda. Con cada **tic del reloj del sistema**, apunta a la siguiente posición. Al llegar a la derecha del monitor virtual, pasa a la siguiete línea y empieza por la izquierda. Cuando el haz entra en la **zona visible***, la señal visible se pone a **1**. Todas las líneas visibles tiene una zona en la izquierda y la derecha e las que NO son visibles, y donde la señal visible se pone a **0**
+Empieza en la esquina superior izquierda. Con cada **tic del reloj del sistema**, apunta a la siguiente posición. Al llegar a la derecha del monitor virtual, pasa a la siguiete línea y empieza por la izquierda. Cuando el haz entra en la **zona visible**, la señal visible se pone a **1**. Todas las líneas visibles tiene una zona en la izquierda y la derecha e las que NO son visibles, y donde la señal visible se pone a **0**
 
 
 
