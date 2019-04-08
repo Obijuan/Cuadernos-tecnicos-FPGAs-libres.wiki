@@ -25,6 +25,7 @@ TODO
 * [VGA retro](#vga-retro)
   * [El bloque sync](#el-bloque-sync)
   * [Canales de Color](#canales-de-color)
+  * [Plantilla](#plantilla)
 
 # VGA
 
