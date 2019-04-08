@@ -291,19 +291,7 @@ El **modelo** para entender la VGA se muestra en la siguiente **figura**. Hay qu
 
 Empieza en la esquina superior izquierda. Con cada **tic del reloj del sistema**, apunta a la siguiente posición. Al llegar a la derecha del monitor virtual, pasa a la siguiete línea y empieza por la izquierda. Cuando el haz entra en la **zona visible**, la señal visible se pone a **1**. Todas las líneas visibles tiene una zona en la izquierda y la derecha e las que NO son visibles, y donde la señal visible se pone a **0**
 
-
-
-ç
-
-
- En el momento en que pasa de 0 a 1, el haz se encuentra apuntando al **pixel (0,0)**, que es el que está en la **esquina superior izquierda**. El **último pixel** es el **(255, 239)**, que se encuentra en la **esquina inferior derecha**. Cuando el haz llega a ese pixel, la señal visible se pone a **0** otra vez
-
-
-
-
-
-
-
+El **primer pixel** de la zona visible es el **(0,0)**, que se corresponde con la esquina superior izquierda del **monitor real**, y el **último** es el **(255, 239)**, que está en la esquina inferior derecha. Consultando las señales **hpos** y **vpos**, sabemos la **posición actual del haz**
 
 
 TODO
