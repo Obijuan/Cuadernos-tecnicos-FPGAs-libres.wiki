@@ -285,7 +285,7 @@ Aprenderemos el funcionamiento de la **VGA** mediante **ejemplos**. En todos ell
 
 Empezamos por un circuito que pone el **fondo de la zona visible** de color **verde**. Para ello usamos la salida **visible** del bloque SYNC, cuyo valor es **1** cuando el haz está en la **zona visible** y 0 en caso contrario
 
-El **modelo** para entender la VGA se muestra en la siguiente **figura**. Hay que imaginárselo como un monitor "Virtual" que es más grande que el visible. Hay un haz que recorre este monitor virtual de izquierda a derecha y de arriba a abajo. 
+El **modelo** para entender la VGA se muestra en la siguiente **figura**. Hay que imaginárselo como un monitor "Virtual" que es más grande que el visible. Hay un **haz** que recorre este **monitor virtual** de izquierda a derecha y de arriba a abajo. 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-07.png)
 
