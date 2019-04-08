@@ -27,7 +27,7 @@ TODO
   * [Canales de Color](#canales-de-color)
   * [Plantilla](#plantilla)
 * [Ejemplos](#ejemplos)
-  * [Fondo verde fijo](#ejemplo-2-fondo-verde-fijo)
+  * [Ejemplo 2: Fondo verde fijo](#ejemplo-2-fondo-verde-fijo)
 
 # VGA
 
@@ -277,11 +277,11 @@ Nuestros proyectos de **VGA-retro** tienen una resolución de **256x240** píxel
 
 ¡Que empiece la acción! :-)
 
-## Ejemplos
+# Ejemplos
 
 Aprenderemos el funcionamiento de la **VGA** mediante **ejemplos**. En todos ellos partimos de la **Plantilla VGA-retro** y añadimos nuestros componentes digitales
 
-### Ejemplo 2: Fondo verde fijo
+## Ejemplo 2: Fondo verde fijo
 
 Empezamos por un circuito que pone el **fondo de la zona visible** de color **verde**. Para ello usamos la salida **visible** del bloque SYNC, cuyo valor es **1** cuando el haz está en la **zona visible** y 0 en caso contrario
 
@@ -301,6 +301,10 @@ Para **rellenar** toda la zona visible con el ***color verde** sólo hay que **c
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-09.jpg)
 
+## Ejemplo 3: Fondo verde parpadeante
+
+(TODO)
+
 # MonsterLED
 
 (TODO)
@@ -308,9 +312,7 @@ Para **rellenar** toda la zona visible con el ***color verde** sólo hay que **c
 # Roadmap:
 
 * Probar vga-retro en proyectores
-* Puesta en marcha hardware: para A1 y A2
-* Ej1: green screen
-* Ej2: Ajuste fino: marco
+* Puesta en marcha hardware: para A1
 * MonsterLED: mega-pixel
 * Bloque MonsterLED
 * Ejemplos monsterLED
