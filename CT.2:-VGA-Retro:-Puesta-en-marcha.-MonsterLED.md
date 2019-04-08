@@ -316,7 +316,7 @@ En este ejemplo haremos que el **fondo** de la pantalla **parpadee**. Usamos un 
 
 [![Click to see the youtube video](http://img.youtube.com/vi/oOag4XtVM80/0.jpg)](https://www.youtube.com/watch?v=oOag4XtVM80)
 
-
+La pantalla parpadea a **1Hz** 😃. Esta frecuencia se puede cambiar sin más que modificar el parámetro del corazón 
 
 (TODO)
 
