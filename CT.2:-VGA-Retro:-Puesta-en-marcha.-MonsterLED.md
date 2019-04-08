@@ -26,6 +26,7 @@ TODO
   * [El bloque sync](#el-bloque-sync)
   * [Canales de Color](#canales-de-color)
   * [Plantilla](#plantilla)
+* [Ejemplos](#ejemplos)
 
 # VGA
 
