@@ -312,9 +312,11 @@ En este ejemplo haremos que el **fondo** de la pantalla **parpadee**. Usamos un 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-10.jpg)
 
-**Cargamos** el circuito y lo probamos. En este vídeo se muestra el resultado
+**Cargamos** el circuito y lo probamos. En este **vídeo** se muestra el resultado
 
-(Video)
+[![Click to see the youtube video](http://img.youtube.com/vi/oOag4XtVM80/0.jpg)](https://www.youtube.com/watch?v=oOag4XtVM80)
+
+
 
 (TODO)
 
