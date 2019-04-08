@@ -261,7 +261,7 @@ En nuestros ejemplos usaremos sólo el **canal verde**, por lo que los canales *
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-04.png)
 
-El **canal verde** lo queremos controlar sólo con **un bit**, para simplificar los circuitos iniciales: **Bit 0** para la ausencia y **bit 1** para el máximo nivel de verde (valor 3). Esto lo podemos hacer de tres formas, que son equivalente:
+El **canal verde** lo queremos controlar sólo con **un bit**, para simplificar los circuitos iniciales: **Bit 0** para la ausencia y **bit 1** para el máximo nivel de verde (valor 3). Esto lo podemos hacer de tres formas, que son equivalentes:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-05.png)
 
