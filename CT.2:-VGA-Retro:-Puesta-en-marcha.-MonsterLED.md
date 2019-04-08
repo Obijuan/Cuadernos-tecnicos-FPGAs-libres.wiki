@@ -304,6 +304,8 @@ Para **rellenar** toda la zona visible con el ***color verde** sólo hay que **c
 
 ## Ejemplo 3: Fondo verde parpadeante
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-10.jpg)
+
 (TODO)
 
 # MonsterLED
