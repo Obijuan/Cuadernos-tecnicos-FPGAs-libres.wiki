@@ -236,6 +236,8 @@ Para hacer **funcionar la VGA** necesitamos generar las **señales de sincronism
 
 La salida **vhs[1:0]** lleva las dos **señales de sincronismo**, vertical y horizontal, que hay que conectarlas directamente a las entradas **VS** y **HS** de la VGA. Nuestros circuitos NO las usarán directamente
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-02.png)
+
 TODO
 
 # MonsterLED
