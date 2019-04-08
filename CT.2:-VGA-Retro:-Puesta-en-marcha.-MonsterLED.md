@@ -275,6 +275,12 @@ Nuestros proyectos de **VGA-retro** tienen una resolución de **256x240** píxel
 
 ¡Que empiece la acción! :-)
 
+## Ejemplos
+
+xxx
+
+
+
 TODO
 
 # MonsterLED
