@@ -262,6 +262,13 @@ En nuestros ejemplos usaremos sólo el **canal verde**, por lo que los canales *
 
 El **canal verde** lo queremos controlar sólo con **un bit**, para simplificar los circuitos iniciales: **Bit 0** para la ausencia y **bit 1** para el máximo nivel de verde (valor 3). Esto lo podemos hacer de tres formas, que son equivalente:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-05.png)
+
+La señal **canal verde** es el valor de **1 bit** que queremos para el pixel actual. Con el **primer circuito** usamos un multiplexor de 2 bits para establecer bien el nivel 3 ó bien el nivel 0. Con el **segundo** duplicamos el cable, obteniendo 00 ó 11 según su valor. El **último** es el mismo, pero usando un **bloque multiplicador**, que duplica el cable de entrada. **Todos son equivalentes**. Usaremos el último
+
+## Plantilla
+
+
 
 TODO
 
