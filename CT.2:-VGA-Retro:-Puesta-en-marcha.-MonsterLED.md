@@ -256,9 +256,9 @@ La **tarjeta AP-VGA** nos permite utilizar **dos bits** para establecer **cuatro
 |   1  |   0  | Nivel de intensidad 2 |
 |   1  |   1  | Nivel de intesidad 3. Máxima intensidad de verde |
 
-En nuestros ejemplos usaremos sólo el **canal verde**, por lo que los canales rojo y azul los pondremos a **0**
+En nuestros ejemplos usaremos sólo el **canal verde**, por lo que los canales rojo y azul los conectaremos directamente a **0**
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-04.png)
 
 
 TODO
