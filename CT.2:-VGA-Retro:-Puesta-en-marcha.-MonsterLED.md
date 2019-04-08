@@ -321,6 +321,8 @@ La pantalla parpadea a **1Hz** 😃. Esta frecuencia se puede cambiar sin más q
 
 # MonsterLED
 
+Este circuito que pone la pantalla verde se comporta en realidad como un LED... ¡pero gigante! ¡Es el **MONSTERLED**! :-)
+
 (TODO)
 (Parpadeo)  
 (botón monster-LED)  
