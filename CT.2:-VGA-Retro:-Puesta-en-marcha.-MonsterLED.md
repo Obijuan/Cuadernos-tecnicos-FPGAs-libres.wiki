@@ -304,6 +304,12 @@ Para **rellenar** toda la zona visible con el ***color verde** sólo hay que **c
 
 ## Ejemplo 3: Fondo verde parpadeante
 
+En todos nuestros circuitos es importante que el **canal verde esté a cero** cuando el **haz** está en **zona no visible**, para cumplir con el **estándar VGA**. Esto lo logramos fácilmente con una **puerta AND** entre la señal de visibilidad y la que lleva la información del canal verde:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-11.jpg.png)
+
+En este ejemplo haremos que el **fondo** de la pantalla **parpadee**. Usamos un **biestable D** para almacenar el **estado de la pantalla**: 0 fondo negro y 1 fondo activado (verde). Durante el tiempo que el haz está dibujando el frame, hay que garantizar que este biestable **NO CAMBIE**. Por eso sólo se captura su valor cuando se **ha terminado** de pintar el frame actual. Esto lo hacemos conectando la señal de **endframe** con la **entrada de captura** del biestable
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-10.jpg)
 
 (TODO)
