@@ -230,7 +230,7 @@ Sólo utilizaremos **un canal** de color: el **verde**. Vamos a aprender primero
 
 ## El bloque SYNC
 
-Para hacer **funcionar la VGA** necesitamos generar las **señales de sincronismo**, VS y HS, que le indican al monitor cuándo empieza la siguiente línea y cuándo lo hace una *frame* nuevo. Esta es la misión principal del **bloque SYNC**, accesible desde el menú **Varios/VGA/VGA-retro/Sync**
+Para hacer **funcionar la VGA** necesitamos generar las **señales de sincronismo**, VS y HS, que le indican al monitor cuándo empieza la **siguiente línea** y cuándo lo hace una *frame* nuevo. Esta es la misión principal del **bloque SYNC**, accesible desde el menú **Varios/VGA/VGA-retro/Sync**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-01.png)
 
