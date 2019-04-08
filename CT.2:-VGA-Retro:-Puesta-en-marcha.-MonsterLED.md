@@ -247,7 +247,7 @@ La señal **visible** se pone a 1 cuando el haz está en la **zona visible**, es
 
 Los **canales de color** VGA: R, G y B son **analógicos**, con una tensión entre **0** y **0.7v**. El voltaje de **0v** significa **ausencia de color**, y el valor de **0.7v** representa la **máxima intensidad de color**. Al usar la resistencia de 270ohm, nuestros **circuitos digitales** pueden controlar el nivel de color: un **bit 0** indica que no hay color, y un **bit 1** es su máxima intesidad
 
-La **tarjeta AP-VGA** nos permite utilizar **dos bits** para establecer **cuatro niveles de intensidad** en cada color. Así, tenemos los niveles 0, 1, 2 y 3, que en binario se corresponden con 00, 01, 10 y 11. Así, por ejemplo, para el **canal verde**, los valores de los pines **G0** y **G1** son los siguientes:
+La **tarjeta AP-VGA** nos permite utilizar **dos bits** para establecer **cuatro niveles de intensidad** en cada color. Así, tenemos los niveles 0, 1, 2 y 3, que en binario se corresponden con 00, 01, 10 y 11. Por ejemplo, para el **canal verde**, los valores de los pines **G0** y **G1** son los siguientes:
 
 |  G1  |  G0  | Descripción |
 |------|------|--------------|
@@ -255,6 +255,10 @@ La **tarjeta AP-VGA** nos permite utilizar **dos bits** para establecer **cuatro
 |   0  |   1  | Nivel de intensidad 1 |
 |   1  |   0  | Nivel de intensidad 2 |
 |   1  |   1  | Nivel de intesidad 3. Máxima intensidad de verde |
+
+En nuestros ejemplos usaremos sólo el **canal verde**, por lo que los canales rojo y azul los pondremos a **0**
+
+(Dibujo)
 
 
 TODO
