@@ -322,6 +322,10 @@ La pantalla parpadea a **1Hz** 😃. Esta frecuencia se puede cambiar sin más q
 # MonsterLED
 
 (TODO)
+(Parpadeo)  
+(botón monster-LED)  
+(IR - monster-LED)  
+(teclado?)
 
 # Dos VGA-LEDs
 
@@ -329,11 +333,12 @@ La pantalla parpadea a **1Hz** 😃. Esta frecuencia se puede cambiar sin más q
 
 (Ejemplo de uso de la posicion hpos para introducir una restricción)
 
+(Ruleta-VGA con spiner-IR)
+
 # Roadmap:
 
 * Probar vga-retro en proyectores
 * Puesta en marcha hardware: para A1
-* MonsterLED: mega-pixel
 * Bloque MonsterLED
 * Ejemplos monsterLED
 
@@ -346,11 +351,6 @@ Primer cuaderno técnico de introducción a la VGA para ponerla en marcha. Sólo
   * Protoboard
   * PCB
 
-* Pruebas:
-  * Pantalla verde: hola mundo
-  * Ajuste fino: marco
-
-* MonsterLED
 
 # Autor
 
