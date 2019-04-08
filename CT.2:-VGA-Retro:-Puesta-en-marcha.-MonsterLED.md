@@ -234,9 +234,15 @@ Para hacer **funcionar la VGA** necesitamos generar las **señales de sincronism
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-01.png)
 
-La salida **vhs[1:0]** lleva las dos **señales de sincronismo**, vertical y horizontal, que hay que conectarlas directamente a las entradas **VS** y **HS** de la VGA. Nuestros circuitos NO las usarán directamente
+La salida **vhs[1:0]** lleva las dos **señales de sincronismo**, vertical y horizontal, que hay que conectarlas directamente a las entradas **VS** y **HS** de la VGA. Nuestros circuitos **NO** las usarán directamente
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-02.png)
+
+Por **endframe** llega un tic cada vez que ha terminado de dibujarse el **frame actual**. Es la señal que usaremos para actualizar el estado de lo que queremos pintar en el siguiente frame. Las señales **vpos** y **hpos**, de 8 bits, contienen la **posición actual del haz VGA**. El estado de ese **pixel** lo determina lo que haya en los **canales de color** en ese instante
+
+La señal **visible** se pone a 1 cuando el haz está en la **zona visible**, es decir, cuando podemos pintar. Cuando vale 0, NO se puede pintar nada, y las señales de color deben estar a 0
+
+## Canales de color
 
 TODO
 
