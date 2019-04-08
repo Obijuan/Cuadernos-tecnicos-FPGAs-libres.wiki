@@ -293,6 +293,9 @@ Empieza en la esquina superior izquierda. Con cada **tic del reloj del sistema**
 
 El **primer pixel** de la zona visible es el **(0,0)**, que se corresponde con la esquina superior izquierda del **monitor real**, y el **último** es el **(255, 239)**, que está en la esquina inferior derecha. Consultando las señales **hpos** y **vpos**, sabemos la **posición actual del haz**
 
+Para **rellenar** toda la zona visible con el ***color verde** sólo hay que **conectar la señal visible** con el **bit del canal verde**. De esta forma, todos los píxeles de la zona visible se pondrán siempre a 1, y cuando el haz esté fuera de esta zona el canal verde estará a 0
+
+(Circuito)
 
 TODO
 
