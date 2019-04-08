@@ -297,7 +297,9 @@ Para **rellenar** toda la zona visible con el ***color verde** sólo hay que **c
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-08.png)
 
-TODO
+**Cargamos** el circuito en la placa, y aparece la zona en verde en el **monitor**. La esquina superior izquierda de la zona visible coincide con la del **monitor real**. Por la derecha se ve una **zona negra** porque son pixeles con posición superior a 255 (no entran en la zona visible)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-09.jpg)
 
 # MonsterLED
 
