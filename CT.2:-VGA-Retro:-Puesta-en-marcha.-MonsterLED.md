@@ -312,6 +312,10 @@ En este ejemplo haremos que el **fondo** de la pantalla **parpadee**. Usamos un 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-10.jpg)
 
+**Cargamos** el circuito y lo probamos. En este vídeo se muestra el resultado
+
+(Video)
+
 (TODO)
 
 # MonsterLED
