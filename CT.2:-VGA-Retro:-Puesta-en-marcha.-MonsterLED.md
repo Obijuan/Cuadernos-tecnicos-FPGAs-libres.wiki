@@ -24,6 +24,7 @@ TODO
   * [Placa Icezum Alhambra](#placa-icezum-alhambra)
 * [VGA retro](#vga-retro)
   * [El bloque sync](#el-bloque-sync)
+  * [Canales de Color](#canales-de-color)
 
 # VGA
 
