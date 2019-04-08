@@ -321,7 +321,9 @@ La pantalla parpadea a **1Hz** 😃. Esta frecuencia se puede cambiar sin más q
 
 # MonsterLED
 
-Este circuito que pone la pantalla verde se comporta en realidad como un LED... ¡pero gigante! ¡Es el **MONSTERLED**! 😃 Para usarlo fácilmente en nuestros circuitos,lo encapsulamos en el **bloque MonsterLED**
+Este circuito que pone la pantalla verde se comporta en realidad como un LED... ¡pero gigante! ¡Es el **MONSTERLED**! 😃 Para usarlo fácilmente en nuestros circuitos,lo encapsulamos en el **bloque MonsterLED**. Está disponible en el menú **Varios/VGA/VGA-Retro/Monster-LED-green**
+
+(Dibujo bloque MonsterLED)
 
 (TODO)
 (Parpadeo)  
