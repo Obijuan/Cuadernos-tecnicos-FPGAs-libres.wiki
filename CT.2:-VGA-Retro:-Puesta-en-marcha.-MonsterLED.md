@@ -27,6 +27,7 @@ TODO
   * [Canales de Color](#canales-de-color)
   * [Plantilla](#plantilla)
 * [Ejemplos](#ejemplos)
+  * [Fondo verde fijo](#ejemplo-2-fondo-verde-fijo)
 
 # VGA
 
