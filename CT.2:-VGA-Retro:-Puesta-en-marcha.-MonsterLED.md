@@ -283,7 +283,13 @@ Aprenderemos el funcionamiento de la **VGA** mediante **ejemplos**. En todos ell
 
 ### Ejemplo 2: Fondo verde fijo
 
-xxx
+Empezamos por un circuito que pone el **fondo de la zona visible** de color **verde**. Para ello usamos la salida **visible** del bloque SYNC, cuyo valor es **1** cuando el haz está recorriendo la **zona visible** y 0 en caso contrario. En el momento en que pasa de 0 a 1, el haz se encuentra apuntando al **pixel (0,0)**, que es el que está en la **esquina superior izquierda**. El **último pixel** es el **(255, 239)**, que se encuentra en la **esquina inferior derecha**. Cuando el haz llega a ese pixel, la señal visible se pone a **0** otra vez
+
+
+
+
+
+
 
 
 
