@@ -343,7 +343,7 @@ En este **vídeo** se muestra en acción. La placa está alimentada con un power
 
 ## Ejemplo 5: MonsterLED con pulsador
 
-Controlaremos el MonsterLED con **dos pulsadores**. Uno **sin memoria** que enciende la pantalla mientres esté apretado y la apaga al liberarse. El otro botón **tiene memoria**. Cambia el estado de la pantalla al pulsarlo y lo recuerda al liberarlo. En el escenario se ha colocado además un **zumbador** que emite un **pitido corto** al apretar cualquiera de los botones
+Controlaremos el MonsterLED con **dos pulsadores**. Uno **sin memoria** que enciende la pantalla mientres esté apretado y la apaga al liberarse. El otro botón **tiene memoria**. Cambia el estado de la pantalla al pulsarlo y lo recuerda al liberarlo. En el **escenario** se ha colocado además un **zumbador** que emite un **pitido corto** al apretar cualquiera de los botones
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-15.png)
 
