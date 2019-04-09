@@ -30,6 +30,7 @@ TODO
   * [Ejemplo 2: Fondo verde fijo](#ejemplo-2-fondo-verde-fijo)
   * [Ejemplo 3: Fondo verde parpadeante](#ejemplo-3-fondo-verde-parpadeante)
 * [MonsterLED](#monsterled)
+  * [Ejemplo 4: MonsterLED parpadeando a 2Hz](#ejemplo-4-monsterled-parpadeando-a-2hz)
 
 # VGA
 
