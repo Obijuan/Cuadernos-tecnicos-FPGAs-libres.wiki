@@ -332,6 +332,10 @@ En este ejemplo haremos parpadear un **LED externo** y el **MonsterLED** a **2Hz
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-13.png)
 
+En el circuito simplemente colocamos el **corazón de 2Hz** conectado al **MonsterLED** y al **LED externo**. El MonsterLED tiene sus salidas conectadas a los pines de la **placa AP-VGA**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-14.png)
+
 (TODO)  
 (botón monster-LED)  
 (IR - monster-LED)  
