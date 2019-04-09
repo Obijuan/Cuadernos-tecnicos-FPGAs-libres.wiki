@@ -351,6 +351,7 @@ En este **vídeo** se muestra el funcionamiento. Primero se aprieta el **botón 
 
 [![Click to see the youtube video](http://img.youtube.com/vi/KgW6OPZkVZg/0.jpg)](https://www.youtube.com/watch?v=KgW6OPZkVZg)
 
+## Ejemplo 6: MonsterLED con Infrarrojos
 
 (TODO)  
 (IR - monster-LED)  
