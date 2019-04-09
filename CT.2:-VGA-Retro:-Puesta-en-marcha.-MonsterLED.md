@@ -352,7 +352,7 @@ En este **vídeo** se muestra el funcionamiento. Primero se aprieta el **botón 
 
 [![Click to see the youtube video](http://img.youtube.com/vi/KgW6OPZkVZg/0.jpg)](https://www.youtube.com/watch?v=KgW6OPZkVZg)
 
-Este es el circuito. La salida del **botón2** se lleva al **MonsterLED** a través de una **puerta OR**, y su señal de sonido al **zumbador**. El **tic de salida del botón1** se usa para **cambiar** el estado el **biestable T**, y este es el que se lleva al **MonsterLED** a través de la puerta OR. 
+Este es el **circuito**. La salida del **botón2** se lleva al **MonsterLED** a través de una **puerta OR**, y su señal de sonido al **zumbador**. El **tic de salida del botón1** se usa para **cambiar** el estado el **biestable T**, y este es el que se lleva al **MonsterLED** a través de la puerta OR. 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-16.png)
 
