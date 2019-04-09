@@ -336,6 +336,8 @@ En el circuito simplemente colocamos el **corazón de 2Hz** conectado al **Monst
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-14.png)
 
+(Vídeo)  
+
 (TODO)  
 (botón monster-LED)  
 (IR - monster-LED)  
