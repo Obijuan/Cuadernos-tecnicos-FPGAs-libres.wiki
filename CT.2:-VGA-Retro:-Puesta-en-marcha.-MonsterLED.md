@@ -358,11 +358,18 @@ Este es el **circuito**. La salida del **botón2** se lleva al **MonsterLED** a 
 
 ## Ejemplo 6: MonsterLED con Infrarrojos
 
-(TODO)  
-(IR - monster-LED)  
-(teclado?)
+(Escenario: IR en el monitor)  
+(Circuito)  
+(Vídeo  )
 
-# Dos VGA-LEDs
+(Ejemplo 7: MonsterLED y spinner)  
+(Escenario)
+(es el mismo circuito)    
+(Vídeo)  
+
+(TODO)  
+
+# Monster-biLED
 
 (TODO)
 
