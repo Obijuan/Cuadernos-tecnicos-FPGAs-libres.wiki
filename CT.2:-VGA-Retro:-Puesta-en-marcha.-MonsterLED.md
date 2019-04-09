@@ -362,7 +362,11 @@ Controlaremos el MonsterLED con un **sensor de Infrarrojos**. Lo colocamos delan
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-17.png)
 
-(Circuito)  
+El circuito es muy parecido al anterior. El tic emitido por el **infrarrojo** al detectar un objeto cambia el estado del **biestable T**, que a su vez actúa sobre el **monsterLED**
+ 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-18.png)
+
+
 (Vídeo  )
 
 (Ejemplo 7: MonsterLED y spinner)  
