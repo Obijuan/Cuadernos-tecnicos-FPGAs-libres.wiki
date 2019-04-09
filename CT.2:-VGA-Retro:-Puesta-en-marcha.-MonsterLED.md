@@ -342,7 +342,11 @@ En este **vídeo** se muestra en acción. La placa está alimentada con un power
 
 ## Ejemplo 5: MonsterLED con pulsador
 
-(Dos pulsadores, uno combinacional y otro que mantenga estado)
+Controlaremos el MonsterLED con **dos pulsadores**. Uno **sin memoria** que enciende la pantalla mientres esté apretado y la apaga al liberarse. El otro botón **tiene memoria**. Cambia el estado de la pantalla al pularlo y lo recuerda al liberarlo. En el escenario se ha colocado además un **zumbador** que emite un **pitido corto** al apretar cualquiera de los botones
+
+(Escenario)
+
+(Vídeo)
 
 (TODO)  
 (IR - monster-LED)  
