@@ -332,8 +332,7 @@ En este ejemplo haremos parpadear un **LED externo** y el **MonsterLED** a **2Hz
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-13.png)
 
-(TODO)
-(Parpadeo)  
+(TODO)  
 (botón monster-LED)  
 (IR - monster-LED)  
 (teclado?)
