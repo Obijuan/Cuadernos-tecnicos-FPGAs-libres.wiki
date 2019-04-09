@@ -370,8 +370,8 @@ Y ahora sólo hay que usar **la fuerza** para controlar el monitor...
 
 [![Click to see the youtube video](http://img.youtube.com/vi/0f41kd_2vks/0.jpg)](https://www.youtube.com/watch?v=0f41kd_2vks)
 
+## Ejemplo 7: MonsterLED y spinner
 
-(Ejemplo 7: MonsterLED y spinner)  
 (Escenario)
 (es el mismo circuito)    
 (Vídeo)  
