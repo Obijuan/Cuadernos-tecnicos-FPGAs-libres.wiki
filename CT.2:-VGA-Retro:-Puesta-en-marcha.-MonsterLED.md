@@ -325,6 +325,12 @@ Este circuito que pone la pantalla verde se comporta en realidad como un LED... 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-12.png)
 
+## Ejemplo 4: MonsterLED parpadeando a 2Hz
+
+En este ejemplo haremos parpadear un **LED externo** y el **MonsterLED** a **2Hz**. Este es el **escenario**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-13.png)
+
 (TODO)
 (Parpadeo)  
 (botón monster-LED)  
