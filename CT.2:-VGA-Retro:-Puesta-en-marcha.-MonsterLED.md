@@ -347,7 +347,10 @@ Controlaremos el MonsterLED con **dos pulsadores**. Uno **sin memoria** que enci
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-15.png)
 
-(Vídeo)
+En este **vídeo** se muestra el funcionamiento. Primero se aprieta el botón sin memoria, y se ve cómo se enciencie y apaga la pantalla. Luego se aprieta el que tiene memoria y la pantalla se fija al verde hasta que se vuelve a apretar de nuevo para apagarla
+
+[![Click to see the youtube video](http://img.youtube.com/vi/KgW6OPZkVZg/0.jpg)](https://www.youtube.com/watch?v=KgW6OPZkVZg)
+
 
 (TODO)  
 (IR - monster-LED)  
