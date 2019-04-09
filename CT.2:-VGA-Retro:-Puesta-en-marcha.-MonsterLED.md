@@ -33,6 +33,7 @@ TODO
   * [Ejemplo 4: MonsterLED parpadeando a 2Hz](#ejemplo-4-monsterled-parpadeando-a-2hz)
   * [Ejemplo 5: MonsterLED con pulsador](#ejemplo-5-monsterled-con-pulsador)
   * [Ejemplo 6: MonsterLED con infrarrojos](#ejemplo-6-monsterled-con-infrarrojos)
+  * [Ejemplo 7: MonsterLED y spinner](#ejemplo-7-monsterled-y-spinner)
 
 # VGA
 
