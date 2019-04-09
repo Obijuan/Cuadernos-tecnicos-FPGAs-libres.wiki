@@ -366,8 +366,10 @@ El circuito es muy parecido al anterior. El tic emitido por el **infrarrojo** al
  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-18.png)
 
+Y ahora sólo hay que usar **la fuerza** para controlar el monitor...
 
-(Vídeo  )
+[![Click to see the youtube video](http://img.youtube.com/vi/0f41kd_2vks/0.jpg)](https://www.youtube.com/watch?v=0f41kd_2vks)
+
 
 (Ejemplo 7: MonsterLED y spinner)  
 (Escenario)
