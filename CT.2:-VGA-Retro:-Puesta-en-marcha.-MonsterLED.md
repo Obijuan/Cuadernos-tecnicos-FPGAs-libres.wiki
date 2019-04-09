@@ -358,7 +358,10 @@ Este es el **circuito**. La salida del **botón2** se lleva al **MonsterLED** a 
 
 ## Ejemplo 6: MonsterLED con Infrarrojos
 
-(Escenario: IR en el monitor)  
+Controlaremos el MonsterLED con un **sensor de Infrarrojos**. Lo colocamos delante del monitor para encenderlo y apagarlo con la mano
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-17.png)
+
 (Circuito)  
 (Vídeo  )
 
