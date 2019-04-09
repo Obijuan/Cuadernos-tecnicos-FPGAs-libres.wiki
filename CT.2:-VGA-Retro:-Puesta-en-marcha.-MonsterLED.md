@@ -336,10 +336,15 @@ En el circuito simplemente colocamos el **corazón de 2Hz** conectado al **Monst
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-14.png)
 
-(Vídeo)  
+En este **vídeo** se muestra en acción. La placa está alimentada con un power bank. Al encenderlo comienza a parpadear el LED externo, y también la **pantalla**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/KgW6OPZkVZg/0.jpg)](https://www.youtube.com/watch?v=KgW6OPZkVZg)
+
+## Ejemplo 5: MonsterLED con pulsador
+
+(Dos pulsadores, uno combinacional y otro que mantenga estado)
 
 (TODO)  
-(botón monster-LED)  
 (IR - monster-LED)  
 (teclado?)
 
