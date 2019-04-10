@@ -429,7 +429,9 @@ Convertiremos la **barra 0** en otro **vídeo-objeto independiente**, con su pro
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-25.jpg)
 
-Esta señal la combinamos con la señal de vídeo de la Barra 1 mediante una puerta OR, para sumarlas. Y a la señal resultante la pasamos por la AND con la visiblidad
+Esta señal la combinamos con la **señal de vídeo de la Barra 1** mediante una **puerta OR**, para sumarlas. Y a la **señal resultante** la pasamos por la **AND** con la visiblidad, para garantizar que cuando el haz está en zona no visible, la señal que se envía al canal verde sea 0
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-26.png)
 
 (Dibujo)
 
