@@ -395,6 +395,12 @@ En la **barra 0**, la de la izquierda de la pantalla, todos **los píxeles** tie
 
 En la **barra 1**, la de la derecha, los valores son entre **128** y **255**, que en binario son: **1000000** y **11111111**. Todos los píxeles de la barra 1 cumplen que **el bit de mayor peso de hpos es SIEMPRE 1**. Sólo con comprobar el **bit 7 de hpos** sabemos si el haz VGA está en la barra 0 ó la 1
 
+## Ejemplo 8: Encender la barra 1
+
+Haremos un circuito para **encender la barra 1** (mitad derecha de la parte visible). La **condición** que debe cumplir el **haz** para saber si está en esa zona es la siguiente: que **hpos[7]** esté a **1** y que esté activada la **señal visible**. Es decir, una **operación AND** entre **hpos[7] y visible**
+
+(Circuito)
+
 (TODO)
 
 (Ejemplo de uso de la posicion hpos para introducir una restricción)
