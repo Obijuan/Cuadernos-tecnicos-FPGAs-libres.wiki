@@ -405,6 +405,10 @@ Y esto es lo que aparece en el **monitor**. Efectivamente, la **mitad derecha** 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-22.jpg)
 
+## Ejemplo 9: Objeto Barra 1
+
+Vamos a convertir esta barra 1 en un **objeto de vídeo**, que tenga un **estado** que podamos controlar: visible (1), no visible (0). Este estado lo almacenamos en un **biestable de tipo D**. En este ejemplo el estado lo establecemos mediante un **pulsador** sin memoria
+
 (Ruleta-VGA con spiner-IR)
 
 # Roadmap:
