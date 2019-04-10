@@ -33,7 +33,7 @@ TODO
   * [Ejemplo 4: MonsterLED parpadeando a 2Hz](#ejemplo-4-monsterled-parpadeando-a-2hz)
   * [Ejemplo 5: MonsterLED con pulsador](#ejemplo-5-monsterled-con-pulsador)
   * [Ejemplo 6: MonsterLED con infrarrojos](#ejemplo-6-monsterled-con-infrarrojos)
-  * [Ejemplo 7: MonsterLED y spinner](#ejemplo-7-monsterled-y-spinner)
+  * [Ejemplo 7: MonsterLED y spiner](#ejemplo-7-monsterled-y-spinner)
 
 # VGA
 
@@ -371,7 +371,7 @@ Y ahora sólo hay que usar **la fuerza** para controlar el monitor...
 
 [![Click to see the youtube video](http://img.youtube.com/vi/0f41kd_2vks/0.jpg)](https://www.youtube.com/watch?v=0f41kd_2vks)
 
-## Ejemplo 7: MonsterLED y spinner
+## Ejemplo 7: MonsterLED y spiner
 
 (Escenario)
 (es el mismo circuito)    
