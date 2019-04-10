@@ -373,8 +373,10 @@ Y ahora sólo hay que usar **la fuerza** para controlar el monitor...
 
 ## Ejemplo 7: MonsterLED y spiner
 
-(Escenario)
-(es el mismo circuito)    
+El **mismo circuito** del sensor de **infrarrojos** lo podemos usar para leer las pasadas que da un **spiner** y cambiar el estado de la pantalla con cada una de ellas, y construir así una especie de cutre **VGA-Ruleta** :-)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-19.png)
+
 (Vídeo)  
 
 (TODO)  
