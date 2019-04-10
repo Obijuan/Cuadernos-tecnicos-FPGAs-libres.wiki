@@ -391,6 +391,10 @@ Para **distinguir** entre **diferentes regiones** de la pantalla tenemos que usa
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-20.png)
 
+En la **barra 0**, la de la izquierda de la pantalla, todos **los píxeles** tienen una cordenada horizontal (hpos) entre **0** y **127**. Si lo expresamos en binario,  es un valor de 8 bits entre **00000000** y **01111111**. Todos los píxeles de la barra 0 cumple que el **bit de mayor peso de hpos es 0 SIEMPRE**.
+
+En la **barra 1**, la de la derecha, los valores son entre **128** y **255**, que en binario son: **1000000** y **11111111**. Todos los píxeles de la barra 1 cumplen que **el bit de mayor peso de hpos es SIEMPRE 1**. Sólo con comprobar el **bit 7 de hpos** sabemos si el haz VGA está en la barra 0 ó la 1
+
 (TODO)
 
 (Ejemplo de uso de la posicion hpos para introducir una restricción)
