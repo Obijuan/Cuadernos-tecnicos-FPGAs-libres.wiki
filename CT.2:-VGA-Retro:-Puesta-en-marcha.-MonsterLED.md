@@ -411,6 +411,10 @@ Vamos a convertir esta barra 1 en un **objeto de vídeo**, que tenga un **estado
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-23.jpg)
 
+La **clave** es la generación de la **señal de vídeo del objeto Barra 1**: El chorro de 0s y 1s que se envían a la VGA para que se **dibuje la Barra 1**. Se obtiene a partir de la **operación AND** entre el **estado** del objeto y hpos[7]. Este último es el que determina la **posición**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-24.jpg)
+
 (TODO)
 
 (Ruleta-VGA con spiner-IR)
