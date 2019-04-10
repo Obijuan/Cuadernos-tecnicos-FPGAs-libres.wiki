@@ -439,7 +439,7 @@ En este ejemplo usamos un **pulsador** para establecer el estado de ambas Barras
 
 En este **vídeo** lo vemos en funcionamiento. ¡Ya sabemos cómo colocar dos mega-píxeles de 128x240!
 
-[![Click to see the youtube video](http://img.youtube.com/vi/9jw-UQxyay0/0.jpg)](https://www.youtube.com/watch?v=9jw-UQxyay0)
+[![Click to see the youtube video](http://img.youtube.com/vi/ICyQ-WI_k2E/0.jpg)](https://www.youtube.com/watch?v=ICyQ-WI_k2E)
 
 ## Bloque VGA-LED-2v
 
