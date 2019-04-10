@@ -36,6 +36,7 @@ TODO
   * [Ejemplo 7: MonsterLED y spiner](#ejemplo-7-monsterled-y-spiner)
 * [Dos vídeo-elmentos: Barras](#dos-v%C3%ADdeo-elementos-barras)
   * [Ejemplo 8: Encender la Barra 1](#ejemplo-8-encender-la-barra-1)
+  * [Ejemplo 9: Objeto Barra 1](#ejemplo-9-objeto-barra-1)
 
 # VGA
 
