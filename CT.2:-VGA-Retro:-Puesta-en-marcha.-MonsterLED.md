@@ -377,7 +377,7 @@ El **mismo circuito** del sensor de **infrarrojos** lo podemos usar para leer la
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-19.png)
 
-Este es nuestro primer **"video"-juego**. Tiramos la ruleta y lo que el **azar** decida! :-) Muy útil para tomar decisiones de tipo si-no, voy/no voy, me quiere/no me quiere. Según vayamos aprendiendo más sobre VGA, lo iremos refinando y completando
+Este es nuestro primer **"video"-juego**. Tiramos la ruleta y lo que el **azar** decida! :-) Muy útil para tomar decisiones de tipo si-no, voy/no voy, me quiere/no me quiere... Según vayamos aprendiendo más sobre VGA, lo iremos refinando y completando
 
 [![Click to see the youtube video](http://img.youtube.com/vi/uSzrkuqBo68/0.jpg)](https://www.youtube.com/watch?v=uSzrkuqBo68)
 
