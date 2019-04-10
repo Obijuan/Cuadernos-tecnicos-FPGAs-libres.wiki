@@ -389,6 +389,7 @@ En estos **primeros ejemplos**, sólo hemos usado la **zona visible del monitor*
 
 Para **distinguir** entre **diferentes regiones** de la pantalla tenemos que usar las **señales hpos** y **vpos**, de 8 bits, que nos indican la **posición actual** del **haz** VGA. Como ejemplo vamos a distinguir entre **dos regiones verticales**: dividiremos la pantalla verticalmente en **dos partes iguales**: barra 0 y barra 1
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-20.png)
 
 (TODO)
 
