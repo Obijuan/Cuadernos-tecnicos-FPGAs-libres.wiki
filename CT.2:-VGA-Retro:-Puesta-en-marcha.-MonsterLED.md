@@ -379,6 +379,10 @@ El **mismo circuito** del sensor de **infrarrojos** lo podemos usar para leer la
 
 (Vídeo)  
 
+[![Click to see the youtube video](http://img.youtube.com/vi/uSzrkuqBo68/0.jpg)](https://www.youtube.com/watch?v=uSzrkuqBo68)
+
+
+
 (TODO)  
 
 # Monster-biLED
