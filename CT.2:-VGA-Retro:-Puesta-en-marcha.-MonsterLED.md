@@ -401,6 +401,8 @@ Haremos un circuito para **encender la barra 1** (mitad derecha de la parte visi
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-21.png)
 
+Y esto es lo que aparece en el **monitor**. Efectivamente, la **mitad derecha** de la zona visible está en **verde**. Ya sabemos hacer píxeles "gordos" de 128 x 240 :-D
+
 (TODO)
 
 (Ejemplo de uso de la posicion hpos para introducir una restricción)
