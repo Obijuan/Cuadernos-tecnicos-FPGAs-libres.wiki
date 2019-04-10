@@ -399,7 +399,7 @@ En la **barra 1**, la de la derecha, los valores son entre **128** y **255**, qu
 
 Haremos un circuito para **encender la barra 1** (mitad derecha de la parte visible). La **condición** que debe cumplir el **haz** para saber si está en esa zona es la siguiente: que **hpos[7]** esté a **1** y que esté activada la **señal visible**. Es decir, una **operación AND** entre **hpos[7] y visible**
 
-(Circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-21.png)
 
 (TODO)
 
