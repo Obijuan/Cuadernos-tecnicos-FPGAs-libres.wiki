@@ -381,7 +381,7 @@ Este es nuestro primer **"video"-juego**. Tiramos la ruleta y lo que el **azar**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/uSzrkuqBo68/0.jpg)](https://www.youtube.com/watch?v=uSzrkuqBo68)
 
-# Dos video-elementos: Barras
+# Dos vídeo-elementos: Barras
 
 (TODO)
 
