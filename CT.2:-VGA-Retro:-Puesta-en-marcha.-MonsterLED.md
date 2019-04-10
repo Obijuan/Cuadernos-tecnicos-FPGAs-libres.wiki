@@ -422,6 +422,8 @@ En este **vídeo** se muestra en funcionamiento. Al apretar el pulsador se encie
 
 [![Click to see the youtube video](http://img.youtube.com/vi/9jw-UQxyay0/0.jpg)](https://www.youtube.com/watch?v=9jw-UQxyay0)
 
+## Ejemplo 10: Dos barras independientes
+
 (TODO)
 
 (Ruleta-VGA con spiner-IR)
