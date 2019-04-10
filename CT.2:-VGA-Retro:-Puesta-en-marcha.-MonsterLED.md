@@ -437,12 +437,13 @@ En este ejemplo usamos un **pulsador** para establecer el estado de ambas Barras
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-27.png)
 
-(Vídeo)
+En este **vídeo** lo vemos en funcionamiento. ¡Ya sabemos cómo colocar dos mega-píxeles de 128x240!
 
+[![Click to see the youtube video](http://img.youtube.com/vi/9jw-UQxyay0/0.jpg)](https://www.youtube.com/watch?v=9jw-UQxyay0)
+
+## Bloque VGA-LED-2v
 
 (TODO)
-
-## Bloque VGA-LED2
 
 (Los dos LEDs como bloques)
 
