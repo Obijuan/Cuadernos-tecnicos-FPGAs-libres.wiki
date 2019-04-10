@@ -383,6 +383,10 @@ Este es nuestro primer **"video"-juego**. Tiramos la ruleta y lo que el **azar**
 
 # Dos vídeo-elementos: Barras
 
+En estos **primeros ejemplos**, sólo hemos usado la **zona visible del monitor**, tratándolo como **una unidad**. Pintamos **todos** los píxeles del fondo de color **verde** o **negro**. Pero todos igual. Sin ninguna distinción. Lo hemos hecho usando directamente la señal **visible**
+
+
+
 (TODO)
 
 (Ejemplo de uso de la posicion hpos para introducir una restricción)
