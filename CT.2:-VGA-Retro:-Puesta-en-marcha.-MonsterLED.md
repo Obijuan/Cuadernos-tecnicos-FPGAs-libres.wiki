@@ -425,9 +425,33 @@ En este **vídeo** se muestra en funcionamiento. Al apretar el pulsador se encie
 
 ## Ejemplo 10: Dos barras independientes
 
+Convertiremos la **barra 0** en otro **vídeo-objeto independiente**, con su propio **estado**. Añadimos otro **biestable D** para almacenar su estado. Para generar su **señal de vídeo** hay que aplicar una **puerta AND** entre su estado y el valor **negado de hpos[7]**, ya que el haz está en esa zona cuando hpos[7] es 0
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-25.jpg)
+
+Esta señal la combinamos con la señal de vídeo de la Barra 1 mediante una puerta OR, para sumarlas. Y a la señal resultante la pasamos por la AND con la visiblidad
+
+(Dibujo)
+
+En este ejemplo usamos un único pulsador para establecer el estado de ambas Barras: usamos una puerta NOT para que sólo se active una cada vez. Inicialmente está encendida la barra 1. Al apretar el puslador se apagada y se enciende la 0, y al soltarlo vuelve a su situación anterior
+
+(Circuito)
+
+(Vídeo)
+
+
 (TODO)
 
-(Ruleta-VGA con spiner-IR)
+## Bloque VGA-LED2
+
+(Los dos LEDs como bloques)
+
+(Ejemplo 11: Parpadeo alternativo)  
+(Ejemplo 12: Control con 2 botones)  
+(Ejemplo 13: Contador)  
+(Ejemplo 14: Ruleta VGA: 2 valores)  
+(Ejemplo 15: Ruleta VGA: 4 valores: contador)
+(Fin)
 
 # Roadmap:
 
