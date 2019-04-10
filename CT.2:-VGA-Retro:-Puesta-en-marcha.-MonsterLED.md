@@ -435,7 +435,7 @@ Esta señal la combinamos con la **señal de vídeo de la Barra 1** mediante una
 
 (Dibujo)
 
-En este ejemplo usamos un único pulsador para establecer el estado de ambas Barras: usamos una puerta NOT para que sólo se active una cada vez. Inicialmente está encendida la barra 1. Al apretar el puslador se apagada y se enciende la 0, y al soltarlo vuelve a su situación anterior
+En este ejemplo usamos un **pulsador** para establecer el estado de ambas Barras: usamos una **puerta NOT** para que sólo se active una cada vez. Inicialmente está encendida la barra 1. Al apretar el pulsador se apagada y se enciende la 0, y al soltarlo vuelve a su situación anterior
 
 (Circuito)
 
