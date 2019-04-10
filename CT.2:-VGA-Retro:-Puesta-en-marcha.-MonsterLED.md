@@ -416,6 +416,8 @@ La **clave** es la generación de la **señal de vídeo del objeto Barra 1**: El
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-24.jpg)
 
+Luego, la **señal de vídeo** de este objeto se pasa por otra **AND** con la **señal de visibilidad**, para que se cumpla que cuando el haz está en zona no visible, la señal de vídeo sea 0
+
 (TODO)
 
 (Ruleta-VGA con spiner-IR)
