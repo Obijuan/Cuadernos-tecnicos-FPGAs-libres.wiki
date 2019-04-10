@@ -418,6 +418,10 @@ La **clave** es la generación de la **señal de vídeo del objeto Barra 1**: El
 
 Luego, la **señal de vídeo** de este objeto se pasa por otra **AND** con la **señal de visibilidad**, para que se cumpla que cuando el haz está en zona no visible, la señal de vídeo sea 0
 
+En este **vídeo** se muestra en funcionamiento. Al apretar el pulsador se enciende la barra 1, y al soltarlo se apaga
+
+[![Click to see the youtube video](http://img.youtube.com/vi/9jw-UQxyay0/0.jpg)](https://www.youtube.com/watch?v=9jw-UQxyay0)
+
 (TODO)
 
 (Ruleta-VGA con spiner-IR)
