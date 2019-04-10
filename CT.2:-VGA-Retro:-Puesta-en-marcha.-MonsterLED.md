@@ -381,11 +381,7 @@ Este es nuestro primer **"video"-juego**. Tiramos la ruleta y lo que el **azar**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/uSzrkuqBo68/0.jpg)](https://www.youtube.com/watch?v=uSzrkuqBo68)
 
-
-
-(TODO)  
-
-# Monster-biLED
+# Dos video-elementos: Barras
 
 (TODO)
 
