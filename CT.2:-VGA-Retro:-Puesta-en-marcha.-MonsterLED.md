@@ -38,6 +38,7 @@ TODO
   * [Ejemplo 8: Encender la Barra 1](#ejemplo-8-encender-la-barra-1)
   * [Ejemplo 9: Objeto Barra 1](#ejemplo-9-objeto-barra-1)
   * [Ejemplo 10: Dos barras independientes](#ejemplo-10-dos-barras-independientes)
+* [Bloque VGA-LED-2v](#bloque-vga-led-2v)
 
 # VGA
 
