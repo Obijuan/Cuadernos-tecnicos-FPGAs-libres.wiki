@@ -34,6 +34,8 @@ TODO
   * [Ejemplo 5: MonsterLED con pulsador](#ejemplo-5-monsterled-con-pulsador)
   * [Ejemplo 6: MonsterLED con infrarrojos](#ejemplo-6-monsterled-con-infrarrojos)
   * [Ejemplo 7: MonsterLED y spiner](#ejemplo-7-monsterled-y-spiner)
+* [Dos vídeo-elmentos: Barras](#dos-v%C3%ADdeo-elementos-barras)
+
 
 # VGA
 
