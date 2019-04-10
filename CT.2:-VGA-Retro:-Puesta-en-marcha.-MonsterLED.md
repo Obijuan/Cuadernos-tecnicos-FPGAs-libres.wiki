@@ -433,11 +433,9 @@ Esta señal la combinamos con la **señal de vídeo de la Barra 1** mediante una
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-26.png)
 
-(Dibujo)
-
 En este ejemplo usamos un **pulsador** para establecer el estado de ambas Barras: usamos una **puerta NOT** para que sólo se active una cada vez. Inicialmente está encendida la barra 1. Al apretar el pulsador se apagada y se enciende la 0, y al soltarlo vuelve a su situación anterior
 
-(Circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-27.png)
 
 (Vídeo)
 
