@@ -387,6 +387,7 @@ Este es nuestro primer **"video"-juego**. Tiramos la ruleta y lo que el **azar**
 
 En estos **primeros ejemplos**, sólo hemos usado la **zona visible del monitor**, tratándolo como **una unidad**. Pintamos **todos** los píxeles del fondo de color **verde** o **negro**. Pero todos igual. Sin ninguna distinción. Lo hemos hecho usando directamente la señal **visible**
 
+Para **distinguir** entre **diferentes regiones** de la pantalla tenemos que usar las **señales hpos** y **vpos**, de 8 bits, que nos indican la **posición actual** del **haz** VGA. Como ejemplo vamos a distinguir entre **dos regiones verticales**: dividiremos la pantalla verticalmente en **dos partes iguales**: barra 0 y barra 1
 
 
 (TODO)
