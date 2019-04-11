@@ -472,12 +472,11 @@ Lo **cargamos** y lo probamos. En este **vídeo** se muestra el funcionamiento. 
 
 [![Click to see the youtube video](http://img.youtube.com/vi/jpdjJeoalZw/0.jpg)](https://www.youtube.com/watch?v=jpdjJeoalZw)
 
-
+### Ejemplo 13: Sensores IR en VGALED2
 
 (TODO)
 
-(Ejemplo 13: Ruleta VGA: 2 valores)  
-(Ejemplo 14: Ruleta VGA: 4 valores: contador)
+(Ejemplo 14: Ruleta VGA: 2 valores)  
 (Fin)
 
 # Roadmap:
