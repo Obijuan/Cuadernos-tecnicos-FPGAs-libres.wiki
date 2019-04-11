@@ -492,6 +492,8 @@ Ahora ya podemos hacer un **versión mejorada de la ruleta**. Usaremos las **dos
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-32.png)
 
+La forma de **jugar** es colocar **dos post-its** en el monitor, uno en cada mitad, con las **dos repuestas** posibles a la pregunta que se formula al **oráculo**. Se **formula** la pregunta y se **tira** la ruleta 
+
 (Foto)
 
 (Video)
