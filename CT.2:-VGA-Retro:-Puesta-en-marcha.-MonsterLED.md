@@ -464,6 +464,7 @@ En este **vídeo** se comprueba su funcionamiento. Los **pulsadores** son sin me
 
 ### Ejemplo 12: Contador binario en VGALED2
 
+La salida de un **contador de 2 bits** la llevamos a los "VGALEDs" para ver la cuenta del tiempo en binario. Mediante un **interruptor externo** seleccionamos las unidades de tiempo: **segundos** o **décimas de segundo**. En cada incremento se emite un **pitido corto**
 
 (TODO)
 
