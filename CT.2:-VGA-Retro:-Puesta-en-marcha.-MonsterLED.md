@@ -504,6 +504,10 @@ Ya sólo queda **cargarlo** y jugar. ¿Las FPGAs libres molan? Preguntemos al or
 
 # Roadmap:
 
+* Puesta en marcha con Icezum Alhambra
+* Foto del escenario
+* Hacer ejemplos
+
 * Probar vga-retro en proyectores
 * Puesta en marcha hardware: para A1
 
