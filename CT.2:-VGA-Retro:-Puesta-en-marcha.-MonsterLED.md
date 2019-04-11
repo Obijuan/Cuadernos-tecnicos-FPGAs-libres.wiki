@@ -481,12 +481,16 @@ No he podido evitar añadir un **bloque pegatina** con la imagen del **agujero n
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-31.png)
 
+Lo **cargamos** en la placa para probarlo. En este **vídeo** se pueden ver las pruebas de funcionamiento
+
+[![Click to see the youtube video](http://img.youtube.com/vi/A3EwyaqD3lY/0.jpg)](https://www.youtube.com/watch?v=A3EwyaqD3lY)
+
+### Ejemplo 14: Ruleta VGA: SI-NO
+
+
 (TODO)
 
 
-
-(Ejemplo 14: Ruleta VGA: 2 valores)  
-(Fin)
 
 # Roadmap:
 
