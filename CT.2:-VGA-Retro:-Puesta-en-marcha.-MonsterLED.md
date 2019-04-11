@@ -449,10 +449,11 @@ Las dos barras las agrupamos en un **bloque nuevo**, que llamamos **VGALED-2v**.
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-28.png)
 
-Este componente se encuentra en el menú de la **colección Jedi**, en **Varios/VGA/VGA-retro/VGA-LED-2v**. Los probaremos haciendo algunos **circuitos de ejemplo**
+Este componente se encuentra en el menú de la **colección Jedi**, en **Varios/VGA/VGA-retro/VGA-LED-2v**. Los probaremos haciendo algunos **circuitos de ejemplo**. Con este componente ya podemos pintar hasta **2 píxeles** (enormes). Nuestra capacidad de representación en la VGA ha aumentado ;-)
 
 ### Ejemplo 11: VGALED2-botones
 
+En este ejemplo usaremos dos pulsadores sin memoria para establecer el estado de los dos "LEDs"
 
 (TODO)
 
