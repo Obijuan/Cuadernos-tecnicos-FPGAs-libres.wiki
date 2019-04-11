@@ -496,12 +496,9 @@ La forma de **jugar** es colocar **dos post-its** en el monitor, uno en cada mit
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-33.jpg)
 
+Ya sólo queda **cargarlo** y jugar. ¿Las FPGAs libres molan? Preguntemos al oráculo...
 
-(Video)
-
-(TODO)
-
-
+[![Click to see the youtube video](http://img.youtube.com/vi/QBOD1n84ykk/0.jpg)](https://www.youtube.com/watch?v=QBOD1n84ykk)
 
 # Roadmap:
 
