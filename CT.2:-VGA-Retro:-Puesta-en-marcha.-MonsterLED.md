@@ -468,7 +468,11 @@ La salida de un **contador de 2 bits** la llevamos a los "VGALEDs" para ver la c
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-30.png)
 
-Lo **cargamos** y lo probamos. En este **vídeo** se muestra el funcionamiento. Inicialmente se empieza contando segundos. Luego se cambia el switch para mostrar las décimas
+Lo **cargamos** y lo probamos. En este **vídeo** se muestra el funcionamiento. Inicialmente se empieza contando segundos. Luego se cambia el switch para mostrar las **décimas**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/jpdjJeoalZw/0.jpg)](https://www.youtube.com/watch?v=jpdjJeoalZw)
+
+
 
 (TODO)
 
