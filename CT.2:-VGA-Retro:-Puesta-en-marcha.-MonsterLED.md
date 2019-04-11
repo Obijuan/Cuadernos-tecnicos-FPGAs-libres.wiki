@@ -475,9 +475,15 @@ Lo **cargamos** y lo probamos. En este **vídeo** se muestra el funcionamiento. 
 
 ### Ejemplo 13: Sensores IR en VGALED2
 
-(TODO)
+Los **VGALEDs** son muy útiles para comprobar el **estado de los sensores de IR**. En este circuito conectamos dos sensores de IR a las entradas L0 y L1 del VGALED, para visualizarlos. También se emite un **pitido corto** cada vez que se activan
+
+No he podido evitar añadir un **bloque pegatina** con la imagen del **agujero negro**, como tributo a esta tremenda hazaña de la humanidad :-)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-31.png)
+
+(TODO)
+
+
 
 (Ejemplo 14: Ruleta VGA: 2 valores)  
 (Fin)
