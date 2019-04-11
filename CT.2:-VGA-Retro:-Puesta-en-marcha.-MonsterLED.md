@@ -2,7 +2,7 @@
 
 # Descripción
 
-TODO
+Los **controladores VGA** nos permiten mostrar **información gráfica** en los **monitores**. Empezaremos a entenderlos, de manera práctica, partiendo de lo más básico: una **resolución de 256x240** y un **único canal** de color. Haremos experimentos para encender un pixel "gordo" (MonsterLED) y lo ampliaremos a dos píxeles (VGALED), para sentar la bases prácticas y poder realizar diseños más complejos en los siguientes cuadernos técnicos
 
 # Colección
 
