@@ -453,7 +453,9 @@ Este componente se encuentra en el menú de la **colección Jedi**, en **Varios/
 
 ### Ejemplo 11: VGALED2-botones
 
-En este ejemplo usaremos dos pulsadores sin memoria para establecer el estado de los dos "LEDs"
+En este **ejemplo** usaremos **dos pulsadores** sin memoria para establecer el estado de los dos "LEDs". El circuito es muy simple: las salidos de los pulsadores los introducimos por **L1** y **L0** para activar los LEDs. Emitimos un pitido corto con cada pulsación
+
+(Circuito) 
 
 (TODO)
 
