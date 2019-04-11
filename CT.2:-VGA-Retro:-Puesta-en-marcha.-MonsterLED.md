@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/Portada/CT2-portada.png)
 
 # Descripción
 
