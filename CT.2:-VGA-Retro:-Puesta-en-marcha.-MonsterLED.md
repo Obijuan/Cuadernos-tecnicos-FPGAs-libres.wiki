@@ -310,6 +310,8 @@ El **primer pixel** de la zona visible es el **(0,0)**, que se corresponde con l
 
 Para **rellenar** toda la zona visible con el ***color verde** sólo hay que **conectar la señal visible** con el **bit del canal verde**. De esta forma, **todos los píxeles** de la **zona visible** se pondrán siempre a **1**, y cuando el haz esté fuera de esta zona el canal verde estará a 0
 
+(Alhambra-II: [02-Fondo-verde.ice](https://github.com/FPGAwars/Collection-Jedi/raw/master/examples/VGA/VGA-retro/02-Fondo-verde.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-08.png)
 
 **Cargamos** el circuito en la placa, y aparece la zona en verde en el **monitor**. La esquina superior izquierda de la zona visible coincide con la del **monitor real**. Por la derecha se ve una **zona negra** porque son pixeles con posición superior a 255 (no entran en la zona visible)
