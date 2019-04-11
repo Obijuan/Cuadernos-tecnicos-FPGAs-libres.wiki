@@ -477,6 +477,8 @@ Lo **cargamos** y lo probamos. En este **vídeo** se muestra el funcionamiento. 
 
 (TODO)
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-31.png)
+
 (Ejemplo 14: Ruleta VGA: 2 valores)  
 (Fin)
 
