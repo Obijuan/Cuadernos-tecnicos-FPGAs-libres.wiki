@@ -488,6 +488,13 @@ Lo **cargamos** en la placa para probarlo. En este **vídeo** se pueden ver las 
 
 ### Ejemplo 14: Ruleta VGA: SI-NO
 
+Ahora ya podemos hacer un **versión mejorada de la ruleta**. Usaremos las **dos mitades de la pantalla** para saber la respuesta a una **pregunta SI-NO** :-) El **spinner** activa un **sensor de infrarrojos** que cambia de estado un **biestable T** que se conecta a la VGALED mediante una **puerta NOT**, que hace que las dos mitades de la pantalla se activen de forma **alternativa** al tirar el spiner
+
+(Circuito)
+
+(Foto)
+
+(Video)
 
 (TODO)
 
