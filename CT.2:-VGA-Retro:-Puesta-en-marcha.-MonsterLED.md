@@ -457,11 +457,15 @@ En este **ejemplo** usaremos **dos pulsadores** sin memoria para establecer el e
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-29.png)
 
+En este **vídeo** se comprueba su funcionamiento. Los **pulsadores** son sin memoria, por lo que al dejar de apretarlos el LED correspondiente se apaga
+
+[![Click to see the youtube video](http://img.youtube.com/vi/hV-Dc7ur_xg/0.jpg)](https://www.youtube.com/watch?v=hV-Dc7ur_xg)
+
+### Ejemplo 12: Contador binario en VGALED2
+
 
 (TODO)
 
-(Ejemplo 11: Control con 2 botones)  
-(Ejemplo 12: Contador)  
 (Ejemplo 13: Ruleta VGA: 2 valores)  
 (Ejemplo 14: Ruleta VGA: 4 valores: contador)
 (Fin)
