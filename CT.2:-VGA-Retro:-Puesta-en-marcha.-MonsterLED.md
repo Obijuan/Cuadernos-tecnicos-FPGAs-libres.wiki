@@ -41,6 +41,7 @@ TODO
 * [Bloque VGA-LED-2v](#bloque-vga-led-2v)
   * [Ejemplo 11: VGALED2-Botones](#ejemplo-11-vgaled2-botones)
   * [Ejemplo 12: Contador binario en VGA-LED-2](#ejemplo-12-contador-binario-en-vgaled2)
+  * [Ejemplo 13: Sensores IR en VGALED2](#ejemplo-13-sensores-ir-en-vgaled2)
 
 # VGA
 
