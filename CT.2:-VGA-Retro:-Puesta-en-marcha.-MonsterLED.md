@@ -444,6 +444,10 @@ En este **vídeo** lo vemos en funcionamiento. ¡Ya sabemos cómo colocar dos me
 
 ## Bloque VGA-LED-2v
 
+Las dos barras las agrupamos en un **bloque nuevo**, que llamamos **VGALED-2v**. Los trataremos como **dos LEDs independientes**, pero generados de manera **virtual** en la **VGA**. El de la **mitad izquierda** de la pantalla es el ***LED 1** y el de la **mitad derecha** el **LED 0**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-28.png)
+
 (TODO)
 
 (Los dos LEDs como bloques)
