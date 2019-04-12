@@ -44,6 +44,7 @@ Los **controladores VGA** nos permiten mostrar **información gráfica** en los 
   * [Ejemplo 13: Sensores IR en VGALED2](#ejemplo-13-sensores-ir-en-vgaled2)
   * [Ejemplo 14: Ruleta VGA: SI-NO](#ejemplo-14-ruleta-vga-si-no)
 * [Autor](#autor)
+* [Licencia](#licencia)
 
 # VGA
 
