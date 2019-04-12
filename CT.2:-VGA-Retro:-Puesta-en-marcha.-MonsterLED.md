@@ -46,7 +46,7 @@ Los **controladores VGA** nos permiten mostrar **información gráfica** en los 
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
-* []()
+* [Enlaces](#enlaces)
 
 
 # VGA
