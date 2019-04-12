@@ -45,6 +45,9 @@ Los **controladores VGA** nos permiten mostrar **información gráfica** en los 
   * [Ejemplo 14: Ruleta VGA: SI-NO](#ejemplo-14-ruleta-vga-si-no)
 * [Autor](#autor)
 * [Licencia](#licencia)
+* [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
+* []()
+
 
 # VGA
 
