@@ -196,7 +196,9 @@ Usamos en total **9 cables hembra-hembra**, 8 conectados a la tira inferior y un
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/AP-vga-11.png)
 
-(Foto escenario)
+Por último conectamos el cable del **monitor VGA** y el USB del PC. **¡Ya estamos listos para probar la VGA!**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/A1-vga-retro-01.png)
 
 # Puesta en marcha
 
