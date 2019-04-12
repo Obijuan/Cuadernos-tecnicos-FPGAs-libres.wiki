@@ -534,6 +534,8 @@ Ya sólo queda **cargarlo** y jugar. ¿Las FPGAs libres molan? Preguntemos al or
 * [Imagen de la consola Atari 2600](https://es.wikipedia.org/wiki/Atari_2600#/media/File:Atari-2600-Heavy-Sixer-FL.png): wikipedia. De Evan-Amos - Trabajo propio, Dominio público, https://commons.wikimedia.org/w/index.php?curid=18549122
 * [Imagen del monitor monocromo verde](https://en.wikipedia.org/wiki/Monochrome_monitor#/media/File:IBM_PC_5150.jpg): Wikipedia. CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=51833
 
+* TODO: Juanma, sergio cuenca
+
 # Enlaces
 
 * [MonsterLED](https://github.com/Obijuan/MonsterLED/wiki)
