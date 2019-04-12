@@ -242,7 +242,34 @@ Con esta configuración, los **pines** usados para la conexión de la VGA son de
 
 ## Placa Icezum Alhambra
 
+Este es el circuito que hay que cargar la placa **Icezum Alhambra**, con la **AP-VGA** conectada. Realizar las **comprobaciones indicadas** para asegurarse de que todo está funcionamiento bien, y de que nuestro monitor muestra **correctamente** la señal VGA
+
+El ejemplo se encuentra en la **colección Jedi 1.3.0**, en el menú **Archivos/Ejemplos/VGA/VGA-retro/Icezum-Alhambra/01-Test-and-Adjust-VGA**
+
 (TODO)
+
+
+
+
+
+[01-Test-and-Adjust-VGA.ice](https://github.com/FPGAwars/Collection-Jedi/raw/master/examples/VGA/VGA-retro/01-Test-and-Adjust-VGA.ice)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/test-vga-04.png)
+
+Con esta configuración, los **pines** usados para la conexión de la VGA son del **D0 al D7**. Se resumen en esta **tabla**:
+
+| AP-VGA | Alhambra-II | Descripción |
+|--------|-------------|-------------|
+|  VS    |   D7        | Sincronismo vertical |
+|  HS    |   D6        | Sincronismo horizontal |
+|  B0    |   D5        | Canal azul. Bit 0 |
+|  B1    |   D4        | Canal azul. Bit 1 |
+|  G0    |   D3        | Canal Verde. Bit 0 |
+|  G1    |   D2        | Canal Verde. Bit 1 |
+|  R0    |   D1        | Canal Rojo. Bit 0 |
+|  R1    |   D0        | Canal Rojo. Bit 1 |     
+
+
 
 # VGA retro
 
