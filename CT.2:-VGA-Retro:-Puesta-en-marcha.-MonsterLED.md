@@ -250,8 +250,6 @@ El ejemplo se encuentra en la **colección Jedi 1.3.0**, en el menú **Archivos/
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/A1-vga-retro-04.png)
 
-(TODO)
-
 Con esta configuración, los **pines** usados para la conexión de la VGA son del **GP0 al GP7**. Se resumen en esta **tabla**:
 
 | AP-VGA | Alhambra-II | Descripción |
