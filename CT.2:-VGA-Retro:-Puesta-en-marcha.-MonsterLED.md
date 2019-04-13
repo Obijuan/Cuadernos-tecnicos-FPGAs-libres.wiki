@@ -217,6 +217,12 @@ Las **comprobaciones** a realizar son las siguientes:
 * Comprobar que la imagen **aparece en el monitor**, con los mismos colores
 * Comprobar que el **recuadro azul se está completo**. Usar los **controles de desplazamiento** de la imagen en el monitor, hasta que se vea completamente el recuadro, si no se viese
 
+Poner en marcha la VGA-retro para FPGA en tu monitor mola mucho... pero cuando lo conectas a un **proyector** es... **¡épico!** 😂😂
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/proyector-1.jpg)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/proyector-2.jpg)
+
+
 ## Placa Alhambra-II
 
 Este es el circuito que hay que cargar la placa **Alhambra-II**, con la **AP-VGA** conectada. Realizar las **comprobaciones indicadas** para asegurarse de que todo está funcionamiento bien, y de que nuestro monitor muestra **correctamente** la señal VGA
