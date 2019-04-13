@@ -246,15 +246,11 @@ Este es el circuito que hay que cargar la placa **Icezum Alhambra**, con la **AP
 
 El ejemplo se encuentra en la **colección Jedi 1.3.0**, en el menú **Archivos/Ejemplos/VGA/VGA-retro/Icezum-Alhambra/01-Test-and-Adjust-VGA**
 
+[https://github.com/FPGAwars/Collection-Jedi/raw/master/examples/VGA/VGA-retro/Icezum-Alhambra/01-Test-and-Adjust-VGA.ice)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/A1-vga-retro-04.png)
+
 (TODO)
-
-
-
-
-
-[01-Test-and-Adjust-VGA.ice](https://github.com/FPGAwars/Collection-Jedi/raw/master/examples/VGA/VGA-retro/01-Test-and-Adjust-VGA.ice)
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/test-vga-04.png)
 
 Con esta configuración, los **pines** usados para la conexión de la VGA son del **D0 al D7**. Se resumen en esta **tabla**:
 
