@@ -316,6 +316,8 @@ La señal **canal verde** es el valor de **1 bit** que queremos para el pixel ac
 
 Nuestros proyectos de **VGA-retro** tienen una resolución de **256x240** píxeles y un **único canal verde** de **1 bit**. Para hacerlos partiremos de este **circuito plantilla**, que contiene el **bloque de sincronización**, en el que los canales **azul** y **rojo** están desactivados. Nuestros circuitos tendrán que activar el **bit del canal verde** en cada momento, según lo que queramos dibujar
 
+((Alhambra-II: Plantilla.ice)[https://github.com/FPGAwars/Collection-Jedi/raw/master/examples/VGA/VGA-retro/00-Plantilla.ice]) ([Icezum Alhambra: Plantilla.ice](https://github.com/FPGAwars/Collection-Jedi/raw/master/examples/VGA/VGA-retro/Icezum-Alhambra/00-Plantilla.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT2-VGA-Retro-I/vga-retro-06.png)
 
 ¡Que empiece la acción! :-)
