@@ -43,6 +43,10 @@ Todos los circuitos digitales funcionan internamente con **bits**, que pueden es
 
 Esa es la misión de la **puerta triestado**. Tiene 2 entradas y una salida. Los bits sólo pueden fluir de la entrada a la salida cuando la **entrada de control**, que se denomina **habilitación de salida**, está activada. Se comporta como un **puente levadizo**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/pines-io-03.png)
+
+Cuando la **salida NO está habilitada**, no hay conexión entre la entrada y salida de la puerta tri-estado y por tanto **los bits no pueden salir**. Cuando la puerta está en este estado se dice que está en **alta impedancia**
+
 (Dibujo)
 
 (TODO)
