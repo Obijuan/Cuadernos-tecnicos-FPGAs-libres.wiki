@@ -15,6 +15,7 @@ Colection-Jedi-v1.4.0.zip: Colección para este cuaderno técnico. Descargar e i
 * TODO
 * [Pines](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.3:-Pines-de-Entrada-Salida#pines)
 * [Puertas tri-estado](#puertas-tri-estado)
+  * [Familia de FPGAs ice40](#familia-de-fpgas-ice40)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
