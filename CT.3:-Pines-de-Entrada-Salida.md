@@ -53,6 +53,9 @@ Al **habilitar la salida**, el puente levadizo baja y los bits pueden circular e
 
 ### Familia de FPGAs ice40
 
+(iobs)  
+(puertas tri-estado sólo hacia la salida)  
+
 (TODO)
 
 
