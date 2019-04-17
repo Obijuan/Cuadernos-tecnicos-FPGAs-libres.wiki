@@ -41,6 +41,10 @@ Todos los circuitos digitales funcionan internamente con **bits**, que pueden es
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/pines-io-02.png)
 
+Esa es la misión de la **puerta triestado**. Tiene 2 entradas y una salida. Los bits sólo pueden fluir de la entrada a la salida cuando la **entrada de control**, que se denomina **habilitación de salida**, está activada. Se comporta como un **puente levadizo**
+
+(Dibujo)
+
 (TODO)
 
 
