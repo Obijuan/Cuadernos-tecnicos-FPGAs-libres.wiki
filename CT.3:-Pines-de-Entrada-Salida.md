@@ -47,7 +47,10 @@ Esa es la misión de la **puerta triestado**. Tiene 2 entradas y una salida. Los
 
 Cuando la **salida NO está habilitada**, no hay conexión entre la entrada y salida de la puerta tri-estado y por tanto **los bits no pueden salir**. Cuando la puerta está en este estado se dice que está en **alta impedancia**
 
-(Dibujo)
+
+Al **habilitar la salida**, el puente levadizo baja y los bits pueden circular en el sentido entrada salida. El estado de la salida será 0 ó 1, según el bit que se esté sacando
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/pines-io-04.png)
 
 (TODO)
 
