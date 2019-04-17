@@ -23,6 +23,16 @@ Colection-Jedi-v1.4.0.zip: Colección para este cuaderno técnico. Descargar e i
 
 (TODO)
 
+# Pines
+
+Los **chips** se comunican con el exterior a través de sus **pines**. Cuando los **datos** salen del chip hacia el **exterior**, se denominan **pines de salida**. Cuando los datos entran desde el exterior hacia el chip, se denominan **pines de entrada**
+
+(Dibujo chip, pines entrada/salida)
+
+En muchos chips, hay pines que se puede usar tanto para **salida** como para **entrada**, comportándose bidireccionalmente. Se denominan **pines de Entrada/salida** (I/O pins)
+
+(TODO)
+
 
 # Autor
 
