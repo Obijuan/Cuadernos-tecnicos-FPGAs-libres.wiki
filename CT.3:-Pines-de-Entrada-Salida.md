@@ -39,6 +39,7 @@ Si bien los pines de entrada o salida los conectamos directametne a nuestros cir
 
 Todos los circuitos digitales funcionan internamente con **bits**, que pueden estar en dos estados **0** ó **1**. Para **interconectar** chips entre sí, es muy útil añadir un **tercer estado**: **desconectado**. Así, un pin de salida, por ejemplo, podría sacar un 0, un 1 o estar **físicamente desconectado**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/pines-io-02.png)
 
 (TODO)
 
