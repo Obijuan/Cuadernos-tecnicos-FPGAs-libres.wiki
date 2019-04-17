@@ -21,7 +21,7 @@ Colection-Jedi-v1.4.0.zip: Colección para este cuaderno técnico. Descargar e i
 * [Enlaces](#enlaces)
 
 
-# Introducción
+## Introducción
 
 (TODO)
 
@@ -53,10 +53,14 @@ Al **habilitar la salida**, el puente levadizo baja y los bits pueden circular e
 
 ### Familia de FPGAs ice40
 
-(iobs)  
+(PIOs)  
 (puertas tri-estado sólo hacia la salida)  
+(datasheet 2-7)  
 
 (TODO)
+
+## Bloque in-out
+
 
 
 # Autor
