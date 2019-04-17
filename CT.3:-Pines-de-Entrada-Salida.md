@@ -30,7 +30,9 @@ Los **chips** se comunican con el exterior a través de sus **pines**. Cuando lo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/pines-io-01.png)
 
-En muchos chips, hay pines que se puede usar tanto para **salida** como para **entrada**, comportándose bidireccionalmente. Se denominan **pines de Entrada/salida** (I/O pins). Es responsabilidad de nuestros circuitos el **configurar** estos pines bien como salida o bien como entrada en cada momento
+En muchos chips, hay pines que se puede usar tanto para **salida** como para **entrada**, comportándose bidireccionalmente. Se denominan **pines de Entrada/salida** (I/O pins)
+
+Si bien los pines de entrada o salida los conectamos directametne a nuestros circuitos, sin ningún problema, **NO** podemos hacer lo mismo con los de E/S. Tenemos que **configurarlos** y gestionar su **dirección** en cada momento. Necesitamos usar **puertas tri-estado**
 
 ## Puertas tri-estado
 
