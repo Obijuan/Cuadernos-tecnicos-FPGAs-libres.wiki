@@ -103,9 +103,10 @@ En icestudio tenemos acceso a las señales **din**, **dout** y **oe** a través 
 
 ### Bloque InOut
 
+El bloque InOut está disponible en la **colección Jedi 1.4.0** en el **menú Pines/In-out**. Es un bloque de color **amarillo**, diferente al resto porque es especial: Sólo se puede usar si se le conectar un **pin físico** a su **puerto pin**. En los bloques típicos de icestudio lo que está a la izquierda es siempre entrada. En el caso de este bloque esa norma no vale. El **puerto pin** se corresponde con un **pin físico real**, que puede ser tanto de entrada como de salida
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/pines-io-11.png)
 
-(Dibujo)
 
 (TODO)
 
