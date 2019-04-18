@@ -54,6 +54,10 @@ Al **habilitar la salida**, el puente levadizo baja y los bits pueden circular e
 
 ### Familia ice40
 
+Las FPGAs tienen unos **bloques especializados** en entrada/salida que están junto a los pines. En las FPGAs de la **familia ice40** de Lattice se denominan **PIOs** (Programable Input-Outputs). Otros fabricamentes los llaman IOBs (Input-Output blocks)
+
+(Dibujo)
+
 (PIOs)  
 (puertas tri-estado sólo hacia la salida)  
 (datasheet 2-7)  
