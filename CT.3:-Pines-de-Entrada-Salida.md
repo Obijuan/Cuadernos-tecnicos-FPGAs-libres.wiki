@@ -52,7 +52,7 @@ Cuando la **salida NO está habilitada**, no hay conexión entre la entrada y sa
 
 Al **habilitar la salida**, el puente levadizo baja y los bits pueden circular en el sentido entrada salida. El estado de la salida será 0 ó 1, según el bit que se esté sacando
 
-### Familia de FPGAs ice40
+### Familia ice40
 
 (PIOs)  
 (puertas tri-estado sólo hacia la salida)  
