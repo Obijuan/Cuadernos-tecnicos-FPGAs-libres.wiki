@@ -58,8 +58,9 @@ Las FPGAs tienen unos **bloques especializados** en entrada/salida que están ju
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/pines-io-05.png)
 
-(puertas tri-estado sólo hacia la salida)  
-(datasheet 2-7)  
+En cada **bloque PIO** hay una **puerta tri-estado** para que los pines sean de **entrada/salida**. En la familia ice40 **sólo** hay puertas tri-estado en esos bloques y **NO** en el interior. Por eso sólo se pueden usar para salir hacia el exterior y no en otras partes de nuestros diseños
+
+
 
 (TODO)
 
