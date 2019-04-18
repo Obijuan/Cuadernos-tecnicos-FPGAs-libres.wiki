@@ -98,6 +98,12 @@ En este **ejemplo**, se activa el pin como salida (oe=1) y se envía primero un 
 
 ## Entrada/salida en Icestudio
 
+En icestudio tenemos acceso a las señales **din**, **dout** y **oe** a través del **bloque InOut**
+
+### Bloque InOut
+
+(Dibujo)
+
 (TODO)
 
 
