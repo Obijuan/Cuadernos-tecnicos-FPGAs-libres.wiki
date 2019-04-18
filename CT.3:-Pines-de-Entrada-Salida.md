@@ -124,6 +124,13 @@ Vamos con los **experimentos**. Empezamos por lo que ya conocemos: usar un **pin
 
 ### Ejemplo 1: Pin de entrada. Configuración automática
 
+Usaremos este circuito de **ejemplo**. La entrada está conectada a un **pulsador externo** en **D13**. Al apretarse se captura un '1' en el biestable D y se enciende un LED interno de la placa
+
+(Circuito)
+
+Lo que nos interesa en este ejemplo es el la entrada...
+
+(Dibujo del circuito real sintetizado con el PIO)
 
 
 (TODO)
