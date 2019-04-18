@@ -20,6 +20,7 @@ Colection-Jedi-v1.4.0.zip: Colección para este cuaderno técnico. Descargar e i
   * [Configuración como pin de salida](#configuraci%C3%B3n-como-pin-de-salida)
   * [Trabajando con pines de Entrada/salida](#trabajando-con-pines-de-es)
 * [Entrada/salida en Icestudio](#entradasalida-en-icestudio)
+  * [Bloque InOut](#bloque-inout)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
