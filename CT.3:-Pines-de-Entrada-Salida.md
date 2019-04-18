@@ -22,6 +22,7 @@ Colection-Jedi-v1.4.0.zip: Colección para este cuaderno técnico. Descargar e i
 * [Entrada/salida en Icestudio](#entradasalida-en-icestudio)
   * [Bloque InOut](#bloque-inout)
   * [Bloque inout-right](#bloque-inout-right)
+* [Ejemplos de entrada](#ejemplos-de-entrada)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
