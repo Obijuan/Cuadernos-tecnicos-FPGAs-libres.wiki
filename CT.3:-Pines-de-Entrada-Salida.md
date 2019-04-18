@@ -119,6 +119,12 @@ El bloque InOut-right es **exactamente igual** que el **Inout**, pero con el **p
 
 ## Ejemplos de entrada
 
+Vamos con los **experimentos**. Empezamos por lo que ya conocemos: usar un **pin como entrada**
+
+### Ejemplo 1: Pin de entrada. Configuración automática
+
+
+
 (TODO)
 
 
