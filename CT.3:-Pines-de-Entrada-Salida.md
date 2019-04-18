@@ -103,6 +103,8 @@ En icestudio tenemos acceso a las señales **din**, **dout** y **oe** a través 
 
 ### Bloque InOut
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/pines-io-11.png)
+
 (Dibujo)
 
 (TODO)
