@@ -23,6 +23,7 @@ Colection-Jedi-v1.4.0.zip: Colección para este cuaderno técnico. Descargar e i
   * [Bloque InOut](#bloque-inout)
   * [Bloque inout-right](#bloque-inout-right)
 * [Ejemplos de entrada](#ejemplos-de-entrada)
+  * [Ejemplo 1: Pin de entrada. Configuración automática](#ejemplo-1-pin-de-entrada-configuraci%C3%B3n-autom%C3%A1tica)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
