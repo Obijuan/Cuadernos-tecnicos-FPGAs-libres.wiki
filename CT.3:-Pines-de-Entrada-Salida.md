@@ -80,7 +80,7 @@ Para que un pin se configure como **salida**, se conecta **dout** al pin a trav�
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/pines-io-08.png)
 
-Cuando en nuestro circuito conectamos un cable a una **salida**, el **sintetizador** lo conecta internamente a la **señal dout** del **bloque PIO** asociado a ese **pin** y activa la **señal oe**. El circuito no tiene que hacer nada con dout ni con oe
+Cuando en nuestro circuito conectamos un cable a una **salida**, el **sintetizador** lo conecta internamente a la **señal dout** del **bloque PIO** asociado a ese **pin** y activa la **señal oe**. El circuito no tiene que hacer nada con dout ni con oe. Todo lo gestiona el sintetizador
 
 ### Trabajando con pines de E/S
 
