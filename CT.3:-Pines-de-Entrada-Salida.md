@@ -95,7 +95,7 @@ Para leer desde el exterior (pin de entrada) debe **desactivarse oe**. Lo que en
 
 En este **ejemplo**, se activa el pin como salida (oe=1) y se envía primero un **0** y luego un **1** por **dout**. Estos valores salen por el pin hacia el **exterior**. Pero también **se reciben por din**. Normalmente cuando el circuito envía al exterior se ignora lo que llega por din
 
-## Bloque in-out
+## Entrada/salida en Icestudio
 
 (TODO)
 
