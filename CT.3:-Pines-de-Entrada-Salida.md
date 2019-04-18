@@ -91,10 +91,13 @@ Para trabajar con **pines de E/S** es necesario que nuestro circuito, de forma e
 
 Para leer desde el exterior (pin de entrada) debe **desactivarse oe**. Lo que entra por el pin le llega a nuestro circuito por **din**. El caso de salida es ligeramente diferente. Al activar oe, los datos de dout se sacan por el **pin**, pero también entran por din. Es la lógica del circuito la que debe interpretar correctamente los datos. Cuando está como salida, lo que llegue por din se debe ignorar
 
-(TODO)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/pines-io-10.png)
+
+En este **ejemplo**, se activa el pin como salida (oe=1) y se envía primero un **0** y luego un **1** por **dout**. Estos valores salen por el pin hacia el **exterior**. Pero también **se reciben por din**. Normalmente cuando el circuito envía al exterior se ignora lo que llega por din
 
 ## Bloque in-out
 
+(TODO)
 
 
 # Autor
