@@ -107,6 +107,8 @@ El bloque InOut está disponible en la **colección Jedi 1.4.0** en el **menú P
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/pines-io-11.png)
 
+El resto de puertos ya los conocemos: **dout** para sacar bits, **oe** para habilitar la salida y **din** para recibir bits. En realidad InOut representa un **bloque PIO**, aunque sólo con los puertos necesarios para trabajar con entrada/salida (El bloque PIO real tiene más cosas)
+
 
 (TODO)
 
