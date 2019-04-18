@@ -76,7 +76,13 @@ Por defecto, cuando hacemos un circuito que accede a las entradas (sólo modo en
 
 ### Configuración como pin de salida
 
-(Dibujo)
+Para que un pin se configure como **salida**, se conecta **dout** al pin a través de la puerta tri-estado (bajando el puente levadizo). Se hace poniendo **oe** a **1**. Todos los bits enviados por dout salen al exterior del chip
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/pines-io-08.png)
+
+Cuando en nuestro circuito conectamos un cable a una **salida**, el **sintetizador** lo conecta internamente a la **señal dout** del **bloque PIO** asociado a ese **pin** y activa la **señal oe**. El circuito no tiene que hacer nada con dout ni con oe
+
+### Trabajando con pines de E/S
 
 (TODO)
 
