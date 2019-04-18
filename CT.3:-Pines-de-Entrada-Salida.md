@@ -85,6 +85,10 @@ Cuando en nuestro circuito conectamos un cable a una **salida**, el **sintetizad
 
 ### Trabajando con pines de E/S
 
+Para trabajar con **pines de E/S** es necesario que nuestro circuito, de forma explícita, **tome el control** de las señales **dout**, **din** y **oe**. Ahora el sintetizador no lo configurará por nosotros, sino que es el propio circuito el que debe decidir cuándo configurar el pin como salida y cuándo como entrada
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/pines-io-09.png)
+
 (TODO)
 
 ## Bloque in-out
