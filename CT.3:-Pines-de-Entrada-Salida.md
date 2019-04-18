@@ -116,6 +116,7 @@ El bloque InOut-right es **exactamente igual** que el **Inout**, pero con el **p
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/pines-io-12.png)
 
+## Ejemplos de entrada
 
 (TODO)
 
