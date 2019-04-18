@@ -60,7 +60,9 @@ Las FPGAs tienen unos **bloques especializados** en entrada/salida que están ju
 
 En cada **bloque PIO** hay una **puerta tri-estado** para que los pines sean de **entrada/salida**. En la familia ice40 **sólo** hay puertas **tri-estado** en esos bloques y **NO** en el interior. Por eso sólo se pueden usar para salir hacia el exterior y no en otras partes de nuestros diseños
 
+Este es un **esquema simplificado** del **interior** de un **PIO**. Hay más cosas, pero nos centraremos sólo en lo relativo a los pines de E/S. Nuestros circuitos sacan los bits a enviar hacia el exterior por **dout**. Con **oe** bajamos el puente levadizo. Y por **din** llegan los datos del exterior
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/pines-io-06.png)
 
 (TODO)
 
