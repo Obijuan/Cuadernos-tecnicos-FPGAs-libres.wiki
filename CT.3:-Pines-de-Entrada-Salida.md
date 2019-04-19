@@ -132,6 +132,8 @@ Lo que nos interesa en este ejemplo es el la **entrada**. El **sintetizador** co
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/ejemplos-02.png)
 
+### Ejemplo 2: Pin de entrada. Configuración manual
+
 (TODO)
 
 
