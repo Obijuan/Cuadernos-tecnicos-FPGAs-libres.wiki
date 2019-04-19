@@ -135,6 +135,16 @@ Lo que nos interesa en este ejemplo es el la **entrada**. El **sintetizador** co
 
 ### Ejemplo 2: Pin de entrada. Configuración manual
 
+El **pin D13** lo configuramos **manualmente** como **entrada** sin más que añadir el **bloque InOut**. Conectamos su entrada **pin** a la entrada **D13**, **oe** a **0**, **din** a la entrada de nuestro circuito (en este ejemplo al controlador del pulsador) y **dout** lo dejamos **desconectado**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/ejemplos-03.png)
+
+Este circuito es **equivalente** al **ejemplo 1** (consume los mismos recursos), pero lo hemos configurado nosotros. El bloque InOut es **especial** (por eso es amarillo) y debe estar asociado siempre a un **pin real**. Si conectamos cualquier otra cosa que no sea un **pin real**, a su **entrada pin**, obtendremos el siguiente **error**:
+
+```
+SB_IO PACKAGE_PIN not connected to toplevel port
+```
+
 (TODO)
 
 
