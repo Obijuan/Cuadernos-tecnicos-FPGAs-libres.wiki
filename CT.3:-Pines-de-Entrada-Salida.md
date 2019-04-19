@@ -151,7 +151,21 @@ Imaginemos que en nuestro circuito queremos **negar** la entrada. Si colocamos l
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/ejemplos-05.png)
 
+## Ejemplo de salida
+
+(Todo)
+
 ### Ejemplo 3: Pin de salida. Configuración automática
+
+(Circuito de ejemplo: Parpadeo a 1Hz)  
+(Dibujo del interior de la fpga con el bloque PIO)  
+
+### Ejemplo 4: Pin de salida. Configuración manual
+
+(Circuito usando InOut)  
+(Circuito usando InOut-right)  
+
+## Ejemplos de Entrada/Salida
 
 (TODO)
 
