@@ -139,11 +139,17 @@ El **pin D13** lo configuramos **manualmente** como **entrada** sin más que añ
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/ejemplos-03.png)
 
-Este circuito es **equivalente** al **ejemplo 1** (consume los mismos recursos), pero lo hemos configurado nosotros. El bloque InOut es **especial** (por eso es amarillo) y debe estar asociado siempre a un **pin real**. Si conectamos cualquier otra cosa que no sea un **pin real**, a su **entrada pin**, obtendremos el siguiente **error**:
+Este circuito es **equivalente** al **ejemplo 1** (consume los mismos recursos), pero lo hemos configurado nosotros. El bloque InOut es **especial** (por eso es amarillo) y debe estar asociado siempre a un **pin real**
+
+Si conectamos cualquier otra cosa que no sea un **pin real**, a su **entrada pin**, obtendremos el siguiente **error**:
 
 ```
 SB_IO PACKAGE_PIN not connected to toplevel port
 ```
+
+Imaginemos que en nuestro circuito queremos **negar** la entrada. Si colocamos la **puerta NOT** a continuación del bloque entrada... se producirá el **error**. ¡Es incorrecto! El bloque InOut es un **bloque PIO**, y está asociado **SIEMPRE** a un **pin físico**. Por lo que a su entrada pin debe conectarse bien a un bloque de entrada o de salida
+
+(Dibujo circuito de error)
 
 (TODO)
 
