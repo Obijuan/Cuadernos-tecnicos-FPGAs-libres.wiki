@@ -149,7 +149,9 @@ SB_IO PACKAGE_PIN not connected to toplevel port
 
 Imaginemos que en nuestro circuito queremos **negar** la entrada. Si colocamos la **puerta NOT** a continuación del bloque entrada... se producirá el **error**. ¡Es incorrecto! El bloque InOut es un **bloque PIO**, y está asociado **SIEMPRE** a un **pin físico**. Por lo que a su entrada pin debe conectarse bien a un bloque de entrada o de salida
 
-(Dibujo circuito de error)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/ejemplos-05.png)
+
+### Ejemplo 3: Pin de salida. Configuración automática
 
 (TODO)
 
