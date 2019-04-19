@@ -151,7 +151,7 @@ Imaginemos que en nuestro circuito queremos **negar** la entrada. Si colocamos l
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/ejemplos-05.png)
 
-## Ejemplo de salida
+## Ejemplos de salida
 
 (Todo)
 
