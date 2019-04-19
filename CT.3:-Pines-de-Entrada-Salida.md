@@ -154,7 +154,7 @@ Imaginemos que en nuestro circuito queremos **negar** la entrada. Si colocamos l
 
 ## Ejemplos de salida
 
-(Todo)
+Vamos a hacer los **experimentos** para configurar un **pin** como **salida**
 
 ### Ejemplo 3: Pin de salida. Configuración automática
 
@@ -169,7 +169,6 @@ Imaginemos que en nuestro circuito queremos **negar** la entrada. Si colocamos l
 ## Ejemplos de Entrada/Salida
 
 (TODO)
-
 
 # Autor
 
