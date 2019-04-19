@@ -130,8 +130,7 @@ Usaremos este circuito de **ejemplo**. La entrada está conectada a un **pulsado
 
 Lo que nos interesa en este ejemplo es el la **entrada**. El **sintetizador** conecta la **señal din** del bloque **PIO** del **pin D13** a la entrada de nuestro circuito, y coloca un **0** en **oe** para **configurarlo como entrada**. Nuestro circuito no tiene que gestionar nada
 
-(Dibujo del circuito real sintetizado con el PIO)
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/ejemplos-02.png)
 
 (TODO)
 
