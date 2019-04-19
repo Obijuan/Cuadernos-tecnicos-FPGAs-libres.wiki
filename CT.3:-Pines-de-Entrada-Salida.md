@@ -126,9 +126,9 @@ Vamos con los **experimentos**. Empezamos por lo que ya conocemos: usar un **pin
 
 Usaremos este circuito de **ejemplo**. La entrada está conectada a un **pulsador externo** en **D13**. Al apretarse se captura un '1' en el biestable D y se enciende un LED interno de la placa
 
-(Circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/ejemplos-01.png)
 
-Lo que nos interesa en este ejemplo es el la entrada...
+Lo que nos interesa en este ejemplo es el la entrada. El sintetizador...
 
 (Dibujo del circuito real sintetizado con el PIO)
 
