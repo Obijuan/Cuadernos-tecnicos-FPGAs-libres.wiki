@@ -220,6 +220,10 @@ El circuito lo podemos **mejorar** añadiendo una **puerta AND** y una **NOT** p
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-05.png)
 
+Lo **cargamos** y lo **probamos**. Funciona igual que antes, pero ahora, al configurarlo como salida, sólo parpadea el **LED externo**. El LED7 se enciende sólo cuando está configurado como entrada y apretamos el pulsador
+
+[![Click to see the youtube video](http://img.youtube.com/vi/lk3DXxOkG80/0.jpg)](https://www.youtube.com/watch?v=lk3DXxOkG80)
+
 (TODO)
 
 # Autor
