@@ -203,7 +203,9 @@ Ahora reconvertimos el ejemplo anterior para usar un **único pin** como entrada
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-03.png)
 
-El circuito que usa el pin D13 como entrada/salida es el siguiente:  
+El circuito es el siguiente. Cuando el **switch externo** está a **0**, el pin está configurado como **entrada**. Al apretarse el pulsador se emite un **pulso** por **LED7**. Si switch está a **1**, el pin está configurado como **salida** y se hace parpadear el **LED externo** a 1Hz  
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-04.png)
 
 (Circuito)
 
