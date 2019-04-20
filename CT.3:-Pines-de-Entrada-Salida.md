@@ -269,8 +269,7 @@ Lo **cargamos** y lo **probamos**. En este **vídeo** se muestra su funcionamien
 
 # Créditos y agradecimientos
 
-(TODO)
-* Salvador Tropea
+* El bloque InOut está basado en el realizado por **Salvador Tropea**. ¡Muchas gracias!
 
 # Enlaces
 
