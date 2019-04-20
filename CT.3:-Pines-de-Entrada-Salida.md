@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/Portada/CT3-portada.png)
 
 # Descripción
 
