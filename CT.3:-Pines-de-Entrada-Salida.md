@@ -205,11 +205,11 @@ Nos sirve como reparso para ver las **dos formas** de **configuración**. El **p
 
 Ahora reconvertimos el ejemplo anterior para usar un **único pin** como entrada o salida. Usaremos un **interruptor externo** para establecer el **sentido del pin**: entrada o salida. El proceso lo haremos **manualmente**, cambiando el cable de **D13** para conectar al **LED** o al **pulsador**:
 
-([05-inout-test-02.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/examples/05-inout-test-02.ice))
-
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-03.png)
 
 El circuito es el siguiente. Cuando el **switch externo** está a **0**, el pin está configurado como **entrada**. Al apretarse el pulsador se emite un **pulso** por **LED7**. Si switch está a **1**, el pin está configurado como **salida** y se hace parpadear el **LED externo** a 1Hz  
+
+([05-inout-test-02.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/examples/05-inout-test-02.ice))
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-04.png)
 
