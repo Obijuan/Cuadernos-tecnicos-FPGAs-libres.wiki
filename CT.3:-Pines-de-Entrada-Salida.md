@@ -209,8 +209,11 @@ El circuito es el siguiente. Cuando el **switch externo** está a **0**, el pin 
 
 Lo **cargamos** y lo **probamos**. Inicialmente **D13** está configurado como **entrada**. Apretamos el pulsador para probarlo, y vemos que el LED7 luce. **D13 es una entrada**. Ahora lo conectamos al LED externo y cambiamos el switch para configurarlo como salida. Vemos cómo el LED parpadea a 1 Hz. **D13 es una salida**
 
-(video)
+[![Click to see the youtube video](http://img.youtube.com/vi/lk3DXxOkG80/0.jpg)](https://www.youtube.com/watch?v=lk3DXxOkG80)
 
+Observamos que cuando está **configurado** como salida, se **encienden** los **dos LEDs**: el externo y el LED7 interno. Es es porque al configurarse como salida, **dout** se saca por el **pin**, pero también **entra por din**. Es resposabilidad de nuestro circuito **gestionar** esto
+
+### Ejemplo 7: Entrada/salida. Pulsador y LED. Versión 2
 
 
 (TODO)
