@@ -196,7 +196,9 @@ Nos sirve como reparso para ver las **dos formas** de **configuración**. El **p
 
 [![Click to see the youtube video](http://img.youtube.com/vi/0dvEx5gt4TM/0.jpg)](https://www.youtube.com/watch?v=0dvEx5gt4TM)
 
-Ahora reconvertimos el ejemplo para usar un único pin como entrada o salida. Usaremos un interruptor externo para establecer el sentido del pin: entrada o salida. El proceso lo haremos manualmente, cambiando el cable de D13 para conectar al LED o al pulsador:
+### Ejemplo 6: Entrada/salida. Pulsador y LED
+
+Ahora reconvertimos el ejemplo anterior para usar un **único pin** como entrada o salida. Usaremos un **interruptor externo** para establecer el **sentido del pin**: entrada o salida. El proceso lo haremos **manualmente**, cambiando el cable de **D13** para conectar al **LED** o al **pulsador**:
 
 (Escenario 2)
 
