@@ -207,7 +207,9 @@ El circuito es el siguiente. Cuando el **switch externo** está a **0**, el pin 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-04.png)
 
-(Circuito)
+Lo **cargamos** y lo **probamos**. Inicialmente **D13** está configurado como **entrada**. Apretamos el pulsador para probarlo, y vemos que el LED7 luce. **D13 es una entrada**. Ahora lo conectamos al LED externo y cambiamos el switch para configurarlo como salida. Vemos cómo el LED parpadea a 1 Hz. **D13 es una salida**
+
+(video)
 
 
 
