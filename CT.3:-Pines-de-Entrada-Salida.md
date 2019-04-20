@@ -222,7 +222,7 @@ El circuito lo podemos **mejorar** añadiendo una **puerta AND** y una **NOT** p
 
 Lo **cargamos** y lo **probamos**. Funciona igual que antes, pero ahora, al configurarlo como salida, sólo parpadea el **LED externo**. El LED7 se enciende sólo cuando está configurado como entrada y apretamos el pulsador
 
-[![Click to see the youtube video](http://img.youtube.com/vi/lk3DXxOkG80/0.jpg)](https://www.youtube.com/watch?v=lk3DXxOkG80)
+[![Click to see the youtube video](http://img.youtube.com/vi/2JyYJ-wF1JI/0.jpg)](https://www.youtube.com/watch?v=2JyYJ-wF1JI)
 
 (TODO)
 
