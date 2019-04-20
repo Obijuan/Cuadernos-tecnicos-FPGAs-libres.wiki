@@ -178,6 +178,12 @@ Este circuito es **equivalente** al ejemplo 3 (consume los mismos recursos), per
 
 ## Ejemplos de Entrada/Salida
 
+Veremos ejemplos de configuración de un **pin bidireccional**, comportándose bien como entrada o como salida. Usaremos el **pin D13**, un **pulsador externo** de entrada y un **LED externo** para la salida
+
+### Ejemplo 5: Entrada/salida independiente
+
+Partimos de un ejemplo usando **dos circuitos en paralelo**, cada uno con su propio **pin**. Un circuito que hace parpadear el **LED** conectado a **D13** (Salida) y otro que emite un **pulso** en el **LED7** al apretar el **pulsador** conectado a **D12** (entrada)
+
 (TODO)
 
 # Autor
