@@ -227,7 +227,14 @@ Lo **cargamos** y lo **probamos**. Funciona igual que antes, pero ahora, al conf
 
 ### Ejemplo 8: Pin bidireccional entre dos circuitos
 
-**Comunicaremos** dos circuitos muy simples, en ambas direcciones, usando un **único cable externo**. Cada circuito saca por un **LED** lo que recibe por su **pin**, cuando está configurado como **entrada**, y envía una señal **periódica** cuando está configurado como **salida**. Mediante un **interruptor externo** configuramos el **sentido de la comunicación**: Del circuito 1 al 2, ó del circuito 2 al 1
+**Comunicaremos** dos circuitos muy simples, en ambas direcciones, usando un **único cable externo**. Cada circuito saca por un **LED** lo que recibe por su **pin**, cuando está configurado como **entrada**, y envía una señal **periódica** cuando está configurado como **salida**. Mediante un **interruptor externo** configuramos el **sentido de la comunicación**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-06.png)
+
+Al poner el **interruptor** a **1**, el **sentido de la comunicación** cambia: El circuito 2 envía al circuito 1:
+
+
+
 
 (Dibujo)
 
