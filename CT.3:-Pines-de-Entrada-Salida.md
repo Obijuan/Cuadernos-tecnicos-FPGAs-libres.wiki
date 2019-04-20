@@ -163,7 +163,7 @@ Vamos a hacer los **experimentos** para configurar un **pin** como **salida**
 
 Usaremos el **ejemplo** clásico de **parpadeo** de un LED externo. Colocamos un corazón conectado al **pin D13**, donde se conecta el **LED**
 
-((03-pin-salida-test-1.ice)[https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/examples/03-pin-salida-test-1.ice])
+([03-pin-salida-test-1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/examples/03-pin-salida-test-1.ice))
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/ejemplos-06.png)
 
