@@ -241,6 +241,12 @@ Los circuitos podrían estar situados físicamente en FPGAs diferente, pero por 
 
 El **interruptor externo** se conecta a las **señales oe** de los pines, pero usando una **puerta not** para que estén siempre en **estado diferentes**: si uno es de entrada, el otro es de salida y vice-versa
 
+Este es el **escenario** de pruebas. El **cable violeta** es el que une el circuito 1 con el 2, a través de los pines **D13** y **D0**
+
+(Escenario)
+
+(Vídeo)
+
 (TODO)
 
 # Autor
