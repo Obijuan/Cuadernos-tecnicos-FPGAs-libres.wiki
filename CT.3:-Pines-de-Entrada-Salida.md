@@ -243,7 +243,7 @@ El **interruptor externo** se conecta a las **señales oe** de los pines, pero u
 
 Este es el **escenario** de pruebas. El **cable violeta** es el que une el circuito 1 con el 2, a través de los pines **D13** y **D0**
 
-(Escenario)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-09.png)
 
 (Vídeo)
 
