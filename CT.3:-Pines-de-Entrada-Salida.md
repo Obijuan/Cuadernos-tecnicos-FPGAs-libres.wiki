@@ -170,8 +170,11 @@ El **sintetizador** añade automáticamente un **bloque PIO** configurado como *
 
 ### Ejemplo 4: Pin de salida. Configuración manual
 
+El **pin D13** lo configuramos **manualmente** como **salida** sin más que añadir el **bloque InOut-right**. Conectamos su entrada **pin** al bloque salida **D13**, **oe** a **1** y conectamos el corazón a **dout**. La señal **din** la dejamos desconectada
+
+(Esquema)
+
 (Circuito usando InOut)  
-(Circuito usando InOut-right)  
 
 ## Ejemplos de Entrada/Salida
 
