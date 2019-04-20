@@ -216,6 +216,7 @@ Observamos que cuando está **configurado** como salida, se **encienden** los **
 
 ### Ejemplo 7: Entrada/salida. Pulsador y LED. Versión 2
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-05.png)
 
 (TODO)
 
