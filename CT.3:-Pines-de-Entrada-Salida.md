@@ -194,7 +194,7 @@ Nos sirve como reparso para ver las **dos formas** de **configuración**. El **p
 
 **Cargamos** el circuito y lo **probamos**. Los dos circuitos funcionan en paralelo, sin ningún problema. El LED parpadea a **1Hz** y al apretar el pulsador se emite un **pulso** en **LED7**. Cada uno con su propio pin.
 
-(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi/0dvEx5gt4TM/0.jpg)](https://www.youtube.com/watch?v=0dvEx5gt4TM)
 
 Ahora reconvertimos el ejemplo para usar un único pin como entrada o salida. Usaremos un interruptor externo para establecer el sentido del pin: entrada o salida. El proceso lo haremos manualmente, cambiando el cable de D13 para conectar al LED o al pulsador:
 
