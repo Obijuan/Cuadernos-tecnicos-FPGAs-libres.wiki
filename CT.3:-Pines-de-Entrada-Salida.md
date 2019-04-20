@@ -188,7 +188,7 @@ Partimos de un ejemplo usando **dos circuitos en paralelo**, cada uno con su pro
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-01.png)
 
-Nos sirve como reparso para ver las dos formas de configuración. El pin D13 se configura manualmente como salida, usando el bloque inout-right. El pin D12 se ha configurado como entrada automáticamente (lo hace el sintetizador). El escenario que usaremos es el siguiente:
+Nos sirve como reparso para ver las **dos formas** de **configuración**. El **pin D13** se configura **manualmente** como **salida**, usando el bloque **inout-right**. El **pin D12** se ha **configurado automáticamete** como entrada  (lo hace el sintetizador). El **escenario** que usaremos es el siguiente:
 
 (foto escenario)
 
