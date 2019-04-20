@@ -223,6 +223,8 @@ Observamos que cuando está **configurado** como salida, se **encienden** los **
 
 El circuito lo podemos **mejorar** añadiendo una **puerta AND** y una **NOT** para **deshabilitar** din cuando el pin está configura de salida. En ese caso, din será siempre 0. Pero si está configura como entrada, por din llegará lo que entre por D13: 1 si el pulsador está apretado y 0 no lo está
 
+([06-inout-test-03.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/examples/06-inout-test-03.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-05.png)
 
 Lo **cargamos** y lo **probamos**. Funciona igual que antes, pero ahora, al configurarlo como salida, sólo parpadea el **LED externo**. El LED7 se enciende sólo cuando está configurado como entrada y apretamos el pulsador
