@@ -201,7 +201,7 @@ Nos sirve como reparso para ver las **dos formas** de **configuración**. El **p
 
 Ahora reconvertimos el ejemplo anterior para usar un **único pin** como entrada o salida. Usaremos un **interruptor externo** para establecer el **sentido del pin**: entrada o salida. El proceso lo haremos **manualmente**, cambiando el cable de **D13** para conectar al **LED** o al **pulsador**:
 
-(Escenario 2)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-03.png)
 
 El circuito que usa el pin D13 como entrada/salida es el siguiente:  
 
