@@ -28,6 +28,7 @@ Colection-Jedi-v1.4.0.zip: Colección para este cuaderno técnico. Descargar e i
 * [Ejemplos de salida](#ejemplos-de-salida)
   * [Ejemplo 3: Pin de salida. Configuración automática](#ejemplo-3-pin-de-salida-configuraci%C3%B3n-autom%C3%A1tica)
   * [Ejemplo 4: Pin de salida. Configuración manual](#ejemplo-4-pin-de-salida-configuraci%C3%B3n-manual)
+* [Ejemplos de Entrada/Salida](#ejemplos-de-entradasalida)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
