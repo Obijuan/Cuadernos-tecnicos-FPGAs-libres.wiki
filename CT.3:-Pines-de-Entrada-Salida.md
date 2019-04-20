@@ -216,6 +216,8 @@ Observamos que cuando está **configurado** como salida, se **encienden** los **
 
 ### Ejemplo 7: Entrada/salida. Pulsador y LED. Versión 2
 
+El circuito lo podemos **mejorar** añadiendo una **puerta AND** y una **NOT** para **deshabilitar** din cuando el pin está configura de salida. En ese caso, din será siempre 0. Pero si está configura como entrada, por din llegará lo que entre por D13: 1 si el pulsador está apretado y 0 no lo está
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-05.png)
 
 (TODO)
