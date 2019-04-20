@@ -159,6 +159,8 @@ Vamos a hacer los **experimentos** para configurar un **pin** como **salida**
 
 ### Ejemplo 3: Pin de salida. Configuración automática
 
+Usaremos el **ejemplo** clásico de **parpadeo** de un LED externo. Colocamos un corazón conectado al **pin D13**, donde se conecta el **LED**
+
 (Circuito de ejemplo: Parpadeo a 1Hz)  
 (Dibujo del interior de la fpga con el bloque PIO)  
 
