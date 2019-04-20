@@ -175,6 +175,8 @@ El **sintetizador** añade automáticamente un **bloque PIO** configurado como *
 
 El **pin D13** lo configuramos **manualmente** como **salida** sin más que añadir el **bloque InOut-right**. Conectamos su entrada **pin** al bloque salida **D13**, **oe** a **1** y conectamos el corazón a **dout**. La señal **din** la dejamos desconectada
 
+([04-pin-salida-test-2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/examples/04-pin-salida-test-2.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/ejemplos-08.png)
 
 Este circuito es **equivalente** al ejemplo 3 (consume los mismos recursos), pero lo hemos **configurado** nosotros. El **bloque InOut-right** es **especial** (por eso es amarillo) y debe estar asociado siempre a un **pin real**. Si lo conectamos a otro bloque, nos saldrá el **error** mostrado en el ejemplo 2
