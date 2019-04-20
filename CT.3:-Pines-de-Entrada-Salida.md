@@ -235,6 +235,11 @@ Al poner el **interruptor** a **1**, el **sentido de la comunicación** cambia: 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-07.png)
 
+Los circuitos podrían estar situados físicamente en FPGAs diferente, pero por comodidad se meten en la misma. El **circuito 1** envía una **señal de 10Hz**, y el **circuito** 2 de **4Hz**. Cuando están configurados como entrada muestran lo recibido por los **LEDs 7** y **0** respectivamente
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-08.png)
+
+El **interruptor externo** se conecta a las **señales oe** de los pines, pero usando una **puerta not** para que estén siempre en **estado diferentes**: si uno es de entrada, el otro es de salida y vice-versa
 
 (TODO)
 
