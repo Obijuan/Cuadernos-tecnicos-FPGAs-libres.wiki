@@ -231,12 +231,10 @@ Lo **cargamos** y lo **probamos**. Funciona igual que antes, pero ahora, al conf
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-06.png)
 
-Al poner el **interruptor** a **1**, el **sentido de la comunicación** cambia: El circuito 2 envía al circuito 1:
+Al poner el **interruptor** a **1**, el **sentido de la comunicación** cambia: El circuito 2 envía al circuito 1. Para ello se cambian de estado las señales **oe** de sus pines
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-07.png)
 
-
-
-(Dibujo)
 
 (TODO)
 
