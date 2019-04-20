@@ -185,6 +185,26 @@ Veremos ejemplos de configuración de un **pin bidireccional**, comportándose b
 
 Partimos de un ejemplo usando **dos circuitos en paralelo**, cada uno con su propio **pin**. Un circuito que hace parpadear el **LED** conectado a **D13** (Salida) y otro que emite un **pulso** en el **LED7** al apretar el **pulsador** conectado a **D12** (entrada)
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-01.png)
+
+Nos sirve como reparso para ver las dos formas de configuración. El pin D13 se configura manualmente como salida, usando el bloque inout-right. El pin D12 se ha configurado como entrada automáticamente (lo hace el sintetizador). El escenario que usaremos es el siguiente:
+
+(foto escenario)
+
+Cargamos el circuito y lo probamos. Los dos circuitos funcionan en paralelo, sin ningún problema. El LED parpadea a 1Hz y al apretar el pulsador se emite un pulso en LED7. Cada uno con su propio pin.
+
+(Vídeo)
+
+Ahora reconvertimos el ejemplo para usar un único pin como entrada o salida. Usaremos un interruptor externo para establecer el sentido del pin: entrada o salida. El proceso lo haremos manualmente, cambiando el cable de D13 para conectar al LED o al pulsador:
+
+(Escenario 2)
+
+El circuito que usa el pin D13 como entrada/salida es el siguiente:  
+
+(Circuito)
+
+
+
 (TODO)
 
 # Autor
