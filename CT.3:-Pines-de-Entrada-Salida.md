@@ -247,7 +247,7 @@ Este es el **escenario** de pruebas. El **cable violeta** es el que une el circu
 
 Lo **cargamos** y lo **probamos**. En este **vídeo** se muestra su funcionamiento. Inicialmente el circuito 1 envía al 2 una señal de 4Hz, por lo que el LED7 parpadea a esta frecuencia. Al cambiar el sentido, es el circuito 2 el que envía al 1 una señal de 10Hz, que se muestra por el LED0. Si quietamos el cable de conexión, el LED deja de parpadear: no hay comunicación entre ambos circuitos
 
-[![Click to see the youtube video](http://img.youtube.com/vi/2JyYJ-wF1JI/0.jpg)](https://www.youtube.com/watch?v=2JyYJ-wF1JI)
+[![Click to see the youtube video](http://img.youtube.com/vi/-iBshkTBxhU/0.jpg)](https://www.youtube.com/watch?v=-iBshkTBxhU)
 
 # Autor
 
