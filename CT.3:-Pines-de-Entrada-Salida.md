@@ -161,7 +161,10 @@ Vamos a hacer los **experimentos** para configurar un **pin** como **salida**
 
 Usaremos el **ejemplo** clásico de **parpadeo** de un LED externo. Colocamos un corazón conectado al **pin D13**, donde se conecta el **LED**
 
-(Circuito de ejemplo: Parpadeo a 1Hz)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/ejemplos-06.png)
+
+El **sintetizador** añade automáticamente un **bloque PIO** configurado como **salida**, en el que la señal **oe** se pone a **1** y la salida del corazón la conecta a **dout**. La señal **din** se deja sin conectar. Nuestro circuito no ha tenido que gestionar nada
+  
 (Dibujo del interior de la fpga con el bloque PIO)  
 
 ### Ejemplo 4: Pin de salida. Configuración manual
