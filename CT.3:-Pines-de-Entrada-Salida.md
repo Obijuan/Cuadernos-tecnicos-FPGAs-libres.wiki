@@ -224,6 +224,8 @@ Lo **cargamos** y lo **probamos**. Funciona igual que antes, pero ahora, al conf
 
 [![Click to see the youtube video](http://img.youtube.com/vi/2JyYJ-wF1JI/0.jpg)](https://www.youtube.com/watch?v=2JyYJ-wF1JI)
 
+### Ejemplo 8: Pin bidireccional entre dos circuitos
+
 (TODO)
 
 # Autor
