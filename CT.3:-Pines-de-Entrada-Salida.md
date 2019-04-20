@@ -32,7 +32,7 @@ Colection-Jedi-v1.4.0.zip: Colección para este cuaderno técnico. Descargar e i
   * [Ejemplo 5: entrada-salida independientes](#ejemplo-5-entradasalida-independiente)
   * [Ejemplo 6: entrada-salida. Pusador y LED](#ejemplo-6-entradasalida-pulsador-y-led)
   * [Ejemplo 7: entrada-salida. Pulsador y LED. Versión 2](#ejemplo-7-entradasalida-pulsador-y-led-versi%C3%B3n-2)
-  * [Ejemplo 8: Pin bidirecciona entre dos circuitos](#ejemplo-8-pin-bidireccional-entre-dos-circuitos)
+  * [Ejemplo 8: Pin bidireccional entre dos circuitos](#ejemplo-8-pin-bidireccional-entre-dos-circuitos)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
