@@ -2,11 +2,9 @@
 
 # Descripción
 
-TODO
+Los **pines** de la FPGA se pueden configurar como **entradas**, **salidas** o **entrada/salida**. La configuración **bidireccional** de los pines es muy importante para implementar controladores de buses, como por ejemplo el I2C, 1-wire, LCDs, etc. Aprenderemos cómo configurarlos en Icestudio
 
 # Colección
-
-(TODO)
 
 Colection-Jedi-v1.4.0.zip: Colección para este cuaderno técnico. Descargar e instalar 
 
