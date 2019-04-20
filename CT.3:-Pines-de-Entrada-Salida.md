@@ -190,9 +190,9 @@ Partimos de un ejemplo usando **dos circuitos en paralelo**, cada uno con su pro
 
 Nos sirve como reparso para ver las **dos formas** de **configuración**. El **pin D13** se configura **manualmente** como **salida**, usando el bloque **inout-right**. El **pin D12** se ha **configurado automáticamete** como entrada  (lo hace el sintetizador). El **escenario** que usaremos es el siguiente:
 
-(foto escenario)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/inout-02.png)
 
-Cargamos el circuito y lo probamos. Los dos circuitos funcionan en paralelo, sin ningún problema. El LED parpadea a 1Hz y al apretar el pulsador se emite un pulso en LED7. Cada uno con su propio pin.
+**Cargamos** el circuito y lo **probamos**. Los dos circuitos funcionan en paralelo, sin ningún problema. El LED parpadea a **1Hz** y al apretar el pulsador se emite un **pulso** en **LED7**. Cada uno con su propio pin.
 
 (Vídeo)
 
