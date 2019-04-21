@@ -6,7 +6,7 @@ Los **pines** de la FPGA se pueden configurar como **entradas**, **salidas** o *
 
 # Colección
 
-Colection-Jedi-v1.4.0.zip: Colección para este cuaderno técnico. Descargar e instalar 
+[Colection-Jedi-v1.4.0.zip](https://github.com/FPGAwars/Collection-Jedi/archive/v1.4.0.zip): Colección para este cuaderno técnico. Descargar e instalar 
 
 # Contenido
 
