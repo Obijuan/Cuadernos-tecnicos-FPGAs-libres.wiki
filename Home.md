@@ -12,7 +12,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 |-------|---------|
 | 1 | [Unidad de PWM de frecuencia aproximada](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.1:-Unidad-de-PWM-de-frecuencia-aproximada)    |
 | 2 | [VGA retro: Puesta en marcha. MonsterLED](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.2:-VGA-Retro:-Puesta-en-marcha.-MonsterLED)  |
-| 3 | [Pines de Entrada/salida](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.3:-Pines-de-Entrada-Salida) (En construcción...)
+| 3 | [Pines de Entrada/salida](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.3:-Pines-de-Entrada-Salida)  |
 |   | SPI esclavo (Control desde Arduino. Ej. control MonsterLED-vga |
 |   | SPI Máster |
 |   | Memoria Flash serie |
