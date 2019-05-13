@@ -18,7 +18,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
 
 ## Introducción
 
--Bloque para el brillo del LED. Entrada fija: Actualización constante
+-Bloque para el brillo del LED.  Entrada fija: Actualización constante  
   -256 niveles
 
 (TODO)
