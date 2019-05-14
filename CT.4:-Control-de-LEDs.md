@@ -25,6 +25,8 @@ En este cuadernos vamos a **aprender** sobre **bloques específicos** para traba
 
 (Animación)
 
+(para aprender bien sobre vídeo y visualización hay que dominar primero los LEDs!)  
+
 -Bloque para el brillo del LED.  Entrada fija: Actualización constante  
   -256 niveles
 
