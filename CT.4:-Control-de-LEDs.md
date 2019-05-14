@@ -18,6 +18,8 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
 
 ## Introducción
 
+Los **LEDs** los utilizamos muchísimo en **electrónica digital** para mostrar el **estado** de las **señañes digitales** de baja frecuencia. Cuando la señal está a **1**, el LED se enciende, y cuando está a **0** se **apaga**. En el **cuaderno técnico** sobre **PWM** vimos cómo variar su intensidad
+
 -Bloque para el brillo del LED.  Entrada fija: Actualización constante  
   -256 niveles
 
