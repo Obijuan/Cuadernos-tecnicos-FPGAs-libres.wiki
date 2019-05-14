@@ -18,7 +18,11 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
 
 ## Introducción
 
-Los **LEDs** los utilizamos muchísimo en **electrónica digital** para mostrar el **estado** de las **señañes digitales** de baja frecuencia. Cuando la señal está a **1**, el LED se enciende, y cuando está a **0** se **apaga**. En el **cuaderno técnico** sobre **PWM** vimos cómo variar su intensidad
+Los **LEDs** los utilizamos muchísimo en **electrónica digital** para mostrar el **estado** de las **señañes digitales** de baja frecuencia. Cuando la señal está a **1**, el LED se enciende, y cuando está a **0** se **apaga**. En el [cuaderno técnico sobre PWM](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.1:-Unidad-de-PWM-de-frecuencia-aproximada) aprendimos a variar su intensidad
+
+En este cuadernos vamos a **aprender** sobre **bloques específicos** para trabajar con los **LEDs** de manera "analógica", fijando su intensidad a **valores constantes** y haciéndola variar para conseguir **efectos de desvanecimiento** (*fade out*) o **fundido** (*fade in*)
+
+(Animación)
 
 -Bloque para el brillo del LED.  Entrada fija: Actualización constante  
   -256 niveles
