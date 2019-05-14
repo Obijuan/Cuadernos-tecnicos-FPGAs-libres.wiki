@@ -23,6 +23,8 @@ Los **LEDs** los utilizamos muchísimo en **electrónica digital** para mostrar 
 
 En este cuadernos vamos a **aprender** sobre **bloques específicos** para trabajar con los **LEDs** de manera "analógica", fijando su intensidad a **valores constantes** y haciéndola variar para conseguir **efectos de desvanecimiento** (*fade out*) o **fundido** (*fade in*)
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-01.gif)
+
 (Animación)
 
 (para aprender bien sobre vídeo y visualización hay que dominar primero los LEDs!)  
