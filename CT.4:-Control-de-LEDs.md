@@ -13,6 +13,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
 * [Introducción](#introducci%C3%B3n)
 * [Agrupando LEDs](#agrupando-leds)
   * [Ejemplo 1: Un LED brillando a su máxima intesidad](#ejemplo-1-un-led-brillando-a-su-m%C3%A1xima-intesidad)
+  * [Ejemplo 2-1: rupo de dos leds a su máxima intesidad](#ejemplo-2-1-grupo-de-dos-leds-a-su-m%C3%A1xima-intesidad)
 * TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
