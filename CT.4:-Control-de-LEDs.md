@@ -48,6 +48,10 @@ Para crear un **grupo de dos LEDs**, no hay más que usar **dos pines** de salid
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-04.png)
 
+Lo **cargamos** y **probamos**. No hay nada espcial: Los dos LEDs, 0 y 1, se encienden con su **máxima intensidad**. Estos ejemplos ya los conocemos y hemos hecho muchos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-05.jpg)
+
 (TODO)
 
 
