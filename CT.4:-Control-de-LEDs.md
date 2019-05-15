@@ -55,6 +55,15 @@ Lo **cargamos** y **probamos**. No hay nada espcial: Los dos LEDs, 0 y 1, se enc
 
 ### Ejemplo 2-2: Grupo de dos LEDs, con bloque multiplicador de cables
 
+(Hacer bloque multiplicador de 1 a 2-bus)  
+(Circuito)  
+
+(Grupo de 8 LEDs: máxima intensidad)  
+
+
+(Estableciendo el brillo)  
+(--Bloque brillo. 256 niveles)  
+(Ejemplo: 4 grupos de 2 leds, a diferentes niveles
 (TODO)
 
 
