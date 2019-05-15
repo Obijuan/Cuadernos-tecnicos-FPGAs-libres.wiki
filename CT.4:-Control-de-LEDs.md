@@ -36,7 +36,12 @@ Las pruebas las haremos con los **8 LEDs internos** de la **Alhambra II**. Para 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-02.png)
 
-(Foto con LED encendido)
+Al **cargarlo** en la placa vemos que el **LED0** permanece encendido, luciendo a su **máxima intensidad**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-03.jpg)
+
+### Ejemplo 2-1: Grupo de dos LEDs, a su máxima intesidad
+
 (TODO)
 
 
