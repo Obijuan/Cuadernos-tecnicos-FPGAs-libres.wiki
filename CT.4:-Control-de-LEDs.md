@@ -28,6 +28,14 @@ En este cuadernos vamos a **aprender** sobre **bloques específicos** para traba
 
 ## Agrupando LEDs
 
+Las pruebas las haremos con los **8 LEDs internos** de la **Alhambra II**. Para apreciar mejor las intensidades del brillo, **agruparemos LEDs adyacentes** para construir un **LED mayor**
+
+### Ejemplo 1: Un LED brillando a su máxima intesidad
+
+ Comenzamos por lo que ya conocemos: encender un único LED a su **máxima intesidad**. El hola mundo de toda la vida :-)
+
+(Circuito)  
+(Foto con LED encendido)
 (TODO)
 
 
