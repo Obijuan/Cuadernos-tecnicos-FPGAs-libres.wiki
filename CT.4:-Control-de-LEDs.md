@@ -52,6 +52,8 @@ Lo **cargamos** y **probamos**. No hay nada espcial: Los dos LEDs, 0 y 1, se enc
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-05.jpg)
 
+### Ejemplo 2-2: Grupo de dos LEDs, con bloque duplicador
+
 (TODO)
 
 
