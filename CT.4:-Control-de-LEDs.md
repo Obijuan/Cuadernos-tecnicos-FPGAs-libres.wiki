@@ -25,6 +25,14 @@ En este cuadernos vamos a **aprender** sobre **bloques específicos** para traba
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-01.gif)
 
+## Agrupando LEDs
+
+(TODO)
+
+
+## TODO
+(TODO)
+
 (para aprender bien sobre vídeo y visualización hay que dominar primero los LEDs!)  
 
 -Bloque para el brillo del LED.  Entrada fija: Actualización constante  
