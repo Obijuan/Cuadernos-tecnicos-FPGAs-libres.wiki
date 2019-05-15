@@ -44,7 +44,7 @@ Al **cargarlo** en la placa vemos que el **LED0** permanece encendido, luciendo 
 
 ### Ejemplo 2-1: Grupo de dos LEDs, a su máxima intesidad
 
-Para crear un **grupo de dos LEDs**, no hay más que usar **dos pines** de salida para la conexió de los LEDs y **un cable** que se **bifurque en dos**. El control del grupo lo hacemos con un **único bit**, que llega a ambos LEDs. El estado del grupo de define este bit
+Para crear un **grupo de dos LEDs**, no hay más que usar **dos pines** de salida para la conexió de los LEDs y **un cable** que se **bifurque en dos**. El control del grupo lo hacemos con un **único bit**, que llega a ambos LEDs. El estado del grupo lo define este bit
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-04.png)
 
