@@ -34,7 +34,8 @@ Las pruebas las haremos con los **8 LEDs internos** de la **Alhambra II**. Para 
 
  Comenzamos por lo que ya conocemos: encender un único LED a su **máxima intesidad**. El hola mundo de toda la vida :-)
 
-(Circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-02.png)
+
 (Foto con LED encendido)
 (TODO)
 
