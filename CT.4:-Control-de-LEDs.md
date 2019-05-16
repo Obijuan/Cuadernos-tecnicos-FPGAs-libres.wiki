@@ -72,6 +72,8 @@ Este es el mismo ejemplo, pero con un **grupo de 8 LEDs**. Se encienden todos lo
 
 (Foto)  
 
+### Ejemplo 4: Parpadeo de un grupo de 8 LEDs
+
 (TODO)
 
 
