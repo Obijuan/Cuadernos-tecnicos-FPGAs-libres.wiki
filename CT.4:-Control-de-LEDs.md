@@ -70,7 +70,9 @@ Este es el mismo ejemplo, pero con un **grupo de 8 LEDs**. Se encienden todos lo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-08.png)
 
-(Foto)  
+Lo **cargamos** y lo **probamos**. Los **8 LEDs** se encienden
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-09.jpg)
 
 ### Ejemplo 4: Parpadeo de un grupo de 8 LEDs
 
