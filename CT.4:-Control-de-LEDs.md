@@ -66,7 +66,13 @@ Es un **circuito pasivo**, en el que entra un **cable** y se sacan **varios cabl
 
 ### Ejemplo 3: Grupo de ocho LEDs, con bloque multiplicador de cables
 
-(Grupo de 8 LEDs: máxima intensidad)  
+Este es el mismo ejemplo, pero con un **grupo de 8 LEDs**. Se encienden todos los LEDs con su **máxima intensidad**, y se usa un **bloque multiplicador de cables de 8 bits**, con salida de bus. Disponible en **Varios/Bus/8_bits/mult-1-8-bus**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-08.png)
+
+(Foto)  
+
+(TODO)
 
 
 (Estableciendo el brillo)  
