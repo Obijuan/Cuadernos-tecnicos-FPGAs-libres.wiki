@@ -77,6 +77,12 @@ Lo **cargamos** y lo **probamos**. Los **8 LEDs** se encienden
 
 ### Ejemplo 4: Parpadeo de un grupo de 8 LEDs
 
+Si ahora queremos que **parpadeen**, colocamos un **corazón** para bombear los bits, exactamente igual que hacemo cuando hay sólo un LED. Las intensidades de los 8 LED varían entre la máxima y la mínima (apagados)
+
+(Dibujo circuito)  
+
+(Vídeo del funcionamiento)
+
 (TODO)
 
 
