@@ -16,6 +16,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
   * [Ejemplo 2-1: Grupo de dos leds a su máxima intesidad](#ejemplo-2-1-grupo-de-dos-leds-a-su-m%C3%A1xima-intesidad)
   * [Ejemplo 2-2: Grupo de dos leds, con bloque multiplicador de cables](#ejemplo-2-2-grupo-de-dos-leds-con-bloque-multiplicador-de-cables)
   * [Ejemplo 3: Grupo de 8 leds, con bloque multiplicador de cables](#ejemplo-3-grupo-de-ocho-leds-con-bloque-multiplicador-de-cables)
+  * [Ejemplo 4: Parpadeo de un grupo de 8 LEDs](#ejemplo-4-parpadeo-de-un-grupo-de-8-leds)
 * TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
