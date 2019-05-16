@@ -63,6 +63,8 @@ Es un **circuito pasivo**, en el que entra un **cable** y se sacan **varios cabl
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-06.png)
 
+### Ejemplo 3: Grupo de ocho LEDs, con bloque multiplicador de cables
+
 (Grupo de 8 LEDs: máxima intensidad)  
 
 
