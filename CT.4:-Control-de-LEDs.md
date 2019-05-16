@@ -79,7 +79,7 @@ Lo **cargamos** y lo **probamos**. Los **8 LEDs** se encienden
 
 Si ahora queremos que **parpadeen**, colocamos un **corazón** para bombear los bits, exactamente igual que hacemo cuando hay sólo un LED. Las intensidades de los 8 LED varían entre la máxima y la mínima (apagados)
 
-(Dibujo circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-10.png)
 
 (Vídeo del funcionamiento)
 
