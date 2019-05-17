@@ -103,17 +103,14 @@ La salida del bloque es una **señal PWM**, de frecuencia **46.9KHz**. Estas se�
 
 (TODO)
 
-(Ejemplo: 6 grupos de 2 leds, a diferentes niveles
-(TODO)
+(Ejemplo 6: 2 grupos de 4 leds, a diferentes niveles, para jugar con el cambio manual de la constante comparándolo con el valor máximo)
 
+(Ejemplo 7: 4 grupos de 2 LEDs: degradado) 
 
 ## TODO
 (TODO)
 
 (para aprender bien sobre vídeo y visualización hay que dominar primero los LEDs!)  
-
--Bloque para el brillo del LED.  Entrada fija: Actualización constante  
-  -256 niveles
 
 (TODO)
 
