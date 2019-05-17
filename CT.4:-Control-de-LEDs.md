@@ -94,12 +94,15 @@ Para establecer el **nivel de brillo** de un **LED** usamos el bloque **brillo-L
 
 La salida del bloque es una **señal PWM**, de frecuencia **46.9KHz**. Estas señales ya las estudiamos. Se puede encontrar más información sobre ellas en el [cuadérno técnico 1: Unidad de PWM de frecuencia aproximada](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.1:-Unidad-de-PWM-de-frecuencia-aproximada)
 
+### Ejemplo 5: Grupo de 8 LEDs con brillo bajo
 
-(Ejemplo 5: Grupo de 8 LEDs con brillo bajo)
+(circuito)  
+
+(Foto brillo bajo)
 
 (TODO)
 
-(Ejemplo: 4 grupos de 2 leds, a diferentes niveles
+(Ejemplo: 6 grupos de 2 leds, a diferentes niveles
 (TODO)
 
 
