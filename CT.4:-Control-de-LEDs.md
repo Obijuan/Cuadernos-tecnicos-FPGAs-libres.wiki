@@ -101,6 +101,7 @@ En este ejemplo encendemos un **grupo de 8 LEDs** a la intensidad 20 de 255. Uti
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-02.png)
 
+Lo **cargamos** y lo **probamos**. Podemos apreciar cómo efectivamente **los LEDs lucen mucho menos**, aunque en la foto no se aprecia tan bien como en vivo
 
 (Foto brillo bajo)
 
