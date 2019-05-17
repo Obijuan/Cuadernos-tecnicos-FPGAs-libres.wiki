@@ -114,13 +114,11 @@ Ahora encendemos **dos grupos de 4 LEDS**, a diferentes intensidades para compar
 
 Lo **cargamos** y lo **probamos**. Efectivamente se aprecia claramente la **diferencia de intensidades**. Y en vivo todavía más
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-05.jpg)
+
+### Ejemplo 7: 4 grupos de 2 LEDs. Degradado
+
 (TODO)
-
-(Ejemplo 6: 2 grupos de 4 leds, a diferentes niveles, para jugar con el cambio manual de la constante comparándolo con el valor máximo)
-
-(Mediciones??)
-
-(Ejemplo 7: 4 grupos de 2 LEDs: degradado) 
 
 (Ejemplo 8: Control del brillo desde el PC)  
 
