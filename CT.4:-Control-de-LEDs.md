@@ -81,6 +81,10 @@ Si ahora queremos que **parpadeen**, colocamos un **corazón** para bombear los 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-10.png)
 
+[![Click to see the youtube video](http://img.youtube.com/vi/sk0gQUX3FF4/0.jpg)](https://www.youtube.com/watch?v=sk0gQUX3FF4)
+
+
+
 (Vídeo del funcionamiento)
 
 (TODO)
