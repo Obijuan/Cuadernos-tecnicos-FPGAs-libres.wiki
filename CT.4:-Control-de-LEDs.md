@@ -17,6 +17,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
   * [Ejemplo 2-2: Grupo de dos leds, con bloque multiplicador de cables](#ejemplo-2-2-grupo-de-dos-leds-con-bloque-multiplicador-de-cables)
   * [Ejemplo 3: Grupo de 8 leds, con bloque multiplicador de cables](#ejemplo-3-grupo-de-ocho-leds-con-bloque-multiplicador-de-cables)
   * [Ejemplo 4: Parpadeo de un grupo de 8 LEDs](#ejemplo-4-parpadeo-de-un-grupo-de-8-leds)
+* [Estableciendo el brillo de los LEDs](#estableciendo-el-brillo-de-los-leds)
 * TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
