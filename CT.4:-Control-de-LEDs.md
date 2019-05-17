@@ -123,6 +123,10 @@ En este ejemplo colocamos **4 grupos de 2 LEDs** para hacer un **degradado de la
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-06.png)
 
+Lo **cargamos** y lo **probamos**. Ahí podemos ver nuestro degradado. Se aprecian perfectamente los 4 niveles de intesidad
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-07.jpg)
+
 (TODO)
 
 (Ejemplo 8: Control del brillo desde el PC)  
