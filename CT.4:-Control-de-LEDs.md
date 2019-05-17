@@ -112,6 +112,7 @@ Ahora encendemos **dos grupos de 4 LEDS**, a diferentes intensidades para compar
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-04.png)
 
+Lo **cargamos** y lo **probamos**. Efectivamente se aprecia claramente la **diferencia de intensidades**. Y en vivo todavía más
 
 (TODO)
 
