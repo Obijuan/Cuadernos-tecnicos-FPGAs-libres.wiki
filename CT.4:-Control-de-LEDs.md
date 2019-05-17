@@ -105,7 +105,19 @@ La salida del bloque es una **señal PWM**, de frecuencia **46.9KHz**. Estas se�
 
 (Ejemplo 6: 2 grupos de 4 leds, a diferentes niveles, para jugar con el cambio manual de la constante comparándolo con el valor máximo)
 
+(Mediciones??)
+
 (Ejemplo 7: 4 grupos de 2 LEDs: degradado) 
+
+(Ejemplo 8: Control del brillo desde el PC)  
+
+(Brillo animado: desvanecimientos y fundidos)  
+(Bloque Brillo-change)
+
+(Ejemplo 9: Animación del brillo con pulsador, por nivel)  
+(Ejemplo 10: Animación del brillo con pulsador, con memoria)  
+(Ejemplo 11: 8 LEDs pulsantes)  
+(Ejemplo 12: Animaciones...)
 
 ## TODO
 (TODO)
