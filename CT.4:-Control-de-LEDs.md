@@ -119,6 +119,10 @@ Lo **cargamos** y lo **probamos**. Efectivamente se aprecia claramente la **dife
 
 ### Ejemplo 7: 4 grupos de 2 LEDs. Degradado
 
+En este ejemplo colocamos **4 grupos de 2 LEDs** para hacer un **degradado de la intensidad**, pasando desde la más **alta** a una **baja** con dos intensidades intermedias. Simplemente para apreciar esta diferencia en las intensidades
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-06.png)
+
 (TODO)
 
 (Ejemplo 8: Control del brillo desde el PC)  
