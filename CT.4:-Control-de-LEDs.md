@@ -19,6 +19,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
   * [Ejemplo 4: Parpadeo de un grupo de 8 LEDs](#ejemplo-4-parpadeo-de-un-grupo-de-8-leds)
 * [Estableciendo el brillo de los LEDs](#estableciendo-el-brillo-de-los-leds)
   * [Ejemplo 5: Grupo de 8 LEDs con brillo bajo](#ejemplo-5-grupo-de-8-leds-con-brillo-bajo)
+  * [Ejemplo 6: Dos grupos de 4 LEDs, a diferentes niveles](#ejemplo-6-dos-grupo-de-4-leds-a-diferentes-niveles)
 * TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
