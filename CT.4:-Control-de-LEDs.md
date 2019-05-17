@@ -110,7 +110,8 @@ Lo **cargamos** y lo **probamos**. Podemos apreciar cómo efectivamente **los LE
 
 Ahora encendemos **dos grupos de 4 LEDS**, a diferentes intensidades para compararlos. Los 4 LEDs superiores los ponemos a **250** y los 4 inferiores a **40**. Como estamos haciendo hardware, los circuitos de control de la intesidad funcionan en paralelo
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-03.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-04.png)
+
 
 (TODO)
 
