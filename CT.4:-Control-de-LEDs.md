@@ -134,11 +134,13 @@ Repetimos el experimento pero aplicando **8 intensidades** diferentes a los **8 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-08.png)
 
-(Foto)
+Lo **cargamos** y lo **probamos**. ¡Ahí tenemos nuestro degradado! ¡Mola! 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-10.png)
+
+### Ejemplo 9: Control del brillo desde el PC
 
 (TODO)
-
-(Ejemplo 8: Control del brillo desde el PC)  
 
 (Brillo animado: desvanecimientos y fundidos)  
 (Bloque Brillo-change)
