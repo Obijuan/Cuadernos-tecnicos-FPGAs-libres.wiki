@@ -97,7 +97,10 @@ La salida del bloque es una **señal PWM**, de frecuencia **46.9KHz**. Estas se�
 
 ### Ejemplo 5: Grupo de 8 LEDs con brillo bajo
 
-(circuito)  
+En este ejemplo encendemos un **grupo de 8 LEDs** a la intensidad 20 de 255. Utilizamos un **bloque constante** de **8 bits** para introducir el número 20 a la entrada del **bloque brillo-LED**, y su salida la enviamos al grupo de LEDs
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-02.png)
+
 
 (Foto brillo bajo)
 
