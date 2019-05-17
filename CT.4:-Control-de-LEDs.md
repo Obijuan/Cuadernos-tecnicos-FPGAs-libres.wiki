@@ -88,9 +88,16 @@ Lo **cargamos** y lo **probamos**. En este vídeo se muestra el resultado. Los 8
 
 ## Estableciendo el brillo de los LEDs
 
+Para establecer el **nivel de brillo** de un **LED** usamos el bloque **brillo-LED** que está disponible en el menú **Varios/LED/Brillo**. En la entrada especificamos el valor del brillo: **0** apagado, y **255** intensidad máxima. La salida se conecta directamente al LED (o grupo de LEDs)
+
+(Dibujo del bloque)
+
+La salida del bloque es una **señal PWM**, de frecuencia **46.9KHz**. Estas señales ya las estudiamos. Se puede encontrar más información sobre ellas en el [cuadérno técnico 1: Unidad de PWM de frecuencia aproximada](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.1:-Unidad-de-PWM-de-frecuencia-aproximada)
+
+(Ejemplo 5: Grupo de 8 LEDs con brillo bajo)
+
 (TODO)
 
-(--Bloque brillo. 256 niveles)  
 (Ejemplo: 4 grupos de 2 leds, a diferentes niveles
 (TODO)
 
@@ -118,7 +125,7 @@ Lo **cargamos** y lo **probamos**. En este vídeo se muestra el resultado. Los 8
 
 # Créditos y agradecimientos
 
-* TODO
+* TODO. Dibujo del LED: fritzing
 
 # Enlaces
 
