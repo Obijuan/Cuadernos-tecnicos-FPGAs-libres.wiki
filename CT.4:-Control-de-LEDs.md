@@ -126,7 +126,7 @@ La salida del bloque es una **señal PWM**, de frecuencia **46.9KHz**. Estas se�
 
 # Créditos y agradecimientos
 
-* Dibujo del LED del bloque brillo-LED: Tomado del [repositorio de Fritzing](https://github.com/fritzing/fritzing-parts/tree/master/svg/core/breadboard)
+* Dibujo del LED del bloque brillo-LED: Tomado del [repositorio de Fritzing](https://github.com/fritzing/fritzing-parts/tree/master/svg/core/breadboard), disponible bajo licencia: [Creative Commons Attribution-ShareALike 3.0 Unported](http://creativecommons.org/licenses/by-sa/3.0/ )
 
 # Enlaces
 
