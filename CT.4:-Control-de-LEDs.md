@@ -90,7 +90,7 @@ Lo **cargamos** y lo **probamos**. En este vídeo se muestra el resultado. Los 8
 
 Para establecer el **nivel de brillo** de un **LED** usamos el bloque **brillo-LED** que está disponible en el menú **Varios/LED/Brillo**. En la entrada especificamos el valor del brillo: **0** apagado, y **255** intensidad máxima. La salida se conecta directamente al LED (o grupo de LEDs)
 
-(Dibujo del bloque)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-01.png)
 
 La salida del bloque es una **señal PWM**, de frecuencia **46.9KHz**. Estas señales ya las estudiamos. Se puede encontrar más información sobre ellas en el [cuadérno técnico 1: Unidad de PWM de frecuencia aproximada](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.1:-Unidad-de-PWM-de-frecuencia-aproximada)
 
