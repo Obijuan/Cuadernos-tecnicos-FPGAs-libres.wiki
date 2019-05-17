@@ -130,7 +130,7 @@ Lo **cargamos** y lo **probamos**. Ahí podemos ver nuestro degradado. Se apreci
 
 ### Ejemplo 8: Degradado de intensidad en 8 LEDs
 
-Repetimos el experimento pero aplicando **8 intensidades** diferentes a los **8 LEDs**, desde 255 hasta 32, en decrementos de **32** niveles. Tenemos **8 unidades de PWM en paralelo** mola, y en hardware lo hacemos muy fácilmente, simplemente con copy & paste :-)
+Repetimos el experimento pero aplicando **8 intensidades** diferentes a los **8 LEDs**, desde 255 hasta 32, en decrementos de **32** niveles. Tener **8 unidades de PWM en paralelo** mola, y en hardware lo hacemos muy fácilmente, simplemente con copy & paste :-)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-08.png)
 
