@@ -137,7 +137,7 @@ Repetimos el experimento pero aplicando **8 intensidades** diferentes a los **8 
 
 Lo **cargamos** y lo **probamos**. ¡Ahí tenemos nuestro degradado! ¡Mola! 
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-10.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-10.jpg)
 
 ### Ejemplo 9: Control del brillo desde el PC
 
