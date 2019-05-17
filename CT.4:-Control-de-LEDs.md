@@ -21,6 +21,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
   * [Ejemplo 5: Grupo de 8 LEDs con brillo bajo](#ejemplo-5-grupo-de-8-leds-con-brillo-bajo)
   * [Ejemplo 6: Dos grupos de 4 LEDs, a diferentes niveles](#ejemplo-6-dos-grupo-de-4-leds-a-diferentes-niveles)
   * [Ejemplo 7: Cuatro grupos de 2 LEDs. Degradado](#ejemplo-7-4-grupos-de-2-leds-degradado)
+  * [Ejemplo 8: ]()
 * TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
@@ -131,7 +132,7 @@ Lo **cargamos** y lo **probamos**. Ahí podemos ver nuestro degradado. Se apreci
 
 Repetimos el experimento pero aplicando **8 intensidades** diferentes a los **8 LEDs**, desde 255 hasta 32, en decrementos de **32** niveles. Tenemos **8 unidades de PWM en paralelo** mola, y en hardware lo hacemos muy fácilmente, simplemente con copy & paste :-)
 
-(Circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-08.png)
 
 (Foto)
 
