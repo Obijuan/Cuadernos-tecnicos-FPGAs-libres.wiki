@@ -206,7 +206,13 @@ En este **circuito** hacemos un **encendido progresivo** y **desvanecimiento** s
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-18.png)
 
-(gráfica)
+En esta figura se muestra la señal de brillo de LED cuando se introduce una consiga que varía. Se parte del reposo, con el LED al brillo mínimo (0). En t0 la consigna es 1, por lo que empieza a incrementarse el brillo. Al cabo de un tiempo T se alcanza el máximo
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-19.png)
+
+El LED sigue con este brillo máximo hasta que en t1 la consigna pasa a 0, por lo que el LED empieza a desvanecerse. Pero en t2, antes de alcanzarse el brillo mínimo, la consigna se pone a 1 otra vez, por lo que se incremeta de nuevo hasta llegar otra vez al máximo. Finalmete en t3 la consigna es otra vez 0 y al cabo del tiempo T se apaga el LED  
+
+Lo **cargamos** y lo **probamos**. En este **vídeo** se muestra en funcionamiento. La **consigna** la controlamos con el **pulsador SW1**
 
 (Vídeo)  
 
