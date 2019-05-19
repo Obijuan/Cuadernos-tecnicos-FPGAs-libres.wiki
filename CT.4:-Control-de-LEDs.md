@@ -162,7 +162,7 @@ Ahora vamos a conectar un **potenciómetro** para establecer el nivel de brillo 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-14.png)
 
-(TODO)
+En el **circuito de ejemplo** colocamos el **bloque ADC** para leer el valor del **potenciómetro** conectado al canal 0 (A0) del **conversor Analógico-digital** y la muestra la usamos directamente para establecer el brillo con el bloque brillo-LED
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-13.png)
 
