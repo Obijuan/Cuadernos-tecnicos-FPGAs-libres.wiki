@@ -191,6 +191,10 @@ Inicialmente el bloque se encuentra en el **nivel mínimo**. Por su **entrada** 
 
 ### Ejemplo 11: Encendido progresivo
 
+En este **ejemplo** hacemos un **encendido progresivo** (fundido o fade-in) de un **grupo de 8 LEDs**. Se pasa de estar los **LEDs apagados** a su **máxima luminosidad** en un tiempo de **1 segundo**, usando el bloque **brillo-gradual**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-17.png)
+
 (TODO)
 
 (Brillo animado: desvanecimientos y fundidos)  
