@@ -173,6 +173,8 @@ Lo **cargamos** y lo **probamos**. En este vídeo lo vemos en funcionamiento. El
 
 ## Variando el brillo en los LEDs: Desvanecimientos y fundidos
 
+Si enviamos **continuamente** diferentes valores de la **intesidad de brillo**, logramos los **efectos de fundido** y **desvanecimiento**. Con el primero el LED se va **encendiendo** progresivamente y con el segundo **apagando**. Aprenderemos a usar el **bloque brillo-gradual** 
+
 (TODO)
 
 (Brillo animado: desvanecimientos y fundidos)  
