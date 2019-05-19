@@ -182,6 +182,8 @@ El **bloque brillo-gradual** genera una **transición** entre los dos niveles de
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-15.png)
 
+El valor del parámetro **Max** por defecto es de **255** (máxima intensidad) y el del parámetro **Min** de **0** (apagado). El bloque está disponible en el **menú Varios/LED/Brillo-gradual**
+
 (TODO)
 
 (Brillo animado: desvanecimientos y fundidos)  
