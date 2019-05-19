@@ -170,7 +170,7 @@ Lo **cargamos** y lo **probamos**. En este vídeo lo vemos en funcionamiento. El
 
 [![Click to see the youtube video](http://img.youtube.com/vi/lrbrXNKPSzA/0.jpg)](https://www.youtube.com/watch?v=lrbrXNKPSzA)
 
-## TODO
+## Variando el brillo en los LEDs
 
 (TODO)
 
