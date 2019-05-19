@@ -145,7 +145,7 @@ Una forma muy rápida de **probar** los diferentes **niveles de brillo** es **en
 
 Este **circuito de ejemplo** recibe un byte con el **nivel de brillo** desde PC por el puerto serie y lo deposita en la entrada del **bloque Brillo-LED** para establecer el brillo de un **grupo de 8 LEDs**
 
-(Circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-11.png)
 
 (TODO)
 
