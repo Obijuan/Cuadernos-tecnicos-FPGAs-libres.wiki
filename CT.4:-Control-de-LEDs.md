@@ -166,7 +166,7 @@ En el **circuito de ejemplo** colocamos el **bloque ADC** para leer el valor del
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-13.png)
 
-Lo **cargamos** y lo **probamos**. En este vídeo lo vemos en funcionamiento. El brillo varía según cómo giramos el potenciómetro
+Lo **cargamos** y lo **probamos**. En este vídeo lo vemos en funcionamiento. El brillo varía según cómo giramos el **potenciómetro**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/lrbrXNKPSzA/0.jpg)](https://www.youtube.com/watch?v=lrbrXNKPSzA)
 
