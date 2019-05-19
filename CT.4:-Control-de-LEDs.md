@@ -141,7 +141,7 @@ Lo **cargamos** y lo **probamos**. ¡Ahí tenemos nuestro degradado! ¡Mola!
 
 ### Ejemplo 9: Control del brillo desde el PC
 
-Una forma muy rápida de **probar** los diferentes **niveles de brillo** es **enviarlos desde el PC** a través del puerto serie. En los ejemplos utilizaremos el terminal [Script Communicator](https://github.com/szieke/ScriptCommunicator_serial-terminal) que permite enviar número en decinal y que aprendimos a menejar en el [tutorial 30 sobre el puerto serie](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie)
+Una forma muy rápida de **probar** los diferentes **niveles de brillo** es **enviarlos desde el PC** a través del **puerto serie**. En los ejemplos utilizaremos el terminal [Script Communicator](https://github.com/szieke/ScriptCommunicator_serial-terminal) que permite enviar **números en decinal**. Lo aprendimos a menejar en el [tutorial 30 sobre el puerto serie](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie)
 
 (TODO)
 
