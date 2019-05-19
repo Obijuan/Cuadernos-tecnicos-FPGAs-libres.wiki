@@ -153,6 +153,8 @@ Desde el **Script Communicator** enviamos los distintos **valores de la intensid
 
 **Cargamos** y **probamos** el circuito. En este **vídeo** lo vemos en funcionamiento. Se envían los valores 10, 20, 50, 100, 150, 255 y 0
 
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 (TODO)
 
 (Brillo animado: desvanecimientos y fundidos)  
