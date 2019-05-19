@@ -221,7 +221,6 @@ Lo **cargamos** y lo **probamos**. En este **vídeo** se muestra en funcionamien
 
 (TODO)
 
-(Ejemplo 13: Animación del brillo con pulsador, con memoria)  
 (Ejemplo 14: 8 LEDs pulsantes)  
 (Ejemplo 15: Animaciones...)
 
