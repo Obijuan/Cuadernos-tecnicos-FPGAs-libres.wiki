@@ -199,6 +199,8 @@ Lo **cargamos** y lo **probamos**. Vemos que el encendido es progresivo. Cada ve
 
 [![Click to see the youtube video](http://img.youtube.com/vi/4Jc9NF6SWOI/0.jpg)](https://www.youtube.com/watch?v=4Jc9NF6SWOI)
 
+### Ejemplo 12: Fundido y desvanecimiento con pulsador
+
 (TODO)
 
 (Ejemplo 12: Animación del brillo con pulsador, por nivel)  
