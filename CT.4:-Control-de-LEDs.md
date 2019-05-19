@@ -143,6 +143,10 @@ Lo **cargamos** y lo **probamos**. ¡Ahí tenemos nuestro degradado! ¡Mola!
 
 Una forma muy rápida de **probar** los diferentes **niveles de brillo** es **enviarlos desde el PC** a través del **puerto serie**. En los ejemplos utilizaremos el terminal [Script Communicator](https://github.com/szieke/ScriptCommunicator_serial-terminal) que permite enviar **números en decinal**. Lo aprendimos a menejar en el [tutorial 30 sobre el puerto serie](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie)
 
+Este **circuito de ejemplo** recibe un byte con el **nivel de brillo** desde PC por el puerto serie y lo deposita en la entrada del **bloque Brillo-LED** para establecer el brillo de un **grupo de 8 LEDs**
+
+(Circuito)
+
 (TODO)
 
 (Brillo animado: desvanecimientos y fundidos)  
