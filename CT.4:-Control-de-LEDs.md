@@ -158,19 +158,21 @@ Desde el **Script Communicator** enviamos los distintos **valores de la intensid
 
 ### Ejemplo 10: Control del brillo con un potenciómetro
 
-(TODO)
+(Foto escenario)  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-13.png)
+
+(Vídeo)  
 
 (TODO)
 
 (Brillo animado: desvanecimientos y fundidos)  
 (Bloque Brillo-change)
 
-(Ejemplo 9: Animación del brillo con pulsador, por nivel)  
-(Ejemplo 10: Animación del brillo con pulsador, con memoria)  
-(Ejemplo 11: 8 LEDs pulsantes)  
-(Ejemplo 12: Animaciones...)
+(Ejemplo 11: Animación del brillo con pulsador, por nivel)  
+(Ejemplo 12: Animación del brillo con pulsador, con memoria)  
+(Ejemplo 13: 8 LEDs pulsantes)  
+(Ejemplo 14: Animaciones...)
 
 ## TODO
 (TODO)
