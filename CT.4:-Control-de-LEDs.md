@@ -195,15 +195,16 @@ En este **ejemplo** hacemos un **encendido progresivo** (fundido o fade-in) de u
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-17.png)
 
+Lo **cargamos** y lo **probamos**. Vemos que el encendido es progresivo. Cada vez que apretamos reset se apagan lo LEDs y vuelven a encenderse progresivamente
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 (TODO)
 
-(Brillo animado: desvanecimientos y fundidos)  
-(Bloque Brillo-change)
-
-(Ejemplo 11: Animación del brillo con pulsador, por nivel)  
-(Ejemplo 12: Animación del brillo con pulsador, con memoria)  
-(Ejemplo 13: 8 LEDs pulsantes)  
-(Ejemplo 14: Animaciones...)
+(Ejemplo 12: Animación del brillo con pulsador, por nivel)  
+(Ejemplo 13: Animación del brillo con pulsador, con memoria)  
+(Ejemplo 14: 8 LEDs pulsantes)  
+(Ejemplo 15: Animaciones...)
 
 ## TODO
 (TODO)
