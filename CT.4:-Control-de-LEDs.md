@@ -155,6 +155,8 @@ Desde el **Script Communicator** enviamos los distintos **valores de la intensid
 
 [![Click to see the youtube video](http://img.youtube.com/vi/q_Hn-C2hBlg/0.jpg)](https://www.youtube.com/watch?v=q_Hn-C2hBlg)
 
+### Ejemplo 10: Control del brillo con un potenciómetro
+
 (TODO)
 
 (Brillo animado: desvanecimientos y fundidos)  
