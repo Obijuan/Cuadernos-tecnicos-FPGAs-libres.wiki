@@ -202,9 +202,16 @@ Lo **cargamos** y lo **probamos**. Vemos que el encendido es progresivo. Cada ve
 
 ### Ejemplo 12: Fundido y desvanecimiento con pulsador
 
+En este **circuito** hacemos un **encendido progresivo** y **desvanecimiento** según el estado del **pulsador SW1**. Al apretarlo se empieza a hacer el fundido. Al cabo de **2 segundos** se habrá alcanzado el **brillo máximo**. Al solatarlo se produce el **desvanecimiento**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-18.png)
+
+(gráfica)
+
+(Vídeo)  
+
 (TODO)
 
-(Ejemplo 12: Animación del brillo con pulsador, por nivel)  
 (Ejemplo 13: Animación del brillo con pulsador, con memoria)  
 (Ejemplo 14: 8 LEDs pulsantes)  
 (Ejemplo 15: Animaciones...)
