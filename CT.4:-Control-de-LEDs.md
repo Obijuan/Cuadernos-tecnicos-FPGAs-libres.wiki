@@ -147,6 +147,10 @@ Este **circuito de ejemplo** recibe un byte con el **nivel de brillo** desde PC 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-11.png)
 
+Desde el **Script Communicator** enviamos los distintos **valores de la intensidad**. Escribirmos los valores en **decimal** en la ventana de envío y pulsamos **SEND**. En la parte superior vemos los valores enviados **previamente**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-12.png)
+
 (TODO)
 
 (Brillo animado: desvanecimientos y fundidos)  
