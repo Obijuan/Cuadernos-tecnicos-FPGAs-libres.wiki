@@ -195,9 +195,9 @@ En este **ejemplo** hacemos un **encendido progresivo** (fundido o fade-in) de u
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-17.png)
 
-Lo **cargamos** y lo **probamos**. Vemos que el encendido es progresivo. Cada vez que apretamos reset se apagan lo LEDs y vuelven a encenderse progresivamente
+Lo **cargamos** y lo **probamos**. Vemos que el encendido es progresivo. Cada vez que apretamos **reset** se apagan lo LEDs y vuelven a encenderse progresivamente
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/4Jc9NF6SWOI/0.jpg)](https://www.youtube.com/watch?v=4Jc9NF6SWOI)
 
 (TODO)
 
