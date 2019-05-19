@@ -178,7 +178,7 @@ Si enviamos **continuamente** diferentes valores de la **intesidad de brillo**, 
 
 ### Bloque brillo-gradual
 
-(TODO)
+El **bloque brillo-gradual** genera una **transición** entre los dos niveles de brillo, **máximo** (Max) y **mínimo** (Min), cuya **duración** es de **T** milisegudos. Por la **entrada** se indica el nivel al que transitar: 1 para el máximom y 0 para el mínimo. Por la **salida** se genera la señal PWM que provoca esa transición en el brillo del LED
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-15.png)
 
