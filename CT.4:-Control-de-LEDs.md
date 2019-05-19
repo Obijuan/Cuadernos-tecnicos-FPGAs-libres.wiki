@@ -151,6 +151,8 @@ Desde el **Script Communicator** enviamos los distintos **valores de la intensid
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-12.png)
 
+**Cargamos** y **probamos** el circuito. En este **vídeo** lo vemos en funcionamiento. Se envían los valores 10, 20, 50, 100, 150, 255 y 0
+
 (TODO)
 
 (Brillo animado: desvanecimientos y fundidos)  
