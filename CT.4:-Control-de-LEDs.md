@@ -214,7 +214,9 @@ El LED sigue con este brillo máximo hasta que en t1 la consigna pasa a 0, por l
 
 Lo **cargamos** y lo **probamos**. En este **vídeo** se muestra en funcionamiento. La **consigna** la controlamos con el **pulsador SW1**
 
-(Vídeo)  
+[![Click to see the youtube video](http://img.youtube.com/vi/DPcQ22DkEDg/0.jpg)](https://www.youtube.com/watch?v=DPcQ22DkEDg)
+
+### Ejemplo 13: Fundido y desvanecimiento con pulsador con memoria
 
 (TODO)
 
