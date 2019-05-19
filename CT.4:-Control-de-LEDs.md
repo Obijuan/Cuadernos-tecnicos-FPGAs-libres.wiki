@@ -26,6 +26,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
   * [Ejemplo 10: Control del brillo con un potenciómetro](#ejemplo-10-control-del-brillo-con-un-potenci%C3%B3metro)
 * [Variando el brillo en los LEDs: Desvanecimientos y fundidos](#variando-el-brillo-en-los-leds-desvanecimientos-y-fundidos)
   * [Bloque brillo-gradual](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.4:-Control-de-LEDs#bloque-brillo-gradual)
+  * [Ejemplo 11: Encendido progresivo](#ejemplo-11-encendido-progresivo)
 * TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
