@@ -23,7 +23,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
   * [Ejemplo 7: Cuatro grupos de 2 LEDs. Degradado](#ejemplo-7-4-grupos-de-2-leds-degradado)
   * [Ejemplo 8: Degradado de intensidad en 8 LEDs](#ejemplo-8-degradado-de-intensidad-en-8-leds)
   * [Ejemplo 9: Control del brillo desde el PC](#ejemplo-9-control-del-brillo-desde-el-pc)
-* [Ejemplo 10: Control del brillo con un potenciómetro](#ejemplo-10-control-del-brillo-con-un-potenci%C3%B3metro)
+  * [Ejemplo 10: Control del brillo con un potenciómetro](#ejemplo-10-control-del-brillo-con-un-potenci%C3%B3metro)
 * TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
@@ -157,6 +157,10 @@ Desde el **Script Communicator** enviamos los distintos **valores de la intensid
 [![Click to see the youtube video](http://img.youtube.com/vi/q_Hn-C2hBlg/0.jpg)](https://www.youtube.com/watch?v=q_Hn-C2hBlg)
 
 ### Ejemplo 10: Control del brillo con un potenciómetro
+
+(TODO)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-13.png)
 
 (TODO)
 
