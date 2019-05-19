@@ -158,7 +158,11 @@ Desde el **Script Communicator** enviamos los distintos **valores de la intensid
 
 ### Ejemplo 10: Control del brillo con un potenciómetro
 
-(Foto escenario)  
+Ahora vamos a conectar un **potenciómetro** para establecer el nivel de brillo con él. Este es el **escenario**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-14.png)
+
+(TODO)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-13.png)
 
