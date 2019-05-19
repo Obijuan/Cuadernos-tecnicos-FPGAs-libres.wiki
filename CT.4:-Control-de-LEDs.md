@@ -27,6 +27,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
 * [Variando el brillo en los LEDs: Desvanecimientos y fundidos](#variando-el-brillo-en-los-leds-desvanecimientos-y-fundidos)
   * [Bloque brillo-gradual](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.4:-Control-de-LEDs#bloque-brillo-gradual)
   * [Ejemplo 11: Encendido progresivo](#ejemplo-11-encendido-progresivo)
+  * [Ejemplo 12: Fundido y desvanecimiento con pulsador](#ejemplo-12-fundido-y-desvanecimiento-con-pulsador)
 * TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
