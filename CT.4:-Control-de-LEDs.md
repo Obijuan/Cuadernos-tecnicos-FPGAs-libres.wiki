@@ -223,7 +223,10 @@ Repetimos el circuito anterior pero usando un **pulsador de cambio**, que recuer
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-20.png)
 
-(Vídeo)
+Lo **cargamos** y lo **probamos**. Es una tontería, pero mola mucho :-) No paro de jugar con el pulsador
+
+[![Click to see the youtube video](http://img.youtube.com/vi/Rvd58IDJiPI/0.jpg)](https://www.youtube.com/watch?v=Rvd58IDJiPI)
+
 
 (TODO)
 
