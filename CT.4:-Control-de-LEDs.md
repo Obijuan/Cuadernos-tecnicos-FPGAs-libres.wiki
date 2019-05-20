@@ -219,9 +219,10 @@ Lo **cargamos** y lo **probamos**. En este **vídeo** se muestra en funcionamien
 
 ### Ejemplo 13: Fundido y desvanecimiento con pulsador con memoria
 
-Repetimos el circuito anterior pero usando un **pulsador de cambio**, que recuerda su estado. Esto facilita las pruebas. Al apretar una vez los LEDs se encienden progresivamente. Al apretar una segunda vez se desvanecen
+Repetimos el circuito anterior pero usando un **pulsador de cambio**, que recuerda su estado. Esto facilita las pruebas. Al apretar una vez, los LEDs se **encienden progresivamente**. Al apretar una segunda vez, se **desvanecen**
 
-(Circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-20.png)
+
 (Vídeo)
 
 (TODO)
