@@ -248,6 +248,7 @@ Lo **probamos** en nuestra placa. Este es el resultado. Ahí están los **LEDs l
 (El bloque fade-out)  
 (Ejemplo 16: LEDs con estela)  
 (Animaciones)  
+  (Bloque brillo-led-bus8?)
   (Bloque brillo-gradual-bus8)  
   (Bloque fade-out-bus8)  
   (Ejemplo coche fantástico)
