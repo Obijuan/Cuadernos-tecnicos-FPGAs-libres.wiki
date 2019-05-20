@@ -245,6 +245,7 @@ Lo **probamos** en nuestra placa. Este es el resultado. Ahí están los **LEDs l
 
 ### Ejemplo 15: Dos grupos de 4 LEDs pulsantes
 
+(Apartado de LEDs y buses?)
 (El bloque fade-out)  
 (Ejemplo 16: LEDs con estela)  
 (Animaciones)  
