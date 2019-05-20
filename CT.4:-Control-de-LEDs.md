@@ -230,6 +230,10 @@ Lo **cargamos** y lo **probamos**. Es una tontería, pero mola mucho 😀 No par
 
 ### Ejemplo 14: Grupo de 8 LEDs pulsantes
 
+Si conectamos un **corazón** a la entrada del **bloque brillo-gradual**, conseguimoms el efecto de **LEDs pulsantes**: un parpadeo de los LEDs donde el encendido y el apagado son **progresivos**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-21.png)
+
 (TODO)
 
 (Ejemplo 14: 8 LEDs pulsantes)  
