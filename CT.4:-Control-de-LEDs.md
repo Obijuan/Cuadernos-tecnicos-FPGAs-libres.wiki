@@ -234,7 +234,9 @@ Si conectamos un **corazón** a la entrada del **bloque brillo-gradual**, conseg
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-21.png)
 
-(Grafico evolución de las señal de consiga y brillo de leds)
+La **señal de consiga** es la proveniente del **corazón**: una señal cuadrada con **ciclo de trabajo del 50%**, y **periodo** de **2 segundos**. La señal verde es la evolución del **brillo**, que tarda **500ms** en realizar la transición. En la figura se muestran dos periodos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-22.png)
 
 (Vídeo)
 
