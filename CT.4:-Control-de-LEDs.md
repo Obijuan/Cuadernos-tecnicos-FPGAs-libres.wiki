@@ -245,17 +245,17 @@ Lo **probamos** en nuestra placa. Este es el resultado. Ahí están los **LEDs l
 
 ### Ejemplo 15: Dos grupos de 4 LEDs pulsantes
 
+(El bloque fade-out)  
+(Ejemplo 16: LEDs con estela)  
+(Animaciones)  
+  (Bloque brillo-gradual-bus8)  
+  (Bloque fade-out-bus8)  
+  (Ejemplo coche fantástico)
+  (Ejemplo: Números efímeros)
+  (Contador binario efímero?)
+  (7 segmentos efímero?)
+
 (TODO)
-
-(Ejemplo 16: Animaciones...)
-
-## TODO
-(TODO)
-
-(para aprender bien sobre vídeo y visualización hay que dominar primero los LEDs!)  
-
-(TODO)
-
 
 # Autor
 
