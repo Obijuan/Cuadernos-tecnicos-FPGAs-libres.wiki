@@ -242,12 +242,11 @@ Lo **probamos** en nuestra placa. Este es el resultado. Ahí están los **LEDs l
 
 [![Click to see the youtube video](http://img.youtube.com/vi/DEMYND09OpU/0.jpg)](https://www.youtube.com/watch?v=DEMYND09OpU)
 
-
-(Dos grupos de 4 LEDs, pulsantes)
+### Ejemplo 15: Dos grupos de 4 LEDs pulsantes
 
 (TODO)
 
-(Ejemplo 15: Animaciones...)
+(Ejemplo 16: Animaciones...)
 
 ## TODO
 (TODO)
