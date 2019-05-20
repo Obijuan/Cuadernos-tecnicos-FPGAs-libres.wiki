@@ -238,7 +238,10 @@ La **señal de consiga** es la proveniente del **corazón**: una señal cuadrada
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-22.png)
 
-(Vídeo)
+Lo **probamos** en nuestra placa. Este es el resultado. Ahí están los **LEDs latiendo**...
+
+[![Click to see the youtube video](http://img.youtube.com/vi/DEMYND09OpU/0.jpg)](https://www.youtube.com/watch?v=DEMYND09OpU)
+
 
 (Dos grupos de 4 LEDs, pulsantes)
 
