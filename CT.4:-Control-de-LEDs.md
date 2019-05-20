@@ -234,9 +234,14 @@ Si conectamos un **corazón** a la entrada del **bloque brillo-gradual**, conseg
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-21.png)
 
+(Grafico evolución de las señal de consiga y brillo de leds)
+
+(Vídeo)
+
+(Dos grupos de 4 LEDs, pulsantes)
+
 (TODO)
 
-(Ejemplo 14: 8 LEDs pulsantes)  
 (Ejemplo 15: Animaciones...)
 
 ## TODO
