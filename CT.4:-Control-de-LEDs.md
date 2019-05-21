@@ -260,8 +260,9 @@ El **bloque fade-out** funciona igual que el bloque brillo, pero el **encendido 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/fade-01.png)
 
+En esta gráfica se muestra el funcionamiento. Cuando la **consigna de brillo** pasa de **0 a 1**, el LED cambia inmediatamente a su **máximo brillo**. Cuando se pasa de **1 a 0**, el LED comienza el **desvanecimiento** (fade-out), que dura un **tiempo T**. Es el tiempo de desvanecimiento que se pasa como parámetro
 
-(Gráfica)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-24.png)
 
 (TODO)
 
