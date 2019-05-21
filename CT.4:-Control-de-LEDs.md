@@ -247,7 +247,7 @@ Lo **probamos** en nuestra placa. Este es el resultado. Ahí están los **LEDs l
 
 Vamos a hacer que dos grupos de 4 LEDs **parpadeen alternativamente** y de forma **pulsante**. Cada uno está controlado por su propio **bloque brillo-gradual**, con el mismo parámetro de tiempo, pero conectados a diferentes señales de consigna, provenientes del **corazón**: la directa y la negada
 
-(Circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-23.png)
 
 (vídeo)
 
