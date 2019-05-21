@@ -286,8 +286,6 @@ El **pulsador SW2** va por **nivel**, por lo que el desvanecimiento sólo ocurre
 
 ### TODO
 
-(Apartado de LEDs y buses?)  
-(Animaciones)  
   (Bloque brillo-led-bus8?)
   (Bloque brillo-gradual-bus8)  
   (Bloque fade-out-bus8)  
