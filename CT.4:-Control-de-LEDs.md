@@ -264,6 +264,8 @@ En esta gráfica se muestra el funcionamiento. Cuando la **consigna de brillo** 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-24.png)
 
+Este bloque de desvanecimiento (fade-out) nos permite hacer algunos **efecto muy chulos**, como el de los **LEDs con estela**, o los **números binarios efímeros**, que se muestran y poco a poco van desapareciendo. También es muy útil para **visualizar los tics**
+
 (TODO)
 
 ### TODO
