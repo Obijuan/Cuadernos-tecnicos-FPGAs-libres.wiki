@@ -31,6 +31,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
   * [Ejemplo 13: Fundido y desvanecimiento con pulsador con memoria](#ejemplo-13-fundido-y-desvanecimiento-con-pulsador-con-memoria)
   * [Ejemplo 14: Grupo de 8 LEDs pulsantes](#ejemplo-14-grupo-de-8-leds-pulsantes)
   * [Ejemplo 15: Dos grupos de 4 LEDs pulsantes](#ejemplo-15-dos-grupos-de-4-leds-pulsantes)
+  * [El bloque Fade-out](#el-bloque-fade-out)
 * TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
