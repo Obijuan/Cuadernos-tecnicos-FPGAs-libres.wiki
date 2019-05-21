@@ -245,6 +245,15 @@ Lo **probamos** en nuestra placa. Este es el resultado. Ahí están los **LEDs l
 
 ### Ejemplo 15: Dos grupos de 4 LEDs pulsantes
 
+Vamos a hacer que dos grupos de 4 LEDs **parpadeen alternativamente** y de forma **pulsante**. Cada uno está controlado por su propio **bloque brillo-gradual**, con el mismo parámetro de tiempo, pero conectados a diferentes señales de consigna, provenientes del **corazón**: la directa y la negada
+
+(Circuito)  
+
+(vídeo)
+
+(TODO)
+
+### TODO
 (Apartado de LEDs y buses?)
 (El bloque fade-out)  
 (Ejemplo 16: LEDs con estela)  
