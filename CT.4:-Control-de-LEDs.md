@@ -32,6 +32,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
   * [Ejemplo 14: Grupo de 8 LEDs pulsantes](#ejemplo-14-grupo-de-8-leds-pulsantes)
   * [Ejemplo 15: Dos grupos de 4 LEDs pulsantes](#ejemplo-15-dos-grupos-de-4-leds-pulsantes)
   * [El bloque Fade-out](#el-bloque-fade-out)
+  * [Ejemplo 16: LEDs con estela](#ejemplo-16-leds-con-estela)
 * TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
