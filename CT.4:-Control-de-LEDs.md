@@ -249,7 +249,9 @@ Vamos a hacer que dos grupos de 4 LEDs **parpadeen alternativamente** y de forma
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-23.png)
 
-(vídeo)
+Lo **cargamos** y lo **probamos**. En este vídeo se muestra el resultado. Mientras cuatro LEDs se **encienden progresivamente**, los otros cuatro se **desvanecen** y viceversa
+
+[![Click to see the youtube video](http://img.youtube.com/vi/Tt_WR925CVI/0.jpg)](https://www.youtube.com/watch?v=Tt_WR925CVI)
 
 (TODO)
 
