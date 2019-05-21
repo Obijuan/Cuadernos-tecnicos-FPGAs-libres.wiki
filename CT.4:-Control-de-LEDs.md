@@ -258,7 +258,8 @@ Lo **cargamos** y lo **probamos**. En este vídeo se muestra el resultado. Mient
 
 El **bloque fade-out** funciona igual que el bloque brillo, pero el **encendido es instantáneo**. En cuanto la consigna es **1**, el LED lucirá al **nivel máximo** al **instante**, y cuando sea **0**, se decrementará hasta el **nivel mínimo**, **progresivamente**
 
-(Dibujo bloque)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/fade-01.png)
+
 
 (Gráfica)  
 
