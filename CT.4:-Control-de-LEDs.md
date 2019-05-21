@@ -269,6 +269,14 @@ Este bloque de desvanecimiento (fade-out) nos permite hacer algunos **efecto muy
 
 ### Ejemplo 16: LEDs con estela
 
+Probaremos los LEDs con estela. Conectamos dos **bloques fade-out** a los pulsadores **SW1** y **SW2**. El primero conectado por **tic**, y el segundo por **nivel**. Al apretarlos se enciende el LED a su brillo máximo y luego se van desvaneciendo: vemos su estela
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/fade-02.png)
+
+El **pulsador SW2** va por **nivel**, por lo que el desvanecimiento sólo ocurre al s**oltarlo**, mientras que el desvanecimiento del **SW1** se produce al recibir el tic. Lo **cargamos** y lo **probamos**. Este es el resultado:
+
+(Vídeo)
+
 (TODO)
 
 ### TODO
