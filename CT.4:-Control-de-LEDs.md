@@ -277,11 +277,9 @@ El **pulsador SW2** va por **nivel**, por lo que el desvanecimiento sólo ocurre
 
 [![Click to see the youtube video](http://img.youtube.com/vi/4Dp4AOEnW6c/0.jpg)](https://www.youtube.com/watch?v=4Dp4AOEnW6c)
 
-¡Los LEDs con estela molan mucho, mucho mucho! :-)
+¡Los LEDs con estela molan mucho, mucho mucho!  😀
 
-
-## ddd
-
+## Brillo y buses
 
 (TODO)
 
