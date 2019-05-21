@@ -275,7 +275,13 @@ Probaremos los LEDs con estela. Conectamos dos **bloques fade-out** a los pulsad
 
 El **pulsador SW2** va por **nivel**, por lo que el desvanecimiento sólo ocurre al s**oltarlo**, mientras que el desvanecimiento del **SW1** se produce al recibir el tic. Lo **cargamos** y lo **probamos**. Este es el resultado:
 
-(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi/4Dp4AOEnW6c/0.jpg)](https://www.youtube.com/watch?v=4Dp4AOEnW6c)
+
+¡Los LEDs con estela molan mucho, mucho mucho! :-)
+
+
+## ddd
+
 
 (TODO)
 
