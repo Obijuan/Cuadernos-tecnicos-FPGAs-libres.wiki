@@ -253,12 +253,19 @@ Lo **cargamos** y lo **probamos**. En este vídeo se muestra el resultado. Mient
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Tt_WR925CVI/0.jpg)](https://www.youtube.com/watch?v=Tt_WR925CVI)
 
+### El bloque fade-out
+
+El **bloque fade-out** funciona igual que el bloque brillo, pero el **encendido es instantáneo**. En cuanto la consigna es **1**, el LED lucirá al **nivel máximo** al **instante**, y cuando sea **0**, se decrementará hasta el **nivel mínimo**, **progresivamente**
+
+(Dibujo bloque)  
+
+(Gráfica)  
+
 (TODO)
 
 ### TODO
-(Apartado de LEDs y buses?)
-(El bloque fade-out)  
-(Ejemplo 16: LEDs con estela)  
+(Ejemplo 16: LEDs con estela) 
+(Apartado de LEDs y buses?) 
 (Animaciones)  
   (Bloque brillo-led-bus8?)
   (Bloque brillo-gradual-bus8)  
