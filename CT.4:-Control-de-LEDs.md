@@ -316,6 +316,14 @@ Lo **cargamos** y lo **probamos**. Este es el resultado. A la vez que tenemos la
 
 ### El bloque brillo-control
 
+Para facilitar el **control del brillo** se ha implementado el **bloque brillo-control**, disponible en el **menú Varios/LED/brillo-control**. Permite ***subir** y **bajar** el **brillo** usando **dos pulsadores**. El brillo cambia mientras algunos de los botones esté pulsado
+
+(Dibujo del bloque)
+
+(Ejemplo de la animación con el brillo ajustable, pero con el nuevo bloque)  
+
+(Contador en 7 segmentos, con potenciómetro)  
+
 (TODO)
 
 ### TODO
