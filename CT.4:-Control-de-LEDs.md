@@ -282,10 +282,6 @@ El **pulsador SW2** va por **nivel**, por lo que el desvanecimiento sólo ocurre
 
 ## Brillo y buses
 
-(Icono del bloque control-brillo)  
-(Terminar bloque control-brillo)    
-
-
 (dibujo del bloque)
 (Ejemplo 17: Animación con brillo ajustable)
 (Circuito)  
