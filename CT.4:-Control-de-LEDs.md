@@ -287,7 +287,11 @@ El **control del brillo** y las **animaciones** las podemos realizar sobre **LED
 
 ### Control del brillo en números
 
+El **bloque brillo-8** nos permite establecer el brillo de un **número de 8 bits** que se muestra en los LEDs. Por una entrada se introduce el **nivel de brillo** (0-255) y por la otra el **número a mostrar**. La salida contiene las señales a mostrar en los **LEDs**
+
 (dibujo del bloque)
+
+
 (Ejemplo 17: Animación con brillo ajustable)
 (Circuito)  
 (Vídeo)  
