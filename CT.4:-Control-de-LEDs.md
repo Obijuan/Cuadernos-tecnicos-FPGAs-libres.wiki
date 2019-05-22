@@ -38,6 +38,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
     * [Ejemplo 17: Número con brillo constante](#ejemplo-17-n%C3%BAmero-con-brillo-constante)
     * [Ejemplo 18: Animación con brillo ajustable](#ejemplo-18-animaci%C3%B3n-con-brillo-ajustable)
   * [El bloque brillo-control](#el-bloque-brillo-control)
+    * [Ejemplo 19: Animación con brillo ajustable con pulsadores](#ejemplo-19-animaci%C3%B3n-con-brillo-ajustable-con-pulsadores)
 * TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
