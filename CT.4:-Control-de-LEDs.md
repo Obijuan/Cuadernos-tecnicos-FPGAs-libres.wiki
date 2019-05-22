@@ -307,7 +307,7 @@ Lo **cargamos** y lo **probamos**. En los LEDs podemos ver nuestro número en bi
 
 Tanto el **brillo** como el **número** pueden variar. En este ejemplo se muestra una **secuencia** por los LEDs, enviándose alternativamente los números **0x55** y **0xAA**. El brillo se ajusta mediante un **potenciómetro**, igual que como hicimos en el [Ejemplo 10](#ejemplo-10-control-del-brillo-con-un-potenci%C3%B3metro)
 
-(Circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-04.png)
 
 (Vídeo)   
 
