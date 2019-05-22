@@ -305,6 +305,8 @@ Lo **cargamos** y lo **probamos**. En los LEDs podemos ver nuestro número en bi
 
 #### Ejemplo 18: Animación con brillo ajustable
 
+Tanto , el brillo como el número pueden variar. En este ejemplo se muestra una secuencia por los LEDs, enviándose alternativamente los números 0x55 y 0xAA. El brillo se ajusta mediante un potenciómetro, igual que como hicimos en el ejemplo xx
+
 (TODO)
 
 (Ejemplo 18: Animación con brillo ajustable)
