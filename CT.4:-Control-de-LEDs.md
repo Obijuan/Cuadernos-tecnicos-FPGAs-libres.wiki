@@ -330,13 +330,9 @@ Este ejemplo es similar al anterior, pero usando los **dos pulsadores** de la Al
 
 En este **vídeo** se muestra el circuito en funcionamiento. La actualización del brillo funciona por **tiempo de pulsación**. Cuando más tiempo pulsada la tecla, más se modifica el brillo
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/0tSdhIhX9kI/0.jpg)](https://www.youtube.com/watch?v=0tSdhIhX9kI)
 
-
-(vídeo)
-
-
-(Contador en 7 segmentos, con potenciómetro)  
+### Ejemplo 20: Segundero con brillo ajustable 
 
 (TODO)
 
