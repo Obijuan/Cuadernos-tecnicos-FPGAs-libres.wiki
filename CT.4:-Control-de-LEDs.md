@@ -313,6 +313,8 @@ Lo **cargamos** y lo **probamos**. Este es el resultado. A la vez que tenemos la
 
 [![Click to see the youtube video](http://img.youtube.com/vi/VdYepYVvyKo/0.jpg)](https://www.youtube.com/watch?v=VdYepYVvyKo)
 
+### El bloque brillo-control
+
 (TODO)
 
 ### TODO
