@@ -282,6 +282,10 @@ El **pulsador SW2** va por **nivel**, por lo que el desvanecimiento sólo ocurre
 
 ## Brillo y buses
 
+El **control del brillo** y las **animaciones** las podemos realizar sobre **LEDs independientes**, como los bloques vistos hasta ahora, o sobre **números completos** de un tamaño fijo. Haremos ejemplos con números de 8 y 7 bits, que mostraremos en los **LEDs** y en un **display de 7 segmentos** respectivamente
+
+### Control del brillo en números
+
 (dibujo del bloque)
 (Ejemplo 17: Animación con brillo ajustable)
 (Circuito)  
