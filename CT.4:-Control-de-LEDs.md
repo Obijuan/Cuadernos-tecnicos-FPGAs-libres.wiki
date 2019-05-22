@@ -36,6 +36,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
 * [Brillo y buses](#brillo-y-buses)
   * [Control del brillo en números](#control-del-brillo-en-n%C3%BAmeros)
     * [Ejemplo 17: Número con brillo constante](#ejemplo-17-n%C3%BAmero-con-brillo-constante)
+    * [Ejemplo 18: Animación con brillo ajustable](#ejemplo-18-animaci%C3%B3n-con-brillo-ajustable)
 * TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
