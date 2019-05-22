@@ -309,6 +309,8 @@ Tanto el **brillo** como el **número** pueden variar. En este ejemplo se muestr
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-04.png)
 
+Lo **cargamos** y lo **probamos**. Este es el resultado. A la vez que tenemos la **animación**, podemos establecer el **brillo** con el **potenciómeto**
+
 (Vídeo)   
 
 (TODO)
