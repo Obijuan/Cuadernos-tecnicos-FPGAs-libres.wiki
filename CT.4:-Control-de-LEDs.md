@@ -296,7 +296,7 @@ El **bloque brillo-8** nos permite establecer el brillo de un **número de 8 bit
 
 En este ejemplo se saca el **número 0x55** por los LEDs, con un **nivel de brillo muy bajo**. Este número en binario es **01010101**, por lo que sólo se encenderán sólo 4 LEDs
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-02.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-02.png)
 
 (TODO)
 
