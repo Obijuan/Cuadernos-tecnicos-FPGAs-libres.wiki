@@ -298,6 +298,12 @@ En este ejemplo se saca el **número 0x55** por los LEDs, con un **nivel de bril
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-02.png)
 
+Lo **cargamos** y lo **probamos**. En los LEDs podemos ver nuestro número en binario, con **baja intensidad**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-03.png)
+
+#### Ejemplo 18: Animación con brillo ajustable
+
 (TODO)
 
 (Ejemplo 18: Animación con brillo ajustable)
