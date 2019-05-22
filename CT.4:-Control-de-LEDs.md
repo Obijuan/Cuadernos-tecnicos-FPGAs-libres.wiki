@@ -320,8 +320,16 @@ Para facilitar el **control del brillo** se ha implementado el **bloque brillo-c
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-05.png)
 
+El **parámetro step** por defecto es de 10ms. Indica el tiempo entre incrementos o decrementos del nivel cuando se aprieta el pulsador. Así, con un valor de 10ms, se tarda unos **dos segundos y medio** en alcanzar el nivel máximo desde 0 
 
-(Ejemplo de la animación con el brillo ajustable, pero con el nuevo bloque)  
+#### Ejemplo 19: Animación con brillo ajustable con pulsadores
+
+Este ejemplo es similar al anterior, pero usando los **dos pulsadores** de la Alhambra  II para establecer el **nivel de brillo**. Inicialmente comienza con su **valor máximo**
+
+(circuito)  
+
+(vídeo)
+
 
 (Contador en 7 segmentos, con potenciómetro)  
 
