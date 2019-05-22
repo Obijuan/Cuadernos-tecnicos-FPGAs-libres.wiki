@@ -34,6 +34,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
   * [El bloque Fade-out](#el-bloque-fade-out)
   * [Ejemplo 16: LEDs con estela](#ejemplo-16-leds-con-estela)
 * [Brillo y buses](#brillo-y-buses)
+  * [Control del brillo en números](#control-del-brillo-en-n%C3%BAmeros)
 * TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
