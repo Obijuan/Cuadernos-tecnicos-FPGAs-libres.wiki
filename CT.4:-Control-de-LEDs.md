@@ -35,6 +35,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
   * [Ejemplo 16: LEDs con estela](#ejemplo-16-leds-con-estela)
 * [Brillo y buses](#brillo-y-buses)
   * [Control del brillo en números](#control-del-brillo-en-n%C3%BAmeros)
+    * [Ejemplo 17: Número con brillo constante](#ejemplo-17-n%C3%BAmero-con-brillo-constante)
 * TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
