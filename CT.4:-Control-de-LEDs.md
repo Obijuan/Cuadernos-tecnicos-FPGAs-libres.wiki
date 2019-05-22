@@ -324,9 +324,14 @@ El **parámetro step** por defecto es de 10ms. Indica el tiempo entre incremento
 
 #### Ejemplo 19: Animación con brillo ajustable con pulsadores
 
-Este ejemplo es similar al anterior, pero usando los **dos pulsadores** de la Alhambra  II para establecer el **nivel de brillo**. Inicialmente comienza con su **valor máximo**
+Este ejemplo es similar al anterior, pero usando los **dos pulsadores** de la Alhambra  II para establecer el **nivel de brillo**. Inicialmente comienza con su **valor máximo**. Los números se la animación se han cambiado también
 
-(circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-06.png)
+
+En este **vídeo** se muestra el circuito en funcionamiento. La actualización del brillo funciona por **tiempo de pulsación**. Cuando más tiempo pulsada la tecla, más se modifica el brillo
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 
 (vídeo)
 
