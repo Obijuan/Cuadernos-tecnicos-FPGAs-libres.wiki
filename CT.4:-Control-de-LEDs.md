@@ -289,7 +289,7 @@ El **control del brillo** y las **animaciones** las podemos realizar sobre **LED
 
 El **bloque brillo-8** nos permite establecer el brillo de un **número de 8 bits** que se muestra en los LEDs. Por una entrada se introduce el **nivel de brillo** (0-255) y por la otra el **número a mostrar**. La salida contiene las señales a mostrar en los **LEDs**
 
-(dibujo del bloque)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-01.png)
 
 
 (Ejemplo 17: Animación con brillo ajustable)
