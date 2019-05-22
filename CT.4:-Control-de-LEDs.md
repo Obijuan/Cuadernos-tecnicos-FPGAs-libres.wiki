@@ -305,19 +305,16 @@ Lo **cargamos** y lo **probamos**. En los LEDs podemos ver nuestro número en bi
 
 #### Ejemplo 18: Animación con brillo ajustable
 
-Tanto , el brillo como el número pueden variar. En este ejemplo se muestra una secuencia por los LEDs, enviándose alternativamente los números 0x55 y 0xAA. El brillo se ajusta mediante un potenciómetro, igual que como hicimos en el ejemplo xx
+Tanto el **brillo** como el **número** pueden variar. En este ejemplo se muestra una **secuencia** por los LEDs, enviándose alternativamente los números **0x55** y **0xAA**. El brillo se ajusta mediante un **potenciómetro**, igual que como hicimos en el [Ejemplo 10](#ejemplo-10-control-del-brillo-con-un-potenci%C3%B3metro)
 
-(TODO)
-
-(Ejemplo 18: Animación con brillo ajustable)
 (Circuito)  
-(Vídeo)  
+
+(Vídeo)   
 
 (TODO)
 
 ### TODO
 
-  (Bloque brillo-led-bus8?)  
   (Bloque brillo-gradual-bus8)  
   (Bloque fade-out-bus8)  
   (Ejemplo coche fantástico)
