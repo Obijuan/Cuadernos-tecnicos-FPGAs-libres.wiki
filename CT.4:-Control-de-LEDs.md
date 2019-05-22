@@ -311,7 +311,7 @@ Tanto el **brillo** como el **número** pueden variar. En este ejemplo se muestr
 
 Lo **cargamos** y lo **probamos**. Este es el resultado. A la vez que tenemos la **animación**, podemos establecer el **brillo** con el **potenciómeto**
 
-(Vídeo)   
+[![Click to see the youtube video](http://img.youtube.com/vi/VdYepYVvyKo/0.jpg)](https://www.youtube.com/watch?v=VdYepYVvyKo)
 
 (TODO)
 
