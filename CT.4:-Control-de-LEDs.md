@@ -316,6 +316,8 @@ El **pulsador SW2** va por **nivel**, por lo que el desvanecimiento sólo ocurre
 
 * Dibujo del LED del bloque brillo-LED: Tomado del [repositorio de Fritzing](https://github.com/fritzing/fritzing-parts/tree/master/svg/core/breadboard), disponible bajo licencia: [Creative Commons Attribution-ShareALike 3.0 Unported](http://creativecommons.org/licenses/by-sa/3.0/ )
 
+* Icono de brillo. Icon made by [Freepik](https://www.freepik.com/) from www.flaticon.com 
+
 # Enlaces
 
 (TODO)
