@@ -351,15 +351,18 @@ Lo **cargamos** y lo **probamos**. Al natural se aprecia mucho mejor la variaci�
 
 ### Bloque brillo-gradual-8
 
-(TODO)
+(Dibujo del bloque)  
 
-### TODO
+(Ejemplo: Contador binario en LEDs)  
+(Ejemplo: Contador en 7 segmentos)
 
-  (Bloque fade-out-bus8)  
-  (Ejemplo coche fantástico)
-  (Ejemplo: Números efímeros)
-  (Contador binario efímero?)
-  (7 segmentos efímero?)
+### Bloque fade-out-8
+
+(Dibujo del bloque)  
+(Ejemplo: Coche fantástico)  
+(Contador binario efímero?)  
+(Puerto serie efímero?)
+(7 segmentos efímero?)
 
 (TODO)
 
