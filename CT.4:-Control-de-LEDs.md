@@ -382,11 +382,19 @@ En este **vídeo** lo vemos en acción. Igual que ocurría con los LEDs, al natu
 
 ### Bloque fade-out-8
 
+El último bloque es el **fade-out-8** que hace que los **bits a 0** de un **número de 8 bits** se vayan **desvaneciendo**, mientras que los que están a **1** permanecen con el **brillo máximo**. Nos permite hacer los efectos de **estela** y números **efímeros**
+
 (Dibujo del bloque)  
-(Ejemplo: Coche fantástico)  
-(Contador binario efímero?)  
-(Puerto serie efímero?)
-(7 segmentos efímero?)
+
+#### Ejemplo 23: Animación del coche fantástico
+
+(TODO)
+
+#### Ejemplo 24: Contador binario con números efímeros
+
+(TODO)
+
+#### Ejemplo 25: Dígitos decimales efímeros
 
 (TODO)
 
