@@ -384,7 +384,7 @@ En este **vídeo** lo vemos en acción. Igual que ocurría con los LEDs, al natu
 
 El último bloque es el **fade-out-8** que hace que los **bits a 0** de un **número de 8 bits** se vayan **desvaneciendo**, mientras que los que están a **1** permanecen con el **brillo máximo**. Nos permite hacer los efectos de **estela** y números **efímeros**
 
-(Dibujo del bloque)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-12.png)
 
 #### Ejemplo 23: Animación del coche fantástico
 
