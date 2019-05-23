@@ -379,9 +379,6 @@ En este **vídeo** lo vemos en acción. Igual que ocurría con los LEDs, al natu
 
 [![Click to see the youtube video](http://img.youtube.com/vi/5qSek9N8JXA/0.jpg)](https://www.youtube.com/watch?v=5qSek9N8JXA)
 
-
-(TODO)
-
 ### Bloque fade-out-8
 
 (Dibujo del bloque)  
