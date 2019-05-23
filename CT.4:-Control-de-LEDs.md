@@ -336,11 +336,20 @@ En este **vídeo** se muestra el circuito en funcionamiento. La actualización d
 
 ### Ejemplo 20: Segundero con brillo ajustable 
 
+Un **display de 7 segmentos** no son más que **7 LEDs** dispuestos en forma de dígito. Podemos controlar su **nivel de brillo** exactamente igual que los ejemplos anteriores. Este ejemplo es un **segundero**, cuya intensidad controlamos con el **potenciómetro**. Este es el escenario
+
+(TODO)
+
+(Escenario)  
+(Circuito)  
+(vídeo)  
+
+### Bloque brillo-gradual-8
+
 (TODO)
 
 ### TODO
 
-  (Bloque brillo-gradual-bus8)  
   (Bloque fade-out-bus8)  
   (Ejemplo coche fantástico)
   (Ejemplo: Números efímeros)
