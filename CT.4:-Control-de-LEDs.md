@@ -351,6 +351,8 @@ Lo **cargamos** y lo **probamos**. Al natural se aprecia mucho mejor la variaci�
 
 ### Bloque brillo-gradual-8
 
+El bloque **brillo-gradual-8** nos permite hacer **transiciones** entre **números de 8 bits**. Se encuetra accesible en el **menú Varios/LED/08-bits/bloque-gradual-8**. Al llegar un nuevo número, se realiza una transición en los bits que han cambiado: **fundido** al pasar de **0** a **1** y **desvanecimiento** de **1** a **0**, por un tiempo de **T ms**
+
 (Dibujo del bloque)  
 
 (Ejemplo: Contador binario en LEDs)  
