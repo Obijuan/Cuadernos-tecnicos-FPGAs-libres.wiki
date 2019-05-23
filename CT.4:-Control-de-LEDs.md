@@ -351,9 +351,13 @@ Lo **cargamos** y lo **probamos**. Al natural se aprecia mucho mejor la variaci�
 
 ### Bloque brillo-gradual-8
 
-El bloque **brillo-gradual-8** nos permite hacer **transiciones** entre **números de 8 bits**. Se encuetra accesible en el **menú Varios/LED/08-bits/bloque-gradual-8**. Al llegar un nuevo número, se realiza una transición en los bits que han cambiado: **fundido** al pasar de **0** a **1** y **desvanecimiento** de **1** a **0**, por un tiempo de **T ms**
+El bloque **brillo-gradual-8** nos permite hacer **transiciones** entre **números de 8 bits**. Se encuentra accesible en el **menú Varios/LED/08-bits/bloque-gradual-8**. Al llegar un nuevo número, se realiza una transición en los bits que han cambiado: **fundido** al pasar de **0** a **1** y **desvanecimiento** de **1** a **0**, por un tiempo de **T ms**
 
-(Dibujo del bloque)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-09.png)
+
+El brillo para los bits a **0** y **1** se indica en los parámetros **Min** y **Max** respectivamente. La transición entre ambos niveles se especifica con el **parámetro T**, en milisegundos. Con este bloque logramos hacer **transiciones suaves** entre los números
+
+#### Ejemplo 21: Contador binario con transiciones suaves
 
 (Ejemplo: Contador binario en LEDs)  
 (Ejemplo: Contador en 7 segmentos)
