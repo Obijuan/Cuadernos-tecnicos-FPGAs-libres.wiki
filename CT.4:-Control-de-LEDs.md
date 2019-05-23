@@ -43,6 +43,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
   * [Bloque brillo-gradual-8](#bloque-brillo-gradual-8)
     * [Ejemplo 21: Contador binario con transiciones suaves](#ejemplo-21-contador-binario-con-transiciones-suaves)
     * [Ejemplo 22: Segundero en 7 segmentos, con transiciones suaves](#ejemplo-22-segundero-en-7-segmentos-con-transiciones-suaves)
+  * [Bloque fade-out-8](#bloque-fade-out-8)
 * TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
