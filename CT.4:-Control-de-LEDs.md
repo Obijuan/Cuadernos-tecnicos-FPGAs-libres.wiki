@@ -371,6 +371,13 @@ Lo **cargamos** y lo **probamos**. La cuenta es muy orgánica. ¡Parece que est�
 
 #### Ejemplo 22: Segundero en 7 segmentos con transiciones suaves
 
+Y esto mismo se puede hacer con los números de un **display de 7 segmentos**. Usamos el **bloque brillo-gradual-7**, que trabaja con números de **7 bits**. Las **transiciones** entre los dígitos son **suaves**, apareciendo y desapareciendo los **segmentos** en un tiempo de **400ms**
+
+(circuito)  
+
+(Vídeo)  
+
+
 (TODO)
 
 ### Bloque fade-out-8
