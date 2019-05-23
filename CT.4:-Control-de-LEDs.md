@@ -340,8 +340,10 @@ Un **display de 7 segmentos** no son más que **7 LEDs** dispuestos en forma de 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-07.png)
 
+Se emplea el **bloque brillo-7**, disponible en el **menú Varios/LED/07-bits/brillo-7**, cuya salida es un bus de **7 bits** con la señal PWM para cada segmento del display. El brillo se podría controlar también con el bloque control-brillo, usando pulsadores en vez del potenciómetro
 
-(Circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-08.png)
+
 (vídeo)  
 
 ### Bloque brillo-gradual-8
