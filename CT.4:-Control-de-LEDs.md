@@ -344,7 +344,9 @@ Se emplea el **bloque brillo-7**, disponible en el **menú Varios/LED/07-bits/br
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-08.png)
 
-(vídeo)  
+Lo **cargamos** y lo **probamos**. Al natural se aprecia mucho mejor la variación del brillo que en este vídeo, pero al menos os hacéis una idea. ¡Ya podemos controlar digitalmente el brillo del display de 7 segmentos!
+
+[![Click to see the youtube video](http://img.youtube.com/vi/mgvt4Hhc9nk/0.jpg)](https://www.youtube.com/watch?v=mgvt4Hhc9nk)
 
 ### Bloque brillo-gradual-8
 
