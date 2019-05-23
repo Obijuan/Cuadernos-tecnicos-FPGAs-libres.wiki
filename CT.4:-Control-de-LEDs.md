@@ -364,6 +364,11 @@ El ejemplo más sencillo para mostrar estas transiciones es un **segundero en bi
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-10.png)
 
+Lo **cargamos** y lo **probamos**. La cuenta es muy orgánica. ¡Parece que está vivo! :-)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/WJ4zEgEdM8s/0.jpg)](https://www.youtube.com/watch?v=WJ4zEgEdM8s)
+
+
 (Ejemplo: Contador en 7 segmentos)
 
 ### Bloque fade-out-8
