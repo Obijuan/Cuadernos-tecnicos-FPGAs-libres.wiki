@@ -368,8 +368,9 @@ Lo **cargamos** y lo **probamos**. La cuenta es muy orgánica. ¡Parece que est�
 
 [![Click to see the youtube video](http://img.youtube.com/vi/WJ4zEgEdM8s/0.jpg)](https://www.youtube.com/watch?v=WJ4zEgEdM8s)
 
+#### Ejemplo 22: Segundero en 7 segmentos con transiciones suaves
 
-(Ejemplo: Contador en 7 segmentos)
+(TODO)
 
 ### Bloque fade-out-8
 
