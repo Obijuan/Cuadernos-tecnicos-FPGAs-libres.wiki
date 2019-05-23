@@ -375,7 +375,9 @@ Y esto mismo se puede hacer con los números de un **display de 7 segmentos**. U
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-11.png)
 
-(Vídeo)  
+En este **vídeo** lo vemos en acción. Igual que ocurría con los LEDs, al natural se ve muchísimo mejor que en el vídeo, y las transiciones molan más :-) Esto de tener un hardware específico para realizar estos efectos es una pasada
+
+[![Click to see the youtube video](http://img.youtube.com/vi/5qSek9N8JXA/0.jpg)](https://www.youtube.com/watch?v=5qSek9N8JXA)
 
 
 (TODO)
