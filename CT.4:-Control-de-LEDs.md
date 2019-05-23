@@ -373,7 +373,7 @@ Lo **cargamos** y lo **probamos**. La cuenta es muy orgánica. ¡Parece que est�
 
 Y esto mismo se puede hacer con los números de un **display de 7 segmentos**. Usamos el **bloque brillo-gradual-7**, que trabaja con números de **7 bits**. Las **transiciones** entre los dígitos son **suaves**, apareciendo y desapareciendo los **segmentos** en un tiempo de **400ms**
 
-(circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-11.png)
 
 (Vídeo)  
 
