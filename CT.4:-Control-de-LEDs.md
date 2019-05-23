@@ -360,6 +360,8 @@ El brillo para los bits a **0** y **1** se indica en los parámetros **Min** y *
 
 #### Ejemplo 21: Contador binario con transiciones suaves
 
+El ejemplo más sencillo para mostrar estas transiciones es un segundero en binario, mostrado en los LEDs. Usamos un tiempo de transición de 400ms
+
 (Ejemplo: Contador binario en LEDs)  
 (Ejemplo: Contador en 7 segmentos)
 
