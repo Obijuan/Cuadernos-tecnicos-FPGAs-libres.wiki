@@ -41,6 +41,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
     * [Ejemplo 19: Animación con brillo ajustable con pulsadores](#ejemplo-19-animaci%C3%B3n-con-brillo-ajustable-con-pulsadores)
   * [Ejemplo 20: Segundero con brillo ajustable](#ejemplo-20-segundero-con-brillo-ajustable)
   * [Bloque brillo-gradual-8](#bloque-brillo-gradual-8)
+    * [Ejemplo 21: Contador binario con transiciones suaves](#ejemplo-21-contador-binario-con-transiciones-suaves)
 * TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
