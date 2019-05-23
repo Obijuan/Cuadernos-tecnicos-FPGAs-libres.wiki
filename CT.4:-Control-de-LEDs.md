@@ -388,6 +388,10 @@ El último bloque es el **fade-out-8** que hace que los **bits a 0** de un **nú
 
 #### Ejemplo 23: Animación del coche fantástico
 
+Haremos un **ejemplo clásico**: la animación del **coche fantástico**. Con el **bloque Kitt** generamos la animación de un bit que va y viene. Este número se envía al **bloque fade-out-8** para que aparezca la **estela**. La longitud de esta estela depende de los **parámetros de tiempo** usados
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-13.png)
+
 (TODO)
 
 #### Ejemplo 24: Contador binario con números efímeros
