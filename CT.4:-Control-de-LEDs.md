@@ -338,9 +338,9 @@ En este **vídeo** se muestra el circuito en funcionamiento. La actualización d
 
 Un **display de 7 segmentos** no son más que **7 LEDs** dispuestos en forma de dígito. Podemos controlar su **nivel de brillo** exactamente igual que los ejemplos anteriores. Este ejemplo es un **segundero**, cuya intensidad controlamos con el **potenciómetro**. Este es el escenario
 
-(TODO)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-07.png)
 
-(Escenario)  
+
 (Circuito)  
 (vídeo)  
 
