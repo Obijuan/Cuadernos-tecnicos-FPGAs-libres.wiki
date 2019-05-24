@@ -418,7 +418,7 @@ Este número compuesto por tics dura tan poco que no se vería en los LEDs. Pero
 
 (TODO)
 
-## Conclusión
+## Conclusiones
 
 (TODO)
 
