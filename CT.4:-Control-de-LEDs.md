@@ -423,7 +423,9 @@ Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en acción
 
 ## Conclusiones
 
-(TODO)
+Los LEDs son la base para entender la visualización y el vídeo. A partir de ellos aprenderemos conceptos más avanzados en el futuro. Hemos usado 3 bloques para **controlar el brillo** y hacer **transiciones** en un LEDs individuales, y 3 para hacerlo con números de varios bits
+
+Con ellos podemos hacer animaciones como la del **coche fantástico**, **números efímeros** o **transiciones suaves**, y muchas más que se nos ocurran. Todo ello hecho **sólo con hardware**
 
 # Autor
 
