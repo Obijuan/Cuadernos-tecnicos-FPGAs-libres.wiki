@@ -394,7 +394,7 @@ Haremos un **ejemplo clásico**: la animación del **coche fantástico**. Con el
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-13.png)
 
-Lo **cargamos** y lo **probamos**. En el vídeo vemos el efecto knight rider. ¡Vamos Kitt! :-)
+Lo **cargamos** y lo **probamos**. En el vídeo vemos el efecto **knight rider**. ¡Vamos Kitt! :-)
 
 (Vídeo)  
 
@@ -402,6 +402,15 @@ Lo **cargamos** y lo **probamos**. En el vídeo vemos el efecto knight rider. ¡
 
 #### Ejemplo 24: Contador binario con números efímeros
 
+Los **números efímeros** tienen un tiempo de vida corto, y se van **desvaneciendo** poco a poco. El tiempo de desvanecimiento lo establecemos como parámetro. En este ejemplo generamos **números de 8 bits** con un **contador**, a la velocidad de 1 por segundo. Al cabo de **400ms** cada número desaparece
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-14.png)
+
+El efecto de desvanecimiento lo conseguimos con el **bloque fade-out-8**, al que le introducimos un número compuesto por 8 bits cuya duración es de sólo **un periodo de reloj del sistema** (8 tics). Lo obtenemos haciendo la operación **AND** entre el número del contador y el tic proveniente del corazón
+
+Este número compuesto por tics dura tan poco que no se vería en los LEDs. Pero al usar el **bloque fade-out** vemos la **estela** que deja cada uno de ellos. El efecto se muestra en este **vídeo**
+
+(Vídeo)
 (TODO)
 
 #### Ejemplo 25: Dígitos decimales efímeros
