@@ -397,9 +397,7 @@ Haremos un **ejemplo clásico**: la animación del **coche fantástico**. Con el
 
 Lo **cargamos** y lo **probamos**. En el vídeo vemos el efecto **knight rider**. ¡Vamos Kitt! :-)
 
-(Vídeo)  
-
-(TODO)
+[![Click to see the youtube video](http://img.youtube.com/vi/1CKbI6iYBw4/0.jpg)](https://www.youtube.com/watch?v=1CKbI6iYBw4)
 
 #### Ejemplo 24: Contador binario con números efímeros
 
