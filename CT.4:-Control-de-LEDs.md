@@ -416,6 +416,14 @@ Este número compuesto por tics dura tan poco que no se vería en los LEDs. Pero
 
 #### Ejemplo 25: Dígitos decimales efímeros
 
+Como último ejemplo, hacemos el mismo contador anterior, pero mostrando los **números en decimal** en el **display de 7 segmentos**. Cada vez que aparece un número, sus segmentos se desvanecen. Al cabo de 400ms el número ha desaparecido
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-15.png)
+
+Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en acción
+
+
+(Vídeo)  
 (TODO)
 
 ## Conclusiones
