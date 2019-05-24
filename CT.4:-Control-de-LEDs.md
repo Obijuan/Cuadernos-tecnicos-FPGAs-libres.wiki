@@ -409,8 +409,7 @@ El efecto de desvanecimiento lo conseguimos con el **bloque fade-out-8**, al que
 
 Este número compuesto por tics dura tan poco que no se vería en los LEDs. Pero al usar el **bloque fade-out** vemos la **estela** que deja cada uno de ellos. El efecto se muestra en este **vídeo**
 
-(Vídeo)
-(TODO)
+[![Click to see the youtube video](http://img.youtube.com/vi/Y2vyA1gvsns/0.jpg)](https://www.youtube.com/watch?v=Y2vyA1gvsns)
 
 #### Ejemplo 25: Dígitos decimales efímeros
 
