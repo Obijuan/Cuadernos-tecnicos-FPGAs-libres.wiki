@@ -45,6 +45,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
     * [Ejemplo 22: Segundero en 7 segmentos, con transiciones suaves](#ejemplo-22-segundero-en-7-segmentos-con-transiciones-suaves)
   * [Bloque fade-out-8](#bloque-fade-out-8)
     * [Ejemplo 23: Animación del coche fantástico](#ejemplo-23-animaci%C3%B3n-del-coche-fant%C3%A1stico)
+    * [Ejemplo 24: Contador binario con números efímeros](#ejemplo-24-contador-binario-con-n%C3%BAmeros-ef%C3%ADmeros)
 * TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
