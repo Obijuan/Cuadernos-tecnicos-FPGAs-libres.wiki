@@ -393,6 +393,10 @@ Haremos un **ejemplo clásico**: la animación del **coche fantástico**. Con el
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-13.png)
 
+Lo **cargamos** y lo **probamos**. En el vídeo vemos el efecto knight rider. ¡Vamos Kitt! :-)
+
+(Vídeo)  
+
 (TODO)
 
 #### Ejemplo 24: Contador binario con números efímeros
