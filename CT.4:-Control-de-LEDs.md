@@ -419,9 +419,7 @@ Como último ejemplo, hacemos el mismo contador anterior, pero mostrando los **n
 
 Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en acción
 
-
-(Vídeo)  
-(TODO)
+[![Click to see the youtube video](http://img.youtube.com/vi/jysYx7AMx_c/0.jpg)](https://www.youtube.com/watch?v=jysYx7AMx_c)
 
 ## Conclusiones
 
