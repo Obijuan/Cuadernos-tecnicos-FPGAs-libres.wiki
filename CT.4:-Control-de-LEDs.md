@@ -47,7 +47,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
     * [Ejemplo 23: Animación del coche fantástico](#ejemplo-23-animaci%C3%B3n-del-coche-fant%C3%A1stico)
     * [Ejemplo 24: Contador binario con números efímeros](#ejemplo-24-contador-binario-con-n%C3%BAmeros-ef%C3%ADmeros)
     * [Ejemplo 25: Números decimales efímeros](#ejemplo-25-d%C3%ADgitos-decimales-ef%C3%ADmeros)
-* [Conclusiones](h#conclusiones)
+* [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
