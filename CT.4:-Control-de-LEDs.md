@@ -456,7 +456,7 @@ Los LEDs son la base para entender la visualización y el vídeo. A partir de el
 
 Con ellos podemos hacer animaciones como la del **coche fantástico**, **números efímeros** o **transiciones suaves**, y muchas más que se nos ocurran. Todo ello hecho **sólo con hardware**
 
-## Downloads
+## Descargas
 
 Todos los ejemplos se pueden descargar de [este repositorio](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT4-control-LEDs/examples)
 
