@@ -103,6 +103,8 @@ Es un **circuito pasivo**, en el que entra un **cable** y se sacan **varios cabl
 
 Este es el mismo ejemplo, pero con un **grupo de 8 LEDs**. Se encienden todos los LEDs con su **máxima intensidad**, y se usa un **bloque multiplicador de cables de 8 bits**, con salida de bus. Disponible en **Varios/Bus/8_bits/mult-1-8-bus**
 
+([Ejemplo-03-grupo-ocho-leds.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-03-grupo-ocho-leds.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-08.png)
 
 Lo **cargamos** y lo **probamos**. Los **8 LEDs** se encienden
@@ -113,6 +115,7 @@ Lo **cargamos** y lo **probamos**. Los **8 LEDs** se encienden
 
 Si ahora queremos que **parpadeen**, colocamos un **corazón** para bombear los bits, exactamente igual que hacemo cuando hay sólo un LED. Las intensidades de los 8 LED varían entre la máxima y la mínima (apagados)
 
+([Ejemplo-04-grupo-ocho-leds-parpadeo.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-04-grupo-ocho-leds-parpadeo.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-10.png)
 
 Lo **cargamos** y lo **probamos**. En este vídeo se muestra el resultado. Los 8 LEDs parpadeando como si fuesen un único LED más grande
@@ -131,6 +134,7 @@ La salida del bloque es una **señal PWM**, de frecuencia **46.9KHz**. Estas se�
 
 En este ejemplo encendemos un **grupo de 8 LEDs** a la intensidad 20 de 255. Utilizamos un **bloque constante** de **8 bits** para introducir el número 20 a la entrada del **bloque brillo-LED**, y su salida la enviamos al grupo de LEDs
 
+([Ejemplo-05-grupo-ocho-leds-brillo-bajo.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-05-grupo-ocho-leds-brillo-bajo.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-02.png)
 
 Lo **cargamos** y lo **probamos**. Podemos apreciar cómo efectivamente **los LEDs lucen mucho menos**, aunque en la foto no se aprecia tan bien como en vivo
