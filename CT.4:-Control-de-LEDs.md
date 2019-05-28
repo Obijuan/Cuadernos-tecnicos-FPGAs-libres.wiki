@@ -391,6 +391,7 @@ El brillo para los bits a **0** y **1** se indica en los parámetros **Min** y *
 
 El ejemplo más sencillo para mostrar estas transiciones es un **segundero en binario**, mostrado en los LEDs. Usamos un **tiempo de transición** de **400ms**
 
+([Ejemplo-21-contador-binario-gradual.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-21-contador-binario-gradual.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-10.png)
 
 Lo **cargamos** y lo **probamos**. La cuenta es muy orgánica. ¡Parece que está vivo! :-)
@@ -401,6 +402,7 @@ Lo **cargamos** y lo **probamos**. La cuenta es muy orgánica. ¡Parece que est�
 
 Y esto mismo se puede hacer con los números de un **display de 7 segmentos**. Usamos el **bloque brillo-gradual-7**, que trabaja con números de **7 bits**. Las **transiciones** entre los dígitos son **suaves**, apareciendo y desapareciendo los **segmentos** en un tiempo de **400ms**
 
+([Ejemplo-22-segundero-gradual.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-22-segundero-gradual.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-11.png)
 
 En este **vídeo** lo vemos en acción. Igual que ocurría con los LEDs, al natural se ve muchísimo mejor que en el vídeo, y las transiciones molan más :-) Esto de tener un hardware específico para realizar estos efectos es una pasada
@@ -417,6 +419,7 @@ El último bloque es el **fade-out-8** que hace que los **bits a 0** de un **nú
 
 Haremos un **ejemplo clásico**: la animación del **coche fantástico**. Con el **bloque Kitt** generamos la animación de un bit que va y viene. Este número se envía al **bloque fade-out-8** para que aparezca la **estela**. La longitud de esta estela depende de los **parámetros de tiempo** usados
 
+([Ejemplo-23-coche-fantastico.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-23-coche-fantastico.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-13.png)
 
 Lo **cargamos** y lo **probamos**. En el vídeo vemos el efecto **knight rider**. ¡Vamos Kitt! :-)
@@ -427,6 +430,7 @@ Lo **cargamos** y lo **probamos**. En el vídeo vemos el efecto **knight rider**
 
 Los **números efímeros** tienen un tiempo de vida corto, y se van **desvaneciendo** poco a poco. El tiempo de desvanecimiento lo establecemos como parámetro. En este ejemplo generamos **números de 8 bits** con un **contador**, a la velocidad de 1 por segundo. Al cabo de **400ms** cada número desaparece
 
+([Ejemplo-24-contador-binario-ef%C3%ADmero.ice)](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-24-contador-binario-ef%C3%ADmero.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-14.png)
 
 El efecto de desvanecimiento lo conseguimos con el **bloque fade-out-8**, al que le introducimos un número compuesto por 8 bits cuya duración es de sólo **un periodo de reloj del sistema** (8 tics). Lo obtenemos haciendo la operación **AND** entre el número del contador y el tic proveniente del corazón
@@ -439,6 +443,7 @@ Este número compuesto por tics dura tan poco que no se vería en los LEDs. Pero
 
 Como último ejemplo, hacemos el mismo contador anterior, pero mostrando los **números en decimal** en el **display de 7 segmentos**. Cada vez que aparece un número, sus segmentos se desvanecen. Al cabo de 400ms el número ha desaparecido
 
+([Ejemplo-25-contador-decimal-ef%C3%ADmero.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-25-contador-decimal-ef%C3%ADmero.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-15.png)
 
 Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en acción
