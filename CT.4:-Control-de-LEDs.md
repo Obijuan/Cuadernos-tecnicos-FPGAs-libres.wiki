@@ -6,7 +6,7 @@ La **intensidad** del brillo de los LEDs la podemos controlar de forma analógic
 
 # Colección
 
-Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e instalar 
+[Colection-Jedi-v1.5.0.zip](https://github.com/FPGAwars/Collection-Jedi/archive/v1.5.0.zip): Colección para este cuaderno técnico. Descargar e instalar 
 
 # Contenido
 
