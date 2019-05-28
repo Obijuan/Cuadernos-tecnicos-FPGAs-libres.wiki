@@ -145,6 +145,7 @@ Lo **cargamos** y lo **probamos**. Podemos apreciar cómo efectivamente **los LE
 
 Ahora encendemos **dos grupos de 4 LEDS**, a diferentes intensidades para compararlos. Los 4 LEDs superiores los ponemos a **250** y los 4 inferiores a **40**. Como estamos haciendo hardware, los circuitos de control de la intesidad funcionan en paralelo
 
+([Ejemplo-06-grupo-ocho-leds-brillo-alto-bajo.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-06-grupo-ocho-leds-brillo-alto-bajo.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-04.png)
 
 Lo **cargamos** y lo **probamos**. Efectivamente se aprecia claramente la **diferencia de intensidades**. Y en vivo todavía más
@@ -155,6 +156,7 @@ Lo **cargamos** y lo **probamos**. Efectivamente se aprecia claramente la **dife
 
 En este ejemplo colocamos **4 grupos de 2 LEDs** para hacer un **degradado de la intensidad**, pasando desde la más **alta** a una **baja** con dos intensidades intermedias. Simplemente para apreciar esta diferencia en las intensidades
 
+([Ejemplo-07-cuagro-grupo-2-leds-degradao-brillo.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-07-cuagro-grupo-2-leds-degradao-brillo.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-06.png)
 
 Lo **cargamos** y lo **probamos**. Ahí podemos ver nuestro degradado. Se aprecian perfectamente los 4 niveles de intesidad
@@ -165,6 +167,7 @@ Lo **cargamos** y lo **probamos**. Ahí podemos ver nuestro degradado. Se apreci
 
 Repetimos el experimento pero aplicando **8 intensidades** diferentes a los **8 LEDs**, desde 255 hasta 32, en decrementos de **32** niveles. Tener **8 unidades de PWM en paralelo** mola, y en hardware lo hacemos muy fácilmente, simplemente con copy & paste :-)
 
+([Ejemplo-08-degradado-8-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-08-degradado-8-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-08.png)
 
 Lo **cargamos** y lo **probamos**. ¡Ahí tenemos nuestro degradado! ¡Mola! 
@@ -177,6 +180,8 @@ Una forma muy rápida de **probar** los diferentes **niveles de brillo** es **en
 
 Este **circuito de ejemplo** recibe un byte con el **nivel de brillo** desde PC por el puerto serie y lo deposita en la entrada del **bloque Brillo-LED** para establecer el brillo de un **grupo de 8 LEDs**
 
+
+([Ejemplo-09-serie-grupo-8-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-09-serie-grupo-8-LEDs.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-11.png)
 
 Desde el **Script Communicator** enviamos los distintos **valores de la intensidad**. Escribirmos los valores en **decimal** en la ventana de envío y pulsamos **SEND**. En la parte superior vemos los valores enviados **previamente**
@@ -195,6 +200,7 @@ Ahora vamos a conectar un **potenciómetro** para establecer el nivel de brillo 
 
 En el **circuito de ejemplo** colocamos el **bloque ADC** para leer el valor del **potenciómetro** conectado al canal 0 (A0) del **conversor Analógico-digital** y la muestra la usamos directamente para establecer el brillo con el bloque **brillo-LED**
 
+([Ejemplo-10-Potenciometro-grupo-8-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-10-Potenciometro-grupo-8-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-13.png)
 
 Lo **cargamos** y lo **probamos**. En este vídeo lo vemos en funcionamiento. El brillo varía según cómo giramos el **potenciómetro**
