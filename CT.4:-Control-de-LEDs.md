@@ -48,6 +48,7 @@ Colection-Jedi-v1.5.0.zip: Colección para este cuaderno técnico. Descargar e i
     * [Ejemplo 24: Contador binario con números efímeros](#ejemplo-24-contador-binario-con-n%C3%BAmeros-ef%C3%ADmeros)
     * [Ejemplo 25: Números decimales efímeros](#ejemplo-25-d%C3%ADgitos-decimales-ef%C3%ADmeros)
 * [Conclusiones](#conclusiones)
+* [Descargas](#descargas)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
