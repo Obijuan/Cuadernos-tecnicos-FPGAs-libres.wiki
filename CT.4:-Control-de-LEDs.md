@@ -69,6 +69,8 @@ Las pruebas las haremos con los **8 LEDs internos** de la **Alhambra II**. Para 
 
  Comenzamos por lo que ya conocemos: encender un único LED a su **máxima intesidad**. El hola mundo de toda la vida :-)
 
+([Ejemplo-01-1-led0-on.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-01-1-led0-on.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-02.png)
 
 Al **cargarlo** en la placa vemos que el **LED0** permanece encendido, luciendo a su **máxima intensidad**
