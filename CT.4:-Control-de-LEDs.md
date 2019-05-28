@@ -304,6 +304,7 @@ Este bloque de desvanecimiento (fade-out) nos permite hacer algunos **efecto muy
 
 Probaremos los LEDs con estela. Conectamos dos **bloques fade-out** a los pulsadores **SW1** y **SW2**. El primero conectado por **tic**, y el segundo por **nivel**. Al apretarlos se enciende el LED a su brillo máximo y luego se van desvaneciendo: vemos su estela
 
+([Ejemplo-16-LEDs-estela.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-16-LEDs-estela.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/fade-02.png)
 
 El **pulsador SW2** va por **nivel**, por lo que el desvanecimiento sólo ocurre al s**oltarlo**, mientras que el desvanecimiento del **SW1** se produce al recibir el tic. Lo **cargamos** y lo **probamos**. Este es el resultado:
@@ -326,6 +327,7 @@ El **bloque brillo-8** nos permite establecer el brillo de un **número de 8 bit
 
 En este ejemplo se saca el **número 0x55** por los LEDs, con un **nivel de brillo muy bajo**. Este número en binario es **01010101**, por lo que sólo se encenderán 4 LEDs
 
+([Ejemplo-17-Numero-brillo-constante.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-17-Numero-brillo-constante.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-02.png)
 
 Lo **cargamos** y lo **probamos**. En los LEDs podemos ver nuestro número en binario, con **baja intensidad**
@@ -336,6 +338,7 @@ Lo **cargamos** y lo **probamos**. En los LEDs podemos ver nuestro número en bi
 
 Tanto el **brillo** como el **número** pueden variar. En este ejemplo se muestra una **secuencia** por los LEDs, enviándose alternativamente los números **0x55** y **0xAA**. El brillo se ajusta mediante un **potenciómetro**, igual que como hicimos en el [Ejemplo 10](#ejemplo-10-control-del-brillo-con-un-potenci%C3%B3metro)
 
+([Ejemplo-18-animacion-brillo-ajustable.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-18-animacion-brillo-ajustable.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-04.png)
 
 Lo **cargamos** y lo **probamos**. Este es el resultado. A la vez que tenemos la **animación**, podemos establecer el **brillo** con el **potenciómeto**
@@ -354,6 +357,7 @@ El **parámetro step** por defecto es de 10ms. Indica el tiempo entre incremento
 
 Este ejemplo es similar al anterior, pero usando los **dos pulsadores** de la Alhambra  II para establecer el **nivel de brillo**. Inicialmente comienza con su **valor máximo**. Los números se la animación se han cambiado también
 
+([Ejemplo-19-animacion-brillo-ajustable-teclas.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-19-animacion-brillo-ajustable-teclas.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-06.png)
 
 En este **vídeo** se muestra el circuito en funcionamiento. La actualización del brillo funciona por **tiempo de pulsación**. Cuando más tiempo pulsada la tecla, más se modifica el brillo
@@ -368,6 +372,7 @@ Un **display de 7 segmentos** no son más que **7 LEDs** dispuestos en forma de 
 
 Se emplea el **bloque brillo-7**, disponible en el **menú Varios/LED/07-bits/brillo-7**, cuya salida es un bus de **7 bits** con la señal PWM para cada segmento del display. El brillo se podría controlar también con el bloque control-brillo, usando pulsadores en vez del potenciómetro
 
+([Ejemplo-20-segundero-brillo-ajustable.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-20-segundero-brillo-ajustable.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-08.png)
 
 Lo **cargamos** y lo **probamos**. Al natural se aprecia mucho mejor la variación del brillo que en este vídeo, pero al menos os hacéis una idea. ¡Ya podemos controlar digitalmente el brillo del display de 7 segmentos!
