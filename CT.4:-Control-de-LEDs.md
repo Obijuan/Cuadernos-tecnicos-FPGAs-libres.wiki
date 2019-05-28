@@ -227,6 +227,7 @@ Inicialmente el bloque se encuentra en el **nivel mínimo**. Por su **entrada** 
 
 En este **ejemplo** hacemos un **encendido progresivo** (fundido o fade-in) de un **grupo de 8 LEDs**. Se pasa de estar los **LEDs apagados** a su **máxima luminosidad** en un tiempo de **1 segundo**, usando el bloque **brillo-gradual**. Para repetirlo hay que hacer un **reset** de la placa
 
+([Ejemplo-11-encendido-prograsivo-grupo-8-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-11-encendido-prograsivo-grupo-8-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-17.png)
 
 Lo **cargamos** y lo **probamos**. Vemos que el encendido es progresivo. Cada vez que apretamos **reset** se apagan lo LEDs y vuelven a encenderse progresivamente
@@ -237,6 +238,7 @@ Lo **cargamos** y lo **probamos**. Vemos que el encendido es progresivo. Cada ve
 
 En este **circuito** hacemos un **encendido progresivo** y **desvanecimiento** según el estado del **pulsador SW1**. Al apretarlo se empieza a hacer el fundido. Al cabo de **2 segundos** se habrá alcanzado el **brillo máximo**. Al solatarlo se produce el **desvanecimiento**
 
+([Ejemplo-12-fundido-desvanecimiento-pulsador.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-12-fundido-desvanecimiento-pulsador.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-18.png)
 
 En esta figura se muestra la señal de brillo de LED cuando se introduce una consiga que varía. Se parte del reposo, con el LED al brillo mínimo (0). En t0 la consigna es 1, por lo que empieza a incrementarse el brillo. Al cabo de un tiempo T se alcanza el máximo
@@ -253,6 +255,7 @@ Lo **cargamos** y lo **probamos**. En este **vídeo** se muestra en funcionamien
 
 Repetimos el circuito anterior pero usando un **pulsador de cambio**, que recuerda su estado. Esto facilita las pruebas. Al apretar una vez, los LEDs se **encienden progresivamente**. Al apretar una segunda vez, se **desvanecen**
 
+([Ejemplo-13-fundido-desvanecimiento-pulsador-cambio.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-13-fundido-desvanecimiento-pulsador-cambio.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-20.png)
 
 Lo **cargamos** y lo **probamos**. Es una tontería, pero mola mucho 😀 No paro de jugar con el pulsador 😂😂😂
@@ -263,6 +266,7 @@ Lo **cargamos** y lo **probamos**. Es una tontería, pero mola mucho 😀 No par
 
 Si conectamos un **corazón** a la entrada del **bloque brillo-gradual**, conseguimoms el efecto de **LEDs pulsantes**: un parpadeo de los LEDs donde el encendido y el apagado son **progresivos**
 
+([Ejemplo-14-LEDs-pulsantes-grupo-8.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-14-LEDs-pulsantes-grupo-8.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-21.png)
 
 La **señal de consiga** es la proveniente del **corazón**: una señal cuadrada con **ciclo de trabajo del 50%**, y **periodo** de **2 segundos**. La señal verde es la evolución del **brillo**, que tarda **500ms** en realizar la transición. En la figura se muestran dos periodos
@@ -277,6 +281,7 @@ Lo **probamos** en nuestra placa. Este es el resultado. Ahí están los **LEDs l
 
 Vamos a hacer que dos grupos de 4 LEDs **parpadeen alternativamente** y de forma **pulsante**. Cada uno está controlado por su propio **bloque brillo-gradual**, con el mismo parámetro de tiempo, pero conectados a diferentes señales de consigna, provenientes del **corazón**: la directa y la negada
 
+([Ejemplo-15-LEDs-pulsantes-2xgrupo-4.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-15-LEDs-pulsantes-2xgrupo-4.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/brillo-23.png)
 
 Lo **cargamos** y lo **probamos**. En este vídeo se muestra el resultado. Mientras cuatro LEDs se **encienden progresivamente**, los otros cuatro se **desvanecen** y viceversa
