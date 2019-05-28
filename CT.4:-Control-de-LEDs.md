@@ -81,6 +81,7 @@ Al **cargarlo** en la placa vemos que el **LED0** permanece encendido, luciendo 
 
 Para crear un **grupo de dos LEDs**, no hay más que usar **dos pines** de salida para la conexió de los LEDs y **un cable** que se **bifurque en dos**. El control del grupo lo hacemos con un **único bit**, que llega a ambos LEDs. El estado del grupo lo define este bit
 
+([Ejemplo-02-1-grupo-dos-leds.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-02-1-grupo-dos-leds.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-04.png)
 
 Lo **cargamos** y **probamos**. No hay nada espcial: Los dos LEDs, 0 y 1, se encienden con su **máxima intensidad**. Estos ejemplos ya los conocemos y hemos hecho muchos
@@ -95,6 +96,7 @@ Otra manera de agrupar los LEDs es utilizar **salidas de bus**, con el grupo de 
 
 Es un **circuito pasivo**, en el que entra un **cable** y se sacan **varios cable de salida** a partir de él. Todos los cables de salida llevan **la misma señal**. Este es el mismo circuito del ejemplo 2-1 pero usando un **bloque multiplicador** de cables, de 2 bits
 
+([Ejemplo-02-2-grupo-dos-leds.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-02-2-grupo-dos-leds.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-06.png)
 
 ### Ejemplo 3: Grupo de ocho LEDs, con bloque multiplicador de cables
