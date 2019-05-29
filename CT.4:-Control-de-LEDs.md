@@ -431,7 +431,7 @@ Lo **cargamos** y lo **probamos**. En el vídeo vemos el efecto **knight rider**
 
 Los **números efímeros** tienen un tiempo de vida corto, y se van **desvaneciendo** poco a poco. El tiempo de desvanecimiento lo establecemos como parámetro. En este ejemplo generamos **números de 8 bits** con un **contador**, a la velocidad de 1 por segundo. Al cabo de **400ms** cada número desaparece
 
-([Ejemplo-24-contador-binario-ef%C3%ADmero.ice)](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-24-contador-binario-ef%C3%ADmero.ice))  
+([Ejemplo-24-contador-binario-efimero.ice)](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-24-contador-binario-efimero.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-14.png)
 
 El efecto de desvanecimiento lo conseguimos con el **bloque fade-out-8**, al que le introducimos un número compuesto por 8 bits cuya duración es de sólo **un periodo de reloj del sistema** (8 tics). Lo obtenemos haciendo la operación **AND** entre el número del contador y el tic proveniente del corazón
@@ -444,7 +444,7 @@ Este número compuesto por tics dura tan poco que no se vería en los LEDs. Pero
 
 Como último ejemplo, hacemos el mismo contador anterior, pero mostrando los **números en decimal** en el **display de 7 segmentos**. Cada vez que aparece un número, sus segmentos se desvanecen. Al cabo de 400ms el número ha desaparecido
 
-([Ejemplo-25-contador-decimal-ef%C3%ADmero.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-25-contador-decimal-ef%C3%ADmero.ice))  
+([Ejemplo-25-contador-decimal-efimero.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/examples/Ejemplo-25-contador-decimal-efimero.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/bus-15.png)
 
 Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en acción
