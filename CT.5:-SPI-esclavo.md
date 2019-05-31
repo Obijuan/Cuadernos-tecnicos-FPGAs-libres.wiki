@@ -21,6 +21,8 @@ TODO
 
 ## Introducción
 
+Los **circuitos digitales** se intercambian información a través de **buses de comunicaciones**. Hay muchos. Uno de ellos es el [bus SPI](https://es.wikipedia.org/wiki/Serial_Peripheral_Interface). Un microcontrolador, como por ejemplo arduino, puede leer datos de un **sensor** mediante el bus SPI
+
 (TODO)
 
 
