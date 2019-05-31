@@ -49,7 +49,7 @@ Todos los ejemplos se pueden descargar de [este repositorio](https://github.com/
 
 # Créditos y agradecimientos
 
-* TODO
+* Dibujo bloques del SPI: en:User:Cburnett - Trabajo propio. Este gráfico vectorial, sin especificar según el W3C, fue creado con Inkscape., CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=1476502
 
 # Enlaces
 
