@@ -23,6 +23,10 @@ TODO
 
 Los **circuitos digitales** se intercambian información a través de **buses de comunicaciones**. Hay muchos. Uno de ellos es el [bus SPI](https://es.wikipedia.org/wiki/Serial_Peripheral_Interface). Un microcontrolador, como por ejemplo arduino, puede leer datos de un **sensor** mediante el bus SPI
 
+El **circuito principal**, el que lleva la voz cantante en la comunicación se nomina el **Maestro**. Típicamente es un microprocesador (Ej. Arduino). El otro circuito se denomina **esclavo**, y su misión es responder a los comandos que le envía el maestro
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-01.png)
+
 (TODO)
 
 
