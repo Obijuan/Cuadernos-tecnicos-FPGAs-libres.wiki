@@ -14,7 +14,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 | 2 | [VGA retro: Puesta en marcha. MonsterLED](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.2:-VGA-Retro:-Puesta-en-marcha.-MonsterLED)  |
 | 3 | [Pines de Entrada/salida](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.3:-Pines-de-Entrada-Salida)  |
 | 4 | [Control de LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.4:-Control-de-LEDs) |
-| 5 | SPI esclavo |
+| 5 | [SPI esclavo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo)  (En construcción...|
 |   | Multiplexado de LEDs |
 |   | Matriz de 8x8 LEDs |
 |   | SPI Máster |
