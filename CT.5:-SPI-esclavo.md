@@ -49,6 +49,8 @@ Utilizamos la **unidad de SPI hardware** que incorpora **Arduino**, por lo que l
 
 ## El bloque SPI-esclavo
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-05.png)
+
 (TODO)
 
 
