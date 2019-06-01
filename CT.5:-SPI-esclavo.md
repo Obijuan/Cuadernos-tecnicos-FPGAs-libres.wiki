@@ -13,6 +13,7 @@ TODO
 * [Introducción](#introducci%C3%B3n)
 * [Arduino maestro, FPGA esclava](#arduino-maestro-fpga-esclava)
 * [El bloque SPI esclavo](#el-bloque-spi-esclavo)
+* [Ejemplo 1: Mostrando en los LEDs el dato recibido](#ejemplo-1-mostrando-en-los-leds-el-dato-recibido)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
