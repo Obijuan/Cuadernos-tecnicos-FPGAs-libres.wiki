@@ -49,6 +49,8 @@ Utilizamos la **unidad de SPI hardware** que incorpora **Arduino**, por lo que l
 
 ## El bloque SPI-esclavo
 
+Para implementar fácilmente nuestros **circuitos esclavos** por el SPI usaremos el bloque **SPI-esclavo**, dispoinible en la colección Jedi 1.6.0 en el **menú Varios/SPI/SPI-slave/SPI-slave-unit**. Las patas MISO, MOSI, SCLK y SS se conectan **directamente** a los pines SPI correspondientes
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-05.png)
 
 (TODO)
