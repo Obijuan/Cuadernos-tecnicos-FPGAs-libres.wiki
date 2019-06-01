@@ -53,6 +53,8 @@ Para implementar fácilmente nuestros **circuitos esclavos** por el SPI usaremos
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-05.png)
 
+Los **intercambios de información** se hacen siempre en grupos de **8 bits**, lo denominamos una **transacción**. En cada transacción llega un dato del maestro y se envía a la vez otro hacia el maestro. Por tanto, en toda transacción hay siempre un dato que llega y otro que sale
+
 (TODO)
 
 
