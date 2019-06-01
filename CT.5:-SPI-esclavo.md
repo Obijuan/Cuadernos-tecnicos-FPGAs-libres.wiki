@@ -38,6 +38,10 @@ Por **MOSI** se transmiten los datos del **maestro al esclavo**, y por **MISO** 
 
 Nos centraremos en cómo hacer **circuitos esclavos** en la **FPGA**, que se comunican con un maestro. En los ejemplos utilizaremos un **Arduino UNO** como **Maestro**. Con Arduino trabajaremos en software, mientras que con la FPGA en hardware
 
+(Dibujo fritzing con la conexión entre Arduino y la FPGA)
+
+(SPI Hardware)
+
 ## El bloque SPI-esclavo
 
 (TODO)
