@@ -55,8 +55,11 @@ Para implementar fácilmente nuestros **circuitos esclavos** por el SPI usaremos
 
 Los **intercambios de información** se hacen siempre en grupos de **8 bits**, lo denominamos una **transacción**. En cada transacción llega un dato del maestro y se envía a la vez otro hacia el maestro. Por tanto, en toda transacción hay siempre un dato que llega y otro que sale
 
-(TODO)
+Por **rcv** se recibe un tic cada vez que se ha **completado una transacción**, y por tanto se habrá recibido un dato nuevo y se habrá enviado otro. El esclavo emite un tic por load para cargar el dato que quiere enviar al maestro. Pero hasta que el maestro no lo indique no se envía nada
 
+## Ejemplo 1: Mostrando en los LEDs el dato recibido
+
+(TODO)
 
 
 ## Conclusiones
