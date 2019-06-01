@@ -41,9 +41,12 @@ Nos centraremos en cómo hacer **circuitos esclavos** en la **FPGA**, que se com
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-03.png)
 
-(Dibujo fritzing con la conexión entre Arduino y la FPGA)
+Utilizamos la **unidad de SPI hardware** que incorpora **Arduino**, por lo que los pines que usaremos para las señales son: **D13-SCLK**, **D12-MISO**, **D11-MOSI**, **D10-SS**. Los conectamos a los pines del mismo nombre en la **Alhmbra-II**. El **conexionado** queda así:
 
-(SPI Hardware)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-04.png)
+
+
+(TODO)
 
 ## El bloque SPI-esclavo
 
