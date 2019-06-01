@@ -34,6 +34,8 @@ Los datos se transmiten en **serie**, bit a bit, uno por cada **periodo del relo
 
 Por **MOSI** se transmiten los datos del **maestro al esclavo**, y por **MISO** del **esclavo al maestro**. La información fluye en **ambos sentidos** a la vez (full-dúplex). El esclavo sólo funciona cuando se activa la **señal SS**, en caso contrario no responderá a ninguna petición
 
+Nos centraremos en cómo hacer **circuitos esclavos** en la **FPGA**, que se comunican con un maestro. En los ejemplos utilizaremos un **Arduino UNO** como **Maestro**. Con Arduino trabajaremos en software, mientras que con la FPGA en hardware
+
 ## El bloque SPI-esclavo
 
 (TODO)
