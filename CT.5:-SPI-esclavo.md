@@ -27,6 +27,10 @@ El **circuito principal**, el que lleva la voz cantante en la comunicación se n
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-01.png)
 
+
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-02.png)
+
 (TODO)
 
 
