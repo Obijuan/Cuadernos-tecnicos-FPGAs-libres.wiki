@@ -37,7 +37,7 @@ Por **MOSI** se transmiten los datos del **maestro al esclavo**, y por **MISO** 
 
 ## Arduino maestro, FPGA esclava
 
-Nos centraremos en cómo hacer **circuitos esclavos** en la **FPGA**, que se comunican con un maestro. En los ejemplos utilizaremos un **Arduino UNO** como **Maestro**. Con Arduino trabajaremos en software, mientras que con la FPGA en hardware
+Nos centraremos en cómo hacer **circuitos esclavos** en la **FPGA**, que se comunican con un maestro. En los ejemplos utilizaremos un **Arduino UNO** como **Maestro**. Con Arduino trabajaremos en **software**, mientras que con la FPGA en **hardware**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-03.png)
 
