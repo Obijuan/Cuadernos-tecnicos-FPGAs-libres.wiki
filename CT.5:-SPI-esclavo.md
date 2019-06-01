@@ -33,6 +33,8 @@ Los datos se transmiten en **serie**, bit a bit, uno por cada **periodo del relo
 
 Por **MOSI** se transmiten los datos del **maestro al esclavo**, y por **MISO** del **esclavo al maestro**. La información fluye en **ambos sentidos** a la vez (full-dúplex). El esclavo sólo funciona cuando se activa la **señal SS**, en caso contrario no responderá a ninguna petición
 
+## El bloque SPI-esclavo
+
 (TODO)
 
 
