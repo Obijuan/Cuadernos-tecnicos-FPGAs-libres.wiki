@@ -11,6 +11,7 @@ TODO
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)
+* [El bloque SPI esclavo](#el-bloque-spi-esclavo)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
