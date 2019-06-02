@@ -64,6 +64,10 @@ En este primer ejemplo haremos un **circuito esclavo** en la FPGA que simplement
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-06.png)
 
+El circuito es muy sencillo. Sólo hay que colocar el **bloque SPI-esclavo** y conectar directamente las **señales del SPI** a los **pines correspondientes**. El dato de salida se lleva directamente a los **LEDs** de la **Alhambra II**. ¡Ya tenemos nuestro primer periférico SPI hecho! ¡Así de fácil!
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-07.png)
+
 (TODO)
 
 
