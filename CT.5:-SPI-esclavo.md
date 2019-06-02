@@ -120,6 +120,8 @@ También, al apretar el **reset de Arduino**, la secuencia se para, porque se de
 
 Si necesitamos **guardar el dato recibido** en un **registro**, usamos la **señal rcv**. En este ejemplo se captura el dato y se muestra en los LEDs, pero pasándolo por el **bloque brillo-gradual** para generar una **transición suave**
 
+([02-SPI-LEDs-regs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/02-SPI-LEDs-regs.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-08.png)
 
 **Actualizamos el hardware**, pero usamos el mismo **software** anterior para **Arduino**. En este **vídeo** se muestra el resultado. El registros que hemos usado no es necesario realmente. Si lo quitamos sigue funcionando igual. Es sólo un ejemplo de cómo capturar lo recibido
