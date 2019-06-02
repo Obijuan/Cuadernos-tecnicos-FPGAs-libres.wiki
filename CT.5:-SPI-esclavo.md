@@ -60,6 +60,10 @@ Por **rcv** se recibe un tic cada vez que se ha **completado una transacción**,
 
 ## Ejemplo 1: Mostrando en los LEDs el dato recibido
 
+En este primer ejemplo haremos un **circuito esclavo** en la FPGA que simplemente muestra por los **LEDs** el **dato recibido** a través del **SPI**. En el **arduino** se ejecutará un **programa** que envía dos valores, cada medio segundo. El **escenario** es el siguiente
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-06.png)
+
 (TODO)
 
 
