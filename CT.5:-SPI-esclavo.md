@@ -73,6 +73,8 @@ El circuito es muy sencillo. Sólo hay que colocar el **bloque SPI-esclavo** y c
 
 En el Arduino cargamos este **código**. El SPI se configura a su máxima velocidad: **4 Mhz**. Los pines SCLK y MOSI los controla el **hardware spi** de Arduino, mientras que **SS** lo establecemos nosotros en el programa. La función **write_LEDs()** activa SS, envía el valor y desactiva SS
 
+([01-SPI-LEDs.ino](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/01-SPI-LEDs/01-SPI-LEDs.ino))
+
 ```c++
 #include <SPI.h>
 
