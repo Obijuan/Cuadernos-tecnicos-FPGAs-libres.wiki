@@ -109,6 +109,7 @@ El **programa principal** simplemente envía **0xAA**, espera medio segundo, env
 
 [![Click to see the youtube video](http://img.youtube.com/vi/nlh1B-TZLaM/0.jpg)](https://www.youtube.com/watch?v=nlh1B-TZLaM)
 
+También, al apretar el **reset de Arduino**, la secuencia se para, porque se dejan de enviar los valores. Al apretar el **reset de la FPGA**, todo se apaga porque el hardware desaparece. Al terminar se vuelve a configurar la FPGA, aparece el **circuito del SPI** y la secuencia continúa
 
 (TODO)
 
