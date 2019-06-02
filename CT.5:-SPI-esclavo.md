@@ -124,6 +124,9 @@ Si necesitamos **guardar el dato recibido** en un **registro**, usamos la **señ
 
 **Actualizamos el hardware**, pero usamos le mismo software anterior para Arduino. En este **vídeo** se muestra el resultado. El registros que hemos usado no es necesario realmente. Si lo quitamos sigue funcionando igual. Es sólo un ejemplo de cómo capturar lo recibido
 
+[![Click to see the youtube video](http://img.youtube.com/vi/5RAS_hOQ6AU/0.jpg)](https://www.youtube.com/watch?v=5RAS_hOQ6AU)
+
+
 (TODO)
 
 (Ejemplo de transmisión: Lectura del pulsador SW1 y SW2 de la alhambra. Con uno se enciende el LED de arduino, y con el otro se apaga).
