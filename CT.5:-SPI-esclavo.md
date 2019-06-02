@@ -133,6 +133,8 @@ Si necesitamos **guardar el dato recibido** en un **registro**, usamos la **señ
 
 (Ejemplo de transmisión: Lectura del pulsador SW1 y SW2 de la alhambra. Con uno se enciende el LED de arduino, y con el otro se apaga).
 
+(No olvidar capturar las señales con el analizador lógico!!!!!!)
+
 (Ejemplo del eco??): Recepción-transmisión
 
 (Ejemplo transmisión-recepción: contador ascendente-descendente controlado con los pulsador SW1 y SW2)  
