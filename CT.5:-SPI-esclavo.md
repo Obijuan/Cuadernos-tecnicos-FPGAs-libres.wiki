@@ -111,6 +111,8 @@ El **programa principal** simplemente envía **0xAA**, espera medio segundo, env
 
 También, al apretar el **reset de Arduino**, la secuencia se para, porque se dejan de enviar los valores. Al apretar el **reset de la FPGA**, todo se apaga porque el hardware desaparece. Al terminar se vuelve a configurar la FPGA, aparece el **circuito del SPI** y la secuencia continúa
 
+## Ejemplo 2: Capturando los datos en un registro
+
 (TODO)
 
 
