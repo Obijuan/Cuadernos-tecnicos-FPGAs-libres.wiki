@@ -107,7 +107,8 @@ void loop() {
 
 El **programa principal** simplemente envía **0xAA**, espera medio segundo, envía **0x55** y espera otro medio segundo. Esta se repite para obtener la **secuencia en los LEDs**. En este **vídeo** lo vemos en acción. Si quitamos el **cable SCLK** se dejan de transmitir los datos y la secuencia para
 
-(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi/nlh1B-TZLaM/0.jpg)](https://www.youtube.com/watch?v=nlh1B-TZLaM)
+
 
 (TODO)
 
