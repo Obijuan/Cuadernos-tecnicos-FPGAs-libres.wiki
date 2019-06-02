@@ -118,7 +118,10 @@ También, al apretar el **reset de Arduino**, la secuencia se para, porque se de
 
 ## Ejemplo 2: Capturando los datos en un registro
 
-(Idea del ejemplo: mostrar el uso de la señal rcv en recepción)
+Si necesitamos **guardar el dato recibido** en un **registro**, usamos la **señal rcv**. En este ejemplo se captura el dato y se muestra en los LEDs, pero pasándolo por el **bloque brillo-gradual** para generar una **transición suave**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-08.png)
+
 
 (TODO)
 
