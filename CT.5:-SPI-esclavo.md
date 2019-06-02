@@ -67,6 +67,8 @@ En este primer ejemplo haremos un **circuito esclavo** en la FPGA que simplement
 
 El circuito es muy sencillo. Sólo hay que colocar el **bloque SPI-esclavo** y conectar directamente las **señales del SPI** a los **pines correspondientes**. El dato de salida se lleva directamente a los **LEDs** de la **Alhambra II**. ¡Ya tenemos nuestro primer periférico SPI hecho! ¡Así de fácil!
 
+([01-SPI-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/01-SPI-LEDs.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-07.png)
 
 En el Arduino cargamos este **código**. El SPI se configura a su máxima velocidad: **4 Mhz**. Los pines SCLK y MOSI los controla el **hardware spi** de Arduino, mientras que **SS** lo establecemos nosotros en el programa. La función **write_LEDs()** activa SS, envía el valor y desactiva SS
