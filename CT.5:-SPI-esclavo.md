@@ -122,6 +122,7 @@ Si necesitamos **guardar el dato recibido** en un **registro**, usamos la **señ
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-08.png)
 
+**Actualizamos el hardware**, pero usamos le mismo software anterior para Arduino. En este **vídeo** se muestra el resultado. El registros que hemos usado no es necesario realmente. Si lo quitamos sigue funcionando igual. Es sólo un ejemplo de cómo capturar lo recibido
 
 (TODO)
 
