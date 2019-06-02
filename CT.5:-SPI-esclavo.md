@@ -118,8 +118,19 @@ También, al apretar el **reset de Arduino**, la secuencia se para, porque se de
 
 ## Ejemplo 2: Capturando los datos en un registro
 
+(Idea del ejemplo: mostrar el uso de la señal rcv en recepción)
+
 (TODO)
 
+(Ejemplo de transmisión: Lectura del pulsador SW1 y SW2 de la alhambra. Con uno se enciende el LED de arduino, y con el otro se apaga).
+
+(Ejemplo del eco??): Recepción-transmisión
+
+(Ejemplo transmisión-recepción: contador ascendente-descendente controlado con los pulsador SW1 y SW2)  
+
+(Ejemplo: Comando de escritura y comando de lectura)  
+(Ejemplo: comandos SAP, WR, RD y dos registros)  
+(Ejemplo final: Registro de escritura en LEDs. Registro del brillo. Seleccion de efecto. Y VGA)
 
 ## Conclusiones
 
