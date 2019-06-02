@@ -68,6 +68,47 @@ El circuito es muy sencillo. Sólo hay que colocar el **bloque SPI-esclavo** y c
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-07.png)
 
+En el Arduino cargamos este **código**. El SPI se configura a su máxima velocidad: **4 Mhz**. Los pines SCLK y MOSI los controla el **hardware spi** de Arduino, mientras que **SS** lo establecemos nosotros en el programa. La función **write_LEDs()** activa SS, envía el valor y desactiva SS
+
+```c++
+#include <SPI.h>
+
+//-- Pin usado para la seleccion del esclavo
+#define SS 10
+
+void setup() {
+
+  //-- Inicializar SPI
+  SPI.begin();
+  SPI.beginTransaction (SPISettings (4000000, MSBFIRST, SPI_MODE0));
+
+}
+
+//-- Enviar un valor por el SPI para
+//-- sacarlo por los LEDs de la FPGA
+void write_LEDs(uint8_t value)
+{
+  digitalWrite(SS, LOW);
+  SPI.transfer(value); 
+  digitalWrite(SS, HIGH);
+}
+
+void loop() {
+
+  //-- Sacar valor 0xAA por los LEDs
+  write_LEDs(0xAA);
+  delay(500);
+
+  //-- Sacar valor 0x55 por los LEDs
+  write_LEDs(0x55);
+  delay(500);
+}
+```
+
+El **programa principal** simplemente envía **0xAA**, espera medio segundo, envía **0x55** y espera otro medio segundo. Esta se repite para obtener la **secuencia en los LEDs**. En este **vídeo** lo vemos en acción. Si quitamos el **cable SCLK** se dejan de transmitir los datos y la secuencia para
+
+(Vídeo)
+
 (TODO)
 
 
