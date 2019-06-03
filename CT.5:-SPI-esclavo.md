@@ -128,6 +128,11 @@ Si necesitamos **guardar el dato recibido** en un **registro**, usamos la **señ
 
 [![Click to see the youtube video](http://img.youtube.com/vi/5RAS_hOQ6AU/0.jpg)](https://www.youtube.com/watch?v=5RAS_hOQ6AU)
 
+## Ejemplo 3: Envío de datos al maestro
+
+Para enviar datos desde el **esclavo al maestro**, primero hay que **cargarlos** en el **transmisor**, y se enviarán en la siguiente **transacción** que inicie el maestro. Como ejemplo leeremos los **dos pulsadores** de la Alhambra II, **SW1** y **SW2** y los mostraremos en dos LEDs conectados al **Arduino**
+
+(Escenario)
 
 (TODO)
 
