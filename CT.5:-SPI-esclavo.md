@@ -202,7 +202,7 @@ void loop()
 
 En este ejemplo se muestran **transmisiones** y **recepciones**. Todo lo que envía el **maestro** se saca por los **LEDs**. Cada dato recibido se **incrementa en 1** y se devuelve como **respuesta** en la siguiente **transacción**
 
-(circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-11.png)
 
 (TODO)
 
