@@ -135,6 +135,8 @@ Para enviar datos desde el **esclavo al maestro**, primero hay que **cargarlos**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-09.png)
 
+Sabemos que comienza una **transacción nueva** cuando la **señal SS** pasa de 0 a 1 (es activa a nivel bajo). Ese es el **evento** que usaremos para capturar el estado de los pulsadores. El **byte a transmitir** contiene el estado de **SW1** y **SW2** en los bits 0 y 1 respectivamente, y el resto a 0
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-10.png)
 
 (TODO)
