@@ -197,11 +197,15 @@ void loop()
 
 [![Click to see the youtube video](http://img.youtube.com/vi/lBmyyypJCfM/0.jpg)](https://www.youtube.com/watch?v=lBmyyypJCfM)
 
+## Ejemplo 4: Envío y recepción
+
+(Ejemplo del eco??): Recepción-transmisión
+
 (TODO)
 
 (No olvidar capturar las señales con el analizador lógico!!!!!!)
 
-(Ejemplo del eco??): Recepción-transmisión
+
 
 (Ejemplo transmisión-recepción: contador ascendente-descendente controlado con los pulsador SW1 y SW2)  
 
