@@ -16,6 +16,7 @@ TODO
 * [Ejemplo 1: Mostrando en los LEDs el dato recibido](#ejemplo-1-mostrando-en-los-leds-el-dato-recibido)
 * [Ejemplo 2: Capturando los datos en un registro](#ejemplo-2-capturando-los-datos-en-un-registro)
 * [Ejemplo 3: Envío de datos al maestro](#ejemplo-3-env%C3%ADo-de-datos-al-maestro)
+* [Ejemplo 4: Envío y recepción](#ejemplo-4-env%C3%ADo-y-recepci%C3%B3n)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
