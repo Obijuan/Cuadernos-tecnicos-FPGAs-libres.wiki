@@ -193,6 +193,8 @@ void loop()
 }
 ```
 
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 (TODO)
 
 (No olvidar capturar las señales con el analizador lógico!!!!!!)
