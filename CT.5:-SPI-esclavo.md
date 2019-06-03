@@ -254,6 +254,11 @@ void loop()
 }
 ```
 
+En el **terminal de arduino** vemos los valores. El primer valor recibido es 0, porque es el de la primera transacción en la que todavía no se ha cargado ningún valor. En la siguiente se recibe **0xF1** porque previamente se había enviado **0xF0**. En la siguiente **0x10**, que es 0x0F + 1
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-13.png)
+
+
 (TODO)
 
 (Midiendo el bus SPI. Capturas con el analizador lógico)  
