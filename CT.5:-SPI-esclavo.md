@@ -258,6 +258,9 @@ En el **terminal de arduino** vemos los valores. El primer valor recibido es 0, 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-13.png)
 
+En este **vídeo** vemos la secuencia en los LEDs, y los datos recibidos en el **terminal de Arduino**. Ya sabemos cómo hacer periféricos que envían y reciben. Estamos listos para pasar al siguiente nivel
+
+(Vídeo)
 
 (TODO)
 
