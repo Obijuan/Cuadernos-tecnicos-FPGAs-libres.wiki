@@ -260,7 +260,9 @@ En el **terminal de arduino** vemos los valores. El primer valor recibido es 0, 
 
 En este **vídeo** vemos la secuencia en los LEDs, y los datos recibidos en el **terminal de Arduino**. Ya sabemos cómo hacer periféricos que envían y reciben. Estamos listos para pasar al siguiente nivel
 
-(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi/96rQC2GLI24/0.jpg)](https://www.youtube.com/watch?v=96rQC2GLI24&)
+
+
 
 (TODO)
 
