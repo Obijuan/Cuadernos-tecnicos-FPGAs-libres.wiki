@@ -135,9 +135,9 @@ Para enviar datos desde el **esclavo al maestro**, primero hay que **cargarlos**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-09.png)
 
-(TODO)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-10.png)
 
-(Ejemplo de transmisión: Lectura del pulsador SW1 y SW2 de la alhambra. Con uno se enciende el LED de arduino, y con el otro se apaga).
+(TODO)
 
 (No olvidar capturar las señales con el analizador lógico!!!!!!)
 
