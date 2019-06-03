@@ -200,7 +200,9 @@ void loop()
 
 ## Ejemplo 4: Envío y recepción
 
-(Ejemplo del eco??): Recepción-transmisión
+En este ejemplo se muestran **transmisiones** y **recepciones**. Todo lo que envía el **maestro** se saca por los **LEDs**. Cada dato recibido se **incrementa en 1** y se devuelve como **respuesta** en la siguiente **transacción**
+
+(circuito)
 
 (TODO)
 
