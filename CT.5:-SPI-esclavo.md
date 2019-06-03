@@ -133,7 +133,7 @@ Si necesitamos **guardar el dato recibido** en un **registro**, usamos la **señ
 
 Para enviar datos desde el **esclavo al maestro**, primero hay que **cargarlos** en el **transmisor**, y se enviarán en la siguiente **transacción** que inicie el maestro. Como ejemplo leeremos los **dos pulsadores** de la Alhambra II, **SW1** y **SW2** y los mostraremos en dos LEDs conectados al **Arduino**
 
-(Escenario)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-09.png)
 
 (TODO)
 
