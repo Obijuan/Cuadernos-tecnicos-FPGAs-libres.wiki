@@ -204,9 +204,7 @@ void loop()
 
 (TODO)
 
-(No olvidar capturar las señales con el analizador lógico!!!!!!)
-
-
+(Midiendo el bus SPI. Capturas con el analizador lógico)  
 
 (Ejemplo transmisión-recepción: contador ascendente-descendente controlado con los pulsador SW1 y SW2)  
 
