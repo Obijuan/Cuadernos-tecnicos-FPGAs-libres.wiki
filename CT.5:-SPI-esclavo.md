@@ -193,7 +193,9 @@ void loop()
 }
 ```
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+**Cargamos** el programa en el **Arduino**, y el circuito en la **FPGA**. En este vídeo se muestra en funcionamiento. Apretando cada pulsador se enciende el LED correspondiente. ¡Nuestro periférico de lectura de pulsadores por SPI funciona! :-)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/lBmyyypJCfM/0.jpg)](https://www.youtube.com/watch?v=lBmyyypJCfM)
 
 (TODO)
 
