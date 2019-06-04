@@ -279,7 +279,8 @@ El **bloque SPI esclavo** que estamos usando en los ejemplos de este cuaderno t√
 
 Este es su **cronograma**. Tanto el maestro como el esclavo **capturan** los datos en el **flanco de subida**, y los **depositan** en el de **bajada**
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/medidas-01.png)
+
 
 ## Midiendo el bus SPI
 
