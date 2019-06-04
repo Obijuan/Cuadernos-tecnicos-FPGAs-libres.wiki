@@ -263,6 +263,10 @@ En este **vídeo** vemos la secuencia en los LEDs, y los datos recibidos en el *
 
 [![Click to see the youtube video](http://img.youtube.com/vi/96rQC2GLI24/0.jpg)](https://www.youtube.com/watch?v=96rQC2GLI24&)
 
+## Especificaciones del módulo SPI esclavo
+
+(TODO)
+
 ## Midiendo el bus SPI
 
 
