@@ -281,10 +281,11 @@ Este es su **cronograma**. Tanto el maestro como el esclavo **capturan** los dat
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/medidas-01.png)
 
-
 ## Midiendo el bus SPI
 
+Vamos a realizar **mediciones** para comprobar que nuestro SPI se comporta adecuadamente. Usamos el mismo circuito del ejemplo 4, al que simplemente le hemos añadido la **documentación** sobre los canales a los hemos conectado cada uno de los pines. Es el **ejemplo 5**:
 
+![]()
 
 (TODO)
 
