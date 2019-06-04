@@ -346,6 +346,8 @@ Y en esta otra captura se muestra la **temporización** de la **señal de reloj*
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/medidas-06.png)
 
+## Implementando comandos
+
 (TODO)
 
 (Implementando comandos)  
@@ -356,6 +358,8 @@ Y en esta otra captura se muestra la **temporización** de la **señal de reloj*
 (Ejemplo: Comando de escritura y comando de lectura)  
 (Ejemplo: comandos SAP, WR, RD y dos registros)  
 (Ejemplo final: Registro de escritura en LEDs. Registro del brillo. Seleccion de efecto. Y VGA)
+
+(Ejemplo con Dos esclavos??)
 
 ## Conclusiones
 
