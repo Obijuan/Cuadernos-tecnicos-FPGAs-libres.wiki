@@ -334,6 +334,10 @@ void loop()
 }
 ```
 
+Realizamos las mediciones con el [Pulse-View](https://sigrok.org/wiki/PulseView). Los valores que se envían por MOSI son **0x55** y **0xAA**, alternativamente. Y los recibidos por MISO son los mismos pero incrementados en una unidad: **0x56** y **0xAB**, y recibidos en la **transacción siguiente**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/medidas-04.png). 
+
 (TODO)
 
 (Implementando comandos)  
