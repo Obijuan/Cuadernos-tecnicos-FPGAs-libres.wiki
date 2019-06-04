@@ -270,14 +270,9 @@ En este **vídeo** vemos la secuencia en los LEDs, y los datos recibidos en el *
 |------------|-------|-------------|
 | Fmax       | 2Mhz  | recuencia máxima reloj (SCLK) |
 | CPOL       |  0    | Polaridad del reloj. El reloj permanece a 0 cuando está en reposo |
-
-* Frecuencia máxima reloj (SCLK): 2Mhz
-* Polaridad del reloj: sin invertir.  El reloj permanece a 0 en reposo (CPOL = 0)
-* Fase del reloj: Captura en el primer flanco (CPHA = 0)
-* Bits transferidos por transacción: 8 bits
-* Primer bit transmitido: más significativo
-
-(TODO)
+| CPHA       |  0    | Fase del reloj. Captura en el primer flanco |
+| Bits       |  8    | Números de bits transferidos en cada sentido de la transacción |
+| Ordenación | BMS   | El primer bit transmitido es el de mayor peso |
 
 ## Midiendo el bus SPI
 
