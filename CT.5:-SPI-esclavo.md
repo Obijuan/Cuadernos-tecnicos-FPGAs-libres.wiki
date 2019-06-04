@@ -277,7 +277,7 @@ El **bloque SPI esclavo** que estamos usando en los ejemplos de este cuaderno t�
 | **Ordenación** | BMS   | El primer bit transmitido es el de mayor peso |
 | **Modo SPI Arduino** | SPI_MODE0 | Configuración del SPI de arduino para la comunicación con este bloque | 
 
-Este es el cronograma que cumple. Tanto el maestro como el esclavo **capturan** los datos en el **flanco de subida**, y los **depositan** en el de **bajada**
+Este es su **cronograma**. Tanto el maestro como el esclavo **capturan** los datos en el **flanco de subida**, y los **depositan** en el de **bajada**
 
 (Dibujo)
 
