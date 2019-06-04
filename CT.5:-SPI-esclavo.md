@@ -324,11 +324,11 @@ uint8_t spi_transaction(uint8_t tx_value)
 void loop() 
 {
 
-  //-- Enviar el valor 0xF0
+  //-- Enviar el valor 0x55
   uint8_t rx1 = spi_transaction(0x55);
   //delay(500);
 
-  //-- Enviar el valor 0x0F
+  //-- Enviar el valor 0xAA
   uint8_t rx2 = spi_transaction(0xAA);
   //delay(500);
 }
