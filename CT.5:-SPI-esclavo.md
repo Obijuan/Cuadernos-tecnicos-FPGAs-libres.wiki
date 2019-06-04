@@ -287,6 +287,53 @@ Vamos a realizar **mediciones** para comprobar que nuestro SPI se comporta adecu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/medidas-02.png)
 
+Este es el **escenario**. El bus SPI va del Arduino a la FPGA usando **cables macho-macho**, y al **analizador** mediante **cables hembra-hembra**. En los canales del 0 al 3 se muestran las 4 señales del SPI
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/medidas-03.png)
+
+En el **arduino** cargamos un **programa** que envía la secuencia **0xAA** y **0x55** por el SPI, sin pausas y sin usar el puerto serie. Los valores 0xAA y 0x55 se usan mucho en hardware porque tiene los bits alternados y permiten ver mejor las señales
+
+```c++
+#include <SPI.h>
+
+//-- Pin usado para la seleccion del esclavo
+#define SS 10
+
+void setup() 
+{
+  //-- Inicializar SPI
+  SPI.begin();
+  SPI.beginTransaction (SPISettings (2000000, MSBFIRST, SPI_MODE0));
+}
+
+//-- Realizar una transaccion. Se envia un dato
+//-- y se devuelve lo recibido
+uint8_t spi_transaction(uint8_t tx_value)
+{
+  //-- Activar el esclavo
+  digitalWrite(SS, LOW);
+
+  uint8_t rx_value = SPI.transfer(tx_value); 
+
+  //-- Desactivar el esclavo
+  digitalWrite(SS, HIGH);
+
+  return rx_value;
+}
+
+void loop() 
+{
+
+  //-- Enviar el valor 0xF0
+  uint8_t rx1 = spi_transaction(0x55);
+  //delay(500);
+
+  //-- Enviar el valor 0x0F
+  uint8_t rx2 = spi_transaction(0xAA);
+  //delay(500);
+}
+```
+
 (TODO)
 
 (Implementando comandos)  
