@@ -266,6 +266,8 @@ En este **vídeo** vemos la secuencia en los LEDs, y los datos recibidos en el *
 
 ## Especificaciones del módulo SPI esclavo
 
+El **bloque SPI esclavo** que estamos usando en los ejemplos de este cuaderno técnico tiene las siguientes **especificaciones técnicas**: 
+
 | Parámetro  | Valor | Descripción |
 |------------|-------|-------------|
 | Fmax       | 2Mhz  | recuencia máxima reloj (SCLK) |
@@ -273,6 +275,11 @@ En este **vídeo** vemos la secuencia en los LEDs, y los datos recibidos en el *
 | CPHA       |  0    | Fase del reloj. Captura en el primer flanco |
 | Bits       |  8    | Números de bits transferidos en cada sentido de la transacción |
 | Ordenación | BMS   | El primer bit transmitido es el de mayor peso |
+| Modo SPI Arduino | SPI_MODE0 | Configuración del SPI de arduino para la comunicación con este bloque | 
+
+Este es el cronograma que cumple. Tanto el maestro como el esclavo **capturan** los datos en el **flanco de subida**, y los **depositan** en el de **bajada**
+
+(Dibujo)
 
 ## Midiendo el bus SPI
 
