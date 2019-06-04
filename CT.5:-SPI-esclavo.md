@@ -19,6 +19,7 @@ TODO
 * [Ejemplo 4: Envío y recepción](#ejemplo-4-env%C3%ADo-y-recepci%C3%B3n)
 * [Especificaciones del módulo SPI esclavo](#especificaciones-del-m%C3%B3dulo-spi-esclavo)
 * [Midiendo el bus SPI](#midiendo-el-bus-spi)
+* [Implementando comandos](#implementando-comandos)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
