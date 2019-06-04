@@ -338,6 +338,10 @@ Realizamos las mediciones con el [Pulse-View](https://sigrok.org/wiki/PulseView)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/medidas-04.png). 
 
+Aquí se muestra una **transacción** más de cerca. Los **marcadores A** y **B** están en los dos primeros flancos de subida, donde se hacen las capturas. Se comprueba que se cumple el cronograma anterior. Las señales MOSI y MISO inferiores muestran los bits ya capturados 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/medidas-05.png)
+
 (TODO)
 
 (Implementando comandos)  
