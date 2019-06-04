@@ -342,6 +342,10 @@ Aquí se muestra una **transacción** más de cerca. Los **marcadores A** y **B*
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/medidas-05.png)
 
+Y en esta otra captura se muestra la **temporización** de la **señal de reloj**, que efectivamente es de 2Mhz (500ns)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/medidas-06.png)
+
 (TODO)
 
 (Implementando comandos)  
