@@ -20,6 +20,7 @@ TODO
 * [Especificaciones del módulo SPI esclavo](#especificaciones-del-m%C3%B3dulo-spi-esclavo)
 * [Midiendo el bus SPI](#midiendo-el-bus-spi)
 * [Implementando comandos](#implementando-comandos)
+  * [Ejemplo 6-1: Implementación del comando WRITE_LEDS](#ejemplo-6-1-implementaci%C3%B3n-del-comando-write_leds)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
