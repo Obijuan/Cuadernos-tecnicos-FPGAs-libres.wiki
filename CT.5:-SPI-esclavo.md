@@ -357,10 +357,11 @@ Un forma típica es usar **comandos de 2 bytes**, donde el primero contiene el *
 |---------|----------------|-------------|
 | **WRITE_LEDS** *val* |  0x40       | Sacar el número *val* por los LEDs |
 
+Por ejemplo, para sacar el valor **0xAA** por los **LEDs**, tendríamos que enviar los siguientes bytes:  **0x40** y **0xAA**. El primero le indica al periférico la **acción** a realizar (activar los leds) y el segundo el **valor de los LEDs**. El código 0x40 lo hemos definido nosotros (los diseñadores)
+
+### Ejemplo 6-1: Implementación del comando WRITE_LEDS
+
 (TODO)
-
-(Implementando comandos)  
-
 
 (Ejemplo transmisión-recepción: contador ascendente-descendente controlado con los pulsador SW1 y SW2)  
 
