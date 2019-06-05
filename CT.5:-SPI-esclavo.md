@@ -420,8 +420,7 @@ void loop() {
 
 **Cargamos** el circuito y el programa de Arduino. En este **vídeo** los vemos en acción. No es nada espectacular, pero tenemos implementado un periférico por el SPI que responde a nuestro primer **comando de 2 bytes** :-)
 
-
-(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi/9hnpTs0io3o/0.jpg)](https://www.youtube.com/watch?v=9hnpTs0io3o)
 
 (TODO)
 
