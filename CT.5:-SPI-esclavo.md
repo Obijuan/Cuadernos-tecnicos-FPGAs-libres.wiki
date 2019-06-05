@@ -362,6 +362,10 @@ Por ejemplo, para sacar el valor **0xAA** por los **LEDs**, tendríamos que envi
 
 ### Ejemplo 6-1: Implementación del comando WRITE_LEDS
 
+En este ejemplo se implementa el comando **WRITE_LEDs**. Un **biestable RS** es el encargado de **notificar** la llegada del comando, comparando el dato recibido con el **código 0x40**. Este biestable se inicializa a 0 con cada comando terminado, cuando SS se pone a 1
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-cmd-01.png)
+
 (TODO)
 
 (Ejemplo transmisión-recepción: contador ascendente-descendente controlado con los pulsador SW1 y SW2)  
