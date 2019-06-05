@@ -349,6 +349,14 @@ Y en esta otra captura se muestra la **temporización** de la **señal de reloj*
 
 ## Implementando comandos
 
+Con el **SPI** ya tenemos solucionado el problema del **intercambio de bytes** entre dos circuitos, en ambas direcciones. El siguiente paso es definir **comandos** para controlar nuestros **periféricos**. Tendremos que definir una **sintáxis** para ellos
+
+Un forma típica es usar **comandos de 2 bytes**, donde el primero contiene el **código de comando**, y el segundo el **valor**. Así por ejemplo, para sacar un valor por los **LEDs** podemos definir el **comando WRITE_LEDS** así:
+
+| Comando | Código comando | Descripción |
+|---------|----------------|-------------|
+| **WRITE_LEDS** *val* |  0x40       | Sacar el número *val* por los LEDs |
+
 (TODO)
 
 (Implementando comandos)  
