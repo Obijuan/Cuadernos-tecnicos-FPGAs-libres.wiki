@@ -366,7 +366,7 @@ En este ejemplo se implementa el comando **WRITE_LEDs**. Un **biestable RS** es 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-cmd-01.png)
 
-Todo lo recibido se ignora, hasta que se detecta el comando. Entonces el biestable **habilita** la puerta AND, de forma que el siguiente tic llega hasta el registro, capturándose el valor y sacándose por los LEDs. El maestro debe activar SS, envíar los dos bytes y desativar SS
+Todo lo recibido se ignora, hasta que se detecta el comando. Entonces el biestable **habilita** la puerta AND, de forma que el siguiente tic llega hasta el registro, capturándose el valor y sacándose por los LEDs. El **maestro** debe activar **SS**, envíar los **dos bytes** y **desativar** SS
 
 Esto es lo que hace la **función write_LEDs()**. El **programa principal** saca una **secuencia** de 3 estados, para comprobar que el comando funciona correctamente. En este ejemplo no se prueba, pero cualquier otro comando diferente se ignora
 
@@ -417,6 +417,11 @@ void loop() {
   delay(500);
 }
 ```
+
+**Cargamos** el circuito y el programa de Arduino. En este **vídeo** los vemos en acción. No es nada espectacular, pero tenemos implementado un periférico por el SPI que responde a nuestro primer **comando de 2 bytes** :-)
+
+
+(Vídeo)
 
 (TODO)
 
