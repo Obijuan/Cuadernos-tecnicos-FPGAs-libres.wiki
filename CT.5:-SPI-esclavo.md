@@ -424,6 +424,8 @@ void loop() {
 
 (TODO)
 
+(Bloque syntax cmd-value)
+
 (Ejemplo transmisión-recepción: contador ascendente-descendente controlado con los pulsador SW1 y SW2)  
 
 (Ejemplo: Comando de escritura y comando de lectura)  
