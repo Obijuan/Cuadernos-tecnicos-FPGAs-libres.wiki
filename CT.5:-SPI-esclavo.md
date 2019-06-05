@@ -366,6 +366,58 @@ En este ejemplo se implementa el comando **WRITE_LEDs**. Un **biestable RS** es 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-cmd-01.png)
 
+Todo lo recibido se ignora, hasta que se detecta el comando. Entonces el biestable **habilita** la puerta AND, de forma que el siguiente tic llega hasta el registro, capturándose el valor y sacándose por los LEDs. El maestro debe activar SS, envíar los dos bytes y desativar SS
+
+Esto es lo que hace la **función write_LEDs()**. El **programa principal** saca una **secuencia** de 3 estados, para comprobar que el comando funciona correctamente. En este ejemplo no se prueba, pero cualquier otro comando diferente se ignora
+
+```c++
+#include <SPI.h>
+
+//-- Pin usado para la seleccion del esclavo
+#define SS 10
+
+//-- Comando WRITE_LEDS
+#define WLEDS 0x40
+
+void setup() {
+
+  //-- Inicializar SPI
+  SPI.begin();
+  SPI.beginTransaction (SPISettings (2000000, MSBFIRST, SPI_MODE0));
+
+}
+
+//-- Enviar un valor por el SPI para
+//-- sacarlo por los LEDs de la FPGA
+void write_LEDs(uint8_t value)
+{
+  digitalWrite(SS, LOW);
+
+  //-- Enviar el codigo de comando
+  SPI.transfer(WLEDS);
+
+  //-- Enviar el valor para los LEDs
+  SPI.transfer(value);
+   
+  digitalWrite(SS, HIGH);
+}
+
+void loop() {
+
+  //-- Sacar valor 0xAA por los LEDs
+  write_LEDs(0xAA);
+  delay(500);
+
+  //-- Sacar valor 0x55 por los LEDs
+  write_LEDs(0x55);
+  delay(500);
+
+  //-- Sacar 0x0F por los LEDs
+  write_LEDs(0x0F);
+  delay(500);
+}
+```
+
 (TODO)
 
 (Ejemplo transmisión-recepción: contador ascendente-descendente controlado con los pulsador SW1 y SW2)  
