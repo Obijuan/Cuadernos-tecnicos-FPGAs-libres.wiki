@@ -422,9 +422,9 @@ void loop() {
 
 [![Click to see the youtube video](http://img.youtube.com/vi/9hnpTs0io3o/0.jpg)](https://www.youtube.com/watch?v=9hnpTs0io3o)
 
-(TODO)
+### Bloque sintáctico cmd8
 
-(Bloque syntax cmd-value)
+(TODO)
 
 (Ejemplo transmisión-recepción: contador ascendente-descendente controlado con los pulsador SW1 y SW2)  
 
