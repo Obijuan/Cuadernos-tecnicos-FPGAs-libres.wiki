@@ -22,6 +22,7 @@ TODO
 * [Implementando comandos](#implementando-comandos)
   * [Ejemplo 6-1: Implementación del comando WRITE_LEDS](#ejemplo-6-1-implementaci%C3%B3n-del-comando-write_leds)
   * [Bloque sintáctico cmd8](#bloque-sint%C3%A1ctico-cmd8)
+  * [Ejemplo 6-2: comando WRITE_LEDs con bloque cmd8](#ejemplo-6-2-comando-write_leds-con-bloque-cmd8)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
@@ -434,6 +435,8 @@ Si se recibe el comando especificado, el bloque devuelve el valor que llega tras
 Se trata de un **bloque sintáctico**, para detectar el patrón **comando-valor**. Aunque lo estamos usando con el SPI, se trata de un **bloque genérico** y sirve para **reconocer comandos** que lleguen por **cualquier periférico**: bus i2c, spi, serie, etc...
 
 ### Ejemplo 6-2: Comando WRITE_LEDS con bloque cmd8
+
+
 
 (Ejemplo 6-2)  
 
