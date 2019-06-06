@@ -425,6 +425,16 @@ void loop() {
 
 ### Bloque sintáctico cmd8
 
+(Dibujo del bloque)  
+
+(Ejemplo 6-2)  
+
+(Ejemplo 7)
+
+(Ejemplo 8)
+
+## Banco de registros (registros mapeados) 
+
 (TODO)
 
 (Ejemplo transmisión-recepción: contador ascendente-descendente controlado con los pulsador SW1 y SW2)  
