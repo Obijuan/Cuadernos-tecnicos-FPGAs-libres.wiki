@@ -445,6 +445,12 @@ Rehacemos el ejemplo 6-1, pero usaando el nuevo **bloque cmd8**. Ahora queda muc
 
 En este ejemplo implementamos un comando más, para controlar el **brillo** de los LEDs: **BRILLO_LEDS**, cuyo código de comando es **0x50**. Así, nuestro nuevo periférico tiene **2 comandos**: escribir un valor en los LEDs (WRITE_LEDs) y controlar su brillo (BRILLO_LEDs)
 
+| Comando | Código comando | Descripción |
+|---------|----------------|-------------|
+| **WRITE_LEDS** *val* |  0x40       | Sacar el número *val* por los LEDs |
+| **BRILLO_LEDS** *val* | 0x50       | Establecer el brillo de los LEDs   |
+
+
 (Ejemplo 8)
 
 ## Banco de registros (registros mapeados) 
