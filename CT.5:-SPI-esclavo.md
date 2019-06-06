@@ -21,6 +21,7 @@ TODO
 * [Midiendo el bus SPI](#midiendo-el-bus-spi)
 * [Implementando comandos](#implementando-comandos)
   * [Ejemplo 6-1: Implementación del comando WRITE_LEDS](#ejemplo-6-1-implementaci%C3%B3n-del-comando-write_leds)
+  * [Bloque sintáctico cmd8](#bloque-sint%C3%A1ctico-cmd8)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
