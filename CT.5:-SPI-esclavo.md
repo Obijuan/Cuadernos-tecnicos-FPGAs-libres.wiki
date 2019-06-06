@@ -425,7 +425,7 @@ void loop() {
 
 ### Bloque sintáctico cmd8
 
-(Dibujo del bloque)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-01.png)
 
 (Ejemplo 6-2)  
 
