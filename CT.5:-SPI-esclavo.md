@@ -425,9 +425,13 @@ void loop() {
 
 ### Bloque sintáctico cmd8
 
-Los **comandos** con dos parámetros: **código de comando** y **valor** son muy comunes. Para hacer más fácil y rápida su implementación podemos usar el **bloque cmd8**, disponible en el **menú Varios/Syntax/cmd8**. Por su entrada se van recibiendo los **datos del spi**. Si se recibe el comando especificado, el bloque devuelve el valor que llega tras ese comando, y emite un **tic de datos**
+Los **comandos** con dos parámetros: **código de comando** y **valor** son muy comunes. Para hacer más fácil y rápida su implementación podemos usar el **bloque cmd8**, disponible en el **menú Varios/Syntax/cmd8**. Por su entrada se van recibiendo los **datos del spi**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-01.png)
+
+Si se recibe el comando especificado, el bloque devuelve el valor que llega tras ese comando, y emite un **tic de datos**. Para reconocer el siguiente comando se debe **inicializar**. Se hace con la **señal SS** del SPI
+
+Se trata de un **bloque sintáctico**, para detectar el patrón **comando-valor**. Aunque lo estamos usando con el SPI, se trata de un bloque genérico y sirve para reconocer comandos que lleguen por cualquier periférico: bus i2c, spi, serie, etc...
 
 (Ejemplo 6-2)  
 
