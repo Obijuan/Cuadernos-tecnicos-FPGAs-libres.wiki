@@ -433,6 +433,8 @@ Si se recibe el comando especificado, el bloque devuelve el valor que llega tras
 
 Se trata de un **bloque sintáctico**, para detectar el patrón **comando-valor**. Aunque lo estamos usando con el SPI, se trata de un **bloque genérico** y sirve para **reconocer comandos** que lleguen por **cualquier periférico**: bus i2c, spi, serie, etc...
 
+### Ejemplo 6-2: Comando WRITE_LEDS con bloque cmd8
+
 (Ejemplo 6-2)  
 
 (Ejemplo 7)
