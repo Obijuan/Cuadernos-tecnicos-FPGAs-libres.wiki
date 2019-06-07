@@ -510,10 +510,11 @@ Cargamos el **programa** en el **Arduino** y el **circuito** en la **FPGA**. En 
 
 ### Ejemplo 8: LEDs pulsantes
 
+(TODO)
 
-(Ejemplo de breathing en los LEDs)
+(Implementar el commando para leer pulsadores)  
+(Ejemplo arduino: secuencia simple en la que el brillo se sube y baja con los pulsadores. Reresco de unos 20ms aprox.)
 
-(Ejemplo 8)
 
 ## Banco de registros (registros mapeados) 
 
