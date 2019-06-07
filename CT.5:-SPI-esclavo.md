@@ -450,6 +450,10 @@ En este ejemplo implementamos un comando más, para controlar el **brillo** de l
 | **WRITE_LEDS** *val* |  0x40       | Sacar el número *val* por los LEDs |
 | **BRILLO_LEDS** *val* | 0x50       | Establecer el brillo de los LEDs   |
 
+Los dos comandos se implementan muy fácilmente con el **bloque sintáctico cmd8**. Usamos unos para cada comando, y colocamos un **registro** para almacenar el valor recibido. Un registro para almacenar el **nivel de brillo** y otro para el **dato a mostrar** en los LEDs
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-03.png)
+
 
 (Ejemplo 8)
 
