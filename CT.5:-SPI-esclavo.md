@@ -456,7 +456,27 @@ Los dos comandos se implementan muy fácilmente con el **bloque sintáctico cmd8
 
 Gracias a las **etiquetas**, el diseño es **muy legible** y nos permite separarlo en **tres zonas**: la parte de **comunicación SPI**, otra para el **comando WRITE_LEDs** y otra para el **comando BRILLO_LEDs**. También permite que sea muy fácil llevar comandos de un periférico a otro mediante copiar y pegar :-)
 
-(funcion brillo-leds)  
+En el **programa de Arduino** creamos la función **brillo_LEDs()** para establecer el nivel de brillo usando el nuevo comando. Este es el código. La función write_LEDs() no cambia: es la misma que ya teníamos implementada. La mecánica es la misma: bajar **SS**, enviar el **código de comando**, el **valor** para el brillo y subir **SS**
+
+```c++
+
+//-- Comando BRILLO_LEDS  
+#define BLEDS 0x50
+
+void brillo_LEDs(uint8_t value)
+{
+  digitalWrite(SS, LOW);
+
+  //-- Enviar el codigo de comando
+  SPI.transfer(BLEDS);
+
+  //-- Enviar el valor del brillo
+  SPI.transfer(value);
+   
+  digitalWrite(SS, HIGH);
+}
+```
+
 (programa principal)  
 (Software arduino)
 
