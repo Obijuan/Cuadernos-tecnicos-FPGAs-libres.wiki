@@ -454,6 +454,13 @@ Los dos comandos se implementan muy fácilmente con el **bloque sintáctico cmd8
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-03.png)
 
+Gracias a las **etiquetas**, el diseño es **muy legible** y nos permite separarlo en **tres zonas**: la parte de **comunicación SPI**, otra para el **comando WRITE_LEDs** y otra para el **comando BRILLO_LEDs**. También permite que sea muy fácil llevar comandos de un periférico a otro mediante copiar y pegar :-)
+
+(funcion brillo-leds)  
+(programa principal)  
+(Software arduino)
+
+(Vídeo)
 
 (Ejemplo 8)
 
