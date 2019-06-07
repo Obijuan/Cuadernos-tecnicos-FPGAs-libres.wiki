@@ -538,7 +538,7 @@ void loop()
 
 En este **vídeo** lo vemos en acción. Cambiando el **tiempo** de los diferentes **delays** se consigue modificar el tiempo de encendido/apagado, así como el tiempo en el que los LEDs están totalmente apagados
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/TfowcgY-oKY/0.jpg)](https://www.youtube.com/watch?v=TfowcgY-oKY)
 
 ### Ejemplo 9: Comando READ_BUTTONS
 
