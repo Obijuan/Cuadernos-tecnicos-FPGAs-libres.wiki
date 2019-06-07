@@ -510,6 +510,38 @@ Cargamos el **programa** en el **Arduino** y el **circuito** en la **FPGA**. En 
 
 ### Ejemplo 8: LEDs pulsantes
 
+En este **ejemplo** modificaremos el **programa de arduino** para implementar **LEDs pulsantes**, que se encienden y apagan progresivamente. En el setup() se escribe **0xFF** en los **LEDs** y en el **bucle principal** se modifica el brillo, del mínimo al máximo y vice versa
+
+```c++
+void loop() 
+{
+
+  int brillo;
+
+  //-- Encendido progresivo
+  for (brillo=0; brillo <= 255; brillo++) {
+    brillo_LEDs(brillo);
+    delay(2);
+  }
+
+  //-- Apagado progresivo
+  for (brillo=255; brillo >= 0; brillo--) {
+    brillo_LEDs(brillo);
+    delay(2);
+  }
+
+  //-- Permanecer un tiempo con los LEDs apagados
+  delay(400);
+
+}
+```
+
+En este **vídeo** lo vemos en acción. Cambiando el **tiempo** de los diferentes **delays** se consigue modificar el tiempo de encendido/apagado, así como el tiempo en el que los LEDs están totalmente apagados
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Ejemplo 9: Comando READ_BUTTONS
+
 (TODO)
 
 (Implementar el commando para leer pulsadores)  
