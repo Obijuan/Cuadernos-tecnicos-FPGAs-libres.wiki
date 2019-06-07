@@ -503,10 +503,12 @@ void loop()
 }
 ```
 
-(programa principal)  
-(Software arduino)
+Cargamos el **programa** en el **Arduino** y el **circuito** en la **FPGA**. En este vídeo vemos el resultado. Nuestro periférico por SPI ya tiene 2 comandos :-)
+
 
 (Vídeo)
+
+(Ejemplo de breathing en los LEDs)
 
 (Ejemplo 8)
 
