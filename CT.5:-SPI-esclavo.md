@@ -476,6 +476,32 @@ void brillo_LEDs(uint8_t value)
   digitalWrite(SS, HIGH);
 }
 ```
+Como **ejemplo** de uso, en el **programa principal** establecemos diferentes valores para los leds, con diferentes intensidades, cada medio segundo, generando así una **secuencia simple**
+
+```c++
+void loop() 
+{
+
+  write_LEDs(0xFF);
+  brillo_LEDs(255);
+  delay(500);
+
+  //-- Sacar valor 0xAA por los LEDs
+  write_LEDs(0x3F);
+  brillo_LEDs(100);
+  delay(500);
+
+  //-- Sacar valor 0x55 por los LEDs
+  write_LEDs(0x0F);
+  brillo_LEDs(20);
+  delay(500);
+
+  //-- Sacar 0x0F por los LEDs
+  write_LEDs(0x03);
+  brillo_LEDs(5);
+  delay(500);
+}
+```
 
 (programa principal)  
 (Software arduino)
