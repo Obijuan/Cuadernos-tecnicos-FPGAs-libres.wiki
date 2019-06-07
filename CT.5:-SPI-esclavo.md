@@ -503,7 +503,7 @@ void loop()
 }
 ```
 
-Cargamos el **programa** en el **Arduino** y el **circuito** en la **FPGA**. En este **vídeo** vemos el resultado. Nuestro periférico por SPI ya tiene 2 comandos :-)
+Cargamos el **programa** en el **Arduino** y el **circuito** en la **FPGA**. En este **vídeo** vemos el resultado. Nuestro **periférico por SPI** ya tiene 2 comandos :-)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/XUHGOu6V11o/0.jpg)](https://www.youtube.com/watch?v=XUHGOu6V11o)
 
