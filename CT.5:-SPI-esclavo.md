@@ -507,6 +507,8 @@ Cargamos el **programa** en el **Arduino** y el **circuito** en la **FPGA**. En 
 
 [![Click to see the youtube video](http://img.youtube.com/vi/XUHGOu6V11o/0.jpg)](https://www.youtube.com/watch?v=XUHGOu6V11o)
 
+### Ejemplo 8: LEDs pulsantes
+
 
 (Ejemplo de breathing en los LEDs)
 
