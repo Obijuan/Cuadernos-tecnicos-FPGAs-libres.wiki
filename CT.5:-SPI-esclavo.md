@@ -24,6 +24,7 @@ TODO
   * [Bloque sintáctico cmd8](#bloque-sint%C3%A1ctico-cmd8)
   * [Ejemplo 6-2: comando WRITE_LEDs con bloque cmd8](#ejemplo-6-2-comando-write_leds-con-bloque-cmd8)
   * [Ejemplo 7: Comandos WRITE_LEDs y Brillo_LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo#ejemplo-7-comandos-write_leds-y-brillo-leds)
+  * [Ejemplo 8: LEDs pulsantes](#ejemplo-8-leds-pulsantes)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
