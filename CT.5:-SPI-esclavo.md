@@ -26,7 +26,7 @@ TODO
   * [Ejemplo 7: Comandos WRITE_LEDs y Brillo_LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo#ejemplo-7-comandos-write_leds-y-brillo-leds)
   * [Ejemplo 8: LEDs pulsantes](#ejemplo-8-leds-pulsantes)
   * [Ejemplo 9: Comando READ_BUTTONs](#ejemplo-9-comando-read_buttons)
-* [Banco de registros mapeados](#banco-de-registros-registros-mapeados)
+* [Registros mapeados](#banco-de-registros-registros-mapeados)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
