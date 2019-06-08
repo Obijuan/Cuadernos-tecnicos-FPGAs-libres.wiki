@@ -543,6 +543,16 @@ En este **vídeo** lo vemos en acción. Cambiando el **tiempo** de los diferente
 
 ### Ejemplo 9: Comando READ_BUTTONS
 
+Implementaremos un comando más: **READ_BUTTONs**, para leer los **dos pulsadores** de la Alhambra II. Para este comando usaremos el **código 0x60**. Al recibir este comando, el esclavo nos devuelve el estado de ambos pulsadores en la **siguiente transacción**. Tabla resumen de los **3 comandos**:
+
+| Comando | Código comando | Descripción |
+|---------|----------------|-------------|
+| **WRITE_LEDS** *val* |  0x40       | Sacar el número *val* por los LEDs |
+| **BRILLO_LEDS** *val* | 0x50       | Establecer el brillo de los LEDs   |
+| **READ_BUTTONS**      | 0x60       | Lectura de los pulsadores          |
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-04.png)
+
 (TODO)
 
 (Implementar el commando para leer pulsadores)  
