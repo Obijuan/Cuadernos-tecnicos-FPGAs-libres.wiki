@@ -651,7 +651,7 @@ Lo que más me gusta de estos experimentos es que estamos trabajando en ambos mu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-05.png)
 
-En la derecha usamos un pensamiento espacial y paralelo, donde hay movimiento físico de bits. En la izquierda un pensamiento algorítmico secuencial: se ejecuta una instrucción tras otra. En la derecha tenemos FPGAs, en la izquierda Arduino (procesador)
+En la derecha usamos un **pensamiento espacial** y **paralelo**, donde hay **movimiento** físico de bits. En la izquierda un **pensamiento algorítmico secuencial**: se ejecuta una **instrucción** tras otra. En la derecha tenemos **FPGAs**, en la izquierda **Arduino** (procesador)
 
 Con un click de ratón aquí, **actualizamos el hardware**. Con otro click allá, **cambiamos su programación**. No dejo de asombrarme de lo **potente** y **apasionante** que es esto. ¡Estoy enganchadísimo! ¡¡Sigamos pues!!
 
