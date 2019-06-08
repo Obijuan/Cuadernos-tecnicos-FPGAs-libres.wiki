@@ -657,6 +657,15 @@ Con un click de ratón aquí, **actualizamos el hardware**. Con otro click allá
 
 ## Registros mapeados 
 
+* Roadmap:
+  * Ejemplo 10: Dos comandos de lectura. Añadr la lectura de la identificación del periférico  (READ_ID)
+  * Parte de registros mapeados. Tendremos 4 registros: brillo, LEDs, pulsadores e ID
+  * Pensar algun ejemplo
+  * Periférico SPI de la VGA: Accesso a los dos bits de las dos mitades de la FPGA
+  * Implementar un SPI esclavo en la Icezum Alhambra
+  * Conexión de DOS esclavos: Primero con dos Alhambras-II
+  * Ejemplo de conexión de 2 esclavos: uno con A2 y otro con A1
+
 (TODO)
 
 (Ejemplo transmisión-recepción: contador ascendente-descendente controlado con los pulsador SW1 y SW2)  
