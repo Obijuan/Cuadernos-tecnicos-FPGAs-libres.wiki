@@ -642,7 +642,9 @@ void loop()
 }
 ```
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+En este **vídeo** se ven las pruebas. Comienza con la secuencia en los LEDs. Al pretar SW2, el **brillo** **disminuye**. Al apretar SW1, **aumenta**. Además, se encienden los **LEDs en el Arduino**, para tener feedback visual de las pulsaciones
+
+[![Click to see the youtube video](http://img.youtube.com/vi/gjlonHZtpQs/0.jpg)](https://www.youtube.com/watch?v=gjlonHZtpQs)
 
 (TODO)
 
