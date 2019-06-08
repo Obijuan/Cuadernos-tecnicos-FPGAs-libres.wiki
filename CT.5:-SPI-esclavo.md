@@ -551,7 +551,7 @@ Implementaremos un comando más: **READ_BUTTONs**, para leer los **dos pulsadore
 | **BRILLO_LEDS** *val* | 0x50       | Establecer el brillo de los LEDs   |
 | **READ_BUTTONS**      | 0x60       | Lectura de los pulsadores          |
 
-El **comando READ_BUTTONS** NO tiene argumentos adicionales. Por ello **NNO** usamos el bloque sintáctico cmd8, sino que en cuanto se recibe el **código 0x60** se carga el valor de los pulsadores en el registro de transmisión del SPI, para su envío en la **siguiente transacción**
+El **comando READ_BUTTONS** NO tiene argumentos adicionales. Por ello **NO** usamos el bloque sintáctico cmd8, sino que en cuanto se recibe el **código 0x60** se carga el valor de los pulsadores en el registro de transmisión del SPI, para su envío en la **siguiente transacción**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-04.png)
 
