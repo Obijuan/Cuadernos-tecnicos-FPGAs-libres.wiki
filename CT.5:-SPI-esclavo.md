@@ -655,7 +655,7 @@ En la derecha usamos un pensamiento espacial y paralelo, donde hay movimiento f�
 
 Con un click de ratón aquí, **actualizamos el hardware**. Con otro click allá, **cambiamos su programación**. No dejo de asombrarme de lo potente y apasionante que es esto. ¡Estoy enganchadísimo! ¡¡Sigamos pues!!
 
-## Banco de registros (registros mapeados) 
+## Registros mapeados 
 
 (TODO)
 
