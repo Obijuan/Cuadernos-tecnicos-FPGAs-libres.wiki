@@ -577,6 +577,70 @@ uint8_t read_buttons()
   return value;
 }
 ```
+Para probar el funcionamiento de todos los comandos hacemos un **programa en Arduino** que genera una **secuencia en los LEDs**, de dos estados. Con los **pulsadores** SW1 y SW2 **subimos** y **bajamos** el **brillo** de los LEDs. Conectamos dos LEDs en el Arduino para mostrar el **estado de los pulsadores**. Este es el **programa principal**:
+
+```c++
+void loop() 
+{
+  
+  uint8_t buttons;
+  uint8_t brillo = 100;
+
+  unsigned long tiempo1 = millis();
+  unsigned long tiempo2;
+  uint8_t valor_leds = 0x55;
+
+  //-- Valor inicial a mostrar en los LEDs
+  write_LEDs(valor_leds);
+
+  //-- Bucle principal
+  while(1) {
+
+    //-- Establecer brillo actual
+    brillo_LEDs(brillo);
+
+    //-- Leer botones
+    buttons = read_buttons();
+
+    //-- Pulsador SW1 apretado
+    if (buttons & 0x01) {
+
+      //-- Encender LED1 (de arduino)
+      digitalWrite(LED1, HIGH);
+      
+      //-- Incrementar brillo si no hemos llegado al tope 
+      if (brillo < 255)
+        brillo++;
+    }
+    else
+      //-- Apagar LED1
+      digitalWrite(LED1, LOW);
+
+    //-- Pulsador SW2 apretado
+    if (buttons & 0x02) {
+
+       //-- Encender LED2 (de arduino)
+       digitalWrite(LED2, HIGH);
+      
+      //-- Decrementar brillo si no hemos llegado a 0 
+      if (brillo > 0)
+        brillo--;
+    }
+    else
+      //-- Apagar LED2
+      digitalWrite(LED2, LOW);
+
+    //-- Cada 300ms actualizar la secuencia
+    tiempo2 = millis();
+    if (tiempo2 > tiempo1 + 300) {
+      valor_leds = ~valor_leds;
+      write_LEDs(valor_leds);
+      tiempo1 = tiempo2;
+    }
+    delay(5);
+  }
+}
+```
 
 (TODO)
 
