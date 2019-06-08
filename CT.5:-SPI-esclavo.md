@@ -646,7 +646,13 @@ En este **vídeo** se ven las pruebas. Comienza con la secuencia en los LEDs. Al
 
 [![Click to see the youtube video](http://img.youtube.com/vi/gjlonHZtpQs/0.jpg)](https://www.youtube.com/watch?v=gjlonHZtpQs)
 
-(TODO)
+Lo que más me gusta de estos experimentos es que estamos trabajando en ambos mundos: **Hardware** y **Software**. Este pantallazo de mi portátil de trabajo me encanta. En la derecha tenemos el diseño del hardware. En la izquierda su programación
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-05.png)
+
+En la derecha usamos un pensamiento espacial y paralelo, donde hay movimiento físico de bits. En la izquierda un pensamiento algorítmico secuencial: se ejecuta una instrucción tras otra. En la derecha tenemos FPGAs, en la izquierda Arduino (procesador)
+
+Con un click de ratón aquí, **actualizamos el hardware**. Con otro click allá, **cambiamos su programación**. No dejo de asombrarme de lo potente y apasionante que es esto. ¡Estoy enganchadísimo! ¡¡Sigamos pues!!
 
 ## Banco de registros (registros mapeados) 
 
