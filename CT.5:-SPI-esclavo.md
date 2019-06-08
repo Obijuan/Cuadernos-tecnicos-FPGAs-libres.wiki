@@ -655,6 +655,10 @@ En la derecha usamos un **pensamiento espacial** y **paralelo**, donde hay **mov
 
 Con un click de ratón aquí, **actualizamos el hardware**. Con otro click allá, **cambiamos su programación**. No dejo de asombrarme de lo **potente** y **apasionante** que es esto. ¡Estoy enganchadísimo! ¡¡Sigamos pues!!
 
+### Ejemplo 10: Comando READ_ID
+
+(TODO)
+
 ## Registros mapeados 
 
 * Roadmap:
