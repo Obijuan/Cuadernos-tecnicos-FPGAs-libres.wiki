@@ -555,11 +555,30 @@ El **comando READ_BUTTONS** NO tiene argumentos adicionales. Por ello **NO** usa
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-04.png)
 
+Desde el Arduino, hacemos la lectura de los pulsadores usando la función read_buttons(). Se activa el esclavo, se envía el código 0x60 y luego el **código basura 0x00** para que haya una segunda transacción. El esclavo devuelve el estado de los pulsadores en esta segunda transacción
+
+```c++
+//-- Comando READ_BUTTONS
+#define RBUTT 0x60
+
+uint8_t read_buttons()
+{
+  digitalWrite(SS, LOW);
+
+  //-- Enviar el codigo de comando
+  SPI.transfer(RBUTT);
+
+  //-- Leer el estado de los pulsadores
+  //-- Se envía el byte "basura" 0x00
+  uint8_t value = SPI.transfer(0x00);
+   
+  digitalWrite(SS, HIGH);
+
+  return value;
+}
+```
+
 (TODO)
-
-(Implementar el commando para leer pulsadores)  
-(Ejemplo arduino: secuencia simple en la que el brillo se sube y baja con los pulsadores. Reresco de unos 20ms aprox.)
-
 
 ## Banco de registros (registros mapeados) 
 
