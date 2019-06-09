@@ -657,6 +657,10 @@ Con un click de ratón aquí, **actualizamos el hardware**. Con otro click allá
 
 ### Ejemplo 10: Comando READ_ID
 
+Implementaremos un comando más: **READ_ID** que nos devolverá el **identificador** del periférico. Un valor constante, por ejemplo **0xE3**, que identifique a este esclavo. Así aprenderemos cómo enviar al maestro información proveniente de varias fuentes
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-06.png)
+
 (TODO)
 
 ## Registros mapeados 
