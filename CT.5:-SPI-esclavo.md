@@ -660,6 +660,8 @@ Con un click de ratón aquí, **actualizamos el hardware**. Con otro click allá
 
 Implementaremos un comando más: **READ_ID** que nos devolverá el **identificador** del periférico. Un valor constante, por ejemplo **0xE3**, que identifique a este esclavo. Así aprenderemos cómo enviar al maestro información proveniente de varias fuentes
 
+Mediante un **codificador de 2 a 1**, obtenemos una señal que nos indica cuál de los dos comandos **READ** se ha recibido, lo que nos permite seleccionar el **byte a enviar al maestro**, mediante un **multiplexor** 2 a 1. Por **load** llevamos el **tic de carga** al SPI
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-06.png)
 
 (TODO)
