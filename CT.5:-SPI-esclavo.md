@@ -766,6 +766,30 @@ El **circuito completo** es el siguiente, con todas las partes juntas
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-04.png)
 
+En el **programa de Arduino** creamos las **funciones** para invocar los tres comandos: SAP_cmd(), WR_cmd() y RD_cmd()
+
+```c++
+//-- Codigo de los comandos
+#define SAP 0x7D  //-- Comando SET ADDRESS POINTER
+#define WR  0x7E  //-- Comando de escritura en registro
+#define RD  0x7F  //-- Comando de lectura en registro
+
+void SAP_cmd(uint8_t value)
+{
+  cmd(SAP, value);
+}
+
+void WR_cmd(uint8_t value)
+{
+  cmd(WR, value);
+}
+
+uint8_t RD_cmd()
+{
+  return cmd(RD, 0x00);
+}
+```
+
 (TODO)
 
 ## TODO
