@@ -664,6 +664,10 @@ Mediante un **codificador de 2 a 1**, obtenemos una señal que nos indica cuál 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-06.png)
 
+El resto del **circuito** es igual que en el ejemplo anterior. Eso es lo bueno de usar **etiquetas**, que podemos tener sub-circuitos dentro de los circuitos para organizarlo mejor. Este es el **circuito completo**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-07.png)
+
 (TODO)
 
 ## Registros mapeados 
