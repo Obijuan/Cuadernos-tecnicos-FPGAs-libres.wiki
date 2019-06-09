@@ -28,7 +28,7 @@ TODO
   * [Ejemplo 9: Comando READ_BUTTONs](#ejemplo-9-comando-read_buttons)
   * [Ejemplo 10: Comando READ_ID](#ejemplo-10-comando-read_id)
 * [Registros mapeados](#registros-mapeados)
-  * [Registros mapeados](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo#ejemplo-11-1-registro-de-leds) 
+  * [Ejemplo 11-1: Registro de LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo#ejemplo-11-1-registro-de-leds) 
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
