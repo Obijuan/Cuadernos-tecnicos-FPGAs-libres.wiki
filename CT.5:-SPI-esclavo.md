@@ -750,6 +750,14 @@ Esta es la implementación de los **3 comandos**, que ya conocemos. Sólo cambia
 
 Con el **tic de wr** se guarda el valor en el registro previamente seleccionado con el comando **SAP**, y con el **tic de rd** se carga el valor a enviar al maestro, que se transmisitrá en la siguiente transacción. Gracias a las **etiquetas** el diseño queda muy **compacto** y **modular**
 
+El **registro LEDs** está en la **dirección 10h** (lo hemos decidido nosotros) y es de **lectura** y **escritura**. El valor que tiene inicialmente es **0**, pero se puede establecer cualquier otro. En esta **tabla** se resume este registro
+
+| Dir. |  R/W  |  Nombre  |  Función  | Valor por defecto |
+|------|-------|----------|-----------|-------------------|
+| 10h  | R/W   |  LEDs    |  Valor mostrado en los LEDs | 00h |
+
+
+
 (TODO)
 
 ## TODO
