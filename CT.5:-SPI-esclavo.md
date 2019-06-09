@@ -668,6 +668,50 @@ El resto del **circuito** es igual que en el ejemplo anterior. Eso es lo bueno d
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-07.png)
 
+El **programa** de arduino lo podemos mejorar. Creamos la **función cmd()** para enviar un **comando genérico**. Pasamos como parámetro el** código del comando** y el **valor**. Devuelve lo leido por el SPI, si el comando era de lectura. Los comandos los implementamos a partir de esta función
+
+```c++
+//-- Comando generico
+uint8_t cmd(uint8_t cod, uint8_t val)
+{
+  digitalWrite(SS, LOW);
+
+  //-- Enviar el codigo de comando
+  SPI.transfer(cod);
+
+  //-- Enviar el valor de su parametro
+  uint8_t ret = SPI.transfer(val);
+   
+  digitalWrite(SS, HIGH);
+
+  return ret;
+}
+
+//-- Enviar un valor por el SPI para
+//-- sacarlo por los LEDs de la FPGA
+void write_LEDs(uint8_t value)
+{
+  cmd(WLEDS, value);
+}
+
+void brillo_LEDs(uint8_t value)
+{
+  cmd(BLEDS, value);
+}
+
+uint8_t read_buttons()
+{
+  return cmd(RBUTT, 0x00);
+}
+
+uint8_t read_id()
+{
+  return cmd(RID, 0x00);
+}
+```
+
+
+
 (TODO)
 
 ## Registros mapeados 
