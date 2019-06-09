@@ -839,6 +839,10 @@ void loop()
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-05.png)
 
+Y en este **vídeo** vemos la secuencia en acción
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 (TODO)
 
 ## TODO
