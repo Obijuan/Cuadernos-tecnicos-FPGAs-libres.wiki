@@ -811,6 +811,30 @@ uint8_t read_reg(uint8_t reg)
 }
 ```
 
+El **programa principal** genera una **secuencia** de movimiento de los **LEDs** de 2 estados. Cada vez que se escribe un valor, se vuelve a leer y se muestra en la **consola serie**, para comprobar que la lectura funciona correctamente
+
+```c++
+uint8_t leds;
+uint8_t valor_leds = 0xC3;
+
+void loop() 
+{
+
+  //-- Escribir un valor en los LEDs
+  write_reg(LEDS_REG, valor_leds);
+
+  //-- Leer el valor escrito
+  leds = read_reg(LEDS_REG);
+  Serial.print("LEDs: ");
+  Serial.println(leds, HEX);
+  delay(500);
+
+  //-- Cambiar la secuencia de los LEDs
+  valor_leds = ~valor_leds; 
+  
+}
+```
+
 (TODO)
 
 ## TODO
