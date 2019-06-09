@@ -756,6 +756,9 @@ El **registro LEDs** está en la **dirección 10h** (lo hemos decidido nosotros)
 |------|-------|----------|-----------|-------------------|
 | 10h  | R/W   |  LEDs    |  Valor mostrado en los LEDs | 00h |
 
+Con un comparador generamos **leds_cs**, para indicar que se accede a la dirección del **registro LEDs**. Al llegar el **tic de wr** se guarda el valor en el registro, que se saca por los LEDs. Esta es su implementación
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-02.png)
 
 
 (TODO)
