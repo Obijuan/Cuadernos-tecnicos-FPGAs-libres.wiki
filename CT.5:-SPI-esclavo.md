@@ -729,6 +729,10 @@ Probamos el nuevo ejemplo. Además de ponder cambiar el **brillo de los LEDs** c
 
 Muchos periféricos por SP tienen **registros** accesibles mediante una **dirección**. Se denominan **registros mapeados**. Para acceder a ellos se usa un **registro especial** que contiene la dirección del registro al que se quiere acceder. Es el **registro de dirección** (o puntero de registros)
 
+Sólo se usa **3 comandos**: uno para **establecer el valor del registro de dirección**, lo que selecciona el registro a usar. Otro para **escribir** en el registro activo y otro para **leer** de él. Los denominamos **SAP** (Set address Pointer), **WR** (Write in register) y **RD** (Read from register)
+
+
+
 (TODO)
 
 ## TODO
