@@ -731,6 +731,14 @@ Muchos periféricos por SP tienen **registros** accesibles mediante una **direcc
 
 Sólo se usa **3 comandos**: uno para **establecer el valor del registro de dirección**, lo que selecciona el registro a usar. Otro para **escribir** en el registro activo y otro para **leer** de él. Los denominamos **SAP** (Set address Pointer), **WR** (Write in register) y **RD** (Read from register)
 
+Cada comando tiene su propio **código**, que dependen del diseñador. Los códigos que vamos a usar con los mostrados en esta **tabla**, que coinciden con los usados por el [chip CAP1188](https://cdn-shop.adafruit.com/datasheets/CAP1188.pdf), un lector de sensores capacitivos de MicroChip
+
+| Comando | Abrev. | Código | Descripción |
+|---------|-------------|----------------|-------------|
+| **SET ADDRES POINTER ** *val* | SAP  | 0x7D       | Establecer el valor del registro de dirección |
+| **WRITE REGISTER** *val*      | WR   | 0x7E       | Escribir en el registro apuntado por el registro de dirección |
+| **READ REGISTER**             | RD   | 0x7F       | Leer el registro apuntado por el registro de dirección |
+
 
 
 (TODO)
