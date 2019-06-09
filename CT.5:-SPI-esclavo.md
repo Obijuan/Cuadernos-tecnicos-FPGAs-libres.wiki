@@ -710,6 +710,17 @@ uint8_t read_id()
 }
 ```
 
+Modificamos el ejemplo anterior (ejemplo 9) para que cada **2 segundos** lea el **identificador del esclavo** y lo imprima por la **consola serie**. Al final del bucle principal añadimos:
+
+```c++
+//-- Cada 2 segundos se lee el identificador del chip
+    if (tiempo2 > tiempo_rid + 2000) {
+      Serial.print("Identificador: ");
+      uint8_t id = read_id();
+      Serial.println(id, HEX);
+      tiempo_rid = tiempo2;
+    }
+```
 
 
 (TODO)
