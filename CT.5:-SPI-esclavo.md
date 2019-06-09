@@ -735,7 +735,7 @@ Cada comando tiene su propio **código**, que dependen del diseñador. Los códi
 
 | Comando | Abrev. | Código | Descripción |
 |---------|-------------|----------------|-------------|
-| **SET ADDRES POINTER ** *val* | SAP  | 0x7D       | Establecer el valor del registro de dirección |
+| **SET ADDRES POINTER** *val* | SAP  | 0x7D       | Establecer el valor del registro de dirección |
 | **WRITE REGISTER** *val*      | WR   | 0x7E       | Escribir en el registro apuntado por el registro de dirección |
 | **READ REGISTER**             | RD   | 0x7F       | Leer el registro apuntado por el registro de dirección |
 
