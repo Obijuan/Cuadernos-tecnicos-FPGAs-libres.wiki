@@ -763,6 +763,8 @@ Con un comparador generamos **leds_cs**, para indicar que se accede a la direcci
 
 Para la lectura se usa un **multiplexor 2-1** y la señal **leds_cs** para seleccionar qué llevar al bloque SPI. Si se ha seleccionado el **regisro LEDs**, se lleva su valor, o de lo contrario un **0**. Por tanto, si leemos de cualquier otro registro que no sea LEDs, obtendremos un 0
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-03.png)
+
 El **circuito completo** es el siguiente, con todas las partes juntas
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-04.png)
