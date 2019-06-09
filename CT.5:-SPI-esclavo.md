@@ -721,7 +721,9 @@ Modificamos el ejemplo anterior (ejemplo 9) para que cada **2 segundos** lea el 
       tiempo_rid = tiempo2;
     }
 ```
+Probamos el nuevo ejemplo. Además de ponder cambiar el **brillo de los LEDs** con los pulsadores mientras hay una secuencia, veremos en la **consola serie** el **identificador** el esclavo que hemos asignado. Aparece la información cada 2 segundos
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-08.png)
 
 (TODO)
 
