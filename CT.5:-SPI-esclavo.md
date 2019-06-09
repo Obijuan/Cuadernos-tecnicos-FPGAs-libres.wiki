@@ -841,7 +841,13 @@ void loop()
 
 Y en este **vídeo** vemos la secuencia en acción
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/CuD9lRPrdXQ/0.jpg)](https://www.youtube.com/watch?v=CuD9lRPrdXQ)
+
+### El Bloque SPI-cmd-regs
+
+(Dibujo bloque)  
+
+(Ejemplo 11-2: idem pero con el bloque)
 
 (TODO)
 
