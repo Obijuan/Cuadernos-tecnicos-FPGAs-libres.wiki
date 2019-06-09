@@ -835,6 +835,10 @@ void loop()
 }
 ```
 
+**Cargamos** el circuito en la **FPGA** y el programa en el **Arduino**. En la **consola serie** veremos el valor leído de los LEDs, cada medio segundo
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-05.png)
+
 (TODO)
 
 ## TODO
