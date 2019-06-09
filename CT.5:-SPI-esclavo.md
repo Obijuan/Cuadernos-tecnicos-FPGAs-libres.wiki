@@ -739,6 +739,9 @@ Cada comando tiene su propio **código**, que dependen del diseñador. Los códi
 | **WRITE REGISTER** *val*      | WR   | 0x7E       | Escribir en el registro apuntado por el registro de dirección |
 | **READ REGISTER**             | RD   | 0x7F       | Leer el registro apuntado por el registro de dirección |
 
+### Ejemplo 11-1: Registro de LEDs
+
+Empezaremos por un ejemplo de un **periférico SPI** en el que sólo tenemos **un registro mapeado**: el **registro de LEDs**,  en la **dirección 10h**. Al escribir en él se cambian los LEDs. Su lectura nos devuelve los valores actuales que se están mostrando
 
 
 (TODO)
