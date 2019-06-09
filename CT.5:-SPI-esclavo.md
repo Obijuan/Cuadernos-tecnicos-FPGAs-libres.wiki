@@ -727,6 +727,10 @@ Probamos el nuevo ejemplo. Además de ponder cambiar el **brillo de los LEDs** c
 
 ## Registros mapeados 
 
+Muchos periféricos por SP tienen **registros** accesibles mediante una **dirección**. Se denominan **registros mapeados**. Para acceder a ellos se usa un **registro especial** que contiene la dirección del registro al que se quiere acceder. Es el **registro de dirección** (o puntero de registros)
+
+
+
 * Roadmap:
   * Parte de registros mapeados. Tendremos 4 registros: brillo, LEDs, pulsadores e ID
   * Pensar algun ejemplo
