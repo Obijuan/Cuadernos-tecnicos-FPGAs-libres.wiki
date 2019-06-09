@@ -29,6 +29,7 @@ TODO
   * [Ejemplo 10: Comando READ_ID](#ejemplo-10-comando-read_id)
 * [Registros mapeados](#registros-mapeados)
   * [Ejemplo 11-1: Registro de LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo#ejemplo-11-1-registro-de-leds) 
+  * [El bloque SPI-cmd-regs](#el-bloque-spi-cmd-regs)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
