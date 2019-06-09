@@ -744,6 +744,12 @@ Cada comando tiene su propio **código**, que dependen del diseñador. Los códi
 
 Empezaremos por un ejemplo de un **periférico SPI** en el que sólo tenemos **un registro mapeado**: el **registro de LEDs**,  en la **dirección 10h**. Al escribir en él se cambian los LEDs. Su lectura nos devuelve los valores actuales que se están mostrando
 
+Esta es la implementación de los **3 comandos**, que ya conocemos. Sólo cambian los **código** usados, que son otros. Sólo hay un **registro**, el de **dirección**, donde se almacena la dirección del registro a leer o escribir. El comando de escritura  emite el **tic wr** y el de lectura el **tic rd**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-01.png)
+
+para guardar el valor en el registro previamente seleccionado con el comando SAP
+El comando de lectura lo mismo: emite el tic rd para cargar el valor a enviar al maestro en la siguiente transacción
 
 (TODO)
 
