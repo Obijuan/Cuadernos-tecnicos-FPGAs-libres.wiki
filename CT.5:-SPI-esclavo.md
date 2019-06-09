@@ -790,6 +790,27 @@ uint8_t RD_cmd()
 }
 ```
 
+Y a partir de ellas escribimos las **dos funciones** que nos dan el **interfaz** final: **write_reg()**, para escribir en un registro situado en una dirección, y **read_reg()** para leer el registro de una dirección. En este ejemplo sólo tenemos el registro LEDs en la dirección 10h
+
+```c++
+//-- Direcciones de los registros
+#define LEDS_REG    0x10  //-- Registro de LEDs
+
+//-- Escritura en un registro mapeado
+void write_reg(uint8_t reg, uint8_t val)
+{
+  SAP_cmd(reg);
+  WR_cmd(val);
+}
+
+//-- Lectura de un registro mapeado
+uint8_t read_reg(uint8_t reg)
+{
+  SAP_cmd(reg);
+  return RD_cmd();
+}
+```
+
 (TODO)
 
 ## TODO
