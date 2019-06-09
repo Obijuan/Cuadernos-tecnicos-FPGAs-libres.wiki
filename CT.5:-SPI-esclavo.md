@@ -668,7 +668,7 @@ El resto del **circuito** es igual que en el ejemplo anterior. Eso es lo bueno d
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-07.png)
 
-El **programa** de arduino lo podemos mejorar. Creamos la **función cmd()** para enviar un **comando genérico**. Pasamos como parámetro el** código del comando** y el **valor**. Devuelve lo leido por el SPI, si el comando era de lectura. Los comandos los implementamos a partir de esta función
+El **programa** de arduino lo podemos mejorar. Creamos la **función cmd()** para enviar un **comando genérico**. Pasamos como parámetro el **código del comando** y el **valor**. Devuelve lo leido por el SPI, si el comando era de lectura. Los comandos los implementamos a partir de esta función
 
 ```c++
 //-- Comando generico
