@@ -748,8 +748,7 @@ Esta es la implementación de los **3 comandos**, que ya conocemos. Sólo cambia
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-01.png)
 
-para guardar el valor en el registro previamente seleccionado con el comando SAP
-El comando de lectura lo mismo: emite el tic rd para cargar el valor a enviar al maestro en la siguiente transacción
+Con el **tic de wr** se guarda el valor en el registro previamente seleccionado con el comando **SAP**, y con el **tic de rd** se carga el valor a enviar al maestro, que se transmisitrá en la siguiente transacción. Gracias a las **etiquetas** el diseño queda muy **compacto** y **modular**
 
 (TODO)
 
