@@ -878,7 +878,11 @@ Los **registros mapeados** en una dirección son también muy comunes, por lo qu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-08.png)
 
-(Ejemplo 11-3: Registro de LEDs con bloque reg-addr)
+Cuando recibe un **tic de escritura**, almacena el valor de su entrada de datos (bus de datos) si la **dirección** en el **bus de direcciones** coincide con la que tienen configurada. Cuando esto ocurre, además se activa su salida **cs** (chip select) para indicar que se ha seleccionado
+
+### Ejemplo 11-3: Registro de LEDs con bloque reg-addr
+
+**Modicamos** el ejemplo 11-2 para implementar el **registro de LEDs** usando el **bloque reg-addr**
 
 (Ejemplo 12: Registro de LEDs en puerto serie)
 
