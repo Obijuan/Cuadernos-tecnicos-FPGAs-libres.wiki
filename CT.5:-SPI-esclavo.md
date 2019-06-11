@@ -892,6 +892,12 @@ El **registro de LEDs** se conecta a estos buses para que se puedan realizar esc
 
 ### Ejemplo 12: Registro de LEDs por puerto serie
 
+Aunque este cuaderno técnico es sobre el SPI, vamos a hacer un ejemplo de acceso al **registro de LEDs** mapeado en memoria pero a través del **puerto serie**. Los comandos los enviamos desde un **terminal serie en el PC**. Podemos usar el propio terminal de Arduino
+
+Esto nos servirá para comprobar que los **bloques de comandos** y **mapeo de registros** son **genéricos**. Aunque cambiemos el **nivel físico** (del SPI al puerto serie), el resto del circuito se comporta igual. También nos servirá para prototipar más rápido
+
+Este es el mismo circuito del ejemplo 11-3, pero para el puerto serie
+
 (TODO)
 
 (Ejemplo 13: Two-mapped RW registers)  
