@@ -887,6 +887,7 @@ Cuando recibe un **tic de escritura**, almacena el valor de su entrada de datos 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-09.png)
 
+El **registro de LEDs** se conecta a estos buses para que se puedan realizar escrituras y lecturas. Su salida se conecta al **bus de datos de salida** (dataout) mediante un **multiplexor**. Este bus es el que llega al bloque SPI para enviar las lecturas al maestro
 
 (Ejemplo 13: Two-mapped RW registers)  
 
