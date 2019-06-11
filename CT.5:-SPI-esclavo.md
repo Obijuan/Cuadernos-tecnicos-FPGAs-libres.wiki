@@ -863,6 +863,11 @@ Aunque lo estamos usando con el SPI, se trata de un **bloque genérico** que nos
 
 ### Ejemplo 11-2: Registro de LEDs con bloque SPI-cmd-reg
 
+**Rehacemos** el ejemplo 11-1 pero utilizando este nuevo **bloque SPI-cmd-reg**. El funcionamiento es exactamente igual, no hay nada nuevo, pero ahora el **circuito** queda mucho **más compacto** y **legible**. Los datos que llegan del SPI se **procesan** en este bloque, que accede al **registro de LEDs**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-07.png)
+
+(Bloque de registro en dirección)
 
 (TODO)
 
