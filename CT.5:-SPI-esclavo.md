@@ -37,6 +37,7 @@ TODO
   * [Ejemplo 11-2: Registro de LEDs con bloque SPI-cmd-reg](#ejemplo-11-2-registro-de-leds-con-bloque-spi-cmd-reg)
   * [Bloque Reg-addr](#bloque-reg-addr)
   * [Ejemplo 11-3: Registro de LEDs con bloque Reg-addr](#ejemplo-11-3-registro-de-leds-con-bloque-reg-addr)
+  * [Ejemplo 12: Registro de LEDs por puerto serie](#ejemplo-12-registro-de-leds-por-puerto-serie)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
