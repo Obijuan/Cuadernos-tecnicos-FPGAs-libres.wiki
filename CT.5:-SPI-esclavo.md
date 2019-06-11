@@ -910,6 +910,9 @@ Abrimos el **terminal de arduino**, a la velocidad de **115200 baudios** para ha
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-11.png)
 
+(Foto)  
+(Vídeo)  
+
 (TODO)
 
 (Ejemplo 13: Two-mapped RW registers)  
