@@ -34,6 +34,7 @@ TODO
 * [Registros mapeados](#registros-mapeados)
   * [Ejemplo 11-1: Registro de LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo#ejemplo-11-1-registro-de-leds) 
   * [El bloque SPI-cmd-regs](#el-bloque-spi-cmd-regs)
+  * [Ejemplo 11-2: Registro de LEDs con bloque SPI-cmd-reg](#ejemplo-11-2-registro-de-leds-con-bloque-spi-cmd-reg)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
