@@ -902,9 +902,11 @@ Este es el mismo **circuito** del ejemplo 11-3, pero para el **puerto serie**. P
 
 Cualquier carácter enviado se ignora salvo que sea "S" (SAP), "W" (WR) o "R" (RD). La lectura genérica devuelve el carácter "-" salvo que hayamos seleccionado el registro de LEDs previamente con el comando "S1", en cuyo caso nos devuelve su valor
 
-Abrimos el **terminal de arduino**, a la velocidad de **115200 baudios** para hacer pruebas. Si enviamos la cadena "S1WU" se encenderán los LEDs con el valor 0x55 (0x55 es el valor ASCII de la 'U'). Si enviamos "W*" saldrá el valor 0x2A. No hace falta seleccionar el registro otra vez porque ya lo estaba previamente
+Abrimos el **terminal de arduino**, a la velocidad de **115200 baudios** para hacer pruebas. Si enviamos la cadena "S1WU", se selecciona el registro (dirección "1") y se encenderán los LEDs con el valor 0x55 (0x55 es el valor ASCII de la 'U')
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-11.png)
 
+Si enviamos "W*" saldrá el valor 0x2A. No hace falta seleccionar el registro otra vez porque ya lo estaba previamente
 
 (TODO)
 
