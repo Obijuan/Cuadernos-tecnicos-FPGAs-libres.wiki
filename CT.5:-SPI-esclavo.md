@@ -878,6 +878,9 @@ Dentro de poco, **gracias** al trabajo de [Carlos Venegas](https://github.com/ca
 
 (TODO)
 
+(Modificar spi-cmd-reg para que se haga reset al terminar cada comando, y que sea valido también para el puerto serie)  
+
+
 ## TODO
 
 * Roadmap:
