@@ -889,6 +889,10 @@ Cuando recibe un **tic de escritura**, almacena el valor de su entrada de datos 
 
 El **registro de LEDs** se conecta a estos buses para que se puedan realizar escrituras y lecturas. Su salida se conecta al **bus de datos de salida** (dataout) mediante un **multiplexor**. Este bus es el que llega al bloque SPI para enviar las lecturas al maestro
 
+### Ejemplo 12: Registro de LEDs por puerto serie
+
+(TODO)
+
 (Ejemplo 13: Two-mapped RW registers)  
 
 (Ejemplo 14: Four-mapped registers)  
