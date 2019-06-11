@@ -8,6 +8,8 @@ TODO
 
 # Colección
 
+(En construcción...)
+
 * Colection-Jedi-v1.6.0.zip: Colección para este cuaderno técnico. Descargar e instalar 
 
 # Contenido
