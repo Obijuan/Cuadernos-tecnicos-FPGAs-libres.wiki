@@ -867,7 +867,7 @@ Aunque lo estamos usando con el SPI, se trata de un **bloque genérico** que nos
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-07.png)
 
-Este es el poder del **diseño jerárquico**: crear bloque más potentes a partir de otros más simples, que nos permitan **ocultar la complejidad** e ir creciendo en funcionalidad. Poco a poco haremos **bloques más avanzados**, hasta que lleguemos al procesador. Sigamos de momento con el SPI
+Este es el poder del **diseño jerárquico**: crear bloque más potentes a partir de otros más simples, que nos permitan **ocultar la complejidad** e ir creciendo en funcionalidad. Poco a poco haremos **bloques más avanzados**, hasta que lleguemos al **procesador**. Sigamos de momento con el SPI
 
 (Bloque de registro en dirección)
 
