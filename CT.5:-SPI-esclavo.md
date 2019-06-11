@@ -869,6 +869,8 @@ Aunque lo estamos usando con el SPI, se trata de un **bloque genérico** que nos
 
 Este es el poder del **diseño jerárquico**: crear bloque más potentes a partir de otros más simples, que nos permitan **ocultar la complejidad** e ir creciendo en funcionalidad. Poco a poco haremos **bloques más avanzados**, hasta que lleguemos al **procesador**. Sigamos de momento con el SPI
 
+Dentro de poco, **gracias** al trabajo de [Carlos Venegas](https://github.com/cavearr) podremos trabajar en icestudio con diseños jerárquicos de forma más avanzado: navengado y editando bloques a cualquier nivel. Esto se empieza a poner cada vez más emocionante. ¡Gracias Carlos!
+
 (Bloque de registro en dirección)
 
 (TODO)
