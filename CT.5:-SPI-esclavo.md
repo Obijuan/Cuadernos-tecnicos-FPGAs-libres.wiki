@@ -880,9 +880,13 @@ Los **registros mapeados** en una dirección son también muy comunes, por lo qu
 
 (Ejemplo 11-3: Registro de LEDs con bloque reg-addr)
 
-(Ejemplo 12: Two-mapped RW registers)  
+(Ejemplo 12: Registro de LEDs en puerto serie)
 
-(Ejemplo 13: Four-mapped registers)  
+(Ejemplo 13: Two-mapped RW registers)  
+
+(Ejemplo 14: Four-mapped registers)  
+
+(Ejemplo 15: Four mapped registers in the serial port)
 
 (TODO)
 
