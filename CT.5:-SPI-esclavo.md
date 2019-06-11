@@ -918,10 +918,9 @@ Y en este **vídeo** de muestra el funcionamiento
 
 [![Click to see the youtube video](http://img.youtube.com/vi/cY8VF0mZaKg/0.jpg)](https://www.youtube.com/watch?v=cY8VF0mZaKg)
 
+### Ejemplo 13: Dos registros mapeados, de lectura/escritura
 
 (TODO)
-
-(Ejemplo 13: Two-mapped RW registers)  
 
 (Ejemplo 14: Four-mapped registers)  
 
