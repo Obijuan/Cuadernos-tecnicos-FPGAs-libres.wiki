@@ -910,8 +910,14 @@ Abrimos el **terminal de arduino**, a la velocidad de **115200 baudios** para ha
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-11.png)
 
-(Foto)  
-(Vídeo)  
+La Alhambra II está conectada directamente al PC. En esta foto se muestran los LEDs después de enviar el comando de escritura "WU"
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-13.jpg)
+
+Y en este **vídeo** de muestra el funcionamiento
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 
 (TODO)
 
