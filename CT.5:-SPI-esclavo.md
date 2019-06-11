@@ -860,7 +860,8 @@ Recibe por su entrada los **datos** que llegan del **SPI** y nos devuelve a la s
 
 Aunque lo estamos usando con el SPI, se trata de un **bloque genérico** que nos permite implementar el acceso a registros mapeados para **cualquier otro Bus**: I2C, Serie, etc... Pero de momento nos centramos en el SPI, que es nuestro primer Bus
 
-(Ejemplo 11-2: idem pero con el bloque)
+### Ejemplo 11-2: Registro de LEDs con bloque SPI-cmd-reg
+
 
 (TODO)
 
