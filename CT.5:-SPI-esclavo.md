@@ -856,7 +856,9 @@ Trabajar con **regitros mapeados** es lo más habitual, por eso se ha creado el 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-06.png)
 
+Recibe por su entrada los **datos** que llegan del **SPI** y nos devuelve a la salida la **dirección del registro seleccionado**, el **valor** a escribir en caso de escritura y **los tics de lectura** y **escritura** necesarios para realizar estas dos operaciones
 
+Aunque lo estamos usando con el SPI, se trata de un **bloque genérico*** que nos permite implementar el acceso a registros mapeados para **cualquier otro Bus**: I2C, Serie, etc... Pero de momento nos centramos en el SPI, que es nuestro primer Bus
 
 (Ejemplo 11-2: idem pero con el bloque)
 
