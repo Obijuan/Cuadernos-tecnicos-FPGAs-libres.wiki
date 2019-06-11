@@ -871,6 +871,8 @@ Este es el poder del **diseño jerárquico**: crear bloque más potentes a parti
 
 Dentro de poco, **gracias** al trabajo de [Carlos Venegas](https://github.com/cavearr) podremos trabajar en icestudio con diseños jerárquicos de forma más avanzado: navengado y editando bloques a cualquier nivel. Esto se empieza a poner cada vez más emocionante. ¡Gracias Carlos!
 
+### Bloque Reg-addr
+
 (Bloque de registro en dirección)
 
 (TODO)
