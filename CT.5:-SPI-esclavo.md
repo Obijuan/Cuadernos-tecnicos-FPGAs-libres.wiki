@@ -904,14 +904,11 @@ Cualquier carácter enviado se ignora salvo que sea "S" (SAP), "W" (WR) o "R" (R
 
 Abrimos el **terminal de arduino**, a la velocidad de **115200 baudios** para hacer pruebas. Si enviamos el comando de lectura "R" nos devolverá el carácter "-". Podemos enviar varias Rs para hacer varias lecturas
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-12.gif)
 
-
-
- Si enviamos la cadena "S1WU", se selecciona el registro (dirección "1") y se encenderán los LEDs con el valor 0x55 (0x55 es el valor ASCII de la 'U')
+ Si enviamos la cadena "S1WU", se selecciona el registro (dirección "1") y se encenderán los LEDs con el valor 0x55 (0x55 es el valor ASCII de la 'U'). Ahora al leer nos devuelve lo que habíamos escrito antes: la "U". Si enviamos "W*" saldrá el valor 0x2A por los LEDs, y leeremos *
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-11.png)
-
-Si enviamos "W*" saldrá el valor 0x2A. No hace falta seleccionar el registro otra vez porque ya lo estaba previamente
 
 (TODO)
 
