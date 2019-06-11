@@ -941,7 +941,6 @@ Y en este **vídeo** de muestra el funcionamiento
 
 (Ejemplo transmisión-recepción: contador ascendente-descendente controlado con los pulsador SW1 y SW2)  
 
-(Ejemplo: Comando de escritura y comando de lectura)  
 (Ejemplo: comandos SAP, WR, RD y dos registros)  
 (Ejemplo final: Registro de escritura en LEDs. Registro del brillo. Seleccion de efecto. Y VGA)
 
