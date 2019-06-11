@@ -874,15 +874,21 @@ Dentro de poco, **gracias** al trabajo de [Carlos Venegas](https://github.com/ca
 
 ### Bloque Reg-addr
 
-(Bloque de registro en dirección)
+Los **registros mapeados** en una dirección son también muy comunes, por lo que resulta muy útil tener un **bloque específico** para implementarlos: el **bloque reg-addr**, disponible en el menú **Varios/Registros/08-bits/reg-addr**. Tiene como parámetros la **dirección de mapeado** y su **valor por defecto**
+
+(Dibujo Bloque de registro en dirección)
+
+(Ejemplo 11-3: Registro de LEDs con bloque reg-addr)
+
+(Ejemplo 12: Two-mapped RW registers)  
+
+(Ejemplo 13: Four-mapped registers)  
 
 (TODO)
 
 ## TODO
 
 * Roadmap:
-  * Parte de registros mapeados. Tendremos 4 registros: brillo, LEDs, pulsadores e ID
-  * Pensar algun ejemplo
   * Periférico SPI de la VGA: Accesso a los dos bits de las dos mitades de la FPGA
   * Implementar un SPI esclavo en la Icezum Alhambra
   * Conexión de DOS esclavos: Primero con dos Alhambras-II
