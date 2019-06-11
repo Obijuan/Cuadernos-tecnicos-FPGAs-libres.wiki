@@ -896,7 +896,9 @@ Aunque este cuaderno técnico es sobre el SPI, vamos a hacer un ejemplo de acces
 
 Esto nos servirá para comprobar que los **bloques de comandos** y **mapeo de registros** son **genéricos**. Aunque cambiemos el **nivel físico** (del SPI al puerto serie), el resto del circuito se comporta igual. También nos servirá para prototipar más rápido
 
-Este es el mismo circuito del ejemplo 11-3, pero para el puerto serie
+Este es el mismo **circuito** del ejemplo 11-3, pero para el **puerto serie**. Para hacer más fácil su uso hemos **cambiado** los códigos de los comandos por **caracteres ASCII** que se puedan teclear fácilmente desde cualquier **termianl serie**. La dirección del registro de LEDs es "1" (0x31)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-10.png)
 
 (TODO)
 
