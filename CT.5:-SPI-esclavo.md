@@ -852,7 +852,11 @@ Y en este **vídeo** vemos la secuencia en acción
 
 ### El Bloque SPI-cmd-regs
 
-(Dibujo bloque)  
+Trabajar con **regitros mapeados** es lo más habitual, por eso se ha creado el **bloque SPI-reg-cmd**, accesible desde el menú **Varios/SPI/SPI-slave**, que implementa los comandos **SAP**, **WR** y **RD** necesarios para seleccionar el registro a usar, escribir o leer
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-06.png)
+
+
 
 (Ejemplo 11-2: idem pero con el bloque)
 
