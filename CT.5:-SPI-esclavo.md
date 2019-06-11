@@ -874,9 +874,9 @@ Dentro de poco, **gracias** al trabajo de [Carlos Venegas](https://github.com/ca
 
 ### Bloque Reg-addr
 
-Los **registros mapeados** en una dirección son también muy comunes, por lo que resulta muy útil tener un **bloque específico** para implementarlos: el **bloque reg-addr**, disponible en el menú **Varios/Registros/08-bits/reg-addr**. Tiene como parámetros la **dirección de mapeado** y su **valor por defecto**
+Los **registros mapeados** en una dirección son también muy comunes, por lo que resulta muy útil tener un **bloque específico** para implementarlos: el **bloque reg-addr**, disponible en el menú **Varios/Registros/08-bits/reg-addr**. Los parámetros son la **dirección de mapeado** y su **valor por defecto**
 
-(Dibujo Bloque de registro en dirección)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-08.png)
 
 (Ejemplo 11-3: Registro de LEDs con bloque reg-addr)
 
