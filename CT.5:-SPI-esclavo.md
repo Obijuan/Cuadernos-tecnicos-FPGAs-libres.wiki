@@ -38,6 +38,7 @@ TODO
   * [Bloque Reg-addr](#bloque-reg-addr)
   * [Ejemplo 11-3: Registro de LEDs con bloque Reg-addr](#ejemplo-11-3-registro-de-leds-con-bloque-reg-addr)
   * [Ejemplo 12: Registro de LEDs por puerto serie](#ejemplo-12-registro-de-leds-por-puerto-serie)
+  * [Ejemplo 13: Dos registros mapeados, de lectura/escritura](#ejemplo-13-dos-registros-mapeados-de-lecturaescritura)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
