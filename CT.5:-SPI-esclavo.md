@@ -916,7 +916,7 @@ La Alhambra II está conectada directamente al PC. En esta foto se muestran los 
 
 Y en este **vídeo** de muestra el funcionamiento
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/cY8VF0mZaKg/0.jpg)](https://www.youtube.com/watch?v=cY8VF0mZaKg)
 
 
 (TODO)
