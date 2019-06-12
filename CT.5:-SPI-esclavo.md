@@ -1099,7 +1099,7 @@ void loop()
 
 Lo **cargamos** y lo **probamos**. El funcionamiento es el mismo que el ejemplo anterior, pero ahora, además, se leen los **pulsadores** cada medio segundo y se muestra su estado en los **LEDs**. ¡Nuestros registros mapeados funcionan!
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/n2aPyu-7YZo/0.jpg)](https://www.youtube.com/watch?v=n2aPyu-7YZo)
 
 (Animación)
 
