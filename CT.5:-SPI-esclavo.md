@@ -1154,24 +1154,18 @@ Mapearemos este componente como el **registro VGALEDs**, y lo haremos accesible 
 
 El **registro VGALEDs** lo hemos **mapeado** en la **dirección 0x10** y accedemos a él usando los **comandos** que ya conocemos: **SAP**, **WR** y **RD**. Los dos bits de menor peso son lo que se llevan al componente **VGALEDs** que controla la VGA. Además, se sacan por los **LEDs 1** y **0** para ver su estado
 
-(TODO)
+(escenario)  
+(codigo arduino)  
+(video)  
 
-* Mapeo de registro de acceso a las dos mitades
+## Conexión de dos esclavos
+
+(TODO)
 
 ## TODO
 
 * Roadmap:
   * Implementar un SPI esclavo en la Icezum Alhambra
-  * Conexión de DOS esclavos: Primero con dos Alhambras-II
-
-(TODO)
-
-(Ejemplo transmisión-recepción: contador ascendente-descendente controlado con los pulsador SW1 y SW2)  
-
-(Ejemplo: comandos SAP, WR, RD y dos registros)  
-(Ejemplo final: Registro de escritura en LEDs. Registro del brillo. Seleccion de efecto. Y VGA)
-
-(Ejemplo con Dos esclavos??)
 
 ## Conclusiones
 
