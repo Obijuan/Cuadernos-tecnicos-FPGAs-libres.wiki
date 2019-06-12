@@ -1249,7 +1249,7 @@ void loop()
 
 y en este **vídeo** vemos la animación en acción. Además de activarse la dos mitades alternativamente, el registro VGALEDs también se muestra en los **LEDs 0** y **1**, que también se están alternando
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/xSz5vOubwMc/0.jpg)](https://www.youtube.com/watch?v=xSz5vOubwMc)
 
 ## Conexión de dos esclavos
 
