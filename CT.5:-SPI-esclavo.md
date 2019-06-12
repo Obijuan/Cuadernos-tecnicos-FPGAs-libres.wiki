@@ -1116,6 +1116,26 @@ Si queremos que este mismo ejemplo funcione sobre el **puerto serie** sólo hay 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-27.png)
 
+También cambiamos las **direcciones de los registros**, para facilitar las pruebas desde el **terminal serie**, y los valores devueltos (El registro de identificación contiene "A", y el de pulsadores "0" inicialmente)
+
+* **Comandos**:
+
+| Comando | Abrev. | Código | Descripción |
+|---------|-------------|----------------|-------------|
+| **SET ADDRES POINTER ** *val* | SAP  | "S"       | Establecer el valor del registro de dirección |
+| **WRITE REGISTER** *val*      | WR   | "W"       | Escribir en el registro apuntado por el registro de dirección |
+| **READ REGISTER**             | RD   | "R"       | Leer el registro apuntado por el registro de dirección |
+
+* **Registros**:
+
+| Dir. |  R/W  |  Nombre  |  Función  | Valor por defecto |
+|------|-------|----------|-----------|-------------------|
+| "1"  | R/W   |  LEDs    |  Valor mostrado en los LEDs | 00h |
+| "2"  | R/W   |  BRILLO  | Nivel de brillo de los LEDs | 255 |
+| "3"  | R     |  PULSADORES | Estado de los pulsadores SW1 y SW2 | "0" |
+| "I"  | R     |  ID | Código de identificación del periférico | "A" |
+
+
 (TODO)
 
 (Periferico de la VGA)
