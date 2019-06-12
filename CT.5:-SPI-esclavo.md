@@ -992,7 +992,17 @@ void loop()
 
 Desde el **terminal de Arduino** comprobamos que los valores leídos son los correctos. Se leen los dos registros cada medio segundo. Lo que se escribe es 0xC3 en LEDs con brillo de 255 y luego 0x3C en LEDs con brillo 20. **Comprobamos la lectura**:
 
-(Animación)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-19.gif)
+
+Tras unos segundos, este es el aspecto que presentará el **terminal de arduino**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-20.png)
+
+### Ejemplo 14: Cuatro registros mapeados
+
+Como último ejemplo de registros mapeados, añadiremos **dos más**, pero de **sólo lectura**. Uno contendrá el **identificador del periférico**, definido por nosotros, y otro el **estado de los pulsadores** SW1 y SW2 de la Alhambra II. Estos son los **4 registros disponibles**:
+
+
 
 (TODO)3C
 
