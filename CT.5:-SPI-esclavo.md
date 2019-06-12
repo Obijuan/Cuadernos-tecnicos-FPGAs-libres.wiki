@@ -1022,6 +1022,10 @@ Para realizar la **lectura** de cualquier registro necesitamos un **multiplexor 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-23.png)
 
+Este es el **circuito completo**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-24.png)
+
 (TODO)
 
 (Ejemplo 15: Four mapped registers in the serial port)
