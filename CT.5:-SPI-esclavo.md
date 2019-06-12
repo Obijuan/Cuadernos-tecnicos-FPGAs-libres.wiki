@@ -932,6 +932,12 @@ El **registro de brillo** se añade muy fácilmente con el **bloque reg-addr**. 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-14.png)
 
+Para la **lectura** necesitamos un circuito adicional. Con un **codificador de 2 a 1** determinamos qué **registro está seleccionado**: el de brillo o el de leds. Si no está seleccionado ninguno, la salida **zero** del codificador estará a 1. Con un **multiplexor 2 a 1** obtenemos el dato del registro seleccionado
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-15.png)
+
+Con un segundo **multiplexor 2-1** devolvemos bien el valor del registro o bien **0x00** si no hay seleccionado ninguna. Es nuestro valor de lectura por defecto. La salida final va por el **bus de datos de salida** (dataout) hacia el bloque del spi para enviarlo al maestro
+
 (TODO)
 
 (Ejemplo 14: Four-mapped registers)  
