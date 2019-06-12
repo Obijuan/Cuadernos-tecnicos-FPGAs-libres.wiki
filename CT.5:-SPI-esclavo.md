@@ -990,7 +990,11 @@ void loop()
 
 [![Click to see the youtube video](http://img.youtube.com/vi/-gfp3f9BB7o/0.jpg)](https://www.youtube.com/watch?v=-gfp3f9BB7o)
 
-(TODO)
+Desde el **terminal de Arduino** comprobamos que los valores leídos son los correctos. Se leen los dos registros cada medio segundo. Lo que se escribe es 0xC3 en LEDs con brillo de 255 y luego 0x3C en LEDs con brillo 20. **Comprobamos la lectura**:
+
+(Animación)
+
+(TODO)3C
 
 (Ejemplo 14: Four-mapped registers)  
 
