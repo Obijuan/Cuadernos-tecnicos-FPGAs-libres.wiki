@@ -1022,7 +1022,7 @@ Para realizar la **lectura** de cualquier registro necesitamos un **multiplexor 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-23.png)
 
-Este es el **circuito completo**
+Este es el **circuito completo**. ¡Me encanta!😀 Y con un sólo click lo tenemos sintetizado y cargado en nuestra FPGA. Me sigue pareciendo magia... ¡Y todo con **herramientas libres**!
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-24.png)
 
