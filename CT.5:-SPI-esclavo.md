@@ -40,6 +40,7 @@ TODO
   * [Ejemplo 12: Registro de LEDs por puerto serie](#ejemplo-12-registro-de-leds-por-puerto-serie)
   * [Ejemplo 13: Dos registros mapeados, de lectura/escritura](#ejemplo-13-dos-registros-mapeados-de-lecturaescritura)
   * [Ejemplo 14: Cuatro registros mapeados](#ejemplo-14-cuatro-registros-mapeados)
+  * [Ejemplo 15: Cuatro registros mapeados. Puerto serie](#ejemplo-15-cuatro-registros-mapeados-puerto-serie)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
