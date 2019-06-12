@@ -1150,7 +1150,8 @@ En el [cuaderno técnico 2](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-
 
 Mapearemos este componente como el **registro VGALEDs**, y lo haremos accesible a través del **SPI** para poder manejarlo desde el **Arduino**. **¡Es nuestro primer mini-controlador VGA por SPI!**. El circuito es prácticamente igual al ejemplo 11-3
 
-(Circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/vga-01.png)
+
 
 (TODO)
 
