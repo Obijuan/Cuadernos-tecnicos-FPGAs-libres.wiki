@@ -1101,19 +1101,18 @@ Lo **cargamos** y lo **probamos**. El funcionamiento es el mismo que el ejemplo 
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-(TODO)
-
-(Ejemplo 15: Four mapped registers in the serial port)
+### Ejemplo 15: Cuatro registros mapeados. Puerto serie
 
 (TODO)
+
+(Periferico de la VGA)
+* Mapeo de registro de acceso a las dos mitades
 
 ## TODO
 
 * Roadmap:
-  * Periférico SPI de la VGA: Accesso a los dos bits de las dos mitades de la FPGA
   * Implementar un SPI esclavo en la Icezum Alhambra
   * Conexión de DOS esclavos: Primero con dos Alhambras-II
-  * Ejemplo de conexión de 2 esclavos: uno con A2 y otro con A1
 
 (TODO)
 
