@@ -1254,6 +1254,13 @@ y en este **vídeo** vemos la animación en acción. Además de activarse la dos
 
 ## Conexión de dos esclavos
 
+(Esquema svg de conexión de dos esclavos)  
+(Dibujo fritzing)  
+(Escenario real)  
+(esquema o explcacion)  
+(Software arduino)  
+(Vídeo)  
+
 (TODO)
 
 ## TODO
