@@ -928,6 +928,9 @@ Añadimos un registro adicional para controlar el **brillo de los LEDs**, mapead
 | 10h  | R/W   |  LEDs    |  Valor mostrado en los LEDs | 00h |
 | 11h  | R/W   |  BRILLO  | Nivel de brillo de los LEDs | 255 |
 
+El **registro de brillo** se añade muy fácilmente con el **bloque reg-addr**. Especificamos su dirección (0x11) y su valor por defecto (255) en los **parámetros**. Para la escritura sólo hay que conectarlo al bus de direcciones, de datos y al **tic de escritura**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-14.png)
 
 (TODO)
 
