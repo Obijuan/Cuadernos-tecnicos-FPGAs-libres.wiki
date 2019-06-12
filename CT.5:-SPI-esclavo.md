@@ -1143,9 +1143,10 @@ Lo probamos con cualquier **terminal de comunicaciones**, a **115200 baudios**. 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-29.png)
 
+## Mini-controlador VGA por SPI
+
 (TODO)
 
-(Periferico de la VGA)
 * Mapeo de registro de acceso a las dos mitades
 
 ## TODO
