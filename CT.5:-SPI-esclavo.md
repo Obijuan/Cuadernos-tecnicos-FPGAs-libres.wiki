@@ -1101,6 +1101,10 @@ Lo **cargamos** y lo **probamos**. El funcionamiento es el mismo que el ejemplo 
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
+(Animación)
+
+(pantallazo consola arduino)
+
 ### Ejemplo 15: Cuatro registros mapeados. Puerto serie
 
 (TODO)
