@@ -1122,7 +1122,7 @@ También cambiamos las **direcciones de los registros**, para facilitar las prue
 
 | Comando | Abrev. | Código | Descripción |
 |---------|-------------|----------------|-------------|
-| **SET ADDRES POINTER ** *val* | SAP  | "S"       | Establecer el valor del registro de dirección |
+| **SET ADDRES POINTER** *val* | SAP  | "S"       | Establecer el valor del registro de dirección |
 | **WRITE REGISTER** *val*      | WR   | "W"       | Escribir en el registro apuntado por el registro de dirección |
 | **READ REGISTER**             | RD   | "R"       | Leer el registro apuntado por el registro de dirección |
 
