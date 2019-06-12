@@ -1112,6 +1112,10 @@ Este es un pantallazo de la **consola de arduino**, en un instante concreto, par
 
 ### Ejemplo 15: Cuatro registros mapeados. Puerto serie
 
+Si queremos que este mismo ejemplo funcione sobre el **puerto serie** sólo hay que cambiar el **bloque SPI** por el **transmisor** y **receptor serie**, como hicimos en el ejemplo 12. Para facilitar las pruebas cambiamos también los **códigos de los comandos**, para que sean **caracteres ASCII**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-27.png)
+
 (TODO)
 
 (Periferico de la VGA)
