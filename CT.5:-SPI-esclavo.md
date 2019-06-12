@@ -1243,8 +1243,13 @@ void loop()
 }
 ```
 
-(codigo arduino)  
-(video)  
+**Cargamos** el circuito en la **FPGA** y el programa en el **Arduino**. En esta foto se muestra uno de los estados, cuando la mitad izquierda de la pantalla está encendida
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/vga-03.jpg)
+
+y en este **vídeo** vemos la animación en acción. Además de activarse la dos mitades alternativamente, el registro VGALEDs también se muestra en los **LEDs 0** y **1**, que también se están alternando
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ## Conexión de dos esclavos
 
