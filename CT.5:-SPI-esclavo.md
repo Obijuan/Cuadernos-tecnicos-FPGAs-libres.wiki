@@ -1135,6 +1135,9 @@ También cambiamos las **direcciones de los registros**, para facilitar las prue
 | "3"  | R     |  PULSADORES | Estado de los pulsadores SW1 y SW2 | "0" |
 | "I"  | R     |  ID | Código de identificación del periférico | "A" |
 
+Este es el **circuito completo**, con los valores cambiados
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-28.png)
 
 (TODO)
 
