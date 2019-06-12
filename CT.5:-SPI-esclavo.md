@@ -1014,9 +1014,11 @@ Los dos nuevos registros son de **sólo lectura**, por ello no usamos bloques re
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-21.png)
 
-(TODO)
+La estructura del **registro de pulsadores** es similar. Con un **comparador** detectamos los accesos a este registros. A partir de los bits de los pulsadores construimos un número con todo **ceros** en los **bits más significativos** y **el estado de los pulsadores** en los dos de **menor peso**
 
-(Ejemplo 14: Four-mapped registers)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-22.png)
+
+(TODO)
 
 (Ejemplo 15: Four mapped registers in the serial port)
 
