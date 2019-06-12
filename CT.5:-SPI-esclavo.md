@@ -1146,7 +1146,7 @@ Lo probamos con cualquier **terminal de comunicaciones**, a **115200 baudios**. 
 
 ## Mini-controlador VGA por SPI
 
-En el [cuaderno técnico 2](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.2:-VGA-Retro:-Puesta-en-marcha.-MonsterLED) aprendimos cómo poner en marcha la pantalla VGA, con un resolucón de 256x240 y color verde. Hicimos un componente, llamado VGALEDs para controlar la mitad derecha e izquierda de la pantalla como si fuesen "píxeles gordos"
+En el [cuaderno técnico 2](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.2:-VGA-Retro:-Puesta-en-marcha.-MonsterLED) aprendimos cómo poner en marcha la **pantalla VGA**, con un resolucón de **256x240** y **color verde**. Hicimos un componente, llamado **VGALEDs** para controlar la mitad derecha e izquierda de la pantalla como si fuesen "píxeles gordos"
 
 (TODO)
 
