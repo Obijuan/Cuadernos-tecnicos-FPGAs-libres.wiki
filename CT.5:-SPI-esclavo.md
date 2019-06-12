@@ -988,7 +988,7 @@ void loop()
 
 **Cargamos** el circuito en la **FPGA** y el **programa** en **Arduino**. En este **vídeo** se muestra la secuencia en acción. El brillo es máximo cuando se encienden los leds exteriores, y mínimo cuando lo hacen los interiores. Nuestros dos registros mapeados funcionan correctamente en escritura
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/-gfp3f9BB7o/0.jpg)](https://www.youtube.com/watch?v=-gfp3f9BB7o)
 
 (TODO)
 
