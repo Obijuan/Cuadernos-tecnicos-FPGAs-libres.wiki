@@ -1152,6 +1152,7 @@ Mapearemos este componente como el **registro VGALEDs**, y lo haremos accesible 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/vga-01.png)
 
+El **registro VGALEDs** lo hemos **mapeado** en la **dirección 0x10** y accedemos a él usando los **comandos** que ya conocemos: **SAP**, **WR** y **RD**. Los dos bits de menor peso son lo que se llevan al componente **VGALEDs** que controla la VGA. Además, se sacan por los **LEDs 1** y **0** para ver su estado
 
 (TODO)
 
