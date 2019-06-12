@@ -41,6 +41,7 @@ TODO
   * [Ejemplo 13: Dos registros mapeados, de lectura/escritura](#ejemplo-13-dos-registros-mapeados-de-lecturaescritura)
   * [Ejemplo 14: Cuatro registros mapeados](#ejemplo-14-cuatro-registros-mapeados)
   * [Ejemplo 15: Cuatro registros mapeados. Puerto serie](#ejemplo-15-cuatro-registros-mapeados-puerto-serie)
+* [Mini-controlador VGA por SPI](#mini-controlador-vga-por-spi)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
