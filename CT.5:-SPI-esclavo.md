@@ -946,6 +946,46 @@ Esta es la pinta que tiene el **circuito final**, con todas sus partes. Añadir 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-17.png)
 
+Para probarlo hacemos un **programa en arduino** que muestre en los **LEDs** la misma secuencia del ejemplo 11, pero alternando también el **brillo**. No hay que añadir ninguna función más, sólo la **definición del registro de brillo** y modificar el bucle principal
+
+```c++
+#define BRILLO_REG  0x11  //-- Registro de brillo
+uint8_t leds;
+uint8_t valor_leds = 0xC3;
+uint8_t brillo;
+uint8_t brillo_leds = 255;
+uint8_t i = 0;
+
+void loop() 
+{
+
+  //-- Escribir un valor en los LEDs
+  write_reg(LEDS_REG, valor_leds);
+
+  //-- Escribir el nivel de brillo 
+  write_reg(BRILLO_REG, brillo_leds);
+
+  //-- Leer los valores escritos
+  leds = read_reg(LEDS_REG);
+  brillo = read_reg(BRILLO_REG);
+  Serial.print("LEDs: ");
+  Serial.print(leds, HEX);
+  Serial.print(", Brillo: ");
+  Serial.println(brillo);
+  delay(500);
+
+  //-- Cambiar la secuencia de los LEDs
+  valor_leds = ~valor_leds; 
+
+  //-- Alternar el brillo
+  i = (i + 1)%2;
+  if (i==0)
+    brillo_leds = 255; //-- Brillo máximo
+  else
+    brillo_leds = 20;  //-- Brillo bajo
+}
+```
+
 (TODO)
 
 (Ejemplo 14: Four-mapped registers)  
