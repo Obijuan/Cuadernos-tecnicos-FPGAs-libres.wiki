@@ -1026,6 +1026,16 @@ Este es el **circuito completo**. ¡Me encanta!😀 Y con un sólo click lo tene
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-24.png)
 
+Para probarlo **modificamos** el **programa de arduino** anterior para imprimir en la consola el estado de los pulsadores y el identificador del periférico. Usamos estas **definiciones** para acceder a los **4 registros**:
+
+```c++
+//-- Direcciones de los registros
+#define LEDS_REG    0x10  //-- Registro de LEDs
+#define BRILLO_REG  0x11  //-- Registro de brillo
+#define BUTTONS_REG 0x12  //-- Registro de pulsadores
+#define ID_REG      0xFD  //-- Registro de Identificacion
+```
+
 (TODO)
 
 (Ejemplo 15: Four mapped registers in the serial port)
