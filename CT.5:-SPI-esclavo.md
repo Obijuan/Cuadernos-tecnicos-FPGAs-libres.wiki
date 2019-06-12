@@ -1154,6 +1154,10 @@ Mapearemos este componente como el **registro VGALEDs**, y lo haremos accesible 
 
 El **registro VGALEDs** lo hemos **mapeado** en la **dirección 0x10** y accedemos a él usando los **comandos** que ya conocemos: **SAP**, **WR** y **RD**. Los dos bits de menor peso son lo que se llevan al componente **VGALEDs** que controla la VGA. Además, se sacan por los **LEDs 1** y **0** para ver su estado
 
+Este es el escenario. La **Alhambra-II** está conectada al **monitor VGA** a través de la [placa AP-VGA](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.2:-VGA-Retro:-Puesta-en-marcha.-MonsterLED#la-placa-ap-vga). El Arduino Uno está conectado a la Alhambra-II, por los cables del SPI
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/vga-02.png)
+
 (escenario)  
 (codigo arduino)  
 (video)  
