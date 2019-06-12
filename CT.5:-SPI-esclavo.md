@@ -1036,6 +1036,67 @@ Para probarlo **modificamos** el **programa de arduino** anterior para imprimir 
 #define ID_REG      0xFD  //-- Registro de Identificacion
 ```
 
+Este es el **bucle principal**. El estado de los **pulsadores** se muestra en la **consola** y en dos **leds** conectados al propio **arduino**
+
+```c++
+uint8_t butt;
+uint8_t id;
+uint8_t leds;
+uint8_t valor_leds = 0xC3;
+uint8_t brillo;
+uint8_t brillo_leds = 255;
+uint8_t i = 0;
+
+void loop() 
+{
+
+  //-- Escribir un valor en los LEDs
+  write_reg(LEDS_REG, valor_leds);
+
+  //-- Escribir el nivel de brillo 
+  write_reg(BRILLO_REG, brillo_leds);
+
+  //-- Leer los valores escritos
+  leds = read_reg(LEDS_REG);
+  brillo = read_reg(BRILLO_REG);
+
+  //-- Leer el identificador
+  id = read_reg(ID_REG);
+
+  //-- Leer los pulsaddores
+  butt = read_reg(BUTTONS_REG);
+
+  //-- Encender los leds de arduino
+  if (butt & 0x01) digitalWrite(LED1, HIGH);
+  else digitalWrite(LED1, LOW);
+  
+  if (butt & 0x02) digitalWrite(LED2, HIGH);
+  else digitalWrite(LED2, LOW);
+
+
+  //-- Mostrar las lecturas en la consola
+  Serial.print("ID: ");
+  Serial.print(id, HEX);
+  Serial.print(", LEDs: ");
+  Serial.print(leds, HEX);
+  Serial.print(", Brillo: ");
+  Serial.print(brillo);
+  Serial.print(", Botones: ");
+  Serial.println(butt, HEX);
+  delay(500);
+
+  //-- Cambiar la secuencia de los LEDs
+  valor_leds = ~valor_leds; 
+
+  //-- Alternar el brillo
+  i = (i + 1)%2;
+  if (i==0)
+    brillo_leds = 255; //-- Brillo máximo
+  else
+    brillo_leds = 20;  //-- Brillo bajo
+}
+```
+
 (TODO)
 
 (Ejemplo 15: Four mapped registers in the serial port)
