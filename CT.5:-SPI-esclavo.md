@@ -1097,6 +1097,10 @@ void loop()
 }
 ```
 
+Lo **cargamos** y lo **probamos**. El funcionamiento es el mismo que el ejemplo anterior, pero ahora, además, se leen los **pulsadores** cada medio segundo y se muestra su estado en los **LEDs**. ¡Nuestros registros mapeados funcionan!
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 (TODO)
 
 (Ejemplo 15: Four mapped registers in the serial port)
