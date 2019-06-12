@@ -1101,9 +1101,13 @@ Lo **cargamos** y lo **probamos**. El funcionamiento es el mismo que el ejemplo 
 
 [![Click to see the youtube video](http://img.youtube.com/vi/n2aPyu-7YZo/0.jpg)](https://www.youtube.com/watch?v=n2aPyu-7YZo)
 
-(Animación)
+Y en la **consola de arduino** comprobamos que todos los valores leídos son correctos. El identificador es **0x50** y el estado de los **pulsadores** varía según los apretamos
 
-(pantallazo consola arduino)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-25.gif)
+
+Este es un pantallazo de la **consola de arduino**, en un instante concreto, para comprobar de forma estática que los valores son correctos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-26.png)
 
 ### Ejemplo 15: Cuatro registros mapeados. Puerto serie
 
