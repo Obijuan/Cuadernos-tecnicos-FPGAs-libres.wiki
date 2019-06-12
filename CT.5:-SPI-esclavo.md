@@ -921,6 +921,14 @@ Y en este **vídeo** de muestra el funcionamiento
 
 ### Ejemplo 13: Dos registros mapeados, de lectura/escritura
 
+Añadimos un registro adicional para controlar el **brillo de los LEDs**, mapeado en la **dirección 0x11**. En nuestro periférico tenemos ahora **dos registros** de **lectura/escritura** accesibles a través de los comandos SAP, WR y RD
+
+| Dir. |  R/W  |  Nombre  |  Función  | Valor por defecto |
+|------|-------|----------|-----------|-------------------|
+| 10h  | R/W   |  LEDs    |  Valor mostrado en los LEDs | 00h |
+| 11h  | R/W   |  BRILLO  | Nivel de brillo de los LEDs | 255 |
+
+
 (TODO)
 
 (Ejemplo 14: Four-mapped registers)  
