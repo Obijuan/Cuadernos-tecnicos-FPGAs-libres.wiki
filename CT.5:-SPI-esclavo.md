@@ -938,6 +938,14 @@ Para la **lectura** necesitamos un circuito adicional. Con un **codificador de 2
 
 Con un segundo **multiplexor 2-1** devolvemos bien el valor del registro o bien **0x00** si no hay seleccionado ninguna. Es nuestro valor de lectura por defecto. La salida final va por el **bus de datos de salida** (dataout) hacia el bloque del spi para enviarlo al maestro
 
+Usamos el **bloque brillo8** para implementar el **control de brillo** de los LEDs. Conectamos sus entradas a los dos registros con el valor de los leds y con el nivel de brillo
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-16.png)
+
+Esta es la pinta que tiene el **circuito final**, con todas sus partes. Añadir un registro adicional ha sido fácil, ¿no? :-)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-17.png)
+
 (TODO)
 
 (Ejemplo 14: Four-mapped registers)  
