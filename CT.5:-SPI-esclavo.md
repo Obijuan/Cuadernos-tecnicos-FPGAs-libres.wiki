@@ -1010,6 +1010,9 @@ Como último ejemplo de registros mapeados, añadiremos **dos más**, pero de **
 | 12h  | R     |  PULSADORES | Estado de los pulsadores SW1 y SW2 | 00h |
 | FDh  | R     |  ID | Código de identificación del periférico | 50h |
 
+Los dos nuevos registros son de **sólo lectura**, por ello no usamos bloques reg-addr. El **registro ID** debe devolver una **constante**, que no se puede modificar. Sólo necesitamos usar un comparador para detectar su dirección y colocar la constante con su valor
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-21.png)
 
 (TODO)
 
