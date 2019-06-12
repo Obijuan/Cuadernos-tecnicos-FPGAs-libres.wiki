@@ -1158,7 +1158,6 @@ Este es el escenario. La **Alhambra-II** está conectada al **monitor VGA** a tr
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/vga-02.png)
 
-(escenario)  
 (codigo arduino)  
 (video)  
 
