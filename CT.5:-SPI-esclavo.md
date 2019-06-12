@@ -1018,6 +1018,10 @@ La estructura del **registro de pulsadores** es similar. Con un **comparador** d
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-22.png)
 
+Para realizar la **lectura** de cualquier registro necesitamos un **multiplexor 4:1** y un **codificador 4:1**. Con el multiplexor seleccionamos el dato del registro activo. El codificador nos indica qué registro es el activo. Con un **mux 2:1** devolvermos el valor del registro seleccionado ó 0x00 por defecto
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-23.png)
+
 (TODO)
 
 (Ejemplo 15: Four mapped registers in the serial port)
