@@ -1003,9 +1003,15 @@ Tras unos segundos, este es el aspecto que presentará el **terminal de arduino*
 
 Como último ejemplo de registros mapeados, añadiremos **dos más**, pero de **sólo lectura**. Uno contendrá el **identificador del periférico**, definido por nosotros, y otro el **estado de los pulsadores** SW1 y SW2 de la Alhambra II. Estos son los **4 registros disponibles**:
 
+| Dir. |  R/W  |  Nombre  |  Función  | Valor por defecto |
+|------|-------|----------|-----------|-------------------|
+| 10h  | R/W   |  LEDs    |  Valor mostrado en los LEDs | 00h |
+| 11h  | R/W   |  BRILLO  | Nivel de brillo de los LEDs | 255 |
+| 12h  | R     |  PULSADORES | Estado de los pulsadores SW1 y SW2 | 00h |
+| FDh  | R     |  ID | Código de identificación del periférico | 50h |
 
 
-(TODO)3C
+(TODO)
 
 (Ejemplo 14: Four-mapped registers)  
 
