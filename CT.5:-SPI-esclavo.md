@@ -1139,6 +1139,10 @@ Este es el **circuito completo**, con los valores cambiados
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-28.png)
 
+Lo probamos con cualquier **terminal de comunicaciones**, a **115200 baudios**. Por ejemplo con el **script communicator**. En rojo vemos los comandos enviados, y en negro lo recibido. Con **SIR** leemos el registro de identifición, que es "A". Con **S3R** los pulsadores
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-29.png)
+
 (TODO)
 
 (Periferico de la VGA)
