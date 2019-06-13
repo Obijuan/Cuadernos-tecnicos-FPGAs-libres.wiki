@@ -592,9 +592,13 @@ Implementaremos un comando más: **READ_BUTTONs**, para leer los **dos pulsadore
 
 El **comando READ_BUTTONS** NO tiene argumentos adicionales. Por ello **NO** usamos el bloque sintáctico cmd8, sino que en cuanto se recibe el **código 0x60** se carga el valor de los pulsadores en el registro de transmisión del SPI, para su envío en la **siguiente transacción**
 
+([09-SPI-READ_buttons.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/09-SPI-READ_buttons.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-04.png)
 
 Desde el **Arduino**, hacemos la **lectura de los pulsadores** usando la **función read_buttons()**. Se activa el esclavo, se envía el **código 0x60** y luego el **código basura 0x00** para que haya una segunda transacción. El esclavo **devuelve** el estado de los pulsadores en esta **segunda transacción**
+
+([09-SPI-Read-buttons.ino](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/09-SPI-Read-buttons/09-SPI-Read-buttons.ino))
 
 ```c++
 //-- Comando READ_BUTTONS
