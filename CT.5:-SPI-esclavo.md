@@ -790,6 +790,8 @@ Empezaremos por un ejemplo de un **periférico SPI** en el que sólo tenemos **u
 
 Esta es la implementación de los **3 comandos**, que ya conocemos. Sólo cambian los **código** usados, que son otros. Sólo hay un **registro**, el de **dirección**, donde se almacena la dirección del registro a leer o escribir. El comando de escritura  emite el **tic wr** y el de lectura el **tic rd**
 
+([11-SPI-REG-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/11-SPI-REG-LEDs.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-01.png)
 
 Con el **tic de wr** se guarda el valor en el registro previamente seleccionado con el comando **SAP**, y con el **tic de rd** se carga el valor a enviar al maestro, que se transmisitrá en la siguiente transacción. Gracias a las **etiquetas** el diseño queda muy **compacto** y **modular**
@@ -813,6 +815,8 @@ El **circuito completo** es el siguiente, con todas las partes juntas
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-04.png)
 
 En el **programa de Arduino** creamos las **funciones** para invocar los tres comandos: SAP_cmd(), WR_cmd() y RD_cmd()
+
+([11-SPI-Reg-LEDs.ino](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/11-SPI-Reg-LEDs/11-SPI-Reg-LEDs.ino))
 
 ```c++
 //-- Codigo de los comandos
