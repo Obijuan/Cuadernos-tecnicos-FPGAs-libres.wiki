@@ -1391,7 +1391,9 @@ void loop()
 
 La secuencia en los LEDs se genera enviando su **identificador** y **su negado**. De esta forma cada **esclavo** mostrará una secuencia de 2 estados **diferente**. Cargamos el programa en el Arduino. En este **vídeo** lo vemos en acción
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/Sv3t1XI2bKA/0.jpg)](https://www.youtube.com/watch?v=Sv3t1XI2bKA)
+
+(terminal)  
 
 
 (TODO)
