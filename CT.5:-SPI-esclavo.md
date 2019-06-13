@@ -907,6 +907,8 @@ Aunque lo estamos usando con el SPI, se trata de un **bloque genérico** que nos
 
 **Rehacemos** el ejemplo 11-1 pero utilizando este nuevo **bloque SPI-cmd-reg**. El funcionamiento es exactamente igual, no hay nada nuevo, pero ahora el **circuito** queda mucho **más compacto** y **legible**. Los datos que llegan del SPI se **procesan** en este bloque, que accede al **registro de LEDs**
 
+([11-2-SPI-REG-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/11-2-SPI-REG-LEDs.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-07.png)
 
 Este es el poder del **diseño jerárquico**: crear bloque más potentes a partir de otros más simples, que nos permitan **ocultar la complejidad** e ir creciendo en funcionalidad. Poco a poco haremos **bloques más avanzados**, hasta que lleguemos al **procesador**. Sigamos de momento con el SPI
