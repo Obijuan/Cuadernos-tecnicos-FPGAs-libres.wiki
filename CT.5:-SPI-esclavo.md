@@ -1201,6 +1201,8 @@ En el [cuaderno técnico 2](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-
 
 Mapearemos este componente como el **registro VGALEDs**, y lo haremos accesible a través del **SPI** para poder manejarlo desde el **Arduino**. **¡Es nuestro primer mini-controlador VGA por SPI!**. El circuito es prácticamente igual al ejemplo 11-3
 
+([16-SPI-mini-VGA.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/16-SPI-mini-VGA.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/vga-01.png)
 
 El **registro VGALEDs** lo hemos **mapeado** en la **dirección 0x10** y accedemos a él usando los **comandos** que ya conocemos: **SAP**, **WR** y **RD**. Los dos bits de menor peso son lo que se llevan al componente **VGALEDs** que controla la VGA. Además, se sacan por los **LEDs 1** y **0** para ver su estado
@@ -1210,6 +1212,8 @@ Este es el escenario. La **Alhambra-II** está conectada al **monitor VGA** a tr
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/vga-02.png)
 
 Este es el **código completo** que se ejecuta en el Arduino. El **bucle principal** simplemente escribe  los valores 0x01 y su negado para hacer que las dos mitades de la pantalla se enciendan alternativamente, cambiando cada medio segundo
+
+([16-SPI-mini-vga.ino](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/16-SPI-mini-vga/16-SPI-mini-vga.ino))
 
 ```c++
 #include <SPI.h>
