@@ -1071,9 +1071,13 @@ Para realizar la **lectura** de cualquier registro necesitamos un **multiplexor 
 
 Este es el **circuito completo**. ¡Me encanta!😀 Y con un sólo click lo tenemos sintetizado y cargado en nuestra FPGA. Me sigue pareciendo magia... ¡Y todo con **herramientas libres**! ¡Sólo con herramientas libres! ¡Herramientas del patrimonio tecnógico de la humanidad! 😀
 
+([14-SPI-cuatro-registros-mapeados.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/14-SPI-cuatro-registros-mapeados.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-24.png)
 
 Para probarlo **modificamos** el **programa de arduino** anterior para imprimir en la consola el estado de los pulsadores y el identificador del periférico. Usamos estas **definiciones** para acceder a los **4 registros**:
+
+([14-SPI-cuatro-registros-mapeados.ino](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/14-SPI-cuatro-registros-mapeados/14-SPI-cuatro-registros-mapeados.ino))
 
 ```c++
 //-- Direcciones de los registros
