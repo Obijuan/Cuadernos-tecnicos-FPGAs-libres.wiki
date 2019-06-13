@@ -2,7 +2,7 @@
 
 # Descripción
 
-(En construcción...)
+Aprenderemos a hacer **periféricos por el bus SPI**, para que un maestro acceda a ellos. La comunicación maestro - periférico se implementa mediante **comandos**. Típicamente el esclavo tiene una serie de **registros**, **mapeados en direcciones de memoria**, a los que el maestro accede para leerlos o escribirlos
 
 # Colección
 
