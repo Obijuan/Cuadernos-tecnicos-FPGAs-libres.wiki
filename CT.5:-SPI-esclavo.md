@@ -1298,6 +1298,57 @@ void setup()
 }
 ```
 
+Todas las **funciones de acceso al SPI** hay que modificarlas para aceptar un nuevo parámetro: **el pin de selección del esclavo**. Esto nos permitirá indicar con qué esclavo nos queremos comunicar
+
+```c++
+//-- Comando generico
+uint8_t cmd(uint8_t ss, uint8_t cod, uint8_t val)
+{
+  digitalWrite(ss, LOW);
+
+  //-- Enviar el codigo de comando
+  SPI.transfer(cod);
+
+  //-- Enviar el valor de su parametro
+  uint8_t ret = SPI.transfer(val);
+   
+  digitalWrite(ss, HIGH);
+
+  return ret;
+}
+
+
+void SAP_cmd(uint8_t ss, uint8_t value)
+{
+  cmd(ss, SAP, value);
+}
+
+void WR_cmd(uint8_t ss, uint8_t value)
+{
+  cmd(ss, WR, value);
+}
+
+uint8_t RD_cmd(uint8_t ss)
+{
+  return cmd(ss, RD, 0x00);
+}
+
+//-- Escritura en un registro mapeado
+void write_reg(uint8_t ss, uint8_t reg, uint8_t val)
+{
+  SAP_cmd(ss, reg);
+  WR_cmd(ss, val);
+}
+
+//-- Lectura de un registro mapeado
+uint8_t read_reg(uint8_t ss, uint8_t reg)
+{
+  SAP_cmd(ss, reg);
+  return RD_cmd(ss);
+}
+```
+
+
 (Software arduino)  
 (Vídeo)  
 
