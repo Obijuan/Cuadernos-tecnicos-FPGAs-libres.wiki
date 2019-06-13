@@ -1264,7 +1264,12 @@ Este es el **esquema** de que usaremos en los ejemplos: Un arduino UNO conectado
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-dual-02.png)
 
-(Dibujo fritzing)  
+En la **Alhambra II** los pines **Dx** están **duplicados**: hay uno hembra y otro macho. Esto simplifica mucho las conexiones. Desde el Arduino a la FPGA 1 usaremos **cables macho-macho**. Y para llevar los cables a la FPGA 2 usamos **hembra-hembra**, desde la FPGA1
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-dual-03.png)
+
+Los **cables amarillos** son macho-macho, y son los de **selección**. Van desde el Arduino a la FPGA1 y a la FPGA2. Para alimentar la FPGA2 podemos tirar directamente el cable de GND y el de VCC desde la FPGA1
+
 (Escenario real)  
 (esquema o explcacion)  
 (Software arduino)  
