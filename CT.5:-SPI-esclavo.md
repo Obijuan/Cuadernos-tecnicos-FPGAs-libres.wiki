@@ -487,11 +487,15 @@ En este ejemplo implementamos un comando más, para controlar el **brillo** de l
 
 Los dos comandos se implementan muy fácilmente con el **bloque sintáctico cmd8**. Usamos unos para cada comando, y colocamos un **registro** para almacenar el valor recibido. Un registro para almacenar el **nivel de brillo** y otro para el **dato a mostrar** en los LEDs
 
+([07-2-SPI-WRITE-Brillo-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/07-2-SPI-WRITE-Brillo-LEDs.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-03.png)
 
 Gracias a las **etiquetas**, el diseño es **muy legible** y nos permite separarlo en **tres zonas**: la parte de **comunicación SPI**, otra para el **comando WRITE_LEDs** y otra para el **comando BRILLO_LEDs**. También permite que sea muy fácil llevar comandos de un periférico a otro mediante copiar y pegar :-)
 
 En el **programa de Arduino** creamos la función **brillo_LEDs()** para establecer el nivel de brillo usando el nuevo comando. Este es el código. La función write_LEDs() no cambia: es la misma que ya teníamos implementada. La mecánica es la misma: bajar **SS**, enviar el **código de comando**, el **valor** para el brillo y subir **SS**
+
+([07-SPI-WRITE-Brillo-LEDs.ino](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/07-SPI-WRITE-Brillo-LEDs/07-SPI-WRITE-Brillo-LEDs.ino))
 
 ```c++
 
