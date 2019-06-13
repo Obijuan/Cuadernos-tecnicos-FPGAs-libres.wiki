@@ -1274,6 +1274,30 @@ Este es el **escenario real** para hacer las pruebas: El Arduino UNO conectado p
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-dual-04.png)
 
+Haremos un **ejemplo** sencillo de prueba. Usamos el **circuito** del **ejemplo 14**, que tiene los **4 registros mapeados**. Cambiaremos la identificación: el **esclavo 1** tendrá el identificador **0xAA** y el **esclavo 2** el **0xBB**. Cargamos el hardware en ambas placas, por separado
+
+En el software de arduino tenemos que definir los pines de selección: **SS1** y **SS2**. Usaremos los **pines 10** y **9**. Los configuramos para salida y los dejamos inicialmente a 1 para que no haya **ningún esclavo seleccionado**
+
+```c++
+//-- Pin de los LEDs
+#define LED1 7
+#define LED2 6
+
+void setup() 
+{
+
+  //-- Pines de seleccion de esclavos: son de salida
+  pinMode(SS1, OUTPUT);
+  pinMode(SS2, OUTPUT);
+
+  //-- Inicialmente no hay esclavos seleccionados
+  digitalWrite(SS1, HIGH);
+  digitalWrite(SS2, HIGH);
+
+  //.... otras configuraciones
+}
+```
+
 (Software arduino)  
 (Vídeo)  
 
