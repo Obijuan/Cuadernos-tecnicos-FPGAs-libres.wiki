@@ -988,9 +988,13 @@ Usamos el **bloque brillo8** para implementar el **control de brillo** de los LE
 
 Esta es la pinta que tiene el **circuito final**, con todas sus partes. Añadir un registro adicional ha sido fácil, ¿no? :-)
 
+([13-SPI-dos-registros-mapeados.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/13-SPI-dos-registros-mapeados.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-17.png)
 
 Para probarlo hacemos un **programa en arduino** que muestre en los **LEDs** la misma secuencia del ejemplo 11, pero alternando también el **brillo**. No hay que añadir ninguna función más, sólo la **definición del registro de brillo** y modificar el bucle principal
+
+([13-SPI-dos-registros-mapeados.ino](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/13-SPI-dos-registros-mapeados/13-SPI-dos-registros-mapeados.ino))
 
 ```c++
 #define BRILLO_REG  0x11  //-- Registro de brillo
