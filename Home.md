@@ -15,7 +15,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 | 3 | [Pines de Entrada/salida](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.3:-Pines-de-Entrada-Salida)  |
 | 4 | [Control de LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.4:-Control-de-LEDs) |
 | 5 | [SPI esclavo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo)  |
-| 6 | SPI Máster (En construcción...) |
+| 6 | SPI Maestro (En construcción...) |
 |   | Multiplexado de LEDs |
 |   | Matriz de 8x8 LEDs |
 |  | Control de entrada. Pulsadores |
