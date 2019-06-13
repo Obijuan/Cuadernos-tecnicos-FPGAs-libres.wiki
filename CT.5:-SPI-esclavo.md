@@ -396,11 +396,15 @@ Por ejemplo, para sacar el valor **0xAA** por los **LEDs**, tendríamos que envi
 
 En este ejemplo se implementa el comando **WRITE_LEDs**. Un **biestable RS** es el encargado de **notificar** la llegada del comando, comparando el dato recibido con el **código 0x40**. Este biestable se inicializa a 0 con cada comando terminado, cuando SS se pone a 1
 
+([06-1-SPI-WRITE-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/06-1-SPI-WRITE-LEDs.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-cmd-01.png)
 
 Todo lo recibido se ignora, hasta que se detecta el comando. Entonces el biestable **habilita** la puerta AND, de forma que el siguiente tic llega hasta el registro, capturándose el valor y sacándose por los LEDs. El **maestro** debe activar **SS**, envíar los **dos bytes** y **desativar** SS
 
 Esto es lo que hace la **función write_LEDs()**. El **programa principal** saca una **secuencia** de 3 estados, para comprobar que el comando funciona correctamente. En este ejemplo no se prueba, pero cualquier otro comando diferente se ignora
+
+([06-SPI-WRITE-LEDs.ino](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/06-SPI-WRITE-LEDs/06-SPI-WRITE-LEDs.ino))
 
 ```c++
 #include <SPI.h>
