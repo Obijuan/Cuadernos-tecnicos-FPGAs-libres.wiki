@@ -941,6 +941,8 @@ Esto nos servirá para comprobar que los **bloques de comandos** y **mapeo de re
 
 Este es el mismo **circuito** del ejemplo 11-3, pero para el **puerto serie**. Para hacer más fácil su uso hemos **cambiado** los códigos de los comandos por **caracteres ASCII** que se puedan teclear fácilmente desde cualquier **termianl serie**. La dirección del registro de LEDs es "1" (0x31)
 
+([12-serial-reg-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/12-serial-reg-LEDs.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-10.png)
 
 Cualquier carácter enviado se ignora salvo que sea "S" (SAP), "W" (WR) o "R" (RD). La lectura genérica devuelve el carácter "-" salvo que hayamos seleccionado el registro de LEDs previamente con el comando "S1", en cuyo caso nos devuelve su valor
