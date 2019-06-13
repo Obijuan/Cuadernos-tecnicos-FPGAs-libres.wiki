@@ -43,7 +43,7 @@ TODO
   * [Ejemplo 15: Cuatro registros mapeados. Puerto serie](#ejemplo-15-cuatro-registros-mapeados-puerto-serie)
 * [Mini-controlador VGA por SPI](#mini-controlador-vga-por-spi)
 * [Conexión de dos esclavos](#conexi%C3%B3n-de-dos-esclavos)
-* TODO
+* [Esclavo SPI en la placa Icezum Alhambra](#esclavo-spi-en-la-placa-icezum-alhambra)
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
 * [Autor](#autor)
