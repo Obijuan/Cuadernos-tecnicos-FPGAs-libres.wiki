@@ -1345,7 +1345,7 @@ uint8_t read_reg(uint8_t ss, uint8_t reg)
   return RD_cmd(ss);
 }
 ```
-Y por último, el **programa principal** sacará un **secuencia de dos estados** por cada esclavo, además de leer sus identificadores y sus pulsadores SW1. Estas operaciones se realizan **cada medio segundo**, para hacerlo sencillo. En la ***consola serie** se imprimen los resultados
+Y por último, el **programa principal** sacará un **secuencia de dos estados** por cada esclavo, además de leer sus identificadores y sus pulsadores SW1. Estas operaciones se realizan **cada medio segundo**, para hacerlo sencillo. En la **consola serie** se imprimen los resultados
 
 ```c++
 uint8_t id_a;
