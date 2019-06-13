@@ -1401,9 +1401,16 @@ Este es un pantallazo estático del **terminal de arduino**, para ver mejor lo q
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-dual-05.png)
 
-## TODO
+## Esclavo SPI en la placa Icezum Alhambra
 
-  * Implementar un SPI esclavo en la Icezum Alhambra
+Aunque los ejemplos de este cuaderno técnico están hecho para la placa Alhambra-II, también son válidos para la **Icezum Alhambra** (y para el resto de placas ice40, por supuesto). Este es el escenario en el que se está probando el ejemplo 14
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-icezum-alhambra-01.jpg)
+
+Y en este **vídeo** lo vemos en acción:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 
 ## Conclusiones
 
