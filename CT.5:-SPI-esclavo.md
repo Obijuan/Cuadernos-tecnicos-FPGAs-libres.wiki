@@ -703,6 +703,8 @@ Implementaremos un comando más: **READ_ID** que nos devolverá el **identificad
 
 Mediante un **codificador de 2 a 1**, obtenemos una señal que nos indica cuál de los dos comandos **READ** se ha recibido, lo que nos permite seleccionar el **byte a enviar al maestro**, mediante un **multiplexor** 2 a 1. Por **load** llevamos el **tic de carga** al SPI
 
+([10-SPI-READ_ID.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/10-SPI-READ_ID.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-06.png)
 
 El resto del **circuito** es igual que en el ejemplo anterior. Eso es lo bueno de usar **etiquetas**, que podemos tener sub-circuitos dentro de los circuitos para organizarlo mejor. Este es el **circuito completo**
@@ -710,6 +712,8 @@ El resto del **circuito** es igual que en el ejemplo anterior. Eso es lo bueno d
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-07.png)
 
 El **programa** de arduino lo podemos mejorar. Creamos la **función cmd()** para enviar un **comando genérico**. Pasamos como parámetro el **código del comando** y el **valor**. Devuelve lo leido por el SPI, si el comando era de lectura. Los comandos los implementamos a partir de esta función
+
+([10-SPI-Read-id/10-SPI-Read-id.ino](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/10-SPI-Read-id/10-SPI-Read-id.ino))
 
 ```c++
 //-- Comando generico
