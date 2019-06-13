@@ -315,6 +315,8 @@ Este es su **cronograma**. Tanto el maestro como el esclavo **capturan** los dat
 
 Vamos a realizar **mediciones** para comprobar que nuestro SPI se comporta adecuadamente. Usamos el mismo circuito del ejemplo 4, al que simplemente le hemos añadido la **documentación** sobre los **canales** a los hemos conectado cada uno de los pines. Es el **ejemplo 5**:
 
+([05-SPI-medicion.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/05-SPI-medicion.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/medidas-02.png)
 
 Este es el **escenario**. El bus SPI va del Arduino a la FPGA usando **cables macho-macho**, y al **analizador** mediante **cables hembra-hembra**. En los canales del 0 al 3 se muestran las 4 señales del SPI
@@ -322,6 +324,8 @@ Este es el **escenario**. El bus SPI va del Arduino a la FPGA usando **cables ma
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/medidas-03.png)
 
 En el **arduino** cargamos un **programa** que envía la secuencia **0xAA** y **0x55** por el SPI, sin pausas y sin usar el puerto serie. Los valores 0xAA y 0x55 se usan mucho en hardware porque tiene los bits alternados y permiten ver mejor las señales
+
+([05-SPI-medicion.ino](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/05-SPI-medicion/05-SPI-medicion.ino))
 
 ```c++
 #include <SPI.h>
