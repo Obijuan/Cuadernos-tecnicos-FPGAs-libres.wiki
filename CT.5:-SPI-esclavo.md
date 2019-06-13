@@ -1330,7 +1330,11 @@ Este es el **escenario real** para hacer las pruebas: El Arduino UNO conectado p
 
 Haremos un **ejemplo** sencillo de prueba. Usamos el **circuito** del **ejemplo 14**, que tiene los **4 registros mapeados**. Cambiaremos la identificación: el **esclavo 1** tendrá el identificador **0xAA** y el **esclavo 2** el **0xBB**. Cargamos el hardware en ambas placas, por separado
 
+([17-SPI-esclavo-A.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/17-SPI-esclavo-A.ice)) ([17-SPI-esclavo-B.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/17-SPI-esclavo-B.ice))
+
 En el software de arduino tenemos que definir los pines de selección: **SS1** y **SS2**. Usaremos los **pines 10** y **9**. Los configuramos para salida y los dejamos inicialmente a 1 para que no haya **ningún esclavo seleccionado**
+
+([17-SPI-dos-esclavos-A-B.ino](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/17-SPI-dos-esclavos-A-B/17-SPI-dos-esclavos-A-B.ino))
 
 ```c++
 //-- Pin de los LEDs
