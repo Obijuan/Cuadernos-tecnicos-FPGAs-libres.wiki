@@ -1260,6 +1260,10 @@ El [Bus SPI](https://es.wikipedia.org/wiki/Serial_Peripheral_Interface) permite 
 
 El **maestro** tiene un cable propio para **activar cada esclavo** (ss). Así, si hay 3 esclavos, habrá tres señales ss para activar cada uno de ellos. **Sólo puede estar activado un esclavo a la vez**. Haremos un **ejemplo práctico** de conexión de **dos esclavos** a **Arduino**
 
+Este es el **esquema** de que usaremos en los ejemplos: Un arduino UNO conectado mediante el bus SPI a dos **FPGAs esclavas**. El maestro debe gestionar dos señales de selección de esclavo: **ss1** y **ss2**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-dual-02.png)
+
 (Dibujo fritzing)  
 (Escenario real)  
 (esquema o explcacion)  
