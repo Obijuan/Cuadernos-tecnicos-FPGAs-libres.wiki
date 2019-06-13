@@ -1345,7 +1345,49 @@ uint8_t read_reg(uint8_t ss, uint8_t reg)
   return RD_cmd(ss);
 }
 ```
+Y por último, el **programa principal** sacará un **secuencia de dos estados** por cada esclavo, además de leer sus identificadores y sus pulsadores SW1. Estas operaciones se realizan **cada medio segundo**, para hacerlo sencillo. En la ***consola serie** se imprimen los resultados
 
+```c++
+uint8_t id_a;
+uint8_t id_b;
+uint8_t butt_a;
+uint8_t butt_b;
+
+void loop() 
+{
+
+  //-- Leer el identificador
+  id_a = read_reg(SS1, ID_REG);
+  id_b = read_reg(SS2, ID_REG);
+
+  //-- Leer pulsadores
+  butt_a = read_reg(SS1, BUTTONS_REG);
+  butt_b = read_reg(SS2, BUTTONS_REG);
+
+  //-- Escribir un valor en los LEDs
+  write_reg(SS1, LEDS_REG, id_a);
+  write_reg(SS2, LEDS_REG, id_b);
+
+  //-- Encender los leds de arduino
+  if (butt_a & 0x01) digitalWrite(LED1, HIGH);
+  else digitalWrite(LED1, LOW);
+
+  if (butt_b & 0x01) digitalWrite(LED2, HIGH);
+  else digitalWrite(LED2, LOW);
+
+  //-- Mostrar las lecturas en la consola
+  Serial.print("ID_A: ");
+  Serial.println(id_a, HEX);
+  Serial.print("ID_B: ");
+  Serial.println(id_b, HEX);
+  delay(500);
+
+  //-- Escribir un valor en los LEDs
+  write_reg(SS1, LEDS_REG, ~id_a);
+  write_reg(SS2, LEDS_REG, ~id_b);
+  delay(500);
+}
+```
 
 (Software arduino)  
 (Vídeo)  
