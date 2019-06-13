@@ -168,7 +168,7 @@ Sabemos que comienza una **transacción nueva** cuando la **señal SS** pasa de 
 
 El **programa de arduino** está constantemente leyendo los **pulsadores** a través del SPI. Si alguno está apretado, se enciende su LED correspondiente. Se usa función **leer_pulsadores()**. Activa el esclavo y realiza una transacción de envío y recepción (a la vez). Se envía el valor 0, que el esclavo ignora (es basura)
 
-([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/03-SPI-pulsadores/03-SPI-pulsadores.ino))
+([03-SPI-pulsadores.ino](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/03-SPI-pulsadores/03-SPI-pulsadores.ino))
 
 ```c++
 #include <SPI.h>
