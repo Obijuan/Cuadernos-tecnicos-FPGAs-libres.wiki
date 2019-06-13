@@ -1313,10 +1313,8 @@ uint8_t cmd(uint8_t ss, uint8_t cod, uint8_t val)
   uint8_t ret = SPI.transfer(val);
    
   digitalWrite(ss, HIGH);
-
   return ret;
 }
-
 
 void SAP_cmd(uint8_t ss, uint8_t value)
 {
