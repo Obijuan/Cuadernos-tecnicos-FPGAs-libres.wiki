@@ -1395,10 +1395,11 @@ La secuencia en los LEDs se genera enviando su **identificador** y **su negado**
 
 El refresco de los pulsadores se hace cada medio segundo, por eso hay un poco de retraso desde que se pulsa hasta que el arduino lo muestras. Se ha hecho así por simplicidad. En la **consola serie** podemos ver los valores leidos de cada esclavo
 
-(animacion)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-dual-06.gif)
 
+Este es un pantallazo estático del **terminal de arduino**, para ver mejor lo que se recibe al ejecutar el ejemplo
 
-(TODO)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-dual-05.png)
 
 ## TODO
 
