@@ -472,6 +472,8 @@ Se trata de un **bloque sintáctico**, para detectar el patrón **comando-valor*
 
 Rehacemos el ejemplo 6-1, pero usaando el nuevo **bloque cmd8**. Ahora queda mucho más compacto y fácil de entender y modifcar. Y lo más importante, es mucho más fácil añadir nuevos comandos. El funcionamiento es exactamente igual que el del ejemplo anterior
 
+([06-2-SPI-WRITE-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/06-2-SPI-WRITE-LEDs.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/cmd-02.png)
 
 ### Ejemplo 7: Comandos WRITE_LEDs y Brillo-LEDs
