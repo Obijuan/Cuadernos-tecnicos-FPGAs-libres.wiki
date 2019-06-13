@@ -1409,8 +1409,7 @@ Aunque los ejemplos de este cuaderno técnico están hecho para la placa Alhambr
 
 Y en este **vídeo** lo vemos en acción:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
+[![Click to see the youtube video](http://img.youtube.com/vi/t0o3omdsJIU/0.jpg)](https://www.youtube.com/watch?v=t0o3omdsJIU)
 
 ## Conclusiones
 
