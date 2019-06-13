@@ -550,6 +550,8 @@ Cargamos el **programa** en el **Arduino** y el **circuito** en la **FPGA**. En 
 
 En este **ejemplo** modificaremos el **programa de arduino** para implementar **LEDs pulsantes**, que se encienden y apagan progresivamente. En el setup() se escribe **0xFF** en los **LEDs** y en el **bucle principal** se modifica el brillo, del mínimo al máximo y vice versa
 
+([08-SPI-Leds-pulsantes.ino](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/08-SPI-Leds-pulsantes/08-SPI-Leds-pulsantes.ino))
+
 ```c++
 void loop() 
 {
