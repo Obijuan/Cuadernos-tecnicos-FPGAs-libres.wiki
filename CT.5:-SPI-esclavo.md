@@ -1414,13 +1414,17 @@ Y en este **vídeo** lo vemos en acción:
 
 ## Conclusiones
 
-TODO  
+El **bus SPI** nos permite crear nuestros propios **periféricos hardware**, para acceder a ellos desde cualquier **maestro**: arduino, Raspberry, micro-bbc, fpga... Hemos visto cómo con los bloques creados en la **colección Jedi 1.6.0** es muy fácil su implementación
+
+También es muy útil para **hacer prototipos**. Si **NO** tenemos pines suficiente para un proyecto, basta con llevarnos algunas de sus partes a otra **FPGA externa**, y conectarnos por **SPI**. Por ejemplo para tener un controlador de teclado, de ratón, de VGA, etc
+
+Hasta ahora sólo teníamos la posiblidad de usar los chips que nos dan los fabricantes, adaptándonos a ellos. Ahora podemos **crear nuestro propio hardware**, para que se adapte perfectamente a nuestro proyecto. ¡Tenemos el control hasta el último bit!
+
+Desde el punto de vista educativo y formativo, podemos crear proyectos en los que es posible **entender** y **modificar todos los detalles** hasta el nivel que queramos. Sin que haya cajas negras o partes que no sabemos qué pasa en su interior
 
 ## Descargas
 
-TODO
-
-Todos los ejemplos se pueden descargar de [este repositorio](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT4-control-LEDs/examples)
+Todos los ejemplos se pueden descargar de [este repositorio](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT5-spi-esclavo/examples)
 
 # Autor
 
