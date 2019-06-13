@@ -1254,7 +1254,12 @@ y en este **vídeo** vemos la animación en acción. Además de activarse la dos
 
 ## Conexión de dos esclavos
 
-(Esquema svg de conexión de dos esclavos)  
+El [Bus SPI](https://es.wikipedia.org/wiki/Serial_Peripheral_Interface) permite la comunicación entre un maestro y **varios esclavos**. La señal de reloj (SCLK) y la de datos (MOSI) llega a todos los esclavos. La salidas de los esclavos están unidas y llegan al maestro por MISO 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-dual-01.png)
+
+El **maestro** tiene un cable propio para **activar cada esclavo** (ss). Así, si hay 3 esclavos, habrá tres señales ss para activar cada uno de ellos. **Sólo puede estar activado un esclavo a la vez**. Haremos un **ejemplo práctico** de conexión de **dos esclavos** a **Arduino**
+
 (Dibujo fritzing)  
 (Escenario real)  
 (esquema o explcacion)  
