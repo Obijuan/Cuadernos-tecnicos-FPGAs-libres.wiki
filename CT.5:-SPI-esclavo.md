@@ -1,10 +1,8 @@
-![]()
-
-(En construcción...)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/Portada/CT5-portada.png)
 
 # Descripción
 
-TODO
+(En construcción...)
 
 # Colección
 
