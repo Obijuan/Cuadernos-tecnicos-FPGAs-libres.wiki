@@ -927,6 +927,8 @@ Cuando recibe un **tic de escritura**, almacena el valor de su entrada de datos 
 
 **Modificamos** el ejemplo 11-2 para implementar el **registro de LEDs** usando el **bloque reg-addr**. El esquema es mucho más claro. El bloque SPI se conecta con el de comandos para procesar lo recibido, y envíar la información por el **bus de direcciones**, **bus de datos** y el de **control**
 
+([11-3-SPI-REG-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/11-3-SPI-REG-LEDs.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/reg-09.png)
 
 El **registro de LEDs** se conecta a estos buses para que se puedan realizar escrituras y lecturas. Su salida se conecta al **bus de datos de salida** (dataout) mediante un **multiplexor**. Este bus es el que llega al bloque SPI para enviar las lecturas al maestro
