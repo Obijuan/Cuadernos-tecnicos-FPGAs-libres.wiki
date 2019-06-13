@@ -1270,7 +1270,7 @@ En la **Alhambra II** los pines **Dx** están **duplicados**: hay uno hembra y o
 
 Los **cables amarillos** son macho-macho, y son los de **selección**. Van desde el Arduino a la FPGA1 y a la FPGA2. Para alimentar la FPGA2 podemos tirar directamente el cable de GND y el de VCC desde la FPGA1
 
-Este es el **escenario real** para hacer las pruebas: El Arduino UNO conectado por SPI a las dos placas Alhambra-II. Para las señales SS1 y SS2 de selección de los esclavos se usan los pines D10 y D9 de Arduino, respectivamente
+Este es el **escenario real** para hacer las pruebas: El Arduino UNO conectado por SPI a las dos placas Alhambra-II. Para las señales **SS1** y **SS2** de selección de los esclavos se usan los pines **D10** y **D9** de Arduino, respectivamente
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-dual-04.png)
 
