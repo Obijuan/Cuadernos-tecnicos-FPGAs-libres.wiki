@@ -1393,7 +1393,9 @@ La secuencia en los LEDs se genera enviando su **identificador** y **su negado**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Sv3t1XI2bKA/0.jpg)](https://www.youtube.com/watch?v=Sv3t1XI2bKA)
 
-(terminal)  
+El refresco de los pulsadores se hace cada medio segundo, por eso hay un poco de retraso desde que se pulsa hasta que el arduino lo muestras. Se ha hecho así por simplicidad. En la **consola serie** podemos ver los valores leidos de cada esclavo
+
+(animacion)
 
 
 (TODO)
