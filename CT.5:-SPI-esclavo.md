@@ -158,6 +158,8 @@ Si necesitamos **guardar el dato recibido** en un **registro**, usamos la **señ
 
 Para enviar datos desde el **esclavo al maestro**, primero hay que **cargarlos** en el **transmisor**, y se enviarán en la siguiente **transacción** que inicie el maestro. Como ejemplo leeremos los **dos pulsadores** de la Alhambra II, **SW1** y **SW2** y los mostraremos en **dos LEDs** conectados al **Arduino**
 
+([03-SPI-Pulsadores.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/03-SPI-Pulsadores.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-09.png)
 
 Sabemos que comienza una **transacción nueva** cuando la **señal SS** pasa de 0 a 1 (es activa a nivel bajo). Ese es el **evento** que usaremos para capturar el estado de los pulsadores. El **byte a transmitir** contiene el estado de **SW1** y **SW2** en los bits 0 y 1 respectivamente, y el resto a 0
@@ -165,6 +167,8 @@ Sabemos que comienza una **transacción nueva** cuando la **señal SS** pasa de 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-10.png)
 
 El **programa de arduino** está constantemente leyendo los **pulsadores** a través del SPI. Si alguno está apretado, se enciende su LED correspondiente. Se usa función **leer_pulsadores()**. Activa el esclavo y realiza una transacción de envío y recepción (a la vez). Se envía el valor 0, que el esclavo ignora (es basura)
+
+([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/03-SPI-pulsadores/03-SPI-pulsadores.ino))
 
 ```c++
 #include <SPI.h>
