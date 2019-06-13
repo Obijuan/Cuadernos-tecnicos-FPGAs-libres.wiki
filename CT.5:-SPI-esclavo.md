@@ -1463,6 +1463,8 @@ Este es un pantallazo estático del **terminal de arduino**, para ver mejor lo q
 
 Aunque los ejemplos de este cuaderno técnico están hecho para la placa Alhambra-II, también son válidos para la **Icezum Alhambra** (y para el resto de placas ice40, por supuesto). Este es el escenario en el que se está probando el ejemplo 14
 
+([18-SPI-Icezum-Alhambra-cuatro-registros-mapeados.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/examples/18-SPI-Icezum-Alhambra-cuatro-registros-mapeados.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT5-spi-esclavo/spi-icezum-alhambra-01.jpg)
 
 Y en este **vídeo** lo vemos en acción:
