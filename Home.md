@@ -20,4 +20,5 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 |   | Matriz de 8x8 LEDs |
 |  | Control de entrada. Pulsadores |
 |   | Memoria Flash serie |
+|   | I2C Esclavo |
 |   | I2C maestro |
