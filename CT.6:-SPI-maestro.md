@@ -29,7 +29,7 @@ En el [cuaderno técnico 5](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-
 
 Esto nos permitirá crear circuitos en la placa **Alhambra II** para acceder a **periféricos** como **memorias flash**, **cámaras**, **displays**, etc. La FPGA será la **maestra**, por lo que deberá generar las señales **SCLK** (reloj), **MOSI** (envío de datos al esclavo) y **SS** (Selección de esclavo)
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-02.png)
 
 
 TODOde 
