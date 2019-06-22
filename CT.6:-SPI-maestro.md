@@ -33,9 +33,9 @@ Esto nos permitirá crear circuitos en la placa **Alhambra II** para acceder a *
 
 Nos centraremos en el **nivel físico del SPI**: envío y sincronización de los **bits**. De momento nos restringiremos al **modo 0** del SPI (CPOL=0, CPHA=0) y **velocidad de 2MHZ**. Cada periférico es un mundo en sí mismo: tiene sus propios comandos y registros, pero **el nivel físico es común** a todos ellos
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-03.png)
 
-TODOde 
-* ¿Cómo hacer pruebas? Con nuestros propios perifericos esclavos: Bloques spi-test-id, spi-test-eco, spi-test-regs
+En futuros cuadernos técnicos usaremos este **nivel físico** para implementar **controladores específicos** para **periféricos concretos**. Pero el primer paso es manejar bien este nivel. ¿Cómo vamos a hacer las pruebas? Comunicándonos con nuestros propios **periféricos esclavos en la FPGA**
 
 ## Bloques esclavos de Pruebas: spi-test
 
