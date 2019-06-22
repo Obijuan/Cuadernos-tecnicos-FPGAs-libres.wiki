@@ -23,6 +23,23 @@
 
 ## Introducción
 
+En el [cuaderno técnico 5](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo) aprendimos a realizar **comunicaciones por el bus spi**, usando como **maestro** un **Arduino uno** y como esclavos nuestro propios **periféricos en la FPGA**. Ahora usaremos como maestro la propia FPGA, para intercambiar datos con otros periféricos con bus SPI
+
+(Dibujo)
+
+Para acceder desde la **FPGA** a los datos proporcionados por un **periférico con bus SPI**, necesitamos implementar un circuito que haga de **maestro**: deberá generar la **señal de reloj** para que se realicen las transacciones entre ambos circuitos
+
+(Dibujo)
+
+El maestro controla las líneas sclk (reloj), mosi (envío de datos del maestro al esclavo) y ss (selección del esclavo). El esclavo devuelve sus datos en miso. En el cuaderno técnico 5 usamos como maestro un Arduino uno. Ahora usaremos una FPGA
+
+
+TODOde 
+* Maestro fijado a modo 0, frec. 2Mhz. SOLO NIVEL FISICO
+* Maestro genérico. Para acceder  un periférico concreto será necesario estudiar sus comandos y sus registros. Cada periféricos es un mundo
+* ¿Cómo hacer pruebas? Con nuestros propios perifericos esclavos: Bloques spi-test-id, spi-test-eco, spi-test-regs
+
+## Bloques esclavos de Pruebas: spi-test
 
 TODO
 
