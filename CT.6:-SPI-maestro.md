@@ -31,10 +31,10 @@ Esto nos permitirá crear circuitos en la placa **Alhambra II** para acceder a *
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-02.png)
 
+Nos centraremos en el **nivel físico del SPI**: envío y sincronización de los **bits**. De momento nos restringiremos al **modo 0** del SPI (CPOL=0, CPHA=0) y **velocidad de 2MHZ**. Cada periférico es un mundo en sí mismo: tiene sus propios comandos y registros, pero el nivel físico es común a todos ellos
+
 
 TODOde 
-* Maestro fijado a modo 0, frec. 2Mhz. SOLO NIVEL FISICO
-* Maestro genérico. Para acceder  un periférico concreto será necesario estudiar sus comandos y sus registros. Cada periféricos es un mundo
 * ¿Cómo hacer pruebas? Con nuestros propios perifericos esclavos: Bloques spi-test-id, spi-test-eco, spi-test-regs
 
 ## Bloques esclavos de Pruebas: spi-test
