@@ -25,7 +25,7 @@
 
 En el [cuaderno técnico 5](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo) aprendimos a realizar **comunicaciones por el bus spi**, usando como **maestro** un **Arduino uno** y como esclavos nuestro propios **periféricos en la FPGA**. Ahora usaremos como maestro la propia FPGA, para intercambiar datos con otros periféricos con bus SPI
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-01.png)
 
 Esto nos permitirá crear circuitos en la placa **Alhambra II** para acceder a **periféricos** como **memorias flash**, **cámaras**, **displays**, etc. La FPGA será la **maestra**, por lo que deberá generar las señales **SCLK** (reloj), **MOSI** (envío de datos al esclavo) y **SS** (Selección de esclavo)
 
