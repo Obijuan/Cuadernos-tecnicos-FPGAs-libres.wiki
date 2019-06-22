@@ -13,6 +13,7 @@
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)
+* [Bloques esclavos de pruebas: SPI-test](#bloques-esclavos-de-pruebas-spi-test)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
