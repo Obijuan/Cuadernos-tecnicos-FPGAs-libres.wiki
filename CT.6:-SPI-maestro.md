@@ -27,11 +27,9 @@ En el [cuaderno técnico 5](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-
 
 (Dibujo)
 
-Para acceder desde la **FPGA** a los datos proporcionados por un **periférico con bus SPI**, necesitamos implementar un circuito que haga de **maestro**: deberá generar la **señal de reloj** para que se realicen las transacciones entre ambos circuitos
+Esto nos permitirá crear circuitos en la placa **Alhambra II** para acceder a **periféricos** como **memorias flash**, **cámaras**, **displays**, etc. La FPGA será la **maestra**, por lo que deberá generar las señales **SCLK** (reloj), **MOSI** (envío de datos al esclavo) y **SS** (Selección de esclavo)
 
 (Dibujo)
-
-El maestro controla las líneas sclk (reloj), mosi (envío de datos del maestro al esclavo) y ss (selección del esclavo). El esclavo devuelve sus datos en miso. En el cuaderno técnico 5 usamos como maestro un Arduino uno. Ahora usaremos una FPGA
 
 
 TODOde 
