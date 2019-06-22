@@ -40,11 +40,11 @@ En futuros cuadernos técnicos usaremos este **nivel físico** para implementar 
 
 ## Bloques esclavos de Pruebas: spi-test
 
-Para hacer pruebas genéricas usaremos **tres bloques esclavos** en la FPGA: **spi-test-id**, **spi-test-echo** y **spi-test-regs**. Nos comunicaremos con ellos desde nuestro maestro en la FPGA, para comprobar que todo está funcionando bien. Primero los pondremos en marcha con **Arduino**
+Para hacer pruebas genéricas usaremos **cuatro bloques esclavos** en la FPGA: **spi-test-id**, **spi-test-echo**, **spi-test-cmd** y **spi-test-regs**. Nos comunicaremos con ellos desde nuestro maestro en la FPGA, para comprobar que todo está funcionando bien. Primero los pondremos en marcha con **Arduino**
 
-(* Dibujo de los 3 bloques *)
+(* Dibujo de los 4 bloques *)
 
-* Comentar sobre los 3 bloques de prueba
+* Comentar sobre los 4 bloques de prueba
 
 * Pruebas desde arduino
 
