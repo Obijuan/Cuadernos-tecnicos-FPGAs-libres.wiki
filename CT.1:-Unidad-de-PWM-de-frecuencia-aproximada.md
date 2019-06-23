@@ -8,6 +8,10 @@ Las **señales PWM** nos permite tener **salidas analógicos** a partir de pines
 
 [Colection-Jedi-v1.1.0.zip](https://github.com/FPGAwars/Collection-Jedi/archive/v1.1.0.zip): Colección para este cuaderno técnico. Descargar e instalar 
 
+# Ejemplos
+
+* Todos los **ejemplos** de este cuaderno técnico están en este **repositorio**: [Ejemplos CT1: Unidad de PWM de frecuencia aproximada](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT1-PWM-LED/ejemplos). También encontrarás una selección de ellos en el menú **Archivo/Ejemplos/PWM** de Icestudio, una vez instalada y seleccionada la **colección Jedi**
+
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)
