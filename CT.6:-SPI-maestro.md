@@ -46,14 +46,18 @@ Para hacer pruebas genéricas usaremos **cuatro bloques esclavos** en la FPGA: *
 
 
 TODO:
+* bloque spi-slave-test-id
+  * bloque
+  * Pruebas desde la FPGA. Ejemplo
 * bloque spi-slave-test-echo
-  * Icono
   * Bloque
-  * Pruebas desde Arduino. Ejemplo
   * Pruebas desde la FPGA. Ejemplo
 * bloque spi-slave-test-cmd (idem)  
+  * Bloque
+  * Pruebas desde la FPGA. Ejemplo
 * bloque spi-slave-test-regs (idem)
-
+  * Bloque
+  * Pruebas desde la FPGA. Ejemplo
 
 
 
