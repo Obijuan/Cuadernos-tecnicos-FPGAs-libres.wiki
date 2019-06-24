@@ -64,8 +64,7 @@ El **escenario** para probar los bloques esclavos es el mismo que utilizamos en 
 
 El **periférico** implementado con este bloque saca los valores recibidos por los **LEDs**, y devuelve siempre un **identificador** constante, en cada transacción, salvo en la primera después del reset, que devuelve 0. Este es el circuito que se carga en la FPGA
 
-(Circuito)
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-03.png)
 
 * (Descripción). Programa arduino. Circuito en la FPGA. Vídeo 
 
