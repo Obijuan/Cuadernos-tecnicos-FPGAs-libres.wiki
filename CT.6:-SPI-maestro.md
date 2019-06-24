@@ -42,26 +42,20 @@ En futuros cuadernos técnicos usaremos este **nivel físico** para implementar 
 
 Para hacer pruebas genéricas usaremos **cuatro bloques esclavos** en la FPGA: **spi-test-id**, **spi-test-echo**, **spi-test-cmd** y **spi-test-regs**. Nos comunicaremos con ellos desde nuestro maestro en la FPGA, para comprobar que todo está funcionando bien. Primero los pondremos en marcha con **Arduino**
 
-(* Dibujo de los 4 bloques *)
-
-
-TODO:
-* bloque spi-slave-test-id
-  * bloque
-  * Pruebas desde la FPGA. Ejemplo
-* bloque spi-slave-test-echo
-  * Bloque
-  * Pruebas desde la FPGA. Ejemplo
-* bloque spi-slave-test-cmd (idem)  
-  * Bloque
-  * Pruebas desde la FPGA. Ejemplo
-* bloque spi-slave-test-regs (idem)
-  * Bloque
-  * Pruebas desde la FPGA. Ejemplo
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-01.png)
 
 
 * Comentar sobre los 4 bloques de prueba
+
+TODO:
+* bloque spi-slave-test-id
+  * Pruebas desde la FPGA. Ejemplo
+* bloque spi-slave-test-echo
+  * Pruebas desde la FPGA. Ejemplo
+* bloque spi-slave-test-cmd (idem)  
+  * Pruebas desde la FPGA. Ejemplo
+* bloque spi-slave-test-regs (idem)
+  * Pruebas desde la FPGA. Ejemplo
 
 * Pruebas desde arduino
 
