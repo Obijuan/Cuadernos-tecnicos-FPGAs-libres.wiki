@@ -8,7 +8,7 @@
 
 # Colección
 
-* Colection-Jedi-v1.7.0.zip: Colección para este cuaderno técnico. Descargar e instalar 
+* Colection-Jedi-v1.7.0.zip: Colección para este cuaderno técnico. Descargar e instalar esta versión o superior (>= 1.7.0)
 
 # Contenido
 
@@ -53,7 +53,13 @@ Cada bloque implementa un **periférico spi completo**, que nos ayudará a proba
 | **spi-slave-test-cmd**  | Código de los 2 comandos | Implementa dos comandos: write_LED para escribir un valor en los leds, y read_buttons para leer el estado de los dos pulsadores  |
 | **spi-slave-test-regs** | Código de los 3 comandos, direcciones de los 3 registros mapeados y valor del identificador | Implementa 3 registros mapeados en memoria: Leds, pulsadores e identificador. Son accesibles mediante los comandoss SAP, WR y RD |
 
+Estos bloques están accesibles desde el menú Varios/SPI/Test de la colección Jedi 1.7.0 ó superior
+
+El **escenario** para probar los bloques esclavos es el mismo que utilizamos en el [cuaderno técnico 5](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo): un **Arduino uno** que hace de maestro, conectado a los **periféricos esclavos en la FPGA**. Colocamos 2 LEDs en el arduino para las pruebas
+
 * (Escenaario de pruebas)
+
+### Bloque spi-slave-test-id
 
 
 TODO:
