@@ -126,6 +126,17 @@ En la **consola seria** de arduino se muestra el **identificador 0xA5**, cada se
 
 ### Bloque spi-slave-test-echo
 
+El **bloque spi-slave-test-echo** saca por los LEDs el byte que recibe del maestro, y lo devuelve en la siguiente **transacción**. Es decir, hace **eco** de todo lo recibido. Este es el circuito que se carga en el esclavo:
+
+(Paantallazo circuito)
+
+(Programa arduino)
+
+(Video)
+
+(Consola serie)
+
+
 TODO:
 * bloque spi-slave-test-id
   * Pruebas desde la FPGA. Ejemplo
