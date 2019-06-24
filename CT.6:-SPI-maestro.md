@@ -61,6 +61,8 @@ El **escenario** para probar los bloques esclavos es el mismo que utilizamos en 
 
 ### Bloque spi-slave-test-id
 
+* (Descripción). Programa arduino. Circuito en la FPGA. Vídeo 
+
 
 TODO:
 * bloque spi-slave-test-id
@@ -77,13 +79,6 @@ TODO:
 * Vídeos? No lo tengo claro
 
 TODO
-
-* bloque spi-test-id:
-  * Hacer bloque con icono
-  * Circuito de test para esclavo: 01-spi-test-id-01.ice
-  * Programa de prueba para arduino
-  
-
 
 ## Roadmap
 
