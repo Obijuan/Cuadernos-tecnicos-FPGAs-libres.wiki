@@ -117,7 +117,7 @@ void loop() {
 
 En este **vídeo** se muestra el resultado. Si quitamos la señal de reloj, la secuencia se detiene. Es igual que lo que hicimos en el cuaderno técnico 5. La diferencia es que lo tenemos todo **encapsulado** en el bloque **spi-slave-test-id**
 
-[![Click to see the youtube video](http://img.youtube.com/vi/5/0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/eJy9IdKtSwo/0.jpg)](https://www.youtube.com/watch?v=eJy9IdKtSwo)
 
 En la **consola seria** de arduino se muestra el **identificador 0xA5**, cada segundo. Como es constante, siempre aparece el mismo valor. Este identificador lo establecemos en el **parámetro** del bloque spi-slave-test-id
 
