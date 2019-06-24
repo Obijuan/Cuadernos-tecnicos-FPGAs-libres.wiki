@@ -64,7 +64,54 @@ El **escenario** para probar los bloques esclavos es el mismo que utilizamos en 
 
 El **periférico** implementado con este bloque saca los valores recibidos por los **LEDs**, y devuelve siempre un **identificador** constante, en cada transacción, salvo en la primera después del reset, que devuelve 0. Este es el **circuito** que se carga en la FPGA esclava
 
+([00-1-spi-slave-test-id.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/00-1-spi-slave-test-id.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-03.png)
+
+En el **Arduino** cargamos un este programa, que genera una **secuencia de dos estatos** en los LEDs, enviando alternativamete los valores 0xAA y 0x55. El valor recibido (0xA5) se muestra en la consola serie
+
+```c++
+#include <SPI.h>
+
+//-- Pin usado para la seleccion del esclavo
+#define SS 10
+
+void setup() {
+
+  //-- Inicializar SPI
+  SPI.begin();
+  SPI.beginTransaction (SPISettings (2000000, MSBFIRST, SPI_MODE0));
+
+  //-- Debug
+  Serial.begin(9600);
+
+}
+
+uint8_t transaction(uint8_t value)
+{
+  digitalWrite(SS, LOW);
+  uint8_t ret = SPI.transfer(value); 
+  digitalWrite(SS, HIGH);
+
+  return ret;
+}
+
+uint8_t id;
+
+void loop() {
+
+  //-- Sacar valor 0xAA por los LEDs
+  id = transaction(0xAA);
+  delay(500);
+
+  Serial.print("ID: ");
+  Serial.println(id, HEX);
+
+  //-- Sacar valor 0x55 por los LEDs
+  transaction(0x55);
+  delay(500);
+}
+```
 
 * (Descripción). Programa arduino. Circuito en la FPGA. Vídeo 
 
