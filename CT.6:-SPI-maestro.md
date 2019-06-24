@@ -14,6 +14,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Bloques esclavos de pruebas: SPI-test](#bloques-esclavos-de-pruebas-spi-test)
+  * [Bloque SPI-slave-test-ID](#bloque-spi-slave-test-id)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
