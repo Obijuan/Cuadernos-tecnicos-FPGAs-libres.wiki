@@ -117,9 +117,11 @@ void loop() {
 
 En este **vídeo** se muestra el resultado. Si quitamos la señal de reloj, la secuencia se detiene. Es igual que lo que hicimos en el cuaderno técnico 5. La diferencia es que lo tenemos todo **encapsulado** en el bloque **spi-slave-test-id**
 
-* Video
+[![Click to see the youtube video](http://img.youtube.com/vi/5/0.jpg)]()
 
-* Consola serie
+En la **consola seria** de arduino se muestra el **identificador 0xA5**, cada segundo. Como es constante, siempre aparece el mismo valor. Este identificador lo establecemos en el **parámetro** del bloque spi-slave-test-id
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-04.png)
 
 
 TODO:
