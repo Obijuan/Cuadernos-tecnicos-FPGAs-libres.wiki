@@ -68,7 +68,9 @@ El **periférico** implementado con este bloque saca los valores recibidos por l
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-03.png)
 
-En el **Arduino** cargamos un este programa, que genera una **secuencia de dos estatos** en los LEDs, enviando alternativamete los valores 0xAA y 0x55. El valor recibido (0xA5) se muestra en la consola serie
+En el **Arduino** cargamos este programa, que genera una **secuencia de dos estatos** en los LEDs, enviando alternativamete los valores 0xAA y 0x55. El valor recibido (0xA5) se muestra en la consola serie
+
+([00-1-spi-slave-test-id.ino](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/00-1-spi-slave-test-id/00-1-spi-slave-test-id.ino))
 
 ```c++
 #include <SPI.h>
@@ -113,7 +115,11 @@ void loop() {
 }
 ```
 
-* (Descripción). Programa arduino. Circuito en la FPGA. Vídeo 
+En este **vídeo** se muestra el resultado. Si quitamos la señal de reloj, la secuencia se detiene. Es igual que lo que hicimos en el cuaderno técnico 5. La diferencia es que lo tenemos todo **encapsulado** en el bloque **spi-slave-test-id**
+
+* Video
+
+* Consola serie
 
 
 TODO:
