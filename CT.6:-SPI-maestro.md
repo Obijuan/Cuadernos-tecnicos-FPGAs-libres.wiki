@@ -57,7 +57,7 @@ Estos bloques están accesibles desde el menú **Varios/SPI/SPI-slave/Test** de 
 
 El **escenario** para probar los bloques esclavos es el mismo que utilizamos en el [cuaderno técnico 5](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo): un **Arduino uno** que hace de maestro, conectado a los **periféricos esclavos en la FPGA**. Colocamos 2 LEDs en el arduino para las pruebas
 
-* (Escenaario de pruebas)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-02.png)
 
 ### Bloque spi-slave-test-id
 
