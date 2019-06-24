@@ -53,7 +53,7 @@ Cada bloque implementa un **periférico spi completo**, que nos ayudará a proba
 | **spi-slave-test-cmd**  | Código de los 2 comandos | Implementa dos comandos: write_LED para escribir un valor en los leds, y read_buttons para leer el estado de los dos pulsadores  |
 | **spi-slave-test-regs** | Código de los 3 comandos, direcciones de los 3 registros mapeados y valor del identificador | Implementa 3 registros mapeados en memoria: Leds, pulsadores e identificador. Son accesibles mediante los comandoss SAP, WR y RD |
 
-Estos bloques están accesibles desde el menú Varios/SPI/Test de la colección Jedi 1.7.0 ó superior
+Estos bloques están accesibles desde el menú **Varios/SPI/SPI-slave/Test** de la colección Jedi 1.7.0 ó superior. Primero haremos circuitos de pruebas para comprobar su funcionamiento usando el **Arduino como maestro**, y luego lo **reemplazaremos** por **nuestro propio maestro** en la FPGA
 
 El **escenario** para probar los bloques esclavos es el mismo que utilizamos en el [cuaderno técnico 5](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo): un **Arduino uno** que hace de maestro, conectado a los **periféricos esclavos en la FPGA**. Colocamos 2 LEDs en el arduino para las pruebas
 
