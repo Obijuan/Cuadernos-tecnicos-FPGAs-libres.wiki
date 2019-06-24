@@ -123,6 +123,7 @@ En la **consola seria** de arduino se muestra el **identificador 0xA5**, cada se
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-04.png)
 
+### Bloque spi-slave-test-echo
 
 TODO:
 * bloque spi-slave-test-id
@@ -133,10 +134,6 @@ TODO:
   * Pruebas desde la FPGA. Ejemplo
 * bloque spi-slave-test-regs (idem)
   * Pruebas desde la FPGA. Ejemplo
-
-* Pruebas desde arduino
-
-* Vídeos? No lo tengo claro
 
 TODO
 
