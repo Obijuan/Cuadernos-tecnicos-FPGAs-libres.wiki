@@ -44,6 +44,15 @@ Para hacer pruebas genéricas usaremos **cuatro bloques esclavos** en la FPGA: *
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-01.png)
 
+Cada bloque implementa un periférico spi completo, que nos ayudará a probar y depurar. Son configurables mediante **parámetros**. Todos los ellos se conecta a las 4 señales del SPI: sclk, mosi, miso y ss. Tienen conexión a los leds y a los pulsadores
+
+| Bloque spi de test | Parámetros | Descripción |
+|--------------------|-------------|--------------|
+| **spi-slave-test-id**  | Identificador. Valor por defecto: 0xA5 | Todo lo recibido lo saca por los LEDs. En cada transacción devuelve un valor constante: el identificador |
+| **spi-slave-test-echo** | No tiene parámetros  | Todo lo recibido lo saca por lo leds y lo almacena para devolverlo en la siguiente transacción (eco) |
+| **spi-slave-test-cmd**  | Código de los 2 comandos | Implementa dos comandos: write_LED para escribir un valor en los leds, y read_buttons para leer el estado de los dos pulsadores  |
+| **spi-slave-test-regs** | Código de los 3 comandos, direcciones de los 3 registros mapeados y valor del identificador | Implementa 3 registros mapeados en memoria: Leds, pulsadores e identificador. Son accesibles mediante los comandoss SAP, WR y RD |
+
 
 * Comentar sobre los 4 bloques de prueba
 
