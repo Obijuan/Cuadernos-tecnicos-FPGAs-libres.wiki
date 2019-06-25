@@ -509,13 +509,18 @@ Y esto es lo que sale por la **consola serie** del entorno de Arduino
 
 ## El bloque Master SPI
 
-TODO:
-* Documentar el bloque master
-* Icono del bloque master
-* Bloque master final
 * Dibujo del bloque
+
 * Escenario con dos FPGAs
+
 * Ejemplo 1: Enviando un valor al esclavo
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-master-01.png)
+
+TODO:
+
+
+
 * Ejemplo 2: Leyendo un valor
 * Escenario con una FPGA
 * Ejemplo 3: Lectura/escritura
