@@ -16,6 +16,7 @@
 * [Bloques esclavos de pruebas: SPI-test](#bloques-esclavos-de-pruebas-spi-test)
   * [Bloque SPI-slave-test-ID](#bloque-spi-slave-test-id)
   * [Bloque SPI-slave-test-ECHO](#bloque-spi-slave-test-echo)
+  * [Bloque spi-slave-test-CMD](#bloque-spi-slave-test-cmd)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
