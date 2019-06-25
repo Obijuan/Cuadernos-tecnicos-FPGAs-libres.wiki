@@ -339,11 +339,13 @@ void loop()
 ```
 En este **vídeo** se muestra el funcionamiento en acción
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/RkgSH_34lJg/0.jpg)](https://www.youtube.com/watch?v=RkgSH_34lJg)
 
 En la **consola serie** del arduino vemos el estado de los **pulsadores**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-08.png)
+
+### Bloque spi-slave-test-regs
 
 TODO:
 * bloque spi-slave-test-id
