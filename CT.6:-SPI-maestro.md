@@ -510,6 +510,7 @@ Y esto es lo que sale por la **consola serie** del entorno de Arduino
 ## El bloque Master SPI
 
 TODO:
+* Documentar el bloque master
 * Icono del bloque master
 * Bloque master final
 * Dibujo del bloque
