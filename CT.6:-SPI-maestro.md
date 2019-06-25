@@ -348,6 +348,10 @@ En la **consola serie** del arduino vemos el estado de los **pulsadores**
 
 ### Bloque spi-slave-test-regs
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-09.png)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-10.png)
+
 TODO:
 * bloque spi-slave-test-id
   * Pruebas desde la FPGA. Ejemplo
