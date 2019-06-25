@@ -18,6 +18,7 @@
   * [Bloque SPI-slave-test-ECHO](#bloque-spi-slave-test-echo)
   * [Bloque spi-slave-test-CMD](#bloque-spi-slave-test-cmd)
   * [Bloque spi-slave-test-REGs](#bloque-spi-slave-test-regs)
+* [El bloque Master SPI](#el-bloque-master-spi)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
