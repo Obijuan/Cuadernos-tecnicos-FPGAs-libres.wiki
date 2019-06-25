@@ -195,6 +195,7 @@ Esto es lo que vemos en la **consola serie** del entorno de Arduino:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-06.png)
 
+### Bloque spi-slave-test-cmd
 
 TODO:
 * bloque spi-slave-test-id
