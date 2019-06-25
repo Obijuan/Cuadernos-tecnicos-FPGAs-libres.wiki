@@ -348,7 +348,31 @@ En la **consola serie** del arduino vemos el estado de los **pulsadores**
 
 ### Bloque spi-slave-test-regs
 
+El bloque **spi-slave-test-regs** incorpora **tres registros mapeados** en su memoria: uno para acceder a los **LEDs**, otro para los **botones** y un tercero con el **identificador**
+
+| Dir. |  R/W  |  Nombre  |  Función  | Valor por defecto |
+|------|-------|----------|-----------|-------------------|
+| 10h  | R/W   |  LEDs    |  Valor mostrado en los LEDs | 00h |
+| 12h  | R     |  PULSADORES | Estado de los pulsadores SW1 y SW2 | 00h |
+| FDh  | R     |  ID | Código de identificación del periférico | 50h |
+
+
+También implemente los **3 comandos** necesarios para su acceso: **SAP**, **WR** y **RD**. Tanto los comandos como las direcciones y el identificador se pasan como **parámetros** del bloque
+
+| Comando | Abrev. | Código | Descripción |
+|---------|-------------|----------------|-------------|
+| **SET ADDRES POINTER ** *val* | SAP  | 0x7D       | Establecer el valor del registro de dirección |
+| **WRITE REGISTER** *val*      | WR   | 0x7E       | Escribir en el registro apuntado por el registro de dirección |
+| **READ REGISTER**             | RD   | 0x7F       | Leer el registro apuntado por el registro de dirección |
+
+Este es el **circuito de ejemplo** cargado en el esclavo. Se utilizan los parámetros por defecto. Las dos entradas butt1 y butt2 están conectadas a los pines de los pulsadores **SW1** y **SW2** respectivamente
+
+([00-4-spi-slave-test-regs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/00-4-spi-slave-test-regs.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-09.png)
+
+
+
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-10.png)
 
