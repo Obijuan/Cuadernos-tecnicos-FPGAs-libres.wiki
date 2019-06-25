@@ -198,6 +198,17 @@ Esto es lo que vemos en la **consola serie** del entorno de Arduino:
 
 ### Bloque spi-slave-test-cmd
 
+El bloque **spi-slave-test-cmd** implementa dos comandos: **WRITE_LEDS** para enviar un valor a los **LEDs** y **READ_BUTTONs** para leer los dos **pulsadores** de la Alhambra II. Los **códigos de los comandos** se pueden establecer mediante los **parámetros**. Los valores por defecto se muestran en esta tabla
+
+| Comando | Código comando | Descripción |
+|---------|----------------|-------------|
+| **WRITE_LEDS** *val* |  0x40       | Sacar el número *val* por los LEDs |
+| **READ_BUTTONS**      | 0x60       | Lectura de los pulsadores          |
+.
+Este es el **circuito de prueba** en el esclavo. El bloque tiene las entradas **button1** y **button2** que se conectan directamente a los pines donde están los pulsadores **SW1** y **SW2** de la Alhambra II
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-07.png)
+
 TODO:
 * bloque spi-slave-test-id
   * Pruebas desde la FPGA. Ejemplo
