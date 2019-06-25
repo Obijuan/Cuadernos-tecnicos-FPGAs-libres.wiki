@@ -519,9 +519,6 @@ TODO:
 * Ejemplo 2: Leyendo un valor
 * Escenario con una FPGA
 * Ejemplo 3: Lectura/escritura
-
-
-
 * bloque spi-slave-test-echo
   * Pruebas desde la FPGA. Ejemplo
 * bloque spi-slave-test-cmd (idem)  
