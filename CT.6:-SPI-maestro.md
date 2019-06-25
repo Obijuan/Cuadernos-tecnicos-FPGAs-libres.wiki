@@ -506,6 +506,8 @@ Y esto es lo que sale por la **consola serie** del entorno de Arduino
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-10.png)
 
+## El bloque Maestro SPI
+
 TODO:
 * bloque spi-slave-test-id
   * Pruebas desde la FPGA. Ejemplo
