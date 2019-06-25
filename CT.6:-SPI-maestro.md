@@ -132,13 +132,68 @@ El **bloque spi-slave-test-echo** saca por los LEDs el byte que recibe del maest
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-05.png)
 
-(Programa arduino)
+En **programa de prueba** que cargamos en el **Arduino** generamos otra secuencia de dos estados, enviando los valores **0x0F** y **0xF0**. Por la **consola serie** se muestra el eco recibido
 
 ![00-2-spi-slave-test-eco.ino](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/00-2-spi-slave-test-eco/00-2-spi-slave-test-eco.ino)
 
-(Video)
+```c++
+#include <SPI.h>
 
-(Consola serie)
+//-- Pin usado para la seleccion del esclavo
+#define SS 10
+
+void setup() {
+
+  //-- Inicializar SPI
+  SPI.begin();
+  SPI.beginTransaction (SPISettings (2000000, MSBFIRST, SPI_MODE0));
+
+  //-- Debug
+  Serial.begin(9600);
+
+}
+
+uint8_t transaction(uint8_t value)
+{
+  digitalWrite(SS, LOW);
+  uint8_t ret = SPI.transfer(value); 
+  digitalWrite(SS, HIGH);
+
+  return ret;
+}
+
+uint8_t eco;
+uint8_t val;
+
+//-- Hacer una transacción e imprimir lo recibio
+void transaction_print(uint8_t val) 
+{
+  eco = transaction(val);
+  Serial.print("Enviado: ");
+  Serial.print(val,HEX);
+  Serial.print(". Eco: ");
+  Serial.println(eco, HEX);
+}
+
+void loop() {
+
+  //-- Enviar 0xF0
+  transaction_print(0xF0);
+
+  delay(300);
+
+  //-- Enviar 0x0F
+  transaction_print(0x0F);
+  delay(300);
+}
+```
+Y en este **vídeo** se muestra la secuencia en acción
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+Esto es lo que vemos en la **consola serie** del entorno de Arduino:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-06.png)
 
 
 TODO:
