@@ -510,8 +510,17 @@ Y esto es lo que sale por la **consola serie** del entorno de Arduino
 ## El bloque Master SPI
 
 TODO:
-* bloque spi-slave-test-id
-  * Pruebas desde la FPGA. Ejemplo
+* Icono del bloque master
+* Bloque master final
+* Dibujo del bloque
+* Escenario con dos FPGAs
+* Ejemplo 1: Enviando un valor al esclavo
+* Ejemplo 2: Leyendo un valor
+* Escenario con una FPGA
+* Ejemplo 3: Lectura/escritura
+
+
+
 * bloque spi-slave-test-echo
   * Pruebas desde la FPGA. Ejemplo
 * bloque spi-slave-test-cmd (idem)  
