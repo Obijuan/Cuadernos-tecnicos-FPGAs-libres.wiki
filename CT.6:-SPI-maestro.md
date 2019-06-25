@@ -204,7 +204,8 @@ El bloque **spi-slave-test-cmd** implementa dos comandos: **WRITE_LEDS** para en
 |---------|----------------|-------------|
 | **WRITE_LEDS** *val* |  0x40       | Sacar el número *val* por los LEDs |
 | **READ_BUTTONS**      | 0x60       | Lectura de los pulsadores          |
-.
+
+
 Este es el **circuito de prueba** en el esclavo. El bloque tiene las entradas **button1** y **button2** que se conectan directamente a los pines donde están los pulsadores **SW1** y **SW2** de la Alhambra II
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-07.png)
