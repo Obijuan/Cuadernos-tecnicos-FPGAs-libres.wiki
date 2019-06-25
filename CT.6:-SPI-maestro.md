@@ -190,7 +190,7 @@ void loop() {
 ```
 Y en este **vídeo** se muestra la secuencia en acción
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/Av86OW2t6dA/0.jpg)](https://www.youtube.com/watch?v=Av86OW2t6dA)
 
 Esto es lo que vemos en la **consola serie** del entorno de Arduino:
 
