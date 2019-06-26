@@ -548,7 +548,13 @@ En la **FPGA esclava** cargamos el ejemplo [00-1-spi-slave-test-id.ice](https://
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-03.png)
 
-Este es el circuito para el Maestro.
+**Cargamos** los circuitos en las FPGAs maestra y esclava respectivamente y lo probamos. Al **apretar el pulsador SW1** en el **Maestro**, veremos cómo aparece el **número 0xAA** en **los LEDs de la esclava**. Si volvemos a apretarlo se vuelve a enviar, pero como ya estaba en los LEDs, no lo apreciamos
+
+(* VIDEO *)
+
+Para repetirlo, tenemos que hacer **reset** de la esclava y volver a pulsar SW1 en la Maestra nuevamente. ¡Ya hemos hecho nuestro primer byte a través del SPI, de una FPGA a otra!
+
+## Escenario de pruebas con 1 FPGAs: circuito Maestro y esclavo
 
 
 
