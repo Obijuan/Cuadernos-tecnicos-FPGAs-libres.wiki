@@ -517,8 +517,9 @@ Cada vez que se activa el **tic de transacción** se inicia el **intercambio** d
 
 La **señal SS** la debe gestionar el **controlador superior**, ya que depende del comando que se esté enviando. El bloque master incorpora una **salida ss opcional**, para enviar datos de 1 byte. Pone ss a 0, envía el dato y vuelve a llevar ss a su estado de reposo (ss a 1)
 
+## Escenario de pruebas con 2 FPGAs: Maestra y esclava
 
-* Escenario con dos FPGAs
+(TODO)
 
 * Ejemplo 1: Enviando un valor al esclavo
 
