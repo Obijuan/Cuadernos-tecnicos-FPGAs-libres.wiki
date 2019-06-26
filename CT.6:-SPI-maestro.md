@@ -520,6 +520,10 @@ La **señal SS** la debe gestionar el **controlador superior**, ya que depende d
 
 ## Escenario de pruebas con 2 FPGAs: Maestra y esclava
 
+Para hacer las pruebas necesitamos tener **un maestro** y **un esclavo**. Este es uno de los **escenarios**, en el que se usan **dos FPGAs**, una para el maestro y otra para el esclavo. Usamos **dos placas Alhambra II**. La esclava se **alimenta** mediante un **cable macho-hembra** que une los **pines de 5v**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-master-03.png)
+
 (TODO)
 
 * Ejemplo 1: Enviando un valor al esclavo
