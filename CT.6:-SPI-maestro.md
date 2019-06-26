@@ -22,6 +22,7 @@
 * [Escenario de pruebas con dos FPGAs: Maestra y esclava](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro#escenario-de-pruebas-con-2-fpgas-maestra-y-esclava)
 * [Ejemplo 1: Enviando un valor al esclavo](#ejemplo-1-enviando-un-valor-al-esclavo)
 * [Escenario de puebas con una FPGA: Circuito maestro y esclavo juntos](#escenario-de-pruebas-con-una-fpga-maestro-y-esclavo-juntos)
+* [Ejemplo 1-2: Enviando un valor al esclavo. Escenario 2](#ejemplo-1-2-enviando-un-valor-al-esclavo-escenario-2)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
