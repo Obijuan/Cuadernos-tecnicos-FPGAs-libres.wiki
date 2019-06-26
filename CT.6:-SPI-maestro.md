@@ -584,7 +584,7 @@ El ejemplo 1 anterior lo **remodelamos** para probarlo en este nuevo escenario. 
 
 En este **vídeo** se muestra en funcionamiento. Es igual que el ejemplo anterior, pero con todo en la misma FPGA. Al apretar el pulsador, el maestro envía el valor 0xAA al esclavo, que lo muestra en los LEDs. Si se quita el reloj, no se transmite nada
 
-[![Click to see the youtube video](http://img.youtube.com/vi/HnyPh1Hv7eQ/0.jpg)](https://www.youtube.com/watch?v=HnyPh1Hv7eQ)
+[![Click to see the youtube video](http://img.youtube.com/vi/qUwjHk-6he8/0.jpg)](https://www.youtube.com/watch?v=qUwjHk-6he8)
 
 
 TODO:
