@@ -557,11 +557,11 @@ Para repetirlo, tenemos que hacer **reset** de la esclava y pulsar SW1 en la Mae
 
 ## Escenario de pruebas con una FPGA: Maestro y esclavo juntos
 
-Utilizar **dos FPGAs independientes** es más tedioso, y puede ser que no las tengamos a mano. ¿Por qué no meter el maestro y el esclavo en la **misma FPGA**, como **circuitos independientes**? Esto es hardware, lo podemos hacer sin problemas ;-) El escenario es el mostrado en el dibujo
+Utilizar **dos FPGAs independientes** es más tedioso, y puede ser que no las tengamos a mano. ¿Por qué no meter el maestro y el esclavo en la **misma FPGA**, como **circuitos independientes**? Esto es hardware, lo podemos hacer sin problemas ;-) El **escenario** es el mostrado en este dibujo
 
-(Foto)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-master-04.png)
 
-Los circuitos maestro y esclavos son **totalmente independientes**, como si estuviesen en chips diferentes, pero se cargan en la misma FPGA. Usamos **cables externos** para unir sus pines del SPI. Ahora sólo hay que cargar un único diseño desde Icestudio por lo que las pruebas se simplifican
+Los circuitos maestro y esclavos son **totalmente independientes**, como si estuviesen en chips diferentes, pero se cargan en la **misma FPGA**. Usamos **cables externos** para unir sus **pines del SPI**. Ahora sólo hay que cargar un único diseño desde Icestudio por lo que las pruebas se simplifican
 
 ## Ejemplo 1-2: Enviando un valor al esclavo. Escenario 2
 
