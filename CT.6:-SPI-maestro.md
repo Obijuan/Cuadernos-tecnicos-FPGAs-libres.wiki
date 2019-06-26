@@ -592,12 +592,21 @@ En este **vídeo** se muestra en funcionamiento. Es igual que el ejemplo anterio
 TODO:
 
 * Ejemplo 3: Lectura/escritura
+* Midiendo
+* Serial-spi (Bloque?)
+* Ejemplo 4: Enviando al esclavo desde el PC
+* Ejemplo 5: Enviando/recibiendo desde el PC
+* Ejemplo 6: Probando comandos: LEDs e ID
+* Ejemplo 7: Acceso a registros desde el PC
+* Ejemplo 8: La memoria flash
+* Ejemplo 9: Display 7seg SPI
 * bloque spi-slave-test-echo
   * Pruebas desde la FPGA. Ejemplo
 * bloque spi-slave-test-cmd (idem)  
   * Pruebas desde la FPGA. Ejemplo
 * bloque spi-slave-test-regs (idem)
   * Pruebas desde la FPGA. Ejemplo
+
 
 TODO
 
