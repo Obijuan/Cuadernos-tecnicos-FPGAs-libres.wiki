@@ -557,7 +557,7 @@ Para repetirlo, tenemos que hacer **reset** de la esclava y pulsar SW1 en la Mae
 
 ## Escenario de pruebas con una FPGA: Maestro y esclavo juntos
 
-Utilizar **dos FPGAs independientes** es más tedioso, y puede ser que no las tengamos a mano. ¿Por qué no meter el maestro y el esclavo en la **misma FPGA**, como circuitos independientes? Esto es hardware, lo podemos hacer sin problemas ;-) El escenario es mostrado en el dibujo
+Utilizar **dos FPGAs independientes** es más tedioso, y puede ser que no las tengamos a mano. ¿Por qué no meter el maestro y el esclavo en la **misma FPGA**, como **circuitos independientes**? Esto es hardware, lo podemos hacer sin problemas ;-) El escenario es mostrado en el dibujo
 
 (Foto)
 
