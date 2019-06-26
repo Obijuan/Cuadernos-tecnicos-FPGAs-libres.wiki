@@ -533,11 +533,24 @@ Se están usando los **mismos pines** tanto en el **maestro** como en el **escla
 | MOSI      |  D11        |  D11        | Datos del maestro hacia el esclavo |
 | SS        |  D10        |  D10        | Selección del esclavo |
 
-(TODO)
+## Ejemplo 1: Enviando un valor al esclavo
 
-* Ejemplo 1: Enviando un valor al esclavo
+Vamos a hacer nuestro primer **ejemplo** de **envío de un dato del maestro al esclavo**. Al apretar el **pulsador**, el maestro enviará la constante **0xAA **al esclavo, y éste la mostrará por los LEDs. El circuito es el siguiente:
+
+([01-spi-master-constant.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/01-spi-master-constant.ice))
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-master-01.png)
+
+En la **FPGA esclava** cargamos el ejemplo [00-1-spi-slave-test-id.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/00-1-spi-slave-test-id.ice) que muestra por los **LEDs** todo lo recibido desde el maestro. El **circuito** es este:
+
+([00-1-spi-slave-test-id.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/00-1-spi-slave-test-id.ice))
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-03.png)
+
+Este es el circuito para el Maestro.
+
+
+
 
 TODO:
 
