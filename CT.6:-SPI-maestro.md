@@ -563,8 +563,19 @@ Utilizar **dos FPGAs independientes** es más tedioso, y puede ser que no las te
 
 Los circuitos maestro y esclavos son **totalmente independientes**, como si estuviesen en chips diferentes, pero se cargan en la **misma FPGA**. Usamos **cables externos** para unir sus **pines del SPI**. Ahora sólo hay que cargar un único diseño desde Icestudio por lo que las pruebas se simplifican
 
+En esta **tabla** se resumen los **pines utilizamos**, que deben ser unidos mediante los **cables externos**
+
+| Señal SPI | Pin Maestro | Pin Esclavo | Descripción |
+|-----------|-------------|-------------|-------------|
+|  SCLK     |  D13        |   D3        | Reloj       |
+|  MISO     |  D12        |   D2        | Datos Esclavo --> Maestro |
+|  MOSI     |  D11        |   D1        | Datos Maestro --> Esclavo |
+|  SS       |  D0         |   D0        | Selección de esclavo      |
+
+
 ## Ejemplo 1-2: Enviando un valor al esclavo. Escenario 2
 
+El ejemplo 1 anterior lo **remodelamos** para probarlo en este nuevo escenario. Sólo hay que hacer copy & paste del circuito del esclavo en el maestro.
 
 TODO:
 
