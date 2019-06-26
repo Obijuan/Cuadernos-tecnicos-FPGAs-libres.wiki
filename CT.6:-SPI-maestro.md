@@ -578,7 +578,11 @@ En esta **tabla** se resumen los **pines utilizamos**, que deben ser unidos medi
 
 El ejemplo 1 anterior lo **remodelamos** para probarlo en este nuevo escenario. Sólo hay que hacer **copy & paste** del circuito del esclavo en el maestro. Queda así:
 
+([01-2-spi-master-constant.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/01-2-spi-master-constant.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-master-05.png)
+
+
 
 (video)
 
