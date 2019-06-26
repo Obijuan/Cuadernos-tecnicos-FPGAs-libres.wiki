@@ -524,6 +524,15 @@ Para hacer las pruebas necesitamos tener **un maestro** y **un esclavo**. Este e
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-master-03.png)
 
+Se están usando los **mismos pines** tanto en el **maestro** como en el **esclavo**, para que sea más sencillo el **cableado**, pero podrían estar en otros. Estos pines, además, coinciden con los de Arduino
+
+| Señal SPI | Pin Maestra | Pin esclava | Descripción |
+|-----------|-------------|-------------|-------------|
+| SCLK      |  D13        |  D13        | Reloj       |
+| MISO      |  D12        |  D12        | Datos del esclavo hacia el maestro |
+| MOSI      |  D11        |  D11        | Datos del maestro hacia el esclavo |
+| SS        |  D10        |  D10        | Selección del esclavo |
+
 (TODO)
 
 * Ejemplo 1: Enviando un valor al esclavo
