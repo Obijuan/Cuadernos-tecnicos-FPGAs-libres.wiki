@@ -536,7 +536,7 @@ Se están usando los **mismos pines** tanto en el **maestro** como en el **escla
 
 ## Ejemplo 1: Enviando un valor al esclavo
 
-Vamos a hacer nuestro primer **ejemplo** de **envío de un dato del maestro al esclavo**. Al apretar el **pulsador**, el maestro enviará la constante **0xAA **al esclavo, y éste la mostrará por los LEDs. El circuito es el siguiente:
+Vamos a hacer nuestro primer **ejemplo** de **envío de un dato del maestro al esclavo**. Al apretar el **pulsador**, el maestro enviará la constante **0xAA** al esclavo, y éste la mostrará por los LEDs. El **circuito** es el siguiente:
 
 ([01-spi-master-constant.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/01-spi-master-constant.ice))
 
