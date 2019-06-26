@@ -19,6 +19,7 @@
   * [Bloque spi-slave-test-CMD](#bloque-spi-slave-test-cmd)
   * [Bloque spi-slave-test-REGs](#bloque-spi-slave-test-regs)
 * [El bloque Master SPI](#el-bloque-master-spi)
+* [Escenario de pruebas con dos FPGAs: Maestra y esclava](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro#escenario-de-pruebas-con-2-fpgas-maestra-y-esclava)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
