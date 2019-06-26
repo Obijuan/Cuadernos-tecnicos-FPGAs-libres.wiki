@@ -509,7 +509,13 @@ Y esto es lo que sale por la **consola serie** del entorno de Arduino
 
 ## El bloque Master SPI
 
-* Dibujo del bloque
+Para **intercambiar** datos con un **periférico esclavo** a través del **bus SPI** utilizamos el bloque maestro: **spi-master-mode0-2mhz** disponible en el **menú Varios/SPI/Master/spi-master-mode0-2Mhz**. Nos ceñiremos al modo 0 y una velocidad de reloj de 2Mhz
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-master-02.png)
+
+Cada vez que se activa el **tic de transacción** se inicia el **intercambio** de 1 byte con el esclavo. El dato situado en la **entrada** del bloque se **envía** hacia el esclavo, por **MOSI**, y el **dato recibido** del esclavo por **MOSI** se obtiene por la salida de datos al finalizar la transacción. Emite un **tic** por **done** cuando ha terminado
+
+(* Gestion del ss *+)
 
 * Escenario con dos FPGAs
 
