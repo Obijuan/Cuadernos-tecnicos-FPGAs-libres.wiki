@@ -21,6 +21,7 @@
 * [El bloque Master SPI](#el-bloque-master-spi)
 * [Escenario de pruebas con dos FPGAs: Maestra y esclava](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro#escenario-de-pruebas-con-2-fpgas-maestra-y-esclava)
 * [Ejemplo 1: Enviando un valor al esclavo](#ejemplo-1-enviando-un-valor-al-esclavo)
+* [Escenario de puebas con una FPGA: Circuito maestro y esclavo juntos](#escenario-de-pruebas-con-1-fpgas-circuito-maestro-y-esclavo-juntos)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
