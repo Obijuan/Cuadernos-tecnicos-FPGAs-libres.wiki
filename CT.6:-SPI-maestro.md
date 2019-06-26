@@ -555,7 +555,7 @@ En la **FPGA esclava** cargamos el ejemplo [00-1-spi-slave-test-id.ice](https://
 
 Para repetirlo, tenemos que hacer **reset** de la esclava y pulsar SW1 en la Maestra nuevamente. ¡Hemos enviado nuestro primer byte a través del SPI, de una FPGA a otra!
 
-## Escenario de pruebas con 1 FPGAs: circuito Maestro y esclavo
+## Escenario de pruebas con una FPGA: Maestro y esclavo juntos
 
 
 
