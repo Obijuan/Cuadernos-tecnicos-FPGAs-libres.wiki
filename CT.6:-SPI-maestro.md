@@ -576,7 +576,11 @@ En esta **tabla** se resumen los **pines utilizamos**, que deben ser unidos medi
 
 ## Ejemplo 1-2: Enviando un valor al esclavo. Escenario 2
 
-El ejemplo 1 anterior lo **remodelamos** para probarlo en este nuevo escenario. Sólo hay que hacer copy & paste del circuito del esclavo en el maestro.
+El ejemplo 1 anterior lo **remodelamos** para probarlo en este nuevo escenario. Sólo hay que hacer **copy & paste** del circuito del esclavo en el maestro. Queda así:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-master-05.png)
+
+(video)
 
 TODO:
 
