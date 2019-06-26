@@ -582,15 +582,14 @@ El ejemplo 1 anterior lo **remodelamos** para probarlo en este nuevo escenario. 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-master-05.png)
 
-En este **vídeo** se muestra en funcionamiento. Es igual que el ejemplo anterior, pero con todo en la misma FPGA. Al apretar el pulsador, el maestro envía el valor 0xAA al esclavo, que lo muestra en los LEDs. Si se quita el reloj, no se transmite nada
+En este **vídeo** se muestra en funcionamiento. Es igual que el ejemplo anterior, pero con todo en la misma FPGA. Al apretar el pulsador, el maestro envía el valor **0xAA** al esclavo, que lo muestra en los LEDs. Si se quita el reloj, no se transmite nada
 
 [![Click to see the youtube video](http://img.youtube.com/vi/qUwjHk-6he8/0.jpg)](https://www.youtube.com/watch?v=qUwjHk-6he8)
 
+## Ejemplo 2: Leyendo un valor del esclavo
 
 TODO:
 
-* Ejemplo 2: Leyendo un valor
-* Escenario con una FPGA
 * Ejemplo 3: Lectura/escritura
 * bloque spi-slave-test-echo
   * Pruebas desde la FPGA. Ejemplo
