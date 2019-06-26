@@ -515,7 +515,8 @@ Para **intercambiar** datos con un **periférico esclavo** a través del **bus S
 
 Cada vez que se activa el **tic de transacción** se inicia el **intercambio** de 1 byte con el esclavo. El dato situado en la **entrada** del bloque se **envía** hacia el esclavo, por **MOSI**, y el **dato recibido** del esclavo por **MOSI** se obtiene por la salida de datos al finalizar la transacción. Emite un **tic** por **done** cuando ha terminado
 
-(* Gestion del ss *+)
+La **señal SS** la debe gestionar el **controlador superior**, ya que depende del comando que se esté enviando. El bloque master incorpora una **salida ss opcional**, para enviar datos de 1 byte. Pone ss a 0, envía el dato y vuelve a llevar ss a su estado de reposo (ss a 1)
+
 
 * Escenario con dos FPGAs
 
