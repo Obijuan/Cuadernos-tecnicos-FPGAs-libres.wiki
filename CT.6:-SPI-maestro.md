@@ -610,6 +610,9 @@ Por la entrada de datos de la izquierda colocamos los datos que queremos enviar 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-master-08.png)
 
+En el **circuito del esclavo** tenemos lo mismo que en el ejemplo 2: el **bloque spi-slave-test-id**. Los datos recibidos no se llevan directamente a los LEDs, sino al **bus slave[7:0]**. Lo mismo el maestro: lo recibido lo lleva al **bus master[7:0]**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-master-09.png)
 
 TODO:
 
