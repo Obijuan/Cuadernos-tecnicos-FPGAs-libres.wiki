@@ -614,6 +614,10 @@ En el **circuito del esclavo** tenemos lo mismo que en el ejemplo 2: el **bloque
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-master-09.png)
 
+Al apretar el **pulsador 1**, se muestra por los leds lo recibido en el **maestro**: el **identificador** constante 0xA5. Al pulsar el **botón 2**, se muestra lo recibido por el **esclavo**: el **valor del contador**. Se selecciona mediante un **multiplexor** activado por un **biestable RS**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-master-10.png)
+
 TODO:
 
 * Midiendo
