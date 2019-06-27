@@ -651,11 +651,9 @@ Hacemos zoom en la **primera transacción**. Como es el **modo 0**, los datos se
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-medicion-04.png)
 
-TODO
+Y por último medimos la **frecuencia del reloj**. Comprobamos que efectivamente **SCLK** tiene una frecuencia de **2Mhz** (periodo de 500ns)
 
-* Capturas
-* Explicación
-* Grabar los datos de las sesiones. Grabar la sesión
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-medicion-05.png)
 
 TODO:
 
