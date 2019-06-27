@@ -524,7 +524,7 @@ Cada vez que se activa el **tic de transacción** se inicia el **intercambio** d
 
 La **señal SS** la debe gestionar el **controlador superior**, ya que depende del comando que se esté enviando. El bloque master incorpora una **salida ss opcional**, para enviar datos de 1 byte. Pone ss a 0, envía el dato y vuelve a llevar ss a su estado de reposo (ss a 1)
 
-## Escenario de pruebas con 2 FPGAs: Maestra y esclava
+### Escenario de pruebas con 2 FPGAs: Maestra y esclava
 
 Para hacer las pruebas necesitamos tener **un maestro** y **un esclavo**. Este es uno de los **escenarios**, en el que se usan **dos FPGAs**, una para el maestro y otra para el esclavo. Usamos **dos placas Alhambra II**. La esclava se **alimenta** mediante un **cable macho-hembra** que une los **pines de 5v**
 
@@ -539,7 +539,7 @@ Se están usando los **mismos pines** tanto en el **maestro** como en el **escla
 | MOSI      |  D11        |  D11        | Datos del maestro hacia el esclavo |
 | SS        |  D10        |  D10        | Selección del esclavo |
 
-## Ejemplo 1: Enviando un valor al esclavo
+### Ejemplo 1: Enviando un valor al esclavo
 
 Vamos a hacer nuestro primer **ejemplo** de **envío de un dato del maestro al esclavo**. Al apretar el **pulsador**, el maestro enviará la constante **0xAA** al esclavo, y éste la mostrará por los **LEDs**. El **circuito** es el siguiente:
 
@@ -559,7 +559,7 @@ En la **FPGA esclava** cargamos el ejemplo [00-1-spi-slave-test-id.ice](https://
 
 Para repetirlo, tenemos que hacer **reset** de la esclava y pulsar SW1 en la Maestra nuevamente. ¡Hemos enviado nuestro primer byte a través del SPI, de una FPGA a otra!
 
-## Escenario de pruebas con una FPGA: Maestro y esclavo juntos
+### Escenario de pruebas con una FPGA: Maestro y esclavo juntos
 
 Utilizar **dos FPGAs independientes** es más tedioso, y puede ser que no las tengamos a mano. ¿Por qué no meter el maestro y el esclavo en la **misma FPGA**, como **circuitos independientes**? Esto es hardware, lo podemos hacer sin problemas ;-) El **escenario** es el mostrado en este dibujo
 
@@ -577,7 +577,7 @@ En esta **tabla** se resumen los **pines utilizamos**, que deben ser unidos medi
 |  SS       |  D0         |   D0        | Selección de esclavo      |
 
 
-## Ejemplo 1-2: Enviando un valor al esclavo. Escenario 2
+### Ejemplo 1-2: Enviando un valor al esclavo. Escenario 2
 
 El ejemplo 1 anterior lo **remodelamos** para probarlo en este nuevo escenario. Sólo hay que hacer **copy & paste** del circuito del esclavo en el maestro. Queda así:
 
@@ -589,7 +589,7 @@ En este **vídeo** se muestra en funcionamiento. Es igual que el ejemplo anterio
 
 [![Click to see the youtube video](http://img.youtube.com/vi/qUwjHk-6he8/0.jpg)](https://www.youtube.com/watch?v=qUwjHk-6he8)
 
-## Ejemplo 2: Leyendo un valor del esclavo
+### Ejemplo 2: Leyendo un valor del esclavo
 
 Para realizar la **lectura de un dato** primero generamos una **transacción** activando **start**, y luego **capturamos** el dato obtenido al recibirse el **tic de done**. En este ejemplo leemos el esclavo cada **100ms**, y guardamos el dato recibido en un **registro** conectado a los **LEDs**
 
@@ -603,7 +603,7 @@ En este **vídeo** lo probamos. El maestro muestra en los LEDs lo recibido del e
 
 [![Click to see the youtube video](http://img.youtube.com/vi/XOGz8cNP4RU/0.jpg)](https://www.youtube.com/watch?v=XOGz8cNP4RU)
 
-## Ejemplo 3: Lectura/escritura
+### Ejemplo 3: Lectura/escritura
 
 Para hacer una lectura y escritura **simultáneas** basta con combinar los dos ejemplos anteriores. Al tener el SPI un cable de datos para cada sentido (MOSI y MISO) la lectura y escritura se hacen de forma **simultánea** (transacción). En el maestro activamos la transacción con **start**
 
