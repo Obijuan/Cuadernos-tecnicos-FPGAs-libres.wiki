@@ -662,7 +662,12 @@ Con el **bloque spi-máster** ya tenemos cubierto el **SPI** a **nivel físico**
 
 Una forma rápida de **probar periféricos SPI** es usar una **pasarela Serie-SPI**. Consiste en utilizar el ordenador para enviar datos/comandos al periférico, usando un **circuito en la FPGA** que pasa del puerto serie al SPI. Este es el **esquema**:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-01.png)
+
+Desde el ordenador bien podemos enviar comandos **manualmente** al periférico SPI, usando un **terminal serie**, como por ejemplo el ScriptCommunicator, o bien podemos crear nuestros propios programas. Por ejemplo un script para configurar ciertos registros del periférico, o lo que sea
+
+(Circuito de prueba)
+
 
 TODO:
 
