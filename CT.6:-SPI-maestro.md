@@ -595,7 +595,7 @@ Para realizar la **lectura de un dato** primero generamos una **transacción** a
 
 En el **esclavo** tenemos el **bloque spi-slave-test-id** que nos devuelve el valor constante **0xA5** en cada transacción. Usamos el **escenario** con **una única FPGA** con el maestro y esclavos en su interior (escenario 2). Este es el **circuito** completo:
 
-(circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-master-07.png)
 
 En este **vídeo** lo probamos. El maestro muestra en los LEDs lo recibido del esclavo: 0xA5. Se actualiza cada 100ms pero al ser un valor constante no lo apreciamos. Si hacemos un reset, vemos cómo el valor vuelve a aparecer. Si quitamos un cable dejamos de verlo
 
