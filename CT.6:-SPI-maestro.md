@@ -637,9 +637,14 @@ Lo probaremos con este **circuito**, que envía consecutivamente los valores **0
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-medicion-02.png)
 
+Este es el **resultado** al cargarlo en la FPGA. En los LEDs vemos la secuencia de datos recibida en el esclavo. Como estamos usando un tiempo de 300ms se aprecia el cambio a simple vista. Sin embargo, para verlo mejor en las mediciones lo cambiaremos a **10 micro-segundos**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/Nv9aUC4n9ZQ/0.jpg)](https://www.youtube.com/watch?v=Nv9aUC4n9ZQ)
+
+
+
 TODO
 
-* Ejemplo 4: Circuito de pruebas
 * Capturas
 * Explicación
 * Grabar los datos de las sesiones. Grabar la sesión
