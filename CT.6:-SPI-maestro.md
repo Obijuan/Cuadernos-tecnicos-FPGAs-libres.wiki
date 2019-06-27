@@ -608,7 +608,8 @@ Para hacer una lectura y escritura **simultáneas** basta con combinar los dos e
 
 Por la entrada de datos de la izquierda colocamos los datos que queremos enviar y por la de la derecha tendremos lo que recibimos. En el ejemplo 3 incrementamos un **contador** cada **100ms** y enviamos sus valores al esclavo a la vez que leemos el indentificador de este esclavo
 
-(esquema)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-master-08.png)
+
 
 TODO:
 
