@@ -658,6 +658,8 @@ Y por último medimos la **frecuencia del reloj**. Comprobamos que efectivamente
 
 ## Puerto serie y SPI
 
+Con el **bloque spi-máster** ya tenemos cubierto el **SPI** a **nivel físico**: transmsión de bits y su sincronización. Sin embargo, los **periféricos SPI** requieren del envío de comandos, que tienen una sintáxis. Esto ya dependen de periférico en cuestión
+
 TODO:
 
 * Serial-spi (Bloque?)
