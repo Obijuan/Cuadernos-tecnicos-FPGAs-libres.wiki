@@ -660,6 +660,10 @@ Y por último medimos la **frecuencia del reloj**. Comprobamos que efectivamente
 
 Con el **bloque spi-máster** ya tenemos cubierto el **SPI** a **nivel físico**: transmsión de bits y su sincronización. Sin embargo, los **periféricos SPI** requieren del envío de comandos, que tienen una sintáxis. Esto ya dependen de periférico en cuestión
 
+Una forma rápida de **probar periféricos SPI** es usar una **pasarela Serie-SPI**. Consiste en utilizar el ordenador para enviar datos/comandos al periférico, usando un **circuito en la FPGA** que pasa del puerto serie al SPI. Este es el **esquema**:
+
+(Dibujo)
+
 TODO:
 
 * Serial-spi (Bloque?)
