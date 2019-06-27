@@ -618,9 +618,18 @@ Al apretar el **pulsador 1**, se muestra por los leds lo recibido en el **maestr
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-master-10.png)
 
+Este es el **circuito completo**, con todas las partes, pensado para cargarse en una única FPGA (escenario 2). Pero por supuesto se podría modificar muy fácilmente para probarlo en dos FPGAs. Pero es mucho más fácil para las pruebas hacerlo sólo con una
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-master-11.png)
+
+Lo **cargamos** y lo probamos. En el **vídeo** lo vemos en funcionamiento. Por defecto está seleccionado el esclavo, y vemos el contador. Al apretar el pulsador 1 cambia al maestro y se muestra el identificador, que es constante (y no lo vemos variar)
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+## Midiendo el maestro SPI
+
 TODO:
 
-* Midiendo
 * Serial-spi (Bloque?)
 * Ejemplo 4: Enviando al esclavo desde el PC
 * Ejemplo 5: Enviando/recibiendo desde el PC
