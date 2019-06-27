@@ -629,15 +629,23 @@ Lo **cargamos** y lo probamos. En el **vídeo** lo vemos en funcionamiento. Por 
 
 ## Midiendo el maestro SPI
 
+* Circuito: Maestro: envío de 0x55 y 0xAA alternativamete. Esclavo: spi-slave-test-echo. Todo en el mismo escenario
+* Conectar analizador y realizar las primeras medidas
+* Escenario
+* Ejemplo 4: Circuito de pruebas
+* Capturas
+* Explicación
+* Grabar los datos de las sesiones. Grabar la sesión
+
 TODO:
 
 * Serial-spi (Bloque?)
-* Ejemplo 4: Enviando al esclavo desde el PC
-* Ejemplo 5: Enviando/recibiendo desde el PC
-* Ejemplo 6: Probando comandos: LEDs e ID
-* Ejemplo 7: Acceso a registros desde el PC
-* Ejemplo 8: La memoria flash
-* Ejemplo 9: Display 7seg SPI
+* Ejemplo 5: Enviando al esclavo desde el PC
+* Ejemplo 6: Enviando/recibiendo desde el PC
+* Ejemplo 7: Probando comandos: LEDs e ID
+* Ejemplo 8: Acceso a registros desde el PC
+* Ejemplo 9: La memoria flash
+* Ejemplo 10: Display 7seg SPI
 * bloque spi-slave-test-echo
   * Pruebas desde la FPGA. Ejemplo
 * bloque spi-slave-test-cmd (idem)  
