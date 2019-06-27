@@ -599,12 +599,13 @@ En el **esclavo** tenemos el **bloque spi-slave-test-id** que nos devuelve el va
 
 En este **vídeo** lo probamos. El maestro muestra en los LEDs lo recibido del esclavo: 0xA5. Se actualiza cada 100ms pero al ser un valor constante no lo apreciamos. Si hacemos un reset, vemos cómo el valor vuelve a aparecer. Si quitamos un cable dejamos de verlo
 
-(*video*)
+[![Click to see the youtube video](http://img.youtube.com/vi/XOGz8cNP4RU/0.jpg)](https://www.youtube.com/watch?v=XOGz8cNP4RU)
+
+## Ejemplo 3: Lectura/escritura
 
 
 TODO:
 
-* Ejemplo 3: Lectura/escritura
 * Midiendo
 * Serial-spi (Bloque?)
 * Ejemplo 4: Enviando al esclavo desde el PC
