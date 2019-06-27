@@ -629,7 +629,7 @@ Lo **cargamos** y lo probamos. En el **vídeo** lo vemos en funcionamiento. Por 
 
 ## Midiendo el maestro SPI
 
-El **bloque maestro** spi utiliza el **modo 0**, con una **frecuencia** de reloj de **2Mhz**. Vamos a realizar **mediciones** usando un **analizador lógico** compatible Saleae y la herramienta libre [Pulseview](https://sigrok.org/wiki/PulseView). Este es el escenario
+El **bloque maestro** spi utiliza el **modo 0**, con una **frecuencia** de reloj de **2Mhz**. Vamos a realizar **mediciones** usando un **analizador lógico** compatible Saleae y la herramienta libre [Pulseview](https://sigrok.org/wiki/PulseView). Este es el **escenario**
 
 (foto escenario)
 
