@@ -655,6 +655,8 @@ Y por último medimos la **frecuencia del reloj**. Comprobamos que efectivamente
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-medicion-05.png)
 
+## Puerto serie y SPI
+
 TODO:
 
 * Serial-spi (Bloque?)
