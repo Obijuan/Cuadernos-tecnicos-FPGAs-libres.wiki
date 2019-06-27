@@ -641,7 +641,11 @@ Este es el **resultado** al cargarlo en la FPGA. En los LEDs vemos la secuencia 
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Nv9aUC4n9ZQ/0.jpg)](https://www.youtube.com/watch?v=Nv9aUC4n9ZQ)
 
+Cambiamos a **10µs** y medidmos. Primero observamos el comportamiento global. En esta medición vemos **4 transacciones**, que empiezan en los tiempos 0, 10µs, 20µs y 30µs. Sabemos que empieza una transacción porque hay un **flanco de bajada** en la señal **SS**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-medicion-03.png)
+
+Los valos que le llegan al esclavo (MOSI) son 0xAA, 0x55, 0xAA, 0x55... Y el maestro recibe (por MISO) lo que había en la transacción anterior. Los valores son correctos. También observamos que **busy** se activa durante toda la duración de la transacción, y hay un **tic en done** al acabar
 
 TODO
 
