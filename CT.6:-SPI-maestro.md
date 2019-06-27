@@ -25,6 +25,7 @@
 * [Ejemplo 1-2: Enviando un valor al esclavo. Escenario 2](#ejemplo-1-2-enviando-un-valor-al-esclavo-escenario-2)
 * [Ejemplo 2: Leyendo un valor del esclavo](#ejemplo-2-leyendo-un-valor-del-esclavo)
 * [Ejemplo 3: Lectura/escritura](#ejemplo-3-lecturaescritura)
+* [Midiendo el maestro SPI](#midiendo-el-maestro-spi)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
