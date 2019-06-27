@@ -625,7 +625,7 @@ Este es el **circuito completo**, con todas las partes, pensado para cargarse en
 
 Lo **cargamos** y lo probamos. En el **vídeo** lo vemos en funcionamiento. Por defecto está seleccionado el esclavo, y vemos el contador. Al apretar el pulsador 1 cambia al maestro y se muestra el identificador, que es constante (y no lo vemos variar)
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/LGWBAkyfOMY/0.jpg)](https://www.youtube.com/watch?v=LGWBAkyfOMY)
 
 ## Midiendo el maestro SPI
 
