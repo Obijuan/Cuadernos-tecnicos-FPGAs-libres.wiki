@@ -26,6 +26,7 @@
   * [Ejemplo 2: Leyendo un valor del esclavo](#ejemplo-2-leyendo-un-valor-del-esclavo)
   * [Ejemplo 3: Lectura/escritura](#ejemplo-3-lecturaescritura)
 * [Midiendo el maestro SPI](#midiendo-el-maestro-spi)
+* [Puerto serie y SPI](#puerto-serie-y-spi)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
