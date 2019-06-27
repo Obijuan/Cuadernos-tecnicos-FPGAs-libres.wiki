@@ -589,6 +589,19 @@ En este **vídeo** se muestra en funcionamiento. Es igual que el ejemplo anterio
 
 ## Ejemplo 2: Leyendo un valor del esclavo
 
+Para realizar la **lectura de un dato** primero generamos una **transacción** activando **start**, y luego **capturamos** el dato obtenido al recibirse el **tic de done**. En este ejemplo leemos el esclavo cada **100ms**, y guardamos el dato recibido en un **registro** conectado a los **LEDs**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-master-06.png)
+
+En el **esclavo** tenemos el **bloque spi-slave-test-id** que nos devuelve el valor constante **0xA5** en cada transacción. Usamos el **escenario** con **una única FPGA** con el maestro y esclavos en su interior (escenario 2). Este es el **circuito** completo:
+
+(circuito)
+
+En este **vídeo** lo probamos. El maestro muestra en los LEDs lo recibido del esclavo: 0xA5. Se actualiza cada 100ms pero al ser un valor constante no lo apreciamos. Si hacemos un reset, vemos cómo el valor vuelve a aparecer. Si quitamos un cable dejamos de verlo
+
+(*video*)
+
+
 TODO:
 
 * Ejemplo 3: Lectura/escritura
