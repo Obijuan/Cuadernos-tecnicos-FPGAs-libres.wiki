@@ -629,6 +629,10 @@ Lo **cargamos** y lo probamos. En el **vídeo** lo vemos en funcionamiento. Por 
 
 ## Midiendo el maestro SPI
 
+El **bloque maestro** spi utiliza el **modo 0**, con una **frecuencia** de reloj de **2Mhz**. Vamos a realizar **mediciones** usando un **analizador lógico** compatible Saleae y la herramienta libre [Pulseview](https://sigrok.org/wiki/PulseView). Este es el escenario
+
+(foto escenario)
+
 * Circuito: Maestro: envío de 0x55 y 0xAA alternativamete. Esclavo: spi-slave-test-echo. Todo en el mismo escenario
 * Conectar analizador y realizar las primeras medidas
 * Escenario
