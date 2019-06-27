@@ -667,8 +667,6 @@ TODO:
 * Ejemplo 8: Acceso a registros desde el PC
 * Ejemplo 9: La memoria flash
 * Ejemplo 10: Display 7seg SPI
-* bloque spi-slave-test-echo
-  * Pruebas desde la FPGA. Ejemplo
 * bloque spi-slave-test-cmd (idem)  
   * Pruebas desde la FPGA. Ejemplo
 * bloque spi-slave-test-regs (idem)
