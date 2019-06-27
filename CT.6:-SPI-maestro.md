@@ -647,6 +647,10 @@ Cambiamos a **10µs** y medidmos. Primero observamos el comportamiento global. E
 
 Los valos que le llegan al esclavo (MOSI) son 0xAA, 0x55, 0xAA, 0x55... Y el maestro recibe (por MISO) lo que había en la transacción anterior. Los valores son correctos. También observamos que **busy** se activa durante toda la duración de la transacción, y hay un **tic en done** al acabar
 
+Hacemos zoom en la **primera transacción**. Como es el **modo 0**, los datos se capturan en el **flanco de subida** de **SCLK**. Y los cambios en los datos serie (Miso y mosi) sólo se pueden producir cuando **SCLK es 0**. Mientras que **SCLK=1**, deben permanecer con valores estables
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-medicion-04.png)
+
 TODO
 
 * Capturas
