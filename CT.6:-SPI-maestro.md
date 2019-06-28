@@ -32,7 +32,7 @@
   * [Bloque Serial-SPI](#bloque-serial-spi)
   * [Ejemplo 5-2: Prueba de eco y LEDs con bloque serial SPI](#ejemplo-5-2-prueba-de-eco-y-leds-con-bloque-serial-spi)
   * [Programa en Python](#programa-en-python)
-  * [Ejemplo 6: Probando los comandos WRITE_LEDs y READ_ID](#ejemplo-6-probando-los-comandos-write_leds-y-read_id)
+  * [Ejemplo 6: Probando los comandos WRITE_LEDs y READ_BUTTONs](#ejemplo-6-probando-los-comandos-write_leds-y-read_buttons)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
