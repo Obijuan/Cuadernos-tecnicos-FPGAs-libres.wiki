@@ -765,13 +765,27 @@ Lo **ejecutamos** desde la **línea de comandos** y vemos cómo se genera la sen
 
 ### Ejemplo 6: Probando los comandos WRITE_LEDs y READ_ID
 
-(Script python. En el apartado anterior)
+Probaremos el **envío de comandos** a través del **puerto serie**. Como cada periférico SPI tiene ***sus propios comandos**, haremos las pruebas con el **bloque spi-slave-test-cmd** que implementa los comandos **WRITE_LEDS** para sacar por los LEDs y el **READ_ID** para leer el identificador
+
+(Ej. circuito)
+
+(Video de prueba desde la consola)
+
+(Programa en python)
+
+(Vídeo de prueba del comando en python)
+
+### Ejemplo 7: Acceso a registros desde el PC
+
+TODO
+
+## Probando la memoria flash SPI de la Alhambra II
+
+Ejemplo 8
+(probar también en la icestick)
 
 TODO:
 
-* Ejemplo 7: Acceso a registros desde el PC
-* Ejemplo 8: La memoria flash
-* Ejemplo 9: Display 7seg SPI
 * bloque spi-slave-test-cmd (idem)  
   * Pruebas desde la FPGA. Ejemplo
 * bloque spi-slave-test-regs (idem)
@@ -782,7 +796,6 @@ TODO
 
 ## Research
 
-* [Display 7seg. Datasheet](https://github.com/sparkfun/Serial7SegmentDisplay/wiki/Serial-7-Segment-Display-Datasheet)
 * Memoria flash SPI: https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-Flash-memory-SPI/datasheet/S25FL064L_64-Mbit_8-Mbyte_3.0_V_FL-L_SPI_Flash_Memory.pdf
 TODO
 * Memoria flash spi (mynotes): https://github.com/Obijuan/mynotes/wiki/20181209:-Memoria-Flash-SPI
