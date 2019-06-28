@@ -27,6 +27,7 @@
   * [Ejemplo 3: Lectura/escritura](#ejemplo-3-lecturaescritura)
 * [Midiendo el maestro SPI](#midiendo-el-maestro-spi)
 * [Puerto serie y SPI](#puerto-serie-y-spi)
+  * [Ejemplo 5-1: Prueba de eco y LEDs](#ejemplo-5-1-prueba-de-eco-y-leds)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
