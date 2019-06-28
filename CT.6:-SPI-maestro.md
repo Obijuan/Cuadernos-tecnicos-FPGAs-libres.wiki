@@ -666,6 +666,20 @@ Una forma rápida de **probar periféricos SPI** es usar una **pasarela Serie-SP
 
 Desde el ordenador bien podemos enviar comandos **manualmente** al periférico SPI, usando un **terminal serie**, como por ejemplo el ScriptCommunicator, o bien podemos crear nuestros propios programas. Por ejemplo un script para configurar ciertos registros del periférico, o lo que sea
 
+### Ejemplo 5-1: Prueba de eco y LEDs
+
+Comenzamos las **pruebas** comunicándonos desde el **PC** con el **SPI esclavo de eco** (bloque spi-slave-test-eco) que muestra en los **LEDs** todo lo que recibe y hace **eco** en la siguiente transacción. Al **máster SPI** le llegan los datos procedentes del **receptor serie**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-02.png)
+
+Cuando llega un **dato** desde el PC (115200 baudios por defecto) por el **pin RX**, el **receptor serie** saca el dato en **paralelo** (8 bits) y un **tic** por **rcv**. Esto hace que el **SPI máster** inicie una **transacción**, enviando el dato al **esclavo** y recibiendo otro de él
+
+Cuando la **transacción finaliza**, hay un **dato disposible** en su salida **data** y se emite un **tic** por **done** que activa el **transmisor serie**, enviándose el dato recibido hacia el PC. La velocidad del SPI es mucho mayor que el serie (2Mbps vs 115200 bps) por lo siempre que llega un dato serie **el SPI está disponible**
+
+Esto simplifica mucho las cosas, ya que no hay que añadir ningún **buffer** para adaptar las velocidades. El único inconveniente es que la velocidad queda limita al más lento: los 115200 baudios del PC
+
+(circuito 1)
+
 (Circuito de prueba)
 
 
