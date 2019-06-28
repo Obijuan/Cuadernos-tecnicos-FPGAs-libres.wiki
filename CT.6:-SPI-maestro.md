@@ -720,9 +720,10 @@ Como **parámetros** se le pasa la **velocidad del puerto serie** (115200 baudio
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-08.png)
 
+### Ejemplo 6: Probando los comandos WRITE_LEDs y READ_ID
+
 TODO:
 
-* Ejemplo 6: Probando comandos: LEDs e ID
 * Ejemplo 7: Acceso a registros desde el PC
 * Ejemplo 8: La memoria flash
 * Ejemplo 9: Display 7seg SPI
