@@ -765,7 +765,7 @@ Lo **ejecutamos** desde la **línea de comandos** y vemos cómo se genera la sen
 
 ### Ejemplo 6: Probando los comandos WRITE_LEDs y READ_ID
 
-Probaremos el **envío de comandos** a través del **puerto serie**. Como cada periférico SPI tiene ***sus propios comandos**, haremos las pruebas con el **bloque spi-slave-test-cmd** que implementa los comandos **WRITE_LEDS** para sacar por los LEDs y el **READ_ID** para leer el identificador
+Probaremos el **envío de comandos** a través del **puerto serie**. Como cada periférico SPI tiene **sus propios comandos**, haremos las pruebas con el **bloque spi-slave-test-cmd** que implementa los comandos **WRITE_LEDS** para sacar por los LEDs y el **READ_ID** para leer el identificador
 
 (Ej. circuito)
 
