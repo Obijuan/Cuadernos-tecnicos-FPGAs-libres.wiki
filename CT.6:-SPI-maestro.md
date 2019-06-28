@@ -677,9 +677,13 @@ Cuando llega un **dato** desde el PC (115200 baudios por defecto) por el **pin R
 
 Cuando la **transacción finaliza**, hay un **dato disposible** en su salida **data** y se emite un **tic** por **done** que activa el **transmisor serie**, enviándose el dato recibido hacia el PC. La velocidad del SPI es mucho mayor que el serie (2Mbps vs 115200 bps) por lo siempre que llega un dato serie **el SPI está disponible**
 
-Esto simplifica mucho las cosas, ya que no hay que añadir ningún **buffer** para adaptar las velocidades. El único inconveniente es que la velocidad queda limita al más lento: los 115200 baudios del PC
+Esto simplifica mucho las cosas, ya que no hay que añadir ningún **buffer** para adaptar las velocidades. El único inconveniente es que la velocidad queda limita al más lento: los 115200 baudios del PC (o la que hayamos configurado)
 
-(circuito 1)
+La gestión de la **señal SS** la hacemos por separado. Se **activa** cuando llega una **ráfaga de datos** (datos seguidos, uno a continuación del otro, sin pausas). Si transcurren **200µs** desde que llegó el **último dato**, la señal SS se **desactiva** (se pone a 1) 
+
+
+
+(circuito 2)
 
 (Circuito de prueba)
 
