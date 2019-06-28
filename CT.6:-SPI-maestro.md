@@ -683,9 +683,7 @@ La gestión de la **señal SS** la hacemos por separado. Se **activa** cuando ll
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-03.png)
 
-(circuito 2)
-
-(Circuito de prueba)
+Se implementa muy fácilmente con un **biestable RS** y un **temporizador**. El biestable está inicialmente a **1**. Cuando llega un dato serie se pone a **0** (y se queda a 0 si ya lo estaba antes). Cada carácter que llega **inicializa** el temporizador. Al pasar **200µs** sin llegar nada se activa el biestable
 
 
 TODO:
