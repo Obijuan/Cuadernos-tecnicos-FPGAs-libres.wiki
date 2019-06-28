@@ -700,7 +700,9 @@ Usando el **mismo escenario** que en las mediciones anteriores, realizamos una *
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-05.png)
 
-TODO
+Ahora nos **acercamos** un poco para **ver mejor** los datos. En el **MOSI** vemos que efectivamente están saliendo los valores **0xAA** y **0x55**, hacia el esclavo. Del esclavo recibimos 0x00 y 0xAA. El 0x00 es el valor inicial (el envío se hace después del reset) y el 0xAA es el **eco** del primer byte enviado
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-06.png)
 
 ### Bloque Serial-SPI
 
