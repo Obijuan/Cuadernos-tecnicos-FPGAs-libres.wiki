@@ -681,7 +681,7 @@ Esto simplifica mucho las cosas, ya que no hay que añadir ningún **buffer** pa
 
 La gestión de la **señal SS** la hacemos por separado. Se **activa** cuando llega una **ráfaga de datos** (datos seguidos, uno a continuación del otro, sin pausas). Si transcurren **200µs** desde que llegó el **último dato**, la señal SS se **desactiva** (se pone a 1) 
 
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-03.png)
 
 (circuito 2)
 
