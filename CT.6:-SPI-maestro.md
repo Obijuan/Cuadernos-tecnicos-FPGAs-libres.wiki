@@ -723,6 +723,8 @@ Como **parámetros** se le pasa la **velocidad del puerto serie** (115200 baudio
 
 ### Ejemplo 6: Probando los comandos WRITE_LEDs y READ_ID
 
+(Script python. En el apartado anterior)
+
 TODO:
 
 * Ejemplo 7: Acceso a registros desde el PC
