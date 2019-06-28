@@ -691,7 +691,7 @@ Para probarlo usamos el **escenario con una FPGA**, por lo que también incluimo
 
 **Cargamos** el circuito en la FPGA y abrimos el **Script Communicator** para enviar datos serie. Primero enviamos los valores **0xaa** y **0x55** seguidos (ráfaga) y luego se envían caracteres sueltos **tecleando en la consola**. En este **vídeo** se muestra el funcionamiento
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/tzw_pL2jjPw/0.jpg)](https://www.youtube.com/watch?v=tzw_pL2jjPw)
 
 ### Midiendo
 
