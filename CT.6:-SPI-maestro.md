@@ -703,7 +703,7 @@ Todos los ejemplos se pueden descargar de este repositorio
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 
