@@ -769,7 +769,11 @@ Probaremos el **envío de comandos** a través del **puerto serie**. Como cada p
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-09.png)
 
-(Video de prueba desde la consola)
+**Cargamos** el circuito y lo **probamos** desde el **Script Comunicator**. Sólo hace caso a los **comandos 0x40** y **0x60**. Si enviamos cualquier otra cosa se ignora. Con el comando 0x40 (Write_LEDs) saca por los LEDs el valor que se le pasa como segundo parámetro. En el ejemplo enviamos primero 0x40 0xF0 y luego 0x40 0x0F
+
+(*Video*)
+
+Con el **comando 0x60** (READ_BUTTONs) **leemos los pulsadores**. El segundo parámetro se ignora, es para que el esclavo envíe la respuesta. Según los botones que estén apretados recibiremos 0x00, 0x01, 0x02 ó 0x03 
 
 (Programa en python)
 
