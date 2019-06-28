@@ -696,6 +696,10 @@ Para probarlo usamos el **escenario con una FPGA**, por lo que también incluimo
 
 ### Midiendo
 
+Usando el **mismo escenario** que en las mediciones anteriores, realizamos una **medición** una **ráfaga de 2 bytes**: 0xAA y 0x55. En esta captura nos fijamos en la señal SS. Está a 1. Cuando llega el primer carácter se pone a 0. Al cabo de 90µs aprox. llega el siguiente carácter. Transcurridos 200µs SS se pone a 1
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-05.png)
+
 TODO
 
 ### Bloque Serial-SPI
