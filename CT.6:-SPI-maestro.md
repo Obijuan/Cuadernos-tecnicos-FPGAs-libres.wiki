@@ -33,6 +33,7 @@
   * [Ejemplo 5-2: Prueba de eco y LEDs con bloque serial SPI](#ejemplo-5-2-prueba-de-eco-y-leds-con-bloque-serial-spi)
   * [Programa en Python](#programa-en-python)
   * [Ejemplo 6: Probando los comandos WRITE_LEDs y READ_BUTTONs](#ejemplo-6-probando-los-comandos-write_leds-y-read_buttons)
+  * [Ejemplo 7: Acceso a registros desde el PC](#ejemplo-7-acceso-a-registros-desde-el-pc)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
