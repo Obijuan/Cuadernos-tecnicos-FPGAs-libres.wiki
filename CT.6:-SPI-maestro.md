@@ -687,7 +687,7 @@ Se implementa muy fácilmente con un **biestable RS** y un **temporizador**. El 
 
 Para probarlo usamos el **escenario con una FPGA**, por lo que también incluimos el **esclavo** (spi-slave-test-echo). El **circuito** completo es el siguiente:
 
-(Circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-04.png)
 
 TODO:
 
