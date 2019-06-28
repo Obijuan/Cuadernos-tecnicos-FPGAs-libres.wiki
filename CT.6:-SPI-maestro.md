@@ -724,7 +724,7 @@ Como **parámetros** se le pasa la **velocidad del puerto serie** (115200 baudio
 
 ### Programa en python
 
-Lo interesante de usar el puerto serie es que podemos crear muy fácilmente programas para enviar la información desde el PC. Este script en python genera una secuencia de dos estados en los LEDs. Envía constantemente los valores 0xAA y 0x55:
+Lo interesante de usar el **puerto serie** es que podemos crear muy fácilmente programas para enviar la información desde el PC. Este **script** en **python** genera una **secuencia** de dos estados en los **LEDs**. Envía constantemente los valores **0xAA** y **0x55**:
 
 ```python
 import time
