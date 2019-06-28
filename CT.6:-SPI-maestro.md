@@ -736,7 +736,9 @@ TODO:
 
 TODO
 
-## Roadmap
+## Research
+
+* [Display 7seg. Datasheet](https://github.com/sparkfun/Serial7SegmentDisplay/wiki/Serial-7-Segment-Display-Datasheet)
 
 TODO
 
