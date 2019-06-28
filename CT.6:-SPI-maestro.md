@@ -761,7 +761,7 @@ with serial.Serial(SERIAL_PORT, 115200) as sp:
 
 Lo **ejecutamos** desde la **línea de comandos** y vemos cómo se genera la sencuencia en los LEDs. **¡Estamos enviando datos a nuestro periférico SPI desde el PC!**. Terminamos pulsando **Ctrl-C**. En este **vídeo** lo vemos en acción:
 
-(* Vídeo *)
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ### Ejemplo 6: Probando los comandos WRITE_LEDs y READ_ID
 
