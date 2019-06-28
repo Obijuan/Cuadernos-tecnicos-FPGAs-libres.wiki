@@ -711,12 +711,10 @@ La **pasarela serie-SPI** es tan útil para preparar protitos que la encapsulamo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-07.png)
 
-TODO
-
-(Dibujo del bloque)  
-
+Como **parámetros** se le pasa la **velocidad del puerto serie** (115200 baudios por defecto) y el **tiempo** sin actividad que debe transcurrir para desactivar la señal de **selección del esclavo** (Por defecto 200µs)
 
 ### Ejemplo 5-2: Prueba de eco y LEDs con bloque Serial-SPI
+
 TODO:
 
 * Ejemplo 6: Probando comandos: LEDs e ID
