@@ -689,15 +689,25 @@ Para probarlo usamos el **escenario con una FPGA**, por lo que también incluimo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-04.png)
 
+**Cargamos** el circuito en la FPGA y abrimos el **Script Communicator** para enviar datos serie. Primero enviamos los valores **0xaa** y **0x55** seguidos (ráfaga) y luego se envían caracteres sueltos **tecleando en la consola**. En este **vídeo** se muestra el funcionamiento
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Midiendo
+
+TODO
+
+### Bloque Serial-SPI
+
+TODO
+
+### Ejemplo 5-2: Prueba de eco y LEDs con bloque Serial-SPI
 TODO:
 
-* Serial-spi (Bloque?)
-* Ejemplo 5: Enviando al esclavo desde el PC
-* Ejemplo 6: Enviando/recibiendo desde el PC
-* Ejemplo 7: Probando comandos: LEDs e ID
-* Ejemplo 8: Acceso a registros desde el PC
-* Ejemplo 9: La memoria flash
-* Ejemplo 10: Display 7seg SPI
+* Ejemplo 6: Probando comandos: LEDs e ID
+* Ejemplo 7: Acceso a registros desde el PC
+* Ejemplo 8: La memoria flash
+* Ejemplo 9: Display 7seg SPI
 * bloque spi-slave-test-cmd (idem)  
   * Pruebas desde la FPGA. Ejemplo
 * bloque spi-slave-test-regs (idem)
