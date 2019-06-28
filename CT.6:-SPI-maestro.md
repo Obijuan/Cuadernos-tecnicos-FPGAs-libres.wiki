@@ -707,6 +707,10 @@ Ahora nos **acercamos** un poco para **ver mejor** los datos. En el **MOSI** vem
 
 ### Bloque Serial-SPI
 
+La **pasarela serie-SPI** es tan útil para preparar protitos que la encapsulamos en su propio bloque: **serial-spi-mode0-2Mhz**, accesible desde el **menú Varios/SPI/Master/serial-spi-mode0-2Mhz**. Se conecta directamente a los **pines del SPI maestro** y del **puerto serie**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-07.png)
+
 TODO
 
 (Dibujo del bloque)  
