@@ -739,7 +739,7 @@ TODO
 ## Research
 
 * [Display 7seg. Datasheet](https://github.com/sparkfun/Serial7SegmentDisplay/wiki/Serial-7-Segment-Display-Datasheet)
-
+* Memoria flash SPI: https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-Flash-memory-SPI/datasheet/S25FL064L_64-Mbit_8-Mbyte_3.0_V_FL-L_SPI_Flash_Memory.pdf
 TODO
 
 
