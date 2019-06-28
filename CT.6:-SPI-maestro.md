@@ -853,7 +853,7 @@ with serial.Serial(SERIAL_PORT, 115200) as sp:
 
 En este **vídeo** se muestra en funcionamiento
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/btWJIQem25o/0.jpg)](https://www.youtube.com/watch?v=btWJIQem25o)
 
 ### Ejemplo 7: Acceso a registros desde el PC
 
