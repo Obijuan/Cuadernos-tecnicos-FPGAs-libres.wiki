@@ -30,6 +30,7 @@
   * [Ejemplo 5-1: Prueba de eco y LEDs](#ejemplo-5-1-prueba-de-eco-y-leds)
   * [Midiendo](#midiendo)
   * [Bloque Serial-SPI](#bloque-serial-spi)
+  * [Ejemplo 5-2: Prueba de eco y LEDs con bloque serial SPI](#ejemplo-5-2-prueba-de-eco-y-leds-con-bloque-serial-spi)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
