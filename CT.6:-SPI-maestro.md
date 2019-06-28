@@ -775,9 +775,84 @@ Probaremos el **envío de comandos** a través del **puerto serie**. Como cada p
 
 Con el **comando 0x60** (READ_BUTTONs) **leemos los pulsadores**. El segundo parámetro se ignora, es para que el esclavo envíe la respuesta. Según los botones que estén apretados recibiremos 0x00, 0x01, 0x02 ó 0x03 
 
-(Programa en python)
+Este es un **ejemplo** de **programa python** que envía al SPI esclavo una secuencia por los LEDs, y muestra el estado de los pulsadores cada medio segundo
 
-(Vídeo de prueba del comando en python)
+```python
+import time
+import serial
+
+#-- Poner el nombre del puerto serie aquí
+#-- En windows será COMx
+SERIAL_PORT = "/dev/ttyUSB1"
+
+#-- Códigos de comando
+CMD_WRITE_LEDS = 0x40
+CMD_READ_BUTTONS = 0x60
+
+
+#-- Implementacion del comando WRITE_LEDS
+def write_leds(value):
+
+    ##-- Crear el comando a enviar
+    cmd = [CMD_WRITE_LEDS, value];
+
+    #-- Enviar el comando: código comando + valor
+    sp.write(bytes(cmd))
+
+    #-- Leer los 2 bytes recibidos e ignorarlos
+    ret = sp.read(2)
+
+    #-- Esperar un tiempo sin enviar, para que SS
+    #-- se ponga a 1 de nuevo
+    time.sleep(0.001)
+
+
+def read_buttons():
+    ##-- Crear el comando a enviar
+    cmd = [CMD_READ_BUTTONS, 0x00];
+
+    #-- Enviar el comando: código comando + valor
+    sp.write(bytes(cmd))
+
+    #-- Leer los 2 bytes recibidos e ignorarlos
+    ret = sp.read(2)
+
+    #-- Esperar un tiempo sin enviar, para que SS
+    #-- se ponga a 1 de nuevo
+    time.sleep(0.001)
+
+    #-- Devolver el valor recibido
+    return ret[1]
+
+
+#-- Abrir el puerto serie
+with serial.Serial(SERIAL_PORT, 115200) as sp:
+
+    #-- Imprimir la información del pueto serie
+    print("Puerto serie: {}".format(sp.portstr))
+
+    #-- Valor inicial para los LEDs
+    value = 0x0F
+
+    #-- Bucle infinito. Acabar pulsando ctrl-C
+    while True:
+
+        #-- Sacar por los LEDs
+        write_leds(value)
+
+        #-- Leer los pulsadores
+        butt = read_buttons()
+        print("Botones: {:2X}".format(butt))
+
+        #-- Cambiar el valor de los leds por su negado
+        value = (~value) & 0xFF
+
+        #-- Esperar medio segundo
+        time.sleep(0.5)
+```
+
+En este **vídeo** se muestra en funcionamiento
+
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ### Ejemplo 7: Acceso a registros desde el PC
