@@ -716,6 +716,10 @@ Como **parámetros** se le pasa la **velocidad del puerto serie** (115200 baudio
 
 ### Ejemplo 5-2: Prueba de eco y LEDs con bloque Serial-SPI
 
+**Rehacemos** el ejemplo 5-1 pero usando este **nuevo bloque serial-SPI**. El comportamiento es exactamente el mismo, pero ahora es más fácil crear circuitos de prueba. El ejemplo queda así:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-08.png)
+
 TODO:
 
 * Ejemplo 6: Probando comandos: LEDs e ID
