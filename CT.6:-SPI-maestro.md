@@ -709,6 +709,9 @@ Ahora nos **acercamos** un poco para **ver mejor** los datos. En el **MOSI** vem
 
 TODO
 
+(Dibujo del bloque)  
+
+
 ### Ejemplo 5-2: Prueba de eco y LEDs con bloque Serial-SPI
 TODO:
 
