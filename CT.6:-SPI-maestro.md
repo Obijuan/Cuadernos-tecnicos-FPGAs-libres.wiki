@@ -685,6 +685,9 @@ La gestión de la **señal SS** la hacemos por separado. Se **activa** cuando ll
 
 Se implementa muy fácilmente con un **biestable RS** y un **temporizador**. El biestable está inicialmente a **1**. Cuando llega un dato serie se pone a **0** (y se queda a 0 si ya lo estaba antes). Cada carácter que llega **inicializa** el temporizador. Al pasar **200µs** sin llegar nada se activa el biestable
 
+Para probarlo usamos el **escenario con una FPGA**, por lo que también incluimos el **esclavo** (spi-slave-test-echo). El **circuito** completo es el siguiente:
+
+(Circuito)
 
 TODO:
 
