@@ -721,6 +721,47 @@ Como **parámetros** se le pasa la **velocidad del puerto serie** (115200 baudio
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-08.png)
 
+### Programa en python
+
+Lo interesante de usar el puerto serie es que podemos crear muy fácilmente programas para enviar la información desde el PC. Este script en python genera una secuencia de dos estados en los LEDs. Envía constantemente los valores 0xAA y 0x55:
+
+```python
+import time
+import serial
+
+#-- Poner el nombre del puerto serie aquí
+#-- En windows será COMx
+SERIAL_PORT = "/dev/ttyUSB1"
+
+#-- Abrir el puerto serie
+with serial.Serial(SERIAL_PORT, 115200) as sp:
+
+    #-- Imprimir la información del pueto serie
+    print("Puerto serie: {}".format(sp.portstr))
+
+    #-- Valores para la secuencia de los LEDs
+    sec = [0xaa, 0x55]
+
+    #-- Bucle infinito. Acabar pulsando ctrl-C
+    while True:
+        for value in sec:
+            #-- Enviar dato por puerto serie
+            sp.write(bytes([value]))
+
+            #-- Leer un dato del puerto serie
+            eco = sp.read()
+
+            #-- Imprimir lo enviado y lo recibido
+            print("Sent: {:02X}, Read: {:02X}".format(value, ord(eco)))
+
+            #-- Esperar medio segundo
+            time.sleep(0.5)
+```
+
+Lo **ejecutamos** desde la **línea de comandos** y vemos cómo se genera la sencuencia en los LEDs. **¡Estamos enviando datos a nuestro periférico SPI desde el PC!**. Terminamos pulsando **Ctrl-C**. En este **vídeo** lo vemos en acción:
+
+(* Vídeo *)
+
 ### Ejemplo 6: Probando los comandos WRITE_LEDs y READ_ID
 
 (Script python. En el apartado anterior)
