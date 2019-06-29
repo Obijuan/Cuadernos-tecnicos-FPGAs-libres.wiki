@@ -867,8 +867,6 @@ Ejemplo 8
 
 TODO:
 
-* bloque spi-slave-test-cmd (idem)  
-  * Pruebas desde la FPGA. Ejemplo
 * bloque spi-slave-test-regs (idem)
   * Pruebas desde la FPGA. Ejemplo
 
@@ -884,43 +882,7 @@ TODO
 ## Conclusiones
 
 
-```python
-import time
-import serial
 
-SERIAL_PORT = "/dev/ttyUSB1"
-
-#-- Códigos de comando
-CMD_WRITE_LEDS = 0x40
-CMD_READ_BUTTONS = 0x60
-
-
-def write_leds(value):
-    cmd = [CMD_WRITE_LEDS, value];
-    sp.write(bytes(cmd))
-    ret = sp.read(2)
-    time.sleep(0.001)
-
-
-def read_buttons():
-    cmd = [CMD_READ_BUTTONS, 0x00];
-    sp.write(bytes(cmd))
-    ret = sp.read(2)
-    time.sleep(0.001)
-    return ret[1]
-
-with serial.Serial(SERIAL_PORT, 115200) as sp:
-
-    print("Puerto serie: {}".format(sp.portstr))
-    value = 0x0F
-
-    while True:
-        write_leds(value)
-        butt = read_buttons()
-        print("Botones: {:2X}".format(butt))
-        value = (~value) & 0xFF
-        time.sleep(0.5)
-```
 
 
 TODO
