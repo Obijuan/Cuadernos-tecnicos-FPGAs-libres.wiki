@@ -858,6 +858,11 @@ En este **vídeo** se muestra en funcionamiento
 
 ### Ejemplo 7: Acceso a registros desde el PC
 
+Otros periféricos SPI tienen **registros mapeados**. Como cada uno tiene los suyos, usaremos el **bloque de prueba spi-slave-test-regs** que implementa **3 registros** mapeados: acceso a los leds, lectura de botones y lectura del identificador. Lo probamos con la **pasarela serie-spi**
+
+(Esquema)
+
+
 TODO
 
 ## Probando la memoria flash SPI de la Alhambra II
