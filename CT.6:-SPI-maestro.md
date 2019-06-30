@@ -871,9 +871,13 @@ Desde el **terminal serie** enviamos los siguientes comandos para hacer pruebas:
 * Selección del registro Buttons: 0x7D 0x12
 * Lectura de los pulsadores: 0x7F 00
 
-En este vídeo de muestra en funcionamiento:
+En este **vídeo** se muestra en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/IBzAWmMi4_k/0.jpg)](https://www.youtube.com/watch?v=IBzAWmMi4_k)
+
+(python example)
+
+(video)
 
 TODO
 
