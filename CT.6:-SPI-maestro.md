@@ -993,24 +993,12 @@ with serial.Serial(SERIAL_PORT, 115200) as sp:
 
 En este **vídeo** lo vemos en acción:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/NRzw_nJnBog/0.jpg)](https://www.youtube.com/watch?v=NRzw_nJnBog)
 
-(python example)
-
-(video)
-
-TODO
-
-## Probando la memoria flash SPI de la Alhambra II
+## Memoria flash SPI
 
 Ejemplo 8
 (probar también en la icestick)
-
-TODO:
-
-* bloque spi-slave-test-regs (idem)
-  * Pruebas desde la FPGA. Ejemplo
-
 
 TODO
 
