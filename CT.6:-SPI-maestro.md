@@ -866,8 +866,14 @@ Desde el **terminal serie** enviamos los siguientes comandos para hacer pruebas:
 
 * Selección del registro ID: 0x7D 0xFD
 * Lectura del registro ID: 0x7F 0x00
+* Selección del registro LEDs: 0x7D 0x10
+* Escritura en los LEDs: 0x7E 0xFF (encender todos los leds)
+* Selección del registro Buttons: 0x7D 0x12
+* Lectura de los pulsadores: 0x7F 00
 
+En este vídeo de muestra en funcionamiento:
 
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 TODO
 
