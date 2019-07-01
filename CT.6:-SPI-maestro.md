@@ -1056,7 +1056,10 @@ Para que los **comandos** tengan efecto hay que **activar SS**, enviar el **coma
 
 Lo que está en **rojo** es lo que hemos enviado nosotros, y lo **negro** es lo que devuelve la memoria por el spi. Vemos que el identificador devuelto es: **EF 40 16 00**, y que los 4 bytes leídos de la memoría están a **FF** (es el valor por defecto cuando está en blanco)
 
-(Video)
+En este **vídeo** lo vemos en funcionamiento. En otras placas se obtendrán otros identificadores y el contenido de la memoria puede variar también
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 
 * Prueba desde un programa python
 
