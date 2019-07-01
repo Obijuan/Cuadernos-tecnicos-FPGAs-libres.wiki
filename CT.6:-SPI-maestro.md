@@ -1039,6 +1039,14 @@ La memoria SPI se controla mediante comandos. En la hoja de datos están los det
 | **READID**  | 0x9F           | Ninugno   | 4 ó más | Devolver el identificador del chip de la flash |
 | **READ**    | 0x03           | Dirección (3 bytes): A2 A1 A0 | 1 ó más | Devolver los bytes que se encuentran en la dirección A2_A1_A0 |
 
+Para que los **comandos** tengan efecto hay que **activar SS**, enviar el **comando completo** y **desactivar SS**. En esta **tabla** se muestra un ejemplo de uso de cada comando. Son los que usaremos en las pruebas
+
+| Comando | Ejemplo | Descripción |
+|---------|---------|-------------|
+|  **WAKEUP** |  0xAB |  Sólo con enviarlo la memoria se activa |
+|  **READID** | 0x9F 0x00 0x00 0x00 0x00 | Se reciben 5 bytes. El primero es basura. El resto contienen la identificación. Ej: ID válido: EF 40 16 00
+|  **READ**   | 0x03 0x3F 0xFF 0xF0 0x00 | Lectura del byte que se encuentra en la dirección 0x3FFFF0 |
+
 ### Ejemplo 8: Lectura del identificador
 
 * Prueba desde scriptcommunicator
