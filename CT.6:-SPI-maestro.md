@@ -1002,7 +1002,9 @@ Ejemplo 8
 
 TODO
 
-## Lectura del sensor capacitivo
+## Sensor capacitivo SPI CAP1188
+
+* Mynotes: https://github.com/Obijuan/mynotes/wiki/20181209:Unidad-SPI#mi%C3%A9rcoles-29-mayo-2019
 
 TODO
 
