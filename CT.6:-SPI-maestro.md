@@ -999,14 +999,39 @@ En este **vídeo** lo vemos en acción:
 
 A través del bus SPI podemos acceder a **memorias flash**. Muchas de las placas basadas en las **FPGAs ice40**, como las Alhambra I, Alhambra II, icestick, ... incorporan una **memoria flash SPI** en la propia placa, a la que tenemos acceso desde la **FPGA** usando unos pines dedicados
 
-La **Alhambra II** incorpora la memoria flash **N25Q032A** ([Hoja de datos](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-Flash-memory-SPI/datasheet/S25FL064L_64-Mbit_8-Mbyte_3.0_V_FL-L_SPI_Flash_Memory.pdf)), de 4MB. Su función es almacenar el bitstream con el circuito a cargar. Pero queda mucho espacio libre para usarlo como almacenamiento de datos de propósito general
+La **Alhambra II** incorpora la memoria flash **N25Q032A** ([Hoja de datos](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-Flash-memory-SPI/datasheet/S25FL064L_64-Mbit_8-Mbyte_3.0_V_FL-L_SPI_Flash_Memory.pdf)), de 4MB. Su función es almacenar el **bitstream** con el circuito a cargar. Pero queda mucho espacio libre para usarlo como **almacenamiento de datos** de propósito general
 
-Ejemplo 8
-(probar también en la icestick)
+En cuadernos técnicos futuros crearemos un **controlador SPI específico** para este memoria, pero de momento vamos a hacer pruebas con el que ya conocemos, y usaremos el **conversor serie-SPI** para hacer pruebas desde el PC con algunos comandos
+
+### Conexionado de la memoria
+
+(* Dibujo de la flash en la alhambra II, conectada a la FPGA. Similar al del FTDI *)
+
+### Mapa de memoria
 
 TODO
 
+### Comandos para la memoria
+
+* Wake
+* Read
+* ReadID
+
+### Ejemplo 8: Lectura del identificador
+
+* Prueba desde scriptcommunicator
+* Prueba desde un programa python
+* Ejemplo para icestick, alhambra I, Alhambra II
+
+### Ejemplo 9: Lectura de la memomria
+
+* Cómo grabar con iceprog
+* volcado usando scriptcomunicator
+* Volcado usando programa python
+
 ## Sensor capacitivo SPI CAP1188
+
+Como ejemplo de manejo de un periférico externo a la placa, vamos a hacer pruebas rápidas con el CAP1188. Más adelante diseñaremos un controlador específico, pero de momento usaremos el serial-spi para comprobar que el nivel físico de nuestro maestro spi funciona correctamente
 
 * Mynotes: https://github.com/Obijuan/mynotes/wiki/20181209:Unidad-SPI#mi%C3%A9rcoles-29-mayo-2019
 
