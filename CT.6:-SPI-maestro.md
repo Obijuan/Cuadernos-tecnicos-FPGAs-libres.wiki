@@ -1060,14 +1060,16 @@ En este **vídeo** lo vemos en funcionamiento. En otras placas se obtendrán otr
 
 [![Click to see the youtube video](http://img.youtube.com/vi/fut2dppipqg/0.jpg)](https://www.youtube.com/watch?v=fut2dppipqg)
 
+TODO
+
 
 * Prueba desde un programa python
+* Programa python
+* video
 
-### Ejemplo 9: Lectura de la memomria
+* Grabacion de datos con iceprog
 
-* Cómo grabar con iceprog
-* volcado usando scriptcomunicator
-* Volcado usando programa python
+* Video con el resultado de la nueva lectura
 
 ## Sensor capacitivo SPI CAP1188
 
