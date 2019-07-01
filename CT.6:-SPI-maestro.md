@@ -1031,6 +1031,8 @@ La memoria flash es de **4Mbytes**. Sus direcciones van desde la **0x000000** ha
 
 ### Comandos para la memoria
 
+La memoria SPI se controla mediante comandos. En la hoja de datos están los detalles de todos. Aquí sólo usaremos 3 para las pruebas: 
+
 * Wake
 * Read
 * ReadID
