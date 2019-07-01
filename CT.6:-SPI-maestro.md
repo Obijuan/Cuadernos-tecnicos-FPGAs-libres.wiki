@@ -1052,9 +1052,13 @@ Para que los **comandos** tengan efecto hay que **activar SS**, enviar el **coma
 
 **Cargamos** el circuito y abrimos el **script communicator** para enviar comandos. Primero escribirmos el comando **AB**. Después leemos el identificador con **9F 0 0 0 0** y por último leemos 4 bytes de la posición 0x04AABB: **03 04 AA BB 00 00 00 00** 
 
-* Prueba desde scriptcommunicator
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-flash-06.png)
+
+Lo que está en **rojo** es lo que hemos enviado nosotros, y lo **negro** es lo que devuelve la memoria por el spi. Vemos que el identificador devuelto es: **EF 40 16 00**, y que los 4 bytes leídos de la memoría están a **FF** (es el valor por defecto cuando está en blanco)
+
+(Video)
+
 * Prueba desde un programa python
-* Ejemplo para icestick, alhambra I, Alhambra II
 
 ### Ejemplo 9: Lectura de la memomria
 
