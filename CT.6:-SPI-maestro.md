@@ -1031,11 +1031,13 @@ La memoria flash es de **4Mbytes**. Sus direcciones van desde la **0x000000** ha
 
 ### Comandos para la memoria
 
-La memoria SPI se controla mediante comandos. En la hoja de datos están los detalles de todos. Aquí sólo usaremos 3 para las pruebas: 
+La memoria SPI se controla mediante comandos. En la hoja de datos están los detalles de todos. Aquí sólo usaremos 3 para las pruebas: **Activar** (WAKEUP), **leer el identificador** (READID) y **leer de una dirección**(READ). Cada comando tiene su código, sus parámetros y los bytes para las respuestas
 
-* Wake
-* Read
-* ReadID
+|  Nombre | Código comando | Parámetros | Bytes de respuesta | Descripción |
+|---------|----------------|------------|--------------------|-------------|
+| WAKEUP  |  0xAB          | Ninguno    |  Ninguno           | Activar la flash. Es necesario ejecutarlo después de haber hecho un reset o el encendido de la placa. De lo contrario no se podrá leer nada |
+| READID  | 0x9F           | Ninugno   | 4 ó más | Devolver el identificador del chip de la flash |
+| READ    | 0x03           | Dirección (3 bytes): A2 A1 A0 | 1 ó más | Devolver los bytes que se encuentran en la dirección A2_A1_A0 |
 
 ### Ejemplo 8: Lectura del identificador
 
