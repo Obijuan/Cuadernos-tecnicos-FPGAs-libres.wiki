@@ -1003,7 +1003,7 @@ La **Alhambra II** incorpora la memoria flash **N25Q032A** ([Hoja de datos](http
 
 En cuadernos técnicos futuros crearemos un **controlador SPI específico** para este memoria, pero de momento vamos a hacer pruebas con el que ya conocemos, y usaremos el **conversor serie-SPI** para probar algunos comandos de esta memoria **desde el PC**
 
-### Conexionado de la memoria
+### Conexionado
 
 (* Dibujo de la flash en la alhambra II, conectada a la FPGA. Similar al del FTDI *)
 
