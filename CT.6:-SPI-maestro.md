@@ -1001,7 +1001,7 @@ A través del bus SPI podemos acceder a **memorias flash**. Muchas de las placas
 
 La **Alhambra II** incorpora la memoria flash **N25Q032A** ([Hoja de datos](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-Flash-memory-SPI/datasheet/S25FL064L_64-Mbit_8-Mbyte_3.0_V_FL-L_SPI_Flash_Memory.pdf)), de 4MB. Su función es almacenar el **bitstream** con el circuito a cargar. Pero queda mucho espacio libre para usarlo como **almacenamiento de datos** de propósito general
 
-En cuadernos técnicos futuros crearemos un **controlador SPI específico** para este memoria, pero de momento vamos a hacer pruebas con el que ya conocemos, y usaremos el **conversor serie-SPI** para probar algunos comandos de esta memoria desde el PC
+En cuadernos técnicos futuros crearemos un **controlador SPI específico** para este memoria, pero de momento vamos a hacer pruebas con el que ya conocemos, y usaremos el **conversor serie-SPI** para probar algunos comandos de esta memoria **desde el PC**
 
 ### Conexionado de la memoria
 
