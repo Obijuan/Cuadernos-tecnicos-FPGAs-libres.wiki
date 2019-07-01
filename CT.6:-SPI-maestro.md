@@ -35,6 +35,7 @@
   * [Ejemplo 6: Probando los comandos WRITE_LEDs y READ_BUTTONs](#ejemplo-6-probando-los-comandos-write_leds-y-read_buttons)
   * [Ejemplo 7: Acceso a registros desde el PC](#ejemplo-7-acceso-a-registros-desde-el-pc)
 * [Memoria flash SPI](#memoria-flash-spi)
+  * [Conexionado](#conexionado)
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
 * [Autor](#autor)
