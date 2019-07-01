@@ -1058,7 +1058,7 @@ Lo que está en **rojo** es lo que hemos enviado nosotros, y lo **negro** es lo 
 
 En este **vídeo** lo vemos en funcionamiento. En otras placas se obtendrán otros identificadores y el contenido de la memoria puede variar también
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/fut2dppipqg/0.jpg)](https://www.youtube.com/watch?v=fut2dppipqg)
 
 
 * Prueba desde un programa python
