@@ -1143,17 +1143,19 @@ Vamos a grabar algunos valores diferentes para leerlos con el script. Para ello 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-flash-08.png)
 
+Ahora lo grabamos usando el programa iceprog. Si tenemos instalado apio, basta con ejecutar el siguiente comando (en cualquier sistema operativo):
 
-TODO
+```
+apio raw "iceprog -o 0x04AABB test.bin"
+```
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-flash-09.png)
 
-* Prueba desde un programa python
-* Programa python
-* video
+Ahí podemos comprobar también el **identificador de la flash**, que debe ser el mismo que nos ha devuelto nuestro script. **Repetimos** el volcado anterior:
 
-* Grabacion de datos con iceprog
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-flash-10.png)
 
-* Video con el resultado de la nueva lectura
+Efectivamente aparecen **los nuevos valores** que habíamos definido en el fichero test.bin. **Ya sabemos cómo grabar datos en la flash desde el PC**, y cómo leerlos desde la FPGA. Esto nos será muy útil en el futuro
 
 ## Sensor capacitivo SPI CAP1188
 
