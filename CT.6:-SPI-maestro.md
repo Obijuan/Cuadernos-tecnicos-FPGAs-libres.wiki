@@ -38,6 +38,7 @@
   * [Conexionado](#conexionado)
   * [Circuito de pruebas](#circuito-de-pruebas)
   * [Mapa de memoria](#mapa-de-memoria)
+  * [Comando para la memoria](#comandos-para-la-memoria)
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
 * [Autor](#autor)
