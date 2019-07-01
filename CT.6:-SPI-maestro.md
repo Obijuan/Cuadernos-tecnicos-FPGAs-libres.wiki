@@ -1002,6 +1002,10 @@ Ejemplo 8
 
 TODO
 
+## Lectura del sensor capacitivo
+
+TODO
+
 ## Funcionamiento interno del maestro SPI
 
 TODO
