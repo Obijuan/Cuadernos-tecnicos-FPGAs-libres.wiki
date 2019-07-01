@@ -1006,7 +1006,13 @@ En cuadernos técnicos futuros crearemos un **controlador SPI específico** para
 
 ### Conexionado
 
-(* Dibujo de la flash en la alhambra II, conectada a la FPGA. Similar al del FTDI *)
+Usaremos la placa **Alhambra II** como ejemplo. En ella hay un **bus spi** que une el **chip FTDI**, la **memoria flash** y la **FPGA**. El chip FTDI es un conversor USB-SPI, que permite que desde el PC se pueda acceder a la memoria flash para cargar los circuitos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-flash-01.png)
+
+Pero la memoria flash también está accesible como un **periférico SPI esclavo** desde la FPGA, a través de los pines **MISO**, **MOSI**, **SCK** y **SS**
+
+(Dibujo)
 
 https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie
 
