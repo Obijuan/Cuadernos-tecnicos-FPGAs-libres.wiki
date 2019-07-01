@@ -1016,6 +1016,11 @@ Pero la memoria flash también está accesible como un **periférico SPI esclavo
 
 ### Circuito de pruebas
 
+Nuestro **circuito** para las **pruebas** será el **bloque serial-spi**, conectado a los **pines SPI** de la memoria flash
+
+(Pantallazo)
+
+
 ### Mapa de memoria
 
 TODO
