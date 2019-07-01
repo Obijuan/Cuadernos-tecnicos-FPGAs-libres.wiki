@@ -1006,6 +1006,16 @@ TODO
 
 * Mynotes: https://github.com/Obijuan/mynotes/wiki/20181209:Unidad-SPI#mi%C3%A9rcoles-29-mayo-2019
 
+Valores que se deben leer:
+
+```
+Product ID: 0x50
+Manuf. ID: 0x5D
+Revision: 0x83
+```
+
+
+
 TODO
 
 ## Funcionamiento interno del maestro SPI
