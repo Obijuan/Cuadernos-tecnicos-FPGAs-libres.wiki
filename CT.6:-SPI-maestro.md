@@ -997,6 +997,10 @@ En este **vídeo** lo vemos en acción:
 
 ## Memoria flash SPI
 
+A través del bus SPI podemos acceder a **memorias flash**. Muchas de las placas basadas en las **FPGAs ice40**, como las Alhambra I, Alhambra II, icestick, ... incorporan una **memoria flash SPI** en la propia placa, a la que tenemos acceso desde la **FPGA** usando unos pines dedicados
+
+La **Alhambra II** incorpora la memoria flash **N25Q032A** ([Hoja de datos](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-Flash-memory-SPI/datasheet/S25FL064L_64-Mbit_8-Mbyte_3.0_V_FL-L_SPI_Flash_Memory.pdf)), de 4MB. Su función es almacenar el bitstream con el circuito a cargar. Pero queda mucho espacio libre para usarlo como almacenamiento de datos de propósito general
+
 Ejemplo 8
 (probar también en la icestick)
 
