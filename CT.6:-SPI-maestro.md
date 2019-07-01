@@ -1062,7 +1062,7 @@ En este **vídeo** lo vemos en funcionamiento. En otras placas se obtendrán otr
 
 Este es un **script en python** para leer el identificador de la memoria flash y realizar un volcado de **256 bytes** a partir de la **dirección 0x04AABB**
 
-```c++
+```python
 import time
 import serial
 
