@@ -1047,7 +1047,9 @@ Para que los **comandos** tengan efecto hay que **activar SS**, enviar el **coma
 |  **READID** | 0x9F 0x00 0x00 0x00 0x00 | Se reciben 5 bytes. El primero es basura. El resto contienen la identificación. Ej: ID válido: EF 40 16 00
 |  **READ**   | 0x03 0x3F 0xFF 0xF0 0x00 | Lectura del byte que se encuentra en la dirección 0x3FFFF0 |
 
-### Ejemplo 8: Lectura del identificador
+### Probando la memoria
+
+**Cargamos** el circuito y abrimos el **script communicator** para enviar comandos. Primero escribirmos el comando **AB**. Después leemos el identificador con **9F 0 0 0 0** y por último leemos 4 bytes de la posición 0x04AABB: **03 04 AA BB 00 00 00 00** 
 
 * Prueba desde scriptcommunicator
 * Prueba desde un programa python
