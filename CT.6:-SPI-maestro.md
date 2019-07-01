@@ -1024,7 +1024,9 @@ Nuestro **circuito** para las **pruebas** será el **bloque serial-spi**, conect
 
 ### Mapa de memoria
 
-TODO
+La memoria flash es de **4Mbytes**. Sus direcciones van desde la **0x000000** hasta la **0x3FFFFF**. El **bitstream** está almacenado a partir de la **dirección 0**, y tiene un tamaño de **32KB** para la Icezum Alhambra y Icestick, y de **136KB** para la Alhambra II. Eso nos da una idea del espacio disponible para nuestras aplicaciones
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-flash-05.png)
 
 ### Comandos para la memoria
 
