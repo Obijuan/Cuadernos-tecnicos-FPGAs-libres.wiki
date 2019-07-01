@@ -1010,9 +1010,11 @@ Usaremos la placa **Alhambra II** como ejemplo. En ella hay un **bus spi** que u
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-flash-01.png)
 
-Pero la memoria flash también está accesible como un **periférico SPI esclavo** desde la FPGA, a través de los pines **MISO**, **MOSI**, **SCK** y **SS**
+Pero la memoria flash también está accesible como un **periférico SPI esclavo** desde la FPGA, a través de los pines **MISO**, **MOSI**, **SCK** y **SS**, accesibles desde Icestudio
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-flash-02.png)
+
+### Circuito de pruebas
 
 ### Mapa de memoria
 
