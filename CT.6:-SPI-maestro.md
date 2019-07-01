@@ -40,6 +40,7 @@
   * [Mapa de memoria](#mapa-de-memoria)
   * [Comando para la memoria](#comandos-para-la-memoria)
   * [Probando la memoria](#probando-la-memoria)
+* [Sensor capacitivo SPI CAP1188](#sensor-capacitivo-spi-cap1188)
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
 * [Autor](#autor)
