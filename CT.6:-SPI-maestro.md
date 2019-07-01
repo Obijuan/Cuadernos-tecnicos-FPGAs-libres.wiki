@@ -36,6 +36,7 @@
   * [Ejemplo 7: Acceso a registros desde el PC](#ejemplo-7-acceso-a-registros-desde-el-pc)
 * [Memoria flash SPI](#memoria-flash-spi)
   * [Conexionado](#conexionado)
+  * [Circuito de pruebas](#circuito-de-pruebas)
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
 * [Autor](#autor)
