@@ -1018,7 +1018,7 @@ Pero la memoria flash también está accesible como un **periférico SPI esclavo
 
 ### Circuito de pruebas
 
-Nuestro **circuito** para las **pruebas** será el **bloque serial-spi**, conectado a los **pines SPI** de la memoria flash. Placas como la icestick o la icezum Alhambra tiene también esos mismos pines: el circuito de pruebas es el mismo:
+Nuestro **circuito** para las **pruebas** será el **bloque serial-spi**, conectado a los **pines SPI** de la memoria flash. Placas como la **icestick** o la **icezum Alhambra** tiene también esos mismos pines: el circuito de pruebas es el mismo:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-flash-03.png)
 
