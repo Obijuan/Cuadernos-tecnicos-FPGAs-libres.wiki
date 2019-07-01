@@ -1133,8 +1133,16 @@ with serial.Serial(SERIAL_PORT, 115200) as sp:
         addr += 16
 
     print()
-
 ```
+
+**Ejecutamos** el script para obtener el **volcado** de memoria. Vemos que todos los valores están a **0xFF**. Es normal, ya que en esas posiciones de memoria no se guarda el bitstream y nosotros no hemos metido nada todavía. Al comienzo del volcamos vemos el identificador del chip 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-flash-07.png)
+
+Vamos a grabar algunos valores diferentes para leerlos con el script. Para ello creamos un **fichero binario** con los bytes a grabar. En linux podemos usar el programa [ghex](https://wiki.gnome.org/Apps/Ghex). El fichero que usamos es [test.bin](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/test.bin)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-flash-08.png)
+
 
 TODO
 
