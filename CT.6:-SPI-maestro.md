@@ -1035,9 +1035,9 @@ La memoria SPI se controla mediante comandos. En la hoja de datos están los det
 
 |  Nombre | Código comando | Parámetros | Bytes de respuesta | Descripción |
 |---------|----------------|------------|--------------------|-------------|
-| WAKEUP  |  0xAB          | Ninguno    |  Ninguno           | Activar la flash. Es necesario ejecutarlo después de haber hecho un reset o el encendido de la placa. De lo contrario no se podrá leer nada |
-| READID  | 0x9F           | Ninugno   | 4 ó más | Devolver el identificador del chip de la flash |
-| READ    | 0x03           | Dirección (3 bytes): A2 A1 A0 | 1 ó más | Devolver los bytes que se encuentran en la dirección A2_A1_A0 |
+| **WAKEUP**  |  0xAB          | Ninguno    |  Ninguno           | Activar la flash. Es necesario ejecutarlo después de haber hecho un reset o el encendido de la placa. De lo contrario no se podrá leer nada |
+| **READID**  | 0x9F           | Ninugno   | 4 ó más | Devolver el identificador del chip de la flash |
+| **READ**    | 0x03           | Dirección (3 bytes): A2 A1 A0 | 1 ó más | Devolver los bytes que se encuentran en la dirección A2_A1_A0 |
 
 ### Ejemplo 8: Lectura del identificador
 
