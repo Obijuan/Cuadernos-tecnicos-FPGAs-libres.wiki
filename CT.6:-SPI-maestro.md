@@ -37,6 +37,7 @@
 * [Memoria flash SPI](#memoria-flash-spi)
   * [Conexionado](#conexionado)
   * [Circuito de pruebas](#circuito-de-pruebas)
+  * [Mapa de memoria](#mapa-de-memoria)
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
 * [Autor](#autor)
