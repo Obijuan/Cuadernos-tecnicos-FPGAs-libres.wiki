@@ -1160,6 +1160,8 @@ Efectivamente aparecen **los nuevos valores** que habíamos definido en el fiche
 
 ## Sensor capacitivo SPI CAP1188
 
+TODO
+
 Como ejemplo de manejo de un periférico externo a la placa, vamos a hacer pruebas rápidas con el CAP1188. Más adelante diseñaremos un controlador específico, pero de momento usaremos el serial-spi para comprobar que el nivel físico de nuestro maestro spi funciona correctamente
 
 * Mynotes: https://github.com/Obijuan/mynotes/wiki/20181209:Unidad-SPI#mi%C3%A9rcoles-29-mayo-2019
