@@ -1345,7 +1345,7 @@ Este es el resultado al **ejecutarlo**:
 
 El **CAP1188** tiene **8 LEDs mapeados** en el **registro de control de LEDs** (dirección 0x74). Al escribir un valor en él se encenderán los LEDs. Esto es muy útil para hacer pruebas. Basta con enviar el comandos **0x7D 0x74** para seleccionar el registro y **0x7E 0xAA** para escribir el **valor 0xAA**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/wCewf52pwqE/0.jpg)](https://www.youtube.com/watch?v=wCewf52pwqE)
 
 
 (* Prog. python *)  
