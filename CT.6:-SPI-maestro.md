@@ -1186,6 +1186,15 @@ El **CAP1188** implementa los **3 comandos que ya conocemos** para aceder a los 
 | **WRITE REGISTER** *val*      | WR   | 0x7E       | Escribir en el registro apuntado por el registro de dirección |
 | **READ REGISTER**             | RD   | 0x7F       | Leer el registro apuntado por el registro de dirección |
 
+Esos 3 comandos nos permite acceder a cualquiera de los **registros del sensor**, para leerlos o escribirlos. Sólo hay que conocer su **dirección**. El sensor CAP1188 tiene muchos registros, pero en los ejemplos sólo utilizaremos los mostrados en esta **tabla**
+
+| Dir. |  R/W  |  Nombre  |  Función  | Valor por defecto |
+|------|-------|----------|-----------|-------------------|
+| 10h  | R/W   |  **LEDs**    |  Valor mostrado en los LEDs | 00h |
+| 12h  | R     |  **PULSADORES** | Estado de los pulsadores SW1 y SW2 | 00h |
+| FDh  | R     |  **ID** | Código de identificación del periférico | 50h |
+
+
 
 (* Tabla de Registros *)  
 
