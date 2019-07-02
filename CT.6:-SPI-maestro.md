@@ -910,6 +910,8 @@ En este **vídeo** se muestra en funcionamiento:
 
 Mediante este **ejemplo en python** se accede desde el PC a los diferentes **registros**. Cada medio segundo se imprime la **identificación** y el **estado de los pulsadores**. Además se **escribe en los LEDs** para generar una secuencia de dos estados
 
+([regs-01.py](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/regs-01.py))
+
 ```python
 import time
 import serial
