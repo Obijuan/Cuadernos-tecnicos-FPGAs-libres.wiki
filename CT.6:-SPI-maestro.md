@@ -1288,6 +1288,24 @@ def read_reg(sp, reg):
     return read(sp)
 ```
 
+Para hacer nuestros **programas de ejemplo** sólo nos queda **definir** los **códigos de los comandos** y las **direcciones de los registros**
+
+```python
+##-- Codigos de comando
+CMD_SAP = 0x7D
+CMD_RD = 0x7F
+CMD_WR = 0x7E
+
+##-- Registros
+CAP1188_MAIN = 0x00
+CAP1188_SENINPUTSTATUS = 0x03
+CAP1188_MTBLK = 0x2A
+CAP1188_STANDBYCFG = 0x41
+CAP1188_LED_OUTPUT_CTRL = 0X74
+CAP1188_PROID = 0xFD
+CAP1188_MANUID = 0xFE
+CAP1188_REV = 0xFF
+```
 
 (* Funciones de acceso a registros *)  
 
