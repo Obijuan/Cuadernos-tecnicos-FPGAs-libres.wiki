@@ -1167,7 +1167,12 @@ Con este sensor podemos leer hasta **8 entradas capacitividas** y usar **8 LEDs*
 
 ### Conexión a la Alhambra II
 
-(* Conexionado fritzing *)  
+Este es el **esquema de conexioando** entre la Alhambra II y el sensor CAP1188. Además de conectar las **señales del spi** que ya conocemos: SCk, Mosi, Miso y SS, hay que **alimentar** el sensor con **5v**, conectar **GND** y colocar sus entradas **AD** y **RST** a GND
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-cap1188-01.png)
+
+Los cables al aire, que están conectados a **C1**, **C5** y **C8**, son las tres **entradas capacitivas** que usaremos de prueba. Están disponible 8 en total, pero sólo usaremos 3 en los ejemplos. Este es el **conexionado real**
+
 (* Escenario real *)  
 
 ### Comandos y registros
