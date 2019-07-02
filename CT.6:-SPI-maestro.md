@@ -1318,8 +1318,27 @@ En este **vídeo** se muestra el proceso. Obtenemos los **valores correctos**: 0
 
 [![Click to see the youtube video](http://img.youtube.com/vi/RwRhD-XBPVQ/0.jpg)](https://www.youtube.com/watch?v=RwRhD-XBPVQ)
 
+Esto mismo es lo que hace el siguiente **programa python** (sólo se muestra el bucle principal). Se accede a los tres registros anteriores y se muestran sus valores
 
-(* Programa python *)  
+```python
+#-- Abrir el puerto serie
+with serial.Serial(SERIAL_PORT, 115200) as sp:
+
+    #-- Imprimir la información del pueto serie
+    print("Puerto serie: {}".format(sp.portstr))
+
+    #-- Leer registros de identificacion
+    proid = read_reg(sp, CAP1188_PROID)   #-- Producto
+    manuid = read_reg(sp, CAP1188_MANUID) #-- Fabricante
+    revid = read_reg(sp, CAP1188_REV)     #-- Revision
+    print("PRODId: {:02X}".format(proid))
+    print("MANUID: {:02X}".format(manuid))
+    print("REVID: {:02X}".format(revid))
+```
+
+Este es el resultado al **ejecutarlo**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-cap1188-05.png)
 
 #### Ejemplo 10: Accediendo a los LEDs
 
