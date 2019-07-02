@@ -43,6 +43,7 @@
 * [Sensor capacitivo SPI CAP1188](#sensor-capacitivo-spi-cap1188)
   * [Conexión a la Alhambra II](#conexi%C3%B3n-a-la-alhambra-ii)
   * [Comandos y registros](#comandos-y-registros)
+  * [Probando el sensor](#probando-el-sensor)
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
 * [Autor](#autor)
