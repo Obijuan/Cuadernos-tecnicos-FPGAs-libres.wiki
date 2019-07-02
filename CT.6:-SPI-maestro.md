@@ -1418,7 +1418,7 @@ La **señal de reloj** la genera el componete **SPI-Heart-2Mhz**, disponible en 
 
 Su salida **SCLK** es la que se envía directamente al **esclavo**. Además, genera los **tics up** y **down**, para señalizar los **flancos de subida** y **bajada** respectivamente, ya que en ellos el maestro realiza actividades diferentes. Cuando se ha generado el pulso número 8, se emite un **tic** por **done**
 
-El **envío de los datos** hacia el esclavo se hace en los **flancos de bajada** (tics-down) para que luego el esclavo los capture en los flancos de subida (modo 0). Esto se realiza mediante un **registro de desplazamiento** cuya señal de **shift** está activada por **tics-down**
+El **envío de los datos** hacia el esclavo se hace en los **flancos de bajada** (tics-down) para que luego el esclavo los capture en los flancos de subida (modo 0). Esto se realiza mediante un **registro de desplazamiento** cuya señal de **shift** está activada por **tics-down**. Su salida serie se saca por **MOSI**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-internals-02.png)
 
