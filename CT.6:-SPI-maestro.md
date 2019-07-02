@@ -49,6 +49,7 @@
       * [Ejemplo 9: Lectura de registros](#ejemplo-9-lectura-de-registros)
       * [Ejemplo 10: Accediendo a los LEDs](#ejemplo-10-accediendo-a-los-leds)
       * [Ejemplo 11: Leyendo los pulsadores capacitivos](#ejemplo-11-leyendo-los-pulsadores-capacitivos)
+  * [Funcionamiento interno del maestro SPI](#funcionamiento-interno-del-maestro-spi)
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
 * [Autor](#autor)
