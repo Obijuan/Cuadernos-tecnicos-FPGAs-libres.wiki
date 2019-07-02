@@ -1190,13 +1190,14 @@ Esos 3 comandos nos permite acceder a cualquiera de los **registros del sensor**
 
 | Dir. |  R/W  |  Nombre  |  Función  | Valor por defecto |
 |------|-------|----------|-----------|-------------------|
-| 10h  | R/W   |  **LEDs**    |  Valor mostrado en los LEDs | 00h |
-| 12h  | R     |  **PULSADORES** | Estado de los pulsadores SW1 y SW2 | 00h |
-| FDh  | R     |  **ID** | Código de identificación del periférico | 50h |
-
-
-
-(* Tabla de Registros *)  
+| 00h  | R/W   |  **Main Control**    |  Registro de control. El bit 0 se usa para limpiar el flag de interrupción | 00h |
+| 03h  | R     |  **Sensor Input Status** | Estado de las entradas capacitivas | 00h |
+| 2Ah  | R/W   |  **Multiple touch configuration** | Determina el número de pulsaciones simultaneas para disparar la condición de pulsación múltiple | 80h |
+| 41h  | R/W   |  **Standby configuration** | Controla la actividad de los pulsadores en el estado de reposo | 39h |
+| 74h  | R/W   |  **LED output control** | Establecer el estado de los LEDs | 00h |
+| FDh  | R   |  **Product ID* | Código del sensor | 50h |
+| FEh  | R   |  **Manufacturer ID** | Código del fabricante | 5Dh |
+| FFh  | R   |  **Revisio** | Código de la versió | 83h |
 
 ### Probando el sensor
 
