@@ -1197,7 +1197,7 @@ Esos 3 comandos nos permite acceder a cualquiera de los **registros del sensor**
 | 74h  | R/W   |  **LED output control** | Establecer el estado de los LEDs | 00h |
 | FDh  | R   |  **Product ID* | Código del sensor | 50h |
 | FEh  | R   |  **Manufacturer ID** | Código del fabricante | 5Dh |
-| FFh  | R   |  **Revisio** | Código de la versió | 83h |
+| FFh  | R   |  **Revisio** | Código de la versión | 83h |
 
 ### Probando el sensor
 
