@@ -1162,6 +1162,13 @@ Efectivamente aparecen **los nuevos valores** que habíamos definido en el fiche
 
 Como ejemplo de manejo de un **periférico SPI externo**, vamos a hacer pruebas con el [sensor capacitivo CAP1188](https://learn.adafruit.com/adafruit-cap1188-breakout/overview). Más adelante diseñaremos un controlador específico, pero de momento usaremos el bloque **serial-spi** para comprobar que el nivel físico de nuestro maestro spi funciona correctamente
 
+Con este sensor podemos leer hasta **8 entradas capacitividas** y usar **8 LEDs**, a través del **SPI**. Es un sensor de Adafruit. El mío lo compré en [Bricogeek](https://tienda.bricogeek.com/sensores-capacitivos/647-sensor-capacitivo-cap1188-i2c-spi.html?search_query=cap1188&results=2)
+
+(* Conexionado *)  
+(* Escenario real *)
+(* Registros *)  
+(* Prog. python *)  
+(* Vídeo *)  
 TODO
 
 
