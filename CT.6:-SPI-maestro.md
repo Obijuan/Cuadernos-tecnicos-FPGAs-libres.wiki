@@ -1296,10 +1296,12 @@ Todos los ejemplos se pueden descargar de este repositorio
 
 # Enlaces
 
+* TODO: Recopilar enlaces cap1188
+
 * [Icestudio, Nigthly builds](https://icestudio.io/)
 * [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
 * [VideoBlog: Píldoras de conocimiento](https://github.com/Obijuan/videoblog/wiki)
 * [Jedi Collection](https://github.com/FPGAwars/Collection-Jedi)
-* [SPI Transfer Modes](http://dlnware.com/theory/SPI-Transfer-Modes)
+* [SPI Transfer Modes] (http://dlnware.com/theory/SPI-Transfer-Modes)
 * [Arduino SPI Library](https://www.arduino.cc/en/Reference/SPI)
 
