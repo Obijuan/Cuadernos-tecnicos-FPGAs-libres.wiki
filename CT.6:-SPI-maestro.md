@@ -1424,6 +1424,11 @@ El **envío de los datos** hacia el esclavo se hace en los **flancos de bajada**
 
 En el comienzo de la transacción, este registro se **carga** con el dato a enviar, al recibir el **tic de start** por su entrada **load**. Los bits recibidos del esclavo (miso) entran por la entrada serie y se van desplazando en cada flanco de bajada. Cuando llega el último bit, **done se activa** y el dato recibido se captura y se saca por data
 
+Los bits que llegan del esclavo por **MISO**, se captura en un **biestable** en **flanco de subida** (porque así lo especifica el modo 0). La salida de este biestable es la que entra por la entrada serie del registro anterior, encargado de la transmisión y la recepción
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-internals-03.png)
+
+
 
 TODO
 
