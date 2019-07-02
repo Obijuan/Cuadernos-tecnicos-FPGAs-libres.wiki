@@ -1171,9 +1171,9 @@ Este es el **esquema de conexioando** entre la Alhambra II y el sensor CAP1188. 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-cap1188-01.png)
 
-Los cables al aire, que están conectados a **C1**, **C5** y **C8**, son las tres **entradas capacitivas** que usaremos de prueba. Están disponible 8 en total, pero sólo usaremos 3 en los ejemplos. Este es el **conexionado real**
+Los cables al aire, que están conectados a **C1**, **C5** y **C8**, son las tres **entradas capacitivas** que usaremos de prueba. Hay disponibles 8 en total, pero sólo usaremos 3 en los ejemplos. Este es el **conexionado real**
 
-(* Escenario real *)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-cap1188-02.png)
 
 ### Comandos y registros
 
