@@ -752,6 +752,8 @@ Como **parámetros** se le pasa la **velocidad del puerto serie** (115200 baudio
 
 Lo interesante de usar el **puerto serie** es que podemos crear muy fácilmente programas para enviar la información desde el PC. Este **script** en **python** genera una **secuencia** de dos estados en los **LEDs**. Envía constantemente los valores **0xAA** y **0x55**:
 
+([sequence-01.py](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/sequence-01.py))
+
 ```python
 import time
 import serial
