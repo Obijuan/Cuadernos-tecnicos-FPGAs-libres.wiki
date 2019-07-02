@@ -1368,8 +1368,7 @@ Desde el **bucle principal** de este **programa en python** generamos una **secu
 
 En este **vídeo** se muestra el resultado
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
+[![Click to see the youtube video](http://img.youtube.com/vi/kQxnsog1vX4/0.jpg)](https://www.youtube.com/watch?v=kQxnsog1vX4)
 
 #### Ejemplo 11: Leyendo los pulsadores capacitivos
 
