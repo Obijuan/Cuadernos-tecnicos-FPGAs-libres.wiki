@@ -1316,7 +1316,7 @@ Para probar empezaremos leyendo los **registros de identificación**, en las dir
 
 En este **vídeo** se muestra el proceso. Obtenemos los **valores correctos**: 0x50, 0x5D y 0x83
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/RwRhD-XBPVQ/0.jpg)](https://www.youtube.com/watch?v=RwRhD-XBPVQ)
 
 
 (* Programa python *)  
