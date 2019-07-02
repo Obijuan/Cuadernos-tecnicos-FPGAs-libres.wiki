@@ -1,6 +1,4 @@
-![]()
-
-(En construcción...)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/Portada/CT6-portada.png)
 
 # Descripción
 
