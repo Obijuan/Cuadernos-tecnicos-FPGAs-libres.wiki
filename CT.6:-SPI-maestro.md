@@ -1238,6 +1238,8 @@ Para **probar el sensor CAP1188** usaremos en la FPGA el **bloque serial-spi** y
 
 En la **FPGA** cargamos el siguiente **circuito**:
 
+([09-serial-spi-cap1188.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/09-serial-spi-cap1188.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-cap1188-03.png)
 
 #### Funciones python
