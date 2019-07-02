@@ -1428,7 +1428,11 @@ Los bits que llegan del esclavo por **MISO**, se captura en un **biestable** en 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-internals-03.png)
 
+Por último, la **señal SS** (opcional) se genera mediante un **biestable RS** inicializado a 1. Cuando comienza la transacción, se pone a **0** porque el **tic de start** entra por **rst**. Al terminar de enviar el último bit, se activa **done** que llega a **set** y lo pone a 1 de nuevo
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-internals-04.png)
+
+El **circuito completo** del **bloque spi-master** es el mostrado en esta **figura**:
 
 TODO
 
