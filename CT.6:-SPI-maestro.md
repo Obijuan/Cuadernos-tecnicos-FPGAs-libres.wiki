@@ -44,6 +44,7 @@
   * [Conexión a la Alhambra II](#conexi%C3%B3n-a-la-alhambra-ii)
   * [Comandos y registros](#comandos-y-registros)
   * [Probando el sensor](#probando-el-sensor)
+    * [Circuito en la FPGA](#circuito-en-fpga)
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
 * [Autor](#autor)
