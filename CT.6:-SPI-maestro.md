@@ -1168,8 +1168,14 @@ Con este sensor podemos leer hasta **8 entradas capacitividas** y usar **8 LEDs*
 ### Conexión a la Alhambra II
 
 (* Conexionado fritzing *)  
-(* Escenario real *)
+(* Escenario real *)  
+
+### Comandos y registros
+
 (* Registros *)  
+
+### Probando el sensor  
+
 (* Prog. python *)  
 (* Vídeo *)  
 TODO
