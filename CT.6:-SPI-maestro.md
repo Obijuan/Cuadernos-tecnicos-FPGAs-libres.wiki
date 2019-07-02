@@ -714,6 +714,8 @@ Se implementa muy fácilmente con un **biestable RS** y un **temporizador**. El 
 
 Para probarlo usamos el **escenario con una FPGA**, por lo que también incluimos el **esclavo** (spi-slave-test-echo). El **circuito** completo es el siguiente:
 
+([05-1-serial-spi-echo.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/05-1-serial-spi-echo.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-04.png)
 
 **Cargamos** el circuito en la FPGA y abrimos el **Script Communicator** para enviar datos serie. Primero enviamos los valores **0xaa** y **0x55** seguidos (ráfaga) y luego se envían caracteres sueltos **tecleando en la consola**. En este **vídeo** se muestra el funcionamiento
