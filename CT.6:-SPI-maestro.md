@@ -662,6 +662,8 @@ El **bloque maestro** spi utiliza el **modo 0**, con una **frecuencia** de reloj
 
 Lo probaremos con este **circuito**, que envía consecutivamente los valores **0xAA** y **0x55** al esclavo, cada **300ms**, aunque es este tiempo es un **parámetro** que cambiaremos. En el esclavo tenemos el **bloque spi-slave-test-echo** que devuelve todo lo recibido, en la siguiente transacción
 
+([04-spi-master-medidas.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/04-spi-master-medidas.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-medicion-02.png)
 
 Este es el **resultado** al cargarlo en la FPGA. En los LEDs vemos la secuencia de datos recibida en el esclavo. Como estamos usando un tiempo de 300ms se aprecia el cambio a simple vista. Sin embargo, para verlo mejor en las mediciones lo cambiaremos a **10 micro-segundos**
