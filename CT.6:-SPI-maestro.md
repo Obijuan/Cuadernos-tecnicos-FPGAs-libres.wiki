@@ -1195,7 +1195,7 @@ Esos 3 comandos nos permite acceder a cualquiera de los **registros del sensor**
 | 2Ah  | R/W   |  **Multiple touch configuration** | Determina el número de pulsaciones simultaneas para disparar la condición de pulsación múltiple | 80h |
 | 41h  | R/W   |  **Standby configuration** | Controla la actividad de los pulsadores en el estado de reposo | 39h |
 | 74h  | R/W   |  **LED output control** | Establecer el estado de los LEDs | 00h |
-| FDh  | R   |  **Product ID* | Código del sensor | 50h |
+| FDh  | R   |  **Product ID** | Código del sensor | 50h |
 | FEh  | R   |  **Manufacturer ID** | Código del fabricante | 5Dh |
 | FFh  | R   |  **Revisio** | Código de la versión | 83h |
 
