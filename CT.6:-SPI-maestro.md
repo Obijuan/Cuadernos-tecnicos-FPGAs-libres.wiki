@@ -1406,6 +1406,8 @@ En este **vídeo** se muestra el resultado
 
 Para saber el estado de los **pulsadores capacitivos** hay que leer el registro de la dirección **0x03**. Si hay alguno activado, el **flag de interrupción** se elimina escribiendo un **0** en el **bit 0** del **registro principal**. Este ejemplo lee los pulsadores y muestra su estado en la consola y los LEDs
 
+([cap1188-03-input-leds.py](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/cap1188-03-input-leds.py))
+
 ```python
 #------- Configuracion
     #-- Permitir el funcionamiento todas las entradas a la vez
