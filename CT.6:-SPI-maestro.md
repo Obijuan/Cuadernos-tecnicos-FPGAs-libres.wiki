@@ -1447,7 +1447,7 @@ El **circuito completo** del **bloque spi-master** es el mostrado en esta **figu
 
 ## Descargas
 
-Todos los ejemplos se pueden descargar de este repositorio
+Todos los ejemplos se pueden descargar de [este repositorio](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT6-spi-maestro/examples)
 
 # Autor
 
