@@ -1263,8 +1263,30 @@ def read(sp):
 
     #-- Devolver el valor de la lectura
     return eco[1]
-
 ```
+
+Con ellas implementamos las **dos funciones principales** de acceso a los registros: **write_reg()** para escribir un valor en un registro y **read_reg()** para leerlo
+
+```python
+##-- Escritura en un registro
+def write_reg(sp, reg, value):
+
+    #-- Seleccionar registro
+    sap(sp, reg)
+
+    #-- Escribir valor
+    write(sp, value)
+
+
+#-- Lectura de un registro
+def read_reg(sp, reg):
+    #-- Seleccionar el registro
+    sap(sp, reg)
+
+    #-- Devolver la lectura
+    return read(sp)
+```
+
 
 (* Funciones de acceso a registros *)  
 
