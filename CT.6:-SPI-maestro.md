@@ -1307,8 +1307,6 @@ CAP1188_MANUID = 0xFE
 CAP1188_REV = 0xFF
 ```
 
-(* Funciones de acceso a registros *)  
-
 #### Ejemplo 9: Lectura de registros
 
 (* Consola *)  
