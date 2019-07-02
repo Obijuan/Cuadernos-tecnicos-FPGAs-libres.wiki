@@ -1373,11 +1373,39 @@ En este **vídeo** se muestra el resultado
 
 #### Ejemplo 11: Leyendo los pulsadores capacitivos
 
-TODO
+Para saber el estado de los **pulsadores capacitivos** hay que leer el registro de la dirección **0x03**. Si hay alguno activado, el **flag de interrupción** se elimina escribiendo un **0** en el **bit 0** del **registro principal**. Este ejemplo lee los pulsadores y muestra su estado en la consola y los LEDs
 
-* Mynotes: https://github.com/Obijuan/mynotes/wiki/20181209:Unidad-SPI#mi%C3%A9rcoles-29-mayo-2019
+```python
+#------- Configuracion
+    #-- Permitir el funcionamiento todas las entradas a la vez
+    write_reg(sp, CAP1188_MTBLK, 0x00)
+    #-- Aumentar la velocidad de muestreo
+    write_reg(sp,CAP1188_STANDBYCFG, 0x30);
 
-TODO
+    #-- Bucle principal. Se termina pulsando ctrl-c
+    while True:
+
+        #-- Leer pulsadores capacitivos
+        sens = read_reg(sp, CAP1188_SENINPUTSTATUS)
+
+        #-- Mostrar su estado en la consola
+        print("Sensores: {:02X}".format(sens))
+
+        #-- Sacar por los leds su estado
+        write_reg(sp, CAP1188_LED_OUTPUT_CTRL, sens)
+
+        #-- Si hay alguno activo
+        if sens:
+
+            ##-- Leer el registro principal y escribir un 0
+            ##-- en el bit 0, para borrar el flag de interrupcion
+            main = read_reg(sp, CAP1188_MAIN)
+            write_reg(sp, CAP1188_MAIN, (main & ~0x01) & 0xFF)
+```
+
+Antes de entrar en el **bucle principal** se configuran dos registros para permitir el funcionamiento de varios pulsadores a la vez y aumentar la velocidad (tomado del ejemplo de adafruit). En este **vídeo** se muestra el resultado de su ejecución
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ## Funcionamiento interno del maestro SPI
 
