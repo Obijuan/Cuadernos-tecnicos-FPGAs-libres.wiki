@@ -1202,9 +1202,13 @@ Esos 3 comandos nos permite acceder a cualquiera de los **registros del sensor**
 
 ### Probando el sensor
 
+Para **probar el sensor CAP1188** usaremos en la FPGA el **bloque serial-spi** y enviaremos los **comandos desde el PC**, tanto desde la **consola serie** como desde **programas en python**
+
 #### Circuito en FPGA
 
-(Serial-spi)
+En la **FPGA** cargamos el siguiente **circuito**:
+
+(* Circuito *)
 
 #### Funciones python
 
