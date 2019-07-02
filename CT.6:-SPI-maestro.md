@@ -1379,6 +1379,8 @@ El **CAP1188** tiene **8 LEDs mapeados** en el **registro de control de LEDs** (
 
 Desde el **bucle principal** de este **programa en python** generamos una **secuencia de dos estados** en los LEDs, enviando cada medio segundo los valores 0xAA y 0x55
 
+([cap1188-02-leds.py](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/cap1188-02-leds.py))
+
 ```python
 #-- Valor inicial para los LEDs
     value = 0xAA
