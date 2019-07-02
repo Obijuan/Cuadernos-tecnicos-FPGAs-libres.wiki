@@ -45,6 +45,7 @@
   * [Comandos y registros](#comandos-y-registros)
   * [Probando el sensor](#probando-el-sensor)
     * [Circuito en la FPGA](#circuito-en-fpga)
+    * [Funciones python](#funciones-python)
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
 * [Autor](#autor)
