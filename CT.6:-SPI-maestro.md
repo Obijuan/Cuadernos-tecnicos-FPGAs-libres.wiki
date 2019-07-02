@@ -1178,7 +1178,14 @@ Los cables al aire, que están conectados a **C1**, **C5** y **C8**, son las tre
 
 ### Comandos y registros
 
-(* Tabla de comandos *)  
+El **CAP1188** implementa los **3 comandos que ya conocemos** para aceder a los registros mapeados. De hecho, esos son los comandos que he usado de referencia para implementar el bloque esclavo **spi-test-regs**, con sus mismos códigos de comando y todo
+
+| Comando | Abrev. | Código | Descripción |
+|---------|-------------|----------------|-------------|
+| **SET ADDRES POINTER** *val* | SAP  | 0x7D       | Establecer el valor del registro de dirección |
+| **WRITE REGISTER** *val*      | WR   | 0x7E       | Escribir en el registro apuntado por el registro de dirección |
+| **READ REGISTER**             | RD   | 0x7F       | Leer el registro apuntado por el registro de dirección |
+
 
 (* Tabla de Registros *)  
 
