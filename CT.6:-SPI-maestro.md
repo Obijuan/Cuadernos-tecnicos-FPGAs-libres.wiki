@@ -1410,7 +1410,7 @@ Antes de entrar en el **bucle principal** se configuran dos registros para permi
 
 ## Funcionamiento interno del maestro SPI
 
-La comunicación por SPI es **serie síncrona**. En los tutoriales [28](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-28:-Biestables-de-datos-y-cambio) y [29](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-29:-Registros-y-comparadores) estudiamos los principios de su funcionamiento mediante ejemplos. Primero con biestables y luego usando registros. Veremos brevemente cómo funciona el **módulo SPI-master** por dentrol
+La comunicación por SPI es **serie síncrona**. En los tutoriales [28](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-28:-Biestables-de-datos-y-cambio) y [29](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-29:-Registros-y-comparadores) estudiamos los principios de su funcionamiento mediante ejemplos. Primero con biestables y luego usando registros. Veremos brevemente cómo funciona el **módulo SPI-master** por dentro
 
 TODO
 
