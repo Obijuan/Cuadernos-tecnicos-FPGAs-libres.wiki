@@ -744,6 +744,8 @@ Como **parámetros** se le pasa la **velocidad del puerto serie** (115200 baudio
 
 **Rehacemos** el ejemplo 5-1 pero usando este **nuevo bloque serial-SPI**. El comportamiento es exactamente el mismo, pero ahora es más fácil crear circuitos de prueba. El ejemplo queda así:
 
+([05-2-serial-spi-echo.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/05-2-serial-spi-echo.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-08.png)
 
 ### Programa en python
