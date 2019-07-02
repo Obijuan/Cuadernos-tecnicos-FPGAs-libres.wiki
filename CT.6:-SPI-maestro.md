@@ -1432,21 +1432,11 @@ Por último, la **señal SS** (opcional) se genera mediante un **biestable RS** 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-internals-04.png)
 
-El **circuito completo** del **bloque spi-master** es el mostrado en esta **figura**:
+El **circuito completo** del **bloque spi-master** es el mostrado en esta **figura**. Su funcionamiento es sencillo, y bastante intuitivo, ¿No? :-)
 
-TODO
-
-## Research
-
-* Memoria flash SPI: https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-Flash-memory-SPI/datasheet/S25FL064L_64-Mbit_8-Mbyte_3.0_V_FL-L_SPI_Flash_Memory.pdf
-TODO
-* Memoria flash spi (mynotes): https://github.com/Obijuan/mynotes/wiki/20181209:-Memoria-Flash-SPI
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-internals-05.png)
 
 ## Conclusiones
-
-
-
-
 
 TODO
 
