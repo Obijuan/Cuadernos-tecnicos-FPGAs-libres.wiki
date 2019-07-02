@@ -1347,9 +1347,26 @@ El **CAP1188** tiene **8 LEDs mapeados** en el **registro de control de LEDs** (
 
 [![Click to see the youtube video](http://img.youtube.com/vi/wCewf52pwqE/0.jpg)](https://www.youtube.com/watch?v=wCewf52pwqE)
 
+Desde el **bucle principal** de este **programa en python** generamos una **secuencia de dos estados** en los LEDs, enviando cada medio segundo los valores 0xAA y 0x55
 
-(* Prog. python *)  
+```python
+#-- Valor inicial para los LEDs
+    value = 0xAA
 
+    #-- Bucle principal. Se termina pulsando ctrl-c
+    while True:
+
+        #-- Escribir valor en los LEDs
+        write_reg(sp, CAP1188_LED_OUTPUT_CTRL, value)
+
+        #--- Esperar
+        time.sleep(0.5)
+
+        #-- Invertir el numero de los LEDs
+        value = ~value & 0xFF;
+```
+
+En este **vídeo** se muestra el resultado
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
