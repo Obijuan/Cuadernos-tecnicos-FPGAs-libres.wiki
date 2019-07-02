@@ -1213,6 +1213,59 @@ En la **FPGA** cargamos el siguiente **circuito**:
 
 #### Funciones python
 
+Para acceder a los **registros** desde los **programas python** primero implementamos las funciones sap, write y read que envíen los correspondientes comandos
+
+```python
+##-- Comando: Set Address Pointer
+def sap(sp, addr):
+
+    #-- Construir el comando
+    sec = [CMD_SAP, addr]
+
+    #-- Enviar el comando
+    sp.write(bytes(sec))
+
+    #-- Leer los dos bytes recibios. Se ignoran
+    eco = sp.read(2)
+
+    #-- Esperar a que la señal ss se ponga a 1
+    time.sleep(0.0002)
+
+
+##-- Comando de escritura
+def write(sp, value):
+    #-- Construir el comando
+    sec = [CMD_WR, value]
+
+    #-- Enviar el comando
+    sp.write(bytes(sec))
+
+    #-- Leer los dos bytes recibios. Se ignoran
+    eco = sp.read(2)
+
+    #-- Esperar a que la señal ss se ponga a 1
+    time.sleep(0.0002)
+
+
+#--- Comando de lectura
+def read(sp):
+    #-- Construir el comando
+    sec = [CMD_RD, 0x00]
+
+    #-- Enviar el comando
+    sp.write(bytes(sec))
+
+    #-- Leer los dos bytes recibios. Se ignoran
+    eco = sp.read(2)
+
+    #-- Esperar a que la señal ss se ponga a 1
+    time.sleep(0.0002)
+
+    #-- Devolver el valor de la lectura
+    return eco[1]
+
+```
+
 (* Funciones de acceso a registros *)  
 
 #### Ejemplo 9: Lectura de registros
