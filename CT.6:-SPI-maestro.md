@@ -1310,7 +1310,7 @@ CAP1188_REV = 0xFF
 
 #### Ejemplo 9: Lectura de registros
 
-Para probar empezaremos leyendo los registros de identificación, en las direcciones 0xFD (ProductID), 0xFE (Manufacturer id) y 0xFF (REvision). Primero desde el terminal serie escribiendo los comandos a mano:
+Para probar empezaremos leyendo los **registros de identificación**, en las direcciones 0xFD (ProductID), 0xFE (Manufacturer id) y 0xFF (REvision). Primero desde el **terminal serie** escribiendo los comandos **a mano**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-cap1188-04.png)
 
