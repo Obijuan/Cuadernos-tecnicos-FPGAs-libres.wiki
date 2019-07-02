@@ -1412,6 +1412,16 @@ Antes de entrar en el **bucle principal** se configuran dos registros para permi
 
 La comunicación por SPI es **serie síncrona**. En los tutoriales [28](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-28:-Biestables-de-datos-y-cambio) y [29](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-29:-Registros-y-comparadores) estudiamos los principios de su funcionamiento mediante ejemplos. Primero con biestables y luego usando registros. Veremos brevemente cómo funciona el **módulo SPI-master** por dentro
 
+La **señal de reloj** la genera el componete **SPI-Heart-2Mhz**, disponible en **Varios/SPI/Máster/parts/**. Cada vez que llega un **tic** por **start**, se generan **8 pulsos**, que permiten realizar las transaciones con **datos de 8 bits**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-internals-01.png)
+
+Su salida **SCLK** es la que se envía directamente al **esclavo**. Además, genera los **tics up** y **down**, para señalizar los **flancos de subida** y **bajada** respectivamente, ya que en ellos el maestro realiza actividades diferentes. Cuando se ha generado el pulso número 8, se emite un **tic** por **done**
+
+(Dibujo)
+
+
+
 TODO
 
 ## Research
