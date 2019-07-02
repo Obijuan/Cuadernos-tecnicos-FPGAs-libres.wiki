@@ -807,6 +807,8 @@ Con el **comando 0x60** (READ_BUTTONs) **leemos los pulsadores**. El segundo par
 
 Este es un **ejemplo** de **programa python** que envía al SPI esclavo una secuencia por los LEDs, y muestra el estado de los pulsadores cada medio segundo
 
+([cmds-01.py](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/cmds-01.py))
+
 ```python
 import time
 import serial
