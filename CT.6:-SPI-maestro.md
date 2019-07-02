@@ -891,6 +891,8 @@ En este **vídeo** se muestra en funcionamiento
 
 Otros periféricos SPI tienen **registros mapeados**. Como cada uno tiene los suyos, usaremos el **bloque de prueba spi-slave-test-regs** que implementa **3 registros** mapeados: acceso a los leds, lectura de botones y lectura del identificador. Lo probamos con la **pasarela serie-spi**
 
+([07-serial-spi-regs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/07-serial-spi-regs.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-10.png)
 
 Desde el **terminal serie** enviamos los siguientes comandos para hacer pruebas:
