@@ -1178,12 +1178,32 @@ Los cables al aire, que están conectados a **C1**, **C5** y **C8**, son las tre
 
 ### Comandos y registros
 
-(* Registros *)  
+(* Tabla de comandos *)  
 
-### Probando el sensor  
+(* Tabla de Registros *)  
+
+### Probando el sensor
+
+#### Circuito en FPGA
+
+(Serial-spi)
+
+#### Funciones python
+
+(* Funciones de acceso a registros *)  
+
+#### Ejemplo 9: Lectura de registros
+
+(* Consola *)  
+(* Programa python *)  
+
+#### Ejemplo 10: Accediendo a los LEDs
 
 (* Prog. python *)  
 (* Vídeo *)  
+
+#### Ejemplo 11: Leyendo los pulsadores capacitivos
+
 TODO
 
 
