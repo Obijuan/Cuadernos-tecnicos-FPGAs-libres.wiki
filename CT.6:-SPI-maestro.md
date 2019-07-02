@@ -795,6 +795,8 @@ Lo **ejecutamos** desde la **línea de comandos** y vemos cómo se genera la sen
 
 Probaremos el **envío de comandos** a través del **puerto serie**. Como cada periférico SPI tiene **sus propios comandos**, haremos las pruebas con el **bloque spi-slave-test-cmd** que implementa los comandos **WRITE_LEDS** para sacar por los LEDs y el **READ_BUTTONs** para leer los botones
 
+([06-serial-spi-cmd.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/06-serial-spi-cmd.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/serial-spi-09.png)
 
 **Cargamos** el circuito y lo **probamos** desde el **Script Comunicator**. Sólo hace caso a los **comandos 0x40** y **0x60**. Si enviamos cualquier otra cosa se ignora. Con el comando 0x40 (Write_LEDs) saca por los LEDs el valor que se le pasa como segundo parámetro. En el vídeo enviamos primero 0x40 0xF0 y luego 0x40 0x0F
