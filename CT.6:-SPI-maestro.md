@@ -47,6 +47,7 @@
     * [Circuito en la FPGA](#circuito-en-fpga)
     * [Funciones python](#funciones-python)
       * [Ejemplo 9: Lectura de registros](#ejemplo-9-lectura-de-registros)
+      * [Ejemplo 10: Accediendo a los LEDs](#ejemplo-10-accediendo-a-los-leds)
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
 * [Autor](#autor)
