@@ -1405,7 +1405,7 @@ Para saber el estado de los **pulsadores capacitivos** hay que leer el registro 
 
 Antes de entrar en el **bucle principal** se configuran dos registros para permitir el funcionamiento de varios pulsadores a la vez y aumentar la velocidad (tomado del ejemplo de adafruit). En este **vídeo** se muestra el resultado de su ejecución
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/ewP6b1_uVHI/0.jpg)](https://www.youtube.com/watch?v=ewP6b1_uVHI)
 
 ## Funcionamiento interno del maestro SPI
 
