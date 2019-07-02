@@ -1349,6 +1349,8 @@ En este **vídeo** se muestra el proceso. Obtenemos los **valores correctos**: 0
 
 Esto mismo es lo que hace el siguiente **programa python** (sólo se muestra el bucle principal). Se accede a los tres registros anteriores y se muestran sus valores
 
+([cap1188-01-lectura-ids.py](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/examples/cap1188-01-lectura-ids.py))
+
 ```python
 #-- Abrir el puerto serie
 with serial.Serial(SERIAL_PORT, 115200) as sp:
