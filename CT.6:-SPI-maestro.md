@@ -46,6 +46,7 @@
   * [Probando el sensor](#probando-el-sensor)
     * [Circuito en la FPGA](#circuito-en-fpga)
     * [Funciones python](#funciones-python)
+      * [Ejemplo 9: Lectura de registros](#ejemplo-9-lectura-de-registros)
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
 * [Autor](#autor)
