@@ -1438,7 +1438,14 @@ El **circuito completo** del **bloque spi-master** es el mostrado en esta **figu
 
 ## Conclusiones
 
-TODO
+* Ya tenemos controlado el **nivel físico** del **SPI**, tanto a nivel de **esclavo** como de **Maestro**
+* Esto nos da acceso a usar **sensores** y **periféricos SPI**, para integrarlos en **nuestros diseños hardware**
+* Y por supuesto para crear **nuestros propios periféricos** y utilizarlos desde nuestros circuitos, **modularizando** los diseños
+* Para hacer pruebas de acceso a nuevos periféricos SPI es muy útil usar el **bloque serial-SPI**, y enviar comandos **desde el PC**, como paso previo a realizar específicos
+* Hemos aprendido un poco sobre la **memoria flash SPI** integrada en las placas Alhambra, Icestick y otras
+* Hemos hecho pruebas con el **sensor capacitivo SPI CAP1188**
+* Nuestro **ecosistema de FPGAs libres** ha evolucionado un poquito. Ahora podemos hacer algunas cositas más :-)
+* Todavía nos queda un largo camino por recorrer. ¡¡¡Vamos!!!
 
 ## Descargas
 
