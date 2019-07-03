@@ -16,6 +16,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 | 4 | [Control de LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.4:-Control-de-LEDs) |
 | 5 | [SPI esclavo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo)  |
 | 6 | [SPI Maestro](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro)  |
+| 7 | Display de 4x 7 segmentos SPI https://tienda.bricogeek.com/diodos-led/336-display-7-segmentos-serial-rojo.html |
 |   | Multiplexado de LEDs |
 |   | Matriz de 8x8 LEDs |
 |  | Control de entrada. Pulsadores |
