@@ -8,6 +8,10 @@ Ya savemos crear esclavos SPI. Ahora aprenderemos a hacer **maestros**, aunque d
 
 * [Colection-Jedi-v1.7.0.zip](https://github.com/FPGAwars/Collection-Jedi/archive/v1.7.0.zip): Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/Collection-Jedi/releases) (>= 1.7.0)
 
+# Ejemplos 
+
+ Todos los **ejemplos** de este cuaderno técnico están en este **repositorio**: [Ejemplos CT6: SPI maestro](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT6-spi-maestro/examples). También encontrarás una selección de ellos en el menú **Archivo/Ejemplos/SPI/Spi-master** de Icestudio, una vez instalada y seleccionada la **colección Jedi**
+
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)
