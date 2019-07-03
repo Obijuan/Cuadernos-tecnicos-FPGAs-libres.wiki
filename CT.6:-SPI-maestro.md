@@ -1501,8 +1501,7 @@ Todos los ejemplos se pueden descargar de [este repositorio](https://github.com/
 
 # Enlaces
 
-* TODO: Recopilar enlaces cap1188
-
+* [Hola de dato de la memoria Flash N25Q032A](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-Flash-memory-SPI/datasheet/S25FL064L_64-Mbit_8-Mbyte_3.0_V_FL-L_SPI_Flash_Memory.pdf)
 * [Icestudio, Nigthly builds](https://icestudio.io/)
 * [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
 * [VideoBlog: Píldoras de conocimiento](https://github.com/Obijuan/videoblog/wiki)
