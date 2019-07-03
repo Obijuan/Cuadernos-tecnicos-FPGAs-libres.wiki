@@ -17,9 +17,11 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 | 5 | [SPI esclavo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo)  |
 | 6 | [SPI Maestro](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro)  |
 | 7 | Display SPI de 4 dígitos de 7 segmentos https://tienda.bricogeek.com/diodos-led/336-display-7-segmentos-serial-rojo.html |
+|   | Sensor capacitivo SPI CAP1188 |
+|   | I2C Esclavo |
+|   | I2C maestro |
 |   | Multiplexado de LEDs |
 |   | Matriz de 8x8 LEDs |
 |  | Control de entrada. Pulsadores |
 |   | Memoria Flash serie |
-|   | I2C Esclavo |
-|   | I2C maestro |
+
