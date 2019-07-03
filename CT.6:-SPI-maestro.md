@@ -6,9 +6,7 @@ Ya savemos crear esclavos SPI. Ahora aprenderemos a hacer **maestros**, aunque d
 
 # Colección
 
-(En construcción...)
-
-* Colection-Jedi-v1.7.0.zip: Colección para este cuaderno técnico. Descargar e instalar esta versión o superior (>= 1.7.0)
+* [Colection-Jedi-v1.7.0.zip](https://github.com/FPGAwars/Collection-Jedi/archive/v1.7.0.zip): Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/Collection-Jedi/releases) (>= 1.7.0)
 
 # Contenido
 
