@@ -1501,8 +1501,11 @@ Todos los ejemplos se pueden descargar de [este repositorio](https://github.com/
 
 * Dibujo Maestro SPI con varios esclavos: en:User:Cburnett - Own workThis W3C-unspecified vector image was created with Inkscape., CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=1476503
 
+* El bloque Máster está inspirado en el [CORE SPI](https://github.com/INTI-CMNB/SPI_IP_Core) desarrollado por **Salvador Tropea**, del INTI. ¡Muchas gracias!
+
 # Enlaces
 
+* [SPI Máster core](https://github.com/INTI-CMNB/SPI_IP_Core). Salvador Tropea. INTI
 * [sensor capacitivo CAP1188](https://learn.adafruit.com/adafruit-cap1188-breakout/overview)
 * [CAP1188 en BricoGeek](https://tienda.bricogeek.com/sensores-capacitivos/647-sensor-capacitivo-cap1188-i2c-spi.html?search_query=cap1188&results=2)
 * [Hola de dato de la memoria Flash N25Q032A](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-Flash-memory-SPI/datasheet/S25FL064L_64-Mbit_8-Mbyte_3.0_V_FL-L_SPI_Flash_Memory.pdf)
