@@ -34,6 +34,8 @@ TODO
 
 ## research
 
+* https://tienda.bricogeek.com/diodos-led/336-display-7-segmentos-serial-rojo.html 
+
 
 ## Conclusiones
 
