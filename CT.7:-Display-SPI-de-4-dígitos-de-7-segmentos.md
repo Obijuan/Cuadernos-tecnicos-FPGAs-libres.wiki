@@ -9,9 +9,13 @@ TODO
 
 # Colección
 
+TODO
+
 * Colection-Jedi-v1.8.0.zip: Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/Collection-Jedi/releases) (>= 1.8.0)
 
 # Ejemplos 
+
+TODO
 
  Todos los **ejemplos** de este cuaderno técnico están en este **repositorio**: TODO. También encontrarás una selección de ellos en el menú xxxxxx de Icestudio, una vez instalada y seleccionada la **colección Jedi**
 
