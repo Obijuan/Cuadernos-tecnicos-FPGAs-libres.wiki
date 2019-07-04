@@ -39,7 +39,6 @@ TODO
 ## research
 
 * https://tienda.bricogeek.com/diodos-led/336-display-7-segmentos-serial-rojo.html 
-
 * Hacer un bloque SPI máster de 1Mhz
 * Hacerlo funcionar. Comprobar que todo ok
 * Master SPI 1MHz: Añadir un prescaler de la señal
