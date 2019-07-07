@@ -45,6 +45,10 @@ La **documentación** es muy buena, está disponible en esta [wiki de su repo gi
 
 ## Funcionamiento
 
+El funcionamiento del display es muy sencillo. Cuando se le **envía un número**, justo después del arranque, lo muestra en el **dígito de la posición 0**, que es el que está más a la izquierda. Al recibir otro número lo muestra en la **posición 1**, que es el dígito que está a su derecha
+
+(Dibujo de las posiciones)
+
 TODO
 
 ### Comandos
