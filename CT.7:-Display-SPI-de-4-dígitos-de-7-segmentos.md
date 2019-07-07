@@ -41,7 +41,11 @@ El mío lo he comprado en [Bricogeek](https://tienda.bricogeek.com/diodos-led/33
 
 La **documentación** es muy buena, está disponible en esta [wiki de su repo github](https://github.com/sparkfun/Serial7SegmentDisplay/wiki/Serial-7-Segment-Display-Datasheet) (en Inglés). El acceso por **SPI** usa el **modo 0** y una **frecuencia máxima** de reloj (SCLK) de **250Khz** ([SPI communication](https://github.com/sparkfun/Serial7SegmentDisplay/wiki/Interface-Specifications#spi-communication))
 
+TODO
 
+ * Comandos
+  * Conexionado: fritizing
+  * Escenario real
 
 TODO
 
@@ -52,13 +56,7 @@ TODO
 * Datasheet: https://github.com/sparkfun/Serial7SegmentDisplay/wiki/Serial-7-Segment-Display-Datasheet
 
 ## Roadmap
-
-* Introducción
-  * Descripción
-  * Datasheet
-  * Comandos
-  * Conexionado: fritizing
-  * Escenario real
+ 
 * El bloque spi-master-div
 * Probando comandos con pasarela serie-SPI
 * Ejemplo 1: Envío de un dígito constante
