@@ -22,6 +22,7 @@ TODO
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)
+* [Funcionamiento]()
   * [Comandos](#comandos)
 * TODO
 * [Funcionamiento interno del maestro SPI](#funcionamiento-interno-del-maestro-spi)
