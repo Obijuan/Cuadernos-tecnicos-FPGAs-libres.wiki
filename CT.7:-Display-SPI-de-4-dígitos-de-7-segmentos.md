@@ -37,7 +37,7 @@ El [display COM-1129 de SparkFun](https://github.com/sparkfun/Serial7SegmentDisp
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/intro-01.jpg)
 
-El mío lo he comprado en [Bricogeek](https://tienda.bricogeek.com/diodos-led/336-display-7-segmentos-serial-rojo.html). Es un componente ideal para aprender a hacer **controladores maestros SPI**, por su sencillez de uso
+El mío lo he comprado en [Bricogeek](https://tienda.bricogeek.com/diodos-led/336-display-7-segmentos-serial-rojo.html). Es un componente ideal para aprender a hacer **controladores maestros SPI**, por su sencillez de uso. Además es **Hardware libre**. Sus esquemas están diponibles en el [repositorio de github](https://github.com/sparkfun/Serial7SegmentDisplay)
 
 TODO
 
