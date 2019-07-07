@@ -33,6 +33,8 @@ TODO
 
 ## Introducción
 
+* Display de 7 segmetos serie: spakFun (COM-1129): https://github.com/sparkfun/Serial7SegmentDisplay
+
 TODO
 
 
@@ -87,6 +89,7 @@ TODO
 
 # Enlaces
 
+* [Display de 7 segmentos serie. COM-11629. Sparkfun](https://github.com/sparkfun/Serial7SegmentDisplay)
 * [Icestudio, Nigthly builds](https://icestudio.io/)
 * [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
 * [VideoBlog: Píldoras de conocimiento](https://github.com/Obijuan/videoblog/wiki)
