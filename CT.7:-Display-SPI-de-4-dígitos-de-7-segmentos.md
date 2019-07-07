@@ -19,6 +19,9 @@ TODO
 
  Todos los **ejemplos** de este cuaderno técnico están en este **repositorio**: TODO. También encontrarás una selección de ellos en el menú xxxxxx de Icestudio, una vez instalada y seleccionada la **colección Jedi**
 
+| Comando | Código | Parámetro | Descripción |
+|---------|--------|-----------|-------------|
+|  CLS    | 0x76   |  Ninguno  | Borrar el display y colocar el cursos en el display de la izquierda (posición 0) |
 
 
 # Contenido
