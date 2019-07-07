@@ -49,7 +49,8 @@ TODO
 | Comando | Código | Parámetro | Descripción |
 |---------|--------|-----------|-------------|
 |  CLS    | 0x76   |  Ninguno  | Borrar el display y colocar el cursos en el display de la izquierda (posición 0) |
- 
+| POINT   | 0x77   |  0-63     |  Activar los puntos. El parámetro usa 6 bits. Cada uno se corresponde con un punto |
+| dd |  |  |  |
 
 
   * Conexionado: fritizing
