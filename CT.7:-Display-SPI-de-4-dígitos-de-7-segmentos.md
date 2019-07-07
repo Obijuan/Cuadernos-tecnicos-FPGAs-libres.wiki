@@ -33,7 +33,8 @@ TODO
 
 ## Introducción
 
-* Display de 7 segmetos serie: spakFun (COM-1129): https://github.com/sparkfun/Serial7SegmentDisplay
+El [display COM-1129 de SparkFun](https://github.com/sparkfun/Serial7SegmentDisplay) permite representar **4 dígitos** mediante **cuatro displays de 7 segmentos** que se controlan a través del **bus SPI** (también por I2C y serie asíncrono)
+
 
 TODO
 
