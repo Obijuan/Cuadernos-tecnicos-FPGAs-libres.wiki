@@ -43,7 +43,6 @@ TODO
 
 ## Roadmap
 
-* Eliminar de la coleccion spi-master y sustituirlo por spi-master-div
 * Introducción
   * Descripción
   * Datasheet
