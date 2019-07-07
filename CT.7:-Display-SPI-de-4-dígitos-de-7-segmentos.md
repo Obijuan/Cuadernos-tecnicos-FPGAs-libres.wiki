@@ -49,7 +49,9 @@ El funcionamiento del display es muy sencillo. Cuando se le **envía un número*
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-01.png)
 
-(Dibujo de las posiciones)
+Y así sucesivamente. La **posición activa** es donde se mostrará el siguiente carácter. Recibe el nombre de **Cursor**. Cuando se envía el carácter de la **posición 3** (el de más a la derecha) **el cursor se actualiza** para apuntar de nuevo a la **posición 0**, de forma que el siguiente carácter recibido aparecerá en ella
+
+
 
 TODO
 
