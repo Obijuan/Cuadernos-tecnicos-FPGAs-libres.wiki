@@ -43,7 +43,6 @@ TODO
 
 ## Roadmap
 
-* Probar todos los ejemplos del CT6 con el nuevo spi-master-div
 * Eliminar de la coleccion spi-master y sustituirlo por spi-master-div
 * Introducción
   * Descripción
