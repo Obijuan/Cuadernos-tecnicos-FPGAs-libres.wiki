@@ -51,6 +51,8 @@ El funcionamiento del display es muy sencillo. Cuando se le **envía un número*
 
 Y así sucesivamente. La **posición activa** es donde se mostrará el siguiente carácter. Recibe el nombre de **Cursor**. Cuando se envía el carácter de la **posición 3** (el de más a la derecha) **el cursor se actualiza** para apuntar de nuevo a la **posición 0**, de forma que el siguiente carácter recibido aparecerá en ella
 
+En esta **animación** se muestra el funcionamiento. Después del arranque el cursor está en la **posición 0** (el cursor es invisible). Se le envían consecutivamente los dígitos 0-1-2-3-4-5-6 y 7. Al recibir el 3 el cursor salta a la posición 0, que es donde se sitúa el dígito 4
+
 (Animación del funcionamiento): Gif animado donde se muestren los numeros 1234 - 5678
 
 TODO
