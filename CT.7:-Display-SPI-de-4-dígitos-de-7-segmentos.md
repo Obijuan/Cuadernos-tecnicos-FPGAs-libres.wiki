@@ -51,8 +51,11 @@ TODO
 |  CLS    | 0x76   |  Ninguno  | Borrar el display y colocar el cursos en el display de la izquierda (posición 0) |
 | POINT   | 0x77   |  0-63     |  Activar los puntos. El parámetro usa 6 bits. Cada uno se corresponde con un punto |
 | LOCATE  | 0x79   | 0-3       | Colocar el cursor en la posición indicada. 0 es el dígito de más a la izquierda y 3 el de más a la derecha  |
-| BRIGHT  | 0x7A   | 0 - 100 |  Nivel de brillo |
-
+| BRIGHT  | 0x7A   | 0 - 255 |  Nivel de brillo |
+| CONTROL-0 | 0x7B | 0-127   | Activar los segmentos indicados del dígito 0 (Más de la izquierda). El parámetro usa 7 bits, uno por segmento |
+| CONTROL-1 | 0x7C | 0-127   | Idem para el dígito 1 |
+| CONTROL-2 | 0x7D | 0-127   | Idem para el dígito 2 |
+| CONTROL-3 | 0x7E | 0-127   | Idem para el dígito 3 |
 
 
   * Conexionado: fritizing
