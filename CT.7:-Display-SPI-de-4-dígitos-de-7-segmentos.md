@@ -39,7 +39,7 @@ El [display COM-1129 de SparkFun](https://github.com/sparkfun/Serial7SegmentDisp
 
 El mío lo he comprado en [Bricogeek](https://tienda.bricogeek.com/diodos-led/336-display-7-segmentos-serial-rojo.html). Es un componente ideal para aprender a hacer **controladores maestros SPI**, por su sencillez de uso. Además es **Hardware libre**. Sus esquemas están diponibles en el [repositorio de github](https://github.com/sparkfun/Serial7SegmentDisplay)
 
-La **documentación** es muy buena, está disponible en esta [wiki de su repo github](https://github.com/sparkfun/Serial7SegmentDisplay/wiki/Serial-7-Segment-Display-Datasheet) (en Inglés). El acceso por **SPI** usa el **modo 0** y una **frecuencia máxima** de reloj (SCLK) de **250Khz** ([SPI communicatio](https://github.com/sparkfun/Serial7SegmentDisplay/wiki/Interface-Specifications#spi-communication))
+La **documentación** es muy buena, está disponible en esta [wiki de su repo github](https://github.com/sparkfun/Serial7SegmentDisplay/wiki/Serial-7-Segment-Display-Datasheet) (en Inglés). El acceso por **SPI** usa el **modo 0** y una **frecuencia máxima** de reloj (SCLK) de **250Khz** ([SPI communication](https://github.com/sparkfun/Serial7SegmentDisplay/wiki/Interface-Specifications#spi-communication))
 
 
 
