@@ -33,7 +33,9 @@ TODO
 
 ## Introducción
 
-El [display COM-1129 de SparkFun](https://github.com/sparkfun/Serial7SegmentDisplay) permite representar **4 dígitos** mediante **cuatro displays de 7 segmentos** que se controlan a través del **bus SPI** (también por I2C y serie asíncrono)
+El [display COM-1129 de SparkFun](https://github.com/sparkfun/Serial7SegmentDisplay) permite representar números de **4 dígitos** mediante **cuatro displays de 7 segmentos** que se controlan a través del **bus SPI** (también por I2C y serie asíncrono)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/intro-01.jpg)
 
 
 TODO
