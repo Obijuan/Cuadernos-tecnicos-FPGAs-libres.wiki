@@ -19,6 +19,8 @@ TODO
 
  Todos los **ejemplos** de este cuaderno técnico están en este **repositorio**: TODO. También encontrarás una selección de ellos en el menú xxxxxx de Icestudio, una vez instalada y seleccionada la **colección Jedi**
 
+
+
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)
@@ -41,9 +43,11 @@ El mío lo he comprado en [Bricogeek](https://tienda.bricogeek.com/diodos-led/33
 
 La **documentación** es muy buena, está disponible en esta [wiki de su repo github](https://github.com/sparkfun/Serial7SegmentDisplay/wiki/Serial-7-Segment-Display-Datasheet) (en Inglés). El acceso por **SPI** usa el **modo 0** y una **frecuencia máxima** de reloj (SCLK) de **250Khz** ([SPI communication](https://github.com/sparkfun/Serial7SegmentDisplay/wiki/Interface-Specifications#spi-communication))
 
+### Comandos
+
 TODO
 
- * Comandos
+ 
   * Conexionado: fritizing
   * Escenario real
 
