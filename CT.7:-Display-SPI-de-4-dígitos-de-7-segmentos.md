@@ -40,11 +40,29 @@ TODO
 
 * https://tienda.bricogeek.com/diodos-led/336-display-7-segmentos-serial-rojo.html 
 * Datasheet: https://github.com/sparkfun/Serial7SegmentDisplay/wiki/Serial-7-Segment-Display-Datasheet
-* Hacer un bloque SPI máster de 1Mhz
-* Hacerlo funcionar. Comprobar que todo ok
-* Master SPI 1MHz: Añadir un prescaler de la señal
-* Corazón spi a partir de una máquina contadora
-* Máquina contadora
+
+## Roadmap
+
+* Probar todos los ejemplos del CT6 con el nuevo spi-master-div
+* Eliminar de la coleccion spi-master y sustituirlo por spi-master-div
+* Introducción
+  * Descripción
+  * Datasheet
+  * Comandos
+  * Conexionado: fritizing
+  * Escenario real
+* El bloque spi-master-div
+* Probando comandos con pasarela serie-SPI
+* Ejemplo 1: Envío de un dígito constante
+* Ejemplo 2: Números "aleatorios"
+* Envío de comandos de 2 bytes
+  * El bloque serialize-2x8
+* Ejemplo 3: Brillo "aleatorio"
+* Mezclando comandos
+* Ejemplo 4: Numeros aleatorios y "home"
+* Pensar... (TODO)
+  * Ejemplo 5: Manejo de un digito (el de mas a la derecha)
+     * cls, dato, punto, especial (? acceso a segmentos)
 
 
 ## Conclusiones
