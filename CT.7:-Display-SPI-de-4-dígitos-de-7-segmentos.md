@@ -148,6 +148,7 @@ Si no damos ningún valor parámetro **DIV** por defecto se toma 1, y la señal 
 | 16                      |   125Khz                    |
 | 32                      |   62.5Khz                   |
 
+### Ejemplo 1: Manejo del display desde el PC
 
 TODO
 
