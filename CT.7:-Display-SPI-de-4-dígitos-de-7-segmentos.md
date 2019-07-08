@@ -31,6 +31,7 @@ TODO
     * [CONTROL](#control)
   * [Conexión a la FPGA](#conexi%C3%B3n-a-la-fpga)
 * [Puesta en marcha](#puesta-en-marcha)
+  * [Bloques SPI-master y Serial-SPI con Divisor](#bloques-spi-master-y-serial-spi-con-divisor)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
