@@ -130,6 +130,9 @@ Este es el **escenario** real que usaremos en los ejemplos:
 
 TODO
 
+* Bloques spi-master-div y spi-serial-div
+* Probando comandos con pasarela serie-SPI
+
 ## research
 
 * https://tienda.bricogeek.com/diodos-led/336-display-7-segmentos-serial-rojo.html 
@@ -137,8 +140,7 @@ TODO
 
 ## Roadmap
  
-* El bloque spi-master-div
-* Probando comandos con pasarela serie-SPI
+
 * Ejemplo 1: Envío de un dígito constante
 * Ejemplo 2: Números "aleatorios"
 * Envío de comandos de 2 bytes
