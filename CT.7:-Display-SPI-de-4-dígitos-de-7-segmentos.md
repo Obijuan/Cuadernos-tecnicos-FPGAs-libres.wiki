@@ -107,6 +107,8 @@ El **estado** de estos elementos se asigna con el **comando POINT** (0x77) segui
 
 ### CONTROL
 
+Este comando permite **activar** los **segmentos** de cada dígito, de manera independiente. Cada segmentos está controlado por un **bit** del parámetro usado al invocar el comando de control
+
 TODO
 
   * Conexionado: fritizing
