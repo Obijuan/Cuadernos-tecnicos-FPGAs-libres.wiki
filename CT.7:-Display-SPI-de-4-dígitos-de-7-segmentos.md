@@ -74,6 +74,13 @@ Además del envío de caracteres y números, el display admite **commandos espec
 | **CONTROL-2** | 0x7D | 0-127   | Idem para el dígito 2 |
 | **CONTROL-3** | 0x7E | 0-127   | Idem para el dígito 3 |
 
+### CLS
+
+El **comando CLS** apaga todos los segmentos y puntos de los displays y **sitúa el cursor** en la **posición 0**. El código de comando es el 0x76, que se corresponde con el caracter 'v'. No hay que añadir ningún parámetro adicional
+
+(Dibujo) 
+
+TODO
 
   * Conexionado: fritizing
   * Escenario real
