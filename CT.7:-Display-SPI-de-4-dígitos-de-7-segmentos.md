@@ -172,15 +172,15 @@ TODO
 ## Roadmap
  
 
-* Ejemplo 1: Envío de un dígito constante
-* Ejemplo 2: Números "aleatorios"
+* Ejemplo 2: Envío de un dígito constante
+* Ejemplo 3: Números "aleatorios"
 * Envío de comandos de 2 bytes
   * El bloque serialize-2x8
-* Ejemplo 3: Brillo "aleatorio"
+* Ejemplo 4: Brillo "aleatorio"
 * Mezclando comandos
-* Ejemplo 4: Numeros aleatorios y "home"
+* Ejemplo 5: Numeros aleatorios y "home"
 * Pensar... (TODO)
-  * Ejemplo 5: Manejo de un digito (el de mas a la derecha)
+  * Ejemplo 6: Manejo de un digito (el de mas a la derecha)
      * cls, dato, punto, especial (? acceso a segmentos)
 
 
@@ -207,8 +207,6 @@ Todos los ejemplos se pueden descargar de este repositorio
 TODO
 
 # Enlaces
-
-## research
 
 * [Display de 7 segmentos serie. COM-11629. Sparkfun](https://github.com/sparkfun/Serial7SegmentDisplay)
 * [Documentación técnica del Display SPI](https://github.com/sparkfun/Serial7SegmentDisplay/wiki/Serial-7-Segment-Display-Datasheet) (En inglés)
