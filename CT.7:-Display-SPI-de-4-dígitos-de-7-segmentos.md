@@ -76,9 +76,9 @@ Además del envío de caracteres y números, el display admite **commandos espec
 
 ### CLS
 
-El **comando CLS** apaga todos los segmentos y puntos de los displays y **sitúa el cursor** en la **posición 0**. El código de comando es el 0x76, que se corresponde con el caracter 'v'. No hay que añadir ningún parámetro adicional
+El **comando CLS** apaga todos los segmentos y puntos de los displays y **sitúa el cursor** en la **posición 0**. El código de comando es el **0x76**, que se corresponde con el caracter **'v'**. No hay que añadir ningún parámetro adicional
 
-(Dibujo) 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-04.png)
 
 TODO
 
