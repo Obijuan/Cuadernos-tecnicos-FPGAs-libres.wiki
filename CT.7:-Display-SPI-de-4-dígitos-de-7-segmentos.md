@@ -25,6 +25,7 @@ TODO
 * [Funcionamiento](#funcionamiento)
   * [Comandos](#comandos)
     * [CLS](#cls)
+    * [LOCATE](#locate)
 * TODO
 * [Funcionamiento interno del maestro SPI](#funcionamiento-interno-del-maestro-spi)
 * [Conclusiones](#conclusiones)
