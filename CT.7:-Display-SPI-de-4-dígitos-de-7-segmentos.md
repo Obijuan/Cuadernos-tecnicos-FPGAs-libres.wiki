@@ -121,11 +121,9 @@ Este display SPI sólo permite el envío de datos desde el maestro, pero no su l
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-10.png)
 
-TODO
-  * Escenario real
+Este es el **escenario** real que usaremos en los ejemplos:
 
-TODO
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-11.png)
 
 ## research
 
