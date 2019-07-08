@@ -29,7 +29,7 @@ TODO
     * [BRIGHT](#bright)
     * [POINT](#point)
     * [CONTROL](#control)
-* [Conexión a la FPGA](#conexi%C3%B3n-a-la-fpga)
+  * [Conexión a la FPGA](#conexi%C3%B3n-a-la-fpga)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
