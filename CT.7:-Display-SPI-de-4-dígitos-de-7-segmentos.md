@@ -111,6 +111,10 @@ Este comando permite **activar** los **segmentos** de cada dígito, de manera in
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-08.png)
 
+Existen un total de **4 comandos de control**, uno para cada dígito. Los códigos son 0x7B, 0x7C, 0x7D Y 0x7E. En este ejemplo se encienden los segmentos 0 y 3 de los dígitos inicial y final respectivamente
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-09.png)
+
 TODO
 
   * Conexionado: fritizing
