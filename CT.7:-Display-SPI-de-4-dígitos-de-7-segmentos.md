@@ -24,6 +24,7 @@ TODO
 * [Introducción](#introducci%C3%B3n)
 * [Funcionamiento](#funcionamiento)
   * [Comandos](#comandos)
+    * [CLS](#cls)
 * TODO
 * [Funcionamiento interno del maestro SPI](#funcionamiento-interno-del-maestro-spi)
 * [Conclusiones](#conclusiones)
