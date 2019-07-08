@@ -96,6 +96,10 @@ El **comando bright** permite cambiar el **nivel de luminosidad** del display. S
 
 ### POINT
 
+El display incluye **6 elementos de puntuación**: 4 puntos en la parte inferior, uno en la parte superior del dígito 3 y un punto doble entre los dígitos 2 y 3. Se utilizan **6 bits** para su **visualización**, un bit para cada uno de los elementos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-06.png)
+
 TODO
 
   * Conexionado: fritizing
