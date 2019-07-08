@@ -117,7 +117,7 @@ Existen un total de **4 comandos de control**, uno para cada dígito. Los códig
 
 ### Conexión a la FPGA
 
-TODO
+Este display SPI sólo permite el envío de datos desde el maestro, pero no su lectura. Por ello sólo se usan **3 cables** para el SPI: **SCK**, **MOSI** y **SS**. Además hay que conectar alimentarlo con **VCC** (+5v) y **GND**. En la Alhambra II usamos los mismos pines que Arduino
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-10.png)
 
