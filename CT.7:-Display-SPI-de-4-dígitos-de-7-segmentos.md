@@ -137,7 +137,7 @@ El **display SPI** funciona a una frecuencia máxima de **reloj de 250Khz**. Los
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/bloque-div-01.png)
 
-Si no damos ningún valor parámetro **DIV** por defecto se toma 1, y la señal del relog será de 2Mhz. En esta **tabla** se muestran los valores para el divisor, y la **frecuencia del reloj SPI** que se consigue
+Si no damos ningún valor parámetro **DIV** por defecto se toma 1, y la señal del relog será de 2Mhz. En esta **tabla** se muestran los valores para el divisor, y la **frecuencia del reloj SPI** que se consigue. En todos los ejemplos usaremos **DIV=8** (250Khz)
 
 | Valor del divisor (DIV) | Frecuencia reloj SPI (SCLK) |
 |-------------------------|-----------------------------|
