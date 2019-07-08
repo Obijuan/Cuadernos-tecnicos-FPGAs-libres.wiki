@@ -55,15 +55,13 @@ En esta **animación** se muestra el funcionamiento. Después del arranque el cu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-02.gif)
 
-Cada display muestra **dígitos decimales** o **hexadecimales**. El valor se envía bien en **binario** (0-15) o bien como caracteres ascii: '0'-'9', 'a'-'f'. También se permiten **caracteres alfanuméricos**, lo que nos permite sacar **mensajes simples** de 4 caracteres:
+Cada display muestra **dígitos decimales** o **hexadecimales**. El valor se envía bien en **binario** (0-15) o bien como caracteres ascii: '0'-'9', 'a'-'f'. También se permiten **caracteres alfanuméricos**, lo que nos permite sacar **mensajes simples** de 4 caracteres
 
-(Ejemplo)
-
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-03.png)
 
 ### Comandos
 
-TODO
+Además del envío de caracteres y números, el display admite **commandos especiales** que incluyen un **parámetro adicional**, salvo CLS que es un comando de un byte. Para ejecutarlos hay que activar SS, enviar los dos bytes y desactivar SS
 
 | Comando | Código | Parámetro | Descripción |
 |---------|--------|-----------|-------------|
