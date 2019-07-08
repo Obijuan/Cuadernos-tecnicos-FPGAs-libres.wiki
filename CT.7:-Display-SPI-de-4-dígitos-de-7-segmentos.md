@@ -125,6 +125,10 @@ Este es el **escenario** real que usaremos en los ejemplos:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-11.png)
 
+## Puesta en marcha
+
+TODO
+
 ## research
 
 * https://tienda.bricogeek.com/diodos-led/336-display-7-segmentos-serial-rojo.html 
