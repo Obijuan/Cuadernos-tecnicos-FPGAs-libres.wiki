@@ -100,9 +100,10 @@ El display incluye **6 elementos de puntuación**: 4 puntos en la parte inferior
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-06.png)
 
-El **estado** de estos elementos se asigna con el **comando POINT** (0x77) seguido de un argumento que indica qué bits están encendidos (1) y cuáles no (0)
+El **estado** de estos elementos se asigna con el **comando POINT** (0x77) seguido de un argumento que indica qué bits están encendidos (1) y cuáles no (0). En este **ejemplo** se encienden los dos puntos centrales, enviando los bytes 0x77 0x10
 
-(Ejemplo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-07.png)
+
 
 TODO
 
