@@ -81,6 +81,12 @@ El **comando CLS** apaga todos los segmentos y puntos de los displays y **sitúa
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-04.png)
 
+### LOCATE
+
+El **comando LOCATE** sitúa el cursor en la posición pasa como argumento. Este argumento debe estar en el **rango 0-3**. El siguiente carácter/número enviado se escribirá en esta nueva posición
+
+(Dibujo)
+
 TODO
 
   * Conexionado: fritizing
