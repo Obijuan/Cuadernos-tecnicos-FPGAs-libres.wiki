@@ -133,9 +133,10 @@ Para **poner en marcha** el display y comprobar que el conexionado y todo funcio
 
 ### Bloques SPI-master y Serial-SPI con Divisor
 
-El **display SPI** funciona a una frecuencia máxima de **reloj de 250Khz**. Los componentes que tenemos hechos para el SPI funcionan a **2Mhz**, por ello necesitamos añadir un **divisor de frecuenci**a para bajar de 2Mhz a 250Khz (División entre 8). Se ha añadido como parámetro a los bloques SPI que teníamos
+El **display SPI** funciona a una frecuencia máxima de **reloj de 250Khz**. Los componentes que tenemos hechos para el SPI funcionan a **2Mhz**, por ello necesitamos añadir un **divisor de frecuencia** para bajar de 2Mhz a 250Khz (División entre 8). Se ha añadido como **parámetro** a los **bloques SPI** que ya teníamos
 
-(Dibujo de los dos bloques con Divisor)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/bloque-div-01.png)
+
 
 TODO
 
