@@ -30,6 +30,7 @@ TODO
     * [POINT](#point)
     * [CONTROL](#control)
   * [Conexión a la FPGA](#conexi%C3%B3n-a-la-fpga)
+* [Puesta en marcha](#puesta-en-marcha)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
