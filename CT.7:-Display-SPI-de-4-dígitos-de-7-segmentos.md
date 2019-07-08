@@ -151,7 +151,7 @@ Si no damos ningún valor parámetro **DIV** por defecto se toma 1, y la señal 
 
 ### Ejemplo 1: Manejo del display desde el PC
 
-En la FPGA cargamos el **circuito pasarela serie-SPI**, usando un **divisor de 8** para cumplir con las especificaciones del fabricante del display (250Khz)
+En la FPGA cargamos el **circuito pasarela serie-SPI**, usando un **divisor de 8** para cumplir con las especificaciones del fabricante del display (250Khz). NO conectamos el **pin TX** de la pasarela, ya que desde el PC sólo enviaremos y no vamos a leer nada de vuelta
 
 ([01-spi-serial-test.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/Examples/01-spi-serial-test.ice))
 
