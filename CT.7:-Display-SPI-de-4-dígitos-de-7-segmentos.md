@@ -119,6 +119,10 @@ Existen un total de **4 comandos de control**, uno para cada dígito. Los códig
 
 TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-10.png)
+
+TODO
+
   * Conexionado: fritizing
   * Escenario real
 
