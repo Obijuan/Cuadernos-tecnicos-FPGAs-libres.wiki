@@ -32,6 +32,7 @@ TODO
   * [Conexión a la FPGA](#conexi%C3%B3n-a-la-fpga)
 * [Puesta en marcha](#puesta-en-marcha)
   * [Bloques SPI-master y Serial-SPI con Divisor](#bloques-spi-master-y-serial-spi-con-divisor)
+  * [Ejemplo 1: Manejo del display desde el PC](#ejemplo-1-manejo-del-display-desde-el-pc)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
