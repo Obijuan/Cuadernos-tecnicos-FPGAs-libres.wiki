@@ -29,8 +29,8 @@ TODO
     * [BRIGHT](#bright)
     * [POINT](#point)
     * [CONTROL](#control)
+* [Conexión a la FPGA](#conexi%C3%B3n-a-la-fpga)
 * TODO
-* [Funcionamiento interno del maestro SPI](#funcionamiento-interno-del-maestro-spi)
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
 * [Autor](#autor)
