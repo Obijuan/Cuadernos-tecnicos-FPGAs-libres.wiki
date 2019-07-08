@@ -130,7 +130,7 @@ Este es el **escenario** real que usaremos en los ejemplos:
 
 Para **poner en marcha** el display y comprobar que el conexionado y todo funciona correctamente, usaremos la pasarela **Serie-spi**, que además nos permitirá probar los diferentes comandos. En la segunda parte implementaremos **controladores específicos**
 
-### Booques SPI-master y Serial-SPI con Divisor
+### Bloques SPI-master y Serial-SPI con Divisor
 
 TODO
 
