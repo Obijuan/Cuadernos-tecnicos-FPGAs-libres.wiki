@@ -109,6 +109,8 @@ El **estado** de estos elementos se asigna con el **comando POINT** (0x77) segui
 
 Este comando permite **activar** los **segmentos** de cada dígito, de manera independiente. Cada segmentos está controlado por un **bit** del parámetro usado al invocar el comando de control
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-08.png)
+
 TODO
 
   * Conexionado: fritizing
