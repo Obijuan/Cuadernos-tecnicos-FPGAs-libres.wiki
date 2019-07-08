@@ -28,6 +28,7 @@ TODO
     * [LOCATE](#locate)
     * [BRIGHT](#bright)
     * [POINT](#point)
+    * [CONTROL](#control)
 * TODO
 * [Funcionamiento interno del maestro SPI](#funcionamiento-interno-del-maestro-spi)
 * [Conclusiones](#conclusiones)
