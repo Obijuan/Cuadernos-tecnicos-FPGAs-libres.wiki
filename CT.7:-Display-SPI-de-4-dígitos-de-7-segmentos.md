@@ -53,7 +53,7 @@ Y así sucesivamente. La **posición activa** es donde se mostrará el siguiente
 
 En esta **animación** se muestra el funcionamiento. Después del arranque el cursor está en la **posición 0** (el cursor es invisible). Se le envían consecutivamente los dígitos 0-1-2-3-4-5-6 y 7. Al recibir el 3 el cursor salta a la posición 0, que es donde se sitúa el dígito 4
 
-(Animación del funcionamiento): Gif animado donde se muestren los numeros 1234 - 5678
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-02.gif)
 
 TODO
 
