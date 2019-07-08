@@ -104,6 +104,7 @@ El **estado** de estos elementos se asigna con el **comando POINT** (0x77) segui
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-07.png)
 
+### CONTROL
 
 TODO
 
