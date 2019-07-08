@@ -88,6 +88,12 @@ El **comando LOCATE** sitúa el cursor en la posición pasa como argumento. Este
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-05.png)
 
+### BRIGHT
+
+El **comando bright** permite cambiar el **nivel de luminosidad** del display. Se le pasa como argumento el nivel de brillo, entre **0 y 255**. Un **nivel de 0** NO es apagado, sino que significa **brillo mínimo** (que es visible). Para tener el **brillo máximo** enviamos **0x7A** y **0xFF**
+
+### POINT
+
 TODO
 
   * Conexionado: fritizing
