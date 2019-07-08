@@ -61,7 +61,7 @@ Cada display muestra **dígitos decimales** o **hexadecimales**. El valor se env
 
 ### Comandos
 
-Además del envío de caracteres y números, el display admite **commandos especiales** que incluyen un **parámetro adicional**, salvo CLS que es un comando de un byte. Para ejecutarlos hay que activar SS, enviar los dos bytes y desactivar SS
+Además del envío de caracteres y números, el display admite **commandos especiales** que incluyen un **parámetro adicional**, salvo CLS que es un comando de un byte. Para ejecutarlos hay que **activar SS**, enviar los **dos bytes** y **desactivar SS**
 
 | Comando | Código | Parámetro | Descripción |
 |---------|--------|-----------|-------------|
