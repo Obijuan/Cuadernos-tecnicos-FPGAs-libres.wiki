@@ -157,7 +157,7 @@ En la FPGA cargamos el **circuito pasarela serie-SPI**, usando un **divisor de 8
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/ejemplo1-01.png)
 
-Desde el **script communicator** enviamos caracteres y números. Se verán el display 
+Desde el **script communicator** enviamos caracteres y números. Se verán en el display 
 
 (Pantallazo)
 
