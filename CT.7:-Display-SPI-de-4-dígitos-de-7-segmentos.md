@@ -211,7 +211,7 @@ TODO
 ## research
 
 * [Display de 7 segmentos serie. COM-11629. Sparkfun](https://github.com/sparkfun/Serial7SegmentDisplay)
-* [Documentación técnica del Display SPI](Datasheet: https://github.com/sparkfun/Serial7SegmentDisplay/wiki/Serial-7-Segment-Display-Datasheet) (En inglés)
+* [Documentación técnica del Display SPI](https://github.com/sparkfun/Serial7SegmentDisplay/wiki/Serial-7-Segment-Display-Datasheet) (En inglés)
 * [Display SPI en Bricogeek](https://tienda.bricogeek.com/diodos-led/336-display-7-segmentos-serial-rojo.html )
 * [Icestudio, Nigthly builds](https://icestudio.io/)
 * [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
