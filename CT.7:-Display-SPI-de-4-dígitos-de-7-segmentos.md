@@ -79,23 +79,23 @@ Además del envío de caracteres y números, el display admite **commandos espec
 | **CONTROL-2** | 0x7D | 0-127   | Idem para el dígito 2 |
 | **CONTROL-3** | 0x7E | 0-127   | Idem para el dígito 3 |
 
-### CLS
+#### CLS
 
 El **comando CLS** apaga todos los segmentos y puntos de los displays y **sitúa el cursor** en la **posición 0**. El código de comando es el **0x76**, que se corresponde con el caracter **'v'**. No hay que añadir ningún parámetro adicional
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-04.png)
 
-### LOCATE
+#### LOCATE
 
 El **comando LOCATE** sitúa el cursor en la posición pasa como argumento. Este argumento debe estar en el **rango 0-3**. El siguiente carácter/número enviado se escribirá en esta nueva posición
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-05.png)
 
-### BRIGHT
+#### BRIGHT
 
 El **comando bright** permite cambiar el **nivel de luminosidad** del display. Se le pasa como argumento el nivel de brillo, entre **0 y 255**. Un **nivel de 0** NO es apagado, sino que significa **brillo mínimo** (que es visible). Para tener el **brillo máximo** enviamos **0x7A** y **0xFF**
 
-### POINT
+###3 POINT
 
 El display incluye **6 elementos de puntuación**: 4 puntos en la parte inferior, uno en la parte superior del dígito 3 y un punto doble entre los dígitos 2 y 3. Se utilizan **6 bits** para su **visualización**, un bit para cada uno de los elementos
 
@@ -105,7 +105,7 @@ El **estado** de estos elementos se asigna con el **comando POINT** (0x77) segui
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-07.png)
 
-### CONTROL
+#### CONTROL
 
 Este comando permite **activar** los **segmentos** de cada dígito, de manera independiente. Cada segmentos está controlado por un **bit** del parámetro usado al invocar el comando de control
 
@@ -114,6 +114,8 @@ Este comando permite **activar** los **segmentos** de cada dígito, de manera in
 Existen un total de **4 comandos de control**, uno para cada dígito. Los códigos son 0x7B, 0x7C, 0x7D Y 0x7E. En este ejemplo se encienden los segmentos 0 y 3 de los dígitos inicial y final respectivamente
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/func-09.png)
+
+### Conexión a la FPGA
 
 TODO
 
