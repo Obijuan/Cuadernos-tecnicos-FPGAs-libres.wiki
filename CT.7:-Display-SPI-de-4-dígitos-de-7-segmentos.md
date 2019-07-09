@@ -208,7 +208,7 @@ def display(sp, cad):
     time.sleep(0.0002)
 ```
 
-Desde el **programa principal** sacamos la lista de dígitos 0,1,2,3 y transcurridos dos segundos el mensaje "HOLA"
+Desde el **programa principal** sacamos la lista de dígitos **0,1,2,3** y transcurridos dos segundos el mensaje **"HOLA"**
 
 ```python
 #----- Programa principal
