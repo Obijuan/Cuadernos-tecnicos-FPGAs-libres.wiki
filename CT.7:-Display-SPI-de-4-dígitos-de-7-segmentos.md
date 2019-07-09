@@ -211,6 +211,8 @@ def display(sp, cad):
 
 Desde el **programa principal** sacamos la lista de dígitos **0,1,2,3** y transcurridos dos segundos el mensaje **"HOLA"**
 
+([01-1-test-digits.py](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/Examples/01-1-test-digits.py))
+
 ```python
 #----- Programa principal
 #-- Abrir el puerto serie
@@ -264,7 +266,7 @@ TODO
 
 ## Descargas
 
-Todos los ejemplos se pueden descargar de este repositorio
+Todos los ejemplos se pueden descargar de este [repositorio](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/Examples)
 
 # Autor
 
