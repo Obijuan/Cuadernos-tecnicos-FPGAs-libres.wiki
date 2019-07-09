@@ -39,6 +39,7 @@ TODO
 * [Control desde la FPGA](#control-desde-la-fpga)
   * [Ejemplo 2: Mostrar un número constante con el pulsador](#ejemplo-2-mostrar-un-n%C3%BAmero-constante-con-el-pulsador)
   * [Ejemplo 3: Mostrar un dígito aleatorio al apretar el pulsador](#ejemplo-3-mostrar-un-d%C3%ADgito-aleatorio-al-apretar-el-pulsador)
+  * [Enviando comandos](#enviando-comandos)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
