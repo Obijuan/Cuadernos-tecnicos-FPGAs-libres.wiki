@@ -314,14 +314,15 @@ El **contador es de 4 bits**, y cuenta desde **0** hasta **9**. Los datos que se
 
 **Cargamos** el circuito y lo **probamos**. Cada vez sale un resultado diferente. En este **vídeo** se ven mis pruebas
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/1tXmuR1upvg/0.jpg)](https://www.youtube.com/watch?v=1tXmuR1upvg)
+
+## Enviando comandos
 
 TODO
 
 
 ## Roadmap
  
-* Ejemplo 3: Números "aleatorios"
 * Envío de comandos de 2 bytes
   * El bloque serialize-2x8
 * Ejemplo 4: Brillo "aleatorio"
