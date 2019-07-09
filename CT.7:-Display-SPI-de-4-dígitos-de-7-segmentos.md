@@ -37,6 +37,7 @@ TODO
     * [Sacando mensajes](#sacando-mensajes)
     * [Probando comandos](#probando-comandos)
 * [Control desde la FPGA](#control-desde-la-fpga)
+* [Mostrar un número constante con el pulsador](#ejemplo-2-mostrar-un-n%C3%BAmero-constantes-con-el-pulsador)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
