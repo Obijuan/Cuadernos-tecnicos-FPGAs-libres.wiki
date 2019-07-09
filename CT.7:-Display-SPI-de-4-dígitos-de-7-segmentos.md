@@ -101,7 +101,7 @@ El **comando LOCATE** sitúa el cursor en la posición pasa como argumento. Este
 
 El **comando bright** permite cambiar el **nivel de luminosidad** del display. Se le pasa como argumento el nivel de brillo, entre **0 y 255**. Un **nivel de 0** NO es apagado, sino que significa **brillo mínimo** (que es visible). Para tener el **brillo máximo** enviamos **0x7A** y **0xFF**
 
-###3 POINT
+### POINT
 
 El display incluye **6 elementos de puntuación**: 4 puntos en la parte inferior, uno en la parte superior del dígito 3 y un punto doble entre los dígitos 2 y 3. Se utilizan **6 bits** para su **visualización**, un bit para cada uno de los elementos
 
