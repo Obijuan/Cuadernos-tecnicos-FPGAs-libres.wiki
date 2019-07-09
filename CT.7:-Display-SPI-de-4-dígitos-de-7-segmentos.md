@@ -297,6 +297,10 @@ Vamos a hacer **ejemplos de circuitos** para utilizar el **display spi directame
 
 Este es un circuito que envía el **número 3** al display con cada **pulsación** del **botón SW1**. El número se introduce por la entrada **data** del módulo **SPI maestro** y el pulsador se conecta a **start**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/ejemplo2-01.png)
+
+En este **vídeo** lo vemos en funcionamiento. Se parte del display inicializado (nada más alimentarlo). Al **apretar 4 veces** el pulsador habrá 4 números 3 en el display. Como siempre se envía el mismo número, no se notarán cambios si se aprieta más veces
+
 [![Click to see the youtube video](http://img.youtube.com/vi/WTIGtbAwFFs/0.jpg)](https://www.youtube.com/watch?v=WTIGtbAwFFs)
 
 
