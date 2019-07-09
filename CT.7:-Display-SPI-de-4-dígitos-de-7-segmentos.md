@@ -292,7 +292,7 @@ Y en este **vídeo** se muestra la prueba en acción. **¡El display ya no tiene
 
 Vamos a hacer **ejemplos de circuitos** para utilizar el **display spi directamente** desde la **FPGA**, sin usar un ordenador externo por puerto serie. Comenzaremos usando el **módulo spi maestro** para enviar caracteres directamente
 
-### Ejemplo 2: Envío de un dígito constante
+### Ejemplo 2: Mostrar un número constantes con el pulsador
 
 TODO
 
