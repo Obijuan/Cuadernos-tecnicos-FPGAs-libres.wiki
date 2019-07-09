@@ -165,7 +165,7 @@ En este **vídeo** se muestra el funcionamiento. Desde el terminal serie se tecl
 
 [![Click to see the youtube video](http://img.youtube.com/vi/vhrYGg2keN4/0.jpg)](https://www.youtube.com/watch?v=vhrYGg2keN4)
 
-### Biblioteca de comandos en python
+### Programa en python
 
 TODO
 
