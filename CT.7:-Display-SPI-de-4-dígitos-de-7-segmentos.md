@@ -35,6 +35,7 @@ TODO
   * [Ejemplo 1: Manejo del display desde el PC](#ejemplo-1-manejo-del-display-desde-el-pc)
   * [Programas en python](#programas-en-python)
     * [Sacando mensajes](#sacando-mensajes)
+    * [Probando comandos](#probando-comandos)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
