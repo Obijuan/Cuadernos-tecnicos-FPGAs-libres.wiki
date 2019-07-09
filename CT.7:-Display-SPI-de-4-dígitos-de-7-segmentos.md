@@ -37,7 +37,7 @@ TODO
     * [Sacando mensajes](#sacando-mensajes)
     * [Probando comandos](#probando-comandos)
 * [Control desde la FPGA](#control-desde-la-fpga)
-  * [Mostrar un número constante con el pulsador](#ejemplo-2-mostrar-un-n%C3%BAmero-constantes-con-el-pulsador)
+  * [Mostrar un número constante con el pulsador](#ejemplo-2-mostrar-un-n%C3%BAmero-constante-con-el-pulsador)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
@@ -293,7 +293,11 @@ Y en este **vídeo** se muestra la prueba en acción. **¡El display ya no tiene
 
 Vamos a hacer **ejemplos de circuitos** para utilizar el **display spi directamente** desde la **FPGA**, sin usar un ordenador externo por puerto serie. Comenzaremos usando el **módulo spi maestro** para enviar caracteres directamente
 
-### Ejemplo 2: Mostrar un número constantes con el pulsador
+### Ejemplo 2: Mostrar un número constante con el pulsador
+
+[![Click to see the youtube video](http://img.youtube.com/vi/WTIGtbAwFFs/0.jpg)](https://www.youtube.com/watch?v=WTIGtbAwFFs)
+
+
 
 TODO
 
