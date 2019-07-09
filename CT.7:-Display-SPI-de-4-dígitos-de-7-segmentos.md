@@ -33,7 +33,7 @@ TODO
 * [Puesta en marcha](#puesta-en-marcha)
   * [Bloques SPI-master y Serial-SPI con Divisor](#bloques-spi-master-y-serial-spi-con-divisor)
   * [Ejemplo 1: Manejo del display desde el PC](#ejemplo-1-manejo-del-display-desde-el-pc)
-  * [Programa en python](#programa-en-python)
+  * [Programas en python](#programas-en-python)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
@@ -166,7 +166,13 @@ En este **vídeo** se muestra el funcionamiento. Desde el terminal serie se tecl
 
 [![Click to see the youtube video](http://img.youtube.com/vi/vhrYGg2keN4/0.jpg)](https://www.youtube.com/watch?v=vhrYGg2keN4)
 
-### Programa en python
+### Programas en python
+
+Una vez que nos funciona desde la **consola serie**, vamos a probar el resto de comandos desde programas en python que se ejecuten en el ordenador
+
+#### Sacando mensajes
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 TODO
 
