@@ -34,6 +34,7 @@ TODO
   * [Bloques SPI-master y Serial-SPI con Divisor](#bloques-spi-master-y-serial-spi-con-divisor)
   * [Ejemplo 1: Manejo del display desde el PC](#ejemplo-1-manejo-del-display-desde-el-pc)
   * [Programas en python](#programas-en-python)
+    * [Sacando mensajes](#sacando-mensajes)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
