@@ -312,6 +312,10 @@ Ahora en vez de introducir un número constante por data, conectamos un **contad
 
 El **contador es de 4 bits**, y cuenta desde **0** hasta **9**. Los datos que se envían por el spi son de 8 bits, por lo que los **4 bits de mayor peso** los ponemos a **0** explícitamente. Al apretarse el pulsador se hace la captura del número del contador
 
+**Cargamos** el circuito y lo **probamos**. Cada vez sale un resultado diferente. En este **vídeo** se ven mis pruebas
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 TODO
 
 
