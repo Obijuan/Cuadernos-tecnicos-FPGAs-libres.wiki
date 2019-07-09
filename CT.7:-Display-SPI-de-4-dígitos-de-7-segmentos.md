@@ -172,11 +172,74 @@ Una vez que nos funciona desde la **consola serie**, vamos a probar el resto de 
 
 #### Sacando mensajes
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+Comenzamos con un ejemplo que usa las funciones **display_cls()** y **display()** para **borrar** el display y **mostrar** una **cadena** o **una lista** de números en el display. Este es el **código** de las funciones en python
+
+```python
+import time
+import serial
+
+#-- Comandos del LCD
+CMD_CLS = 0x76
+
+#-- Poner el nombre del puerto serie aquí
+#-- En windows será COMx
+SERIAL_PORT = "/dev/ttyUSB1"
+
+#-- Borrar lo que haya en el Display
+def display_cls(sp):
+    sp.write(bytes([CMD_CLS]))
+
+    #-- Esperar a que la señal ss se ponga a 1
+    time.sleep(0.0002)
+
+#-- Sacar por el display una cadena o una lista de digitos
+def display(sp, cad):
+    for dig in cad:
+        try:
+            #-- Es una lista
+            sp.write(bytes([dig]))
+
+            #-- Es una cadena
+        except TypeError:
+            sp.write(bytes([ord(dig)]))
+
+    #-- Esperar a que la señal ss se ponga a 1
+    time.sleep(0.0002)
+```
+
+Desde el **programa principal** sacamos la lista de dígitos 0,1,2,3 y transcurridos dos segundos el mensaje "HOLA"
+
+```python
+#----- Programa principal
+#-- Abrir el puerto serie
+with serial.Serial(SERIAL_PORT, 115200) as sp:
+
+    #-- Imprimir la información del pueto serie
+    print("Puerto serie: {}".format(sp.portstr))
+
+    #-- Enviar mensaje al display
+    msg = [0, 1, 2, 3]
+    display_cls(sp)
+    display(sp, msg)
+    print("Enviado: {}".format(msg))
+
+    #-- Esperar unos segundos
+    time.sleep(2)
+
+    #-- Enviar una cadena
+    cad = "HOLA"
+    display(sp, cad)
+    print("Enviado: {}".format(cad))
+```
+
+En este **vídeo** lo vemos en funcionamiento
+
+[![Click to see the youtube video](http://img.youtube.com/vi/x_poq3VDqMA/0.jpg)](https://www.youtube.com/watch?v=x_poq3VDqMA)
+
+### Probando comandos
 
 TODO
 
-* Probando comandos con pasarela serie-SPI
 
 ## Roadmap
  
