@@ -285,7 +285,7 @@ Hacemos unas funciones de **test** que prueben el **brillo**, la **posición** d
 
 Y en este **vídeo** se muestra la prueba en acción. **¡El display ya no tiene secretos!**
 
-[![Click to see the youtube video](http://img.youtube.com/vi/v=wEUwQbna_-w/0.jpg)](https://www.youtube.com/watch?v=wEUwQbna_-w)
+[![Click to see the youtube video](http://img.youtube.com/vi/wEUwQbna_-w/0.jpg)](https://www.youtube.com/watch?v=wEUwQbna_-w)
 
 ## Roadmap
  
