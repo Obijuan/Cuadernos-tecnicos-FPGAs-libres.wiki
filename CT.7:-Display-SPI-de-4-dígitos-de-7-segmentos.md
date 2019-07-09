@@ -281,6 +281,8 @@ def display_locate(sp, pos):
     display_cmd(sp, CMD_LOCATE, pos)
 ```
 
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 TODO
 
 
