@@ -293,11 +293,11 @@ Vamos a hacer **ejemplos de circuitos** para utilizar el **display spi directame
 
 ### Ejemplo 2: Envío de un dígito constante
 
+TODO
 
 
 ## Roadmap
  
-* Ejemplo 2: Envío de un dígito constante
 * Ejemplo 3: Números "aleatorios"
 * Envío de comandos de 2 bytes
   * El bloque serialize-2x8
