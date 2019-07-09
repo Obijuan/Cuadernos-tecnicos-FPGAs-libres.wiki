@@ -303,7 +303,13 @@ En este **vídeo** lo vemos en funcionamiento. Se parte del display inicializado
 
 [![Click to see the youtube video](http://img.youtube.com/vi/WTIGtbAwFFs/0.jpg)](https://www.youtube.com/watch?v=WTIGtbAwFFs)
 
+### Ejemplo 3: Mostrar un dígito "aleatorio" al apretar el pulsador
 
+Ahora en vez de introducir un número constante por data, conectamos un **contador módulo 10** a la frecuencia de **1Mhz**. Cada vez que se aprieta el pulsador se muestra el número de ese contador por el display. No es aleatorio, pero sí nos dará esa sensación
+
+(Circuito)
+
+El **contador es de 4 bits**, y cuenta desde 0 hasta 9. Los datos que se envían por el spi son de 8 bits, por lo que los **4 bits de mayor peso** los ponemos a **0** explícitamente. Al apretarse el pulsador se hace la captura del número del contador
 
 TODO
 
