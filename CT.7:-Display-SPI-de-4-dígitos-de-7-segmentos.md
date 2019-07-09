@@ -281,14 +281,14 @@ def display_locate(sp, pos):
     display_cmd(sp, CMD_LOCATE, pos)
 ```
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+Hacemos unas funciones de **test** que prueben el **brillo**, la **posición** del cursos, los **puntos** y el acceso a los **segmentos individuales**. El **programa completo** está disponible en el repositorio: [01-2-test-cmds.py](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/Examples/01-2-test-cmds.py)
 
-TODO
+Y en este **vídeo** se muestra la prueba en acción. **¡El display ya no tiene secretos!**
 
+[![Click to see the youtube video](http://img.youtube.com/vi/v=wEUwQbna_-w/0.jpg)](https://www.youtube.com/watch?v=wEUwQbna_-w)
 
 ## Roadmap
  
-
 * Ejemplo 2: Envío de un dígito constante
 * Ejemplo 3: Números "aleatorios"
 * Envío de comandos de 2 bytes
