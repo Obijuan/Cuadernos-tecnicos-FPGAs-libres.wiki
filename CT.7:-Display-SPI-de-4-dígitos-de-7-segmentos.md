@@ -36,7 +36,7 @@ TODO
   * [Programas en python](#programas-en-python)
     * [Sacando mensajes](#sacando-mensajes)
     * [Probando comandos](#probando-comandos)
-* []()
+* [Control desde la FPGA](#control-desde-la-fpga)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
