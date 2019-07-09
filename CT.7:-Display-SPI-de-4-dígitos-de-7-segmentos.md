@@ -295,6 +295,8 @@ Vamos a hacer **ejemplos de circuitos** para utilizar el **display spi directame
 
 ### Ejemplo 2: Mostrar un número constante con el pulsador
 
+Este es un circuito que envía el **número 3** al display con cada **pulsación** del **botón SW1**. El número se introduce por la entrada **data** del módulo **SPI maestro** y el pulsador se conecta a **start**
+
 [![Click to see the youtube video](http://img.youtube.com/vi/WTIGtbAwFFs/0.jpg)](https://www.youtube.com/watch?v=WTIGtbAwFFs)
 
 
