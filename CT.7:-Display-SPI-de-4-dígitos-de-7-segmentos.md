@@ -307,9 +307,9 @@ En este **vídeo** lo vemos en funcionamiento. Se parte del display inicializado
 
 Ahora en vez de introducir un número constante por data, conectamos un **contador módulo 10** a la frecuencia de **1Mhz**. Cada vez que se aprieta el pulsador se muestra el número de ese contador por el display. No es aleatorio, pero sí nos dará esa sensación
 
-(Circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/ejemplo3-01.png)
 
-El **contador es de 4 bits**, y cuenta desde 0 hasta 9. Los datos que se envían por el spi son de 8 bits, por lo que los **4 bits de mayor peso** los ponemos a **0** explícitamente. Al apretarse el pulsador se hace la captura del número del contador
+El **contador es de 4 bits**, y cuenta desde **0** hasta **9**. Los datos que se envían por el spi son de 8 bits, por lo que los **4 bits de mayor peso** los ponemos a **0** explícitamente. Al apretarse el pulsador se hace la captura del número del contador
 
 TODO
 
