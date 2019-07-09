@@ -159,7 +159,9 @@ En la FPGA cargamos el **circuito pasarela serie-SPI**, usando un **divisor de 8
 
 Desde el **script communicator** enviamos caracteres y números. Se verán en el display 
 
-(Pantallazo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/ejemplo1-02.png)
+
+En este **vídeo** se muestra el funcionamiento. Desde el terminal serie se teclean los dígitos **01234567** (ASCII) y también se envían los números directamente en binario
 
 (Vídeo del envío de 0123-4567)
 
