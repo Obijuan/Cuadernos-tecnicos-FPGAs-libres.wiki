@@ -163,7 +163,7 @@ Desde el **script communicator** enviamos caracteres y números. Se verán en el
 
 En este **vídeo** se muestra el funcionamiento. Desde el terminal serie se teclean los dígitos **01234567** (ASCII) y también se envían los números directamente en binario
 
-(Vídeo del envío de 0123-4567)
+[![Click to see the youtube video](http://img.youtube.com/vi/vhrYGg2keN4/0.jpg)](https://www.youtube.com/watch?v=vhrYGg2keN4)
 
 ### Biblioteca de comandos en python
 
