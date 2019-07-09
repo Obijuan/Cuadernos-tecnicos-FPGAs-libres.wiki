@@ -242,6 +242,45 @@ En este **vídeo** lo vemos en funcionamiento
 
 ### Probando comandos
 
+Para probar el **resto de comandos** ampliamos las funciones. Utilizamos la función genérica **display_cmd()** que envía un **comando** y su **valor**, y a partir de ella implementamos las demás, cada una usando su própio código de comando:
+
+```python
+#-- Comandos del LCD
+CMD_CLS = 0x76
+CMD_BRIGHT = 0x7A
+CMD_LOCATE = 0x79
+CMD_POINT = 0x77
+CMD_CONTROL = 0x7B
+
+#--Enviar un comando con un argumento
+def display_cmd(sp, cod, val):
+    #-- Construir el comando
+    cmd = [cod, val]
+
+    #-- Enviar el comando
+    sp.write(bytes(cmd))
+
+    #-- Esperar a que la señal ss se ponga a 1
+    sp.flush()
+    time.sleep(0.001)
+
+#-- Establecer la intensidad del display
+def display_bright(sp, level):
+    display_cmd(sp, CMD_BRIGHT, level)
+
+#-- Visualizacion de los puntos
+def display_point(sp, state):
+    display_cmd(sp, CMD_POINT, state)
+
+#-- Acceso a segmentos individuales
+def display_control(sp, pos, state):
+    display_cmd(sp, CMD_CONTROL + pos, state)
+
+#-- Posicionar el cursor
+def display_locate(sp, pos):
+    display_cmd(sp, CMD_LOCATE, pos)
+```
+
 TODO
 
 
