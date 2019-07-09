@@ -317,6 +317,10 @@ El **contador es de 4 bits**, y cuenta desde **0** hasta **9**. Los datos que se
 
 [![Click to see the youtube video](http://img.youtube.com/vi/1tXmuR1upvg/0.jpg)](https://www.youtube.com/watch?v=1tXmuR1upvg)
 
+### Ejemplo 4: Mezclando dígitos con el comando CLS
+
+TODO
+
 ## Enviando comandos
 
 TODO
