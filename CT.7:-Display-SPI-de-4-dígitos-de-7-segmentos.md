@@ -336,7 +336,7 @@ La **transacción en el SPI** comienzo cuando se haya apretado **cualquiera de l
 
 Un **controlador** es un **circuito electrónico** que hace de **intermediario** entre un **dispositivo** y el circuito de **aplicación**. En nuestro caso el dispositivo es el **display SPI**. El controlador ofrece una **interfaz** para que otros circuitos muestren información en este display. Un ejemplo de circuito de aplicación podría ser un reloj, o un cronómetro
 
-(Dibujo: diagrama bloques sistema: dispositivo + controlador + circuito de aplicación)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-01.png)
 
 Hemos visto que el display SPI se controla mediante **comandos**. Por tanto, una de las **acciones** fundamentales que debe hacer nuestro controlador es **enviar bytes secuencialmente** al SPI. Así, por ejemplo, para llevar el cursor a la posición inicial hay que enviar dos bytes: 0x79 0x00
  
