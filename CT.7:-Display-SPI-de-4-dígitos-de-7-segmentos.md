@@ -40,7 +40,7 @@ TODO
   * [Ejemplo 2: Mostrar un número constante con el pulsador](#ejemplo-2-mostrar-un-n%C3%BAmero-constante-con-el-pulsador)
   * [Ejemplo 3: Mostrar un dígito aleatorio al apretar el pulsador](#ejemplo-3-mostrar-un-d%C3%ADgito-aleatorio-al-apretar-el-pulsador)
   * [Ejemplo 4: Mezclando dígitos con el comando CLS](#ejemplo-4-mezclando-d%C3%ADgitos-con-el-comando-cls)
-  * [Enviando comandos](#enviando-comandos)
+* [Diseñando nuestros controladores](#dise%C3%B1ando-nuestros-controladores)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
