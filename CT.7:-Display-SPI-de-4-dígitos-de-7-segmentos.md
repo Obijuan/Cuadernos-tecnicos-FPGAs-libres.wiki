@@ -347,7 +347,7 @@ Por el SPI sólo podemos hacer envíos de byte en byte. Por lo que para ejecutar
 
 En **hardware** todo funciona en **paralelo**. Es lo natural. Pero para realizar **tareas secuenciales** hay que crear mecanismos específicos. En el **sofware** es al revés: funciona **secuencialmente** de manera natural. Para tener paralelismo hay que usar mecanismos adicionales
 
-Para realizar esta **secuencialización** en nuestro controlador hardware usaremos **máquinas**, que son circuitos que realizan varias acciones, una detrás de otra. Las máquinas inicialmente están **apagaddas**. Al **arrancar** realizan las acciones y luego **terminan**
+Para realizar esta **secuencialización** en nuestro controlador hardware usaremos **máquinas**, que son circuitos que realizan varias acciones, una detrás de otra. Las máquinas inicialmente están **apagadas**. Al **arrancar** realizan las acciones y luego **terminan**
 
 ### Máquina de contar
 
