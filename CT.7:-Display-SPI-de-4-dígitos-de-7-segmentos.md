@@ -330,12 +330,9 @@ La **transacción en el SPI** comienzo cuando se haya apretado **cualquiera de l
 
 **Cargamos** el circuito y lo **probamos**. En este **vídeo** se ven las pruebas. Con SW1 aparecen números "aleatorios". En cuanto se pulsa SW2 se borra el display y el cursos se inicializa en la posición 0 (extermo izquierdo)
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/bb2SSuDWAec/0.jpg)](https://www.youtube.com/watch?v=bb2SSuDWAec)
 
-
-TODO
-
-## Enviando comandos
+## Diseñando nuestros controladores
 
 TODO
 
