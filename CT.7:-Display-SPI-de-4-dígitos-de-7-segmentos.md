@@ -326,7 +326,11 @@ Ampliamos el ejemplo anterior para incluir la **orden de CLS** de forma que al *
 
 Un **multiplexor de 2 a 1** de 8 bits selecciona el byte a enviar por el SPI: bien el comando CLS o bien el dato del contador. Esta selección depende del pulsador apretado. Mediante un **codificador de 2 a 1** obtenemos una señal a 1 cuando se aprieta CLS y 0 en el resto de casos
 
-La **transacción en el SPI** comienzo cuando se haya apretado **cualquiera de los dos pulsadores**, por eso usamos una **puerta OR** conectada a start. Si se aprietan los dos pulsadores a la vez, el codificador da prioridad al CLS
+La **transacción en el SPI** comienzo cuando se haya apretado **cualquiera de los dos pulsadores**, por eso usamos una **puerta OR** conectada a start. Si se aprietan los dos pulsadores a la vez, el codificador da **prioridad al CLS**
+
+**Cargamos** el circuito y lo **probamos**. En este **vídeo** se ven las pruebas. Con SW1 aparecen números "aleatorios". En cuanto se pulsa SW2 se borra el display y el cursos se inicializa en la posición 0 (extermo izquierdo)
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 
 TODO
