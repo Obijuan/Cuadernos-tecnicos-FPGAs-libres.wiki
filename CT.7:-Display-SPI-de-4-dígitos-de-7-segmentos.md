@@ -338,7 +338,7 @@ Un **controlador** es un **circuito electrónico** que hace de **intermediario**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-01.png)
 
-Hemos visto que el display SPI se controla mediante **comandos**. Por tanto, una de las **acciones** fundamentales que debe hacer nuestro controlador es **enviar bytes secuencialmente** al SPI. Así, por ejemplo, para llevar el cursor a la posición inicial hay que enviar dos bytes: 0x79 y 0x00
+Hemos visto que el display SPI se controla mediante **comandos**. Por tanto, una de las **operaciones** fundamentales que debe hacer nuestro controlador es **enviar bytes secuencialmente** al SPI. Así, por ejemplo, para llevar el cursor a la posición inicial hay que enviar dos bytes: 0x79 y 0x00
  
 (Dibujo. Comando LOCATE 0. Secuencializacion: 0x79 0x00)
 
