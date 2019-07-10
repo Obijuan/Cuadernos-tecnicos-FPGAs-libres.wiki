@@ -329,6 +329,8 @@ TODO
 
 ## Roadmap
  
+* Comprobar si funciona bien manteniendo siempre ss a 0. Enviar comando de 2 bytes y luego un dato, con ss a 0. Debería funcionar, pero hay que probarlo
+
 * Envío de comandos de 2 bytes
   * El bloque serialize-2x8
 * Ejemplo 4: Brillo "aleatorio"
