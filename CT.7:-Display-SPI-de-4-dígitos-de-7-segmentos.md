@@ -351,6 +351,13 @@ Para realizar esta **secuencialización** en nuestro controlador hardware usarem
 
 ### Máquina de contar
 
+La máquina más **básica** es la de **contar**. Tiene un **parámetro N** que indica el **número de acciones** secuenciales a realizar. Por cada acción se envía su **número** (empezando por cero) y un **tic por exec** para indicar la **ejecución** de esa acción
+
+(Dibujo del bloque)
+
+
+TODO
+
 La máquina más **básica** es la de **contar**. Arranca al recibir un tic por **star**t, y empieza a contar: 0, 1, 2...N-1, **emitiendo un tic** por **exec** en cada cuenta. Cuando termina envía un tic por **done**. Durante todo el funcionamiento la señal **busy** está a 1, y mientras está apagada, a 0
 
 (Dibujo bloque máquina contar)
