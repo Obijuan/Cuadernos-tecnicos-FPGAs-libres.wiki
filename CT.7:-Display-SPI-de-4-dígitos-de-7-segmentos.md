@@ -336,6 +336,12 @@ La **transacción en el SPI** comienzo cuando se haya apretado **cualquiera de l
 
 TODO
 
+(Paralelo vs secuencial)  
+(Secuencializando con máquinas)  
+(Máquina de contar)  
+(Ej. locate 0 + dos digitos)
+(Secuencializando desde memoria o desde registro)
+
 
 ## Roadmap
  
