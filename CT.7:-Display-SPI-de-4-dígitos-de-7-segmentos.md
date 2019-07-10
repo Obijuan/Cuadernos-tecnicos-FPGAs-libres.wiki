@@ -324,7 +324,10 @@ Ampliamos el ejemplo anterior para incluir la **orden de CLS** de forma que al *
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/ejemplo4-01.png)
 
-(Explicación del circuito)
+Un **multiplexor de 2 a 1** de 8 bits selecciona el byte a enviar por el SPI: bien el comando CLS o bien el dato del contador. Esta selección depende del pulsador apretado. Mediante un **codificador de 2 a 1** obtenemos una señal a 1 cuando se aprieta CLS y 0 en el resto de casos
+
+La **transacción en el SPI** comienzo cuando se haya apretado **cualquiera de los dos pulsadores**, por eso usamos una **puerta OR** conectada a start. Si se aprietan los dos pulsadores a la vez, el codificador da prioridad al CLS
+
 
 TODO
 
