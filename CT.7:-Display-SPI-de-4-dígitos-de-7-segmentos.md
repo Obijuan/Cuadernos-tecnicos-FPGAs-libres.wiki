@@ -322,7 +322,7 @@ El **contador es de 4 bits**, y cuenta desde **0** hasta **9**. Los datos que se
 
 Ampliamos el ejemplo anterior para incluir la **orden de CLS** de forma que al **apretar SW2** se realiza un **borrado del display** y el cursos se posiciona en **home**. Al **apretar SW1** se muestra en la posición del cursor el **valor del contador** de 1Mhz
 
-(Circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/ejemplo4-01.png)
 
 (Explicación del circuito)
 
