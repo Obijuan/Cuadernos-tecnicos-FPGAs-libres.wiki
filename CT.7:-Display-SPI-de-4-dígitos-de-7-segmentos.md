@@ -334,6 +334,16 @@ La **transacción en el SPI** comienzo cuando se haya apretado **cualquiera de l
 
 ## Diseñando nuestros controladores
 
+Un **controlador** es un **circuito electrónico** que hace de **intermediario** entre un **dispositivo** y el circuito. En nuestro caso el dispositivo es el **display SPI**. El controlador ofrece una **interfaz** para que otros circuitos muestren información en este display
+
+(Dibujo: diagrama bloques sistema: dispositivo + controlador + circuito usuario)
+
+Hemos visto que el display SPI se controla mediante **comandos**. Por tanto, una de las **acciones** fundamentales que debe hacer nuestro controlador es **enviar bytes secuencialmente** al SPI. Así, por ejemplo, para llevar el cursor a la posición inicial hay que enviar dos bytes: 0x79 0x00
+ 
+(Dibujo. Comando LOCATE 0. Secuencializacion: 0x79 0x00)
+
+Por el SPI sólo podemos hacer envíos de byte en byte. Por lo que para ejecutar el **comando LOCATE 0** hay que hacer **dos envíos**. Nuestro controlador deberá gestionar eso: **secuenciar** el envío de los bytes para que se envíen uno tras otro
+
 TODO
 
 (Paralelo vs secuencial)  
