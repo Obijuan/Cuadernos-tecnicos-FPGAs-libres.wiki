@@ -340,7 +340,7 @@ Un **controlador** es un **circuito electrónico** que hace de **intermediario**
 
 Hemos visto que el display SPI se controla mediante **comandos**. Por tanto, una de las **operaciones** fundamentales que debe hacer nuestro controlador es **enviar bytes secuencialmente** al SPI. Así, por ejemplo, para llevar el cursor a la posición inicial hay que enviar dos bytes: 0x79 y 0x00
  
-(Dibujo. Comando LOCATE 0. Secuencializacion: 0x79 0x00)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-02.png)
 
 Por el SPI sólo podemos hacer envíos de byte en byte. Por lo que para ejecutar el **comando LOCATE 0** hay que hacer **dos envíos**. Nuestro controlador deberá gestionar eso: **secuenciar** el envío de los bytes para que se envíen uno tras otro
 
