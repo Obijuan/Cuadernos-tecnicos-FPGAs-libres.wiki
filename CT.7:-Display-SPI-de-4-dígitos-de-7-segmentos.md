@@ -344,9 +344,22 @@ Hemos visto que el display SPI se controla mediante **comandos**. Por tanto, una
 
 Por el SPI sólo podemos hacer envíos de byte en byte. Por lo que para ejecutar el **comando LOCATE 0** hay que hacer **dos envíos**. Nuestro controlador deberá gestionar eso: **secuenciar** el envío de los bytes para que se envíen uno tras otro
 
+En **hardware** todo funciona en **paralelo**. Es lo natural. Pero para realizar **tareas secuenciales** hay que crear mecanismos específicos. En el **sofware** es al revés: funciona **secuencialmente** de manera natural. Para tener paralelismo hay que usar mecanismos adicionales
+
+Para realizar esta **secuencialización** en nuestro controlador hardware usaremos **máquinas**, que son circuitos que realizan varias acciones, una detrás de otra. Las máquinas inicialmente están **apagaddas**. Al **arrancar** realizan las acciones y luego **terminan**
+
+### Máquina de contar
+
+La máquina más **básica** es la de **contar**. Arranca al recibir un tic por **star**t, y empieza a contar: 0, 1, 2...N-1, **emitiendo un tic** por **exec** en cada cuenta. Cuando termina envía un tic por **done**. Durante todo el funcionamiento la señal **busy** está a 1, y mientras está apagada, a 0
+
+(Dibujo bloque máquina contar)
+
+Esta máquina tiene una **entrada de next** que nos permite **combinarla con otras máquinas**. Al arrancar comienza a contar por 0, pero se queda **esperando** hasta que llegue un **tic por next**. En ese momento se incrementa la cuenta, se envía un tic por exec y espera de nuevo
+
+
+
 TODO
 
-(Paralelo vs secuencial)  
 (Secuencializando con máquinas)  
 (Máquina de contar)  
 (Ej. locate 0 + dos digitos)
