@@ -358,7 +358,7 @@ La máquina más **básica** es la de **contar**. Tiene un **parámetro N** que 
 
 TODO
 
-La máquina más **básica** es la de **contar**. Arranca al recibir un tic por **star**t, y empieza a contar: 0, 1, 2...N-1, **emitiendo un tic** por **exec** en cada cuenta. Cuando termina envía un tic por **done**. Durante todo el funcionamiento la señal **busy** está a 1, y mientras está apagada, a 0
+Arranca al recibir un tic por **star**t, y empieza a contar: 0, 1, 2...N-1, **emitiendo un tic** por **exec** en cada cuenta. Cuando termina envía un tic por **done**. Durante todo el funcionamiento la señal **busy** está a 1, y mientras está apagada, a 0
 
 (Dibujo bloque máquina contar)
 
