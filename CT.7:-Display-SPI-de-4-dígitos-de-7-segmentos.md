@@ -356,10 +356,13 @@ La máquina más **básica** es la de **contar**. Tiene un **parámetro N** que 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-03.png)
 
-La máquina **NO** ejecuta los n pasos de golpe, sino de **uno a uno**. Al arrancan ejecuta el **paso 0** y se queda **esperando** que llegue un tic por su **entrada next**. Cuando llega, ejecuta el paso 1 y espera de nuevo. Así con los N-1 pasos. Cuando termina, emite un tic por **done**
+La máquina **NO** ejecuta los n pasos de golpe, sino de **uno a uno**. Al arrancan ejecuta el **paso 0** y se queda **esperando** que llegue un tic por su **entrada next**. Cuando llega, ejecuta el paso 1 y espera de nuevo. Así con los N pasos. Tras ejecutar el **paso N-1**, la máquina termina y emite un tic por **done**
 
 ### Ejemplo 5: Envío de 3 dígitos iguales
 
+Para entender el funcionamiento empezaremos haciendo un circuito que envíe **tres veces** el número **4**, por ejemplo. Hay que usar una **máquina de 3 pasos** y en cada paso se envía el **dígito 4** por el SPI. La salida **exec** la conectamos a la entrada **start** del bloque del SPI
+
+(* Circuito *)
 
 TODO
 
