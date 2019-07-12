@@ -42,6 +42,7 @@ TODO
   * [Ejemplo 4: Mezclando dígitos con el comando CLS](#ejemplo-4-mezclando-d%C3%ADgitos-con-el-comando-cls)
 * [Diseñando nuestros controladores](#dise%C3%B1ando-nuestros-controladores)
   * [Máquina de contar](#m%C3%A1quina-de-contar)
+  * [Ejemplo 5: Envío de 3 dígitos iguales](#ejemplo-5-env%C3%ADo-de-3-d%C3%ADgitos-iguales)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
