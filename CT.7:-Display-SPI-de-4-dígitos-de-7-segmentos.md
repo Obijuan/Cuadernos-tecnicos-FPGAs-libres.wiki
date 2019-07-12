@@ -355,15 +355,9 @@ La máquina más **básica** es la de **contar**. Tiene un **parámetro N** que 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-03.png)
 
+La máquina **NO** ejecuta los n pasos de golpe, sino de **uno a uno**. Al arrancan ejecuta el **paso 0** y se queda **esperando** que llegue un tic por su **entrada next**. Cuando llega, ejecuta el paso 1 y espera de nuevo. Así con los N-1 pasos. Cuando termina, emite un tic por **done**
 
-TODO
-
-Arranca al recibir un tic por **star**t, y empieza a contar: 0, 1, 2...N-1, **emitiendo un tic** por **exec** en cada cuenta. Cuando termina envía un tic por **done**. Durante todo el funcionamiento la señal **busy** está a 1, y mientras está apagada, a 0
-
-(Dibujo bloque máquina contar)
-
-Esta máquina tiene una **entrada de next** que nos permite **combinarla con otras máquinas**. Al arrancar comienza a contar por 0, pero se queda **esperando** hasta que llegue un **tic por next**. En ese momento se incrementa la cuenta, se envía un tic por exec y espera de nuevo
-
+### Ejemplo 5: Envío de 3 dígitos iguales
 
 
 TODO
@@ -375,8 +369,6 @@ TODO
 
 
 ## Roadmap
- 
-* Comprobar si funciona bien manteniendo siempre ss a 0. Enviar comando de 2 bytes y luego un dato, con ss a 0. Debería funcionar, pero hay que probarlo
 
 * Envío de comandos de 2 bytes
   * El bloque serialize-2x8
