@@ -351,9 +351,9 @@ Para realizar esta **secuencialización** en nuestro controlador hardware usarem
 
 ### Máquina de contar
 
-La máquina más **básica** es la de **contar**. Tiene un **parámetro N** que indica el **número de acciones** secuenciales a realizar. Por cada acción se envía su **número** (empezando por cero) y un **tic por exec** para indicar la **ejecución** de esa acción
+La máquina más **básica** es la de **contar**. Tiene un **parámetro N** que indica el **número de pasos** secuenciales a realizar. Por cada paso se envía su **número n** (empezando por cero) y un **tic por exec** para indicar la **ejecución** de ese paso
 
-(Dibujo del bloque)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-03.png)
 
 
 TODO
