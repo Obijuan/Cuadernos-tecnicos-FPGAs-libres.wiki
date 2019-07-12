@@ -362,7 +362,7 @@ La máquina **NO** ejecuta los n pasos de golpe, sino de **uno a uno**. Al arran
 
 Para entender el funcionamiento empezaremos haciendo un circuito que envíe **tres veces** el número **4**, por ejemplo. Hay que usar una **máquina de 3 pasos** y en cada paso se envía el **dígito 4** por el SPI. La salida **exec** la conectamos a la entrada **start** del bloque del SPI
 
-(* Circuito *)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-04.png)
 
 TODO
 
