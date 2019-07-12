@@ -374,7 +374,7 @@ La segunda vez que apretamos, aparece el último 4 y dos más al comienzo que se
 
 ### Ejemplo 6: Envío de los dígitos 5, 6 y 7
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/3bF4jKVVNKc/0.jpg)](https://www.youtube.com/watch?v=3bF4jKVVNKc)
 
 TODO
 
