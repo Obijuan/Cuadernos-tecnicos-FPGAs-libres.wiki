@@ -368,13 +368,13 @@ Al apretar el pulsador, la máquina arranca. Emite un **tic por exec** para real
 
 En total, la máquina emite **3 tics por exec**, que hacen que el **spi** haga **3 envíos del dato constante** (dígito 4). Luego termina y se apaga. Si apretamos el botón de nuevo, se envían de nuevo los dígitos. En este **vídeo** lo vemos en acción
 
-(* Video *)
+[![Click to see the youtube video](http://img.youtube.com/vi/3bF4jKVVNKc/0.jpg)](https://www.youtube.com/watch?v=3bF4jKVVNKc)
 
 La segunda vez que apretamos, aparece el último 4 y dos más al comienzo que se **sobreescriben** sobre las que ya había. Si volvemos a apretar no notamos cambio, pero se están sobreescribiendo los dígitos 4
 
 ### Ejemplo 6: Envío de los dígitos 5, 6 y 7
 
-[![Click to see the youtube video](http://img.youtube.com/vi/3bF4jKVVNKc/0.jpg)](https://www.youtube.com/watch?v=3bF4jKVVNKc)
+
 
 TODO
 
