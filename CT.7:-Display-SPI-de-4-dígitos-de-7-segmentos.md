@@ -374,12 +374,20 @@ La segunda vez que apretamos, aparece el último 4 y dos más al comienzo que se
 
 ### Ejemplo 6: Envío de los dígitos 5, 6 y 7
 
+Para enviar **números diferentes** cada vez sólo hay que añadir un **multiplexor de 4 a 1**, de 4 bits y usar la **salida n** de la **máquina de contar** para seleccionar en cada paso cuál es el **número a enviar** por el SPI. En este ejemplo enviamos 3 números: el 5, 6 y 7
 
+(Circuito)
+
+Cargamos el circuito y lo probamos. En este vídeo se muestra el funcionamiento. Cada vez que se aprieta el pulsador, se muestran los dígitos 5,6 y 7 a partir de la posición del cursor. Primero vemos 567. Si apretamos la segunda vez vemos 6775, ya que el 5 se pone en última posición y el 6 y 7 en las dos primeras
+
+(Vídeo)
+
+Al multiplexor hemos conectado números constantes, pero se podrían sustituir por registros o contadores, lo que nos permite sacar por el display números varibles.
+
+### Ejemplo 7-1: Mostrando 4 dígitos
 
 TODO
 
-(Secuencializando con máquinas)  
-(Máquina de contar)  
 (Ej. locate 0 + dos digitos)
 (Secuencializando desde memoria o desde registro)
 
