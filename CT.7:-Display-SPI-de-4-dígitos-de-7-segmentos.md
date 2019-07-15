@@ -379,11 +379,11 @@ Para enviar **números diferentes** cada vez sólo hay que añadir un **multiple
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/ejemplo6-01.png)
 
-Cargamos el circuito y lo probamos. En este vídeo se muestra el funcionamiento. Cada vez que se aprieta el pulsador, se muestran los dígitos 5,6 y 7 a partir de la posición del cursor. Primero vemos 567. Si apretamos la segunda vez vemos 6775, ya que el 5 se pone en última posición y el 6 y 7 en las dos primeras
+**Cargamos** el circuito y lo **probamos**. En este **vídeo** se muestra el funcionamiento. Cada vez que se aprieta el pulsador, se muestran los **dígitos 5,6** y **7** a partir de la posición del cursor. Primero vemos 567. Si apretamos la segunda vez vemos 6775, ya que el 5 se pone en última posición y el 6 y 7 en las dos primeras
 
 (Vídeo)
 
-Al multiplexor hemos conectado números constantes, pero se podrían sustituir por registros o contadores, lo que nos permite sacar por el display números varibles.
+Al multiplexor hemos conectado números constantes, pero se podrían sustituir por **registros** o **contadores**, lo que nos permite sacar por el display n**úmeros varibles**.
 
 ### Ejemplo 7-1: Mostrando 4 dígitos
 
