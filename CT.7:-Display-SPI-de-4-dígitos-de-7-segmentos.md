@@ -381,7 +381,7 @@ Para enviar **números diferentes** cada vez sólo hay que añadir un **multiple
 
 **Cargamos** el circuito y lo **probamos**. En este **vídeo** se muestra el funcionamiento. Cada vez que se aprieta el pulsador, se muestran los **dígitos 5,6** y **7** a partir de la posición del cursor. Primero vemos 567. Si apretamos la segunda vez vemos 6775, ya que el 5 se pone en última posición y el 6 y 7 en las dos primeras
 
-(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi/N6QaIvvYXFI/0.jpg)](https://www.youtube.com/watch?v=N6QaIvvYXFI)
 
 Al multiplexor hemos conectado números constantes, pero se podrían sustituir por **registros** o **contadores**, lo que nos permite sacar por el display n**úmeros varibles**.
 
