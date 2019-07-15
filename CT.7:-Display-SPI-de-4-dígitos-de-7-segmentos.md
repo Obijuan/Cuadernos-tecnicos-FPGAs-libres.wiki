@@ -405,11 +405,11 @@ Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en funcionamiento
 
 ### Controlador Digitos-4
 
+El controlador más básico es el **Digitos-4**, que nos permite **mostrar 4 dígitos independientes**. El bloque se encuentra en el menú **Perif/Displays/COM-1129-SparkFun/digitos-4**. Al reciber un **tic** por la entrada **view**, se capturan los dígitos de sus entradas y se muestran en el **display**
+
+(* Dibujo del bloque *)
+
 TODO
-
-(Ej. locate 0 + dos digitos)
-(Secuencializando desde memoria o desde registro)
-
 
 ## Roadmap
 
