@@ -43,6 +43,7 @@ TODO
 * [Diseñando nuestros controladores](#dise%C3%B1ando-nuestros-controladores)
   * [Máquina de contar](#m%C3%A1quina-de-contar)
   * [Ejemplo 5: Envío de 3 dígitos iguales](#ejemplo-5-env%C3%ADo-de-3-d%C3%ADgitos-iguales)
+  * [Ejemplo 6: Envío de los dígitos 5, 6 y 7](#ejemplo-6-env%C3%ADo-de-los-d%C3%ADgitos-5-6-y-7)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
