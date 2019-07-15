@@ -400,7 +400,7 @@ Cuando llega al máximo emite un **tic de overflow** y se incrementa el **contad
 
 Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en funcionamiento. **¡¡Nuestro contador manual funciona perfectamente!!**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/2h_wBTt4V2U/0.jpg)](https://www.youtube.com/watch?v=2h_wBTt4V2U)
 
 TODO
 
