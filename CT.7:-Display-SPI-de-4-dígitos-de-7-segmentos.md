@@ -407,7 +407,7 @@ Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en funcionamiento
 
 El controlador más básico es el **Digitos-4**, que nos permite **mostrar 4 dígitos independientes**. El bloque se encuentra en el menú **Perif/Displays/COM-1129-SparkFun/digitos-4**. Al reciber un **tic** por la entrada **view**, se capturan los dígitos de sus entradas y se muestran en el **display**
 
-(* Dibujo del bloque *)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-05.png)
 
 TODO
 
