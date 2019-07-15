@@ -415,6 +415,14 @@ Está diseñado a partir de los bloques que ya conocemos: una **máquina de cont
 
 Primero se envía el **comando de CLS** y luego el contenido de los **4 regitros**: 5 bytes en total. La señal de **selección del esclavo** (ss) se activa (0) con view, al comenzar, y se desactiva (1) al terminar, con done. Por **busy** se saca el estado del controlador y se emite un **tic por done** al finalizar
 
+### Ejemplo 8: Contador de 100 décimas
+
+En este **ejemplo** mostramos en los **dos dígitos** de menor peso un **contador de décimas de segundo**, de **0** a **99**. Es casi igual que el del ejemplo 7, pero usando el nuevo **bloque digitos-4** e incrementando el contador **automáticamente** cada décima de segundo (100ms)
+
+(* Circuito *)
+
+(* Vídeo *)
+
 TODO
 
 ## Roadmap
