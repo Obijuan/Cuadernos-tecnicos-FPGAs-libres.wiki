@@ -409,6 +409,12 @@ El controlador más básico es el **Digitos-4**, que nos permite **mostrar 4 dí
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-05.png)
 
+Está diseñado a partir de los bloques que ya conocemos: una **máquina de contar**, un **multiplexor 8-1** y el **SPI maestro**. Al llegar el tic de view, los dígitos se almacenan en 4 registros de 4 bits y se activa la máquina de contar, para secuencializar los comandos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-06.png)
+
+Primero se envía el **comando de CLS** y luego el contenido de los **4 regitros**: 5 bytes en total. La señal de **selección del esclavo** (ss) se activa (0) con view, al comenzar, y se desactiva (1) al terminar, con done. Por **busy** se saca el estado del controlador y se emite un **tic por done** al finalizar
+
 TODO
 
 ## Roadmap
