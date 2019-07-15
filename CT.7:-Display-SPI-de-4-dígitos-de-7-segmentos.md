@@ -383,7 +383,7 @@ Para enviar **números diferentes** cada vez sólo hay que añadir un **multiple
 
 [![Click to see the youtube video](http://img.youtube.com/vi/N6QaIvvYXFI/0.jpg)](https://www.youtube.com/watch?v=N6QaIvvYXFI)
 
-Al multiplexor hemos conectado números constantes, pero se podrían sustituir por **registros** o **contadores**, lo que nos permite sacar por el display n**úmeros varibles**.
+Al multiplexor hemos conectado números constantes, pero se podrían sustituir por **registros** o **contadores**, lo que nos permite sacar por el display **números varibles**.
 
 ### Ejemplo 7-1: Mostrando 4 dígitos
 
