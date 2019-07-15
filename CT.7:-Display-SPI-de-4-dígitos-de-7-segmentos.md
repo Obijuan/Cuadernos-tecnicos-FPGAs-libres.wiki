@@ -420,7 +420,7 @@ Primero se envía el **comando de CLS** y luego el contenido de los **4 regitros
 
 En este **ejemplo** mostramos en los **dos dígitos** de menor peso un **contador de décimas de segundo**, de **0** a **99**. Es casi igual que el del ejemplo 7, pero usando el nuevo **bloque digitos-4** e incrementando el contador **automáticamente** cada décima de segundo (100ms)
 
-(* Circuito *)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-07.png)
 
 (* Vídeo *)
 
