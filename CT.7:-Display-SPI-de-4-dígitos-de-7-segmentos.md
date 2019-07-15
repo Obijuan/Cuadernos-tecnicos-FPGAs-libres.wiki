@@ -45,6 +45,7 @@ TODO
   * [Ejemplo 5: Envío de 3 dígitos iguales](#ejemplo-5-env%C3%ADo-de-3-d%C3%ADgitos-iguales)
   * [Ejemplo 6: Envío de los dígitos 5, 6 y 7](#ejemplo-6-env%C3%ADo-de-los-d%C3%ADgitos-5-6-y-7)
   * [Ejemplo 7-1: Mostrando 4 dígitos](#ejemplo-7-1-mostrando-4-d%C3%ADgitos)
+  * [Ejemplo 7: Mostrando cuatro dígitos: Contador ](#ejemplo-7-mostrando-4-d%C3%ADgitos-contador)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
