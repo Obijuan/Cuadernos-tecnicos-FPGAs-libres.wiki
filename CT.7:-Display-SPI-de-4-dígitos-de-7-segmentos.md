@@ -390,7 +390,7 @@ Al multiplexor hemos conectado números constantes, pero se podrían sustituir p
 
 Para **mostrar números** en los **4 dígitos** sólo hay que asegurarse de **llevar el cursor a la posición 0**. Esto se puede hacer enviando el comando **LOCATE 0** (2 bytes) o bien el **comando CLS** antes del envío de los números. Si usamos **CLS**, en total habrá que enviar **5 bytes**
 
-En este ejemplo implementamos un **contador de 0 a 99** en los dígitos de menor peso del display, dejando el resto a 0. Se **incrementa** con cada **pulsación** del botón **SW1**. Con el pulsador SW2 se **pone a cero**. Como hay que enviar **5 bytes**, usamos un multiplexor de 8 a 1
+En este ejemplo implementamos un **contador de 0 a 99** en los dígitos de menor peso del display, dejando el resto a 0. Se **incrementa** con cada **pulsación** del botón **SW1**. Con el pulsador SW2 se **pone a cero**. Como hay que enviar **5 bytes**, usamos un **multiplexor de 8 a 1**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/ejemplo7-01.png)
 
