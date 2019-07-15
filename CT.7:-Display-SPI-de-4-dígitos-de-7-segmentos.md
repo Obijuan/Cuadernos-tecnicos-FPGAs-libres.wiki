@@ -386,7 +386,7 @@ Para enviar **números diferentes** cada vez sólo hay que añadir un **multiple
 
 Al multiplexor hemos conectado números constantes, pero se podrían sustituir por **registros** o **contadores**, lo que nos permite sacar por el display **números varibles**.
 
-### Ejemplo 7-1: Mostrando 4 dígitos
+### Ejemplo 7: Mostrando 4 dígitos: Contador
 
 TODO
 
