@@ -422,9 +422,18 @@ En este **ejemplo** mostramos en los **dos dígitos** de menor peso un **contado
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-07.png)
 
-(* Vídeo *)
+Este **controlador** del display nos permite usar los 4 dígitos **muy fácilmente**, sin tener que preocuparnos de los detalles de bajo nivel del SPI. Lo **cargamos** y lo **probamos**. En el **vídeo** lo vemos en acción.
 
-TODO
+[![Click to see the youtube video](http://img.youtube.com/vi/TMB3bT_zT34/0.jpg)](https://www.youtube.com/watch?v=TMB3bT_zT34)
+
+## Circuitos de usuario
+
+(TODO)
+
+* App1: Contador de eventos
+* App2: Cronómetro
+* App3: Reloj
+* App4: Calculadora hexa
 
 ## Roadmap
 
