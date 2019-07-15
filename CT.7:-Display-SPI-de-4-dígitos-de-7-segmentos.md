@@ -396,7 +396,7 @@ En este ejemplo implementamos un **contador de 0 a 99** en los dígitos de menor
 
 La **máquina de contar** (N=5) hace que se seleccionen secuencialmente los **5 bytes**, para su envío por el SPI, empezando por el CLS (0x76), después los dos dígitos 0 y por último los dos dígitos del contador. El **pulsador SW1** incrementa el dígito de menos peso del **contador** módulo 10
 
-Cuando llega al máximo emite un **tic de overflow** y se incrementa el **contador de las decenas**. La máquina hay que arrancarla cada vez que queremos que se **actualice el display**: en el **inicio** (tras el encendido), cuando hay un **incremento (SW1) y cuando se **pone a 0** (SW2). Se usa una **OR de 3 entradas**
+Cuando llega al máximo emite un **tic de overflow** y se incrementa el **contador de las decenas**. La máquina hay que arrancarla cada vez que queremos que se **actualice el display**: en el **inicio** (tras el encendido), cuando hay un **incremento** (SW1) y cuando se **pone a 0** (SW2). Se usa una **OR de 3 entradas**
 
 Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en funcionamiento. **¡¡Nuestro contador manual funciona perfectamente!!**
 
