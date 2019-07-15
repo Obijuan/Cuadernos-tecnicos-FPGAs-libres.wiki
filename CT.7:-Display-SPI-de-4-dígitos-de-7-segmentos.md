@@ -392,7 +392,7 @@ Para **mostrar números** en los **4 dígitos** sólo hay que asegurarse de **ll
 
 En este ejemplo implementamos un **contador de 0 a 99** en los dígitos de menor peso del display, dejando el resto a 0. Se **incrementa** con cada **pulsación** del botón **SW1**. Con el pulsador SW2 se **pone a cero**. Como hay que enviar **5 bytes**, usamos un multiplexor de 8 a 1
 
-(* Circuito *)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/ejemplo7-01.png)
 
 
 TODO
