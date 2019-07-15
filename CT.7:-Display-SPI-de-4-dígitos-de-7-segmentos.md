@@ -46,6 +46,7 @@ TODO
   * [Ejemplo 6: Envío de los dígitos 5, 6 y 7](#ejemplo-6-env%C3%ADo-de-los-d%C3%ADgitos-5-6-y-7)
   * [Ejemplo 7: Mostrando cuatro dígitos: Contador ](#ejemplo-7-mostrando-4-d%C3%ADgitos-contador)
   * [Controlador dígitos-4](#controlador-digitos-4)
+  * [Ejemplo 8: Contador de 100 décimas](#ejemplo-8-contador-de-100-d%C3%A9cimas)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
