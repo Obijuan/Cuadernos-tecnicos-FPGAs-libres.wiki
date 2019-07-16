@@ -426,6 +426,13 @@ Este **controlador** del display nos permite usar los 4 dígitos **muy fácilmen
 
 [![Click to see the youtube video](http://img.youtube.com/vi/TMB3bT_zT34/0.jpg)](https://www.youtube.com/watch?v=TMB3bT_zT34)
 
+TODO
+
+* Bloque inyector
+* Rehacer time-4
+* Hacer controlador digitos-full: Puntos + brillo
+* Hacer controlador segments-full (o solo segmentos...)
+
 ## Circuitos de usuario
 
 (TODO)
