@@ -454,6 +454,18 @@ Las modificaciones al controlador han sido mínimas, pero ya podemos mostrar tie
 
 #### Ejemplo 9: Minutero y segundero
 
+Como **ejemplo de uso** de este nuevo bloque vamos a hacer un **minutero** y **segundero**. Empieza en **00:00** y llega hasta **59:59**. Para mostrar la actividad, los **dos puntos parpadean** a un ritmo de **medio segundo**. Usamos **4 contadores** de 4 bits para representar los **4 dígitos**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-13.png)
+
+El circuito ya lo conocemos de los [tutoriales de FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki). Para las **unidades de segundo** y de **minuto**, se usan **contadores módulo 10**. Para las **decenas** de segundo y de minuto los contadores son **módulo 6**, ya que sólo muestran los dígitos del 0 al 5
+
+Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en acción. Si hacemos **reset**, la cuenta vuelve a empezar desde **00:00**
+
+(* Vídeo *)
+
+### Controlador Digitos-full
+
 TODO
 
 * Hacer controlador digitos-full: Puntos + brillo
