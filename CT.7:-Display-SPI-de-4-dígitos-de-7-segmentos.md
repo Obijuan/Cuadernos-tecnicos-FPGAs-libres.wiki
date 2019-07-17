@@ -443,6 +443,12 @@ En las **entradas 5** y **6** del **multiplexor 8-1** conectamos los dos nuevos 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-10.png)
 
+Por la **entrada colon** llega el estado de los dos puntos y lo inyectamos por el **bit 4** de un **bus de 8 bits** usando el **bloque inject**. Esto crea una dato de 8 bits donde todos los bits están a 0 salvo el 4 que tiene el estado. Es el **argumento** del comando POINT
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-11.png)
+
+Las modificaciones al controlador han sido mínimas, pero ya podemos mostrar tiempo :-)  Este es el **circuito completo** del nuevo controlador, que se encuentra en el **menú Perif/Displays/COM-1129-SparkFun**
+
 TODO
 
 * Bloque inyector
