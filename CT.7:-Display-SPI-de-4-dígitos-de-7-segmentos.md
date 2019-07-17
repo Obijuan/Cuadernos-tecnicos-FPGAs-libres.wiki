@@ -47,6 +47,7 @@ TODO
   * [Ejemplo 7: Mostrando cuatro dígitos: Contador ](#ejemplo-7-mostrando-4-d%C3%ADgitos-contador)
   * [Controlador dígitos-4](#controlador-digitos-4)
     * [Ejemplo 8: Contador de 100 décimas](#ejemplo-8-contador-de-100-d%C3%A9cimas)
+  * [Controlador Time-4](#controlador-time-4)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
