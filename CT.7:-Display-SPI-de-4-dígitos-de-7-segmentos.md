@@ -486,7 +486,7 @@ Todos los ejemplos se pueden descargar de este [repositorio](https://github.com/
 
 # Créditos y agradecimientos
 
-TODO
+* Logo de SParkFun: By SparkFun Electronics from Boulder, USA - SparkFun Electronics Logo, CC BY 2.0, https://commons.wikimedia.org/w/index.php?curid=67316131
 
 # Enlaces
 
