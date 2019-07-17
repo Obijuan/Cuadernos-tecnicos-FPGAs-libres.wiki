@@ -449,10 +449,12 @@ Por la **entrada colon** llega el estado de los dos puntos y lo inyectamos por e
 
 Las modificaciones al controlador han sido mínimas, pero ya podemos mostrar tiempo :-)  Este es el **circuito completo** del nuevo controlador, que se encuentra en el **menú Perif/Displays/COM-1129-SparkFun**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-12.png)
+
+#### Ejemplo 9: Minutero y segundero
+
 TODO
 
-* Bloque inyector
-* Rehacer time-4
 * Hacer controlador digitos-full: Puntos + brillo
 * Hacer controlador segments-full (o solo segmentos...)
 
