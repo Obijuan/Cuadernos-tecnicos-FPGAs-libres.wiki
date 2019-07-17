@@ -17,6 +17,9 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 | 5 | [SPI esclavo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo)  |
 | 6 | [SPI Maestro](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro)  |
 | 7 | [Display SPI de 4 dígitos de 7 segmentos](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.7:-Display-SPI-de-4-d%C3%ADgitos-de-7-segmentos)  (En construcción...) |
+
+|   |  Pendientes (no necesariamente en este orden) |
+|---|-----------------------------------------------|
 |   | Sensor capacitivo SPI CAP1188 |
 |   | I2C Esclavo |
 |   | I2C maestro |
@@ -28,4 +31,5 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 |   | Cámara SPI |
 |   | CRC  |
 |   | Máquinas |
+|   | Conversión Binario - BCD |
 
