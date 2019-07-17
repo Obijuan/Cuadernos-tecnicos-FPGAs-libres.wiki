@@ -23,5 +23,9 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 |   | Multiplexado de LEDs |
 |   | Matriz de 8x8 LEDs |
 |  | Control de entrada. Pulsadores |
-|   | Memoria Flash serie |
+|   | Memoria Flash serie SPI |
+|   | Cámara Términa SPI |
+|   | Cámara SPI |
+|   | CRC  |
+|   | Máquinas |
 
