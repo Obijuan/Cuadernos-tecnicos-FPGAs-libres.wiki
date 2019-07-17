@@ -435,8 +435,13 @@ Para mostrar **tiempo** en el display usaremos los **dos puntos** ":" como separ
 
 El **estado** para los dos puntos se introduce por **colon**. Cuando se envía un **tic por view**, además de actualizarse los dígitos se **mostrarán los dos puntos** si colon está a  **1** y se apagarán si **está a 0**. Nuestro controlador deberá enviar el comando **POINT** con el argumento adecuado
 
+La ampliación del controlador a esta nueva función es muy fácil. Sólo hay que cambiar el **parámetro N** de la **máquina de contar** para ejecutar **7 pasos**: los 5 anteriores más 2 para el envío del **comando POINT** con su argumento
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-09.png)
 
+En las **entradas 5** y **6** del **multiplexor 8-1** conectamos los dos nuevos bytes a enviar al display: el **código del comando Point**, que es un valor fijo, y su **argumento** que tiene todos los bits a 0 salvo el 4 que indica el estado de los dos puntos 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-10.png)
 
 TODO
 
