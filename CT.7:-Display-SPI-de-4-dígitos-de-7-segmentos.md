@@ -46,7 +46,7 @@ TODO
   * [Ejemplo 6: Envío de los dígitos 5, 6 y 7](#ejemplo-6-env%C3%ADo-de-los-d%C3%ADgitos-5-6-y-7)
   * [Ejemplo 7: Mostrando cuatro dígitos: Contador ](#ejemplo-7-mostrando-4-d%C3%ADgitos-contador)
   * [Controlador dígitos-4](#controlador-digitos-4)
-  * [Ejemplo 8: Contador de 100 décimas](#ejemplo-8-contador-de-100-d%C3%A9cimas)
+    * [Ejemplo 8: Contador de 100 décimas](#ejemplo-8-contador-de-100-d%C3%A9cimas)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
@@ -416,7 +416,7 @@ Está diseñado a partir de los bloques que ya conocemos: una **máquina de cont
 
 Primero se envía el **comando de CLS** y luego el contenido de los **4 regitros**: 5 bytes en total. La señal de **selección del esclavo** (ss) se activa (0) con view, al comenzar, y se desactiva (1) al terminar, con done. Por **busy** se saca el estado del controlador y se emite un **tic por done** al finalizar
 
-### Ejemplo 8: Contador de 100 décimas
+#### Ejemplo 8: Contador de 100 décimas
 
 En este **ejemplo** mostramos en los **dos dígitos** de menor peso un **contador de décimas de segundo**, de **0** a **99**. Es casi igual que el del ejemplo 7, pero usando el nuevo **bloque digitos-4** e incrementando el contador **automáticamente** cada décima de segundo (100ms)
 
@@ -425,6 +425,17 @@ En este **ejemplo** mostramos en los **dos dígitos** de menor peso un **contado
 Este **controlador** del display nos permite usar los 4 dígitos **muy fácilmente**, sin tener que preocuparnos de los detalles de bajo nivel del SPI. Lo **cargamos** y lo **probamos**. En el **vídeo** lo vemos en acción.
 
 [![Click to see the youtube video](http://img.youtube.com/vi/TMB3bT_zT34/0.jpg)](https://www.youtube.com/watch?v=TMB3bT_zT34)
+
+### Controlador Time-4
+
+Para mostrar **tiempo** en el display usaremos los **dos puntos** ":" como separador entre los dos dígitos de la izquierda y los de la derecha. Esto nos permite serparar entre **horas:minutos** ó **minutos:segundos**. El controlador **Time-4** es igual a Digitos-4, con una entrada adicional para **mostrar los dos puntos**
+
+(* Dibujo bloque *)
+
+El **estado** para los dos puntos se introduce por **colon**. Cuando se envía un **tic por view**, además de actualizarse los dígitos se **mostrarán los dos puntos** si colon está a  **1** y se apagarán si **está a 0**. Nuestro controlador deberá enviar el comando **POINT** con el argumento adecuado
+
+
+
 
 TODO
 
