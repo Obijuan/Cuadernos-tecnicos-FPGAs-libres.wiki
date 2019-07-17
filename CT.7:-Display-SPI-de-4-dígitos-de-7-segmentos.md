@@ -431,7 +431,7 @@ Este **controlador** del display nos permite usar los 4 dígitos **muy fácilmen
 
 Para mostrar **tiempo** en el display usaremos los **dos puntos** ":" como separador entre los dos dígitos de la izquierda y los de la derecha. Esto nos permite serparar entre **horas:minutos** ó **minutos:segundos**. El controlador **Time-4** es igual a Digitos-4, con una entrada adicional para **mostrar los dos puntos**
 
-(* Dibujo bloque *)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-08.png)
 
 El **estado** para los dos puntos se introduce por **colon**. Cuando se envía un **tic por view**, además de actualizarse los dígitos se **mostrarán los dos puntos** si colon está a  **1** y se apagarán si **está a 0**. Nuestro controlador deberá enviar el comando **POINT** con el argumento adecuado
 
