@@ -460,7 +460,7 @@ Como **ejemplo de uso** de este nuevo bloque vamos a hacer un **minutero** y **s
 
 El circuito ya lo conocemos de los [tutoriales de FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki). Para las **unidades de segundo** y de **minuto**, se usan **contadores módulo 10**. Para las **decenas** de segundo y de minuto los contadores son **módulo 6**, ya que sólo muestran los dígitos del 0 al 5
 
-Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en acción. Si hacemos **reset**, la cuenta vuelve a empezar desde **00:00**
+Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en acción. Lo he empezado a grabar cuando estaba por **55:38**. Si hacemos **reset**, la cuenta vuelve a empezar desde **00:00**
 
 (* Vídeo *)
 
