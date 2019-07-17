@@ -20,6 +20,9 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 
 ### Pendientes:
 
+(No necesariamente en este orden)
+
+
 | Numero  |  Título |
 |---|-----------------------------------------------|
 |   | Sensor capacitivo SPI CAP1188 |
