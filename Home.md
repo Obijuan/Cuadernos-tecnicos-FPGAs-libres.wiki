@@ -18,7 +18,9 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 | 6 | [SPI Maestro](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro)  |
 | 7 | [Display SPI de 4 dígitos de 7 segmentos](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.7:-Display-SPI-de-4-d%C3%ADgitos-de-7-segmentos)  (En construcción...) |
 
-|   |  Pendientes (no necesariamente en este orden) |
+### Pendientes:
+
+| Numero  |  Título |
 |---|-----------------------------------------------|
 |   | Sensor capacitivo SPI CAP1188 |
 |   | I2C Esclavo |
