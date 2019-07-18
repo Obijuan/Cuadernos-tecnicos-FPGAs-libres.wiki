@@ -497,12 +497,16 @@ Mediante dos pulsadores se cambia el **nivel del brillo** del display, usándose
 
 ### Controlador Char-4
 
-(Hacer controlador: Igual que digit-4++ pero con entradas de 8 bits)  
+(* Separador de 32 a 4x8 *)  
+(* Constante 0 de 6 bits *)
+
 (Dibujo bloque char-4)  
 
 TODO
 
 #### Ejemplo 11: Secuencia de texto
+
+(Circuito)
 
 TODO
 
