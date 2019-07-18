@@ -486,9 +486,13 @@ Es es el **circuito completo** del nuevo controlador. Es prácticamente igual qu
 
 #### Ejemplo 10: Contador hexadecimal de 0000 a FFFF con animación y regulación de brillo
 
-(Circuito) 
+En este **ejemplo** se implementa un **contador hexadecimal** desde **0000** a **FFFF**. Se incrementa cada **décima de segundo**. Además se realiza una **animación** en los puntos, mediante el desplazamiento de un bit a la izquierda de la entrada **pts**, comenzando con el **valor inicial 1**
 
-(Video) 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-18.png)
+
+Mediante dos pulsadores se cambia el **nivel del brillo** del display, usándose el bloque **control-brillo**. En este **vídeo** lo vemos en acción. Fijarse primero en el contador, después en la animación de los puntos y luego en el cambio de brillo con los pulsadores 
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ## Circuitos de usuario
 
