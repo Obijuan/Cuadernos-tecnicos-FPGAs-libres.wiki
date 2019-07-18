@@ -49,6 +49,7 @@ TODO
     * [Ejemplo 8: Contador de 100 décimas](#ejemplo-8-contador-de-100-d%C3%A9cimas)
   * [Controlador Time-4](#controlador-time-4)
     * [Ejemplo 9: Minutero y segundero](#ejemplo-9-minutero-y-segundero)
+  * [Controlador Dígitos-4++](#controlador-digitos-4-1)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
