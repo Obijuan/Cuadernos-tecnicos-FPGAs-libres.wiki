@@ -471,34 +471,29 @@ Este controlador nos permite visualizar **dígitos decimales** (0-9) y **hexadec
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-14.png)
 
-Ejemplo: Contador. Puntuacion variable con automaticamente. Brillo cambiable con pulsador
+(Describir la ampliación del controlador)  
 
+#### Ejemplo 10: Contador hexadecimal de 0000 a FFFF con animación y regulación de brillo
 
-TODO
+(Circuito) 
 
-* Hacer controlador digitos-full: Puntos + brillo
-* Hacer controlador segments-full (o solo segmentos...)
+(Video) 
 
 ## Circuitos de usuario
 
-(TODO)
-
-* App1: Contador de eventos
-* App2: Cronómetro
-* App3: Reloj
-* App4: Calculadora hexa
+* App4: Calculadora hexa?
 
 ## Roadmap
 
-* Envío de comandos de 2 bytes
-  * El bloque serialize-2x8
-* Ejemplo 4: Brillo "aleatorio"
-* Mezclando comandos
-* Ejemplo 5: Numeros aleatorios y "home"
-* Pensar... (TODO)
-  * Ejemplo 6: Manejo de un digito (el de mas a la derecha)
-     * cls, dato, punto, especial (? acceso a segmentos)
+* Controlador Char: Igual que digit4++ pero con cualquier carácter  (digitos de 8 bits)
+--> Ejemplo: Mostrar mensajes en el display
 
+* Controlador Segments: Igual que char, pero se controlan individualmente los segmentos (entradas de 7 bits)
+---> Animaciones de los segmentos con contador hexa de 2 dígitos
+
+* Aplicación: ¿Calculadora? ¿Consola?
+
+Sugerir: controladores mixtos
 
 ## Conclusiones
 
