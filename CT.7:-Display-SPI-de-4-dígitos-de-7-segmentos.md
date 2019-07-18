@@ -471,7 +471,7 @@ Este controlador nos permite visualizar **dígitos decimales** (0-9) y **hexadec
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-14.png)
 
-Este **controlador** tiene que enviar **9 bytes** al display en cada actualización: CLS (1 byte), el valor de los 4 dígitos, el comando LOCATE (2 bytes) y el comando BRIGHT (2 bytes). Hay que actualizar el parámetro N de la máquina para que ahora valga 9 en vez de 7
+Este **controlador** tiene que enviar **9 bytes** al display en cada actualización: CLS (1 byte), el valor de los 4 dígitos, el comando LOCATE (2 bytes) y el comando BRIGHT (2 bytes). Hay que actualizar el **parámetro N** de la **máquina de contar** para que ahora valga **9** en vez de 7
 
 (Dibujo máquina)
 
