@@ -494,9 +494,19 @@ Mediante dos pulsadores se cambia el **nivel del brillo** del display, usándose
 
 [![Click to see the youtube video](http://img.youtube.com/vi/yXowzqOBRQE/0.jpg)](https://www.youtube.com/watch?v=yXowzqOBRQE)
 
-## Circuitos de usuario
+### Controlador Char-4
 
-* App4: Calculadora hexa?
+TODO
+
+#### Ejemplo 11: xxx
+
+### Controlador Segment-4
+
+#### Ejemplo 12: xxxx
+
+## Aplicación: Calculadora hexadecimal serie
+
+TODO
 
 ## Roadmap
 
