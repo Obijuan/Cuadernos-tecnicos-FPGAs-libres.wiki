@@ -479,7 +479,9 @@ También hay que sustituir el **multiplexor** 8 a 1 por uno de **16 a 1**. Sólo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-16.png)
 
-(Dibujo del controlador final)
+Es es el **circuito completo** del nuevo controlador. Es prácticamente igual que los anteriores, pero con un multiplexor mayor y una **máquina de contar** que ejecuta más pasos.
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-17.png)
 
 #### Ejemplo 10: Contador hexadecimal de 0000 a FFFF con animación y regulación de brillo
 
