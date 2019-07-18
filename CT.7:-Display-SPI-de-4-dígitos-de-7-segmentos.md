@@ -462,9 +462,7 @@ El circuito ya lo conocemos de los [tutoriales de FPGAs libres](https://github.c
 
 Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en acción. Lo he empezado a grabar cuando estaba por **55:38**. Si hacemos **reset**, la cuenta vuelve a empezar desde **00:00**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
-(* Vídeo *)
+[![Click to see the youtube video](http://img.youtube.com/vi/0hMCnupGNxA/0.jpg)](https://www.youtube.com/watch?v=0hMCnupGNxA)
 
 ### Controlador Digitos-full
 
