@@ -477,7 +477,7 @@ Este **controlador** tiene que enviar **9 bytes** al display en cada actualizaci
 
 También hay que sustituir el **multiplexor** 8 a 1 por uno de **16 a 1**. Sólo usaremos 9 de las 16 entradas, por lo que nos **sobran 7**, que dejamos sin conectar
 
-(Dibujo mux)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-15.png)
 
 (Dibujo del controlador final)
 
