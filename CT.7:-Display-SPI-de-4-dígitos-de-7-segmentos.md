@@ -51,6 +51,7 @@ TODO
     * [Ejemplo 9: Minutero y segundero](#ejemplo-9-minutero-y-segundero)
   * [Controlador Dígitos-4++](#controlador-digitos-4-1)
     * [Ejemplo 10: Contador hexadecimal de 0000 a FFFF con aminación y regulación de brillo](#ejemplo-10-contador-hexadecimal-de-0000-a-ffff-con-animaci%C3%B3n-y-regulaci%C3%B3n-de-brillo)
+  * [Controlador Char-4](#controlador-char-4)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
