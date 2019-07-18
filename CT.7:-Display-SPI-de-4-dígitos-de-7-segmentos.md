@@ -469,7 +469,7 @@ Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en acción. Lo he
 
 Este controlador nos permite visualizar **dígitos decimales** (0-9) y **hexadecimales** (0-9, A-F), igual que los anteriores, pero además podemos activar cualquiera de los **puntos** (comando POINT) y establecer el **nivel de brillo** (comando BRIGHT)
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-14.png)
 
 Ejemplo: Contador. Puntuacion variable con automaticamente. Brillo cambiable con pulsador
 
