@@ -492,7 +492,7 @@ En este **ejemplo** se implementa un **contador hexadecimal** desde **0000** a *
 
 Mediante dos pulsadores se cambia el **nivel del brillo** del display, usándose el bloque **control-brillo**. En este **vídeo** lo vemos en acción. Fijarse primero en el contador, después en la animación de los puntos y luego en el cambio de brillo con los pulsadores 
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/yXowzqOBRQE/0.jpg)](https://www.youtube.com/watch?v=yXowzqOBRQE)
 
 ## Circuitos de usuario
 
