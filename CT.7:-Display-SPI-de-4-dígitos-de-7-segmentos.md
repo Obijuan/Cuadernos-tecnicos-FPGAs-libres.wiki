@@ -464,7 +464,14 @@ Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en acción. Lo he
 
 [![Click to see the youtube video](http://img.youtube.com/vi/0hMCnupGNxA/0.jpg)](https://www.youtube.com/watch?v=0hMCnupGNxA)
 
-### Controlador Digitos-full
+### Controlador Digitos-4++
+
+Este controlador nos permite visualizar **dígitos decimales** (0-9) y **hexadecimales** (0-9, A-F), igual que los anteriores, pero además podemos activar cualquiera de los **puntos** (comando POINT) y establecer el **nivel de brillo** (comando BRIGHT)
+
+(Dibujo)
+
+Ejemplo: Contador. Puntuacion variable con automaticamente. Brillo cambiable con pulsador
+
 
 TODO
 
