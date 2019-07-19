@@ -53,6 +53,7 @@ TODO
     * [Ejemplo 10: Contador hexadecimal de 0000 a FFFF con aminación y regulación de brillo](#ejemplo-10-contador-hexadecimal-de-0000-a-ffff-con-animaci%C3%B3n-y-regulaci%C3%B3n-de-brillo)
   * [Controlador Char-4](#controlador-char-4)
     * [Ejemplo 11: Secuencia de texto](#ejemplo-11-secuencia-de-texto)
+  * [Controlador Segment-4](#controlador-segment-4)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
