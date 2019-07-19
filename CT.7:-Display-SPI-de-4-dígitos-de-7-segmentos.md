@@ -508,6 +508,10 @@ En este ejemplo se muestra el texto "**HOLA FPGA**" animado, **moviéndose** de 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-20.png)
 
+Lo **cargamos** y lo **probamos**. En este **vídeo** se muestra en funcionamiento. La animación se ve muchísimo mejor al natural. A través de la cámara se ve un poco extraña, pero te puedes hacer una idea del funcionamiento. Lo mejor es que lo pruebes en directo ;-)
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 TODO
 
 ### Controlador Segment-4
