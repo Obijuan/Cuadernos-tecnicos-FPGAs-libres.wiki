@@ -519,9 +519,9 @@ El último controlador es el **Segment-4** que nos permite tener el **control de
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-21.png)
 
-TODO
+#### Ejemplo 12: Animación en los segmentos
 
-#### Ejemplo 12: xxxx
+
 
 ## Aplicación: Calculadora hexadecimal serie
 
