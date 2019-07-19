@@ -531,27 +531,13 @@ Como ejemplo del **controlador segment-4** usaremos **4 registros de desplazamie
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-23.png)
  
-Lo cargamos y lo probamos. En este vídeo lo vemos en acción. Con nuestro display ya podemos hacer cosas más creativas, no sólo mostrar información :-)
+Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en acción. Con nuestro display ya podemos hacer cosas más creativas, no sólo mostrar información :-)
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
-
-## Aplicación: Calculadora hexadecimal serie
-
-TODO
-
-## Roadmap
-
-* Controlador Segments: Igual que char, pero se controlan individualmente los segmentos (entradas de 7 bits)
----> Animaciones de los segmentos con contador hexa de 2 dígitos
-
-* Aplicación: ¿Calculadora? ¿Consola?
-
-Sugerir: controladores mixtos
+[![Click to see the youtube video](http://img.youtube.com/vi/pY31YsciQmo/0.jpg)](https://www.youtube.com/watch?v=pY31YsciQmo)
 
 ## Conclusiones
 
-
+Sugerir: controladores mixtos
 
 ## Descargas
 
