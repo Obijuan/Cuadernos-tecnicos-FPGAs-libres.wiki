@@ -510,9 +510,7 @@ En este ejemplo se muestra el texto "**HOLA FPGA**" animado, **moviéndose** de 
 
 Lo **cargamos** y lo **probamos**. En este **vídeo** se muestra en funcionamiento. La animación se ve muchísimo mejor al natural. A través de la cámara se ve un poco extraña, pero te puedes hacer una idea del funcionamiento. Lo mejor es que lo pruebes en directo ;-)
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
-TODO
+[![Click to see the youtube video](http://img.youtube.com/vi/K2CZURZGqJA/0.jpg)](https://www.youtube.com/watch?v=K2CZURZGqJA)
 
 ### Controlador Segment-4
 
