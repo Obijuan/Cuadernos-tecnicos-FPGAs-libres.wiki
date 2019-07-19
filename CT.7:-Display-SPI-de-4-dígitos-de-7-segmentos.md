@@ -515,6 +515,12 @@ Lo **cargamos** y lo **probamos**. En este **vídeo** se muestra en funcionamien
 
 ### Controlador Segment-4
 
+El último controlador es el **Segment-4** que nos permite tener el **control de TODOS los segmentos individuales**. Las **entradas de datos** son de **7 bits**, un bit para cada segmento. Para mostrar dígitos tendremos que usar nuestro propio **decodificador**
+
+(Dibujo de controlador) 
+
+TODO
+
 #### Ejemplo 12: xxxx
 
 ## Aplicación: Calculadora hexadecimal serie
