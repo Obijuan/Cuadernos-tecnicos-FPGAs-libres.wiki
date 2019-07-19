@@ -527,11 +527,13 @@ En su **implementación** no hay nada nuevo. Ahora hay que enviar **13 bytes**: 
 
 #### Ejemplo 12: Animación en los segmentos
 
-Como ejemplo de uso del **controlador segment-4** usaremos **4 registros de desplazamiento** de **6 bits** para generar una **animación** en cada display. Cada registro tiene un **valor inicial diferente**, con sólo 1 segmento encendido. Cada **100ms** se hacen los desplazamientos y se actualiza el display
+Como ejemplo del **controlador segment-4** usaremos **4 registros de desplazamiento** de **6 bits** para generar una **animación** en cada display. Cada registro tiene un **valor inicial diferente**, con sólo 1 segmento encendido. Cada **100ms** se hacen los desplazamientos y se actualiza el display
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-23.png)
+ 
+Lo cargamos y lo probamos. En este vídeo lo vemos en acción. Con nuestro display ya podemos hacer cosas más creativas, no sólo mostrar información :-)
 
-
-(Dibujo Circuito)
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 
 ## Aplicación: Calculadora hexadecimal serie
