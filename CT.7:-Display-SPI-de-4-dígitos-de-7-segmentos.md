@@ -522,11 +522,14 @@ El último controlador es el **Segment-4** que nos permite tener el **control de
 
 En su **implementación** no hay nada nuevo. Ahora hay que enviar **13 bytes**: 4 comandos CONTROL (2 bytes cada uno. Total 8 bytes) para enviar el estado de los segmentos a los 4 displays. El comando CLS (1 byte), el comando POINT (2 bytes) y el comando BRIGHT (2 bytes)
 
-(Dibujo controlador)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-22.png)
+
 
 #### Ejemplo 12: Animación en los segmentos
 
 Como ejemplo de uso del **controlador segment-4** usaremos **4 registros de desplazamiento** de **6 bits** para generar una **animación** en cada display. Cada registro tiene un **valor inicial diferente**, con sólo 1 segmento encendido. Cada **100ms** se hacen los desplazamientos y se actualiza el display
+
+
 
 (Dibujo Circuito)
 
