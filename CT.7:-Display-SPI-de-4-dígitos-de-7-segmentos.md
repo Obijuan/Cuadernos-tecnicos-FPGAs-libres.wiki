@@ -529,9 +529,6 @@ TODO
 
 ## Roadmap
 
-* Controlador Char: Igual que digit4++ pero con cualquier carácter  (digitos de 8 bits)
---> Ejemplo: Mostrar mensajes en el display
-
 * Controlador Segments: Igual que char, pero se controlan individualmente los segmentos (entradas de 7 bits)
 ---> Animaciones de los segmentos con contador hexa de 2 dígitos
 
