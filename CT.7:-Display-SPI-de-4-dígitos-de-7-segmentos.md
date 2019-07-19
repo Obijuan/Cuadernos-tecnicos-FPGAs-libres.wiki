@@ -504,6 +504,10 @@ El **Controlador Char-4** es igual a Digitos-4++, pero las **entradas de datos**
 
 #### Ejemplo 11: Secuencia de texto
 
+En este ejemplo se muestra el texto "**HOLA FPGA**" animado, **moviéndose** de derecha a izquierda. Se usa una **memoria** de 16 direcciones y 32 bits para almacenar los 4 bytes que se muestran en cada momento de la animación. Un **contador** recorre esta memoria, mostrando el mensaje en el display
+
+
+
 (Circuito)
 
 TODO
