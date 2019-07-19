@@ -497,8 +497,7 @@ Mediante dos pulsadores se cambia el **nivel del brillo** del display, usándose
 
 ### Controlador Char-4
 
-(* Separador de 32 a 4x8 *)  
-(* Constante 0 de 6 bits *)
+El **Controlador Char-4** es igual a Digitos-4++, pero las **entradas de datos** son de **8 bits** para poder representar **caracteres ASCII**. No se pueden mostrar todos, por la limitación de tener 7 segmentos, pero nos permite mostrar **textos simples**, además de dígitos
 
 (Dibujo bloque char-4)  
 
