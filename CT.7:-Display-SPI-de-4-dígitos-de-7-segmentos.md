@@ -517,7 +517,7 @@ Lo **cargamos** y lo **probamos**. En este **vídeo** se muestra en funcionamien
 
 El último controlador es el **Segment-4** que nos permite tener el **control de TODOS los segmentos individuales**. Las **entradas de datos** son de **7 bits**, un bit para cada segmento. Para mostrar dígitos tendremos que usar nuestro propio **decodificador**
 
-(Dibujo de controlador) 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-21.png)
 
 TODO
 
