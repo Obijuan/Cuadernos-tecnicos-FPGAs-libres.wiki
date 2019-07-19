@@ -506,9 +506,7 @@ El **Controlador Char-4** es igual a Digitos-4++, pero las **entradas de datos**
 
 En este ejemplo se muestra el texto "**HOLA FPGA**" animado, **moviéndose** de derecha a izquierda. Se usa una **memoria** de 16 direcciones y 32 bits para almacenar los 4 bytes que se muestran en cada momento de la animación. Un **contador** recorre esta memoria, mostrando el mensaje en el display
 
-
-
-(Circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/controller-20.png)
 
 TODO
 
