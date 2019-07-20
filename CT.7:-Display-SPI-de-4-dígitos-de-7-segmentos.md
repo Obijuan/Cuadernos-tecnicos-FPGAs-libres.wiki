@@ -536,7 +536,11 @@ Lo **cargamos** y lo **probamos**. En este **vídeo** lo vemos en acción. Con n
 
 ## Conclusiones
 
-Sugerir: controladores mixtos
+* Ya podemos **mostrar información** en el display SPI COM-1129 de Sparkfun, desde nuestros **circuitos de aplicación** en la FPGA. Con esto podemos hacer relojes, alarmas, contadores... y sobre todo, nos será muy útil para **depurar**
+* Tenemos disponibles **5 controladores** para usar el Display, y para **modificarlos** para desarrollar los nuestros propios
+* Estos controladores reciben la información por entradas en paralelo y envían **comandos al display**, de forma **secuencial**. Para hacer fácil esta secuencialización hemos usado la **máquina de contar**
+* Con sólo cambiar el **número de pasos** de la máquina de contar y las conexiones con el **multiplexor**, hemos sido capaces de implementar 5 controladores diferentes. Lo ideal es hacernos el controlador que necesitamos exactamente para nuestra aplicación. Así ahorramos recursos
+* Este display soporta comunicación por el **bus I2C** además del **SPI**. Esto nos será muy útil en el futuro para aprender a hacer **circuitos por el I2C**, usando este mismo display que ya tenemos dominado
 
 ## Descargas
 
