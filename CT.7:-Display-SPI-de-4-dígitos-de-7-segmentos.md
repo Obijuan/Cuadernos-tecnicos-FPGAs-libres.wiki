@@ -1,6 +1,4 @@
-![]()
-
-(En construccción...)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/Portada/CT7-portada.png)
 
 # Descripción
 
