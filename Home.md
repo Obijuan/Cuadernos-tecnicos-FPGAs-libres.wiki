@@ -16,7 +16,8 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 | 4 | [Control de LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.4:-Control-de-LEDs) |
 | 5 | [SPI esclavo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo)  |
 | 6 | [SPI Maestro](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro)  |
-| 7 | [Display SPI de 4 dígitos de 7 segmentos](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.7:-Display-SPI-de-4-d%C3%ADgitos-de-7-segmentos)  (En construcción...) |
+| 7 | [Display SPI de 4 dígitos de 7 segmentos](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.7:-Display-SPI-de-4-d%C3%ADgitos-de-7-segmentos) |
+| 8 | I2C Esclavo (En construcción...) |
 
 ### Pendientes:
 
@@ -25,9 +26,8 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 
 | Numero  |  Título |
 |---|-----------------------------------------------|
-|   | Sensor capacitivo SPI CAP1188 |
-|   | I2C Esclavo |
 |   | I2C maestro |
+|   | Sensor capacitivo SPI CAP1188 |
 |   | Multiplexado de LEDs |
 |   | Matriz de 8x8 LEDs |
 |  | Control de entrada. Pulsadores |
