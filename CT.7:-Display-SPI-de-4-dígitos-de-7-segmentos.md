@@ -14,7 +14,7 @@ TODO
 
 TODO
 
-Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT7-display-7seg-spi/Examples): TODO. También encontrarás una selección de ellos en el menú xxxxxx de Icestudio, una vez instalada y seleccionada la **colección Jedi**
+Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT7-display-7seg-spi/Examples). También encontrarás una selección de ellos en el menú **Archivo/Ejemplos/Displays/COM-1129-SparkFun/SPI/** de Icestudio, una vez instalada y seleccionada la **colección Jedi**
 
 # Contenido
 
