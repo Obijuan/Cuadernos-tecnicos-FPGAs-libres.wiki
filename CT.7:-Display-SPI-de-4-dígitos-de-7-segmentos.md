@@ -8,7 +8,7 @@ Manejo del **display** de 4 dígitos de 7 segmentos de Sparkfun, que se conecta 
 
 TODO
 
-* Colection-Jedi-v1.8.0.zip: Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/Collection-Jedi/releases) (>= 1.8.0)
+* [Colection-Jedi-v1.8.0.zip](https://github.com/FPGAwars/Collection-Jedi/archive/v1.8.0.zip): Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/Collection-Jedi/releases) (>= 1.8.0)
 
 # Ejemplos 
 
