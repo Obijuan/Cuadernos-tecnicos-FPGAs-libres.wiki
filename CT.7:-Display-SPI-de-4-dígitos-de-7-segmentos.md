@@ -56,8 +56,6 @@ TODO
   * [Controlador Segment-4](#controlador-segment-4)
     * [Ejemplo 12: Animaciones en los segmentos](#ejemplo-12-animaci%C3%B3n-en-los-segmentos)
 * [Conclusiones](#conclusiones)
-* TODO
-* [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
 * [Autor](#autor)
 * [Licencia](#licencia)
