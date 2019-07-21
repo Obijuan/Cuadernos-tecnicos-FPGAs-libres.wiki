@@ -32,6 +32,12 @@ Todos los **ejemplos** de este cuaderno técnico están en este repositorio (TOD
 
 TODO
 
+
+
+## Rearch:
+
+* I2C Wikipedia: https://en.wikipedia.org/wiki/I%C2%B2C
+
 ## Conclusiones
 
 TODO
