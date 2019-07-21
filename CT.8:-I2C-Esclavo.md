@@ -36,7 +36,16 @@ TODO
 
 ## Rearch:
 
-* I2C Wikipedia: https://en.wikipedia.org/wiki/I%C2%B2C
+* Lectura del funcionamiento básico del I2C:
+  * I2C Wikipedia: https://en.wikipedia.org/wiki/I%C2%B2C
+* Conexión por I2C del lector capacitivo al Arduino
+* Probrar ejemplo "hola mundo" de lectura del identificador del chip
+* Realizar medición con el analizador lógico
+* Sustituir el lector capacitivo por la FPGA esclava y empezar el desarrollo:
+  1. Detectar el bit de start. Encender un led indicando que se ha detectado
+  2. Detectar la dirección y mostrarla en los LEDs
+...
+
 
 ## Conclusiones
 
