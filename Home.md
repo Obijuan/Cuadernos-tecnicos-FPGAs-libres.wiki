@@ -37,4 +37,6 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 |   | CRC  |
 |   | Máquinas |
 |   | Conversión Binario - BCD |
+|   | Procesador SAP |
+|   | Intel 4004  |
 
