@@ -34,7 +34,7 @@ TODO
 
 
 
-## Rearch:
+## Research:
 
 * Lectura del funcionamiento básico del I2C:
   * I2C Wikipedia: https://en.wikipedia.org/wiki/I%C2%B2C
