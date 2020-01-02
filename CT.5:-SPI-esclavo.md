@@ -4,6 +4,15 @@
 
 Aprenderemos a hacer **periféricos por el bus SPI**, para que un maestro acceda a ellos. La comunicación maestro - periférico se implementa mediante **comandos**. Típicamente el esclavo tiene una serie de **registros**, **mapeados en direcciones de memoria**, a los que el maestro accede para leerlos o escribirlos
 
+# Vídeo
+
+* **Fecha**: 2019/Junio/14
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/BxuIXxMbLdQ/0.jpg)](https://www.youtube.com/watch?v=BxuIXxMbLdQ&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=30)
+
+
 # Colección
 
 * [Colection-Jedi-v1.6.0.zip](https://github.com/FPGAwars/Collection-Jedi/archive/v1.6.0.zip): Colección para este cuaderno técnico. Descargar e instalar 
