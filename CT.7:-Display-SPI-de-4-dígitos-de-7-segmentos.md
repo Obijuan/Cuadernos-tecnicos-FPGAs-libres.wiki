@@ -4,6 +4,18 @@
 
 Manejo del **display** de 4 dígitos de 7 segmentos de Sparkfun, que se conecta por el **SPI**. Se pone en marcha usando el puerto serie primero, y luego se desarrollan **controladores** propios para manejarlo desde nuestros **circuitos de aplicación**
 
+# Vídeo
+
+* **Fecha**: 2019/Julio/22
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/VKCdSxKfsEY/0.jpg)](https://www.youtube.com/watch?v=VKCdSxKfsEY&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=34)
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/TT8eNQ2egnw/0.jpg)](https://www.youtube.com/watch?v=TT8eNQ2egnw&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=35)
+
 # Colección
 
 * [Colection-Jedi-v1.8.0.zip](https://github.com/FPGAwars/Collection-Jedi/archive/v1.8.0.zip): Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/Collection-Jedi/releases) (>= 1.8.0)
