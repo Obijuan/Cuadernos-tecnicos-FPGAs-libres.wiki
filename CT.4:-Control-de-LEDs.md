@@ -4,6 +4,14 @@
 
 La **intensidad** del brillo de los LEDs la podemos controlar de forma analógica, usando **señales PWM**. Mediante los nuevos bloques que se muestra en este cuadernos podremos **cambiar el brillo** y generar fácilmente efectos de **fundido** y **desvanecimiento** 
 
+# Vídeo
+
+* **Fecha**: 2019/Mayo/29
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/0ybt8NOvmWs/0.jpg)](https://www.youtube.com/watch?v=0ybt8NOvmWs&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=29)
+
 # Colección
 
 [Colection-Jedi-v1.5.0.zip](https://github.com/FPGAwars/Collection-Jedi/archive/v1.5.0.zip): Colección para este cuaderno técnico. Descargar e instalar 
