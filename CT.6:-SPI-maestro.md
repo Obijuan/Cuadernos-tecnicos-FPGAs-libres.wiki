@@ -4,6 +4,19 @@
 
 Ya sabemos crear esclavos SPI. Ahora aprenderemos a hacer **maestros**, aunque de momento sólo a **nivel físico**, ya que cada periféricos tiene sus propios comandos y requiere por tanto de un controlador específico. Gracias al bloque **serial-SPI** podremos hacer pruebas fácilmente
 
+# Vídeos
+
+* **Fecha**: 2019/Julio/6
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/IkXRRDhyYJM/0.jpg)](https://www.youtube.com/watch?v=IkXRRDhyYJM&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=32)
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/Y07LXr5sB94/0.jpg)](https://www.youtube.com/watch?v=Y07LXr5sB94&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=33)
+
+
 # Colección
 
 * [Colection-Jedi-v1.7.0.zip](https://github.com/FPGAwars/Collection-Jedi/archive/v1.7.0.zip): Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/Collection-Jedi/releases) (>= 1.7.0)
