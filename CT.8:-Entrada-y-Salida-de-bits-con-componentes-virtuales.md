@@ -78,4 +78,5 @@ Todos los ejemplos se pueden descargar de este [repositorio](https://github.com/
 * [Tutorial 4: Mi primer circuito. Encendiendo un LED](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-4:-Mi-primer-circuito.-Encendiendo-un-led)
 * [Tutorial 6: Bombeando bits](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-6:-Bombeando-bits)
 * [Tutorial 8: Pines y LEDs externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos)
+* [Tutorial 9: Pulsadores y entradas](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-9:-Pulsadores-y-entradas)
 
