@@ -33,6 +33,9 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
 
 ## Introducción
 
+Para **probar nuestros** circuitos utilizamos **pulsadores**, **interruptores** y **LEDs**. Mediante los interruptores y pulsadores **inyectamos** bits desde el **exterior**. El circuito procesa la información y a través de los LEDs **visualizamos** los resultados de salida
+
+
 
 ## Conclusiones
 
