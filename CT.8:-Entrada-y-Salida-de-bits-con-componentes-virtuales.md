@@ -37,7 +37,11 @@ Para **probar nuestros** circuitos utilizamos **pulsadores**, **interruptores** 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Intro-01.png)
 
-La mayoría de las **placas** incorporan **LEDs** y **pulsadores** precisamente para hacer estas pruebas. En la placa **Alhambra II**, por dejemplo, tenemos **8 LEDs de salida** y **dos pulsadores de entrada**. Además podemos conectar Leds, pulsadores o interruptores externos, según lo que necesitemos. Todo esto lo vimos con mucho detalles en los tutoriales xxx del curso de FPGAs Libres
+La mayoría de las **placas** incorporan **LEDs** y **pulsadores** precisamente para hacer estas pruebas. En la placa **Alhambra II**, por dejemplo, tenemos **8 LEDs de salida** y **dos pulsadores de entrada**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Intro-02.png)
+
+ Además podemos **conectar** Leds, pulsadores o interruptores **externos** en los pines, según lo que necesitemos. Todo esto lo vimos con mucho detalles en los tutoriales 8, 9 y 10 del [Curso de electrónica digital para makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
 
 (Dibujo?)
 
