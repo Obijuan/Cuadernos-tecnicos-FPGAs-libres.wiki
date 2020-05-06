@@ -35,7 +35,9 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
 
 Para **probar nuestros** circuitos utilizamos **pulsadores**, **interruptores** y **LEDs**. Mediante los interruptores y pulsadores **inyectamos** bits desde el **exterior**. El circuito procesa la información y a través de los LEDs **visualizamos** los resultados de salida
 
+Los **circuitos** los diseñamos en el **ordenador**. Esto nos permite utilizar el propio ordenador para **enviar bits**, y **mostrar** los resultados devueltos en la **pantalla**, en vez de utilizar los **elementos físicos**. Así logramos disponer de todos los bits de entrada y salida que queramos, aunque en la placa **no tengamos** pines suficientes
 
+También puede ocurrir que NO tengamos a manos estos componentes físicos, o que no tengamos suficientes. En estos casos podemos utilizar los **componentes virtuales**
 
 ## Conclusiones
 
