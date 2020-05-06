@@ -76,4 +76,5 @@ Todos los ejemplos se pueden descargar de este [repositorio](https://github.com/
 * [VideoBlog: Píldoras de conocimiento](https://github.com/Obijuan/videoblog/wiki)
 * [Jedi Collection](https://github.com/FPGAwars/Collection-Jedi)
 * [Tutorial 4: Mi primer circuito. Encendiendo un LED](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-4:-Mi-primer-circuito.-Encendiendo-un-led)
+* [Tutorial 6: Bombeando bits](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-6:-Bombeando-bits)
 
