@@ -35,7 +35,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
 
 Para **probar nuestros** circuitos utilizamos **pulsadores**, **interruptores** y **LEDs**. Mediante los interruptores y pulsadores **inyectamos** bits desde el **exterior**. El circuito procesa la información y a través de los LEDs **visualizamos** los resultados de salida
 
-(Dibujo: pulsadores y switches reales como entrada + Alhambra II + LEDS de salida)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Intro-01.png)
 
 La mayoría de las **placas** incorporan **LEDs** y **pulsadores** precisamente para hacer estas pruebas. En la placa **Alhambra II**, por dejemplo, tenemos **8 LEDs de salida** y **dos pulsadores de entrada**. Además podemos conectar Leds, pulsadores o interruptores externos, según lo que necesitemos. Todo esto lo vimos con mucho detalles en los tutoriales xxx del curso de FPGAs Libres
 
