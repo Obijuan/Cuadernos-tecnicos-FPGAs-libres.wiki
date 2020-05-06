@@ -41,14 +41,11 @@ La mayoría de las **placas** incorporan **LEDs** y **pulsadores** precisamente 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Intro-02.png)
 
- Además podemos **conectar** Leds, pulsadores o interruptores **externos** en los pines, según lo que necesitemos. Todo esto lo vimos con **mucho detalle** en los **tutoriales 8**, **9** y **10** del [Curso de electrónica digital para makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
+ Además podemos **conectar** Leds, pulsadores o interruptores **externos** en los pines, según lo que necesitemos. Todo esto lo vimos con **mucho detalle** en los **tutoriales 8**, **9** y **10** del [Curso de electrónica digital para makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki). En este escenario se han conectado un pulsador y un led externos, situados en una **placa de prototipado** (protboard)
 
-(Dibujo?)
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Intro-03.png)
  
 TODO
-
-y también podemos añadirlo de externa
 
 Los **circuitos** los diseñamos en el **ordenador**. Esto nos permite utilizar el propio ordenador para **enviar bits**, y **mostrar** los resultados devueltos en la **pantalla**, en vez de utilizar los **elementos físicos**. Así logramos disponer de todos los bits de entrada y salida que queramos, aunque en la placa **no tengamos** pines suficientes
 
