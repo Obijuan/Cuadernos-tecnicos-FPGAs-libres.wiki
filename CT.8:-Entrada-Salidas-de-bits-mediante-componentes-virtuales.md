@@ -1,0 +1,64 @@
+![]()
+
+# Descripción
+
+
+
+# Vídeo
+
+* **Fecha**: 
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+# Colección
+
+* Colection-Jedi-v1.x.0.zip: Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/Collection-Jedi/releases) (>= 1.x.0)
+
+# Ejemplos 
+
+Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT7-display-7seg-spi/Examples). También encontrarás una selección de ellos en el menú **Archivo/Ejemplos/Displays/COM-1129-SparkFun/SPI/** de Icestudio, una vez instalada y seleccionada la **colección Jedi**
+
+# Contenido
+
+* [Introducción](#introducci%C3%B3n)
+* TODO
+* [Conclusiones](#conclusiones)
+* [Descargas](#descargas)
+* [Autor](#autor)
+* [Licencia](#licencia)
+* [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
+* [Enlaces](#enlaces)
+
+## Introducción
+
+
+## Conclusiones
+
+TODO
+
+## Descargas
+
+Todos los ejemplos se pueden descargar de este [repositorio](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT7-display-7seg-spi/Examples)
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/logos-urjc-gsyc-peloto.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Créditos y agradecimientos
+
+* TODO
+# Enlaces
+
+* [Icestudio, Nigthly builds](https://icestudio.io/)
+* [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
+* [VideoBlog: Píldoras de conocimiento](https://github.com/Obijuan/videoblog/wiki)
+* [Jedi Collection](https://github.com/FPGAwars/Collection-Jedi)
+
