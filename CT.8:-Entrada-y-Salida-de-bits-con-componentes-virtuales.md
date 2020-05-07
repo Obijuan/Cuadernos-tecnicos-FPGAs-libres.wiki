@@ -71,7 +71,8 @@ TODO
 
 ### Ejemplo 1: Encendiendo un LED físico y otro virtual
 
-
+([01-LED-real-virt.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/01-LED-real-virt.ice))
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej01-1.png)
 
 (Colección LOVE-FPGA)
 
