@@ -61,8 +61,17 @@ Las entradas llegan a nuestros circuitos a través del **pin tx** de **puerto se
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Intro-05.png)
 
+## Componentes virtuales
 
-## Encendiendo un LED virtual
+TODO
+
+## LEDs virtuales
+
+TODO
+
+### Ejemplo 1: Encendiendo un LED físico y otro virtual
+
+
 
 (Colección LOVE-FPGA)
 
