@@ -61,6 +61,10 @@ Las entradas llegan a nuestros circuitos a través del **pin tx** de **puerto se
 
 (Dibujo interior FPGA?)
 
+(Colección LOVE-FPGA)
+
+## Encendiendo un LED virtual
+
 TODO
 
 
