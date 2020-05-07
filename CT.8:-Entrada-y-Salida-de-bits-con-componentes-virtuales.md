@@ -57,13 +57,14 @@ Los **circuitos** los diseñamos en el **ordenador**. Esto nos permite utilizar 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Intro-04.png)
 
-Las entradas llegan a nuestros circuitos a través del **pin tx** de **puerto serie** (1 pin) donde un **componente hardware** obtiene los bits como si hubiesen sido producidos por interruptores o pulsadores. Los **bits de salida** se envía de vuelta al pc también por el puerto serie (pin rx). En nuestros circuitos incorporamos otro bloque hardware que realiza esta función de **transmisión al PC**
+Las entradas llegan a nuestros circuitos a través del **pin tx** de **puerto serie** donde un **componente hardware de interfaz** obtiene los bits como si hubiesen sido producidos por interruptores o pulsadores físicos. Los **bits de salida** se envía de vuelta al pc también por el puerto serie, a través del **pin rx**, mediante otro** bloque hardware de interfaz**
 
-(Dibujo interior FPGA?)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Intro-05.png)
 
-(Colección LOVE-FPGA)
 
 ## Encendiendo un LED virtual
+
+(Colección LOVE-FPGA)
 
 TODO
 
