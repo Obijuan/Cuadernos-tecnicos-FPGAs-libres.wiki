@@ -61,6 +61,9 @@ Las entradas llegan a nuestros circuitos a través del **pin tx** de **puerto se
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Intro-05.png)
 
+Puedes encontrar más información sobre el **manejo del puerto serie** en el [tutorial 30 del curso de Electrónica digital con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie)
+
+
 ## Componentes virtuales
 
 TODO
