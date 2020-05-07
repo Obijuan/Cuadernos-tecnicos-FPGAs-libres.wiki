@@ -1,10 +1,14 @@
+TODO
+
 ![]()
 
 # Descripción
 
-
+TODO
 
 # Vídeo
+
+TODO
 
 * **Fecha**: 
 
@@ -14,9 +18,13 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 # Colección
 
+TODO
+
 * Colection-Jedi-v1.x.0.zip: Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/Collection-Jedi/releases) (>= 1.x.0)
 
 # Ejemplos 
+
+TODO
 
 Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT7-display-7seg-spi/Examples). También encontrarás una selección de ellos en el menú **Archivo/Ejemplos/Displays/COM-1129-SparkFun/SPI/** de Icestudio, una vez instalada y seleccionada la **colección Jedi**
 
