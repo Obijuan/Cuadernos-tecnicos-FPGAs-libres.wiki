@@ -114,8 +114,18 @@ Por su entrada **bit** se introduce el **estado del LED**: un 1 para **encender*
 
 Vamos a encender nuestro primer **LED virtual**. Lo hacemos de forma muy parecido a cómo encendimos nuestro primer LED real en el [Tutorial 4](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-4:-Mi-primer-circuito.-Encendiendo-un-led): Conectar un bit constante **1** a su entrada
 
+En este ejemplo encedemos el **LED0** (real) y el **LED virtual** asociado a la variable booleana **a**
+
 ([01-LED-real-virt.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/01-LED-real-virt.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej01-1.png)
+
+La **constante 1** la conectamos directamente a la **entrada bi**t del bloque **LEDx1**, y su **salida tx** al pin TX de la FPGA. Establecemos el **nombre de la varaible booleana** poniendo **"a"** (entre comillas) en la caja de entrada de parámetros. Es importante hacer notas que este nombre **sólo** puede contener un **único carácter**
+
+**Sintetizamos** y **cargamos** el ejemplo en la placa. Veremos cómo el **LED real** (LED0) se **enciende**, como era de esperar
+
+(Foto)
+
+
 
 (Colección LOVE-FPGA)
 
