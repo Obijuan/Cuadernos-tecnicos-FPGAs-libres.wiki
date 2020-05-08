@@ -112,6 +112,8 @@ Por su entrada **bit** se introduce el **estado del LED**: un 1 para **encender*
 
 ### Ejemplo 1: Encendiendo un LED físico y otro virtual
 
+Vamos a encender nuestro primer **LED virtual**. Lo hacemos de forma muy parecido a cómo encendimos nuestro primer LED real en el [Tutorial 4](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-4:-Mi-primer-circuito.-Encendiendo-un-led): Conectar un bit constante **1** a su entrada
+
 ([01-LED-real-virt.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/01-LED-real-virt.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej01-1.png)
 
