@@ -128,7 +128,7 @@ La **constante 1** la conectamos directamente a la **entrada bi**t del bloque **
 
 Para **comprobar** el **LED virtual** utilizaremos **diferentes partes software**, que iremos analizando en los siguientes apartados
 
-### LED virtual en la consola serie 
+#### LED virtual en la consola serie 
 
 TODO
 
