@@ -142,7 +142,7 @@ Por tanto, para **comprobar** su funcionamiento, basta con **abrir** un **termin
 
 A partir de la **versión 5.1-200403** de **Icestudio** (nithtly build) tenemos acceso a un **terminal serie** integrado. Vamos a usarlo para comprobar el ejemplo 1. Pinchamos en el **icono del menú** situado en la parte **inferior izquierda**
 
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-04.png)
 
 TODO
 
