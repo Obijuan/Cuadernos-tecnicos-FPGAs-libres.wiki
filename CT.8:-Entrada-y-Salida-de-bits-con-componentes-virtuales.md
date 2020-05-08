@@ -148,6 +148,10 @@ Se despliega el menú. **Pinchamos** en la opción que pone **Serial Term**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-05.png)
 
+Aparece una ventana nueva para configurar los parámetros de la conexión. Ya están configurados con los valores correctos por defecto. Pinchamos en el botón de **Reload Serial Devices**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-06.png)
+
 TODO
 
 
