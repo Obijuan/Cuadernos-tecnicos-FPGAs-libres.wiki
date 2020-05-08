@@ -101,6 +101,8 @@ Las entradas y las salidas son independientes. Por ello, si tenemos un interrupt
 
 ## LEDs virtuales
 
+Los **LEDs virtuales** son componentes de ***salida**: sacan la información de la FPGA hacia el PC. Están asociados a **variables booleanas de salida**
+
 TODO
 
 ### Ejemplo 1: Encendiendo un LED físico y otro virtual
