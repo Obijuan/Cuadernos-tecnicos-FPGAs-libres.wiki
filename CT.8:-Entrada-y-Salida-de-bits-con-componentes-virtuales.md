@@ -71,6 +71,10 @@ Los elementos que **reemplazan** a los **interruptores**, **pulsadores** y **LED
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/comp-virt-01.png)
 
+Cada **componente virtual** tienes **dos partes**, una **software** que se aloja en el **PC** y otra **hardware** que está dentro de la **FPGA**. Para su parte software típicamente usaremos una **representacion gráfica** que es interactiva. Usando el teclado o el ratón accionamos el componente, pero también podemos hacer que esta representación sea simplemente texto ASCII, visible desde un terminal serie de comunicaciones. O de forma general, podemos usar un programa hecho por nosotros (en python, c , Javascript...) para definir su comportamiento
+
+La parte hardware son bloques de Icestudio que incluimos en nuesrtos circuitos 
+
 TODO
 
 
