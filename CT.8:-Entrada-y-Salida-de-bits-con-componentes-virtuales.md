@@ -31,6 +31,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)
+* [Componentes virtuales](#componentes-virtuales)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
