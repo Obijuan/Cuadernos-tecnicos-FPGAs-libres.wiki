@@ -134,6 +134,10 @@ El componente **LEDx1** lo que hace es **enviar** el **estado del LED** por el *
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-02.png)
 
+En el caso del ejemplo 1, el nombre de la variable que hemos usado es **a** y su valor **1**. Al arrancar el circuito se enviará la cadena "a1/n", donde /n es el carácter ASCII 10
+
+(Dibujo)
+
 Por tanto, para **comprobar** su funcionamiento, basta con **abrir** un **terminal de comunicaciones serie**, configurarlo a 115200 baudios, y apretar el **botón de reset** del circuito
 
 TODO
