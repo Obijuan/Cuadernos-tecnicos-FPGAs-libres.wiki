@@ -66,6 +66,8 @@ Puedes encontrar más información sobre el **manejo del puerto serie** en el [t
 
 ## Componentes virtuales
 
+Los elementos que **reemplazan** a los **interruptores**, **pulsadores** y **LEDs** los denominamos **componentes virtuales**
+
 TODO
 
 ## LEDs virtuales
