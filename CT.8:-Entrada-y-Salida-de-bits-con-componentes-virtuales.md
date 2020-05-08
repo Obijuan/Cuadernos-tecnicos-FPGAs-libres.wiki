@@ -132,7 +132,7 @@ Para **comprobar** el **LED virtual** utilizaremos **diferentes partes software*
 
 El componente **LEDx1** lo que hace es **enviar** el **estado del LED** por el **puerto serie**, a la velocidad de **115200 baudios**. El **formato** del paquete enviado está formado por **3 caracteres**: El **nombre** de la variable booleana (una letra), el **valor** de esa variable (0/1) y el carácter de **fin de línea** (/n)
 
-(Dibujo del formato del paquete)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-02.png)
 
 Por tanto, para **comprobar** su funcionamiento, basta con **abrir** un **terminal de comunicaciones serie**, configurarlo a 115200 baudios, y apretar el **botón de reset** del circuito
 
