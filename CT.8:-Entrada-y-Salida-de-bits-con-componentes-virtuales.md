@@ -35,7 +35,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Variables booleanas](#variables-booleanas)
 * [LEDs virtuales](#leds-virtuales)
   * [Ejemplo 1: encendiendo un LED físico y otro virtual](#ejemplo-1-encendiendo-un-led-f%C3%ADsico-y-otro-virtual)  
-    [Led Virtual en la consola serie](#led-virtual-en-la-consola-serie)  
+    * [Led Virtual en la consola serie](#led-virtual-en-la-consola-serie)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
