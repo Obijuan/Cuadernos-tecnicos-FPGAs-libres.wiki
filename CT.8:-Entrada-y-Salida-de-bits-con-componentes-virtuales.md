@@ -69,10 +69,9 @@ Puedes encontrar más información sobre el **manejo del puerto serie** en el [t
 
 Los elementos que **reemplazan** a los **interruptores**, **pulsadores** y **LEDs** los denominamos **componentes virtuales**. En este cuaderno técnico usaremos los **tres componentes virtuales disponibles** en la [colección LOVE-FPGA](https://github.com/FPGAwars/LOVE-FPGA-Collection) versión **0.1.0**: **pulsadores**, **interruptores** y **LEDs**. Todos ellos son elementos que manejan **1 bit**:
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/comp-virt-01.png)
 
-(Tabla??)
-(Dibujo bloques)
+TODO
 
 
 ## LEDs virtuales
