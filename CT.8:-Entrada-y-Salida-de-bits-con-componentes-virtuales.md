@@ -103,7 +103,7 @@ Las entradas y las salidas son independientes. Por ello, si tenemos un interrupt
 
 Los **LEDs virtuales** son componentes de **salida**: sacan la información de la FPGA hacia el PC. Están asociados a **variables booleanas de salida**
 
-El **bloque básico** para trabajar con un **único LED **se encuentra en la colección LOVE-FPGA en el menú **Outputs/LEDx1/LEDx1**
+El **bloque básico** para trabajar con un **único LED** se encuentra en la colección LOVE-FPGA en el menú **Outputs/LEDx1/LEDx1**
 
 (Dibujo)
 
