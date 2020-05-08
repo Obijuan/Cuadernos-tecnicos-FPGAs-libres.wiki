@@ -108,9 +108,7 @@ El **bloque básico** para trabajar con un **único LED** se encuentra en la col
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-01.png)
 
-Por su entrada **bit** se introduce el **estado del LED**: un 1 para **encender** y un 0 para **apagarlo**, igual que un led real. Tiene una única salida que se conecta al **pin TX** del **puerto serie**, para que la información la reciba el PC. Como **parámetro** se especifica el nombre de la **variable booleana de salida** a la que está asociado ese LED
-
-TODO
+Por su entrada **bit** se introduce el **estado del LED**: un 1 para **encender** y un 0 para **apagarlo**, igual que un led real. Tiene una única salida que se conecta al **pin TX** del **puerto serie**, para que la información la reciba el PC. Como **parámetro** se especifica el nombre de la **variable booleana de salida** a la que está asociado ese **LED**
 
 ### Ejemplo 1: Encendiendo un LED físico y otro virtual
 
