@@ -121,13 +121,13 @@ En este ejemplo encedemos el **LED0** (real) y el **LED virtual** asociado a la 
 
 La **constante 1** la conectamos directamente a la **entrada bi**t del bloque **LEDx1**, y su **salida tx** al pin TX de la FPGA. Establecemos el **nombre de la varaible booleana** poniendo **"a"** (entre comillas) en la caja de entrada de parámetros. Es importante hacer notas que este nombre **sólo** puede contener un **único carácter**
 
-**Sintetizamos** y **cargamos** el ejemplo en la placa. Veremos cómo el **LED real** (LED0) se **enciende**, como era de esperar
+**Sintetizamos** y **cargamos** el ejemplo en la placa. Veremos cómo el **LED real** (LED0) se **enciende**, como era de esperar 
 
 (Foto)
 
+Para **comprobar** el **LED virtual** utilizaremos **diferentes partes software**, que iremos analizando en los siguientes apartados
 
-
-(Colección LOVE-FPGA)
+### LED virtual en la consola serie 
 
 TODO
 
