@@ -144,6 +144,10 @@ A partir de la **versión 5.1-200403** de **Icestudio** (nithtly build) tenemos 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-04.png)
 
+Se despliega el menú. **Pinchamos** en la opción que pone **Serial Term**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-05.png)
+
 TODO
 
 
