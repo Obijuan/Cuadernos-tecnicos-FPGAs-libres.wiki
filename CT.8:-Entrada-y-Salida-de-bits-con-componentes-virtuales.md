@@ -105,7 +105,7 @@ Los **LEDs virtuales** son componentes de **salida**: sacan la información de l
 
 El **bloque básico** para trabajar con un **único LED** se encuentra en la colección LOVE-FPGA en el menú **Outputs/LEDx1/LEDx1**
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-01.png)
 
 TODO
 
