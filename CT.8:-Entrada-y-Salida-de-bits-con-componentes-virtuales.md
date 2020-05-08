@@ -134,11 +134,15 @@ El componente **LEDx1** lo que hace es **enviar** el **estado del LED** por el *
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-02.png)
 
-En el caso del ejemplo 1, el nombre de la variable que hemos usado es **a** y su valor **1**. Al arrancar el circuito se enviará la cadena "a1/n", donde /n es el carácter ASCII 10
+En el caso del **ejemplo 1**, el nombre de la variable que hemos usado es **a** y su valor **1** (encender el LED). Al arrancar el circuito se enviará la cadena "a1/n", donde /n es el carácter ASCII 10
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-03.png)
 
-Por tanto, para **comprobar** su funcionamiento, basta con **abrir** un **terminal de comunicaciones serie**, configurarlo a 115200 baudios, y apretar el **botón de reset** del circuito
+Por tanto, para **comprobar** su funcionamiento, basta con **abrir** un **terminal de comunicaciones serie**, configurarlo a 115200 baudios, y apretar el **botón de reset** del circuito. Nos aparecerá la cadena "a1"
+
+A partir de la **versión 5.1-200403** de **Icestudio** (nithtly build) tenemos acceso a un **terminal serie** integrado. Vamos a usarlo para comprobar el ejemplo 1. Pinchamos en el **icono del menú** situado en la parte **inferior izquierda**
+
+
 
 TODO
 
