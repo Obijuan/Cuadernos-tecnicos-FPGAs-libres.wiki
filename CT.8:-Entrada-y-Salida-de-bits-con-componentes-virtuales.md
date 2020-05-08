@@ -79,12 +79,23 @@ Para su **parte software** típicamente usaremos una **representacion gráfica**
 
 La **parte hardware** son **bloques de Icestudio** que incluimos en nuestros circuitos. En las siguientes secciones los veremos con más detalles. En esta figura se muestra una **panorámica** general de los **componentes virtuales** y sus dos **partes**:
 
- 
-
 TODO
 
-(Dibujo entre elementos virtual y bloques icestudio?)
+(Dibujo entre elementos virtual y bloques icestudio?). A la espera de tener los bloques finales
 
+### Variables booleanas
+
+Los **componentes virtuales** que usaremos en este cuaderno técnicos son de **1 bit**: sólo pueden estar en dos estados: encendido (1) y apagado (0). Cada componente virtual está **asociado** a una **variable booleana** que denotaremos mediante **una única letra**. Típicamente usaremos **a**, **b**, **c**, etc.
+
+(Dibujo pulsador con su variable booleana)
+
+Estos nombres de las varaibles son muy importante ya que son el **mecanismo** para establecer **la relación** entre **la parte software** y la **parte hardware** del componente virtual
+
+(Dibujo con la relación entre las partes de un switch y un led virtuales)
+
+Las entradas y las salidas son independientes. Por ello, si tenemos un interruptor asociado a la variable booleana a, es posible tener un led asociado a otra variable booleana de salida llamada a. No hay interferencia, ya que son canales independientes
+
+(Dibujo de un switch y un led asociados a las variables a y a)
 
 ## LEDs virtuales
 
