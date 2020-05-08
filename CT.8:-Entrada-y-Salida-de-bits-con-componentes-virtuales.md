@@ -158,6 +158,8 @@ En la siguiente ventana elejimos el **dispositivo serie** asociado a **nuestra p
 
 Pinchamos en **Connect**. Nos aparece una ventana con el **terminal serie**, en negro, sin ningún carácter en su interior
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-08.png)
+
 TODO
 
 
