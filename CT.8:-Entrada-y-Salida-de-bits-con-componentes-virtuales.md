@@ -123,7 +123,7 @@ La **constante 1** la conectamos directamente a la **entrada bi**t del bloque **
 
 **Sintetizamos** y **cargamos** el ejemplo en la placa. Veremos cómo el **LED real** (LED0) se **enciende**, como era de esperar 
 
-(Foto)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej01-2.jpg)
 
 Para **comprobar** el **LED virtual** utilizaremos **diferentes partes software**, que iremos analizando en los siguientes apartados
 
