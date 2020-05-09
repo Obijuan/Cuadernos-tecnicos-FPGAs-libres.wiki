@@ -274,8 +274,12 @@ En este **vídeo** vemos las pruebas del funcionamiento
 
 ### Ejemplo 4: Encendiendo el LED con pulsador real
 
+Como último ejemplo de manejo de un **único LED virtual** vamos a utilizar **un pulsador real** para encender y apagar tanto el LED virtual como el LED real
+
 ([04-LED-virtual-pulsador-real.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/04-LED-virtual-pulsador-real.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej04-1.png)
+
+
 
 TODO
 
