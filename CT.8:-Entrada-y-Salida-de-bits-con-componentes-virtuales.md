@@ -281,7 +281,7 @@ Como último ejemplo de manejo de un **único LED virtual** vamos a utilizar **u
 
 Al verlo en el **terminal**, inicialmente aparece el mensaje **a0** tras hacer un reset. Si apretamos sale **a1** y al soltar el pulsador aparece otra vez a0. En el **panel web** directametne vemos cómo se enciende el LED virtual al apretar el pulsador y cómo se apaga al soltarlo. En este **vídeo** demos la **demostración**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/ldtY2pA4crM/0.jpg)](https://www.youtube.com/watch?v=ldtY2pA4crM)
 
 ### Ejemplo 5: Dos LEDs alternantes
 
