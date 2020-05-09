@@ -213,10 +213,7 @@ Se nos abrirá de nuevo el navegador, en la misma página de configuración. Aho
 
 Este **proceso de configuración**, que **sólo hay que hacerlo la primera vez**, se muestra en este **vídeo**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
-(TODO)
-
+[![Click to see the youtube video](http://img.youtube.com/vi/2EeAGieWyEI/0.jpg)](https://www.youtube.com/watch?v=2EeAGieWyEI)
 
 Para acceder al **puerto serie**, primero tenemos que **abrirlo** pinchando en **Connect**. Esto es obligatorio siempre, porque por motivos de seguridad, el navegador no deja acceder al puerto serie a los programas en javascript, sin nuestro consentimiento
 
