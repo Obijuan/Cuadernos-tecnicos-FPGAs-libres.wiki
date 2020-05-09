@@ -274,6 +274,9 @@ En este **vídeo** vemos las pruebas del funcionamiento
 
 ### Ejemplo 4: Encendiendo el LED con pulsador real
 
+([04-LED-virtual-pulsador-real.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/04-LED-virtual-pulsador-real.ice))
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej04-1.png)
+
 TODO
 
 ### Ejemplo 5: Dos LEDs alternantes
