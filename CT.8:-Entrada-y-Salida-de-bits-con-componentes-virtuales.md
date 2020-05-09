@@ -40,6 +40,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Ejemplo 2: Cambiando la variable booleana](#ejemplo-2-cambiando-la-variable-booleana)  
   * [Ejemplo 3: LED parpadeante](#ejemplo-3-led-parpadeante)  
   * [Ejemplo 4: Encendiendo el LED con pulsador real](#ejemplo-4-encendiendo-el-led-con-pulsador-real)  
+  * [Ejemplo 5: Dos LEDs alternantes](#ejemplo-5-dos-leds-alternantes)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
