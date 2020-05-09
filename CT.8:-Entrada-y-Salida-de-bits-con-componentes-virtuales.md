@@ -286,6 +286,16 @@ Al verlo en el **terminal**, inicialmente aparece el mensaje **a0** tras hacer u
 
 ### Ejemplo 5: Dos LEDs alternantes
 
+Empezamos los experimentos con **dos LEDs virtuales**. Los haremos **parpadear alternativamente**, en paralelo con **dos LEDs reales**. Los LEDs están asociados a las **variables booleanas** de salida **a** y **b**
+
+Para conectar dos LEDs virtuales fácilmente usamos el **componente LEDx2**, que se encuentra en **Output/LEDx2/LEDx2**
+
+(Dibujo esquema)
+
+(pantallazo terminal)
+
+(vídeo youtube)
+
 TODO
 
 ### Ejemplo 6: Contador de 4bits en los LEDs
