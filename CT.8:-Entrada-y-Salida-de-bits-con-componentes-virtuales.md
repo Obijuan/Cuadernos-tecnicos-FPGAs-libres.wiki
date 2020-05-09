@@ -227,6 +227,34 @@ Ya estamos conectados. Ahora si pulsamos el botón de reset en la placa (y tenem
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-18.png)
 
+En este **vídeo** se muestra el proceso
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Ejemplo 2: Cambiando la variable booleana
+
+(idem que el ejemplo 1, pero cambiando la variable booleana a por b)
+
+TODO
+
+### Ejemplo 3: LED parpadeante
+
+TODO
+
+### Ejemplo 4: Encendiendo el LED con pulsador real
+
+TODO
+
+### Ejemplo 5: Dos LEDs alternantes
+
+TODO
+
+### Ejemplo 6: Contador de 4bits en los LEDs
+
+TODO
+
+### BUS de salida: Encadenando LEDs
+
 TODO
 
 
