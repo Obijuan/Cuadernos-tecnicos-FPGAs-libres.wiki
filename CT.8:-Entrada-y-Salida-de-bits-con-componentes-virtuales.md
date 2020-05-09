@@ -213,7 +213,7 @@ Se nos abrirá de nuevo el navegador, en la misma página de configuración. Aho
 
 Para acceder al **puerto serie**, primero tenemos que **abrirlo** pinchando en **Connect**. Esto es obligatorio siempre, porque por motivos de seguridad, el navegador no deja acceder al puerto serie a los programas en javascript, sin nuestro consentimiento
 
-![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/pinza-08.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-16.png)
 
 Se nos abre una ventana con los nombres de los dispositivos serie que podemos abrir. Estos nombres cambiarán de un sistema operativo a otro. En **Linux**, si lo que tienes es conectada una placa **Alhambra II**, debemos abrir el dispositivo **TTYUSB1**. Lo seleccionamos y pinchamos en **Connect**
 
