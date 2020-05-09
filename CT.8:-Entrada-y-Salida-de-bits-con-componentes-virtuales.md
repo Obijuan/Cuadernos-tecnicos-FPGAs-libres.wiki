@@ -279,9 +279,9 @@ Como último ejemplo de manejo de un **único LED virtual** vamos a utilizar **u
 ([04-LED-virtual-pulsador-real.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/04-LED-virtual-pulsador-real.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej04-1.png)
 
+Al verlo en el **terminal**, inicialmente aparece el mensaje **a0** tras hacer un reset. Si apretamos sale **a1** y al soltar el pulsador aparece otra vez a0. En el **panel web** directametne vemos cómo se enciende el LED virtual al apretar el pulsador y cómo se apaga al soltarlo. En este **vídeo** demos la **demostración**
 
-
-TODO
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ### Ejemplo 5: Dos LEDs alternantes
 
