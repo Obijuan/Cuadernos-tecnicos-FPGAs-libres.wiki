@@ -269,9 +269,7 @@ Los mensajes aparecen **periódicamente**, cada medio segundo. Pinchando en el b
 
 En este **vídeo** vemos las pruebas del funcionamiento
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
-TODO
+[![Click to see the youtube video](http://img.youtube.com/vi/1bUIUztQZwU/0.jpg)](https://www.youtube.com/watch?v=1bUIUztQZwU)
 
 ### Ejemplo 4: Encendiendo el LED con pulsador real
 
