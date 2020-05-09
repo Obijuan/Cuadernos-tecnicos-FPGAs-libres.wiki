@@ -181,7 +181,25 @@ Ver los componentes virtuales en la consola es muy útil para depurar su funcion
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-11.png) 
 
+En este ejemplo nos fijamos en los **LEDs** de la parte inferior (donde pone OUTPUTS). Vemos que tienen todos una **letra** en la parte superior: es el **nombre de la variable booleana** a la que están asociados. El LED que se activará será el **a**
 
+Para acceder al **Panel de pruebas** pinchamos en este enlace: [Panel de pruebas de 8 entradas y 8 salidas](https://fpgawars.github.io/LOVE-FPGA/Web-panels/04-Switches-04-Buttons-08-LEDs/panel.html). Es importante que usemos un **navegador que soporte WebSerial**, que es una nueva interfaz que permite a los **programas javascript** que se ejecuta en el **navegador** acceder al puerto serie para **comunicarse** con el hardware
+
+Puedes encontrar **más información** en el [Capítulo 37: WebSerial y FPGAs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-37:-Webserial-y-FPGAs) del Videoblog
+
+Al día de hoy, el **WebSerial** es todavía experimental y está soportado por los navegadores [Chromium](https://www.chromium.org/Home), [Chrome](https://www.google.com/intl/es_es/chrome/) y Edge. En este cuaderno técnicos usaremos Chromium, que es software libre. La versión que estoy usando es la 81.0.4044.122 
+
+Como Webserial es experimental, **NO** está habilitado por defecto todavía, por lo que al conectarnos al panel nos aparecerá un **mensaje rojo** indicando que nuestro navegador **no soporta Webserial**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-12.png)
+
+Activarlo es muy sencillo, sólo hay que poner en la **barra de navegación** esta URL:
+
+```
+chrome://flags/#enable-experimental-web-platform-features
+```
+
+Nos fijamos en la primera opción: **Experimental Web Platform Features**, que por defecto estará desabilitada (Disabled)
 
 TODO
 
