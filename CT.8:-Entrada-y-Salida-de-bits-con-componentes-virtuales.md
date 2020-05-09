@@ -38,7 +38,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
     * [LED Virtual en la consola serie](#led-virtual-en-la-consola-serie)  
     * [LED Virtual en el panel Web de Test](#led-virtual-en-el-panel-web-de-test)  
   * [Ejemplo 2: Cambiando la variable booleana](#ejemplo-2-cambiando-la-variable-booleana)  
-  * [LED parpadeante](#ejemplo-3-led-parpadeante)  
+  * [Ejemplo 3: LED parpadeante](#ejemplo-3-led-parpadeante)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
