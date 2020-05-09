@@ -160,6 +160,16 @@ Pinchamos en **Connect**. Nos aparece una ventana con el **terminal serie**, en 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-08.png)
 
+Al apretar el **pulsador de reset**, para que arranque el circuito de nuevo, el mensaje **a1** aparece en el terminal, y el cursor salta a la siguiente línea. El LED0 permanecerá encendido
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-09.png)
+
+Si apretamos otra vez el pulsador de reset, el **mensaje** se volverá a enviar
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-10.png)
+
+Cuando usamos el **terminal serie**, el **LED virtual** es la propia **variable booleana** y su valor. Si se recibe el mensaje **a1**, significa que el LED está **encendido**. Si se recibiese **a0**, que está **apagado**
+
 TODO
 
 
