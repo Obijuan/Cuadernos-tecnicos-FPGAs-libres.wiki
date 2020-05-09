@@ -201,6 +201,8 @@ chrome://flags/#enable-experimental-web-platform-features
 
 Nos fijamos en la primera opción: **Experimental Web Platform Features**, que por defecto estará desabilitada (Disabled)
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-13.png)
+
 TODO
 
 
