@@ -36,7 +36,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
 * [LEDs virtuales](#leds-virtuales)
   * [Ejemplo 1: encendiendo un LED físico y otro virtual](#ejemplo-1-encendiendo-un-led-f%C3%ADsico-y-otro-virtual)  
     * [LED Virtual en la consola serie](#led-virtual-en-la-consola-serie)  
-    * [LED Virutal en el panel Web de Test](#led-virtual-en-el-panel-web-de-test)  
+    * [LED Virtual en el panel Web de Test](#led-virtual-en-el-panel-web-de-test)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
