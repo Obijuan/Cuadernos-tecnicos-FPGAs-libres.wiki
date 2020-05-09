@@ -207,7 +207,9 @@ La **activamos** (Enabled). En la parte inferior nos aparecerá una nueva opció
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-14.png)
 
-Se nos abrirá de nuevo el navegador, en la misma página de configuración. Ahora nos volvemos a conectar a la [URL del PANEL](https://fpgawars.github.io/LOVE-FPGA/Web-panels/04-Switches-04-Buttons-08-LEDs/panel.html). Y nos aparecerá el panel completo, sin el mensaje en rojo anterior
+Se nos abrirá de nuevo el navegador, en la misma página de configuración. Ahora nos volvemos a conectar a la [URL del PANEL](https://fpgawars.github.io/LOVE-FPGA/Web-panels/04-Switches-04-Buttons-08-LEDs/panel.html). Y nos aparecerá el panel completo, sin el mensaje en rojo anterior, auque estará **deshabilitado**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-15.png)
 
 TODO
 
