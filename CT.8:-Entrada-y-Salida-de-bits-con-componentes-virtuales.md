@@ -170,6 +170,8 @@ Si apretamos otra vez el pulsador de reset, el **mensaje** se volverá a enviar
 
 Cuando usamos el **terminal serie**, el **LED virtual** es la propia **variable booleana** y su valor. Si se recibe el mensaje **a1**, significa que el LED está **encendido**. Si se recibiese **a0**, que está **apagado**
 
+(Vídeo en youtube con todo el proceso)
+
 TODO
 
 
