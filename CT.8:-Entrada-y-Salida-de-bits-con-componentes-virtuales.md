@@ -229,7 +229,7 @@ Ya estamos conectados. Ahora si pulsamos el botón de reset en la placa (y tenem
 
 En este **vídeo** se muestra el proceso
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/y1xlV4H5uBs/0.jpg)](https://www.youtube.com/watch?v=y1xlV4H5uBs)
 
 ### Ejemplo 2: Cambiando la variable booleana
 
