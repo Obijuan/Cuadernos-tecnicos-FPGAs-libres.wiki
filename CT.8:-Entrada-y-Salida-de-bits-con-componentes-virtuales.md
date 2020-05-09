@@ -243,6 +243,11 @@ Al probarlo desde el **terminal serie** de icestudio, al hacer un reset aparece 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej02-3.png)
 
+Al **probarlo** desde el **panel web** veremos cómo ahora el LED que se enciende es efectivamente el **b**, y no el "a" como antes. Antes de probarlo es importante partir del **estado inicial**, en el que todos los LEDs están apagados. Bien pulsado el **botón superior de Reset del panel**, o bien recargando la página y abriendo nuevamente el puerto serie
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej02-3.png)
+
+También es **importante** asegurarse de que **antes de abrir el puerto serie desde el panel**, se encuentre cerrado el puerto desde el terminal de icestudio (o desde cualquier otro terminal que estuviésemos usando), de lo contrario no funcionará correctamente. PUede ocurrir que se abra el terminal de icestudio, que olvidemos cerrarlo y que abramos en paralelo el puerto serie desde el panel. No funcionará porque hay dos aplicaciones accediendo al mismo puerto serie. **¡Cuidado!**
 
 TODO
 
