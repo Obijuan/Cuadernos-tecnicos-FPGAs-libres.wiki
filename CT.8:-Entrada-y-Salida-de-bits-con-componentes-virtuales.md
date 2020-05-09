@@ -290,7 +290,7 @@ Empezamos los experimentos con **dos LEDs virtuales**. Los haremos **parpadear a
 
 Para conectar dos LEDs virtuales fácilmente usamos el **componente LEDx2**, que se encuentra en **Output/LEDx2/LEDx2**
 
-(Dibujo esquema)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej05-1.png)
 
 (pantallazo terminal)
 
