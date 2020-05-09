@@ -241,7 +241,7 @@ En este **circuito** repetimos el ejemplo 1, pero **cambiando** el nombre de la 
 
 Al probarlo desde el **terminal serie** de icestudio, al hacer un reset aparece el mensaje **b1**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej02-3.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej02-2.png)
 
 Al **probarlo** desde el **panel web** veremos cómo ahora el LED que se enciende es efectivamente el **b**, y no el "a" como antes. Antes de probarlo es importante partir del **estado inicial**, en el que todos los LEDs están apagados. Bien pulsado el **botón superior de Reset del panel**, o bien recargando la página y abriendo nuevamente el puerto serie
 
