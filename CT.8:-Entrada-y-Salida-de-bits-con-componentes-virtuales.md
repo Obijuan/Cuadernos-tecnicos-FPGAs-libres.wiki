@@ -261,7 +261,15 @@ El **circuito** is iguale que el ejemplo 1, pero cambiando el bit 1 constante po
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej03-3.png)
 
-Los mensajes aparecen **periódicamente**, cada medio segundo.
+Los mensajes aparecen **periódicamente**, cada medio segundo. Pinchando en el botón de **Clean** se borra lo que había previament en el terminal
+
+**Cerramos** el terminal serie pinchando en **Disconnect** y abrimos el **panel**. Tras conectarnos el **LED virtual a** empezará a parpadear
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej03-4.gif)
+
+En este **vídeo** vemos las pruebas del funcionamiento
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 TODO
 
