@@ -174,6 +174,14 @@ En este **vídeo** se muestra el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/ccmbjqrl9cg/0.jpg)](https://www.youtube.com/watch?v=ccmbjqrl9cg)
 
+#### LED virtual en el panel web de Test
+
+Ver los componentes virtuales en la consola es muy útil para depurar su funcionamiento, sin embargo para usarlos con nuestros circuitos es mucho más interesante verlos de **forma visual**, representados **gráficamente** en la **pantalla**. Utilizaremos un **panel de test Web** que incorpora 4 interruptores (switches), 4 pulsadores y **8 LEDs**. Tiene este aspecto:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-11.png) 
+
+
+
 TODO
 
 
