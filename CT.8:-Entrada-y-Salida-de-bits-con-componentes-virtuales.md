@@ -234,11 +234,15 @@ En este **vídeo** se muestra el proceso
 
 ### Ejemplo 2: Cambiando la variable booleana
 
-En este circuito repetimos el ejemplo 1, pero **cambiando** el nombre de la **variable booleana** asociada al LED. En vez de **a** la llamaremos **b**. Sólo tenemos que cambiarlo en la caja superior de entrada del parámetro
+En este **circuito** repetimos el ejemplo 1, pero **cambiando** el nombre de la **variable booleana** asociada al LED. En vez de **a** la llamaremos **b**. Sólo tenemos que cambiarlo en la caja superior de entrada del parámetro
 
+([02-LED-real-virt-b.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/02-LED-real-virt-b.ice))
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej02-1.png)
 
+Al probarlo desde el **terminal serie** de icestudio, al hacer un reset aparece el mensaje **b1**
 
-(idem que el ejemplo 1, pero cambiando la variable booleana a por b)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej02-3.png)
+
 
 TODO
 
