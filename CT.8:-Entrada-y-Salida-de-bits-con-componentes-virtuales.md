@@ -219,7 +219,9 @@ Se nos abre una ventana con los nombres de los dispositivos serie que podemos ab
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-17.png)
 
-Ya estamos conectados.
+Ya estamos conectados. Ahora si pulsamos el botón de reset en la placa (y tenemos cargado el ejemplo 1), veremos cómo el **LED virtual a** se enciende. **¡Nuestro primer LED virtual!**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-18.png)
 
 TODO
 
