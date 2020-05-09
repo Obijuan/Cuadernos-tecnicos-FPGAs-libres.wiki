@@ -258,6 +258,11 @@ TODO
 
 TODO
 
+## Interruptores virtuales
+
+TODO
+
+## Pulsadores virtuales
 
 ## Conclusiones
 
