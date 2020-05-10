@@ -42,7 +42,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Ejemplo 4: Encendiendo el LED con pulsador real](#ejemplo-4-encendiendo-el-led-con-pulsador-real)  
   * [Ejemplo 5: Dos LEDs alternantes](#ejemplo-5-dos-leds-alternantes)  
   * [Ejemplo 6: Dos LEDs y dos pulsadores reales](#ejemplo-6-dos-leds-y-dos-pulsadores-reales)  
-  * [Ejemplo 7: Contador de 7 bits en los LEDs](#ejemplo-7-contador-de-4bits-en-los-leds)  
+  * [Ejemplo 7: Contador de 4 bits en los LEDs](#ejemplo-7-contador-de-4bits-en-los-leds)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
