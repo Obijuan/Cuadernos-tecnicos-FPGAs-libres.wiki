@@ -336,11 +336,9 @@ Este es el resultado en el **panel web**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej07-3.gif)
 
-Y en este **vídeo** se muestra en funcionamiento tanto en la consola como en el panel:
+Y en este **vídeo** se muestra en funcionamiento tanto en la **consola** como en el **panel**:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/0cFNXTSBff4/0.jpg)](https://www.youtube.com/watch?v=0cFNXTSBff4)
-
-TODO
 
 ### BUS de salida: Encadenando LEDs
 
