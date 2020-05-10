@@ -343,6 +343,12 @@ Y en este **vídeo** se muestra en funcionamiento tanto en la **consola** como e
 
 ### BUS de salida: Encadenando LEDs
 
+Para mostrar información en **varios LEDs**, usamos los bloques LEDx1, LEDx2, LEDx4... que tienen un número de bits ya prefijado. Son muy cómodos porque basta con añadir el modulo que queramos y conectarlo al pin de TX.
+
+Sin embargo, nos puede interesar conectar **más LEDs**, o **agruparlos** en **nuevos bloques** que no están disponibles por defecto en la colección LOVE-FPGA
+
+Cualquier **LED virtua**l que queramos añadir, tenemos que **conectarlo** al **bus de salida** que denominamos **VOB** (Virtual Output Bus). Todos los elementos se conectan en cadena, acoplando uno al anterior. El **primer elemento**, el situado más a la derecha, es **diferente** del resto: Se encarga de realizar la **transmisión al PC** y por ello lleva el **sufijo TX**
+
 TODO
 
 ## Interruptores virtuales
