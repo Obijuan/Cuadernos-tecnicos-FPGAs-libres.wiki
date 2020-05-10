@@ -357,7 +357,9 @@ Como este es el **último bloque** de la cadena, por su **bus VOB** de salida es
 
 El **resto de bloques** se conectan directamente al bus VOB, encadenando uno tras otro. Se usa el **sufijo -bus** para indicar que son componentes intermedios que se conectan al bus. Este es el ejemplo de un componente intermedio de 1-bit, para insertar un **LED vitual**:
 
-(Dibujo bloque LEDx1-bus)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/bus-02.png)
+
+Por la **entrada** de bus de la **izquierda** se conecta el **elemento anterior**, y por el bus de salida de la **derecha** al **elemento siguiente**. El primero elemento, el de la izquierda del todo, debe estar conectado a la salida del elemento de más a la derecha (realimentación de bus)
 
 ### Ejemplo 8: Conexión de 3 LEDs virtuales  
 
