@@ -359,6 +359,11 @@ El **resto de bloques** se conectan directamente al bus VOB, encadenando uno tra
 
 (Dibujo bloque LEDx1-bus)
 
+### Ejemplo 8: Conexión de 3 LEDs virtuales  
+
+TODO
+
+### Ejemplo 9: Conexión de 8 LEDs virtuales, mediante 2 grupos de 4 LEDs
 TODO
 
 ## Interruptores virtuales
