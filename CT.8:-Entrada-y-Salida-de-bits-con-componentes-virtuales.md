@@ -349,6 +349,16 @@ Sin embargo, nos puede interesar conectar **más LEDs**, o **agruparlos** en **n
 
 Cualquier **LED virtua**l que queramos añadir, tenemos que **conectarlo** al **bus de salida** que denominamos **VOB** (Virtual Output Bus). Todos los elementos se conectan en cadena, acoplando uno al anterior. El **primer elemento**, el situado más a la derecha, es **diferente** del resto: Se encarga de realizar la **transmisión al PC** y por ello lleva el **sufijo TX**
 
+Este es el bloque **LEDx1-tx**. Es similar al bloque **LEDx1** que ya hemos usado, pero tiene una entrada y una salida para conectarse al **bus VOB**
+
+(Dibujo de un bloque)
+
+Como este es el **último bloque** de la cadena, por su **bus VOB** de salida están las **señales de estado del puerto serie** que indican si está **libre** o no para que otro compoente posterior lo use. Estas señales se deben **inyectar** en el bus VOB de entrada del resto de componentes (lo veremos en los siguientes ejemplos)
+
+El **resto de bloques** se conectan directamente al bus VOB, encadenando uno tras otro. Se usa el **sufijo -bus** para indicar que son componentes intermedios que se conectan al bus. Este es el ejemplo de un componente intermedio de 1-bit, para insertar un **LED vitual**:
+
+(Dibujo bloque LEDx1-bus)
+
 TODO
 
 ## Interruptores virtuales
