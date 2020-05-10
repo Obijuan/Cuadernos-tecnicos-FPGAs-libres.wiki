@@ -288,11 +288,15 @@ Al verlo en el **terminal**, inicialmente aparece el mensaje **a0** tras hacer u
 
 Empezamos los experimentos con **dos LEDs virtuales**. Los haremos **parpadear alternativamente**, en paralelo con **dos LEDs reales**. Los LEDs están asociados a las **variables booleanas** de salida **a** y **b**
 
-Para conectar dos LEDs virtuales fácilmente usamos el **componente LEDx2**, que se encuentra en **Output/LEDx2/LEDx2**
+Para conectar dos LEDs virtuales fácilmente usamos el **componente LEDx2**, que se encuentra en **Output/LEDx2/LEDx2**. Mediante un corazón bombeamos un bit, y su **negados** a la frecuencia de **1Hz**. El bit y su negado se insertan en un **bus de 2-bits**, que se lleva al componente LEDx2 y a los LEDs reales
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej05-1.png)
 
-(pantallazo terminal)
+Si abrimos el **terminal serie** vemos los valores de las variables booleanas a y b cómo cambian cada medio segundo. En este pantallazo se ha partido de la **situación de reset**: en el caso inicial se envían primero los valores de puesta a cero: **a0** y **b0**. Y a partir de ahí, cada **medio segundo** se envían ambas variables booleanas, donde la **b** tiene el valor **negado** de **a**:  **a1** y **b0**, y después **a0** y **b1**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej05-2.png)
+
+En este **vídeo** vemos el funcionamiento tanto en la **consola serie** como en los **LEDs virtuales** del **panel Web**
 
 (vídeo youtube)
 
