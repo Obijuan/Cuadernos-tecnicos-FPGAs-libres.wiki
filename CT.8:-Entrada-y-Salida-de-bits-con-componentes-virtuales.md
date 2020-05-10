@@ -364,6 +364,16 @@ Por la **entrada** de bus de la **izquierda** se conecta el **elemento anterior*
 
 ### Ejemplo 8: Conexión de 3 LEDs virtuales  
 
+Como **ejemplo** vamos a conectar un **contador de 3 bits** a 3 LEDs virtuales (y también a los 3 reales). Se puede hacer de muchas formas, combinando bloques de 1 y 2 LEDs. El único requisito es que el **último componente** debe ser de **tipo TX**, conectado al **pin TX** del **puerto serie**. Vamos a hacer 3 configuraciones diferentes, para practicar
+
+#### Configuración 1: Dos Bloques LEDx1-BUS y uno LEDx1-TX
+
+En esta configuración tenemos un **bus de 3 bloques**. El de más de la derecha es **LEDx1-TX**. Su salida de bus se lleva mediante una **etiqueta** a la entrada del **primer bloque** de la izquierda, para que las señales de estado del puerto serie lleguen al resto de componentes
+
+![]()
+
+
+
 TODO
 
 ### Ejemplo 9: Conexión de 8 LEDs virtuales, mediante 2 grupos de 4 LEDs
