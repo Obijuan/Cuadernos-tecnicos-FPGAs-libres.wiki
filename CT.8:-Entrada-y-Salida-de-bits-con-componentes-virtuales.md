@@ -305,7 +305,7 @@ Cuando activamos el **panel web**, vemos cómo los **LEDs virtuales** a y b parp
 
 En este **vídeo** vemos el funcionamiento tanto en la **consola serie** como en los **LEDs virtuales** del **panel Web**
 
-[![Click to see the youtube video](http://img.youtube.com/vi/N6MvLAcI4NY/0.jpg)](https://www.youtube.com/watch?v=N6MvLAcI4NY)
+[![Click to see the youtube video](http://img.youtube.com/vi/UAF2uWbbVR4/0.jpg)](https://www.youtube.com/watch?v=UAF2uWbbVR4)
 
 ### Ejemplo 6: Dos LEDs y dos pulsadores reales
 
