@@ -338,6 +338,8 @@ Este es el resultado en el **panel web**:
 
 Y en este **vídeo** se muestra en funcionamiento tanto en la consola como en el panel:
 
+[![Click to see the youtube video](http://img.youtube.com/vi/0cFNXTSBff4/0.jpg)](https://www.youtube.com/watch?v=0cFNXTSBff4)
+
 TODO
 
 ### BUS de salida: Encadenando LEDs
