@@ -311,7 +311,9 @@ En este **vídeo** vemos el funcionamiento tanto en la **consola serie** como en
 
 Para entender bien cómo se **envían** las **variables booleanas** al PC usaremos este ejemplo en el que **dos pulsadores reales** establecen el estado de los LEDs reales y virtuales. Con **SW1** cambiamos un LED y con **SW2** el otro. Este es el **circuito**:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej06-1.png)
+
+TODO
 
 ### Ejemplo 7: Contador de 4bits en los LEDs
 
