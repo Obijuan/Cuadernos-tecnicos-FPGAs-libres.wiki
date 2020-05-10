@@ -319,7 +319,7 @@ Lo **probamos** primero en el **terminal serie**. Al hacer un **reset** se enví
 
 En este **vídeo** lo vemos en funcionamiento tanto en el **terminal serie** como en el **panel web**:
 
-TODO
+[![Click to see the youtube video](http://img.youtube.com/vi/m2N0zCmzYhU/0.jpg)](https://www.youtube.com/watch?v=m2N0zCmzYhU)
 
 ### Ejemplo 7: Contador de 4bits en los LEDs
 
