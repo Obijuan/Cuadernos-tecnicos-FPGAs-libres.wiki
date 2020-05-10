@@ -351,7 +351,7 @@ Cualquier **LED virtua**l que queramos añadir, tenemos que **conectarlo** al **
 
 Este es el bloque **LEDx1-tx**. Es similar al bloque **LEDx1** que ya hemos usado, pero tiene una entrada y una salida para conectarse al **bus VOB**
 
-(Dibujo de un bloque)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/bus-01.png)
 
 Como este es el **último bloque** de la cadena, por su **bus VOB** de salida están las **señales de estado del puerto serie** que indican si está **libre** o no para que otro compoente posterior lo use. Estas señales se deben **inyectar** en el bus VOB de entrada del resto de componentes (lo veremos en los siguientes ejemplos)
 
