@@ -313,6 +313,12 @@ Para entender bien cómo se **envían** las **variables booleanas** al PC usarem
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej06-1.png)
 
+Lo **probamos** primero en el **terminal serie**. Al hacer un **reset** se envían los mensajes **a0** y **b0**, ya que ningún pulsador está apretado. Si ahora pulsamos **SW1**, se envía **a1**, y al soltarlo **a0**. Pero como b NO ha cambiado, no se envía ningún mensaje sobre b. Si ahora pulsamos **SW2**, se envía **b1**, y al soltarlo **b0**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej06-2.png)
+
+En este **vídeo** lo vemos en funcionamiento tanto en el **terminal serie** como en el **panel web**:
+
 TODO
 
 ### Ejemplo 7: Contador de 4bits en los LEDs
