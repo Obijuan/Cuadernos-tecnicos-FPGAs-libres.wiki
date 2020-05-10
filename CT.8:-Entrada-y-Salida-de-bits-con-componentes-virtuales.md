@@ -298,11 +298,21 @@ Si abrimos el **terminal serie** vemos los valores de las variables booleanas a 
 
 Las **variables booleanas** sólo se envían al PC cuando se detecta que ha habido un **cambio** entre el valor actual y el previamente enviado al PC. Si no han cambiado no se hacen transmisiones
 
+Cuando activamos el panel web, vemos cómo los LEDs virtuales a y b parpadean alternativamente:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej05-3.gif)
+
 En este **vídeo** vemos el funcionamiento tanto en la **consola serie** como en los **LEDs virtuales** del **panel Web**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/N6MvLAcI4NY/0.jpg)](https://www.youtube.com/watch?v=N6MvLAcI4NY)
 
-### Ejemplo 6: Contador de 4bits en los LEDs
+### Ejemplo 6: Dos LEDs y dos pulsadores reales
+
+Para entender bien cómo se **envían** las **variables booleanas** al PC usaremos este ejemplo en el que **dos pulsadores reales** establecen el estado de los LEDs reales y virtuales. Con **SW1** cambiamos un LED y con **SW2** el otro. Este es el **circuito**:
+
+(Dibujo)
+
+### Ejemplo 7: Contador de 4bits en los LEDs
 
 TODO
 
