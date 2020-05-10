@@ -328,9 +328,15 @@ Si queremos utilizar **4 LEDs virtuales** incluimos el **bloque LEDx4**, disponi
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej07-1.png)
 
-Los hemos asociados a las **variables booleanas** de salida **a**, **b**, **c** y **d**. Primero lo probamos en el **terminal serie**. Al hacer un **reset** se envían las cuatro variables con su valor a 0: **a0**,**b0**, **c0** y **d0**. Luego sólo se van enviando las que cambian:
+Los hemos asociados a las **variables booleanas** de salida **a**, **b**, **c** y **d**. Primero lo probamos en el **terminal serie**. Al hacer un **reset** se envían las cuatro variables con su valor a 0: **a0**,**b0**, **c0** y **d0**. Luego **solo** se envían las que **cambian**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej07-2.png)
+
+Este es el resultado en el **panel web**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej07-3.gif)
+
+Y en este **vídeo** se muestra en funcionamiento tanto en la consola como en el panel:
 
 TODO
 
