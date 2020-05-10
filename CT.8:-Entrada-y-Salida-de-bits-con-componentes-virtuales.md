@@ -324,6 +324,10 @@ En este **vídeo** lo vemos en funcionamiento tanto en el **terminal serie** com
 
 ### Ejemplo 7: Contador de 4bits en los LEDs
 
+Si queremos utilizar **4 LEDs virtuales** incluimos el **bloque LEDx4**, disponible en **Output/LEDx4/LEDx4**. Como **ejemplo** implementaremos un **contador de 4 bits**, cuyas salidas se sacan tanto en 4 LEDs reales como en 4 Virtuales:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej07-1.png)
+
 TODO
 
 ### BUS de salida: Encadenando LEDs
