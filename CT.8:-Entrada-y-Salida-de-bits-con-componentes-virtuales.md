@@ -296,11 +296,11 @@ Si abrimos el **terminal serie** vemos los valores de las variables booleanas a 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej05-2.png)
 
+Las **variables booleanas** sólo se envían al PC cuando se detecta que ha habido un **cambio** entre el valor actual y el previamente enviado al PC. Si no han cambiado no se hacen transmisiones
+
 En este **vídeo** vemos el funcionamiento tanto en la **consola serie** como en los **LEDs virtuales** del **panel Web**
 
-(vídeo youtube)
-
-TODO
+[![Click to see the youtube video](http://img.youtube.com/vi/N6MvLAcI4NY/0.jpg)](https://www.youtube.com/watch?v=N6MvLAcI4NY)
 
 ### Ejemplo 6: Contador de 4bits en los LEDs
 
