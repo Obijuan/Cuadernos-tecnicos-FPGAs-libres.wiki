@@ -43,6 +43,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Ejemplo 5: Dos LEDs alternantes](#ejemplo-5-dos-leds-alternantes)  
   * [Ejemplo 6: Dos LEDs y dos pulsadores reales](#ejemplo-6-dos-leds-y-dos-pulsadores-reales)  
   * [Ejemplo 7: Contador de 4 bits en los LEDs](#ejemplo-7-contador-de-4bits-en-los-leds)  
+  * [Bus de salida: Encadenando LEDs](#bus-de-salida-encadenando-leds)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
