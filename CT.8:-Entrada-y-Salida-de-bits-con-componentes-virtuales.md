@@ -405,6 +405,10 @@ Veremos dos configuraciones, como ejemplo, una con el **bloque LEDx8** y otra co
 
 #### Configuración 1: Bloque LEDx8
 
+La forma más rápida y sencilla de acceder a los **8 LEDs** es mediante el **bloque LEDx8**. El **registro de desplazamiento** se incializa con el valor **1** y se va rotando hacia la izquierda a la velocidad de **4Hz**. Este valor se saca por los **8 LEDs reales** y los **8 Virtuales**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej09-1.png)
+
 TODO
 
 #### Configuración 2: Bloques LEDx4-bus y LEDx4-tx
