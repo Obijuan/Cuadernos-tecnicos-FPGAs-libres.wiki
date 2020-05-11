@@ -369,10 +369,15 @@ Como **ejemplo** vamos a conectar un **contador de 3 bits** a 3 LEDs virtuales (
 
 #### Configuración 1: Dos Bloques LEDx1-BUS y uno LEDx1-TX
 
-En esta configuración tenemos un **bus de 3 bloques**. El de más de la derecha es **LEDx1-TX**. Su salida de bus se lleva mediante una **etiqueta** a la entrada del **primer bloque** de la izquierda, para que las señales de estado del puerto serie lleguen al resto de componentes
+En esta configuración tenemos un **bus de 3 bloques**. El de más a la derecha es **LEDx1-TX**. Su salida de bus se lleva a la entrada del **primer bloque** de la izquierda, mediante una **etiqueta**, para que las señales de estado del **puerto serie** lleguen al resto de componentes
 
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej08-1.png)
 
+#### Configuración 2: Un bloque LEDx2-bus y otro LEDx1-tx
+
+Se encadenan dos bloques, uno de **dos LEDs** seguido de otro de **un LED**. El bloque de la derecha es **LEDx1-tx** y el de la izquierda **LEDx2-bus**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej08-2.png)
 
 
 TODO
