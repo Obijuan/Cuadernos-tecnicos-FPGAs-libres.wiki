@@ -404,6 +404,14 @@ TODO
 
 ## Interruptores virtuales
 
+* Ejemplo: Encender un led con un switch
+* Ejemplo: TAbla de verdad de NOT
+* Ejemplo: Cambiar velocidad de rotación de un bit con un switch
+* Ejemplo: Dos switches: Dos LEDs
+* Ejemplo: Dos switches: Tabla verdad puerta AND
+* Ejemplo: Cuatro Switches: Sacar en LEDs
+* Ejemplo: Cuatro switches: Suma de dos números de 2 bits
+
 TODO
 
 ## Pulsadores virtuales
