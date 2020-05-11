@@ -417,7 +417,9 @@ En esta **animación** se ve el efecto en el **panel web**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej09-3.gif)
 
-TODO
+En este **vídeo** muestran las pruebas, tanto en el **terminal serie** como en el **panel web**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/X4QWkSggp3w/0.jpg)](https://www.youtube.com/watch?v=X4QWkSggp3w)
 
 #### Configuración 2: Bloques LEDx4-bus y LEDx4-tx
  
