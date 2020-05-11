@@ -380,6 +380,9 @@ Se encadenan dos bloques, uno de **dos LEDs** seguido de otro de **un LED**. El 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej08-2.png)
 
+#### Configuración 3: Un bloque LEDx1-bus y otro LEDx2-tx
+
+Es el inverso de la configuración 2. Sólo hay dos bloques. El primero es **LEDx1-bus**, de sólo un LED y el segundo **LEDx2-tx**, de dos LEDs
 
 TODO
 
