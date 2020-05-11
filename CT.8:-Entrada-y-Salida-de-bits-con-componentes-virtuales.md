@@ -413,6 +413,10 @@ Esto es lo que nos aparece si lo probamos en la **consola**. Tras el reset inici
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej09-2.png)
 
+En esta **animación** se ve el efecto en el **panel web**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej09-3.gif)
+
 TODO
 
 #### Configuración 2: Bloques LEDx4-bus y LEDx4-tx
