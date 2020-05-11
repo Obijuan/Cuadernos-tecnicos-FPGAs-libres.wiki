@@ -396,7 +396,10 @@ Es el inverso de la configuración 2. Sólo hay dos bloques. El primero es **LED
 
 El **funcionamiento** es exactamente igual que el de las configuraciones 1 y 2
 
-### Ejemplo 9: Conexión de 8 LEDs virtuales, mediante 2 grupos de 4 LEDs
+### Ejemplo 9: Conexión de 8 LEDs virtuales
+
+* Configuración 1: LEDx8
+* Configuración 2: LEDx4-bus + LEDx4-tx
 TODO
 
 ## Interruptores virtuales
