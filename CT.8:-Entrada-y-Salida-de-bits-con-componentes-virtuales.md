@@ -45,6 +45,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Ejemplo 7: Contador de 4 bits en los LEDs](#ejemplo-7-contador-de-4bits-en-los-leds)  
   * [Bus de salida: Encadenando LEDs](#bus-de-salida-encadenando-leds)  
   * [Ejemplo 8: Conexión de 3 LEDs virtuales](#ejemplo-8-conexi%C3%B3n-de-3-leds-virtuales)  
+    * [Configuración 1: Dos bloques LEDx1-bus y uno LEDx1-tx](#configuraci%C3%B3n-1-dos-bloques-ledx1-bus-y-uno-ledx1-tx)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
