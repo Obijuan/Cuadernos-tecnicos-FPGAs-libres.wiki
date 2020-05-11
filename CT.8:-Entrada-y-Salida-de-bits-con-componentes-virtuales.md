@@ -423,8 +423,12 @@ En este **vídeo** muestran las pruebas, tanto en el **terminal serie** como en 
 [![Click to see the youtube video](http://img.youtube.com/vi/X4QWkSggp3w/0.jpg)](https://www.youtube.com/watch?v=X4QWkSggp3w)
 
 #### Configuración 2: Bloques LEDx4-bus y LEDx4-tx
+
+Otra manera de disponer de 8 LEDs es por ejemplo mediante el encadenamiento del dos bloques de 4 LEDs, el primero de tipo LEDx4-bus y el segundo LEDx4-TX:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej09-4.png)
  
-TODO
+El funcionamiento es **exactamente igual** que en la anterior configuración
 
 
 ## Interruptores virtuales
