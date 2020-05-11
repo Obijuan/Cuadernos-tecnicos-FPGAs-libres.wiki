@@ -48,7 +48,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
     * [Configuración 1: Dos bloques LEDx1-bus y uno LEDx1-tx](#configuraci%C3%B3n-1-dos-bloques-ledx1-bus-y-uno-ledx1-tx)  
     * [Configuración 2: Un bloque LEDx2-bus y otro LEDx1-tx](#configuraci%C3%B3n-2-un-bloque-ledx2-bus-y-otro-ledx1-tx)  
     * [Configuración 3: Un bloque LEDx1-bus y otro LEDx2-tx](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales#configuraci%C3%B3n-3-un-bloque-ledx1-bus-y-otro-ledx2-tx)  
-  * [Ejemplo 9: Conexión de 8 LEDs virtuales mediante 2 grupos de 4 LEDs](#ejemplo-9-conexi%C3%B3n-de-8-leds-virtuales-mediante-2-grupos-de-4-leds)
+  * [Ejemplo 9: Conexión de 8 LEDs virtuales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales#ejemplo-9-conexi%C3%B3n-de-8-leds-virtuales)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
