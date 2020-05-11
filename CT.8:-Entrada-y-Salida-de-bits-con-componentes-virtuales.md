@@ -416,6 +416,11 @@ TODO
 
 ## Pulsadores virtuales
 
+
+## Ejemplos finales
+
+Ejemplo: Sumador de numeros de 4 bits: mini calculadora. Se introducen secuencialmente. Un numero y se da al pulsador. Otro numero y se da al pulsador, y se obtiene la suma
+
 ## Conclusiones
 
 TODO
