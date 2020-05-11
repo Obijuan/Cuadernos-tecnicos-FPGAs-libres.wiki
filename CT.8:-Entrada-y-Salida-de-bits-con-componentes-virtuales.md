@@ -375,6 +375,8 @@ En esta configuración tenemos un **bus de 3 bloques**. El de más a la derecha 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej08-1.png)
 
+Al probarlo en el **panel web** veremos el **contador** de tres bits en los **LEDs virtuales** **a**,**b** y **c**
+
 #### Configuración 2: Un bloque LEDx2-bus y otro LEDx1-tx
 
 Se encadenan dos bloques, uno de **dos LEDs** seguido de otro de **un LED**. El bloque de la derecha es **LEDx1-tx** y el de la izquierda **LEDx2-bus**
