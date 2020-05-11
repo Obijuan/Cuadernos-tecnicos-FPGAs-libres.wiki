@@ -409,6 +409,10 @@ La forma más rápida y sencilla de acceder a los **8 LEDs** es mediante el **bl
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej09-1.png)
 
+Esto es lo que nos aparece si lo probamos en la **consola**. Tras el reset inicial, se envían las **8 variables** booleanas con sus valores iniciales. Todas a 0 menos la de menor peso (h) que está a 1. A continuación g se pone a 1, y h a 0. Luego f a 1 y g a 0... y así sucesivamente. Por cada desplazamiento del bit se producen **dos cambios** en las variables booleanas
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej09-2.png)
+
 TODO
 
 #### Configuración 2: Bloques LEDx4-bus y LEDx4-tx
