@@ -398,9 +398,18 @@ El **funcionamiento** es exactamente igual que el de las configuraciones 1 y 2
 
 ### Ejemplo 9: Conexión de 8 LEDs virtuales
 
-* Configuración 1: LEDx8
-* Configuración 2: LEDx4-bus + LEDx4-tx
+Como último ejemplo de manejo de los LEDs, usaremos los **8 LEDs virtuales** disponibles en el **panel web** de prueba. Existen **muchísimas configuraciones** para hacerlo, mediante la **encadenación** de los bloques de LEDs virtuales. Algunas configuraciones posibles son: 7 bloques LEDx1-bus y uno LEDx1-tx, 3 bloques LEDx2-bus y uno LEDx2-tx, 1 bloque LEDx4-bus y otro LEDx4-tx, etc.
+
+Veremos dos configuraciones, como ejemplo, una con el **bloque LEDx8** y otra con los bloques **LEDx4-bus** + **LEDx4-tx**. Para ambos ejemplos utilizaremos un **registro de desplazamiento** hacia la **izquierda** de **8 bits** inicializado con el **valor 1**. Este bit se mueve hacia la izquierda y cuando llega al final comienza otra vez desde el principio
+
+#### Configuración 1: Bloque LEDx8
+
 TODO
+
+#### Configuración 2: Bloques LEDx4-bus y LEDx4-tx
+ 
+TODO
+
 
 ## Interruptores virtuales
 
