@@ -46,6 +46,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Bus de salida: Encadenando LEDs](#bus-de-salida-encadenando-leds)  
   * [Ejemplo 8: Conexión de 3 LEDs virtuales](#ejemplo-8-conexi%C3%B3n-de-3-leds-virtuales)  
     * [Configuración 1: Dos bloques LEDx1-bus y uno LEDx1-tx](#configuraci%C3%B3n-1-dos-bloques-ledx1-bus-y-uno-ledx1-tx)  
+    * [Configuración 2: Un bloque LEDx2-bus y otro LEDx1-tx](#configuraci%C3%B3n-2-un-bloque-ledx2-bus-y-otro-ledx1-tx)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
