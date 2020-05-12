@@ -480,6 +480,8 @@ Si ahora escribimos **a0** y pulsamos ENTER, el **LED7 se apagará**, y nos apar
 
 #### Switch virtual en el panel serie
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-07.png)
+
 TODO
 
 * Ejemplo: Usar varaibles b y c
