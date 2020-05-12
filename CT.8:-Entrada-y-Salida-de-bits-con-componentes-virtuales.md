@@ -440,8 +440,11 @@ El **bloque básico** para trabajar con un **único interruptor** se encuentra e
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-01.png)
 
+Por el **pin RX** recibe el **mensaje desde el PC**, indicando el **nombre de la variable booleana** y el valor del interruptor. Si este nombre coincide con el que tenemos asignado a este interruptor, el valor (0,1) sale por la pata **bit**. Además, cada vez que haya un **cambio** en el valor, se emitirá un tic por **ch** (change). Estos cambios pueden ser bien de 0 a 1 o bien de 1 a 0. Adicionalmente, los cambios de 0 a 1 se indican por su salida **on**, y los cambios de 1 a 0 por **off**
+
 ### Ejemplo 10: Un switch conectado a un LED Virtual y real
 
+Comenzamos con un único switch virtual, cuya salida
 
 
 TODO
