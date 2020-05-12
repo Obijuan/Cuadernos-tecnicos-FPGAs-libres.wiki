@@ -437,7 +437,9 @@ Los **Interruptores virtuales** son componentes de **entrada**: reciben informac
 
 El **bloque básico** para trabajar con un **único interruptor** se encuentra en la colección LOVE-FPGA en el menú **Inputs/Switchx1/Switchx1**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-01.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-01.png)
+
+TODO
 
 * Ejemplo: Encender un led con un switch
 * Ejemplo: TAbla de verdad de NOT
