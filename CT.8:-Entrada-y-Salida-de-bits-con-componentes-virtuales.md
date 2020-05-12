@@ -431,8 +431,13 @@ Otra manera de disponer de 8 LEDs es por ejemplo mediante el encadenamiento del 
  
 El funcionamiento es **exactamente igual** que en la anterior configuración
 
-
 ## Interruptores virtuales
+
+Los **Interruptores virtuales** son componentes de **entrada**: reciben información del exterior y la introducen en nuestro circuito. Están asociados a **variables booleanas de entrada**
+
+El **bloque básico** para trabajar con un **único interruptor** se encuentra en la colección LOVE-FPGA en el menú **Inputs/Switchx1/Switchx1**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-01.png)
 
 * Ejemplo: Encender un led con un switch
 * Ejemplo: TAbla de verdad de NOT
