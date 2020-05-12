@@ -480,7 +480,21 @@ Si ahora escribimos **a0** y pulsamos ENTER, el **LED7 se apagará**, y nos apar
 
 #### Switch virtual en el panel serie
 
+El [Panel web de test](https://fpgawars.github.io/LOVE-FPGA/Web-panels/04-Switches-04-Buttons-08-LEDs/panel.html) incorpora cuatro interruptores virtuales asociados a las variables booleanas de entrada **a**, **b**, **c** y **d**
+
+Inicialmente el LED7 estará apagado. Al conectarlo al panel todos los **switches están apagados** también:
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-07.png)
+
+Haciendo **click** con el ratón sobre el interruptor **a** pasará a la **posición on**, enviará el mensaje correspondiente a la FPGA y se encenderá el **LED real**. El circuito de la FPGA reenvía el bit del pulsador al **LED virtual**, por lo se envía un mensaje de vuelta al PC y el **LED virtual a** se **enciende** también:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-08.png)
+
+Si volvemos a hacer click sobre el interruptor a, pasará a su **posición off** y los dos LEDs, el real y el virtual también se apagarán
+
+Además de **usar el ratón** para conmutar los interruptores, podemos pulsar en el teclado **la tecla** con el nobre de su variable booleana asociada. En este ejemplo, pulsando **a** realizamos la conmutación del interruptor
+
+(Video)
 
 TODO
 
