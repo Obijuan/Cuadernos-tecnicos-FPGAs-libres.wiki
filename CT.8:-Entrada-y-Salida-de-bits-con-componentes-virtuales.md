@@ -455,6 +455,15 @@ El **switch virtual** lo conmutaremos desde diferentes **partes softare**, igual
 
 #### Switch virtual en la consola serie
 
+El componente **Switchx1** está esperando a recibir por el puerto serie un mensaje, a la velocidad de **115200 baudios**. El **formato** de este mensaje es **el mismo** que el ya conocemos de los LEDs. Está formado por **3 caracteres**: El **nombre** de la variable booleana (una letra), el **valor** de esa variable (0/1) y el carácter de **fin de línea** (/n)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-03.png)
+
+La única diferencia es que ahora **este mensaje es de entrada**: llega desde el PC, mientras que en el caso de los LEDs es de salida, hacia el PC
+
+En el caso del **ejemplo 10**, el nombre de la variable de entrada que hemos usado es **a**. Así, si se recibe el mensaje **a1** (terminado en /n)  significa que el interruptor se ha activo, y cuando se recibe **a0** que se ha apagado (0)
+
+
 TODO
 
 * Ejemplo: Usar varaibles b y c
