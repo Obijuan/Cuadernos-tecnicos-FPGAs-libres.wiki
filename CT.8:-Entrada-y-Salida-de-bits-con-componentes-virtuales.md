@@ -52,6 +52,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
     * [Configuración 1: Bloque LEDx8](#configuraci%C3%B3n-1-bloque-ledx8)  
     * [Configuración 2: Bloques LEDx4-bus y LEDx4-tx](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales#configuraci%C3%B3n-2-bloques-ledx4-bus-y-ledx4-tx)
 * [Interruptores virtuales](#interruptores-virtuales)  
+  * [Ejemplo 10: Un switch virtual conectado a un LED virtual y otro real](#ejemplo-10-un-switch-conectado-a-un-led-virtual-y-real)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
