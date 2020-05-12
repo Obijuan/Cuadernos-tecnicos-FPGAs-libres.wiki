@@ -450,7 +450,9 @@ Comenzamos con **un único switch virtual**, asociado a la variable booleana de 
 
 Los **nombres de las variables booleanas** de entrada y de salida son **independientes**. Aunque tengan el mismo nombre, como en este ejemplo, son dos variables distintas.  Tenemos una **a** para referirnos al estado del interruptor y otra variable **a** diferente para el estado del **LED virtual**
 
+El **switch virtual** lo conmutaremos desde diferentes **partes softare**, igual que el LED. Veremos de ejemplo de aceso desde el **terminal serie** y el **panel web** de test
 
+#### Switch virtual en la consola serie
 
 TODO
 
