@@ -439,9 +439,12 @@ El **bloque básico** para trabajar con un **único interruptor** se encuentra e
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-01.png)
 
+### Ejemplo 10: Un switch conectado a un LED Virtual y real
+
+
+
 TODO
 
-* Ejemplo: Encender un led con un switch
 * Ejemplo: TAbla de verdad de NOT
 * Ejemplo: Cambiar velocidad de rotación de un bit con un switch
 * Ejemplo: Dos switches: Dos LEDs
