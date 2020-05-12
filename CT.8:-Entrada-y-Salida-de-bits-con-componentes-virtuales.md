@@ -467,6 +467,18 @@ Por tanto, para **probar** el interruptor virtual no hay más que abrir el **ter
 
 Usaremos el **terminal serie** de icestudio para las pruebas (pero valdría cualquier otro). Por defecto, en los terminales serie lo que se escribe por el tecla se envía directamente al dipositivo pero **NO se muestra** en la pantalla. Pero para que sea más fácil usarlo, pinchamos en la opción que pone **Echo local**. Así, lo que tecleemos se mostrará en la pantalla, además de enviarlo a la FPGA
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-04.png)
+
+Inicialmente el LED real LED7 estará apago.En el terminal escribimos el mensaje **a1** (y pulsamos ENTER). El **LED se encenderá** y en el terminal nos aparecerá otro mensaje **a1** en el terminal. El primero ha sido el que hemos introducido nosotros, para activar el interruptor asociado a la variable booleana **a**. Pero el segundo es el que nos envía el **componente LEDx1** para encender el **LED virtual a**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-05.png)
+
+Si ahora escribimos **a0** y pulsamos ENTER, el **LED7 se apagará**, y nos aparecerá el otro mensaje **a0** en la consola indicando que el **LED virtual** a está también **apagado**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-06.png)
+
+#### Switch virtual en el panel serie
+
 TODO
 
 * Ejemplo: Usar varaibles b y c
