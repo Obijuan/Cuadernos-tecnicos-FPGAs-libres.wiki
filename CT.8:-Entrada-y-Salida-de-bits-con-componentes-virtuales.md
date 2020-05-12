@@ -54,6 +54,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
 * [Interruptores virtuales](#interruptores-virtuales)  
   * [Ejemplo 10: Un switch virtual conectado a un LED virtual y otro real](#ejemplo-10-un-switch-conectado-a-un-led-virtual-y-real)
     * [Switch virtual en la consola serie](#switch-virtual-en-la-consola-serie)  
+    * [Switch virtual en el panel serie](#switch-virtual-en-el-panel-serie)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
