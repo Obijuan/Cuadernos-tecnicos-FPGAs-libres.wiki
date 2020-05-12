@@ -444,7 +444,9 @@ Por el **pin RX** recibe el **mensaje desde el PC**, indicando el **nombre de la
 
 ### Ejemplo 10: Un switch conectado a un LED Virtual y real
 
-Comenzamos con un único switch virtual, cuya salida
+Comenzamos con **un único switch virtual**, asociado a la variable booleana de entrada **a**. Su salida la conectamos al **LED real 7** y al **LED virtual a**. De esta forma, cada vez que activemos el interruptor virtual, se encenderán ambos LEDs. Este es el circuito:
+
+![]()
 
 
 TODO
