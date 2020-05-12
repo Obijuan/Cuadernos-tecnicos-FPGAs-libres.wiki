@@ -494,11 +494,16 @@ Si volvemos a hacer click sobre el interruptor a, pasará a su **posición off**
 
 Además de **usar el ratón** para conmutar los interruptores, podemos pulsar en el teclado **la tecla** con el nobre de su variable booleana asociada. En este ejemplo, pulsando **a** realizamos la conmutación del interruptor
 
-(Video)
+En este **vídeo** lo vemos en funcionamiento, tanto desde la **consola serie** como desde el **panel web**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/rfQnBTO-aho/0.jpg)](https://www.youtube.com/watch?v=rfQnBTO-aho)
+
+### Ejemplo 11: Cambiando las variables booleanas
+
+TODO: Usar las variables b y c
 
 TODO
 
-* Ejemplo: Usar varaibles b y c
 * Ejemplo: TAbla de verdad de NOT
 * Ejemplo: Cambiar velocidad de rotación de un bit con un switch
 * Ejemplo: Dos switches: Dos LEDs
