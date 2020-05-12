@@ -444,13 +444,17 @@ Por el **pin RX** recibe el **mensaje desde el PC**, indicando el **nombre de la
 
 ### Ejemplo 10: Un switch conectado a un LED Virtual y real
 
-Comenzamos con **un único switch virtual**, asociado a la variable booleana de entrada **a**. Su salida la conectamos al **LED real 7** y al **LED virtual a**. De esta forma, cada vez que activemos el interruptor virtual, se encenderán ambos LEDs. Este es el circuito:
+Comenzamos con **un único switch virtual**, asociado a la variable booleana de entrada **a**. Su salida la conectamos al **LED real 7** y al **LED virtual a**. De esta forma, cada vez que activemos el interruptor virtual, se encenderán ambos LEDs. Este es el **circuito**:
 
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-02.png)
+
+Los **nombres de las variables booleanas** de entrada y de salida son **independientes**. Aunque tengan el mismo nombre, como en este ejemplo, son dos variables distintas.  Tenemos una **a** para referirnos al estado del interruptor y otra variable **a** diferente para el estado del **LED virtual**
+
 
 
 TODO
 
+* Ejemplo: Usar varaibles b y c
 * Ejemplo: TAbla de verdad de NOT
 * Ejemplo: Cambiar velocidad de rotación de un bit con un switch
 * Ejemplo: Dos switches: Dos LEDs
