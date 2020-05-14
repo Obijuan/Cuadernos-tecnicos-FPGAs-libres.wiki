@@ -501,7 +501,11 @@ En este **vídeo** lo vemos en funcionamiento, tanto desde la **consola serie** 
 
 ### Ejemplo 11: Cambiando las variables booleanas
 
-TODO: Usar las variables b y c
+Este es el mismo ejemplo 10: un interruptor virtual conectado a un LED virtual y a uno real, pero usando **otras variables booleanas**. El **pulsador** está asociado a la **variable booleana de entrada b**, y el LED a la **variable booleana de salida c**
+
+
+
+
 
 TODO
 
