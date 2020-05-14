@@ -582,6 +582,8 @@ TODO
 * Ejemplo: Dos switches: Tabla verdad puerta AND
 * Ejemplo: Cuatro Switches: Sacar en LEDs
 * Ejemplo: Cuatro switches: Suma de dos números de 2 bits
+* Encadenando pulsadores
+
 
 TODO
 
