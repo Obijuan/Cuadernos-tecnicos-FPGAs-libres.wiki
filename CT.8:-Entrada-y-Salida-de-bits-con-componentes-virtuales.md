@@ -592,8 +592,9 @@ Para apagar los LEDs escribimos **a0** y **b0**
 
 En este **pantallazo** vemos los **dos LEDs encendidos** cuando activamos los **interruptores a** y **b**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx2-03.png)
 
-![]()
+En **animación** lo vemos en **funcionamiento**
 
 TODO
 
