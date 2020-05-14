@@ -576,6 +576,11 @@ En este **vídeo** vemos también el funcionamiento en los LEDs reales, y tanto 
 
 ### Ejemplo 14: Dos interruptores conectados a dos LEDs
 
+Para utilizar **dos interruptores** como entrada usamos el **bloque Switchx2**, disponible en el menú Input/Switchx2/Switchx2. Se usa exactamente igual que en el caso de 1 interruptor, pero las salidas son buses de dos bits (un bit por interruptor)
+
+En este ejemplo usamos los **interruptores a** y **b** para controlar los **LEDs viruales** **g** y **h** y los **LEDs reales 1** y **0**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx2-01.png)
 
 TODO
 
