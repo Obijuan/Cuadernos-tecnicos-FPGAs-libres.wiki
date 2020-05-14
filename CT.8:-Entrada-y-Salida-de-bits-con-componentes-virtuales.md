@@ -605,6 +605,16 @@ Y en este **vídeo** se prueba tanto en la **consola serie** como en el **panel 
 
 ### Ejemplo 15: Probando la puerta AND
 
+Con los **interruptores a** y **b** comprobaremos el **funcionamiento** de una **puerta AND**. La salida la sacamos por el **LED virtual h** y por uno real (LED0). Sólo cuando **ambos** interruptores, a y b, estén **activados**, se **encenderá el LED**. Estará apagado en el resto de casos
+
+(Dibujo circuito)
+
+(Pantallazo consola)
+
+(Animación panel web)
+
+(Vídeo)
+
 TODO
 
 * Ejemplo: Cuatro Switches: Sacar en LEDs
