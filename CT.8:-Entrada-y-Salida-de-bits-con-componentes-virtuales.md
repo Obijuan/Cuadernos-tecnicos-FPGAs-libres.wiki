@@ -582,9 +582,18 @@ En este ejemplo usamos los **interruptores a** y **b** para controlar los **LEDs
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx2-01.png)
 
-El estado del **interruptor a** está disponible en el **bit de mayor de peso** de su salida *bit*, y el **interruptor b** en el de menor peso. Este bus se conecta directamente a los LEDs virtuales y a los reales
+El estado del **interruptor a** está disponible en el **bit de mayor de peso** de su salida *bit*, y el **interruptor b** en el de menor peso. Este bus se conecta directamente a los **LEDs virtuales** y a los **reales**
+
+Al probarlo con un terminal y pulsar Reset, aparecen los mensajes **g0** y **h0** indicando que ambos LEDs virtuales están apagados. Si escribimos *a1* se enciende el LED1 y se recibe **g1**. Si escribimos **b1** se enciende el LED0 y se recibe **h1**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx2-02.png)
+
+Para apagar los LEDs escribimos **a0** y **b0**
+
+En este **pantallazo** vemos los **dos LEDs encendidos** cuando activamos los **interruptores a** y **b**
 
 
+![]()
 
 TODO
 
