@@ -567,9 +567,11 @@ Observa que NO hemos establecido los nombres de las variables de los 8 LEDs. En 
 
 En esta **animación** se muestra en funcionamiento en el **panel web**
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-19.gif)
 
+En este **vídeo** vemos también el funcionamiento en los LEDs reales, y tanto con el **panel web** como con el **terminal serie**
 
+(Video)
 
 TODO
 
