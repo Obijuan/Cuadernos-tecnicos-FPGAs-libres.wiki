@@ -59,6 +59,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Ejemplo 12: Probando una puerta NOT](#ejemplo-12-probando-una-puerta-not)  
   * [Ejemplo 13: Desplazando bits a diferentes velocidades](#ejemplo-13-desplazando-bits-a-diferentes-velocidades)  
   * [Ejemplo 14: Dos interruptores conectados a dos LEDs](#ejemplo-14-dos-interruptores-conectados-a-dos-leds)
+  * [Ejemplo 15: Probando la puerta AND](#ejemplo-15-probando-la-puerta-and)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
