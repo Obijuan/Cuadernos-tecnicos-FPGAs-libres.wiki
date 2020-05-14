@@ -600,11 +600,12 @@ En **animación** lo vemos en **funcionamiento**
 
 Y en este **vídeo** se prueba tanto en la **consola serie** como en el **panel web**:
 
+[![Click to see the youtube video](http://img.youtube.com/vi/o8LcL0mVjXA/0.jpg)](https://www.youtube.com/watch?v=o8LcL0mVjXA)
 
+### Ejemplo 15: Probando la puerta AND
 
 TODO
 
-* Ejemplo: Dos switches: Tabla verdad puerta AND
 * Ejemplo: Cuatro Switches: Sacar en LEDs
 * Ejemplo: Cuatro switches: Suma de dos números de 2 bits
 * Encadenando pulsadores
