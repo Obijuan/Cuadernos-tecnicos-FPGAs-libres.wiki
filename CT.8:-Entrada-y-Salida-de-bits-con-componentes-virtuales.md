@@ -528,6 +528,20 @@ La puerta más sencilla es la **NOT**. En este ejemplo conectamos el **interrupt
 
 Lo probamos primero en el **terminal serie**. Lo abrimos, activamos el **Eco local** y pulsamos el **botón de Reset**. Inicialmente todos los pulsadores virtuales están siempre a 0, por lo que la **variable booleana a** de entrada estará a **0**, y lo que se recibe por la puerta NOT es un 1, así que la **variable booleana b** (LED) estará a **1**, y el **LED7 encendido**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-13.png)
+
+Ahora **activamos** el interruptor virtual escribiendo **a1**. El **LED se apaga** y en la consola aparece el mensaje **b0**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-14.png)
+
+Ahora **desactivamos** el interruptor virtual escribiendo **a0**. El LED se enciende y aparece el mensaje **b1**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-15.png)
+
+Comprobamos que la variable **booleana b** (el LED) siempre está en el estado contrario a la **variable a** (Interruptor)
+
+Lo comprobamos usando el **panel web**. Lo arrancamos, nos conectamos y pulsamos **RESET** en la placa. El LED virtual b estará encendido
+
 (Dibujo)
 
 
