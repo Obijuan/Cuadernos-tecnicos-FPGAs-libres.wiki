@@ -511,7 +511,7 @@ Ahora, al probarlo en el **terminal serie** tenemos que enviar el **mensaje "b1"
 
 Desconectamos el terminal serie y abrimos el **panel web**. Ahora tenemos que actuar sobre el **interruptor b**, y vemos cómo se enciende el **LED c**. La **conmutación** del interruptor b la hacemos bien mediante el **ratón** o bien apretando la **tecla b**
 
-(Pantallazo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-11.png)
 
 (Vídeo)
 
