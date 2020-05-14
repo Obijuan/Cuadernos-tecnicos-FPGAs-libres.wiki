@@ -571,11 +571,13 @@ En esta **animación** se muestra en funcionamiento en el **panel web**
 
 En este **vídeo** vemos también el funcionamiento en los LEDs reales, y tanto con el **panel web** como con el **terminal serie**
 
-(Video)
+[![Click to see the youtube video](http://img.youtube.com/vi/hQBs9739bqg/0.jpg)](https://www.youtube.com/watch?v=hQBs9739bqg)
+
+### Ejemplo 14: Dos interruptores conectados a dos LEDs
+
 
 TODO
 
-* Ejemplo: Dos switches: Dos LEDs
 * Ejemplo: Dos switches: Tabla verdad puerta AND
 * Ejemplo: Cuatro Switches: Sacar en LEDs
 * Ejemplo: Cuatro switches: Suma de dos números de 2 bits
