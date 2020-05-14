@@ -503,7 +503,17 @@ En este **vídeo** lo vemos en funcionamiento, tanto desde la **consola serie** 
 
 Este es el mismo ejemplo 10: un interruptor virtual conectado a un LED virtual y a uno real, pero usando **otras variables booleanas**. El **pulsador** está asociado a la **variable booleana de entrada b**, y el LED a la **variable booleana de salida c**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-09.png)
 
+Ahora, al probarlo en el **terminal serie** tenemos que enviar el **mensaje "b1"** (+ENTER) para activar el interruptor, que hará que se encienda el LED7. En la consola recibiremos el **mensaje "c1"** indicando que el LED virtual c está encendido. Para apabarlo escribimos **"b0"** y recibimos en la consola **"c0"**
+
+![https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-10.png]
+
+Desconectamos el terminal serie y abrimos el **panel web**. Ahora tenemos que actuar sobre el **interruptor b**, y vemos cómo se enciende el **LED c**. La **conmutación** del interruptor b la hacemos bien mediante el **ratón** o bien apretando la **tecla b**
+
+(Pantallazo)
+
+(Vídeo)
 
 
 
