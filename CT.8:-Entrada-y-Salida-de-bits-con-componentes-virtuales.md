@@ -57,6 +57,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
     * [Switch virtual en el panel serie](#switch-virtual-en-el-panel-serie)  
   * [Ejemplo 11: Cambiando las variables booleanas](#ejemplo-11-cambiando-las-variables-booleanas)  
   * [Ejemplo 12: Probando una puerta NOT](#ejemplo-12-probando-una-puerta-not)  
+  * [Ejemplo 13: Desplazando bits a diferentes velocidades](#ejemplo-13-desplazando-bits-a-diferentes-velocidades)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
