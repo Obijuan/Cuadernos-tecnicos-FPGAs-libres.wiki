@@ -559,6 +559,14 @@ En **este vídeo** se muestra un ejemplo de funcionamiento en la **consola serie
 
 ### Ejemplo 13: Desplazando bits a diferentes velocidades
 
+Utilizaremos **8 LEDs de salida** para mostrar el **desplazamiento de un bit** de izquierda a derecha, a **dos velocidades**: lenta y rápida. Esta velocidad se determina mediante un **interruptor virtual**. Cuando está a **cero** la velocidad será de **1Hz**, y cuando está a uno, será de **4Hz**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-19.png)
+
+Observa que NO hemos establecido los nombres de las variables de los 8 LEDs. En ese caso se usan los **nombres por defecto**, que son los mismos que hay en el panel: Desde la "a" hasta la "h"
+
+En esta **animación** se muestra en funcionamiento en el **panel web**
+
 (Dibujo)
 
 
