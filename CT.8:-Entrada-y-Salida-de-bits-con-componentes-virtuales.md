@@ -520,11 +520,15 @@ En este **vídeo** lo puedes ver en funcionamiento
 
 ### Ejemplo 12: Probando una puerta NOT
 
-Los interruptores son muy útiles para probar el **funcionamiento de puertas lógicas**. Con ellos establecemos el valor de sus entradas y comprobamos su salida. Es especialmente útil para enseñar empíricamente cómo funcionan y determinar su **tabla de verdad**
+Los **interruptores** son muy útiles para probar el **funcionamiento de puertas lógicas**. Con ellos establecemos el **valor de sus entradas** y comprobamos su salida. Es especialmente útil para enseñar empíricamente cómo funcionan y determinar su **tabla de verdad**
 
 La puerta más sencilla es la **NOT**. En este ejemplo conectamos el **interruptor "a"** a una **puerta NOT**, y su salida la mostramos en el **LED real 7** y en el **LED virtual b**
 
-(ejemplo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-12.png)
+
+Lo probamos primero en el **terminal serie**. Lo abrimos, activamos el **Eco local** y pulsamos el **botón de Reset**. Inicialmente todos los pulsadores virtuales están siempre a 0, por lo que la **variable booleana a** de entrada estará a **0**, y lo que se recibe por la puerta NOT es un 1, así que la **variable booleana b** (LED) estará a **1**, y el **LED7 encendido**
+
+(Dibujo)
 
 
 
