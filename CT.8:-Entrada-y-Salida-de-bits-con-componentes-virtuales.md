@@ -513,13 +513,14 @@ Desconectamos el terminal serie y abrimos el **panel web**. Ahora tenemos que ac
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-11.png)
 
-(Vídeo)
+En este **vídeo** lo puedes ver en funcionamiento
 
+[![Click to see the youtube video](http://img.youtube.com/vi/hNwPf6diUoY/0.jpg)](https://www.youtube.com/watch?v=hNwPf6diUoY)
 
+### Ejemplo 12: Probando una puerta NOT
 
 TODO
 
-* Ejemplo: TAbla de verdad de NOT
 * Ejemplo: Cambiar velocidad de rotación de un bit con un switch
 * Ejemplo: Dos switches: Dos LEDs
 * Ejemplo: Dos switches: Tabla verdad puerta AND
