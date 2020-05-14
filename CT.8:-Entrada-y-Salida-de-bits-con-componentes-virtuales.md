@@ -582,6 +582,10 @@ En este ejemplo usamos los **interruptores a** y **b** para controlar los **LEDs
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx2-01.png)
 
+El estado del **interruptor a** está disponible en el **bit de mayor de peso** de su salida *bit*, y el **interruptor b** en el de menor peso. Este bus se conecta directamente a los LEDs virtuales y a los reales
+
+
+
 TODO
 
 * Ejemplo: Dos switches: Tabla verdad puerta AND
