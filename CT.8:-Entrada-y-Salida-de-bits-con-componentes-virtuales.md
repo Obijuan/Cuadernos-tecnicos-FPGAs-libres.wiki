@@ -596,6 +596,12 @@ En este **pantallazo** vemos los **dos LEDs encendidos** cuando activamos los **
 
 En **animación** lo vemos en **funcionamiento**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx2-04.gif)
+
+Y en este **vídeo** se prueba tanto en la **consola serie** como en el **panel web**:
+
+
+
 TODO
 
 * Ejemplo: Dos switches: Tabla verdad puerta AND
