@@ -58,6 +58,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Ejemplo 11: Cambiando las variables booleanas](#ejemplo-11-cambiando-las-variables-booleanas)  
   * [Ejemplo 12: Probando una puerta NOT](#ejemplo-12-probando-una-puerta-not)  
   * [Ejemplo 13: Desplazando bits a diferentes velocidades](#ejemplo-13-desplazando-bits-a-diferentes-velocidades)  
+  * [Ejemplo 14: Dos interruptores conectados a dos LEDs](#ejemplo-14-dos-interruptores-conectados-a-dos-leds)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
