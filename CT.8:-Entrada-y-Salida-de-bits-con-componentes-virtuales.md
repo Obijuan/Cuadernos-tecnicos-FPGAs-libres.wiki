@@ -542,6 +542,18 @@ Comprobamos que la variable **booleana b** (el LED) siempre está en el estado c
 
 Lo comprobamos usando el **panel web**. Lo arrancamos, nos conectamos y pulsamos **RESET** en la placa. El LED virtual b estará encendido
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-16.png)
+
+Ahora **activamos** el **pulsador a**. El LED b se **apaga**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-17.png)
+
+En esta **animación** se muestra el funcionamiento del panel:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-18.gif)
+
+En **este vídeo** se muestra un ejemplo de funcionamiento en la **consola serie** y en el **panel web**
+
 (Dibujo)
 
 
