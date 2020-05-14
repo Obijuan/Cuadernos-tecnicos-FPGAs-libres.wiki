@@ -554,13 +554,16 @@ En esta **animación** se muestra el funcionamiento del panel:
 
 En **este vídeo** se muestra un ejemplo de funcionamiento en la **consola serie** y en el **panel web**
 
+[![Click to see the youtube video](http://img.youtube.com/vi/gg0AuDbBgVM/0.jpg)](https://www.youtube.com/watch?v=gg0AuDbBgVM)
+
+### Ejemplo 13: Desplazando bits a diferentes velocidades
+
 (Dibujo)
 
 
 
 TODO
 
-* Ejemplo: Cambiar velocidad de rotación de un bit con un switch
 * Ejemplo: Dos switches: Dos LEDs
 * Ejemplo: Dos switches: Tabla verdad puerta AND
 * Ejemplo: Cuatro Switches: Sacar en LEDs
