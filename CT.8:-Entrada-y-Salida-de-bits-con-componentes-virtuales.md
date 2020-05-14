@@ -607,7 +607,7 @@ Y en este **vídeo** se prueba tanto en la **consola serie** como en el **panel 
 
 Con los **interruptores a** y **b** comprobaremos el **funcionamiento** de una **puerta AND**. La salida la sacamos por el **LED virtual h** y por uno real (LED0). Sólo cuando **ambos** interruptores, a y b, estén **activados**, se **encenderá el LED**. Estará apagado en el resto de casos
 
-(Dibujo circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx2-05.png)
 
 (Pantallazo consola)
 
