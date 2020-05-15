@@ -623,12 +623,12 @@ En esta **animación** se comprueban los **4 casos** posibles: la **tabla de ver
 
 Y en este **vídeo** lo probamos tanto en la **consola serie** como en el **panel web**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/Cl-iesA5X4o/0.jpg)](https://www.youtube.com/watch?v=Cl-iesA5X4o)
 
+### Ejemplo 16: Cuatro Switches conectados a LEDs
 
 TODO
 
-* Ejemplo: Cuatro Switches: Sacar en LEDs
 * Ejemplo: Cuatro switches: Suma de dos números de 2 bits
 * Encadenando pulsadores
 
