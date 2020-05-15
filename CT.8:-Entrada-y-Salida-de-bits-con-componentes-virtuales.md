@@ -653,9 +653,12 @@ En este **vídeo** lo vemos en funcionamiento tanto en la **consola serie** como
 
 ### Ejemplo 17: Suma de dos números de 2 bits
 
+Los **interruptores** nos permiten introducir **números en binario** en nuetros circuitos. En este ejemplo utilizamos los **interruptores virtuales** para introducir **dos números** de **dos bits**. Uno se introduce por **a** y **b** (siendo a el de mayor peso) y el otro por **c** y **d** (donde c es el de mayor peso). El circuito **calcula** su **suma** y muestra el resultado en los **tres LEDs virtuales** **f**, **g** y **h**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx4-05.png)
+
 TODO
 
-* Ejemplo: Cuatro switches: Suma de dos números de 2 bits
 * Encadenando pulsadores
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
