@@ -642,7 +642,11 @@ Ahora lo probamos en el **panel web**. Activamos todos los interruptores y vemos
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx4-03.png)
 
-(Animación)
+En esta **animación** se activan consecutivamente los interruptores a,b,c y d, y luego se desactivan en el mismo orden
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx4-04.gif)
+
+En este **vídeo** lo vemos en funcionamiento tanto en la **consola serie** como en el **panel web**
 
 (vídeo)
 
