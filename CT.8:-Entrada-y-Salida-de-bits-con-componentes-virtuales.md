@@ -650,6 +650,8 @@ En este **vídeo** lo vemos en funcionamiento tanto en la **consola serie** como
 
 [![Click to see the youtube video](http://img.youtube.com/vi/n7moikqeWt4/0.jpg)](https://www.youtube.com/watch?v=n7moikqeWt4)
 
+### Ejemplo 17: Suma de dos números de 2 bits
+
 TODO
 
 * Ejemplo: Cuatro switches: Suma de dos números de 2 bits
