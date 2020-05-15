@@ -613,11 +613,12 @@ Lo probamos en la **consola serie**. Al hacer **reset**, la salida de la puerta 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx2-06.png)
 
-Repetimos la prueba usando el **panel web**. El LED virtual h sólo se enciende cuando los dos interruptores a y b están activados
+Repetimos la prueba usando el **panel web**. El **LED virtual h** sólo se enciende cuando los dos interruptores **a** y **b** están **activados**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx2-07.png)
 
+En esta **animación** se comprueba los **4 casos** posibles: la **tabla de verdad** de la AND
 
-(Pantallazo consola)
 
 (Animación panel web)
 
