@@ -617,12 +617,14 @@ Repetimos la prueba usando el **panel web**. El **LED virtual h** sólo se encie
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx2-07.png)
 
-En esta **animación** se comprueba los **4 casos** posibles: la **tabla de verdad** de la AND
+En esta **animación** se comprueban los **4 casos** posibles: la **tabla de verdad** de la AND
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx2-08.gif)
 
-(Animación panel web)
+Y en este **vídeo** lo probamos tanto en la **consola serie** como en el **panel web**
 
-(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 
 TODO
 
@@ -630,6 +632,7 @@ TODO
 * Ejemplo: Cuatro switches: Suma de dos números de 2 bits
 * Encadenando pulsadores
 
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 TODO
 
