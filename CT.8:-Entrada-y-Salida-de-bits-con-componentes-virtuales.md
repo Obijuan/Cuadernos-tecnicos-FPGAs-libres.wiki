@@ -648,7 +648,7 @@ En esta **animación** se activan consecutivamente los interruptores a,b,c y d, 
 
 En este **vídeo** lo vemos en funcionamiento tanto en la **consola serie** como en el **panel web**
 
-(vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi/n7moikqeWt4/0.jpg)](https://www.youtube.com/watch?v=n7moikqeWt4)
 
 TODO
 
