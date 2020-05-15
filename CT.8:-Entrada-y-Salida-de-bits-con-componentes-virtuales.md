@@ -638,7 +638,7 @@ Arrancamos la consola serie y pulsamos reset. Nos aparecen los mensajes de que l
 
 Se han indicado con **flechas rojas** las variables booleanas de entrada que hemos establecido nosotros escribiendo el mensaje **manualmente**
 
-Ahora lo probamos en el **panel web**. Activamos todos los interruptores y vemos cómo se encienden sus correspondientes 4 LEDs virtuales y reales
+Ahora lo probamos en el **panel web**. Activamos todos los interruptores y vemos cómo se **encienden** sus correspondientes **4 LEDs virtuales** y **4 LEDs reales**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx4-03.png)
 
