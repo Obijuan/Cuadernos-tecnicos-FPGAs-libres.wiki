@@ -657,9 +657,17 @@ Los **interruptores** nos permiten introducir **números en binario** en nuetros
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx4-05.png)
 
+Lo **probamos** directamente desde el **panel web** con la suma 2 + 3 = 5, que en binario sería **10** + **11** = **101** 
+
+(Pantallazo)
+
+(Animación)  
+
+(Vídeo)
+
 TODO
 
-* Encadenando pulsadores
+* Encadenando pulsadores: 3 pulsadores en los LEDs (1-tx 1-bus 1-bus)
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
