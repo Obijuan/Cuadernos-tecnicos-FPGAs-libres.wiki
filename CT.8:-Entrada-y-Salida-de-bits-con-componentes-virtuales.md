@@ -609,6 +609,14 @@ Con los **interruptores a** y **b** comprobaremos el **funcionamiento** de una *
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx2-05.png)
 
+Lo probamos en la **consola serie**. Al hacer **reset**, la salida de la puerta es 0, por lo que aparece el mensaje **h0**. Accionamos el **interruptor a** escribiendo el mensaje **a1**. El LED no se enciende. Ahora accionamos el **interruptor b** y el **LED se enciende**. Se recibe el mensaje **h1**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx2-06.png)
+
+Repetimos la prueba usando el **panel web**. El LED virtual h sólo se enciende cuando los dos interruptores a y b están activados
+
+
+
 (Pantallazo consola)
 
 (Animación panel web)
