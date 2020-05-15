@@ -628,6 +628,10 @@ Y en este **vídeo** lo probamos tanto en la **consola serie** como en el **pane
 
 ### Ejemplo 16: Cuatro Switches conectados a LEDs
 
+Para utilizar **cuatro interruptores** colocamos el **bloque Switchesx4**, que se encuentra en el menú **Inputs/Switchx4/Switch4**. El funcionamiento es exactamente igual que el bloque Switchx2, pero ahora los **buses son de 4 bits**, en vez de dos. En este ejemplo conectamos los **interruptores a**,**b**,**c** y **d** a los **LEDs virutales e**,**f**,**g** y **h**, así como a los **LEDs reales** 3,2,1 y 0
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx4-01.png)
+
 TODO
 
 * Ejemplo: Cuatro switches: Suma de dos números de 2 bits
