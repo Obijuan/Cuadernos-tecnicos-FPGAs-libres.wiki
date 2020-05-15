@@ -60,6 +60,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Ejemplo 13: Desplazando bits a diferentes velocidades](#ejemplo-13-desplazando-bits-a-diferentes-velocidades)  
   * [Ejemplo 14: Dos interruptores conectados a dos LEDs](#ejemplo-14-dos-interruptores-conectados-a-dos-leds)
   * [Ejemplo 15: Probando la puerta AND](#ejemplo-15-probando-la-puerta-and)  
+  * [Ejemplo 16: Cuatro Interruptores conectados a LEDs](#ejemplo-16-cuatro-switches-conectados-a-leds)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
