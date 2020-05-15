@@ -61,6 +61,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Ejemplo 14: Dos interruptores conectados a dos LEDs](#ejemplo-14-dos-interruptores-conectados-a-dos-leds)
   * [Ejemplo 15: Probando la puerta AND](#ejemplo-15-probando-la-puerta-and)  
   * [Ejemplo 16: Cuatro Interruptores conectados a LEDs](#ejemplo-16-cuatro-switches-conectados-a-leds)  
+  * [Ejemplo 17: Suma de dos números de 2 bits](#ejemplo-17-suma-de-dos-n%C3%BAmeros-de-2-bits)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
