@@ -632,6 +632,12 @@ Para utilizar **cuatro interruptores** colocamos el **bloque Switchesx4**, que s
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx4-01.png)
 
+Arrancamos la consola serie y pulsamos reset. Nos aparecen los mensajes de que los 4 LEDs virtuales está apagados: **e0**, **f0**,**g0** y **h0**. Empezamos a activar los interruptores. Activamos el interruptor a con el mensaje **a1**. Se enciende el LED real 3 y el virtual e, por lo que recibimos el mensaje **e1**. Activamos el interruptor b con **b1** y recibimos **f1**. Así hasta activar el interruptor d con **d1**, y recibiendo el mensaje **h1**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx4-02.png)
+
+Se han indicado con **flechas rojas** las variables booleanas de entrada que hemos establecido nosotros escribiendo el mensaje **manualmente**
+
 TODO
 
 * Ejemplo: Cuatro switches: Suma de dos números de 2 bits
