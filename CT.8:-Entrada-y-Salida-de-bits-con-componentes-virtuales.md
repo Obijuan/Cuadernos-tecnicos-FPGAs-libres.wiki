@@ -714,8 +714,16 @@ Primero lo probamos en la **consola serie**. Su funcionamiento es **EXACTAMENTE 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-03.png)
 
-(Pantallazo consola:e0)  
+**Dejar de apretar el pulsador** (vuelta a reposo) lo simulamos escribiendo el mensaje **e0**, por lo que el **LED real** se **apaga** y también el **virtual**, recibiéndose el mensaje **a0**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-04.png)
+
+En esta **animación** vemos el funcionamiento desde el **panel web**. El pulsador estará apretado tanto tiempo como mantengamos pulsado el botón del ratón. Así podemos hacer **pulsaciones rápidas** o **lentas**
+
 (Animación)  
+
+(comentar la activación por teclas, además del ratón)
+
 (vídeo)  
 
 
