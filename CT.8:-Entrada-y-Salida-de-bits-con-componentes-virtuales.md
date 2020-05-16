@@ -688,16 +688,15 @@ En este **circuito de ejemplo** conectamos **3 interruptores virtuales** a **3 L
 
 En esta **animación** se muestra en funcionamiento:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx3-02.gif)
 
+## Pulsadores virtuales
 
 TODO
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 TODO
-
-## Pulsadores virtuales
-
 
 ## Ejemplos finales
 
