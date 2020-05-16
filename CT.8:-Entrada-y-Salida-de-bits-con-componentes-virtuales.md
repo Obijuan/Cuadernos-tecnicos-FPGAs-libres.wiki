@@ -720,7 +720,7 @@ Primero lo probamos en la **consola serie**. Su funcionamiento es **EXACTAMENTE 
 
 En esta **animación** vemos el funcionamiento desde el **panel web**. El pulsador estará apretado tanto tiempo como mantengamos pulsado el botón del ratón. Así podemos hacer **pulsaciones rápidas** o **lentas**
 
-(Animación)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-05.gif)
 
 (comentar la activación por teclas, además del ratón)
 
