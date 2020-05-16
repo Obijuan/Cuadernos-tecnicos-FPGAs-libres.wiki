@@ -659,7 +659,7 @@ Los **interruptores** nos permiten introducir **números en binario** en nuetros
 
 Lo **probamos** directamente desde el **panel web** con la suma 2 + 3 = 5, que en binario sería **10** + **11** = **101** 
 
-(Pantallazo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx4-06.png)
 
 (Animación)  
 
