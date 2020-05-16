@@ -63,6 +63,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Ejemplo 16: Cuatro Interruptores conectados a LEDs](#ejemplo-16-cuatro-switches-conectados-a-leds)  
   * [Ejemplo 17: Suma de dos números de 2 bits](#ejemplo-17-suma-de-dos-n%C3%BAmeros-de-2-bits)  
   * [Ejemplo 18: Encadenando interruptores](#ejemplo-18-encadenando-interruptores)  
+  * [Ejemplo 19: Pulsador virtual conectado a un LED](#ejemplo-19-pulsador-virtual-conectado-a-un-led)  
 * [Pulsadores Virtuales](#pulsadores-virtuales)  
 * TODO
 * [Conclusiones](#conclusiones)
@@ -705,7 +706,7 @@ El bloque funciona **igual** que switchx1. Por el **pin RX** recibe el **mensaje
 
 ### Ejemplo 19: Pulsador virtual conectado a un LED
 
-Para **probar** su funcionamiento conectamos un **único pulsador virtual**, asociado a la **variable booleana e**, a al **LED virtual a** y al **LED real 0**
+Para **probar** su funcionamiento conectamos un **único pulsador virtual**, asociado a la **variable booleana e**, al **LED virtual a** y al **LED real 0**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-01.png)
 
