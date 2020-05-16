@@ -63,6 +63,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Ejemplo 16: Cuatro Interruptores conectados a LEDs](#ejemplo-16-cuatro-switches-conectados-a-leds)  
   * [Ejemplo 17: Suma de dos números de 2 bits](#ejemplo-17-suma-de-dos-n%C3%BAmeros-de-2-bits)  
   * [Ejemplo 18: Encadenando interruptores](#ejemplo-18-encadenando-interruptores)  
+* [Pulsadores Virtuales](#pulsadores-virtuales)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
