@@ -676,7 +676,12 @@ Podemos colocar tantos interruptores como queramos, **encadenando** uno detrás 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-bus-02.png)
 
-(Dibujo bloque switch1-bus)
+Este bloque recibe los **comandos** que envía el PC por el **puerto serie**, a través de su entrada **rx**. Si el mensaje coincide con el nombre de su variable booleana saca su valor por la salida bit (y envía los tics correspondientes por las otras salidas). Pero si el mensaje no es para ese bloque, entonces lo **reenvía** por el **bus VIB** al siguiente componente (VIB: Virtual Input Bus)
+
+De esta forma, usamos **primero** el componente **Switchx1-rx** y luego **encadenamos** todos los **Switchx1-bus** que queramos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-bus-01.png)
+
 
 TODO
 
