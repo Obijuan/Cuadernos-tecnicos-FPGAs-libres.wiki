@@ -699,9 +699,13 @@ El **funcionamiento** es muy parecido al de los interruptores, con la diferencia
 
 El **bloque básico** para trabajar con un **único pulsadorr** se encuentra en la colección LOVE-FPGA en el menú **Inputs/Pushbuttonx1/Pushbuttonx1**
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-02.png)
 
-* Pulsador - LED (Combinacional)
+El bloque funciona **igual** que switchx1. Por el **pin RX** recibe el **mensaje desde el PC**, indicando el **nombre de la variable booleana** y el valor del pulsador. Si este nombre coincide con el que tenemos asignado a este pulsador, el valor (0,1) sale por la pata **bit**. Además, cada vez que haya un **cambio** en el valor, se emitirá un tic por **ch** (change). Estos cambios pueden ser bien de 0 a 1 o bien de 1 a 0. Adicionalmente, los cambios de 0 a 1 se indican por su salida **on**, y los cambios de 1 a 0 por **off**
+
+### Ejemplo 19: Pulsador virtual conectado a un LED
+
+Para **probar** su funcionamiento conectamos un **único pulsador virtual**, asociado a la **variable booleana e**, a al **LED virtual a** y al **LED real 0**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-01.png)
 
