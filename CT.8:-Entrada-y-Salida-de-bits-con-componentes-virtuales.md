@@ -733,7 +733,6 @@ En este **vídeo** lo vemos en funcionamiento tanto en la **consola serie** como
 
 TODO
 
-* Pulsador - LED (Biestable T)
 * Contador de 4 bits (Manual). Al apretar el pulsador se incrementa
 * Desplazamiento hacia la izquierda automático. Se usa un botón de start
 * Movimiento de un LED izquierda / derecha con pulsadores (o contador up/down)
