@@ -663,7 +663,9 @@ Lo **probamos** directamente desde el **panel web** con la suma 2 + 3 = 5, que e
 
 En esta **animación** se muestran en funcionamiento, sumando varios números. El circuito de sumare es **combinacional** por lo que en cuanto cambia un interruptor se realiza la suma
 
-(Animación)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx4-07.gif)
+
+En este **vídeo** se muestra en funcionamiento el panel y se pueden ver también los LEDs reales
 
 (Vídeo)
 
