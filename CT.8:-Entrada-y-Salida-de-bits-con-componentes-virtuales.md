@@ -694,6 +694,18 @@ En esta **animación** se muestra en funcionamiento:
 ## Pulsadores virtuales
 
 TODO
+* Pulsador - LED (Combinacional)
+* Pulsador - LED (Biestable T)
+* Contador de 4 bits (Manual). Al apretar el pulsador se incrementa
+* Desplazamiento hacia la izquierda automático. Se usa un botón de start
+* Movimiento de un LED izquierda / derecha con pulsadores (o contador up/down)
+* Contador con 2 botones: incremento y reset
+
+(En ejemplos finales??)
+* Captura de un dato en un registros: interruptores + boton load + boton reset
+* Captura de un dato. Boton de captura. boton para desplazar izquierda (x2) y botón de reset
+
+* 4-int - 4 pulsadores - 8 LEDs (Prueba completa del panel)
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
