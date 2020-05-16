@@ -665,9 +665,11 @@ En esta **animación** se muestran en funcionamiento, sumando varios números. E
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx4-07.gif)
 
-En este **vídeo** se muestra en funcionamiento el panel y se pueden ver también los LEDs reales
+En este **vídeo** se muestra en funcionamiento el **panel web** y se pueden ver también los **LEDs reales**
 
-(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi/yIDaZTlw3g8/0.jpg)](https://www.youtube.com/watch?v=yIDaZTlw3g8)
+
+### Ejemplo 18: Encadenando pulsadores
 
 TODO
 
