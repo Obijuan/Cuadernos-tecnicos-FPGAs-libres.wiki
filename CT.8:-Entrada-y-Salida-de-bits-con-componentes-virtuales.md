@@ -672,7 +672,9 @@ En este **vídeo** se muestra en funcionamiento el **panel web** y se pueden ver
 
 ### Ejemplo 18: Encadenando interruptores
 
-Podemos colocar tantos in
+Podemos colocar tantos interruptores como queramos, **encadenando** uno detrás de otro usando los **bloques** que terminan con el sufijo **-rx** y **-bus**. Como ejemplo usaremos los **bloques Switchx1-rx** y **Switchx2-bus** para **encadenar tres pulsadores**, asociados a las variables booleanas **a**, **b** y **c**
+
+(Dibujo bloques switchx1-rx y switch1-bus)
 
 TODO
 
