@@ -710,7 +710,10 @@ Para **probar** su funcionamiento conectamos un **único pulsador virtual**, aso
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-01.png)
 
-(Pantallazo consola:e1)  
+Primero lo probamos en la **consola serie**. Su funcionamiento es **EXACTAMENTE igual** que el del **interruptor**. Al hacer **reset**, se envía el estado del LED virtual a mediante el mensaje **a0**. Simulamos el **pulsador apretado** escribiendo el mensaje **e1**. Se enciende el **LED real** y nos devuelve el mensaje **a1** indicando que el **LED virtual a** está encendido
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-03.png)
+
 (Pantallazo consola:e0)  
 (Animación)  
 (vídeo)  
