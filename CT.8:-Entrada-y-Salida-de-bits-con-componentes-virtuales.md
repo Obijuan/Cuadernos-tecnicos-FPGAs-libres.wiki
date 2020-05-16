@@ -722,10 +722,13 @@ En esta **animación** vemos el funcionamiento desde el **panel web**. El pulsad
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-05.gif)
 
-(comentar la activación por teclas, además del ratón)
+En este **vídeo** lo vemos en funcionamiento tanto en la **consola serie** como en el **panel web**. El pulsador virtual también se puede activar **pulsando la tecla** correspondiente a su nombre. En este ejemplo si apretamos la **tecla e** se activa el pulsador, y vuelve al reposo cuando la soltamos
 
-(vídeo)  
+[![Click to see the youtube video](http://img.youtube.com/vi/HaTu20p8atg/0.jpg)](https://www.youtube.com/watch?v=HaTu20p8atg)
 
+### Ejemplo 20: Pulsador virtual con memoria
+
+(Al dejar de apretar el pulsador vuelve a su estado de reposo (0)). Si conectamos un biestable T (de cambio) el estado se mantiene
 
 TODO
 
@@ -741,7 +744,7 @@ TODO
 
 * 4-int - 4 pulsadores - 8 LEDs (Prueba completa del panel)
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 
 TODO
 
