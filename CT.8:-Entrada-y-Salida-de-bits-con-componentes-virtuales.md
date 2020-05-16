@@ -710,6 +710,10 @@ Para **probar** su funcionamiento conectamos un **único pulsador virtual**, aso
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-01.png)
 
+(Pantallazo consola:e1)  
+(Pantallazo consola:e0)  
+(Animación)  
+(vídeo)  
 
 
 TODO
