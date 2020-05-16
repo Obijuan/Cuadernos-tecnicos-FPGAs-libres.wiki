@@ -699,10 +699,16 @@ El **funcionamiento** es muy parecido al de los interruptores, con la diferencia
 
 El **bloque básico** para trabajar con un **único pulsadorr** se encuentra en la colección LOVE-FPGA en el menú **Inputs/Pushbuttonx1/Pushbuttonx1**
 
-![]()
+(Dibujo)
+
+* Pulsador - LED (Combinacional)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-01.png)
+
+
 
 TODO
-* Pulsador - LED (Combinacional)
+
 * Pulsador - LED (Biestable T)
 * Contador de 4 bits (Manual). Al apretar el pulsador se incrementa
 * Desplazamiento hacia la izquierda automático. Se usa un botón de start
