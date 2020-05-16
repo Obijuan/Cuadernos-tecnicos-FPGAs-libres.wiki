@@ -62,7 +62,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Ejemplo 15: Probando la puerta AND](#ejemplo-15-probando-la-puerta-and)  
   * [Ejemplo 16: Cuatro Interruptores conectados a LEDs](#ejemplo-16-cuatro-switches-conectados-a-leds)  
   * [Ejemplo 17: Suma de dos números de 2 bits](#ejemplo-17-suma-de-dos-n%C3%BAmeros-de-2-bits)  
-  * [Ejemplo 18: Encadenando pulsadores](#ejemplo-18-encadenando-pulsadores)  
+  * [Ejemplo 18: Encadenando interruptores](#ejemplo-18-encadenando-interruptores)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
@@ -670,7 +670,9 @@ En este **vídeo** se muestra en funcionamiento el **panel web** y se pueden ver
 
 [![Click to see the youtube video](http://img.youtube.com/vi/yIDaZTlw3g8/0.jpg)](https://www.youtube.com/watch?v=yIDaZTlw3g8)
 
-### Ejemplo 18: Encadenando pulsadores
+### Ejemplo 18: Encadenando interruptores
+
+Podemos colocar tantos in
 
 TODO
 
