@@ -684,11 +684,13 @@ De esta forma, usamos **primero** el componente **Switchx1-rx** y luego **encade
 
 En este **circuito de ejemplo** conectamos **3 interruptores virtuales** a **3 LEDs virtuales**. Igual que ocurría con la conexión de los LEDs encadenados, hay **muchas configuraciones** posibles. Aquí hemos elegido la de colocar **1 bloque Switchx1-rx** y **dos Switchx2-bus**:
 
-(Circuito de ejemplo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx3-01.png)
+
+En esta **animación** se muestra en funcionamiento:
+
+
 
 TODO
-
-* Encadenando pulsadores: 3 pulsadores en los LEDs (1-tx 1-bus 1-bus)
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
