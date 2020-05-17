@@ -760,13 +760,13 @@ En esta **animación** se muestra en **funcionamiento**. Las primeras 8 pulsacio
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-11.gif)
 
-En este **vídeo** se pueden ver los **LEDs reales** además de los **virtuales**
+En este **vídeo** se pueden ver los **LEDs reales** además de los **virtuales**. El contador se **incrementa** haciendo click con el **ratón** en el **pulsador virtual e**, así como pulsando la **tecla e**
 
+[![Click to see the youtube video](http://img.youtube.com/vi/exIgnTqONBM/0.jpg)](https://www.youtube.com/watch?v=exIgnTqONBM)
 
 
 TODO
 
-* Contador de 4 bits (Manual). Al apretar el pulsador se incrementa
 * Desplazamiento hacia la izquierda automático. Se usa un botón de start
 * Movimiento de un LED izquierda / derecha con pulsadores (o contador up/down)
 * Contador con 2 botones: incremento y reset
