@@ -733,8 +733,19 @@ Los **pulsadores** no tienen memoria: una vez que se dejan de pulsar, vuelven a 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-06.png)
 
-Lo probamos primero en la consola. Tras el reset el LED virtual a está apagado (**a0**). Al apretar el pulsador (**e1**) se enciende el LED: **a1**. Ahora "soltarlo" (**e0**) el LED virtual no cambia, sigue en su estado de encendido. Para apgarlo hay que enviar otra vez el mensaje **e1**
+Lo probamos primero en la **consola serie**. Tras el **reset** el **LED virtual** a está apagado (**a0**). Al apretar el pulsador (**e1**) se enciende el LED: **a1**. Ahora al "soltarlo" (**e0**) el LED virtual no cambia, sigue en su estado de encendido
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-07.png)
+
+Para **apgarlo** hay que enviar otra vez el mensaje **e1**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-08.png)
+
+Se entiende mucho más fácilmente probándolo desde el **panel web**. En esta **animación** se muestra el **funcionamiento**
+
+(Animación)
+
+(Vídeo)
 
 TODO
 
