@@ -769,7 +769,9 @@ En este **vídeo** se pueden ver los **LEDs reales** además de los **virtuales*
 
 En este **ejemplo** usamos el **pulsador virtual e** como **botón de arranque** de una secuencia de 16 estados que se muestra por los **8 LEDs virtuales** y **reales**. Hasta que no termine no se puede arrancar una nueva, pulsando el botón
 
-(Circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-12.png)
+
+(Animación)
 
 
 TODO
