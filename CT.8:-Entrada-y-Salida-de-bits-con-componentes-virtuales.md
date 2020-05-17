@@ -790,7 +790,9 @@ Para **incrementar** el contador se usa el **bit más significativo** de la **sa
 
 En esta **animación** se muestra el funcionamiento en el **panel web**
 
-(Animación)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx2-01.gif)
+
+Y en **vídeo** se puede ver también el efecto en los **LEDs reales** y en los **virtuales**
 
 (Vídeo)
 
