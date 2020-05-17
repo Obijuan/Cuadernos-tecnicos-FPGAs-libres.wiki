@@ -818,19 +818,13 @@ Y en este **vídeo** lo vemos en funcionamiento en los **LEDs reales** y **Virtu
 
 
 TODO
-* 4 pulsadores y 4 LEDs
 * 3 pulsadores y 3 LEDs (Encadenamiento)
-
-
-
 
 (En ejemplos finales??)
 * Captura de un dato en un registros: interruptores + boton load + boton reset
 * Captura de un dato. Boton de captura. boton para desplazar izquierda (x2) y botón de reset
 
 * 4-int - 4 pulsadores - 8 LEDs (Prueba completa del panel)
-
-
 
 TODO
 
