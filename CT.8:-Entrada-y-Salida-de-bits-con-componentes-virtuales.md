@@ -71,6 +71,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Ejemplo 23: Dos pulsadores: Contador con incremento y reset](#ejemplo-23-dos-pulsadores-contador-con-incremento-y-reset)  
   * [Ejemplo 24: Moviendo LEDs hacia la izquierda y la derecha](#ejemplo-24-moviendo-leds-hacia-la-izquierda-y-derecha)  
   * [Ejemplo 25: Cuatro pulsadores en cuatro LEDs](#ejemplo-25-cuatro-pulsadores-en-4-leds)
+  * [Ejemplo 26: Encadenamiento de pulsadores](#ejemplo-26-encadenamiento-de-pulsadores)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
