@@ -816,19 +816,23 @@ Y en este **vídeo** lo vemos en funcionamiento en los **LEDs reales** y **Virtu
 
 ### Ejemplo 25: Cuatro pulsadores en 4 LEDs
 
+Podemos utilizar **4 pulsadores** mediante el bloque Pushbuttonx4 disponible en el menú **Inputs/Pushbutonsx4/Pushbuttonx4**. Como **ejemplo** de funcionamiento los conectamos a **4 LEDs virtuales** y **4 reales**:
+
+(Circuito)
+
+(Animación)
+
+### Ejemplo 26: Encadenamiento de pulsadores
 
 TODO
-* 3 pulsadores y 3 LEDs (Encadenamiento)
 
-(En ejemplos finales??)
+## Mezclando todo
+
 * Captura de un dato en un registros: interruptores + boton load + boton reset
 * Captura de un dato. Boton de captura. boton para desplazar izquierda (x2) y botón de reset
-
 * 4-int - 4 pulsadores - 8 LEDs (Prueba completa del panel)
 
-TODO
-
-## Ejemplos finales
+## Ejemplo finale
 
 Ejemplo: Sumador de numeros de 4 bits: mini calculadora. Se introducen secuencialmente. Un numero y se da al pulsador. Otro numero y se da al pulsador, y se obtiene la suma
 
