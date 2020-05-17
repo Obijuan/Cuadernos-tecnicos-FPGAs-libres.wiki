@@ -807,7 +807,9 @@ Los **pulsadores** actúan sobre las entradas de **incremento** y **decremento**
 
 En esta **animación** se ve su funcionamiento dede el **panel web**
 
-(Animación)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx2-03.gif)
+
+Y en este **vídeo** lo vemos en funcionamiento en los **LEDs reales** y **Virtuales**
 
 (Vídeo)
 
