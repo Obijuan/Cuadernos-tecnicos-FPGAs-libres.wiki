@@ -799,6 +799,18 @@ Y en **vídeo** se puede ver también el efecto en los **LEDs reales** y en los 
 
 ### Ejemplo 24: Moviendo LEDs hacia la izquierda y derecha
 
+En este ejemplo usamos los **pulsadores virtuales e** y **f** para **desplazar un bit** hacia la **izquierda** o la **derecha**. Se usan los 8 LEDs virtuales y los 8 LEDs reales
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx2-02.png)
+
+Los **pulsadores** actúan sobre las entradas de **incremento** y **decremento** de un **contador de 3 bits**, con tope. Una vez que ha alcanzado unos de los límites (superior o inferior) no se permite que lo rebase. Esta salida se lleva a los **8 LEDS** a través de un **decodificador de 3 a 8**
+
+En esta **animación** se ve su funcionamiento dede el **panel web**
+
+(Animación)
+
+(Vídeo)
+
 TODO
 * 4 pulsadores y 4 LEDs
 * 3 pulsadores y 3 LEDs (Encadenamiento)
