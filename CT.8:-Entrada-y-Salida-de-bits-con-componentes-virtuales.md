@@ -767,11 +767,18 @@ En este **vídeo** se pueden ver los **LEDs reales** además de los **virtuales*
 
 ### Ejemplo 22: Arranque de una secuencia en los LEDs
 
-TODO
+En este **ejemplo** usamos el **pulsador virtual e** como **botón de arranque** de una secuencia de 16 estados que se muestra por los **8 LEDs virtuales** y **reales**. Hasta que no termine no se puede arrancar una nueva, pulsando el botón
 
-* Desplazamiento hacia la izquierda automático. Se usa un botón de start
-* Movimiento de un LED izquierda / derecha con pulsadores (o contador up/down)
+(Circuito)
+
+
+TODO
 * Contador con 2 botones: incremento y reset
+* Movimiento de un LED izquierda / derecha con pulsadores (o contador up/down)
+* 4 pulsadores y 4 LEDs
+* 3 pulsadores y 3 LEDs (Encadenamiento)
+
+
 
 (En ejemplos finales??)
 * Captura de un dato en un registros: interruptores + boton load + boton reset
