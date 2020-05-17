@@ -784,7 +784,11 @@ En este **vídeo** se muestra en funcionamiento y se puede ver la secuencia en l
 
 Para utilizar **dos pulsadores** usamos el **bloque Pushbuttonx2**, disponible en el **menú Inputs/Pushbuttonsx2/Pushbuttonx2** de la colección LOVE-FPGA. En este ejemplo utilizamos el **pulsador virtual e** para incrementar en una unidad un **contador de 4 bits**, y el **pulsador virtual f** para **inicializarlo** a 0
 
-(Circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-14.png)
+
+Para **incrementar** el contador se usa el **bit más significativo** de la **salida on**, del **pulsador e**, ya que queremos que sea efectivo sólo al apretar (y no al soltar). Para el **reset** se usa el **bit menos significativo** de la **salida bit**, que se corresponde con el **pulsador f**. Mientras este pulsador esté apretado, el contador estará en reset 
+
+En esta **animación** se muestra el funcionamiento en el **panel web**
 
 (Animación)  
 
