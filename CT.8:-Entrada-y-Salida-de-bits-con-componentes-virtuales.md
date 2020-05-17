@@ -822,7 +822,7 @@ Podemos utilizar **4 pulsadores** mediante el bloque Pushbuttonx4 disponible en 
 
 En esta **animación** vemos su funcionamiento
 
-(Animación)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx4-02.gif)
 
 ### Ejemplo 26: Encadenamiento de pulsadores
 
