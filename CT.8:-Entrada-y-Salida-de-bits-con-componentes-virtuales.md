@@ -775,13 +775,18 @@ El circuito utiliza una **máquina de contar de 4 bits** que direcciona una tabl
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-13.gif)
 
+En este **vídeo** se muestra en funcionamiento y se puede ver la secuencia en los **LEDs virtuales** y **reales**. Se activa tanto usando el ratón como la **tecla e**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/ZAsMXCRsqOw/0.jpg)](https://www.youtube.com/watch?v=ZAsMXCRsqOw)
+
+### Ejemplo 23: Dos pulsadores: Contador con incremento y reset
 
 TODO
-* Contador con 2 botones: incremento y reset
 * Movimiento de un LED izquierda / derecha con pulsadores (o contador up/down)
 * 4 pulsadores y 4 LEDs
 * 3 pulsadores y 3 LEDs (Encadenamiento)
 
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](
 
 
 (En ejemplos finales??)
