@@ -70,6 +70,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Ejemplo 22: Arranque de una secuencia en los LEDs](#ejemplo-22-arranque-de-una-secuencia-en-los-leds)  
   * [Ejemplo 23: Dos pulsadores: Contador con incremento y reset](#ejemplo-23-dos-pulsadores-contador-con-incremento-y-reset)  
   * [Ejemplo 24: Moviendo LEDs hacia la izquierda y la derecha](#ejemplo-24-moviendo-leds-hacia-la-izquierda-y-derecha)  
+  * [Ejemplo 25: Cuatro pulsadores en cuatro LEDs](#ejemplo-25-cuatro-pulsadores-en-4-leds)
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
