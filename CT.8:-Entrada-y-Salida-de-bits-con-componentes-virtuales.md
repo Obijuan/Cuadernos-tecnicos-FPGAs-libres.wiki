@@ -758,6 +758,10 @@ En este ejemplo usaremos el **pulsador virtual e** para **incrementar** un **con
 
 En esta **animación** se muestra en **funcionamiento**. Las primeras 8 pulsaciones se hacen lentamente, y las 8 siguientes más rápìdo
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-11.gif)
+
+En este **vídeo** se pueden ver los **LEDs reales** además de los **virtuales**
+
 
 
 TODO
