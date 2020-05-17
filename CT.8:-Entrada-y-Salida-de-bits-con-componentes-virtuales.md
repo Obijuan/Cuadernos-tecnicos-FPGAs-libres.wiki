@@ -792,16 +792,17 @@ En esta **animación** se muestra el funcionamiento en el **panel web**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx2-01.gif)
 
-Y en **vídeo** se puede ver también el efecto en los **LEDs reales** y en los **virtuales**
+Y en **vídeo** se puede ver también el efecto en los **LEDs reales** y en los **LEDs virtuales**. Además de con el ratón, los pulsadores se activan con las **teclas e** y **f**
 
-(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi/OWzmFYt24JM/0.jpg)](https://www.youtube.com/watch?v=OWzmFYt24JM)
+
+### Ejemplo 24: Moviendo LEDs hacia la izquierda y derecha
 
 TODO
-* Movimiento de un LED izquierda / derecha con pulsadores (o contador up/down)
 * 4 pulsadores y 4 LEDs
 * 3 pulsadores y 3 LEDs (Encadenamiento)
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 
 (En ejemplos finales??)
