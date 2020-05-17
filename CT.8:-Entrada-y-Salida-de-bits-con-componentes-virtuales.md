@@ -818,7 +818,9 @@ Y en este **vídeo** lo vemos en funcionamiento en los **LEDs reales** y **Virtu
 
 Podemos utilizar **4 pulsadores** mediante el bloque Pushbuttonx4 disponible en el menú **Inputs/Pushbutonsx4/Pushbuttonx4**. Como **ejemplo** de funcionamiento los conectamos a **4 LEDs virtuales** y **4 reales**:
 
-(Circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx4-01.png)
+
+En esta **animación** vemos su funcionamiento
 
 (Animación)
 
