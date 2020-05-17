@@ -811,13 +811,16 @@ En esta **animación** se ve su funcionamiento dede el **panel web**
 
 Y en este **vídeo** lo vemos en funcionamiento en los **LEDs reales** y **Virtuales**
 
-(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi/1EHbK_31Y3s/0.jpg)](https://www.youtube.com/watch?v=1EHbK_31Y3s)
+
+### Ejemplo 25: Cuatro pulsadores en 4 LEDs
+
 
 TODO
 * 4 pulsadores y 4 LEDs
 * 3 pulsadores y 3 LEDs (Encadenamiento)
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 
 
 (En ejemplos finales??)
