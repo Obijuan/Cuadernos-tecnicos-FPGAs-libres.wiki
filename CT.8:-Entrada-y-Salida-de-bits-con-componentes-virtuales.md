@@ -745,7 +745,13 @@ Se entiende mucho más fácilmente probándolo desde el **panel web**. En esta *
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-09.gif)
 
-(Vídeo)
+Y en este **vídeo** se pueden ver todas las pruebas, tanto en consola como en el **panel web**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/2u4YuVBIZj4/0.jpg)](https://www.youtube.com/watch?v=2u4YuVBIZj4)
+
+### Ejemplo 21: Contador de pulsaciones de 4 bits
+
+En este ejemplo usaremos el **pulsador virtual e** para **incrementar** un **contador de 4 bits**. De esta forma contaremos las veces que se pulsa el botón, hasta llegar a 16, donde el contador da la vuelta y comienza a contar desde cero. La señal que nos interesa es la **salida on**, que **emite un tic** cuando el **pulsador se aprieta** (pero permanece a 0 cuando se suelta)
 
 TODO
 
