@@ -827,7 +827,7 @@ En esta **animación** vemos su funcionamiento
 
 ### Ejemplo 26: Encadenamiento de pulsadores
 
-(Bloques pushbuttonx2-rx, pushbuttonx2-bus, pushbuttonx4-rx, pushbuttonx4-bus)
+(Bloques pushbuttonx4-rx, pushbuttonx4-bus)
 
 (Dibujos de los pulsadores -rx y -bus)
 
