@@ -782,6 +782,14 @@ En este **vídeo** se muestra en funcionamiento y se puede ver la secuencia en l
 
 ### Ejemplo 23: Dos pulsadores: Contador con incremento y reset
 
+Para utilizar **dos pulsadores** usamos el **bloque Pushbuttonx2**, disponible en el **menú Inputs/Pushbuttonsx2/Pushbuttonx2** de la colección LOVE-FPGA. En este ejemplo utilizamos el **pulsador virtual e** para incrementar en una unidad un **contador de 4 bits**, y el **pulsador virtual f** para **inicializarlo** a 0
+
+(Circuito)
+
+(Animación)  
+
+(Vídeo)
+
 TODO
 * Movimiento de un LED izquierda / derecha con pulsadores (o contador up/down)
 * 4 pulsadores y 4 LEDs
