@@ -771,7 +771,9 @@ En este **ejemplo** usamos el **pulsador virtual e** como **botón de arranque**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-12.png)
 
-(Animación)
+El circuito utiliza una **máquina de contar de 4 bits** que direcciona una tabla de 16 posiciones. El **pulsador virtual e** emite el **tic de arranque.** La secuencia por defecto hace que el LED se mueve de derecha a izquierda y luego de izquierda a derecha
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-13.gif)
 
 
 TODO
