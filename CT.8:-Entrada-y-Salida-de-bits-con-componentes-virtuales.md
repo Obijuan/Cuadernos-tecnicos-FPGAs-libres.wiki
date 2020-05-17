@@ -67,6 +67,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Ejemplo 19: Pulsador virtual conectado a un LED](#ejemplo-19-pulsador-virtual-conectado-a-un-led)  
   * [Ejemplo 20: Pulsador virtual con memoria](#ejemplo-20-pulsador-virtual-con-memoria)  
   * [Ejemplo 21: Contador de pulsaciones de 4 bits](#ejemplo-21-contador-de-pulsaciones-de-4-bits)  
+  * [Ejemplo 22: Arranque de una secuencia en los LEDs](#ejemplo-22-arranque-de-una-secuencia-en-los-leds)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
