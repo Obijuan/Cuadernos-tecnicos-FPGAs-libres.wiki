@@ -729,7 +729,12 @@ En este **vídeo** lo vemos en funcionamiento tanto en la **consola serie** como
 
 ### Ejemplo 20: Pulsador virtual con memoria
 
-(Al dejar de apretar el pulsador vuelve a su estado de reposo (0)). Si conectamos un biestable T (de cambio) el estado se mantiene
+Los **pulsadores** no tienen memoria: una vez que se dejan de pulsar, vuelven a su posición de reposo (0). Para que recuerden el estado se añade un **biestable T**. De esta forma, al apretar una vez se activan, y permanecen a on. Al volver a apretarlos se desactivan. En este **ejemplo** convertimos un **pulsador virtual** en uno con memoria, que **cambia de estado** cada vez que se pulsa
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-06.png)
+
+Lo probamos primero en la consola. Tras el reset el LED virtual a está apagado (**a0**). Al apretar el pulsador (**e1**) se enciende el LED: **a1**. Ahora "soltarlo" (**e0**) el LED virtual no cambia, sigue en su estado de encendido. Para apgarlo hay que enviar otra vez el mensaje **e1**
+
 
 TODO
 
