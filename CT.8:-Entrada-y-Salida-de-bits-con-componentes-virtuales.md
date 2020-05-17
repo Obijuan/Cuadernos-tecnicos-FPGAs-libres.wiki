@@ -754,6 +754,12 @@ Y en este **vídeo** se pueden ver todas las pruebas, tanto en consola como en e
 
 En este ejemplo usaremos el **pulsador virtual e** para **incrementar** un **contador de 4 bits**. De esta forma contaremos las veces que se pulsa el botón, hasta llegar a 16, donde el contador da la vuelta y comienza a contar desde cero. La señal que nos interesa es la **salida on**, que **emite un tic** cuando el **pulsador se aprieta** (pero permanece a 0 cuando se suelta)
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-10.png)
+
+En esta **animación** se muestra en **funcionamiento**. Las primeras 8 pulsaciones se hacen lentamente, y las 8 siguientes más rápìdo
+
+
+
 TODO
 
 * Contador de 4 bits (Manual). Al apretar el pulsador se incrementa
