@@ -827,12 +827,26 @@ En esta **animación** vemos su funcionamiento
 
 ### Ejemplo 26: Encadenamiento de pulsadores
 
+(Bloques pushbuttonx2-rx, pushbuttonx2-bus, pushbuttonx4-rx, pushbuttonx4-bus)
+
+(Dibujos de los pulsadores -rx y -bus)
+
+(Circuito)
+
 TODO
 
 ## Mezclando todo
 
+### Ejemplo 27: Capturando un dato en un registro
+
 * Captura de un dato en un registros: interruptores + boton load + boton reset
+
+### EJemplo 28: Captura, desplazamiento y reset
+
 * Captura de un dato. Boton de captura. boton para desplazar izquierda (x2) y botón de reset
+
+### Ejemplo 29: 4 Interruptores + 4 pulsadores en 8 LEDs
+
 * 4-int - 4 pulsadores - 8 LEDs (Prueba completa del panel)
 
 ## Ejemplo finale
