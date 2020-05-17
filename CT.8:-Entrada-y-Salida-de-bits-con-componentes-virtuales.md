@@ -743,7 +743,7 @@ Para **apgarlo** hay que enviar otra vez el mensaje **e1**
 
 Se entiende mucho más fácilmente probándolo desde el **panel web**. En esta **animación** se muestra el **funcionamiento**
 
-(Animación)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-09.gif)
 
 (Vídeo)
 
