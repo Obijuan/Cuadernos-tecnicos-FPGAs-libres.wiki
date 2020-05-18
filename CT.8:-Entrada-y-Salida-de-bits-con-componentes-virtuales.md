@@ -833,7 +833,7 @@ Los **pulsadores** también se pueden **encadenar** para utilizar todos los que 
 
 A través del bus VIB **encadenamos** todos los módulos con el **sufijo -bus** que queramos
 
-(Dibujos de los pulsadores -bus)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/pushbutton-bus-02.png)
 
 (Circuito)
 
