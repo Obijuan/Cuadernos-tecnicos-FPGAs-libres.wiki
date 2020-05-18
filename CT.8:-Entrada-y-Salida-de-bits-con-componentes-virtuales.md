@@ -872,9 +872,11 @@ Este es el **circuito**:
 
 El **registro de 8 bits** que almacena el dato está compuesto en realidad por **dos registros de 4 bits**, cada uno se carga a partir del dato situado en los interruptones al apretar los **pulsadores virtuales e** ó **f**. El bit de mayor peso del registro inferior se introduce por el bit de menor peso del registro superior, para realizar un **desplazamiento de los 8 bits**
 
-En esta **animación** se muestra un **ejemplo** en el que se **carga el número 0xA5** y se desplaza hacia la **izquierda**. Primero se carga su valor alto y luego el bajo. Alfinal se hace un reset
+En esta **animación** se muestra un **ejemplo** en el que se **carga el número 0xA5** y se desplaza hacia la **izquierda**. Primero se carga su **valor alto** (0xA) y luego el **bajo** (0x5). Al final se hace un **reset**
 
-(Animación)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/MIX-04.gif)
+
+Y en este **vídeo** se puede ver el ejemplo anterior y la carga de otro valor: 0xC2, pero viendo el resultado también en los **LEDs reales**
 
 (Vídeo)
 
