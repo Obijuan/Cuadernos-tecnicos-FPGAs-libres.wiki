@@ -880,7 +880,13 @@ Y en este **vídeo** se puede ver el ejemplo anterior y la carga de otro valor: 
 
 [![Click to see the youtube video](http://img.youtube.com/vi/snLOSAAw1rQ/0.jpg)](https://www.youtube.com/watch?v=snLOSAAw1rQ)
 
-### Ejemplo 29: 4 Interruptores + 4 pulsadores en 8 LEDs
+### Ejemplo 29: Calculadora para Suma de dos números de 4 bits
+
+TODO
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Ejemplo 30: 4 Interruptores + 4 pulsadores en 8 LEDs
 
 * 4-int - 4 pulsadores - 8 LEDs (Prueba completa del panel)
 
@@ -890,7 +896,7 @@ Y en este **vídeo** se puede ver el ejemplo anterior y la carga de otro valor: 
 
 Ejemplo: Sumador de numeros de 4 bits: mini calculadora. Se introducen secuencialmente. Un numero y se da al pulsador. Otro numero y se da al pulsador, y se obtiene la suma
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 
 ## TODO
 
