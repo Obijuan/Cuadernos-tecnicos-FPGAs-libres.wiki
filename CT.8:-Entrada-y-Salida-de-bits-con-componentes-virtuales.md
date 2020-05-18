@@ -851,6 +851,8 @@ Utilizamores los **4 interruptores** para introducir un **número binario** en u
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/MIX-01.png)
 
+En esta **animación** se muestra en funcionamiento. Se introducen **varios valores** consecutivamente en el registro, y se hace un **reset** al final
+
 (Animación)
 
 (Vídeo)
