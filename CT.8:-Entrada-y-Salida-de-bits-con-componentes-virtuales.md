@@ -839,7 +839,7 @@ Como ejemplo vamos a encadenador **3 pulsadores virtuales** usando **un bloque p
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/pushbutton-bus-03.png)
 
-## Pulsadores, interruptores y LEDs
+## Combinando Pulsadores, interruptores y LEDs virtuales
 
 ### Ejemplo 27: Capturando un dato en un registro
 
