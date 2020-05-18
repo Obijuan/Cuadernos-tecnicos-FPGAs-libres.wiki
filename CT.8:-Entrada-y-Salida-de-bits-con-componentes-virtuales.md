@@ -829,9 +829,10 @@ En esta **animación** vemos su funcionamiento
 
 Los **pulsadores** también se pueden **encadenar** para utilizar todos los que se necesiten. Esto lo hacemos mediante los módulos que tienen los **sufijos -rx** y **-bus**. El primero es el que recibe los datos desde el PC, y el segundo es el que recibe los mensajes desde otro bloque a través del **bus VIB**: Virtual Input Bus.  
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/pushbutton-bus-01.png)
 
 
-(Dibujos de los pulsadores -rx y -bus)
+(Dibujos de los pulsadores -bus)
 
 (Circuito)
 
