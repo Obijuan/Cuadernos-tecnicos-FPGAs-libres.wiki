@@ -842,9 +842,17 @@ Como ejemplo vamos a encadenador **3 pulsadores virtuales** usando **un bloque p
 
 ## Combinando Pulsadores, interruptores y LEDs virtuales
 
+Los **tres componentes virtuales binarios** que hemos usado en este cuaderno técnico: pulsadores, interruptores y LEDs los podemos utilizar simultáneamente para **probar nuestros circuitos**. Mostraremos algunos ejemplos sencillos
+
 ### Ejemplo 27: Capturando un dato en un registro
 
-* Captura de un dato en un registros: interruptores + boton load + boton reset
+Utilizamores los **4 interruptores** para introducir un **número binario** en un **registro de 4 bits**. El **pulsador virtual e** controla la señal de **carga** (load) de este registro, y es el que hay que apretar para que almacene el número. Además usaremos el **pulsador virtual f** para hacer un **reset** del registro. La salida del registro se muestra por **4 LEDs virtuales** e,f,g y h,  y los **4 LEDs reales **3, 2 , 1 y 0
+
+(Circuito)
+
+(Animación)
+
+(Vídeo)
 
 ### EJemplo 28: Captura, desplazamiento y reset
 
@@ -857,6 +865,10 @@ Como ejemplo vamos a encadenador **3 pulsadores virtuales** usando **un bloque p
 ## Ejemplo finale
 
 Ejemplo: Sumador de numeros de 4 bits: mini calculadora. Se introducen secuencialmente. Un numero y se da al pulsador. Otro numero y se da al pulsador, y se obtiene la suma
+
+## TODO
+
+Boton de Reset y Sync del panel de test
 
 ## Conclusiones
 
