@@ -855,21 +855,29 @@ En esta **animación** se muestra en funcionamiento. Se introducen **varios valo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/MIX-02.png)
 
-Este **video** es similar, pero se además se ven los LEDs reales
+Este **video** es similar, pero además se ven los **LEDs reales**
 
-(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi/e-Xk6_BRmgY/0.jpg)](https://www.youtube.com/watch?v=e-Xk6_BRmgY)
 
 ### EJemplo 28: Captura, desplazamiento y reset
 
+
+
 * Captura de un dato. Boton de captura. boton para desplazar izquierda (x2) y botón de reset
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ### Ejemplo 29: 4 Interruptores + 4 pulsadores en 8 LEDs
 
 * 4-int - 4 pulsadores - 8 LEDs (Prueba completa del panel)
 
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 ## Ejemplo finale
 
 Ejemplo: Sumador de numeros de 4 bits: mini calculadora. Se introducen secuencialmente. Un numero y se da al pulsador. Otro numero y se da al pulsador, y se obtiene la suma
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ## TODO
 
