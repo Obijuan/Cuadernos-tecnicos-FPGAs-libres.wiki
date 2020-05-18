@@ -862,9 +862,15 @@ Este **video** es similar, pero además se ven los **LEDs reales**
 
 ### Ejemplo 28: Captura y manipulación de un dato de 8 bits
 
+Utilizaremos el **panel web** para capturar un **dato de 8 bits** y realizar **desplazamientos** hacia la izquierda, lo que equivale a **multiplicar por dos**. Como en el panel sólo tenemos **4 interruptores**, la carga del dato se hará mediante **cargas parciales** de los 4 bits de mayor peso y/o los 4 de menor. Con el **pulsador virtual e** se cargan los 4 bits de los interruptores en los **4 bits de mayor peso** de un **registro de 8 bits**. Con el **pulsador virtual f** se llevan a los **4 bits de menor peso** de este registro
 
+Con el **pulsador virtual g** se hace el **desplazamiento a la izquierda** del **dato de 8 bits** almacenado en el registro y con el **pulsador virtual h** se hace un **reset**. El resultado se muestra tanto en los **8 LEDs virtuales** como en los **8 reales**
 
-* Captura de un dato. Boton de captura. boton para desplazar izquierda (x2) y botón de reset
+Este es el **circuito**:
+
+(Animación)
+
+(Vídeo)
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
