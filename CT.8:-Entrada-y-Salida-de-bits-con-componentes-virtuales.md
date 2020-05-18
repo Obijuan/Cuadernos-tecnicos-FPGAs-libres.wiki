@@ -868,6 +868,12 @@ Con el **pulsador virtual g** se hace el **desplazamiento a la izquierda** del *
 
 Este es el **circuito**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/MIX-03.png)
+
+El **registro de 8 bits** que almacena el dato está compuesto en realidad por **dos registros de 4 bits**, cada uno se carga a partir del dato situado en los interruptones al apretar los **pulsadores virtuales e** ó **f**. El bit de mayor peso del registro inferior se introduce por el bit de menor peso del registro superior, para realizar un **desplazamiento de los 8 bits**
+
+En esta **animación** se muestra un **ejemplo** en el que se **carga el número 0xA5** y se desplaza hacia la **izquierda**. Primero se carga su valor alto y luego el bajo. Alfinal se hace un reset
+
 (Animación)
 
 (Vídeo)
