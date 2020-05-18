@@ -903,16 +903,11 @@ En cualquier momento si se aprieta el **RESET** la máquina vuelve a su **estado
 
 [![Click to see the youtube video](http://img.youtube.com/vi/E5onh39Xjk0/0.jpg)](https://www.youtube.com/watch?v=E5onh39Xjk0)
 
-### Ejemplo 30: 4 Interruptores y 4 pulsadores en los 8 LEDs
+### Ejemplo 30: Cuatro interruptores y cuatro pulsadores virtuales en los 8 LEDs
 
 * 4-int - 4 pulsadores - 8 LEDs (Prueba completa del panel)
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
-## Ejemplo finale
-
-Ejemplo: Sumador de numeros de 4 bits: mini calculadora. Se introducen secuencialmente. Un numero y se da al pulsador. Otro numero y se da al pulsador, y se obtiene la suma
-
 
 
 ## TODO
