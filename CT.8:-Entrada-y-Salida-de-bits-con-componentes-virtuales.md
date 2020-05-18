@@ -901,11 +901,7 @@ Cuando se recibe el **siguiente ENTER**, se pasa al **estado 2**, que genera la 
 
 En cualquier momento si se aprieta el **RESET** la máquina vuelve a su **estado inicial** y los registros de los operandos se ponen a **cero**. En este **vídeo** se muestra el funcionamiento con las mismas sumas anteriores pero viendo los resultados también en los LEDs reales. También se muestra el funcionamiento del reset al final
 
-(Vídeo)
-
-TODO
-
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/E5onh39Xjk0/0.jpg)](https://www.youtube.com/watch?v=E5onh39Xjk0)
 
 ### Ejemplo 30: 4 Interruptores y 4 pulsadores en los 8 LEDs
 
