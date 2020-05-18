@@ -883,11 +883,24 @@ Y en este **vídeo** se puede ver el ejemplo anterior y la carga de otro valor: 
 
 ### Ejemplo 29: Calculadora para Suma de dos números de 4 bits
 
+En este **ejemplo** usamos los **elementos virtuales** para probar una **calculadora** que **suma dos números de 4 bits**. El **funcionamiento** es el siguiente: Se introduce primero el **primer operando** en en binario, en los **4 interruptores virtuales** (a,b,c y d). Luego se aprieta el **pulsador virtual e** para **capturar** ese operando (hace de Enter). A continuación se vuelven a usar los switches para introducir el **segundo operando** y se vuelve a apretar el **pulsador virtual de ENTER**. El **resultado** de la suma del **operando 1** y el **2** se muestra tanto en los **LEDs virtuales** (d,e,f,g y h) como en los **reales**
+
+Los **LEDs a** y **b** nos indican el **operando** que se está **esperando**: Cuando el **LED a** está encendido, se espera la **entrada del primer operando**. Cuando el **LED b** está encendido, la del **segundo**. Con el pulsador de **RESET** se **aborta** la operación actual y se vuelve al inicio
+
+En esta **animación** se muestra el funcionamiento. Se realizan las siguiente sumas: 1 + 2 y 0xF + 0x1
+(Animación)
+
+(Circuito)
+
+(Explicación circuito)
+
+(Vídeo)
+
 TODO
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-### Ejemplo 30: 4 Interruptores + 4 pulsadores en 8 LEDs
+### Ejemplo 30: 4 Interruptores y 4 pulsadores en los 8 LEDs
 
 * 4-int - 4 pulsadores - 8 LEDs (Prueba completa del panel)
 
