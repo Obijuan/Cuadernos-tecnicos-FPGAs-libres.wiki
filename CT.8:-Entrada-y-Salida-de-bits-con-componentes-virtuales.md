@@ -859,7 +859,7 @@ Este **video** es similar, pero además se ven los **LEDs reales**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/e-Xk6_BRmgY/0.jpg)](https://www.youtube.com/watch?v=e-Xk6_BRmgY)
 
-### EJemplo 28: Captura, desplazamiento y reset
+### EJemplo 28: Captura y manipulación de un dato de 8 bits
 
 
 
