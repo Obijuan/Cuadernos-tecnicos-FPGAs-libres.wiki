@@ -888,7 +888,10 @@ En este **ejemplo** usamos los **elementos virtuales** para probar una **calcula
 Los **LEDs a** y **b** nos indican el **operando** que se está **esperando**: Cuando el **LED a** está encendido, se espera la **entrada del primer operando**. Cuando el **LED b** está encendido, la del **segundo**. Con el pulsador de **RESET** se **aborta** la operación actual y se vuelve al inicio
 
 En esta **animación** se muestra el funcionamiento. Se realizan las siguiente sumas: 1 + 2 y 0xF + 0x1
-(Animación)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/MIX-5.gif)
+
+El circuito es más complejo que los ejemplos que hemos visto hasta ahora. Los **operandos 1** y **2** se almacenan en **dos registros de 4 bits**, que se cargan con las señales **load1** y **load2** respectivamente. Las salidas de estos registros se introducen en un **sumador de 4 bits** que tiene como salida la suma en 4 bits y el** acarreo**, por lo que el **resutlado final** es de **5 bits**
 
 (Circuito)
 
