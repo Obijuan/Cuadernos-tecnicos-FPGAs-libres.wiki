@@ -895,7 +895,11 @@ El circuito es más complejo que los ejemplos que hemos visto hasta ahora. Los *
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/MIX-06.png)
 
-(Explicación circuito)
+Se utiliza una **máquina de contar de 3 estados** para la generación de las señales de control. Al **arrancar** el circuito la máquina también arranca en el **estado 0**, que no hace nada. Se pasa al siguiente estado (1) cuando se ha activado el **pulsador virtual e**. En ese momento se genera la señal **load1** que carga el número en el **registro** del **operando 1** y pone a 0 el operando 2 (para que en los LEDs se vea el operando introducido)
+
+Cuando se recibe el **siguiente ENTER**, se pasa al **estado 2**, que genera la señal **load2** que **carga** el **operando 2** en su registro y hace que la **máquina termine**. El resultado de la suma aparece en los LEDs y la máquina entra de nuevo en el **estado 0** (porque su señal de terminación done está conectada con la de start) 
+
+En cualquier momento si se aprieta el **RESET** la máquina vuelve a su **estado inicial** y los registros de los operandos se ponen a **cero**. En este **vídeo** se muestra el funcionamiento con las mismas sumas anteriores pero viendo los resultados también en los LEDs reales. También se muestra el funcionamiento del reset al final
 
 (Vídeo)
 
