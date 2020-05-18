@@ -878,7 +878,7 @@ En esta **animación** se muestra un **ejemplo** en el que se **carga el número
 
 Y en este **vídeo** se puede ver el ejemplo anterior y la carga de otro valor: 0xC2, pero viendo el resultado también en los **LEDs reales**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=snLOSAAw1rQ)
+[![Click to see the youtube video](http://img.youtube.com/vi/snLOSAAw1rQ/0.jpg)](https://www.youtube.com/watch?v=snLOSAAw1rQ)
 
 ### Ejemplo 29: 4 Interruptores + 4 pulsadores en 8 LEDs
 
