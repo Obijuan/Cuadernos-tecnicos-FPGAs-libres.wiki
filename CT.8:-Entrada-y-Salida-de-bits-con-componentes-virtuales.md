@@ -835,13 +835,11 @@ A través del bus VIB **encadenamos** todos los módulos con el **sufijo -bus** 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/pushbutton-bus-02.png)
 
-Como ejemplo vamos a encadenador **3 pulsadores virtuales** usando **un bloque pushbuttonx1-rx** y **dos pushbuttonx1-bus**. Los conectamos a **tres LEDs virtuales** y a **tres LEDs reales** para comprobar su funcionamiento
+Como ejemplo vamos a encadenador **3 pulsadores virtuales** usando **un bloque pushbuttonx1-rx** y **dos pushbuttonx1-bus**. Este es el **circuito de prueba** que conecta **3 pulsadores virutales** a **tres LEDs virtuales** y a **tres LEDs reales**
 
-(Circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/pushbutton-bus-03.png)
 
-TODO
-
-## Mezclando todo
+## Pulsadores, interruptores y LEDs
 
 ### Ejemplo 27: Capturando un dato en un registro
 
