@@ -918,11 +918,13 @@ En este **vídeo** se ve también el resultado en los **LEDs reales**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/p2z5GrAwrrc/0.jpg)](https://www.youtube.com/watch?v=p2z5GrAwrrc)
 
-## Botones de Reset y Sync del panel web de test
+## Botones de Control del panel web de Test
 
 El **panel web** de test que hemos usado en todos los ejemplos incluye en la **parte superior** una zona donde se encuentran los **botones de control**: Conectar/Desconectar, Reset y Sync
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/reset-sync-01.png)
+
+### Botón de Sync
 
 El **panel web** sólo envía el estado de cada elemento de entrada **cuando hay un cambio**, y no constantemente. Por ello, al activar un interruptor se envía el mensaje correspondiente para que su **parte harware se ponga a 1**. Su parte software está a 1 y su parte hardware también a 1. Si en ese estado se hace un **reset del hardware**, por ejemplo aprentado el botón de reset o cargando un nuevo circuito desde icestudio, ocurrirá que su parte software estará a 1 (vemos el switch a 1 en el ordenador) pero su parte hardware estará a cero
 
