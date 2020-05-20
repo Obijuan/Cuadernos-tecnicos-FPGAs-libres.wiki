@@ -918,10 +918,9 @@ En este **vídeo** se ve también el resultado en los **LEDs reales**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/p2z5GrAwrrc/0.jpg)](https://www.youtube.com/watch?v=p2z5GrAwrrc)
 
+## Botones de Reset y Sync del panel web de test
 
-## TODO
-
-Boton de Reset y Sync del panel de test
+TODO
 
 ## Conclusiones
 
