@@ -956,7 +956,7 @@ El **botón de reset** pone a **cero** la **parte software** de TODOs los elemen
 
 En este **vídeo** pueden ver también los **LEDs reales** y el efecto del reset
 
-(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi/xCsoEljlVdQ/0.jpg)](https://www.youtube.com/watch?v=xCsoEljlVdQ)
 
 ## Conclusiones
 
