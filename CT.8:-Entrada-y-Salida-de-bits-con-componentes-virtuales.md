@@ -933,7 +933,9 @@ Al apretar el **botón de Sync**, se envía el estado de **TODOS los elementos d
 
 Usaremos el **ejemplo 30** para probar hacer las pruebas con el panel web. En este ejemplo los **8 elementos de entrada** están conectados directamente a los **8 LEDs virtuales** y los 8 LEDs reales
 
-Partimos del estado inicial, en el que **todos los interruptores** están **apagados** y por tanto todos los LEDs también. Ahora activamos los LEDs **a**, **c** y **d**, por ejemplo. Se encienden los LEDs correspondiente
+Partimos del estado inicial, en el que **todos los interruptores** están **apagados** y por tanto todos los LEDs también. Ahora activamos los LEDs **a**, **c** y **d**, por ejemplo. Se **encienden** los LEDs correspondiente
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/reset-sync-02.png)
 
 (TODO)
 
