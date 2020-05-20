@@ -908,7 +908,8 @@ En cualquier momento si se aprieta el **RESET** la máquina vuelve a su **estado
 
 Como último ejemplo haremos que los **8 elementos virtuales de entrada** estén conectados a los **8 LEDs virtuales de salida** (y a los reales), para hacer una prueba con los **16 elementos virtuales** del **panel web**
 
-(Circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/MIX-07.png)
+
 (Animación)  
 (Vídeo)  
 
