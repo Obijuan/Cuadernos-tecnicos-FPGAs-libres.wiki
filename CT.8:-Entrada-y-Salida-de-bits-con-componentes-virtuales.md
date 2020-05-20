@@ -947,7 +947,7 @@ Simplemente tenemos que **apretar el botón de Sync**, y todo volverá a estar c
 
 El **botón de sync** es muy útil cuando tenemos un **panel con muchos interruptores** en diferentes posiciones para probar nuestro circuito. Por ejemplo hemos introducido una dirección de 12 bits para ver el contenido de una memoria. Si cargamos una versión nueva del circuito, su parte hardware se pondrá a cero. Bien, basta con **apretar Sync** y se envía el estado de nuestros interruptores. No hemos tenido que desactivarlos y volverlos a colocar con los valores deseados
 
-## Botón de Reset
+### Botón de Reset
 
 TODO
 
