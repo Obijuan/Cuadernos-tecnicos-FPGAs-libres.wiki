@@ -952,7 +952,9 @@ El **botón de sync** es muy útil cuando tenemos un **panel con muchos interrup
 
 El **botón de reset** pone a **cero** la **parte software** de TODOs los elementos virtuales: los **interruptores los mueve a 0** y **apaga** TODOS los **LEDs**.  Lo utilizamos cuando queremos **volver al estado inicial**. Para que tanto la parte software como la hardware estén el mismo estado hay que hacer reset en ambas
 
-(Animación)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/reset-sync-04.gif)
+
+En este **vídeo** pueden ver también los **LEDs reales** y el efecto del reset
 
 (Vídeo)
 
