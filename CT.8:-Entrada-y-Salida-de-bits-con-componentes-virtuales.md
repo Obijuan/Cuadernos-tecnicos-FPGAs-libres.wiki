@@ -916,7 +916,7 @@ En esta **animación** se muestra el funcionamiento. Se activan todas las entrad
 
 En este **vídeo** se ve también el resultado en los **LEDs reales**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/p2z5GrAwrrc/0.jpg)](https://www.youtube.com/watch?v=p2z5GrAwrrc)
 
 
 ## TODO
