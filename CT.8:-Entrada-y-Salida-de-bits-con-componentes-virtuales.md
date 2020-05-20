@@ -910,11 +910,11 @@ Como último ejemplo haremos que los **8 elementos virtuales de entrada** estén
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/MIX-07.png)
 
-(Animación)  
-(Vídeo)  
+En esta **animación** se muestra el funcionamiento. Se activan todas las entradas para verlas en los LEDs de salida
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/MIX-08.gif)
 
-* 4-int - 4 pulsadores - 8 LEDs (Prueba completa del panel)
+En este **vídeo** se ve también el resultado en los **LEDs reales**
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
