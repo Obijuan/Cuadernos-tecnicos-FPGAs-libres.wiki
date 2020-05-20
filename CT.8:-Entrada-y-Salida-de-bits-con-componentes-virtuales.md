@@ -906,6 +906,13 @@ En cualquier momento si se aprieta el **RESET** la máquina vuelve a su **estado
 
 ### Ejemplo 30: Cuatro interruptores y cuatro pulsadores virtuales en los 8 LEDs
 
+Como último ejemplo haremos que los **8 elementos virtuales de entrada** estén conectados a los **8 LEDs virtuales de salida** (y a los reales), para hacer pruebas
+
+(Circuito)  
+(Animación)  
+(Vídeo)  
+
+
 * 4-int - 4 pulsadores - 8 LEDs (Prueba completa del panel)
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
