@@ -79,6 +79,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Ejemplo 30: Cuatro interruptores y cuatro pulsadores virtuales en los 8 LEDs](#ejemplo-30-cuatro-interruptores-y-cuatro-pulsadores-virtuales-en-los-8-leds)  
 * [Botones de Control del panel Web de Test](#botones-de-control-del-panel-web-de-test)  
   * [Botón de Sync](#bot%C3%B3n-de-sync)
+  * [Botón de Reset](#bot%C3%B3n-de-reset)  
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
 * [Autor](#autor)
