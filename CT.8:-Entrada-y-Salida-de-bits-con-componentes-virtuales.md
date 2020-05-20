@@ -931,7 +931,9 @@ El **panel web** sólo envía el estado de cada elemento de entrada **cuando hay
 
 Al apretar el **botón de Sync**, se envía el estado de **TODOS los elementos de entrada**, de manera que se garantiza que la **parte software** está en el **mismo estado** que la **parte hardware**
 
-En la **consola serie** se ve muy bien su funcionamiento. Usaremos el **ejemplo 30** para probar, en el que los **8 elementos de entrada** están conectados a los **8 LEDs virtuales**
+Usaremos el **ejemplo 30** para probar hacer las pruebas con el panel web. En este ejemplo los **8 elementos de entrada** están conectados directamente a los **8 LEDs virtuales** y los 8 LEDs reales
+
+Partimos del estado inicial, en el que **todos los interruptores** están **apagados** y por tanto todos los LEDs también. Ahora activamos los LEDs **a**, **c** y **d**, por ejemplo. Se encienden los LEDs correspondiente
 
 (TODO)
 
