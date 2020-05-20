@@ -78,6 +78,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Ejemplo 29: Calculadora para suma de dos números de 4 bits](#ejemplo-29-calculadora-para-suma-de-dos-n%C3%BAmeros-de-4-bits)  
   * [Ejemplo 30: Cuatro interruptores y cuatro pulsadores virtuales en los 8 LEDs](#ejemplo-30-cuatro-interruptores-y-cuatro-pulsadores-virtuales-en-los-8-leds)  
 * [Botones de Control del panel Web de Test](#botones-de-control-del-panel-web-de-test)  
+  * [Botón de Sync](#bot%C3%B3n-de-sync)
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
 * [Autor](#autor)
