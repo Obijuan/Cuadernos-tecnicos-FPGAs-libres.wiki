@@ -937,6 +937,10 @@ Partimos del estado inicial, en el que **todos los interruptores** están **apag
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/reset-sync-02.png)
 
+Si ahora **cargamos de nuevo** el circuito del ejemplo 30, o **hacemos un reset del hardware**, el panel web no cambiará, pero la **parte software** de los interruptores estará a 0, y los LEDs estarán apagados:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/reset-sync-03.png)
+
 (TODO)
 
 Esto es muy útil cuando tenemos un panel con muchos interruptores en diferentes posiciones para probar nuestro circuito. Por ejemplo hemos introducido una dirección de 12 bits para ver el contenido de una memoria. Si cargamos una versión nueva del circuito, su parte hardware se pondrá a cero. Bien, basta con apretar Sync y se envía el estado de nuestros interruptores. No hemos tenido que desactivarlos y volverlos a colocar con los valores deseados
