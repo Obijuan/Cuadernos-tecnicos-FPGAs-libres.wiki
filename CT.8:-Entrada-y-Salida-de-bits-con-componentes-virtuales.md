@@ -518,7 +518,7 @@ Si ahora escribimos **a0** y pulsamos ENTER, el **LED7 se apagará**, y nos apar
 
 #### Switch virtual en el panel serie
 
-El [Panel web de test](https://fpgawars.github.io/LOVE-FPGA/Web-panels/04-Switches-04-Buttons-08-LEDs/panel.html) incorpora cuatro interruptores virtuales asociados a las variables booleanas de entrada **a**, **b**, **c** y **d**
+El [Panel web de test](https://fpgawars.github.io/LOVE-FPGA/Releases/v0.1.0/Web-panels/panel.html) incorpora cuatro interruptores virtuales asociados a las variables booleanas de entrada **a**, **b**, **c** y **d**
 
 Inicialmente el LED7 estará apagado. Al conectarlo al panel todos los **switches están apagados** también:
 
