@@ -963,7 +963,7 @@ En todos los ejemplos hemos usado el **panel Web** que está disponible en este 
 
 Pero podemos usar también este panel web **sin necesidad de conexión a Internet**. Sólo necesitamos tener guardado el contenido de la carpeta **LOVE-FPGA/Releases/v0.1.0/Web-panels** del proyecto LOVE-FPGA, en algún lugar de nuestro ordenador, por ejemplo en la **carpeta Test-Panel**
 
-(Pantallazo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/panel-no-inet-01.png)
 
 Dentro de esa carpeta **arrastramos** el fichero **panel.html** hacia el **navegador**, para abrirlo. ¡Y ya lo tenemos listo!
 
