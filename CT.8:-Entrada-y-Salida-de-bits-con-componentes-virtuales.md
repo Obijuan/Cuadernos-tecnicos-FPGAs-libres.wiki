@@ -530,7 +530,7 @@ Haciendo **click** con el ratón sobre el interruptor **a** pasará a la **posic
 
 Si volvemos a hacer click sobre el interruptor a, pasará a su **posición off** y los dos LEDs, el real y el virtual también se apagarán
 
-Además de **usar el ratón** para conmutar los interruptores, podemos pulsar en el teclado **la tecla** con el nobre de su variable booleana asociada. En este ejemplo, pulsando **a** realizamos la conmutación del interruptor
+Además de **usar el ratón** para conmutar los interruptores, podemos **pulsar** en el teclado **la tecla** con el nobre de su variable booleana asociada. En este ejemplo, pulsando **a** realizamos la conmutación del interruptor
 
 En este **vídeo** lo vemos en funcionamiento, tanto desde la **consola serie** como desde el **panel web**
 
