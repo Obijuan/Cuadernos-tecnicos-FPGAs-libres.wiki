@@ -508,7 +508,7 @@ Usaremos el **terminal serie** de icestudio para las pruebas (pero valdría cual
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-04.png)
 
-Inicialmente el LED real LED7 estará apagado. En el terminal escribimos el mensaje **a1** (y pulsamos ENTER). El **LED se encenderá** y en el terminal nos aparecerá otro mensaje **a1** en el terminal. El primero ha sido el que hemos introducido nosotros, para activar el interruptor asociado a la variable booleana **a**. Pero el segundo es el que nos envía el **componente LEDx1** para encender el **LED virtual a**
+Inicialmente el LED real LED7 estará apagado. En el terminal escribimos el mensaje **a1** (y pulsamos ENTER). El **LED se encenderá** y en el terminal nos aparecerá otro mensaje **a1**. El primero ha sido el que hemos introducido nosotros, para activar el interruptor asociado a la variable booleana **a**. Pero el segundo es el que nos envía el **componente LEDx1** para encender el **LED virtual a**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-05.png)
 
