@@ -404,7 +404,7 @@ Este es el bloque **LEDx1-tx**. Es similar al bloque **LEDx1** que ya hemos usad
 
 Como este es el **último bloque** de la cadena, por su **bus VOB** de salida están las **señales de estado del puerto serie** que indican si está **libre** o no para que otro componente posterior lo use. Estas señales se deben **inyectar** en el bus VOB de entrada del resto de componentes (lo veremos en los siguientes ejemplos)
 
-El **resto de bloques** se conectan directamente al bus VOB, encadenando uno tras otro. Se usa el **sufijo -bus** para indicar que son componentes intermedios que se conectan al bus. Este es el ejemplo de un componente intermedio de 1-bit, para insertar un **LED vitual**:
+El **resto de bloques** se conectan directamente al bus VOB, encadenando uno tras otro. Se usa el **sufijo -bus** para indicar que son **componentes intermedios** que se conectan al bus. Este es el ejemplo de un componente intermedio de 1-bit, para insertar un **LED vitual**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/bus-02.png)
 
