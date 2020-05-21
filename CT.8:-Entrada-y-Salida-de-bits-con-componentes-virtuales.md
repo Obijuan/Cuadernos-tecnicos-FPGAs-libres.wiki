@@ -131,15 +131,11 @@ La **parte hardware** son **bloques de Icestudio** que incluimos en nuestros cir
 
 Los **componentes virtuales** que usaremos en este cuaderno técnicos son de **1 bit**: sólo pueden estar en **dos estados**: encendido (1) y apagado (0). Cada componente virtual está **asociado** a una **variable booleana** que denotaremos mediante **una única letra**. Típicamente usaremos **a**, **b**, **c**, etc.
 
-(Dibujo pulsador con su variable booleana)
-
 Estos nombres de las varaibles son muy importante ya que son el **mecanismo** para establecer **la relación** entre **la parte software** y la **parte hardware** del componente virtual
 
-(Dibujo con la relación entre las partes de un switch y un led virtuales)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Intro-07.png)
 
-Las entradas y las salidas son independientes. Por ello, si tenemos un interruptor asociado a la variable booleana a, es posible tener un led asociado a otra variable booleana de salida llamada a. No hay interferencia, ya que son canales independientes
-
-(Dibujo de un switch y un led asociados a las variables a y a)
+Las entradas y las salidas **son independientes**. Por ello, si tenemos un interruptor asociado a la **variable booleana de entrada a**, es posible tener un **LED asociado a la variable booleana de salida a**. No hay interferencia, ya que son **canales independientes**
 
 ### Panel web de prueba
 
