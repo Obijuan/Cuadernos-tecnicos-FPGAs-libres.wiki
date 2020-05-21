@@ -146,11 +146,9 @@ Al **panel** nos conectamos a través de este enlace: [PANEL WEB DE TEST](https:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-11.png) 
 
-Ver los componentes virtuales en la consola es muy útil para depurar su funcionamiento, sin embargo para usarlos con nuestros circuitos es mucho más interesante verlos de **forma visual**, representados **gráficamente** en la **pantalla**. Utilizaremos un **panel de test Web** que incorpora 4 interruptores (switches), 4 pulsadores y **8 LEDs**. Tiene este aspecto:
+Incorpora **4 interruptores** (switches) asociados a las variables booleanas de entrada **a**, **b**, **c** y **d**, **4 pulsadores** asociados a **e**, **f**, **g** y **h**, y **8 LEDs** asociados a las variables booleanas de salida desde la **a** hasta la **h**
 
-
-
-En este ejemplo nos fijamos en los **LEDs** de la parte inferior (donde pone OUTPUTS). Vemos que tienen todos una **letra** en la parte superior: es el **nombre de la variable booleana** a la que están asociados. El LED que se activará será el **a**
+TODO
 
 Para acceder al **Panel de pruebas** pinchamos en este enlace: [Panel de pruebas de 8 entradas y 8 salidas](https://fpgawars.github.io/LOVE-FPGA/Web-panels/04-Switches-04-Buttons-08-LEDs/panel.html). Es importante que usemos un **navegador que soporte WebSerial**, que es una nueva interfaz que permite a los **programas javascript** que se ejecuta en el **navegador** acceder al puerto serie para **comunicarse** con el hardware
 
