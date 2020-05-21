@@ -156,7 +156,7 @@ Para acceder al **Panel de pruebas** pinchamos en este enlace: [Panel de pruebas
 
 Puedes encontrar **más información** en el [Capítulo 37: WebSerial y FPGAs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-37:-Webserial-y-FPGAs) del Videoblog
 
-Al día de hoy, el **WebSerial** es todavía experimental y está soportado por los navegadores [Chromium](https://www.chromium.org/Home), [Chrome](https://www.google.com/intl/es_es/chrome/) y Edge. En este cuaderno técnicos usaremos Chromium, que es software libre. La versión que estoy usando es la 81.0.4044.122 
+Al día de hoy, el **WebSerial** es todavía experimental y está soportado por los navegadores [Chromium](https://www.chromium.org/Home), [Chrome](https://www.google.com/intl/es_es/chrome/) y Edge. En este cuaderno técnicos usaremos Chromium, que es **software libre**. La versión que estoy usando es la 81.0.4044.122 
 
 Como Webserial es experimental, **NO** está habilitado por defecto todavía, por lo que al conectarnos al panel nos aparecerá un **mensaje rojo** indicando que nuestro navegador **no soporta Webserial**
 
