@@ -556,7 +556,7 @@ En este **vídeo** lo puedes ver en funcionamiento
 
 ### Ejemplo 12: Probando una puerta NOT
 
-Los **interruptores** son muy útiles para probar el **funcionamiento de puertas lógicas**. Con ellos establecemos el **valor de sus entradas** y comprobamos su salida. Es especialmente útil para enseñar empíricamente cómo funcionan y determinar su **tabla de verdad**
+Los **interruptores** son muy útiles para probar el **funcionamiento de puertas lógicas**. Con ellos establecemos el **valor de sus entradas** y comprobamos su salida. Es especialmente útil para enseñar empíricamente cómo funcionan, y determinar su **tabla de verdad**
 
 La puerta más sencilla es la **NOT**. En este ejemplo conectamos el **interruptor "a"** a una **puerta NOT**, y su salida la mostramos en el **LED real 7** y en el **LED virtual b**
 
