@@ -344,7 +344,7 @@ Para conectar dos LEDs virtuales fácilmente usamos el **componente LEDx2**, que
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej05-1.png)
 
-Si abrimos el **terminal serie** vemos los valores de las variables booleanas a y b cómo cambian cada medio segundo. En este pantallazo se ha partido de la **situación de reset**: se envían los mensajes **a0** y **b1**. Al cabo de medio segundo invierten sus valores y se envían los mensajes **a1** y **a0**
+Si abrimos el **terminal serie** vemos cómo los valores de las variables booleanas a y b **cambian** cada medio segundo. En este pantallazo se ha partido de la **situación de reset**: se envían los mensajes **a0** y **b1**. Al cabo de medio segundo invierten sus valores y se envían los mensajes **a1** y **a0**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej05-2.png)
 
