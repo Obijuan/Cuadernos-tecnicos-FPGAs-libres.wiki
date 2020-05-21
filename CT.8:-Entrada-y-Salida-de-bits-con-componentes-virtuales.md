@@ -311,7 +311,7 @@ Este es el **clásico ejemplo** del **LED parpadeante**, que hemos hecho muchís
 ([03-LED-parpadeante.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/03-LED-parpadeante.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej03-2.png)
 
-El **circuito** is iguale que el ejemplo 1, pero cambiando el bit 1 constante por un **corazón de 1Hz**. El LED virtual está asociado a la variable booleana **a**. Desde el terminal serie lo que veremos es cómo se **alternan** los mensajes **a0** y **a1**, cada uno en una línea:
+El **circuito** es igual que el ejemplo 1, pero cambiando el bit 1 constante por un **corazón de 1Hz**. El LED virtual está asociado a la variable booleana **a**. Desde el terminal serie lo que veremos es cómo se **alternan** los mensajes **a0** y **a1**, cada uno en una línea:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej03-3.png)
 
