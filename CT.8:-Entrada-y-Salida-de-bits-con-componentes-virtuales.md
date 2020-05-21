@@ -139,6 +139,58 @@ Las entradas y las salidas **son independientes**. Por ello, si tenemos un inter
 
 ### Panel web de prueba
 
+La **parte software** de los **elementos virtuales** se puede implementar con **cualquier programa**. En este cuaderno técnico usaremos un **panel Web**, que se ejecuta en el navegador. Los elementos se han implementado en el **lenguaje javascript**
+
+Al **panel** nos conectamos a través de este enlace: [PANEL WEB DE TEST](https://fpgawars.github.io/LOVE-FPGA/Releases/v0.1.0/Web-panels/panel.html). Tiene esta pinta:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-11.png) 
+
+Ver los componentes virtuales en la consola es muy útil para depurar su funcionamiento, sin embargo para usarlos con nuestros circuitos es mucho más interesante verlos de **forma visual**, representados **gráficamente** en la **pantalla**. Utilizaremos un **panel de test Web** que incorpora 4 interruptores (switches), 4 pulsadores y **8 LEDs**. Tiene este aspecto:
+
+
+
+En este ejemplo nos fijamos en los **LEDs** de la parte inferior (donde pone OUTPUTS). Vemos que tienen todos una **letra** en la parte superior: es el **nombre de la variable booleana** a la que están asociados. El LED que se activará será el **a**
+
+Para acceder al **Panel de pruebas** pinchamos en este enlace: [Panel de pruebas de 8 entradas y 8 salidas](https://fpgawars.github.io/LOVE-FPGA/Web-panels/04-Switches-04-Buttons-08-LEDs/panel.html). Es importante que usemos un **navegador que soporte WebSerial**, que es una nueva interfaz que permite a los **programas javascript** que se ejecuta en el **navegador** acceder al puerto serie para **comunicarse** con el hardware
+
+Puedes encontrar **más información** en el [Capítulo 37: WebSerial y FPGAs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-37:-Webserial-y-FPGAs) del Videoblog
+
+Al día de hoy, el **WebSerial** es todavía experimental y está soportado por los navegadores [Chromium](https://www.chromium.org/Home), [Chrome](https://www.google.com/intl/es_es/chrome/) y Edge. En este cuaderno técnicos usaremos Chromium, que es software libre. La versión que estoy usando es la 81.0.4044.122 
+
+Como Webserial es experimental, **NO** está habilitado por defecto todavía, por lo que al conectarnos al panel nos aparecerá un **mensaje rojo** indicando que nuestro navegador **no soporta Webserial**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-12.png)
+
+Activarlo es muy sencillo, sólo hay que poner en la **barra de navegación** esta URL:
+
+```
+chrome://flags/#enable-experimental-web-platform-features
+```
+
+Nos fijamos en la primera opción: **Experimental Web Platform Features**, que por defecto estará desabilitada (Disabled)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-13.png)
+
+La **activamos** (Enabled). En la parte inferior nos aparecerá una nueva opción indicando que **relancemos** el navegador para que se active la nueva opción 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-14.png)
+
+Se nos abrirá de nuevo el navegador, en la misma página de configuración. Ahora nos volvemos a conectar a la [URL del PANEL](https://fpgawars.github.io/LOVE-FPGA/Web-panels/04-Switches-04-Buttons-08-LEDs/panel.html). Y nos aparecerá el panel completo, sin el mensaje en rojo anterior, auque estará **deshabilitado**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-15.png)
+
+Este **proceso de configuración**, que **sólo hay que hacerlo la primera vez**, se muestra en este **vídeo**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/2EeAGieWyEI/0.jpg)](https://www.youtube.com/watch?v=2EeAGieWyEI)
+
+Para acceder al **puerto serie**, primero tenemos que **abrirlo** pinchando en **Connect**. Esto es obligatorio siempre, porque por motivos de seguridad, el navegador no deja acceder al puerto serie a los programas en javascript, sin nuestro consentimiento
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-16.png)
+
+Se nos abre una ventana con los nombres de los dispositivos serie que podemos abrir. Estos nombres cambiarán de un sistema operativo a otro. En **Linux**, si lo que tienes es conectada una placa **Alhambra II**, debemos abrir el dispositivo **TTYUSB1**. Lo seleccionamos y pinchamos en **Connect**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-17.png)
+
 TODO
 
 ## LEDs virtuales
