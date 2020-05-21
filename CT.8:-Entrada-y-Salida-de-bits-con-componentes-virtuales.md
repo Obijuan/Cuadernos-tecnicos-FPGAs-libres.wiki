@@ -392,7 +392,7 @@ Y en este **vídeo** se muestra en funcionamiento tanto en la **consola** como e
 
 ### BUS de salida: Encadenando LEDs
 
-Para mostrar información en **varios LEDs**, usamos los bloques LEDx1, LEDx2, LEDx4... que tienen un número de bits ya prefijado. Son muy cómodos porque basta con añadir el modulo que queramos y conectarlo al pin de TX.
+Para mostrar información en **varios LEDs**, usamos los bloques LEDx1, LEDx2, LEDx4... que tienen **un número de bits ya prefijado**. Son muy cómodos porque basta con añadir el modulo que queramos y conectarlo al pin de TX.
 
 Sin embargo, nos puede interesar conectar **más LEDs**, o **agruparlos** en **nuevos bloques** que no están disponibles por defecto en la colección LOVE-FPGA
 
