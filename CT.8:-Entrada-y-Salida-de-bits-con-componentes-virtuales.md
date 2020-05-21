@@ -1,6 +1,4 @@
-TODO
-
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Portada/CT8-portada.png)
 
 # Descripción
 
