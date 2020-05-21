@@ -408,7 +408,7 @@ El **resto de bloques** se conectan directamente al bus VOB, encadenando uno tra
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/bus-02.png)
 
-Por la **entrada** de bus de la **izquierda** se conecta el **elemento anterior**, y por el bus de salida de la **derecha** al **elemento siguiente**. El primero elemento, el de la izquierda del todo, debe estar conectado a la salida del elemento de más a la derecha (realimentación de bus)
+Por la **entrada** de bus de la **izquierda** se conecta el **elemento anterior**, y por el bus de salida de la **derecha** al **elemento siguiente**. El primer elemento, el de la izquierda del todo, debe estar conectado a la salida del elemento de más a la derecha (realimentación de bus)
 
 ### Ejemplo 8: Conexión de 3 LEDs virtuales  
 
