@@ -2,7 +2,7 @@
 
 # Descripción
 
-TODO
+Aprenderemos a utilizar **elementos virtuales**: Interruptores, pulsadores y LEDs para **comunicarnos** con nuestros **circuitos reales** desde el ordenador, y poder así hacer pruebas más fácilmente. Usaremos los elementos que se encuentran disponibles en la **colección LOVE-FPGA**
 
 # Vídeo
 
