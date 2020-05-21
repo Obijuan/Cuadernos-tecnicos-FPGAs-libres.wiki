@@ -148,6 +148,8 @@ Al **panel** nos conectamos a través de este enlace: [PANEL WEB DE TEST](https:
 
 Incorpora **4 interruptores** (switches) asociados a las variables booleanas de entrada **a**, **b**, **c** y **d**, **4 pulsadores** asociados a **e**, **f**, **g** y **h**, y **8 LEDs** asociados a las variables booleanas de salida desde la **a** hasta la **h**
 
+### Accediendo al panel la primera vez
+
 TODO
 
 Para acceder al **Panel de pruebas** pinchamos en este enlace: [Panel de pruebas de 8 entradas y 8 salidas](https://fpgawars.github.io/LOVE-FPGA/Web-panels/04-Switches-04-Buttons-08-LEDs/panel.html). Es importante que usemos un **navegador que soporte WebSerial**, que es una nueva interfaz que permite a los **programas javascript** que se ejecuta en el **navegador** acceder al puerto serie para **comunicarse** con el hardware
