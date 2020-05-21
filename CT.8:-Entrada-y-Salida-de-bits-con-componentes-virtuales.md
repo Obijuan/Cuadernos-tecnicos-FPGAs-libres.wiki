@@ -971,11 +971,7 @@ Dentro de esa carpeta **arrastramos** el fichero **panel.html** hacia el **naveg
 
 En esta **animación** vemos un ejemplo de **aranque en local**, sin internet
 
-(Animación)
-
-
-
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/panel-no-inet-03.gif)
 
 ## Conclusiones
 
