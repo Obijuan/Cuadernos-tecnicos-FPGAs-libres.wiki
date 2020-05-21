@@ -956,6 +956,10 @@ En este **vídeo** pueden ver también los **LEDs reales** y el efecto del reset
 
 [![Click to see the youtube video](http://img.youtube.com/vi/xCsoEljlVdQ/0.jpg)](https://www.youtube.com/watch?v=xCsoEljlVdQ)
 
+## Usando el panel Web en local, sin conexión a Internet
+
+TODO
+
 ## Conclusiones
 
 TODO
