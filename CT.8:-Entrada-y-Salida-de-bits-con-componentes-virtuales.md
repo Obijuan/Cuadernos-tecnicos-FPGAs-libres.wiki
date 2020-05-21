@@ -340,7 +340,7 @@ Al verlo en el **terminal**, inicialmente aparece el mensaje **a0** tras hacer u
 
 Empezamos los experimentos con **dos LEDs virtuales**. Los haremos **parpadear alternativamente**, en paralelo con **dos LEDs reales**. Los LEDs están asociados a las **variables booleanas** de salida **a** y **b**
 
-Para conectar dos LEDs virtuales fácilmente usamos el **componente LEDx2**, que se encuentra en **Output/LEDx2/LEDx2**. Mediante un corazón bombeamos un bit, y su **negados** a la frecuencia de **1Hz**. El bit y su negado se insertan en un **bus de 2-bits**, que se lleva al componente LEDx2 y a los LEDs reales
+Para conectar dos LEDs virtuales fácilmente usamos el **componente LEDx2**, que se encuentra en **Output/LEDx2/LEDx2**. Mediante un corazón bombeamos un bit y su **negado** a la frecuencia de **1Hz**. El bit y su negado se insertan en un **bus de 2-bits**, que se lleva al componente LEDx2 y a los LEDs reales
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej05-1.png)
 
