@@ -125,9 +125,7 @@ Para su **parte software** típicamente usaremos una **representacion gráfica**
 
 La **parte hardware** son **bloques de Icestudio** que incluimos en nuestros circuitos. En las siguientes secciones los veremos con más detalles. En esta figura se muestra una **panorámica** general de los **componentes virtuales** y sus dos **partes**:
 
-TODO
-
-(Dibujo entre elementos virtual y bloques icestudio?). A la espera de tener los bloques finales
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Intro-06.png)
 
 ### Variables booleanas
 
