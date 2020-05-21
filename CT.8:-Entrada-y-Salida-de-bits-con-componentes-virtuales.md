@@ -32,6 +32,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
 * [Componentes virtuales](#componentes-virtuales)  
   * [Variables booleanas](#variables-booleanas)
   * [Panel web de Prueba](#panel-web-de-prueba)
+  * [Accediendo al panel la primera vez](#accediendo-al-panel-la-primera-vez)  
 * [LEDs virtuales](#leds-virtuales)
   * [Ejemplo 1: encendiendo un LED físico y otro virtual](#ejemplo-1-encendiendo-un-led-f%C3%ADsico-y-otro-virtual)  
     * [LED Virtual en la consola serie](#led-virtual-en-la-consola-serie)  
