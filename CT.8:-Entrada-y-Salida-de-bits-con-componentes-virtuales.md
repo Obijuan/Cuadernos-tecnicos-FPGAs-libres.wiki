@@ -78,6 +78,7 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
 * [Botones de Control del panel Web de Test](#botones-de-control-del-panel-web-de-test)  
   * [Botón de Sync](#bot%C3%B3n-de-sync)
   * [Botón de Reset](#bot%C3%B3n-de-reset)  
+* [Usando el panel Web en Local, sin conexión a internet](#usando-el-panel-web-en-local-sin-conexi%C3%B3n-a-internet)  
 * [Conclusiones](#conclusiones)
 * [Descargas](#descargas)
 * [Autor](#autor)
