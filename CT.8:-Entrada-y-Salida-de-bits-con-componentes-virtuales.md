@@ -967,7 +967,9 @@ Pero podemos usar también este panel web **sin necesidad de conexión a Interne
 
 Dentro de esa carpeta **arrastramos** el fichero **panel.html** hacia el **navegador**, para abrirlo. ¡Y ya lo tenemos listo!
 
-(Pantalalzo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/panel-no-inet-02.png)
+
+En esta **animación** vemos un ejemplo de **aranque en local**, sin internet
 
 (Animación)
 
