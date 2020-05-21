@@ -103,7 +103,7 @@ La mayoría de las **placas** incorporan **LEDs** y **pulsadores** precisamente 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Intro-03.png)
  
-Los **circuitos** los diseñamos en el **ordenador**. Esto nos permite utilizar el propio ordenador para **enviar bits**, y **mostrar** los resultados devueltos en la **pantalla**, en vez de utilizar los **elementos físicos**. Así logramos disponer de **todos los bits** de entrada y salida que queramos, aunque en la placa **no tengamos** pines suficientes. O en caso de **NO** tener suficientes LEDs, switches o pulsadores para conectar externamente
+Los **circuitos** los diseñamos en el **ordenador**. Esto nos permite utilizar el propio ordenador para **enviar bits** y **mostrar** los resultados devueltos en la **pantalla**, en vez de utilizar los **elementos físicos**. Así logramos disponer de **todos los bits** de entrada y salida que queramos, aunque en la placa **no tengamos** pines suficientes. O en caso de **NO** tener suficientes LEDs, switches o pulsadores para conectar externamente
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Intro-04.png)
 
