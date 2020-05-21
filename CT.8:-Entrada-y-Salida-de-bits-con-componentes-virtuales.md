@@ -959,6 +959,20 @@ En este **vídeo** pueden ver también los **LEDs reales** y el efecto del reset
 
 ## Usando el panel Web en local, sin conexión a Internet
 
+En todos los ejemplos hemos usado el **panel Web** que está disponible en este link: [Accesso al panel Web de test](https://fpgawars.github.io/LOVE-FPGA/Releases/v0.1.0/Web-panels/panel.html), cuyas fuentes están disponibles en el [Proyecto LOVE-FPGA](https://github.com/FPGAwars/LOVE-FPGA)
+
+Pero podemos usar también este panel web **sin necesidad de conexión a Internet**. Sólo necesitamos tener guardado el contenido de la carpeta **LOVE-FPGA/Releases/v0.1.0/Web-panels** del proyecto LOVE-FPGA, en algún lugar de nuestro ordenador, por ejemplo en la **carpeta Test-Panel**
+
+(Pantallazo)
+
+Dentro de esa carpeta **arrastramos** el fichero **panel.html** hacia el **navegador**, para abrirlo. ¡Y ya lo tenemos listo!
+
+(Pantalalzo)
+
+(Animación)
+
+
+
 TODO
 
 ## Conclusiones
