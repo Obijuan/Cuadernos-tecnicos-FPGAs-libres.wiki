@@ -151,9 +151,7 @@ Incorpora **4 interruptores** (switches) asociados a las variables booleanas de 
 
 ### Accediendo al panel la primera vez
 
-TODO
-
-Para acceder al **Panel de pruebas** pinchamos en este enlace: [Panel de pruebas de 8 entradas y 8 salidas](https://fpgawars.github.io/LOVE-FPGA/Web-panels/04-Switches-04-Buttons-08-LEDs/panel.html). Es importante que usemos un **navegador que soporte WebSerial**, que es una nueva interfaz que permite a los **programas javascript** que se ejecuta en el **navegador** acceder al puerto serie para **comunicarse** con el hardware
+Para acceder al **Panel de pruebas** pinchamos en este enlace: [Panel de pruebas de 8 entradas y 8 salidas](https://fpgawars.github.io/LOVE-FPGA/Releases/v0.1.0/Web-panels/panel.html). Es importante que usemos un **navegador que soporte WebSerial**, que es una nueva interfaz que permite a los **programas javascript** que se ejecuta en el **navegador** acceder al puerto serie para **comunicarse** con el hardware
 
 Puedes encontrar **más información** en el [Capítulo 37: WebSerial y FPGAs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-37:-Webserial-y-FPGAs) del Videoblog
 
@@ -184,6 +182,10 @@ Se nos abrirá de nuevo el navegador, en la misma página de configuración. Aho
 Este **proceso de configuración**, que **sólo hay que hacerlo la primera vez**, se muestra en este **vídeo**:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/2EeAGieWyEI/0.jpg)](https://www.youtube.com/watch?v=2EeAGieWyEI)
+
+### Conexión del panel web a la placa
+
+TODO
 
 Para acceder al **puerto serie**, primero tenemos que **abrirlo** pinchando en **Connect**. Esto es obligatorio siempre, porque por motivos de seguridad, el navegador no deja acceder al puerto serie a los programas en javascript, sin nuestro consentimiento
 
