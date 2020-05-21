@@ -502,7 +502,7 @@ La única diferencia es que ahora **este mensaje es de entrada**: llega desde el
 
 En el caso del **ejemplo 10**, el nombre de la variable de entrada que hemos usado es **a**. Así, si se recibe el mensaje **a1** (terminado en /n)  significa que el interruptor se ha activo, y cuando se recibe **a0** que se ha apagado (0)
 
-Por tanto, para **probar** el interruptor virtual no hay más que abrir el **terminal serie** y enviar alguno de estos mensajes: a1\n ó a0\n. Si se escribe cualquier otra cosa, el componente Switchx1 lo ignorará. Sólo cuando se reciban los 3 caracteres esperados, entonces actuará
+Por tanto, para **probar** el interruptor virtual no hay más que abrir el **terminal serie** y enviar alguno de estos mensajes: a1/n ó a0/n. Si se escribe cualquier otra cosa, el componente Switchx1 lo ignorará. Sólo cuando se reciban los 3 caracteres esperados, entonces actuará
 
 Usaremos el **terminal serie** de icestudio para las pruebas (pero valdría cualquier otro). Por defecto, en los terminales serie lo que se escribe por el tecla se envía directamente al dipositivo pero **NO se muestra** en la pantalla. Pero para que sea más fácil usarlo, pinchamos en la opción que pone **Echo local**. Así, lo que tecleemos se mostrará en la pantalla, además de enviarlo a la FPGA
 
