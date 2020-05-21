@@ -504,7 +504,7 @@ En el caso del **ejemplo 10**, el nombre de la variable de entrada que hemos usa
 
 Por tanto, para **probar** el interruptor virtual no hay más que abrir el **terminal serie** y enviar alguno de estos mensajes: a1/n ó a0/n. Si se escribe cualquier otra cosa, el componente Switchx1 lo ignorará. Sólo cuando se reciban los 3 caracteres esperados, entonces actuará
 
-Usaremos el **terminal serie** de icestudio para las pruebas (pero valdría cualquier otro). Por defecto, en los terminales serie lo que se escribe por el tecla se envía directamente al dipositivo pero **NO se muestra** en la pantalla. Pero para que sea más fácil usarlo, pinchamos en la opción que pone **Echo local**. Así, lo que tecleemos se mostrará en la pantalla, además de enviarlo a la FPGA
+Usaremos el **terminal serie** de icestudio para las pruebas (pero valdría cualquier otro). Por defecto, en los terminales serie lo que se escribe por el teclado se envía directamente al dipositivo pero **NO se muestra** en la pantalla. Pero para que sea más fácil usarlo, pinchamos en la opción que pone **Echo local**. Así, lo que tecleemos se mostrará en la pantalla, además de enviarlo a la FPGA
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-04.png)
 
