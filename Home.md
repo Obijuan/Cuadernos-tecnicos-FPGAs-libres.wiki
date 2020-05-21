@@ -40,4 +40,6 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 |   | Conversión Binario - BCD |
 |   | Procesador SAP |
 |   | Intel 4004  |
+|   | Buses Retro |
+|   | Memorias |
 
