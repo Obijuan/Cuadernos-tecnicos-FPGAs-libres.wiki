@@ -6,9 +6,8 @@ Aprenderemos a utilizar **elementos virtuales**: Interruptores, pulsadores y LED
 
 # Vídeo
 
-TODO
-
-* **Fecha**: 
+(Por hacer...)
+* **Fecha**: 22 de Mayo del 2020
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
