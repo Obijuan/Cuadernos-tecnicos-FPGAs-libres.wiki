@@ -720,7 +720,7 @@ En este **vídeo** se muestra en funcionamiento el **panel web** y se pueden ver
 
 Podemos colocar tantos interruptores como queramos, **encadenando** uno detrás de otro usando los **bloques** que terminan con el sufijo **-rx** y **-bus**. Como ejemplo usaremos los **bloques Switchx1-rx** y **Switchx2-bus** para **encadenar tres pulsadores**, asociados a las variables booleanas **a**, **b** y **c**
 
-([18-Switchx3-bus-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/18-Switchx3-bus-LEDs.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-bus-02.png)
 
 Este bloque recibe los **comandos** que envía el PC por el **puerto serie**, a través de su entrada **rx**. Si el mensaje coincide con el nombre de su variable booleana saca su valor por la salida bit (y envía los tics correspondientes por las otras salidas). Pero si el mensaje no es para ese bloque, entonces lo **reenvía** por el **bus VIB** al siguiente componente (VIB: Virtual Input Bus)
@@ -731,6 +731,7 @@ De esta forma, usamos **primero** el componente **Switchx1-rx** y luego **encade
 
 En este **circuito de ejemplo** conectamos **3 interruptores virtuales** a **3 LEDs virtuales**. Igual que ocurría con la conexión de los LEDs encadenados, hay **muchas configuraciones** posibles. Aquí hemos elegido la de colocar **1 bloque Switchx1-rx** y **dos Switchx2-bus**:
 
+([18-Switchx3-bus-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/18-Switchx3-bus-LEDs.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx3-01.png)
 
 En esta **animación** se muestra en funcionamiento:
