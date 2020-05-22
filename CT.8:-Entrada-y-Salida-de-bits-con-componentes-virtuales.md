@@ -894,6 +894,7 @@ Los **tres componentes virtuales binarios** que hemos usado en este cuaderno té
 
 Utilizaremos los **4 interruptores** para introducir un **número binario** en un **registro de 4 bits**. El **pulsador virtual e** controla la señal de **carga** (load) de este registro, y es el que hay que apretar para que almacene el número. Además usaremos el **pulsador virtual f** para hacer un **reset** del registro. La salida del registro se muestra por **4 LEDs virtuales** e,f,g y h,  y los **4 LEDs reales** 3, 2 , 1 y 0
 
+([27-Captura-dato-4bits.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/27-Captura-dato-4bits.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/MIX-01.png)
 
 En esta **animación** se muestra en funcionamiento. Se introducen **varios valores** consecutivamente en el registro, y se hace un **reset** al final
@@ -912,6 +913,7 @@ Con el **pulsador virtual g** se hace el **desplazamiento a la izquierda** del *
 
 Este es el **circuito**:
 
+([28-Captura-dato-8bits.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/28-Captura-dato-8bits.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/MIX-03.png)
 
 El **registro de 8 bits** que almacena el dato está compuesto en realidad por **dos registros de 4 bits**, cada uno se carga a partir del dato situado en los interruptones al apretar los **pulsadores virtuales e** ó **f**. El bit de mayor peso del registro inferior se introduce por el bit de menor peso del registro superior, para realizar un **desplazamiento de los 8 bits**
@@ -936,6 +938,7 @@ En esta **animación** se muestra el funcionamiento. Se realizan las siguiente s
 
 El circuito es más complejo que los ejemplos que hemos visto hasta ahora. Los **operandos 1** y **2** se almacenan en **dos registros de 4 bits**, que se cargan con las señales **load1** y **load2** respectivamente. Las salidas de estos registros se introducen en un **sumador de 4 bits** que tiene como salida la suma en 4 bits y el **acarreo**, por lo que el **resutlado final** es de **5 bits**
 
+([29-Calc-suma-4-bits.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/29-Calc-suma-4-bits.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/MIX-06.png)
 
 Se utiliza una **máquina de contar de 3 estados** para la generación de las señales de control. Al **arrancar** el circuito la máquina también arranca en el **estado 0**, que no hace nada. Se pasa al siguiente estado (1) cuando se ha activado el **pulsador virtual e**. En ese momento se genera la señal **load1** que carga el número en el **registro** del **operando 1** y pone a 0 el operando 2 (para que en los LEDs se vea el operando introducido)
@@ -950,6 +953,7 @@ En cualquier momento si se aprieta el **RESET** la máquina vuelve a su **estado
 
 Como último ejemplo haremos que los **8 elementos virtuales de entrada** estén conectados a los **8 LEDs virtuales de salida** (y a los reales), para hacer una prueba con los **16 elementos virtuales** del **panel web**
 
+([30-inputsx8-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/30-inputsx8-LEDs.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/MIX-07.png)
 
 En esta **animación** se muestra el funcionamiento. Se activan todas las entradas para verlas en los LEDs de salida
