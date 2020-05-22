@@ -764,7 +764,7 @@ Lo probamos primero en la **consola serie**. Tras el **reset** el **LED virtual 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-07.png)
 
-Para **apgarlo** hay que enviar otra vez el mensaje **e1**
+Para **apagarlo** hay que enviar otra vez el mensaje **e1**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-08.png)
 
