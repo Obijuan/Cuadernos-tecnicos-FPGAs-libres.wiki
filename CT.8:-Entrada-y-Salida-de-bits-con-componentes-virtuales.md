@@ -830,7 +830,7 @@ En este **vídeo** se muestra en funcionamiento y se puede ver la secuencia en l
 
 Para utilizar **dos pulsadores** usamos el **bloque Pushbuttonx2**, disponible en el **menú Inputs/Pushbuttonsx2/Pushbuttonx2** de la colección LOVE-FPGA. En este ejemplo utilizamos el **pulsador virtual e** para incrementar en una unidad un **contador de 4 bits**, y el **pulsador virtual f** para **inicializarlo** a 0
 
-([22-Button-sequence-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/22-Button-sequence-LEDs.ice))
+([23-Buttonx2-counter-reset-LED.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/23-Buttonx2-counter-reset-LED.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-14.png)
 
 Para **incrementar** el contador se usa el **bit más significativo** de la **salida on**, del **pulsador e**, ya que queremos que sea efectivo sólo al apretar (y no al soltar). Para el **reset** se usa el **bit menos significativo** de la **salida bit**, que se corresponde con el **pulsador f**. Mientras este pulsador esté apretado, el contador estará en reset 
@@ -847,6 +847,7 @@ Y en **vídeo** se puede ver también el efecto en los **LEDs reales** y en los 
 
 En este ejemplo usamos los **pulsadores virtuales e** y **f** para **desplazar un bit** hacia la **izquierda** o la **derecha**. Se usan los 8 LEDs virtuales y los 8 LEDs reales
 
+([24-Buttonx2-left-right-LED.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/24-Buttonx2-left-right-LED.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx2-02.png)
 
 Los **pulsadores** actúan sobre las entradas de **incremento** y **decremento** de un **contador de 3 bits**, con tope. Una vez que ha alcanzado unos de los límites (superior o inferior) no se permite que lo rebase. Esta salida se lleva a los **8 LEDS** a través de un **decodificador de 3 a 8**
@@ -863,6 +864,7 @@ Y en este **vídeo** lo vemos en funcionamiento en los **LEDs reales** y **Virtu
 
 Podemos utilizar **4 pulsadores** mediante el bloque Pushbuttonx4 disponible en el menú **Inputs/Pushbutonsx4/Pushbuttonx4**. Como **ejemplo** de funcionamiento los conectamos a **4 LEDs virtuales** y **4 reales**:
 
+([25-Buttonx4-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/25-Buttonx4-LEDs.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx4-01.png)
 
 En esta **animación** vemos su funcionamiento
@@ -881,6 +883,7 @@ A través del bus VIB **encadenamos** todos los módulos con el **sufijo -bus** 
 
 Como ejemplo vamos a encadenador **3 pulsadores virtuales** usando **un bloque pushbuttonx1-rx** y **dos pushbuttonx1-bus**. Este es el **circuito de prueba** que conecta **3 pulsadores virutales** a **tres LEDs virtuales** y a **tres LEDs reales**
 
+([26-Buttonx3-LEDs-bus.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/26-Buttonx3-LEDs-bus.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/pushbutton-bus-03.png)
 
 ## Combinando Pulsadores, interruptores y LEDs virtuales
