@@ -18,7 +18,9 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 TODO
 
-* Colection-Jedi-v1.x.0.zip: Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/Collection-Jedi/releases) (>= 1.x.0)
+https://github.com/FPGAwars/LOVE-FPGA-Collection/archive/v0.1.0.zip
+
+* LOVE-FPGA-Collection-0.1.0.zip: Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/Collection-Jedi/releases) (>= 1.x.0)
 
 # Ejemplos 
 
