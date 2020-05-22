@@ -990,7 +990,15 @@ En esta **animación** vemos un ejemplo de **aranque en local**, sin internet
 
 ## Conclusiones
 
-TODO
+Los **elementos virtuales**, y en particular **los paneles**, nos permite hacer **pruebas en circuitos reales** muy rápidamente. Son también muy útiles para **enseñar de forma práctica** el comportamiento de circuitos sencillos, como las puertas, los registros, las memorias, etc
+
+Este cuaderno es una introducción a la **primera versión** de estos componentes, que de momento sólo son **binarios**, pero que se ampliará a más elmentos como displays de 7 segmentos, teclados, deslizadores... que nos permitirán hacer pruebas más avanzadas
+
+No dejaré de recalcar algo muy importante: estamos usando componentes virtuales pero **trabajando sobre hardware real**. Si tenemos un circuito que nos funciona, y lo queremos hacer autónomo del PC mediante la construcción de un panel físico, el paso es inmediato. Sólo hay que **sustituir** los bloques hardware de los componentes virtuales por los que dan acceso a los pines reales. Y ya está
+
+Esto es algo que no es nada trivial cuando se trabaja con simuladores. Se hace un circuito en el simulador, y nos funciona. Ahora lo queremos tener en real. El paso No es nada trivial. Y esa es la razón por la que casi todo el mundo se queda en simulación, y muy pocos construyen circuitos reales
+
+Con los **paneles web** de elementos virtuales **trabajamos con hardware real** desde el primer momento
 
 ## Descargas
 
