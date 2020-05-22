@@ -342,6 +342,7 @@ Empezamos los experimentos con **dos LEDs virtuales**. Los haremos **parpadear a
 
 Para conectar dos LEDs virtuales fácilmente usamos el **componente LEDx2**, que se encuentra en **Output/LEDx2/LEDx2**. Mediante un corazón bombeamos un bit y su **negado** a la frecuencia de **1Hz**. El bit y su negado se insertan en un **bus de 2-bits**, que se lleva al componente LEDx2 y a los LEDs reales
 
+([05-LED-virtualx2-alternantes.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/05-LED-virtualx2-alternantes.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej05-1.png)
 
 Si abrimos el **terminal serie** vemos cómo los valores de las variables booleanas a y b **cambian** cada medio segundo. En este pantallazo se ha partido de la **situación de reset**: se envían los mensajes **a0** y **b1**. Al cabo de medio segundo invierten sus valores y se envían los mensajes **a1** y **a0**
@@ -362,6 +363,7 @@ En este **vídeo** vemos el funcionamiento tanto en la **consola serie** como en
 
 Para entender bien cómo se **envían** las **variables booleanas** al PC usaremos este ejemplo en el que **dos pulsadores reales** establecen el estado de los LEDs reales y virtuales. Con **SW1** cambiamos un LED y con **SW2** el otro. Este es el **circuito**:
 
+([06-LED-virtualx2-pulsadores-realesx2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/06-LED-virtualx2-pulsadores-realesx2.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej06-1.png)
 
 Lo **probamos** primero en el **terminal serie**. Al hacer un **reset** se envían los mensajes **a0** y **b0**, ya que ningún pulsador está apretado. Si ahora pulsamos **SW1**, se envía **a1**, y al soltarlo **a0**. Pero como b NO ha cambiado, no se envía ningún mensaje sobre b. Si ahora pulsamos **SW2**, se envía **b1**, y al soltarlo **b0**
@@ -376,6 +378,7 @@ En este **vídeo** lo vemos en funcionamiento tanto en el **terminal serie** com
 
 Si queremos utilizar **4 LEDs virtuales** incluimos el **bloque LEDx4**, disponible en **Output/LEDx4/LEDx4**. Como **ejemplo** implementaremos un **contador de 4 bits**, cuyas salidas se sacan tanto en 4 LEDs reales como en 4 virtuales. Este contador se incrementa cada segundo
 
+([07-Contador-4bits-LEDs-virtuales.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/07-Contador-4bits-LEDs-virtuales.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej07-1.png)
 
 Los LEDs están asociados a las **variables booleanas** de salida **a**, **b**, **c** y **d**. Primero lo probamos en el **terminal serie**. Al hacer un **reset** se envían las cuatro variables con su valor a 0: **a0**,**b0**, **c0** y **d0**. Luego **solo** se envían las que **cambian**:
@@ -418,6 +421,7 @@ Como **ejemplo** vamos a conectar un **contador de 3 bits** a 3 LEDs virtuales (
 
 En esta configuración tenemos un **bus de 3 bloques**. El de más a la derecha es **LEDx1-TX**. Su salida de bus se lleva a la entrada del **primer bloque** de la izquierda, mediante una **etiqueta**, para que las señales de estado del **puerto serie** lleguen al resto de componentes
 
+([08-LEDsx3-conf1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/08-LEDsx3-conf1.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej08-1.png)
 
 Al probarlo en el **panel web** veremos el **contador** de tres bits en los **LEDs virtuales** **a**,**b** y **c**. En esta **animación** vemos su funcionamiento:
@@ -428,6 +432,7 @@ Al probarlo en el **panel web** veremos el **contador** de tres bits en los **LE
 
 Se encadenan dos bloques, uno de **dos LEDs** seguido de otro de **un LED**. El bloque de la derecha es **LEDx1-tx** y el de la izquierda **LEDx2-bus**
 
+([08-LEDsx3-conf2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/08-LEDsx3-conf2.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej08-2.png)
 
 El **funcionamiento** es exactamente igual que el de la configuración 1
@@ -436,6 +441,7 @@ El **funcionamiento** es exactamente igual que el de la configuración 1
 
 Es el inverso de la configuración 2. Sólo hay dos bloques. El primero es **LEDx1-bus**, de sólo un LED y el segundo **LEDx2-tx**, de dos LEDs
 
+([08-LEDsx3-conf3.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/08-LEDsx3-conf3.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej08-3.png)
 
 El **funcionamiento** es exactamente igual que el de las configuraciones 1 y 2
