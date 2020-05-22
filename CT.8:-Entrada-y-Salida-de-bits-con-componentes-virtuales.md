@@ -724,9 +724,9 @@ En esta **animación** se muestra en funcionamiento:
 
 Los **Pulsadores virtuales** son componentes de **entrada**: reciben información del exterior y la introducen en nuestro circuito. Están asociados a **variables booleanas de entrada**
 
-El **funcionamiento** es muy parecido al de los interruptores, con la diferencia de que **los pulsadores vuelven a su estado inicial** cuando se dejan de apretar. Así, la pulsación de un **botón**, genera **dos transiciones**, una para su **activación** y otra para su **desactivación**. Los interruptores permanecen siempre de manera estable en la posición en la que se hayan colocado
+El **funcionamiento** es muy parecido al de los interruptores, con la diferencia de que **los pulsadores vuelven a su estado inicial** cuando se dejan de apretar. Así, la pulsación de un **botón** genera **dos transiciones**, una para su **activación** y otra para su **desactivación**. Los interruptores permanecen siempre de manera estable en la posición en la que se hayan colocado
 
-El **bloque básico** para trabajar con un **único pulsadorr** se encuentra en la colección LOVE-FPGA en el menú **Inputs/Pushbuttonx1/Pushbuttonx1**
+El **bloque básico** para trabajar con un **único pulsador** se encuentra en la colección LOVE-FPGA en el menú **Inputs/Pushbuttonx1/Pushbuttonx1**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-02.png)
 
