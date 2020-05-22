@@ -456,6 +456,7 @@ Veremos dos configuraciones, como ejemplo, una con el **bloque LEDx8** y otra co
 
 La forma más rápida y sencilla de acceder a los **8 LEDs** es mediante el **bloque LEDx8**. El **registro de desplazamiento** se incializa con el valor **1** y se va rotando hacia la izquierda a la velocidad de **4Hz**. Este valor se saca por los **8 LEDs reales** y los **8 Virtuales**
 
+([09-LEDsx8-conf1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/09-LEDsx8-conf1.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej09-1.png)
 
 Esto es lo que nos aparece si lo probamos en la **consola**. Tras el reset inicial, se envían las **8 variables** booleanas con sus valores iniciales. Todas a 0 menos la de menor peso (h) que está a 1. A continuación g se pone a 1, y h a 0. Luego f a 1 y g a 0... y así sucesivamente. Por cada desplazamiento del bit se producen **dos cambios** en las variables booleanas
@@ -474,6 +475,7 @@ En este **vídeo** muestran las pruebas, tanto en el **terminal serie** como en 
 
 Otra manera de disponer de 8 LEDs es por ejemplo mediante el encadenamiento del dos bloques de 4 LEDs, el primero de tipo LEDx4-bus y el segundo LEDx4-TX:
 
+([09-LEDsx8-conf2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/09-LEDsx8-conf2.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/ej09-4.png)
  
 El funcionamiento es **exactamente igual** que en la anterior configuración
