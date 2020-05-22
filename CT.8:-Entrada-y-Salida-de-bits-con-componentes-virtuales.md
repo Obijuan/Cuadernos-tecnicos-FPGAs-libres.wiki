@@ -754,6 +754,7 @@ El bloque funciona **igual** que switchx1. Por el **pin RX** recibe el **mensaje
 
 Para **probar** su funcionamiento conectamos un **único pulsador virtual**, asociado a la **variable booleana e**, al **LED virtual a** y al **LED real 0**
 
+([19-Button-LED.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/19-Button-LED.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-01.png)
 
 Primero lo probamos en la **consola serie**. Su funcionamiento es **EXACTAMENTE igual** que el del **interruptor**. Al hacer **reset**, se envía el estado del LED virtual a mediante el mensaje **a0**. Simulamos el **pulsador apretado** escribiendo el mensaje **e1**. Se enciende el **LED real** y nos devuelve el mensaje **a1** indicando que el **LED virtual a** está encendido
@@ -776,6 +777,7 @@ En este **vídeo** lo vemos en funcionamiento tanto en la **consola serie** como
 
 Los **pulsadores** no tienen memoria: una vez que se dejan de pulsar, vuelven a su posición de reposo (0). Para que recuerden el estado se añade un **biestable T**. De esta forma, al apretar una vez se activan, y permanecen a on. Al volver a apretarlos se desactivan. En este **ejemplo** convertimos un **pulsador virtual** en uno con memoria, que **cambia de estado** cada vez que se pulsa
 
+([20-Button-memory-LED.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/20-Button-memory-LED.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-06.png)
 
 Lo probamos primero en la **consola serie**. Tras el **reset** el **LED virtual a** está apagado (**a0**). Al apretar el pulsador (**e1**) se enciende el LED: **a1**. Ahora al "soltarlo" (**e0**) el LED virtual no cambia, sigue en su estado de encendido
@@ -798,6 +800,7 @@ Y en este **vídeo** se pueden ver todas las pruebas, tanto en consola como en e
 
 En este ejemplo usaremos el **pulsador virtual e** para **incrementar** un **contador de 4 bits**. De esta forma contaremos las veces que se pulsa el botón, hasta llegar a 16, donde el contador da la vuelta y comienza a contar desde cero. La señal que nos interesa es la **salida on**, que **emite un tic** cuando el **pulsador se aprieta** (pero permanece a 0 cuando se suelta)
 
+([21-Button-Counter-4-bits-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/21-Button-Counter-4-bits-LEDs.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-10.png)
 
 En esta **animación** se muestra en **funcionamiento**. Las primeras 8 pulsaciones se hacen lentamente, y las 8 siguientes más rápido
@@ -812,6 +815,7 @@ En este **vídeo** se pueden ver los **LEDs reales** además de los **virtuales*
 
 En este **ejemplo** usamos el **pulsador virtual e** como **botón de arranque** de una secuencia de 16 estados que se muestra por los **8 LEDs virtuales** y **reales**. Hasta que no termine no se puede arrancar una nueva, pulsando el botón
 
+([22-Button-sequence-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/22-Button-sequence-LEDs.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-12.png)
 
 El circuito utiliza una **máquina de contar de 4 bits** que direcciona una tabla de 16 posiciones. El **pulsador virtual e** emite el **tic de arranque.** La secuencia por defecto hace que el LED se mueve de derecha a izquierda y luego de izquierda a derecha
@@ -826,6 +830,7 @@ En este **vídeo** se muestra en funcionamiento y se puede ver la secuencia en l
 
 Para utilizar **dos pulsadores** usamos el **bloque Pushbuttonx2**, disponible en el **menú Inputs/Pushbuttonsx2/Pushbuttonx2** de la colección LOVE-FPGA. En este ejemplo utilizamos el **pulsador virtual e** para incrementar en una unidad un **contador de 4 bits**, y el **pulsador virtual f** para **inicializarlo** a 0
 
+([22-Button-sequence-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/22-Button-sequence-LEDs.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/buttonx1-14.png)
 
 Para **incrementar** el contador se usa el **bit más significativo** de la **salida on**, del **pulsador e**, ya que queremos que sea efectivo sólo al apretar (y no al soltar). Para el **reset** se usa el **bit menos significativo** de la **salida bit**, que se corresponde con el **pulsador f**. Mientras este pulsador esté apretado, el contador estará en reset 
