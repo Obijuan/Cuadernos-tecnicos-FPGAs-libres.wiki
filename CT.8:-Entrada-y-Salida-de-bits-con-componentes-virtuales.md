@@ -494,6 +494,7 @@ Por el **pin RX** recibe el **mensaje desde el PC**, indicando el **nombre de la
 
 Comenzamos con **un único switch virtual**, asociado a la variable booleana de entrada **a**. Su salida la conectamos al **LED real 7** y al **LED virtual a**. De esta forma, cada vez que activemos el interruptor virtual, se encenderán ambos LEDs. Este es el **circuito**:
 
+([10-Switch-LED.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/10-Switch-LED.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-02.png)
 
 Los **nombres de las variables booleanas** de entrada y de salida son **independientes**. Aunque tengan el mismo nombre, como en este ejemplo, son dos variables distintas.  Tenemos una **a** para referirnos al estado del interruptor y otra variable **a** diferente para el estado del **LED virtual**
@@ -548,6 +549,7 @@ En este **vídeo** lo vemos en funcionamiento, tanto desde la **consola serie** 
 
 Este es el mismo ejemplo 10: un interruptor virtual conectado a un LED virtual y a uno real, pero usando **otras variables booleanas**. El **pulsador** está asociado a la **variable booleana de entrada b**, y el LED a la **variable booleana de salida c**
 
+([11-Switch-LED-2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/11-Switch-LED-2.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-09.png)
 
 Ahora, al probarlo en el **terminal serie** tenemos que enviar el **mensaje "b1"** (+ENTER) para activar el interruptor, que hará que se encienda el LED7. En la consola recibiremos el **mensaje "c1"** indicando que el LED virtual c está encendido. Para apagarlo escribimos **"b0"** y recibimos en la consola **"c0"**
@@ -568,6 +570,7 @@ Los **interruptores** son muy útiles para probar el **funcionamiento de puertas
 
 La puerta más sencilla es la **NOT**. En este ejemplo conectamos el **interruptor "a"** a una **puerta NOT**, y su salida la mostramos en el **LED real 7** y en el **LED virtual b**
 
+([12-Switch-NOT-LED.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/12-Switch-NOT-LED.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-12.png)
 
 Lo probamos primero en el **terminal serie**. Lo abrimos, activamos el **Eco local** y pulsamos el **botón de Reset**. Inicialmente todos los pulsadores virtuales están siempre a 0, por lo que la **variable booleana a** de entrada estará a **0**, y lo que se recibe por la puerta NOT es un 1, así que la **variable booleana b** (LED) estará a **1**, y el **LED7 encendido**
@@ -604,6 +607,7 @@ En **este vídeo** se muestra un ejemplo de funcionamiento en la **consola serie
 
 Utilizaremos **8 LEDs de salida** para mostrar el **desplazamiento de un bit** de izquierda a derecha, a **dos velocidades**: lenta y rápida. Esta velocidad se determina mediante un **interruptor virtual**. Cuando está a **cero** la velocidad será de **1Hz**, y cuando está a uno, será de **4Hz**
 
+([13-Switch-shift-LEDsx8.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/13-Switch-shift-LEDsx8.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-19.png)
 
 Observa que NO hemos establecido los nombres de las variables de los 8 LEDs. En ese caso se usan los **nombres por defecto**, que son los mismos que hay en el panel: Desde la "a" hasta la "h"
