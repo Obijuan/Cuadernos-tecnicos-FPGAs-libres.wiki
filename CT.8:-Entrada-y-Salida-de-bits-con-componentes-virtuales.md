@@ -626,6 +626,7 @@ Para utilizar **dos interruptores** como entrada usamos el **bloque Switchx2**, 
 
 En este ejemplo usamos los **interruptores a** y **b** para controlar los **LEDs viruales** **g** y **h** y los **LEDs reales 1** y **0**
 
+([14-Switchx2-LEDsx2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/14-Switchx2-LEDsx2.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx2-01.png)
 
 El estado del **interruptor a** está disponible en el **bit de mayor de peso** de su salida *bit*, y el **interruptor b** en el de menor peso. Este bus se conecta directamente a los **LEDs virtuales** y a los **reales**
@@ -652,6 +653,7 @@ Y en este **vídeo** se prueba tanto en la **consola serie** como en el **panel 
 
 Con los **interruptores a** y **b** comprobaremos el **funcionamiento** de una **puerta AND**. La salida la sacamos por el **LED virtual h** y por uno real (LED0). Sólo cuando **ambos** interruptores, a y b, estén **activados**, se **encenderá el LED**. Estará apagado en el resto de casos
 
+([15-Switchx2-Puerta-AND.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/15-Switchx2-Puerta-AND.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx2-05.png)
 
 Lo probamos en la **consola serie**. Al hacer **reset**, la salida de la puerta es 0, por lo que aparece el mensaje **h0**. Accionamos el **interruptor a** escribiendo el mensaje **a1**. El LED no se enciende. Ahora accionamos el **interruptor b** y el **LED se enciende**. Se recibe el mensaje **h1**
@@ -674,6 +676,7 @@ Y en este **vídeo** lo probamos tanto en la **consola serie** como en el **pane
 
 Para utilizar **cuatro interruptores** colocamos el **bloque Switchesx4**, que se encuentra en el menú **Inputs/Switchx4/Switch4**. El funcionamiento es exactamente igual que el bloque Switchx2, pero ahora los **buses son de 4 bits**, en vez de dos. En este ejemplo conectamos los **interruptores a**,**b**,**c** y **d** a los **LEDs virutales e**,**f**,**g** y **h**, así como a los **LEDs reales** 3,2,1 y 0
 
+([16-Switchx4-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/16-Switchx4-LEDs.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx4-01.png)
 
 Arrancamos la consola serie y pulsamos reset. Nos aparecen los mensajes de que los 4 LEDs virtuales está apagados: **e0**, **f0**,**g0** y **h0**. Empezamos a activar los interruptores. Activamos el interruptor a con el mensaje **a1**. Se enciende el LED real 3 y el virtual e, por lo que recibimos el mensaje **e1**. Activamos el interruptor b con **b1** y recibimos **f1**. Así hasta activar el interruptor d con **d1**, y recibiendo el mensaje **h1**
