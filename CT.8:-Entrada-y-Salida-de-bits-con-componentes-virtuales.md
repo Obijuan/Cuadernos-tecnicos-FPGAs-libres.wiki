@@ -701,6 +701,7 @@ En este **vídeo** lo vemos en funcionamiento tanto en la **consola serie** como
 
 Los **interruptores** nos permiten introducir **números en binario** en nuetros circuitos. En este ejemplo utilizamos los **interruptores virtuales** para introducir **dos números** de **dos bits**. Uno se introduce por **a** y **b** (siendo a el de mayor peso) y el otro por **c** y **d** (donde c es el de mayor peso). El circuito **calcula** su **suma** y muestra el resultado en los **tres LEDs virtuales** **f**, **g** y **h**
 
+([17-Switchx4-suma-numeros-2bits.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/17-Switchx4-suma-numeros-2bits.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switchesx4-05.png)
 
 Lo **probamos** directamente desde el **panel web** con la suma 2 + 3 = 5, que en binario sería **10** + **11** = **101** 
@@ -719,6 +720,7 @@ En este **vídeo** se muestra en funcionamiento el **panel web** y se pueden ver
 
 Podemos colocar tantos interruptores como queramos, **encadenando** uno detrás de otro usando los **bloques** que terminan con el sufijo **-rx** y **-bus**. Como ejemplo usaremos los **bloques Switchx1-rx** y **Switchx2-bus** para **encadenar tres pulsadores**, asociados a las variables booleanas **a**, **b** y **c**
 
+([18-Switchx3-bus-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/Examples/18-Switchx3-bus-LEDs.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/switch-bus-02.png)
 
 Este bloque recibe los **comandos** que envía el PC por el **puerto serie**, a través de su entrada **rx**. Si el mensaje coincide con el nombre de su variable booleana saca su valor por la salida bit (y envía los tics correspondientes por las otras salidas). Pero si el mensaje no es para ese bloque, entonces lo **reenvía** por el **bus VIB** al siguiente componente (VIB: Virtual Input Bus)
