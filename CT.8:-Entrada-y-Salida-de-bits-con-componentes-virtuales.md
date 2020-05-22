@@ -16,17 +16,13 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 # Colección
 
-TODO
-
-https://github.com/FPGAwars/LOVE-FPGA-Collection/archive/v0.1.0.zip
-
-* LOVE-FPGA-Collection-0.1.0.zip: Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/Collection-Jedi/releases) (>= 1.x.0)
+* [LOVE-FPGA-Collection-0.1.0.zip](https://github.com/FPGAwars/LOVE-FPGA-Collection/archive/v0.1.0.zip): Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/LOVE-FPGA-Collection/releases)
 
 # Ejemplos 
 
-TODO
+Todos los **ejemplos** de este cuaderno técnico están accesibles desde el menú **Archivo/Ejemplos/CT8-Examples** de Icestudio, una vez instalada y selecciona la [colección LOVE-FPGA](https://github.com/FPGAwars/LOVE-FPGA-Collection)
 
-Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT8-componentes-virtuales/Examples). También encontrarás una selección de ellos en el menú **Archivo/Ejemplos/** de Icestudio, una vez instalada y seleccionada la [colección LOVE-FPGA](https://github.com/FPGAwars/LOVE-FPGA-Collection)
+También los podrás encontrar en el [repositorio de este cuaderno ténico](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT8-componentes-virtuales/Examples)
 
 # Contenido
 
@@ -85,7 +81,6 @@ Todos los **ejemplos** de este cuaderno técnico están en [este repositorio](ht
   * [Botón de Reset](#bot%C3%B3n-de-reset)  
 * [Usando el panel Web en Local, sin conexión a internet](#usando-el-panel-web-en-local-sin-conexi%C3%B3n-a-internet)  
 * [Conclusiones](#conclusiones)
-* [Descargas](#descargas)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
@@ -1001,10 +996,6 @@ No dejaré de recalcar algo muy importante: estamos usando componentes virtuales
 Esto es algo que no es nada trivial cuando se trabaja con simuladores. Se hace un circuito en el simulador, y nos funciona. Ahora lo queremos tener en real. El paso No es nada trivial. Y esa es la razón por la que casi todo el mundo se queda en simulación, y muy pocos construyen circuitos reales
 
 Con los **paneles web** de elementos virtuales **trabajamos con hardware real** desde el primer momento
-
-## Descargas
-
-Todos los ejemplos se pueden descargar de este [repositorio](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT8-componentes-virtuales/Examples). Algunso ejemplos seleccionados también se han añadido a la [colección LOVE-FPGA](https://github.com/FPGAwars/LOVE-FPGA-Collection), y se tiene acceso a ellos desde el menú Archivos/Ejemplos de Icestudio
 
 # Autor
 
