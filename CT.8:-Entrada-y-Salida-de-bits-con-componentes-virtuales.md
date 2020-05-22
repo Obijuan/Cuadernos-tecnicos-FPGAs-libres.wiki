@@ -15,7 +15,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 # Icestudio
 
-TODO
+Todos los ejemplos se han probado con [Icestudio nightly-build 0.5.1n200403](https://icestudio.io/#lk-download). Usa esta versión o superior
 
 # Colección
 
