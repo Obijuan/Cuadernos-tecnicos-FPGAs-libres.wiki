@@ -866,7 +866,7 @@ Los **tres componentes virtuales binarios** que hemos usado en este cuaderno té
 
 ### Ejemplo 27: Capturando un dato en un registro
 
-Utilizamores los **4 interruptores** para introducir un **número binario** en un **registro de 4 bits**. El **pulsador virtual e** controla la señal de **carga** (load) de este registro, y es el que hay que apretar para que almacene el número. Además usaremos el **pulsador virtual f** para hacer un **reset** del registro. La salida del registro se muestra por **4 LEDs virtuales** e,f,g y h,  y los **4 LEDs reales** 3, 2 , 1 y 0
+Utilizaremos los **4 interruptores** para introducir un **número binario** en un **registro de 4 bits**. El **pulsador virtual e** controla la señal de **carga** (load) de este registro, y es el que hay que apretar para que almacene el número. Además usaremos el **pulsador virtual f** para hacer un **reset** del registro. La salida del registro se muestra por **4 LEDs virtuales** e,f,g y h,  y los **4 LEDs reales** 3, 2 , 1 y 0
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/MIX-01.png)
 
