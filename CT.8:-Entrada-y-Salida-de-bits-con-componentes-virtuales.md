@@ -6,12 +6,11 @@ Aprenderemos a utilizar **elementos virtuales**: Interruptores, pulsadores y LED
 
 # Vídeo
 
-(Por hacer...)
-* **Fecha**: 22 de Mayo del 2020
+* **Fecha**: 23 de Mayo del 2020
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/u5eY0O72oyo/0.jpg)](https://www.youtube.com/watch?v=u5eY0O72oyo&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=38)
 
 # Icestudio
 
