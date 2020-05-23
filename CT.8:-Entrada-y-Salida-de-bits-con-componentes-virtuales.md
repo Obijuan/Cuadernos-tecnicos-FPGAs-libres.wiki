@@ -898,7 +898,7 @@ Utilizaremos los **4 interruptores** para introducir un **número binario** en u
 
 En esta **animación** se muestra en funcionamiento. Se introducen **varios valores** consecutivamente en el registro, y se hace un **reset** al final
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/MIX-02.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/MIX-02.gif)
 
 Este **video** es similar, pero además se ven los **LEDs reales**
 
