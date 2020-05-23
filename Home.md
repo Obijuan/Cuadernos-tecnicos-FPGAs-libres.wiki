@@ -17,7 +17,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 | 5 | [SPI esclavo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo)  |
 | 6 | [SPI Maestro](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro)  |
 | 7 | [Display SPI de 4 dígitos de 7 segmentos](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.7:-Display-SPI-de-4-d%C3%ADgitos-de-7-segmentos) |
-| 8 | [Entrada y Salida de bits con componentes virtuales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales) (En construcción...) | 
+| 8 | [Entrada y Salida de bits con componentes virtuales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales) | 
 
 ### Pendientes:
 
