@@ -1059,4 +1059,5 @@ Con los **paneles web** de elementos virtuales **trabajamos con hardware real** 
 * [Tutorial 9: Pulsadores y entradas](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-9:-Pulsadores-y-entradas)
 * [Tutorial 10: Interruptores y pulsadores externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-12:-Interruptores-y-pulsadores-externos)
 * [Tutorial 30: Puerto Serie](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie)
+* [Simulador web del ordenador ALTAIR](https://s2js.com/altair/)
 
