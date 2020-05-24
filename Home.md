@@ -23,10 +23,10 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 
 (No necesariamente en este orden)
 
-* [I2C Esclavo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-I2C-Esclavo) (En construcción...)
-
 | Numero  |  Título |
 |---|-----------------------------------------------|
+|   | Memorias                                      |
+|   | [I2C Esclavo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-I2C-Esclavo) |
 |   | I2C maestro |
 |   | Sensor capacitivo SPI CAP1188 |
 |   | Multiplexado de LEDs |
@@ -41,5 +41,4 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 |   | Procesador SAP |
 |   | Intel 4004  |
 |   | Buses Retro |
-|   | Memorias |
 
