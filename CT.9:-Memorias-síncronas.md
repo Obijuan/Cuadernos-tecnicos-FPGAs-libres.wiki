@@ -5,6 +5,8 @@
 
 TODO
 
+Las memorias son importantísimas. Es el lugar donde almacenamos grandes cantidades de información y datos para que otros circuitos, como los procesadores, los puedan usar y crear nuevos datos a partir de ellos
+
 # Vídeo
 
 TODO
@@ -42,6 +44,18 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
 ## Introducción
 
 TODO
+
+* Panel de test: 
+  * 8 interruptores para datos
+  * 8 interruptores de para direcciones
+  * 6 pulsadores
+  * 8 LEDs para mostrar datos 
+  * 8 LEDs para mostrar addr
+
+* Almacenamiento de 1bit: 
+  * Repaso del biestable D. Señal de dato y señal de escritura (load)
+  * Ejemplo de pruebas usando el panel de test
+
 
 
 ## Conclusiones
