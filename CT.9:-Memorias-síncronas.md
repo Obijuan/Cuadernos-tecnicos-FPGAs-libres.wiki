@@ -56,6 +56,16 @@ TODO
   * Repaso del biestable D. Señal de dato y señal de escritura (load)
   * Ejemplo de pruebas usando el panel de test
 
+* Agrupando bits en datos: registro de 2 bits
+  * Ejemplo de carga de valores en un registro de 2 bits
+
+(el biestable D lo consideramos como un registro de 1-bit)  
+(Su propio bloque?)
+
+* Siguiente nivel de organización: colección de registros memorias
+ -Los bits los agrupamos en datos, datos los agrupamos en grupos: memorias
+ -Cada dato (registro) tiene su propia dirección
+ -Ejemplo: Memoria de 2 posiciones de 2-bits
 
 
 ## Conclusiones
