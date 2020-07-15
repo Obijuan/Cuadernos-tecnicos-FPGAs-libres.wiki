@@ -106,6 +106,9 @@ TODO
 
 (Ejemplo 2: idem, pero usando el panel web (y los leds reales) )
 
+(Registro de 2 bits)
+
+(Memoria 2x1)
 
 ## TODO
 
