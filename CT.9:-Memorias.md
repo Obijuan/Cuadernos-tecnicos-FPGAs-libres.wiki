@@ -51,8 +51,7 @@ Los **circuitos digitales**, por muy complejos que sean, se construyen a patir d
 
 El biestable **más básico** es el **biestable D**. Es el **ladrillo** con el que se pueden construir el resto de elementos de almacenamiento: registros, bancos y memorias. Ya lo conocemos del [Tutorial 28: Biestables de datos y cambio](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-28:-Biestables-de-datos-y-cambio). En la colección Jedi lo reconocemos por el símbolo de la chincheta:
 
-(Dibujo biestable D)
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Biestable-D-01.png)
 
 
 TODO
