@@ -79,7 +79,9 @@ TODO
 
 ## TODO
 
-
+* Crear colección icemem (fpgawars)
+* Añadir Registro de un 1 bit en bloques y verilog:  Regs/01-bit/reg y /blocks/reg
+* Comparar recursos con ejemplo sencillo
 
 * Almacenamiento de 1bit: 
   * Repaso del biestable D. Señal de dato y señal de escritura (load)
