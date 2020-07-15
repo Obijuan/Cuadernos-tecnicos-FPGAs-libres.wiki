@@ -70,6 +70,12 @@ Para capturar un bit en un momento determinado, usamos un **Biestable D con entr
 
 Este biestable ya lo conocemos de sobra. En el [Tutorial 28](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-28:-Biestables-de-datos-y-cambio#biestables-de-datos) hay disponibles ejemplos y ejercicios para practicar con él
 
+En la [colección iceMem](https://github.com/FPGAwars/iceMem) podemos encontrar este componente, junto al resto de registros y memorias que utilizaremos en este cuaderno técnico. Está en el **menú Regs/01-bit**
+
+Como recordatorio y para familiarizarnos con el **almacenamiento de bits** veremos algunos **ejemplos**
+
+#### Ejemplo 1: Registro de 1 bit
+
 (Circuito de prueba)
 
 
@@ -79,8 +85,6 @@ TODO
 
 ## TODO
 
-* Crear colección icemem (fpgawars)
-* Añadir Registro de un 1 bit en bloques y verilog:  Regs/01-bit/reg y /blocks/reg
 * Comparar recursos con ejemplo sencillo
 
 * Almacenamiento de 1bit: 
