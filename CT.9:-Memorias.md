@@ -89,7 +89,7 @@ En este **pantallazo** vemos el estado de los LEDs cuando se captura un 1 en la 
 
 En este **vídeo** se muestra el **funcionamiento**. Todo lo que se muestra en el LED7 (superior) pasa al inferior (registro) cada vez que realizamos una captura
 
-(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi/QwBvRpHyT1g/0.jpg)](https://www.youtube.com/watch?v=QwBvRpHyT1g)
 
 TODO
 
