@@ -55,7 +55,7 @@ El biestable **más básico** es el **biestable D**. Es el **ladrillo** con el q
 
 También se denomina **biestable D del sistema**, porque captura los datos usando el **reloj del sistema**. Cada vez que llega un ciclo nuevo del reloj del sistema, el bit en la entrada se **captura** y se almacena en el biestable, obteniéndose su valor en la salida. Este Biestable está **TODO el rato capturando** lo que hay en su entrada, mientras funcione el reloj del sistema
 
-Su principal utilidad es retrasar las señales un ciclo de reloj, para sincronizarse con otras partes de nuestro circuito. Sin embargo, si necesitamos capturar un bit en un determinado instante (y no todo el rato), ¿cómo lo hacemos?. Usamos un **Biestable D con entrada de carga** (load), o también conocido como **registro de 1 bit**. El símbolo que usamos es igual al anterior, pero con la **entrada adicional de load**
+Su principal utilidad es **retrasar las señales un ciclo de reloj**, para sincronizarse con otras partes de nuestro circuito. Sin embargo, si necesitamos capturar un bit en un **determinado instante** (y no todo el rato), ¿cómo lo hacemos?. Usamos un **Biestable D con entrada de carga** (load), o también conocido como **registro de 1 bit**. El símbolo que usamos es igual al anterior, pero con la **entrada adicional de load**
 
 (Dibujo)
 
