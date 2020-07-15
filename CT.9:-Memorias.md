@@ -73,7 +73,10 @@ Este biestable ya lo conocemos de sobra. En el [Tutorial 28](https://github.com/
 
 En la [colección iceMem](https://github.com/FPGAwars/iceMem) podemos encontrar este componente, junto al resto de registros y memorias que utilizaremos en este cuaderno técnico. Está en el **menú Regs/01-bit**
 
-Como recordatorio y para familiarizarnos con el **almacenamiento de bits** veremos algunos **ejemplos**
+Como recordatorio y para familiarizarnos con el **almacenamiento de bits** veremos algunos **ejemplos**. El escenario es el mostrado en esta figura. Sólo necesitamos la **tarjeta Alhambra II**, y usaremos sus **pulsadores** y **LEDs**
+
+(Dibujo escenario)
+
 
 #### Ejemplo 1: Registro de 1 bit
 
