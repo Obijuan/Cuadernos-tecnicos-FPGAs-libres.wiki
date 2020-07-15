@@ -104,7 +104,7 @@ Se implementa a partir de un **Biestable D** y un **multiplexor** de 2 a 1. El B
 
 Cuando **load** se pone a **1**, se selecciona el bit *data* para su captura al llegar el siguiente ciclo de reloj
 
-### Registro de 2 Bits
+### Ejemplo 2: Registro de 1 Bit y panel web
 
 TODO
 
