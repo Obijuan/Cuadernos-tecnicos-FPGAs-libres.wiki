@@ -53,6 +53,7 @@ El biestable **más básico** es el **biestable D**. Es el **ladrillo** con el q
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Biestable-D-01.png)
 
+También se denomina **biestable D del sistema**, porque captura los datos usando el **reloj del sistema**. Cada vez que llega un ciclo nuevo del reloj del sistema, el bit en la entrada se **captura** y se almacena en el biestable, obteniéndose su valor en la salida. Este Biestable está **TODO el rato capturando** lo que hay en su entrada, mientras funcione el reloj del sistema
 
 TODO
 
