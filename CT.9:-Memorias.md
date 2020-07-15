@@ -49,17 +49,26 @@ TODO
 
 Los **circuitos digitales**, por muy complejos que sean, se construyen a patir de **tres tipos** de elementos: **cables**, **puertas lógicas** y **biestables**. Los **cables** son los que conectan todos los elmentos entre sí, y permiten que los bits circulen de unos a otros. Las **puertas lógicas** son las que **modifican** los bits y los **combinan** para obtener otros nuevos como resultado. Los **biestables** son los elementos que **almacenan bits**, de manera que podemos recordar qué ocurrió en el pasado
 
+### El ladrillo básico: Biestable D
+
 El biestable **más básico** es el **biestable D**. Es el **ladrillo** con el que se pueden construir el resto de elementos de almacenamiento: registros, bancos y memorias. Ya lo conocemos del [Tutorial 28: Biestables de datos y cambio](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-28:-Biestables-de-datos-y-cambio). En la **colección Jedi** lo reconocemos por el símbolo de la **chincheta**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Biestable-D-01.png)
 
 También se denomina **biestable D del sistema**, porque captura los datos usando el **reloj del sistema**. Cada vez que llega un ciclo nuevo del reloj del sistema, el bit en la entrada se **captura** y se almacena en el biestable, obteniéndose su valor en la salida. Este Biestable está **TODO el rato capturando** lo que hay en su entrada, mientras funcione el reloj del sistema
 
-Su principal utilidad es **retrasar las señales un ciclo de reloj**, para sincronizarse con otras partes de nuestro circuito. Sin embargo, si necesitamos capturar un bit en un **determinado instante** (y no todo el rato), ¿cómo lo hacemos?. Usamos un **Biestable D con entrada de carga** (load), o también conocido como **registro de 1 bit**. El símbolo que usamos es igual al anterior, pero con la **entrada adicional de load**
+Su principal utilidad es **retrasar las señales un ciclo de reloj**, para sincronizarse con otras partes de nuestro circuito. Sin embargo, si necesitamos capturar un bit en un **determinado instante** (y no todo el rato), ¿cómo lo hacemos?
+
+### Registro de 1 Bit
+
+Para capturar un bit en un momento determinado, usamos un **Biestable D con entrada de carga** (load), o también conocido como **registro de 1 bit**. El símbolo que usamos es igual al anterior, pero con la **entrada adicional de load**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Biestable-D-02.png)
 
 Este biestable ya lo conocemos de sobra. En el [Tutorial 28](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-28:-Biestables-de-datos-y-cambio#biestables-de-datos) hay disponibles ejemplos y ejercicios para practicar con él
+
+(Circuito de prueba)
+
 
 ¿Cómo **construimos** este Registro de 1 bit a partir del Biestable D del sistema, que es nuestro **ladrillo básico**?
 
