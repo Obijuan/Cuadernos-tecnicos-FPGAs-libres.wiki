@@ -104,6 +104,8 @@ En este **vídeo** se muestra el **funcionamiento**. Todo lo que se muestra en e
 
 TODO
 
+(Ejemplo 2: idem, pero usando el panel web (y los leds reales) )
+
 
 ## TODO
 
