@@ -105,6 +105,7 @@ TODO
 # Créditos y agradecimientos
 
 * [Carlos Venegas](https://github.com/cavearr). Muchísimas gracias por toda tu ayuda y tus aportaciones :smile: 
+* Nand2Tetris
 
 # Enlaces
 
