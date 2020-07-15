@@ -79,8 +79,7 @@ Como recordatorio y para familiarizarnos con el **almacenamiento de bits** verem
 
 #### Ejemplo 1: Registro de 1 bit
 
-(Circuito de prueba)
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-1bit-02.png)
 
 ¿Cómo **construimos** este Registro de 1 bit a partir del Biestable D del sistema, que es nuestro **ladrillo básico**?
 
