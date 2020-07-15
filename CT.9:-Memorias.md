@@ -45,12 +45,9 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
 
 TODO
 
-* Panel de test: 
-  * 8 interruptores para datos
-  * 8 interruptores de para direcciones
-  * 6 pulsadores
-  * 8 LEDs para mostrar datos 
-  * 8 LEDs para mostrar addr
+## TODO
+
+
 
 * Almacenamiento de 1bit: 
   * Repaso del biestable D. Señal de dato y señal de escritura (load)
@@ -66,6 +63,9 @@ TODO
  -Los bits los agrupamos en datos, datos los agrupamos en grupos: memorias
  -Cada dato (registro) tiene su propia dirección
  -Ejemplo: Memoria de 2 posiciones de 2-bits
+
+* Validar panel Test-1
+* Poner panel online en LOVE-FPGA
 
 
 ## Conclusiones
