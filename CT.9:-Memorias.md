@@ -38,6 +38,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
   * [El ladrillo básico: Biestable D](#el-ladrillo-b%C3%A1sico-biestable-d)  
   * [Registro de 1 bit](#registro-de-1-bit)  
     * [Ejemplo 1: Registro de 1 bit](#ejemplo-1-registro-de-1-bit)  
+    * [Implementación del registro de 1 bit](#implementaci%C3%B3n-del-registro-de-1-bit)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
