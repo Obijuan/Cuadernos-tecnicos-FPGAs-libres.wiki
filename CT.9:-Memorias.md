@@ -45,6 +45,10 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
 
 TODO
 
+## Del Bit al registro
+
+TODO
+
 ## TODO
 
 
