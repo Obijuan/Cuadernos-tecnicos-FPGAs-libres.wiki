@@ -114,8 +114,6 @@ TODO
 
 ## TODO
 
-* Comparar recursos con ejemplo sencillo
-
 (Registro de 2 bits)
 
 (Memoria 2x1)
