@@ -91,9 +91,12 @@ En este **vídeo** se muestra el **funcionamiento**. Todo lo que se muestra en e
 
 [![Click to see the youtube video](http://img.youtube.com/vi/QwBvRpHyT1g/0.jpg)](https://www.youtube.com/watch?v=QwBvRpHyT1g)
 
-TODO
+#### Implementación del Registro de 1 bit
 
 ¿Cómo **construimos** este Registro de 1 bit a partir del Biestable D del sistema, que es nuestro **ladrillo básico**?
+
+TODO
+
 
 ## TODO
 
