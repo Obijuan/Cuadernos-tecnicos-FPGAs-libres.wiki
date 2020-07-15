@@ -34,6 +34,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)
+* [Del bit al registro](#del-bit-al-registro)
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
