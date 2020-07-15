@@ -82,6 +82,8 @@ Como recordatorio y para familiarizarnos con el **almacenamiento de bits** verem
 
 Es un **ejemplo** del funcionamiento de la **captura de datos**. La salida del registro se muestra en el **LED0**. Con el pulsador 1 establecer el valor de entrada: 0 ó 1. Este valor se muestra en el **LED7**. Cuando se aprieta el **botón 2** se **captura** el dato en el registro, mostrándose en el LED0
 
+([01-Reg-1bit-01.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/01-Reg-1bit-01.ice))
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-1bit-02.png)
 
 En este **pantallazo** vemos el estado de los LEDs cuando se captura un 1 en la entrada. El LED7 está encendido porque hemos seleccionado el valor 1 para capturar. El LED0 está encendido porque acabamos de capturar el bit 1 de la entrada
