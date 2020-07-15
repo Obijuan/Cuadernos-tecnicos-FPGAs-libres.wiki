@@ -109,15 +109,16 @@ Cuando **load** se pone a **1**, se selecciona el bit *data* para su captura al 
 
 TODO
 
-(Ejemplo 2: idem, pero usando el panel web (y los leds reales) )
+(idem, pero usando el panel web (y los leds reales) )
 
-(Registro de 2 bits)
-
-(Memoria 2x1)
 
 ## TODO
 
 * Comparar recursos con ejemplo sencillo
+
+(Registro de 2 bits)
+
+(Memoria 2x1)
 
 * Almacenamiento de 1bit: 
   * Repaso del biestable D. Señal de dato y señal de escritura (load)
