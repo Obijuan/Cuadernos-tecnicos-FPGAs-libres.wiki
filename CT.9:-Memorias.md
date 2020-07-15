@@ -61,6 +61,8 @@ Su principal utilidad es **retrasar las señales un ciclo de reloj**, para sincr
 
 Este biestable ya lo conocemos de sobra. En el [Tutorial 28](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-28:-Biestables-de-datos-y-cambio#biestables-de-datos) hay disponibles ejemplos y ejercicios para practicar con él
 
+¿Cómo **construimos** este Registro de 1 bit a partir del Biestable D del sistema, que es nuestro ladrillo básico?
+
 TODO
 
 ## TODO
