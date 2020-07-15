@@ -85,7 +85,7 @@ Es un **ejemplo** del funcionamiento de la **captura de datos**. La salida del r
 
 En este **pantallazo** vemos el estado de los LEDs cuando se captura un 1 en la entrada. El LED7 está encendido porque hemos seleccionado el valor 1 para capturar. El LED0 está encendido porque acabamos de capturar el bit 1 de la entrada
 
-(Pantallazo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-1bit-03.jpg)
 
 (Vídeo)
 
