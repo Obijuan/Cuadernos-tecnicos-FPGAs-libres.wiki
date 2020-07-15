@@ -75,8 +75,7 @@ En la [colección iceMem](https://github.com/FPGAwars/iceMem) podemos encontrar 
 
 Como recordatorio y para familiarizarnos con el **almacenamiento de bits** veremos algunos **ejemplos**. El escenario es el mostrado en esta figura. Sólo necesitamos la **tarjeta Alhambra II**, y usaremos sus **pulsadores** y **LEDs**
 
-(Dibujo escenario)
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-1bit-01.png)
 
 #### Ejemplo 1: Registro de 1 bit
 
