@@ -142,21 +142,23 @@ En este **pantallazo** se muestra la placa cuando se ha seleccionado el **númer
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-2bits-03.jpg)
 
-TODO
+Y en este **vídeo** se muestra en funcionamiento
 
-(Video)
+[![Click to see the youtube video](http://img.youtube.com/vi/FGu0DZ8cpkY/0.jpg)](https://www.youtube.com/watch?v=FGu0DZ8cpkY)
+
+#### Implementación del Registro de 2 bits
+
+TODO
 
 
 ## TODO
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-(Implementación del registro de 2 bits)  
-
 (Ejemplo 4: Registro de 2 bits y panel web)
 
-* Agrupando bits en datos: registro de 2 bits
-  * Ejemplo de carga de valores en un registro de 2 bits
+icemem: Test manual del registro de 2 bits
+icemem: Test automático del registro de 2 bits
 
 * Siguiente nivel de organización: colección de registros memorias
  -Los bits los agrupamos en datos, datos los agrupamos en grupos: memorias
