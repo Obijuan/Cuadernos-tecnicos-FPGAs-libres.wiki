@@ -123,6 +123,10 @@ Y en este **vídeo** se muestra en acción
 
 ### Registro de 2 Bits
 
+Colocando **varios Registros de 1 bit en paralelo** construirmos **registros de N bits**, capaces de almacenar un **número de N bits** cuando se activa la **señal load**. En este apartado haremos ejemplos con **registros de 2 bits**, pero son totalmente **generalizables** a registros de N bits. Los registros ya los vimos en el [Tutorial 28](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-28:-Biestables-de-datos-y-cambio#biestables-de-datos), pero mostraremos algunos ejemplos aquí como recordatorio
+
+(Dibujo registro de 2 bits)
+
 
 TODO
 
