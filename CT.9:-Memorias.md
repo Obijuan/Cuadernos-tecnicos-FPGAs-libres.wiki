@@ -134,6 +134,10 @@ Las señales de manejo **son las mismas** que para el registro de 1 bit: el dato
 
 TODO
 
+([03-Reg-2bits-01.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/03-Reg-2bits-01.ice))
+
+TODO
+
 
 ## TODO
 
