@@ -120,6 +120,8 @@ Y en este **vídeo** se muestra en acción
 
 [![Click to see the youtube video](http://img.youtube.com/vi/XiyCVTiudLE/0.jpg)](https://www.youtube.com/watch?v=XiyCVTiudLE)
 
+### Registro de 2 Bits
+
 
 TODO
 
@@ -127,8 +129,6 @@ TODO
 ## TODO
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
-(Registro de 2 bits)
 
 (Memoria 2x1)
 
