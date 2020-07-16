@@ -114,7 +114,7 @@ Es el mismo circuito del ejemplo 1: un registro de 1 bit que captura el dato que
 
 En este **pantallazo** se muestra el **estado del panel** y de la **placa** cuando se acaba de capturar el bit 1 en el registro
 
-(Pantallazo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-1bit-06.png)
 
 (Vídeo)
 
