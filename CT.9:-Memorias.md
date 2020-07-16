@@ -116,12 +116,17 @@ En este **pantallazo** se muestra el **estado del panel** y de la **placa** cuan
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-1bit-06.png)
 
-(Vídeo)
+Y en este **vídeo** se muestra en acción
+
+[![Click to see the youtube video](http://img.youtube.com/vi/QwBvRpHyT1g/0.jpg)](https://www.youtube.com/watch?v=QwBvRpHyT1g)
+
 
 TODO
 
 
 ## TODO
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 (Registro de 2 bits)
 
