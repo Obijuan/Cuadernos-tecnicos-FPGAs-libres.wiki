@@ -42,6 +42,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
     * [Ejemplo 2: Registro de 1 bit y panel web](#ejemplo-2-registro-de-1-bit-y-panel-web)  
   * [Registro de 2 bits](#registro-de-2-bits)
     * [Ejemplo 3: Registro de 2 bits y pulsadores](#ejemplo-3-registro-de-2-bits-y-pulsadores)  
+    * [Implementación del registro de 2 bits](#implementaci%C3%B3n-del-registro-de-2-bits)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
