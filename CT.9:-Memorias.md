@@ -125,7 +125,9 @@ Y en este **vídeo** se muestra en acción
 
 Colocando **varios Registros de 1 bit en paralelo** construirmos **registros de N bits**, capaces de almacenar un **número de N bits** cuando se activa la **señal load**. En este apartado haremos ejemplos con **registros de 2 bits**, pero son totalmente **generalizables** a registros de N bits. Los registros ya los vimos en el [Tutorial 29: Registros y comparadores](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-29:-Registros-y-comparadores), pero mostraremos algunos ejemplos aquí como recordatorio
 
-(Dibujo registro de 2 bits)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-2bits-01.png)
+
+Las señales de manejo **son las mismas** que para el registro de 1 bit: el dato de 2 bits llega por **d**, la **señal load** se usa para su captura, y **q** es la salida del dato de 2 bits
 
 
 TODO
