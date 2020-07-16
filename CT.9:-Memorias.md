@@ -118,7 +118,7 @@ En este **pantallazo** se muestra el **estado del panel** y de la **placa** cuan
 
 Y en este **vídeo** se muestra en acción
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/XiyCVTiudLE/0.jpg)](https://www.youtube.com/watch?v=XiyCVTiudLE)
 
 
 TODO
