@@ -132,33 +132,38 @@ Las señales de manejo **son las mismas** que para el registro de 1 bit: el dato
 
 #### Ejemplo 3: Registro de 2 bits y pulsadores
 
-TODO
+Para comprobar el funcionamiento del **registro de 2 bits** utilizamos el circuito mostrado a continuación. Con el **pulsador 1** se incrementa un contador que contiene el dato a guardar en el registro. Con el **pulsador 2** se captura este dato en el registro, y se ve en los **LEDs 1** y **0**
 
 ([03-Reg-2bits-01.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/03-Reg-2bits-01.ice))
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-2bits-02.png)
+
+En este **pantallazo** se muestra la placa cuando se ha seleccionado el **número 2** y se ha **capturado** en el registros. Hay en total 4 LEDs encendidos: 7 y 6, y 1 y 0
+
+(Foto captura)
+
 TODO
+
+(Video)
 
 
 ## TODO
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-(Memoria 2x1)
+(Implementación del registro de 2 bits)  
 
-* Almacenamiento de 1bit: 
-  * Repaso del biestable D. Señal de dato y señal de escritura (load)
-  * Ejemplo de pruebas usando el panel de test
+(Ejemplo 4: Registro de 2 bits y panel web)
 
 * Agrupando bits en datos: registro de 2 bits
   * Ejemplo de carga de valores en un registro de 2 bits
-
-(el biestable D lo consideramos como un registro de 1-bit)  
-(Su propio bloque?)
 
 * Siguiente nivel de organización: colección de registros memorias
  -Los bits los agrupamos en datos, datos los agrupamos en grupos: memorias
  -Cada dato (registro) tiene su propia dirección
  -Ejemplo: Memoria de 2 posiciones de 2-bits
+
+(Memoria 2x1)
 
 * Validar panel Test-1
 * Poner panel online en LOVE-FPGA
