@@ -40,6 +40,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
     * [Ejemplo 1: Registro de 1 bit](#ejemplo-1-registro-de-1-bit)  
     * [Implementación del registro de 1 bit](#implementaci%C3%B3n-del-registro-de-1-bit)  
     * [Ejemplo 2: Registro de 1 bit y panel web](#ejemplo-2-registro-de-1-bit-y-panel-web)  
+  * [Registro de 2 bits](#registro-de-2-bits)
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
