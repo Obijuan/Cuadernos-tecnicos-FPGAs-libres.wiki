@@ -107,9 +107,15 @@ Cuando **load** se pone a **1**, se selecciona el bit *data* para su captura al 
 
 ### Ejemplo 2: Registro de 1 Bit y panel web
 
-TODO
+Es el mismo circuito del ejemplo 1: un registro de 1 bit que captura el dato que le llega por la entrada. Pero ahora se utilizan **elementos del panel web** de prueba. El **interruptor "q"** selecciona el dato a cargar y el **pulsador "Q"** realiza la captura. La salida del registro se muestra por el **LED "h"**, y su entrada por el **LED "a"**
 
-(idem, pero usando el panel web (y los leds reales) )
+(Circuito)
+
+(Pantallazo)  
+
+(Vídeo)
+
+TODO
 
 
 ## TODO
