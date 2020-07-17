@@ -175,10 +175,9 @@ En este **pantallazo** vemos su aspecto cuando por la entrada del registro tras 
 
 Y en este **vídeo** lo vemos en acción:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/vd2wBs9Z__0/0.jpg)](https://www.youtube.com/watch?v=vd2wBs9Z__0)
 
-
-TODO
+Se están **capturando** los valores 1, 2, 3 y 0
 
 
 ## TODO
