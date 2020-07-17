@@ -208,6 +208,7 @@ Dentro de un banco, a cada registro se le **asigna un número**, comenzando por 
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
+reg-2bits: Falta colocar el parámetro ini
 
 (Memoria 2x1)
 
