@@ -157,11 +157,12 @@ Su **implementación** se puede ver haciendo doble click en el registro de 2 bit
 
 Este circuito refleja la **estructura interna real** del **registro de 2-bits**. Y así es como se crea en la FPGA. Sin embargo, también es posible describir este registro de forma **más compacta** usando el **lenguaje de descripción hardware Verilog**. Esta descripción se encuentra en el bloque situado en **Regs/02-bits/Reg**
 
-(Pantallazo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-2bits-05.png)
+
+Ambas implementaciones, mediante bloque o mdiante Verilog, **son exactamente iguales**. Ambas ocupan los **mismos recursos en la FPGA**. La **implementación de bloques** describe lo que ocurre realmente, mientras que la de Verilog es **más compacta** y **más escalable** (¿Te imaginas cómo hacer un registro de 8 bits con bloques?)
+
 
 TODO
-
-¿Cómo construimos este Registro de 1 bit a partir del Biestable D del sistema, que es nuestro ladrillo básico? Si nos metemos dentro del bloque Reg-01 del ejemplo anterior lo veremos. En la colección iceMem encontramos dos implementaciones equivalentes de este registro. Una es en lenguaje Verilog, y la otra usando bloques de icestudio. Pero ambos ocupan exactamente los mismos recursos en la FPGA y son totalmente equivalentes
 
 
 ## TODO
