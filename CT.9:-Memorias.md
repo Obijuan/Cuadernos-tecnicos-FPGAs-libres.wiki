@@ -167,12 +167,16 @@ Ambas implementaciones, mediante bloque o mdiante Verilog, **son exactamente igu
 Es el mismo circuito del **ejemplo 3**: un **registro de 2 bits** que captura el dato que le llega por la entrada. Pero ahora se utilizan elementos del **panel web** de prueba. Por los **interruptores "A"** y **"B"** se introduce el **número de 2 bits** y el **pulsador "Q"** realiza la captura. La **salida del registro** se muestra por los **LEDs virtuales LED "G"** y **"H"**, y su entrada por los **LEDs "A"** y **"B"**
 
 ([04-Reg-2bits-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/04-Reg-2bits-panel.ice))
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-2bits-05.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-2bits-06.png)  
 
-(Pantallazo)
+En este **pantallazo** vemos su aspecto cuando por la entrada del registro tras haber introducido el número 3 (11 en binario) y haberse captura en el registro
 
-(Vídeo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-2bits-07.png)
+
+Y en este **vídeo** lo vemos en acción:
+
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 
 TODO
 
