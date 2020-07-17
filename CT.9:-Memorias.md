@@ -179,6 +179,18 @@ Y en este **vídeo** lo vemos en acción:
 
 Se están **capturando** los valores 1, 2, 3 y 0
 
+### Registro de N Bits
+
+(TODO)
+
+### Bancos de registros
+
+(TODO)
+
+* Siguiente nivel de organización: colección de registros memorias
+ -Los bits los agrupamos en datos, datos los agrupamos en grupos: memorias
+ -Cada dato (registro) tiene su propia dirección
+ -Ejemplo: Memoria de 2 posiciones de 2-bits
 
 ## TODO
 
@@ -187,10 +199,7 @@ Se están **capturando** los valores 1, 2, 3 y 0
 icemem: Test manual del registro de 2 bits
 icemem: Test automático del registro de 2 bits
 
-* Siguiente nivel de organización: colección de registros memorias
- -Los bits los agrupamos en datos, datos los agrupamos en grupos: memorias
- -Cada dato (registro) tiene su propia dirección
- -Ejemplo: Memoria de 2 posiciones de 2-bits
+
 
 (Memoria 2x1)
 
