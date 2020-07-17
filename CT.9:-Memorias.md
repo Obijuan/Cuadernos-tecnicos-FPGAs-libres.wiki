@@ -191,6 +191,12 @@ No haremos ejemplos específicos de registros de N bits. Pero los usaremos en lo
 
 ## Banco de registros
 
+Los registros los podemos agrupar en otra organización conocida como **banco**, a la que también se llama **memoria**. Cuando hablamos de banco nos estamos refiriendo a **pocos registros**. Un banco de 8, 16 ó 32 registros, por ejemplo. Al hablar de memoria normalmente pensamos en **cantidades mayores de datos**: 256 Bytes, 1K, 8K, 32K, etc... Pero conceptualmente son equivalentes
+
+Dentro de un banco, a cada registro se le **asigna un número**, comenzando por 0. Este número es su **dirección**. Para **leer** el valor de un registro del banco, simplemente especificamos su **dirección** y en la salida obtendremos su valor. Para **escribir** en un registro indicamos **el dato a guardar** y la **dirección del registro** donde guardarlo.
+
+(Dibujo genérico de un banco)
+
 (TODO)
 
 * Siguiente nivel de organización: colección de registros memorias
