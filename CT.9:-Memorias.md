@@ -169,14 +169,17 @@ Es el mismo circuito del **ejemplo 3**: un **registro de 2 bits** que captura el
 ([04-Reg-2bits-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/04-Reg-2bits-panel.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-2bits-05.png)  
 
+(Pantallazo)
+
+(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 TODO
 
 
 ## TODO
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
-(Ejemplo 4: Registro de 2 bits y panel web)
 
 icemem: Test manual del registro de 2 bits
 icemem: Test automático del registro de 2 bits
@@ -188,7 +191,6 @@ icemem: Test automático del registro de 2 bits
 
 (Memoria 2x1)
 
-* Validar panel Test-1
 * Poner panel online en LOVE-FPGA
 
 
