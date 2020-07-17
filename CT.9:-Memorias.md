@@ -182,7 +182,11 @@ Se están **capturando** los valores 1, 2, 3 y 0
 
 ### Registro de N Bits
 
-(TODO)
+Los **registros de N bits** funcionan **exactamente igual** que el **registro de 2 bits**, con la diferencia del **tamaño del dato** de entrada y salida, que en vez de 2 bits es de **N bits**
+
+También su **construcción** a partir de otros bloques: No hay más que colocar **N registros de 1 bit en paralelo**, con la **señal load común**, y haciendo que cada registro almacene uno de los bits que llegan por la entrada. Los **bits de salida** de cada registro se agrupan por último en un **bus de N bits** para sacarlo al externo
+
+No haremos ejemplos específicos de registros de N bits. Pero los usaremos en los ejemplos venideros
 
 ### Bancos de registros
 
@@ -196,10 +200,6 @@ Se están **capturando** los valores 1, 2, 3 y 0
 ## TODO
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
-icemem: Test manual del registro de 2 bits
-icemem: Test automático del registro de 2 bits
-
 
 
 (Memoria 2x1)
