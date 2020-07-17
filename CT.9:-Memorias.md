@@ -161,6 +161,7 @@ Este circuito refleja la **estructura interna real** del **registro de 2-bits**.
 
 Ambas implementaciones, mediante bloque o mdiante Verilog, **son exactamente iguales**. Ambas ocupan los **mismos recursos en la FPGA**. La **implementación de bloques** describe lo que ocurre realmente, mientras que la de Verilog es **más compacta** y **más escalable** (¿Te imaginas cómo hacer un registro de 8 bits con bloques?)
 
+#### Ejemplo 4: Registro de 2 bits y panel web
 
 TODO
 
