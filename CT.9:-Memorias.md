@@ -164,6 +164,8 @@ Ambas implementaciones, mediante bloque o mdiante Verilog, **son exactamente igu
 
 #### Ejemplo 4: Registro de 2 bits y panel web
 
+([04-Reg-2bits-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/04-Reg-2bits-panel.ice))
+
 TODO
 
 
