@@ -149,6 +149,10 @@ Y en este **vídeo** se muestra en funcionamiento
 
 #### Implementación del Registro de 2 bits
 
+El **registro de 2 bits** se construye situando **dos registros 1 bit en paralelo**, usando la **misma señal de load** para ambos, para cargar los bits a la vez. Uno almacena el **bit de mayor peso** (bit1) y el otro el de **menor** (bit0). La salida de ambos registros se combina en un **bus de 2 bits**
+
+Su **implementación** se puede ver haciendo doble click en el registro de 2 bits del ejemplo 3. También se puede cargar directamente el bloque desde el **menú Regs/02-bits/Blocks/Reg** de la colección **iceMem**
+
 TODO
 
 ¿Cómo construimos este Registro de 1 bit a partir del Biestable D del sistema, que es nuestro ladrillo básico? Si nos metemos dentro del bloque Reg-01 del ejemplo anterior lo veremos. En la colección iceMem encontramos dos implementaciones equivalentes de este registro. Una es en lenguaje Verilog, y la otra usando bloques de icestudio. Pero ambos ocupan exactamente los mismos recursos en la FPGA y son totalmente equivalentes
