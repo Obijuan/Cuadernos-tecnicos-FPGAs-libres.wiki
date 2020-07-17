@@ -188,7 +188,7 @@ También su **construcción** a partir de otros bloques: No hay más que colocar
 
 No haremos ejemplos específicos de registros de N bits. Pero los usaremos en los ejemplos venideros
 
-### Bancos de registros
+## Banco de registros
 
 (TODO)
 
