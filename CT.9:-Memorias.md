@@ -151,6 +151,8 @@ Y en este **vídeo** se muestra en funcionamiento
 
 TODO
 
+¿Cómo construimos este Registro de 1 bit a partir del Biestable D del sistema, que es nuestro ladrillo básico? Si nos metemos dentro del bloque Reg-01 del ejemplo anterior lo veremos. En la colección iceMem encontramos dos implementaciones equivalentes de este registro. Una es en lenguaje Verilog, y la otra usando bloques de icestudio. Pero ambos ocupan exactamente los mismos recursos en la FPGA y son totalmente equivalentes
+
 
 ## TODO
 
