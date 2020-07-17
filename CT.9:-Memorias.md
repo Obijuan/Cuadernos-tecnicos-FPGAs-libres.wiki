@@ -153,6 +153,12 @@ El **registro de 2 bits** se construye situando **dos registros 1 bit en paralel
 
 Su **implementación** se puede ver haciendo doble click en el registro de 2 bits del ejemplo 3. También se puede cargar directamente el bloque desde el **menú Regs/02-bits/Blocks/Reg** de la colección **iceMem**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-2bits-04.png)
+
+Este circuito refleja la **estructura interna real** del **registro de 2-bits**. Y así es como se crea en la FPGA. Sin embargo, también es posible describir este registro de forma **más compacta** usando el **lenguaje de descripción hardware Verilog**. Esta descripción se encuentra en el bloque situado en **Regs/02-bits/Reg**
+
+(Pantallazo)
+
 TODO
 
 ¿Cómo construimos este Registro de 1 bit a partir del Biestable D del sistema, que es nuestro ladrillo básico? Si nos metemos dentro del bloque Reg-01 del ejemplo anterior lo veremos. En la colección iceMem encontramos dos implementaciones equivalentes de este registro. Una es en lenguaje Verilog, y la otra usando bloques de icestudio. Pero ambos ocupan exactamente los mismos recursos en la FPGA y son totalmente equivalentes
