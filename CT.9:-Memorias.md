@@ -208,7 +208,8 @@ Dentro de un banco, a cada registro se le **asigna un número**, comenzando por 
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-reg-2bits: Falta colocar el parámetro ini
+* Hacer svg del bloque Bank-2x2
+* Dibujo con la descripción de los bloques Bank
 
 (Memoria 2x1)
 
