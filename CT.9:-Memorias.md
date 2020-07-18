@@ -193,28 +193,25 @@ No haremos ejemplos específicos de registros de N bits. Pero los usaremos en lo
 
 Los registros los podemos agrupar en otra organización conocida como **banco**, a la que también se llama **memoria**. Cuando hablamos de banco nos estamos refiriendo a **pocos registros**. Un banco de 8, 16 ó 32 registros, por ejemplo. Al hablar de memoria normalmente pensamos en **cantidades mayores de datos**: 256 Bytes, 1K, 8K, 32K, etc... Pero conceptualmente son equivalentes
 
-Dentro de un banco, a cada registro se le **asigna un número**, comenzando por 0. Este número es su **dirección**. Para **leer** el valor de un registro del banco, simplemente especificamos su **dirección** y en la salida obtendremos su valor. Para **escribir** en un registro indicamos **el dato a guardar** y la **dirección del registro** donde guardarlo.
+Dentro de un banco, a cada registro se le **asigna un número**, comenzando por 0. Este número es su **dirección**. Para **leer** el valor de un registro del banco, simplemente especificamos su **dirección** y en la salida obtendremos su valor. Para **escribir** en un registro indicamos **el dato a guardar** y la **dirección del registro** donde guardarlo
 
-(Dibujo genérico de un banco)
+Este es el aspecto que tienen los **bloques Banco de registros**, que se encuentran en el menú Banks de la colección iceMem. Aquí se representa uno **genérico**, pero las entradas de datos y direcciones tendrán un número de bits concreto
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-01.png)
+
+### Banco de 2 registros de 1 bit
+
+
 
 (TODO)
-
-* Siguiente nivel de organización: colección de registros memorias
- -Los bits los agrupamos en datos, datos los agrupamos en grupos: memorias
- -Cada dato (registro) tiene su propia dirección
- -Ejemplo: Memoria de 2 posiciones de 2-bits
 
 ## TODO
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-* Hacer svg del bloque Bank-2x2
-* Dibujo con la descripción de los bloques Bank
-
 (Memoria 2x1)
 
 * Poner panel online en LOVE-FPGA
-
 
 ## Conclusiones
 
