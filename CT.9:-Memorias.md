@@ -202,6 +202,7 @@ Este es el aspecto que tienen los **bloques Banco de registros**, que se encuent
 
 ### Banco de 2 registros de 1 bit
 
+(Hacer el bloque: Bank-2x1)
 
 
 (TODO)
