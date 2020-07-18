@@ -46,6 +46,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
     * [Ejemplo 4: Registro de 2 bits y panel web](#ejemplo-4-registro-de-2-bits-y-panel-web)  
   * [Registro de N bits](#registro-de-n-bits)
 * [Banco de registros](#banco-de-registros)  
+  * [Banco de 2 registros de 1 bit](#banco-de-2-registros-de-1-bit)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
