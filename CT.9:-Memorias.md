@@ -242,6 +242,16 @@ La otra posible **implementación** es en **verilog**, que es más compacta, per
 
 #### Ejemplo 6: Probando el banco 2x1 con el panel web
 
+(Pantallazo circuito ejemplo 6 (el cto ya está en el repo))
+
+(Pantallazo panel + placa real)  
+
+(vídeo)
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+(Banco 2x1 con salida en paralelo): Muy útil para depuración... Bank-2x1-parallel 
+
 (TODO)
 
 ## TODO
