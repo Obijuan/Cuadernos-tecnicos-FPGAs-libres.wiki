@@ -229,7 +229,6 @@ En este **vídeo** se muestra el **funcionamiento**. Primero se usa el **pulsado
 
 #### Implementación del banco 2x1
 
-(Hacer ejemplo de auto-test)  
 (Hacer versión en verilog)  
 (Pasar los test para comprobar que está ok)  
 
