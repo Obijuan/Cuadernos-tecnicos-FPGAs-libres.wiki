@@ -202,6 +202,10 @@ Este es el aspecto que tienen los **bloques Banco de registros**, que se encuent
 
 ### Banco de 2 registros de 1 bit
 
+Empezamos con el banco más **sencillo** posible: un banco de **2 registros de 1 bit**. Un registro se encuentra en la dirección 0, al que llamaremos registro 0, y el otro en la dirección 1 (registro 1). Como son **registros de 1 bit**, tanto la entrada de datos (*data*) como la salida del banco son de un de **1 bit**. 
+
+Cómo sólo tenemos **2 registros**, el 0 y el 1, solo necesitamos 1 bit para la dirección de los registros. Por eso la entrada addr es de sólo 1 bit
+
 (Hacer el bloque: Bank-2x1)
 
 
