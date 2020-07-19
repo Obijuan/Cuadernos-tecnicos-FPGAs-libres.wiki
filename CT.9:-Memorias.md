@@ -237,15 +237,16 @@ La **señal de write** que reailza la escriura se envía a un registro u otro me
 
 La otra posible **implementación** es en **verilog**, que es más compacta, pero es **TOTALMENTE EQUIVALENTE** a la anterior. Consume los mismos recursos porque **decribe el mismo hardware**. Se encuentra en **Banks/01-bit-regs/Bank-2x1**. La única diferencia es que en verilog podemos incluir un **parámetro adicional** para introducir los **valores iniciales** de los registros del banco
 
-(Pantallazo verilog)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-05.png)
+
+#### Ejemplo 6: Probando el banco 2x1 con el panel web
 
 (TODO)
 
 ## TODO
 
-
-
-(Memoria 2x1)
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 * Poner panel online en LOVE-FPGA
 
