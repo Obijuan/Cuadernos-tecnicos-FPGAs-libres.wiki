@@ -216,7 +216,8 @@ Vamos a **comprobar** de manera práctica el funcionamiento del **banco 2x1**. C
 Este es el **circuito**:
 ([05-Bank-2x1-01.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/05-Bank-2x1-01.ice))  
 
-(Pantallazo circuito) 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-02.png)  
+
 
 (Pantalla placa)  
 
