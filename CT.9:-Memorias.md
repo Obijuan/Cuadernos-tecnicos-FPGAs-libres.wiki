@@ -229,8 +229,12 @@ En este **vídeo** se muestra el **funcionamiento**. Primero se usa el **pulsado
 
 #### Implementación del banco 2x1
 
-(Hacer versión en verilog)  
-(Pasar los test para comprobar que está ok)  
+El banco de 2 registros de 1 bit disponible en **Banks/01-bit-regs/Blocks/Bank-2x1** está implementado mediante **bloques de icestudio**. Está formado por **2 registros de 1 bit**, cuyas salidas se introducen en un **multiplexor 2-1** para sacar sólo el registro actualmente seleccionado mediante la dirección (addr)
+
+La **señal de write** que reailza la escriura se envía a un registro u otro mediante un **demultiplexor 2-1**. Según la dirección, la orden de escritura se envía al **registro 0** ó al **registro 1**
+
+(Dibujo implementación)
+
 
 (TODO)
 
