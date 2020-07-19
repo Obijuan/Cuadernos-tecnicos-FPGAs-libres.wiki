@@ -48,6 +48,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
 * [Banco de registros](#banco-de-registros)  
   * [Banco de 2 registros de 1 bit](#banco-de-2-registros-de-1-bit)  
     * [Ejemplo 5: Probando el banco 2x1 con pulsadores y LEDs](#ejemplo-5-probando-el-banco-2x1-con-pulsadores-y-leds)  
+    * [Implementación del banco 2x1](#implementaci%C3%B3n-del-banco-2x1)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
