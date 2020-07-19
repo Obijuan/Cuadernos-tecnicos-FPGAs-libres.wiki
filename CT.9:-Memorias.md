@@ -218,8 +218,10 @@ Este es el **circuito**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-02.png)  
 
+En este **pantallazo** se muestra la placa cuando se ha **escrito** el dato 1 (LED5) en la **dirección 1** (LED7). Es decir, que ahora el **registro 1** vale **1**, tal y como se muestra en el **LED0**
 
-(Pantalla placa)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-03.png)
+
 
 (Vídeo en acción)   
 
