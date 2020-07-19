@@ -211,6 +211,17 @@ Cómo sólo tenemos **2 registros**, el **0** y el **1**, solo necesitamos **1 b
 
 #### Ejemplo 5: Probando el banco 2x1 con pulsadores y LEDs
 
+Vamos a **comprobar** de manera práctica el funcionamiento del **banco 2x1**. Con el **pulsador 1** seleccionamos el **dato** que queremos guardar en el banco (0/1). Este valor se muestra en el **LED5**. Con el **pulsador 2** seleccionamos el registro que queremos leer/escribir (0/1). Esta **dirección** la vemos en el **LED7**. Al hacer una **pulsación larga en el pulsador 1**, se **escribe** el dato en el registro seleccionado.  La **salida** del banco se muestra en el **LED0**
+
+Este es el **circuito**:
+([05-Bank-2x1-01.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/05-Bank-2x1-01.ice))  
+
+(Pantallazo circuito) 
+
+(Pantalla placa)  
+
+(Vídeo en acción)   
+
 
 (Hacer ejemplo de test y guardarlo en icemem/examples/test)  
 (Hacer ejemplo de auto-test)  
