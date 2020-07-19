@@ -222,10 +222,11 @@ En este **pantallazo** se muestra la placa cuando se ha **escrito** el dato 1 (L
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-03.png)
 
-En este **vídeo** se muestra el **funcionamiento**. Primero se usa el **pulsador 2** para enseñar el contenido de los registro 0 y 1: están ambos a 0. Luego se usa el **pulsador 1** para poner el dato a 1, y también para grabarlo en el registro 0. Ahora vemos que Reg0 es 1 y Reg1 es 0. Nos vamos a Reg1 y lo ponemos a 1, por lo que ambos registros están ahora a 1. Finalmente nos movemos a Reg0 y lo ponemos a 0. Ahora Reg0 es 0 y Reg1 es 1
+En este **vídeo** se muestra el **funcionamiento**. Primero se usa el **pulsador 2** para enseñar el contenido de los registro 0 y 1: están ambos a 0. Luego se usa el **pulsador 1** para poner el dato a 1, y también para grabarlo en el **registro 0**. Ahora vemos que Reg0 es 1 y Reg1 es 0. Nos vamos a **Reg1** y lo ponemos a 1, por lo que ambos registros están ahora a 1. Finalmente nos movemos a **Reg0** y lo ponemos a 0. Ahora **Reg0 es 0** y **Reg1** es 1
 
-(Vídeo en acción)   
+[![Click to see the youtube video](http://img.youtube.com/vi/ES5GzFeYlN8/0.jpg)](https://www.youtube.com/watch?v=ES5GzFeYlN8)
 
+#### Implementación del banco 2x1
 
 (Hacer ejemplo de test y guardarlo en icemem/examples/test)  
 (Hacer ejemplo de auto-test)  
@@ -236,7 +237,7 @@ En este **vídeo** se muestra el **funcionamiento**. Primero se usa el **pulsado
 
 ## TODO
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 
 (Memoria 2x1)
 
