@@ -233,8 +233,11 @@ El banco de 2 registros de 1 bit disponible en **Banks/01-bit-regs/Blocks/Bank-2
 
 La **señal de write** que reailza la escriura se envía a un registro u otro mediante un **demultiplexor 2-1**. Según la dirección, la orden de escritura se envía al **registro 0** ó al **registro 1**
 
-(Dibujo implementación)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-04.png)
 
+La otra posible **implementación** es en **verilog**, que es más compacta, pero es **TOTALMENTE EQUIVALENTE** a la anterior. Consume los mismos recursos porque **decribe el mismo hardware**. Se encuentra en **Banks/01-bit-regs/Bank-2x1**. La única diferencia es que en verilog podemos incluir un **parámetro adicional** para introducir los **valores iniciales** de los registros del banco
+
+(Pantallazo verilog)
 
 (TODO)
 
