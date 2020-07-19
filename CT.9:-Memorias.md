@@ -204,10 +204,17 @@ Este es el aspecto que tienen los **bloques Banco de registros**, que se encuent
 
 Empezamos con el banco más **sencillo** posible: un banco de **2 registros de 1 bit**. Un registro se encuentra en la dirección 0, al que llamaremos registro 0, y el otro en la dirección 1 (registro 1). Como son **registros de 1 bit**, tanto la entrada de datos (*data*) como la salida del banco son de un de **1 bit**. 
 
-Cómo sólo tenemos **2 registros**, el 0 y el 1, solo necesitamos 1 bit para la dirección de los registros. Por eso la entrada addr es de sólo 1 bit
+Cómo sólo tenemos **2 registros**, el **0** y el **1**, solo necesitamos **1 bit** para la **dirección de los registros**. Por eso la entrada **addr** es de sólo 1 bit. En este **esquema** se **resume** gráficamente este banco
 
-(Hacer el bloque: Bank-2x1)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-01.png)
 
+#### Ejemplo 5: Probando el banco 2x1 con pulsadores y LEDs
+
+
+(Hacer ejemplo de test y guardarlo en icemem/examples/test)  
+(Hacer ejemplo de auto-test)  
+(Hacer versión en verilog)  
+(Pasar los test para comprobar que está ok)  
 
 (TODO)
 
