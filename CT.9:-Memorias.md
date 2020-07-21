@@ -248,7 +248,7 @@ El **interruptor "h"** se usa para introducir la **dirección del registro** (0/
 
 Por los **LEDs virtuales** "h" y "H" se muestra la **dirección actual** y el **dato almacenado** en el **registro direccionado**
 
-([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/06-Bank-2x1-panel.ice))  
+([06-Bank-2x1-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/06-Bank-2x1-panel.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-06.png)
 
 (Pantallazo panel + placa real)  
