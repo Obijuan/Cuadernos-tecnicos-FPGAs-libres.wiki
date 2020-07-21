@@ -263,6 +263,9 @@ Y en este **vídeo** lo vemos en acción. Primero se muestra el contenido de los
 
 #### Banco 2x1 con salida adicional en paralelo
 
+(Hacer bloque bank-2x1-paralell)    
+(Probarlo con un ejemplo con panel)  
+
 Muy útil para depuración... Bank-2x1-parallel 
 
 (TODO)
