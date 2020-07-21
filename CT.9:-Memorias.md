@@ -263,8 +263,8 @@ Y en este **vídeo** lo vemos en acción. Primero se muestra el contenido de los
 
 #### Banco 2x1 con salida adicional en paralelo
 
-(Hacer bloque bank-2x1-paralell)    
-(Probarlo con un ejemplo con panel)  
+
+([07-Bank-2x1-paralell-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/07-Bank-2x1-paralell-panel.ice))
 
 Muy útil para depuración... Bank-2x1-parallel 
 
