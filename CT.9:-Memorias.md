@@ -251,11 +251,16 @@ Por los **LEDs virtuales** "h" y "H" se muestra la **dirección actual** y el **
 ([06-Bank-2x1-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/06-Bank-2x1-panel.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-06.png)
 
-(Pantallazo panel + placa real)  
 
-(vídeo)
+En este **pantallazo** se muestra el contenido del registro 1, en el que previamente se le ha grabado el dato 1
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-07.png)
+
+Y en este **vídeo** lo vemos en acción. Primero se muestra el contenido de los dos registros, que es 0. Después se graba el dato 1 en el registro 0. A continuación se guarda 1 en el registro 1. Y por último se guarda 0 en el registro 0 y otro 0 en el registro 1
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+
 
 (Banco 2x1 con salida en paralelo): Muy útil para depuración... Bank-2x1-parallel 
 
