@@ -246,9 +246,10 @@ Haremos el **mismo ejemplo 5**, pero ahora usando el **panel de test** es vez de
 
 El **interruptor "h"** se usa para introducir la **dirección del registro** (0/1), con el **interruptor "H"** el dato que queremos almacenar en ese registro (0/1) y por último, con el **pulsador "Q"** se **graba** el dato en el registro actual.
 
-Por los **LEDs virtuales** "h" y "H" se muestra la dirección actual y el dato almacenado en el registro direccionado
+Por los **LEDs virtuales** "h" y "H" se muestra la **dirección actual** y el **dato almacenado** en el **registro direccionado**
 
-(Pantallazo circuito ejemplo 6 (el cto ya está en el repo))
+([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/06-Bank-2x1-panel.ice))  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-06.png)
 
 (Pantallazo panel + placa real)  
 
