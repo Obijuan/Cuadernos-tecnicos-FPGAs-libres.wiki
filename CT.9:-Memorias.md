@@ -258,11 +258,11 @@ En este **pantallazo** se muestra el contenido del registro 1, en el que previam
 
 Y en este **vídeo** lo vemos en acción. Primero se muestra el contenido de los dos registros, que es 0. Después se graba el dato 1 en el registro 0. A continuación se guarda 1 en el registro 1. Y por último se guarda 0 en el registro 0 y otro 0 en el registro 1
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/52wk3DeEDJI/0.jpg)](https://www.youtube.com/watch?v=52wk3DeEDJI)
 
+#### Banco 2x1 con salida adicional en paralelo
 
-
-(Banco 2x1 con salida en paralelo): Muy útil para depuración... Bank-2x1-parallel 
+Muy útil para depuración... Bank-2x1-parallel 
 
 (TODO)
 
