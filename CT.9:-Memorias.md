@@ -282,6 +282,9 @@ Muy útil para depuración... Bank-2x1-parallel
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 * Poner panel online en LOVE-FPGA
+* Banco de 8 registros de 1 bit
+  * Salida en paralelo
+* Banco de 8 registros de 8 bits
 
 ## Conclusiones
 
