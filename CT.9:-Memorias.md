@@ -269,26 +269,32 @@ El banco de dos registros de 1 bit con salida en paralelo es **exactmente igual*
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-08.png)
 
-Este bloque se encuentra en el **menú Banks/01-bit-regs/Bank-2x1-paralell**. Su implementación es directa: sólo hay que agrupar las salidas de los registros 0 y 1 en un bus de dos registros
+Este bloque se encuentra en el **menú Banks/01-bit-regs/Bank-2x1-paralell**. Su implementación es directa: sólo hay que agrupar las salidas de los registros 0 y 1 en un **bus de dos registros**
 
-(Implementación)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-09.png)
 
-(Ejemplo 7)
+#### Ejemplo 7: Probando el Banco 2x1 con salida en paralelo
+
+Para comprobar su funcionamiento usamos el mismo anterior (ejemplo 6) pero con el Banco 2x1 con salidas en paralelo. Estas salidas se muestran por los **LEDs virtuales** "A" y "B" así como por los **LEDs reales** 3 y 4
 
 ([07-Bank-2x1-paralell-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/07-Bank-2x1-paralell-panel.ice))
 
+(Pantallazo)
 
+(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 (TODO)
 
+### Banco de 8 registros de 1 bit
+
 ## TODO
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 * Poner panel online en LOVE-FPGA
-* Banco de 8 registros de 1 bit
-  * Salida en paralelo
+* Banco de 8 registros de 1 bit con salida en paralelo
 * Banco de 8 registros de 8 bits
 
 ## Conclusiones
