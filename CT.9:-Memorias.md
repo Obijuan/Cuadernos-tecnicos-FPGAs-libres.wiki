@@ -265,7 +265,7 @@ Y en este **vídeo** lo vemos en acción. Primero se muestra el contenido de los
 
 Cuando tenemos un **banco de registros** de **pocos bits**, como por ejemplo el banco de dos **registros de 1 bit**, las salidas de TODOS los registros del banco se pueden sacar en **paralelo**. Esto es muy útil para **hacer pruebas**, ya que podemos mostrar las salidas de todos los registros del banco a la vez en los LEDs
 
-El banco de dos registros de 1 bit con salida en paralelo es **exactmente igual** al que ya conocemos, pero tiene una salida de bus adicional** donde se agrupan las salidas de los dos registros. Así, por parall[0] tenemos el registro 0 y por parall[1] el registro 1. Además por la salida habitual obtenemos el registro que está seleccionado por la dirección 
+El banco de dos registros de 1 bit con salida en paralelo es **exactmente igual** al que ya conocemos, pero tiene una **salida de bus adicional** donde se agrupan las salidas de los dos registros. Así, por parall[0] tenemos el registro 0 y por parall[1] el registro 1. Además por la salida habitual obtenemos el registro que está seleccionado por la dirección 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-08.png)
 
