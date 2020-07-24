@@ -279,7 +279,9 @@ Para comprobar su funcionamiento usamos el mismo anterior (ejemplo 6) pero con e
 
 ([07-Bank-2x1-paralell-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/07-Bank-2x1-paralell-panel.ice))
 
-(Pantallazo)
+(Pantallazo circuito)
+
+(Pantallazo panel)
 
 (Vídeo)
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
