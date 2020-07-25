@@ -50,7 +50,8 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
     * [Ejemplo 5: Probando el banco 2x1 con pulsadores y LEDs](#ejemplo-5-probando-el-banco-2x1-con-pulsadores-y-leds)  
     * [Implementación del banco 2x1](#implementaci%C3%B3n-del-banco-2x1)  
     * [Ejemplo 6: Probando el banco 2x1 con el panel web](#ejemplo-6-probando-el-banco-2x1-con-el-panel-web)  
-    * [Banco 2x1 con salida adicional en paralelo](#banco-2x1-con-salida-adicional-en-paralelo)  
+    * [Banco 2x1 con salida adicional en paralelo](#banco-2x1-con-salida-adicional-en-paralelo) 
+    * [Ejemplo 7: Probando el banco 2x1 con salida paralelo](#ejemplo-7-probando-el-banco-2x1-con-salida-en-paralelo)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
