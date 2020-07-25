@@ -285,10 +285,9 @@ En este **pantallazo** se muestra el panel y la placa cuando se han puesto a 1 t
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-11.png)
 
-Y en este **vídeo** se muestra en funcionamiento
+Y en este **vídeo** se muestra en funcionamiento. Se graba el valor 1 en los registros 1 y 0, y luego se graba el valor 0 en ambos
 
-(Vídeo)
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/FmFjxVQRNxo/0.jpg)](https://www.youtube.com/watch?v=FmFjxVQRNxo)
 
 (TODO)
 
