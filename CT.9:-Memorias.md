@@ -52,6 +52,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
     * [Ejemplo 6: Probando el banco 2x1 con el panel web](#ejemplo-6-probando-el-banco-2x1-con-el-panel-web)  
     * [Banco 2x1 con salida adicional en paralelo](#banco-2x1-con-salida-adicional-en-paralelo) 
     * [Ejemplo 7: Probando el banco 2x1 con salida paralelo](#ejemplo-7-probando-el-banco-2x1-con-salida-en-paralelo)  
+    * [Banco de 8 registros de 1 bit](#banco-de-8-registros-de-1-bit)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
