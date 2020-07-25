@@ -290,9 +290,9 @@ Y en este **vídeo** se muestra en funcionamiento. Se graba el valor 1 en los re
 
 [![Click to see the youtube video](http://img.youtube.com/vi/FmFjxVQRNxo/0.jpg)](https://www.youtube.com/watch?v=FmFjxVQRNxo)
 
-(TODO)
-
 ### Banco de 8 registros de 1 bit
+
+(TODO)
 
 ## TODO
 
