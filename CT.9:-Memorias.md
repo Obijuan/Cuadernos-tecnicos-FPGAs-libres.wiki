@@ -281,8 +281,11 @@ Para comprobar su funcionamiento usamos el mismo anterior (ejemplo 6) pero con e
 ([07-Bank-2x1-paralell-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/07-Bank-2x1-paralell-panel.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-10.png)
 
+En este **pantallazo** se muestra el panel y la placa cuando se han puesto a 1 tanto el **registro 0** como el **1.** Por ello vemos que los LEDs virtuales "A" y "B" están encendidos, así como los LEDs reales 3 y 4 en la placa
 
-(Pantallazo panel)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-11.png)
+
+Y en este **vídeo** se muestra en funcionamiento
 
 (Vídeo)
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
