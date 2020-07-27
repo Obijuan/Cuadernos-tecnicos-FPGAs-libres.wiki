@@ -54,6 +54,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
     * [Ejemplo 7: Probando el banco 2x1 con salida paralelo](#ejemplo-7-probando-el-banco-2x1-con-salida-en-paralelo)  
   * [Banco de 8 registros de 1 bit](#banco-de-8-registros-de-1-bit)  
     * [Ejemplo 8: Probando el banco de 8 registros de 1 bit, con leds y pulsadores](#ejemplo-8-probando-el-banco-de-8-registros-de-1-bit-con-leds-y-pulsadores)  
+    * [Implementación del banco 8x1](#implementaci%C3%B3n-del-banco-8x1)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
