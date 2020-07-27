@@ -320,7 +320,6 @@ En este **video** se muestra un ejemplo de funcionamiento. Primero se usa el pul
 
 
 (Componente Bank-8x1 verilog)   
-(Bank-8x1 manual test)  
 (Bank-8x1 Automatic test)  
 
 (Ejemplo 9): Probando con el panel web  
