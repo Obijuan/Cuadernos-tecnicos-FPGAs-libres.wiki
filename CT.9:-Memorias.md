@@ -326,10 +326,10 @@ La otra posible **implementación** es en **verilog**, que es más compacta, per
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x1-04.png)
 
+#### Ejemplo 9: Probando el banco de 8 registros de 1 bit, con panel web
 
 (TODO)
 
-(Ejemplo 9): Probando con el panel web  
 (Banco 8x1 con salida en paralelo)  
 (Ejemplo 10): Probando el banco 8x1-paralell con el panel  
 
