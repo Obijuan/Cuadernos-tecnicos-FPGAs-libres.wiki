@@ -350,7 +350,9 @@ Cuando se está usando el banco 8x1 para implementar algún otro circuito con é
 
 La **implementación en bloques** es muy sencilla: sólo hay que agrupar las salidas en paralelo de los 2 bancos de 4 registros
 
-(Implementar bank-8x1-paralell-bloques y verilog)  
+(Pantallazo)
+
+(Implementar bank-8x1-paralell verilog)  
 (Implementar ejemplo de test con panel: pulsador para incrementar addr, otro para toggle y que se ven las salidas en paralelo en leds  
 virtuales y reales
 
