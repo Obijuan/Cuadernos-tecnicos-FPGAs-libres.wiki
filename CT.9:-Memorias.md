@@ -331,7 +331,8 @@ La otra posible **implementación** es en **verilog**, que es más compacta, per
 
 (TODO)
 
-(Banco 8x1 con salida en paralelo)  
+#### Banco 8x1 con salida adicional en paralelo
+
 (Ejemplo 10): Probando el banco 8x1-paralell con el panel  
 
 ## TODO
