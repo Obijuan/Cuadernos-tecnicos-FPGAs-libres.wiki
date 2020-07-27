@@ -311,9 +311,9 @@ Para **probar** el banco de 8 registros utilizaremos el **pulsador 2** para **in
 
 En este **video** se muestra un ejemplo de funcionamiento. Primero se usa el pulsador 2 para mostrar que los 8 registros están a 0. Luego se graba un 1 en los registros 0 y 1. Se muestra que el resto de registros siguen a 0, pero que los dos primeros están a 1. Luego se ponen a 1 los registros 5, 6 y 7. Finalmente se ponen todos a cero de nuevo
 
+[![Click to see the youtube video](http://img.youtube.com/vi/qNzmFX8ISL0/0.jpg)](https://www.youtube.com/watch?v=qNzmFX8ISL0)
 
-(Vídeo de ejemplo)
-
+#### Implementación del banco 8x1 
 
 (TODO)
 
@@ -322,7 +322,6 @@ En este **video** se muestra un ejemplo de funcionamiento. Primero se usa el pul
 (Bank-8x1 manual test)  
 (Bank-8x1 Automatic test)  
 
-(Implementación del banco 8x1)  
 (Ejemplo 9): Probando con el panel web  
 (Banco 8x1 con salida en paralelo)  
 (Ejemplo 10): Probando el banco 8x1-paralell con el panel  
