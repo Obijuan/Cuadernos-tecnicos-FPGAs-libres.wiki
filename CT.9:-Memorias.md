@@ -292,6 +292,19 @@ Y en este **vídeo** se muestra en funcionamiento. Se graba el valor 1 en los re
 
 ### Banco de 8 registros de 1 bit
 
+Continuaremos haciendo ejemplos de un **banco de 8 registros** de 1 bit. En la **colección icemem** puedes encontrar bancos de otros números de registros de 1 bits, pero en este cuaderno técnico hemos seleccionado sólo algunos bancos para hacer ejemplos y mostrar las **ideas fundamentales**
+
+Al tener que acceder a 8 registros, necestiamos usar direcciones de 3 bits. Así, tenemos acceso desde el registro 0 (000) hastael registro 7 (111). Como son **registros de 1 bit**, tanto el **dato de entrada** como el de **salida** son de **1 bit**. Este banco tiene **3 bits** para las **direcciones** y **1 bit** paralos **datos**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x1-01.png)
+
+Veremos algunos **ejemplos **para familiarizarnos. Son muy parecidos a los anterioers, pero cambiando la **anchura del bus de direcciones**
+
+#### Ejemplo 8: Probando el banco de 8 registros de 1 bit, con LEDs y pulsadores
+
+
+
+
 (TODO)
 
 
