@@ -55,7 +55,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
   * [Banco de 8 registros de 1 bit](#banco-de-8-registros-de-1-bit)  
     * [Ejemplo 8: Probando el banco de 8 registros de 1 bit, con leds y pulsadores](#ejemplo-8-probando-el-banco-de-8-registros-de-1-bit-con-leds-y-pulsadores)  
     * [Implementación del banco 8x1](#implementaci%C3%B3n-del-banco-8x1)  
-    * [Ejemplo 9: Probando el banco de 8 registros de 1 bit, con panel web](hejemplo-9-probando-el-banco-de-8-registros-de-1-bit-con-panel-web)  
+    * [Ejemplo 9: Probando el banco de 8 registros de 1 bit, con panel web](#ejemplo-9-probando-el-banco-de-8-registros-de-1-bit-con-panel-web)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
