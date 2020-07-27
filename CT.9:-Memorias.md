@@ -318,9 +318,7 @@ En este **video** se muestra un ejemplo de funcionamiento. Primero se usa el pul
 
 (TODO)
 
-
-(Componente Bank-8x1 verilog)   
-(Bank-8x1 Automatic test)  
+(Bank-8x1 Automatic test)   
 
 (Ejemplo 9): Probando con el panel web  
 (Banco 8x1 con salida en paralelo)  
