@@ -307,7 +307,7 @@ Para **probar** el banco de 8 registros utilizaremos el **pulsador 2** para **in
 
 ([08-Bank-8x1-01.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/08-Bank-8x1-01.ice))
 
-(![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x1-02.png))
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x1-02.png)
 
 (Pantallazo funcionamiento)  
 
