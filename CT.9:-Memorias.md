@@ -318,7 +318,7 @@ En este **video** se muestra un ejemplo de funcionamiento. Primero se usa el pul
 
 El banco de **8 registros de 1 bit** disponible en **Banks/01-bit-regs/Blocks/Bank-8x1** está implementado mediante **bloques de icestudio.** Existen múltiples formas de implementarlo. Una sería utiliza 8 registros de 1 bit, en paralelo, y utilizar un multiplexor 8-1 y un demultiplexor de 1-8. Pero también se puede implementar utilizando **2 Bancos de 4x1**:
 
-(Pantallazo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x1-03.png)
 
 La dirección recibida (addr) tiene **3 bits**. El **bit de mayor peso** se usa para **seleccionar cuál de los dos bancos** (0/1) se usará, y los **dos bits de menor peso** para seleccionar el **registro (0-3)** dentro del banco 4x1. La señal de write que reailza la escriura se envía a un banco u otro según el valor de este bit de mayor peso
 
