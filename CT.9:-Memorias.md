@@ -294,9 +294,8 @@ Y en este **vídeo** se muestra en funcionamiento. Se graba el valor 1 en los re
 
 (TODO)
 
-(Hacer Bank-4x1-paralell bloques)   
-(Hacer Bank-4x1-paralell verilog)  
-(Hacer componenente Bank-8x1)  
+(Hacer componenente Bank-8x1 (bloques))
+(Componente Bank-8x1 verilog)  
 
 
 ## TODO
