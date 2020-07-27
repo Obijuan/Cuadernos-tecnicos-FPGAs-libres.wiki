@@ -334,6 +334,14 @@ Para probar el banco 8x1 con el panel web utilizamos los conmutadores "f", "g" y
 ([09-Bank-8x1-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/09-Bank-8x1-panel.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x1-05.png)
 
+En este **pantallazo** se muestra el panel y la placa cuando se acaba de guardar el valor 1 en el registro 7
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x1-06.png)
+
+En este **vídeo** lo vemos en acción. Primero se muestran algunos registros, que están a 0. Luego se guarda 1 en los registros 7, 5 y 1. Por último se vuelven a poner a 0:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 (TODO)
 
 
