@@ -322,6 +322,10 @@ En este **video** se muestra un ejemplo de funcionamiento. Primero se usa el pul
 (Bank-8x1 manual test)  
 (Bank-8x1 Automatic test)  
 
+(Implementación del banco 8x1)  
+(Ejemplo 9): Probando con el panel web  
+(Banco 8x1 con salida en paralelo)  
+(Ejemplo 10): Probando el banco 8x1-paralell con el panel  
 
 ## TODO
 
