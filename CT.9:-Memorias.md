@@ -294,8 +294,10 @@ Y en este **vídeo** se muestra en funcionamiento. Se graba el valor 1 en los re
 
 (TODO)
 
-(Hacer componenente Bank-8x1 (bloques))
-(Componente Bank-8x1 verilog)  
+
+(Componente Bank-8x1 verilog)   
+(Bank-8x1 manual test)  
+(Bank-8x1 Automatic test)  
 
 
 ## TODO
