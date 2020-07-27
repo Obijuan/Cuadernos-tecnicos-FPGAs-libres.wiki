@@ -309,7 +309,7 @@ Para **probar** el banco de 8 registros utilizaremos el **pulsador 2** para **in
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x1-02.png)
 
-(Pantallazo funcionamiento)  
+En este **video** se muestra un ejemplo de funcionamiento. Primero se usa el pulsador 2 para mostrar que los 8 registros están a 0. Luego se graba un 1 en los registros 0 y 1. Se muestra que el resto de registros siguen a 0, pero que los dos primeros están a 1. Luego se ponen a 1 los registros 5, 6 y 7. Finalmente se ponen todos a cero de nuevo
 
 
 (Vídeo de ejemplo)
