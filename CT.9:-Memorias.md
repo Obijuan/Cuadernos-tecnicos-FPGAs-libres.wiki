@@ -340,9 +340,7 @@ En este **pantallazo** se muestra el panel y la placa cuando se acaba de guardar
 
 En este **vídeo** lo vemos en acción. Primero se muestran algunos registros, que están a 0. Luego se guarda 1 en los registros 7, 5 y 1. Por último se vuelven a poner a 0:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
-(TODO)
+[![Click to see the youtube video](http://img.youtube.com/vi/s_Jepelyjec/0.jpg)](https://www.youtube.com/watch?v=s_Jepelyjec)
 
 
 #### Banco 8x1 con salida adicional en paralelo
