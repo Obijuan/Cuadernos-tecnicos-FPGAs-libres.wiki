@@ -338,13 +338,16 @@ TODO
 
 TODO  
 
+### Banco de 8 registros de 8 bits
+
+TODO
+
 ## TODO
 
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 * Poner panel online en LOVE-FPGA
-* Banco de 8 registros de 1 bit con salida en paralelo
 * Banco de 8 registros de 8 bits
 
 ## Conclusiones
