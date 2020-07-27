@@ -342,6 +342,10 @@ TODO
 
 TODO
 
+## Memorias síncronas
+
+(TODO)
+
 ## TODO
 
 
