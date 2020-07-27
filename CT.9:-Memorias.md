@@ -329,7 +329,13 @@ La otra posible **implementación** es en **verilog**, que es más compacta, per
 
 #### Ejemplo 9: Probando el banco de 8 registros de 1 bit, con panel web
 
+Para probar el banco 8x1 con el panel web utilizamos los conmutadores "f", "g" y "h" para establecer la dirección de 3 bits, y con el switch "H" el dato. Con el pulsador "Q" se realiza la escritura. La dirección actual se muestra tanto en los LEDS virtuales "f", "h" y "h" como en los LEDs reales 7,6 y 5. El dato almacenado en el registro actual se muestra por el LED virtual "H" y el LED real 0 
+
+([09-Bank-8x1-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/09-Bank-8x1-panel.ice))  
+[](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x1-05.png)
+
 (TODO)
+
 
 #### Banco 8x1 con salida adicional en paralelo
 TODO
