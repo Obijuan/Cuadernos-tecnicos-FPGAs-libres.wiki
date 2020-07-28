@@ -56,8 +56,8 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
     * [Ejemplo 8: Probando el banco de 8 registros de 1 bit, con leds y pulsadores](#ejemplo-8-probando-el-banco-de-8-registros-de-1-bit-con-leds-y-pulsadores)  
     * [Implementación del banco 8x1](#implementaci%C3%B3n-del-banco-8x1)  
     * [Ejemplo 9: Probando el banco de 8 registros de 1 bit, con panel web](#ejemplo-9-probando-el-banco-de-8-registros-de-1-bit-con-panel-web)  
-    * [Ejemplo 10: Probando el banco 8x1 con salida paralelo](h#ejemplo-10-probando-el-banco-8x1-con-salida-paralelo)  
     * [Banco 8x1 con salida adicional en paralelo](#banco-8x1-con-salida-adicional-en-paralelo)  
+    * [Ejemplo 10: Probando el banco 8x1 con salida paralelo](#ejemplo-10-probando-el-banco-8x1-con-salida-paralelo)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
