@@ -346,9 +346,9 @@ En este **vídeo** lo vemos en acción. Primero se muestran algunos registros, q
 
 #### Banco 8x1 con salida adicional en paralelo
 
-Cuando se está usando el banco 8x1 para implementar algún otro circuito con él, resulta muy útil utilizar su versión con salida en paralelo, ya que si la conectamos por ejemplo a los LEDs nos permite ver de un sólo golpe de vista el contenido de todos los registros
+Cuando se está usando el **banco 8x1** para implementar algún otro circuito con él, resulta **muy útil** utilizar su **versión con salida en paralelo**, ya que si la conectamos por ejemplo a los **LEDs** nos permite ***ver de un sólo golpe de vista el contenido de todos los registros**
 
-La **implementación en bloques** es muy sencilla: sólo hay que agrupar las salidas en paralelo de los 2 bancos de 4 registros
+La **implementación en bloques** es muy sencilla: sólo hay que **agrupar las salidas en paralelo** de los 2 bancos de 4 registros
 
 (Pantallazo)
 
