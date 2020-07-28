@@ -352,9 +352,6 @@ La **implementación en bloques** es muy sencilla: sólo hay que **agrupar las s
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x1-07.png)
 
-
-TODO
-
 #### Ejemplo 10: Probando el banco 8x1 con salida paralelo
 
 (Implementar ejemplo de test con panel: pulsador para incrementar addr, otro para toggle y que se ven las salidas en paralelo en leds  
