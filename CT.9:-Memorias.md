@@ -359,7 +359,9 @@ Probaremos el ****banco 8x1 con salida en paralelo con los **pulsadores virtuale
 ([10-Bank-8x1-paralell-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/10-Bank-8x1-paralell-panel.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x1-08.png)
 
-(Pantallazo)
+TODO
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x1-09.png)
 
 (Vídeo)
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
