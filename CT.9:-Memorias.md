@@ -373,7 +373,6 @@ Y en este **vídeo** se puede ver en funcionamiento. Los registros 0, 4 y 7 se p
 
 TODO
 
-(Registros de 2 bits)  
 (Registros de 3 bits)  
 (Registros de 4 bits)  
 (Registros de 5 bits)  
