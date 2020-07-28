@@ -354,10 +354,15 @@ La **implementación en bloques** es muy sencilla: sólo hay que **agrupar las s
 
 #### Ejemplo 10: Probando el banco 8x1 con salida paralelo
 
-(Implementar ejemplo de test con panel: pulsador para incrementar addr, otro para toggle y que se ven las salidas en paralelo en leds  
-virtuales y reales
+Probaremos el ****banco 8x1 con salida en paralelo con los **pulsadores virtuales** "Q" y "R". Con "R" se incrementa la **dirección del registro actual**, y con "Q" se **cambia de estado** (toggle). En los **LEDs virtuales** "A"-"H" se muestra el banco de registros al completo (salida en paralelo) y también en los **LEDs reales** 7-0 
 
-TODO  
+([10-Bank-8x1-paralell-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/10-Bank-8x1-paralell-panel.ice))
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x1-08.png)
+
+(Pantallazo)
+
+(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ### Banco de 8 registros de 8 bits
 
