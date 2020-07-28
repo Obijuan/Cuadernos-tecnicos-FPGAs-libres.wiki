@@ -352,13 +352,13 @@ La **implementación en bloques** es muy sencilla: sólo hay que **agrupar las s
 
 (Pantallazo)
 
-(Implementar bank-8x1-paralell verilog)  
-(Implementar ejemplo de test con panel: pulsador para incrementar addr, otro para toggle y que se ven las salidas en paralelo en leds  
-virtuales y reales
 
 TODO
 
 #### Ejemplo 10: Probando el banco 8x1 con salida paralelo
+
+(Implementar ejemplo de test con panel: pulsador para incrementar addr, otro para toggle y que se ven las salidas en paralelo en leds  
+virtuales y reales
 
 TODO  
 
