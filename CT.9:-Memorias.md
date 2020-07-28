@@ -359,11 +359,13 @@ Probaremos el ****banco 8x1 con salida en paralelo con los **pulsadores virtuale
 ([10-Bank-8x1-paralell-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/10-Bank-8x1-paralell-panel.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x1-08.png)
 
-TODO
+En este **pantallazo** se muestra el estado del banco de registros cuando los registros 7, 4 y 0 están a 1, y el resto a cero
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x1-09.png)
 
-(Vídeo)
+Y en este **vídeo** se puede ver en funcionamiento. Los registros 0, 4 y 7 se ponen a 1, por lo que se ven en los LEDs virtuales y reales correspondientes. Luego se vuelven a poner a 0
+
+
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ### Banco de 8 registros de 8 bits
