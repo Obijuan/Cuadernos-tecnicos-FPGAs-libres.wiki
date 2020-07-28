@@ -58,6 +58,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
     * [Ejemplo 9: Probando el banco de 8 registros de 1 bit, con panel web](#ejemplo-9-probando-el-banco-de-8-registros-de-1-bit-con-panel-web)  
     * [Banco 8x1 con salida adicional en paralelo](#banco-8x1-con-salida-adicional-en-paralelo)  
     * [Ejemplo 10: Probando el banco 8x1 con salida paralelo](#ejemplo-10-probando-el-banco-8x1-con-salida-paralelo)  
+  * [Banco de 8 registros de 8 bits](#banco-de-8-registros-de-8-bits)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
