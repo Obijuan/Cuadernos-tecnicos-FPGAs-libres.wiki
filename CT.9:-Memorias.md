@@ -350,7 +350,7 @@ Cuando se está usando el **banco 8x1** para implementar algún otro circuito co
 
 La **implementación en bloques** es muy sencilla: sólo hay que **agrupar las salidas en paralelo** de los 2 bancos de 4 registros
 
-(Pantallazo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x1-07.png)
 
 
 TODO
