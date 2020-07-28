@@ -365,8 +365,7 @@ En este **pantallazo** se muestra el estado del banco de registros cuando los re
 
 Y en este **vídeo** se puede ver en funcionamiento. Los registros 0, 4 y 7 se ponen a 1, por lo que se ven en los LEDs virtuales y reales correspondientes. Luego se vuelven a poner a 0
 
-
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/PZmN7Iwg6dA/0.jpg)](https://www.youtube.com/watch?v=PZmN7Iwg6dA)
 
 ### Banco de 8 registros de 8 bits
 
