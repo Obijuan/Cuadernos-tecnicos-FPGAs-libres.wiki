@@ -372,11 +372,7 @@ Y en este **vídeo** se puede ver en funcionamiento. Los registros 0, 4 y 7 se p
 ### Banco de 8 registros de 8 bits
 
 TODO
-
-(Registros de 4 bits)  
-(Registros de 5 bits)  
-(Registros de 6 bits)  
-(Registros de 7 bits)  
+ 
 (Registros de 8 bits)  
 (Banco 2x8)  
 (Banco 4x8)  
@@ -393,7 +389,9 @@ TODO
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 * Poner panel online en LOVE-FPGA
-
+(Registros de 5 bits)  
+(Registros de 6 bits)  
+(Registros de 7 bits)  
 
 ## Conclusiones
 
