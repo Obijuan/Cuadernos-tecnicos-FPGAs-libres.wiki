@@ -386,7 +386,8 @@ TODO
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-* Poner panel online en LOVE-FPGA
+* Poner panel online en LOVE-FPGA  
+
 (Registros de 5 bits)  
 (Registros de 6 bits)  
 (Registros de 7 bits)  
