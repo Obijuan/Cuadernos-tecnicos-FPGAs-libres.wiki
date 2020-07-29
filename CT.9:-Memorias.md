@@ -372,8 +372,7 @@ Y en este **vídeo** se puede ver en funcionamiento. Los registros 0, 4 y 7 se p
 ### Banco de 8 registros de 8 bits
 
 TODO
- 
-(Registros de 8 bits)  
+  
 (Banco 2x8)  
 (Banco 4x8)  
 (Banco 8x8)  
