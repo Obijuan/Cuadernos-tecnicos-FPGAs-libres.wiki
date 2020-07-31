@@ -410,7 +410,7 @@ Y por supuesto también está la **implementación en verilog**, que es TOTALMEN
 (screenshot)    
 (Video)  
 
-
+(Fin bancos)  
 TODO
 
 
