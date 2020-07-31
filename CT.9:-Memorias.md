@@ -62,6 +62,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
     * [Ejemplo 11: Probando el banco 8x8 con LEDs y pulsadores](#ejemplo-11-probando-el-banco-8x8-con-leds-y-pulsadores)  
     * [Implementación del banco 8x8](#implementaci%C3%B3n-del-banco-8x8)  
     * [Ejemplo 12: Probando el banco 8x8 con el panel web](#ejemplo-12-probando-el-banco-8x8-con-el-panel-web)  
+* [Memorias síncronas](#memorias-s%C3%ADncronas)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
