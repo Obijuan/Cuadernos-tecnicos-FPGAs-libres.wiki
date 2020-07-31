@@ -373,6 +373,10 @@ Y en este **vídeo** se puede ver en funcionamiento. Los registros 0, 4 y 7 se p
 
 Como último ejemplo de bancos de registros vamos a probar el **banco de 8 registros de 8 bits**, o lo que es lo mismo, un **banco de 8 registros de un byte**.  Al haber **8 registros** (del 0 al 7), necesitamos **3 bits** para la **entrada de direcciones** (addr). En cada registro se almacena 1 byte (8 bits) por lo que la **entrada de datos** es de **8 bits**, y la **salida del banco** también de **8 bits**
 
+#### Ejemplo 11: Probando el Banco 8x8 con LEDs y pulsadores
+
+
+
 TODO
 
 
