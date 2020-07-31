@@ -400,7 +400,7 @@ Se han colocado **dos bancos de 4x8 registros** en paralelo. Es igual a la imple
 
 Y por supuesto también está la **implementación en verilog**, que es TOTALMENTE EQUIVALENTE:
 
-(Screenshot)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x8-03.png)
 
 (Ejemplo 12: Probando con el panel)  
 (Q: +1, R: +64, S: Inc, T: write)  
