@@ -387,7 +387,13 @@ La **dirección del registro actual** NO se muestra en ningún LED, ya que **só
 
 En este **vídeo** se muestra en funcionamiento. Primer se asigna el **valor 3** (11 en binario) al registro 0, **pulsando 3 veces el SW1**. Luego se pasa al siguiente registro mediante **SW2** y los LEDs se apagan porque R1 tiene 0 almacenado. Se hacen **3 pulsaciones largas de SW1** para almacenar el valor **11000000**. En los siguientes registros se almacenan consecutivamente los valores **00000001**, **00000010**, **00000100**, **00001000**, **00001001** y **00001011**. Por último se **recorren los 8 registros**, y observamos los valores previamente guardados
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/nXnD6rhUy3c/0.jpg)](https://www.youtube.com/watch?v=nXnD6rhUy3c)
+
+#### Implementación del banco 8x8
+
+(Screenshot)  
+
+
 
 TODO
 
