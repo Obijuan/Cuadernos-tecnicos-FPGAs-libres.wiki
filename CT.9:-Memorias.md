@@ -385,7 +385,7 @@ Además, con el **pulsador SW1 incrementamos en una unidad** el registro actual.
 
 La **dirección del registro actual** NO se muestra en ningún LED, ya que **sólo tenemos 8 disposibles** y los estamos usando para **visualizar los datos**. Por ello en los siguientes ejemplos usaremos los **LEDs virtuales** del panel web
 
-En este **vídeo** se muestra en funcionamiento. Primer se asigna el **valor 3** (11 en binario) al registro 0, **pulsando 3 veces el SW1**. Luego se pasa al siguiente registro mediante **SW2** y los LEDs se apagan porque R1 tiene 0 almacenado. Se hacen **3 pulsaciones largas de SW1** para almacenar el valor **11000000**. En los siguientes registros se almacenan consecutivamente los valores **00000001**, **00000010**, **00000100**, **00001000**, **00010000** y **00100000**. Por último se **recorren los 8 registros**, y observamos los valores previamente guardados
+En este **vídeo** se muestra en funcionamiento. Primer se asigna el **valor 3** (11 en binario) al registro 0, **pulsando 3 veces el SW1**. Luego se pasa al siguiente registro mediante **SW2** y los LEDs se apagan porque R1 tiene 0 almacenado. Se hacen **3 pulsaciones largas de SW1** para almacenar el valor **11000000**. En los siguientes registros se almacenan consecutivamente los valores **00000001**, **00000010**, **00000100**, **00001000**, **00001001** y **00001011**. Por último se **recorren los 8 registros**, y observamos los valores previamente guardados
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
