@@ -60,6 +60,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
     * [Ejemplo 10: Probando el banco 8x1 con salida paralelo](#ejemplo-10-probando-el-banco-8x1-con-salida-paralelo)  
   * [Banco de 8 registros de 8 bits](#banco-de-8-registros-de-8-bits)  
     * [Ejemplo 11: Probando el banco 8x8 con LEDs y pulsadores](#ejemplo-11-probando-el-banco-8x8-con-leds-y-pulsadores)  
+    * [Implementación del banco 8x8](#implementaci%C3%B3n-del-banco-8x8)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
