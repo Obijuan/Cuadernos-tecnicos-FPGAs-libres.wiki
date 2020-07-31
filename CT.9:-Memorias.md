@@ -399,7 +399,7 @@ Una **posible implementación** del banco 8x8 usando bloques es la que se muestr
 
 Se han colocado **dos bancos de 4x8 registros** en paralelo. Es igual a la implementación del banco 8x1 pero ahora el multiplexor de salida es de 8-bits en vez de 1 bit
 
-Y por supuesto también está la **implementación en verilog**, que es TOTALMENTE EQUIVALENTE:
+Y por supuesto también está la **implementación en verilog**, que es **TOTALMENTE EQUIVALENTE** a la anterior:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x8-03.png)
 
