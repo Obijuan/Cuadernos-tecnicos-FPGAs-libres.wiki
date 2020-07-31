@@ -380,7 +380,7 @@ Para **comprobar experimentalmente** el funcionamiento del **banco 8x8** utiliza
 
 Además, con el **pulsador SW1 incrementamos en una unidad** el registro actual. Si realizamos una **pulsación larga de SW1**, lo **incrementamos en 64 unidades**. Así es más fácil hacer pruebas con números mayores
 
-(Circuito.ice)  
+([11-Bank-8x8-leds.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/11-Bank-8x8-leds.ice))  
 (Panatallazo)  
 
 La **dirección del registro actual** NO se muestra en ningún LED, ya que **sólo tenemos 8 disposibles** y los estamos usando para **visualizar los datos**. Por ello en los siguientes ejemplos usaremos los **LEDs virtuales** del panel web
