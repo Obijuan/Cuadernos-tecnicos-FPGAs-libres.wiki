@@ -407,11 +407,15 @@ Y por supuesto también está la **implementación en verilog**, que es **TOTALM
 
 Para probar el banco 8x8 con el panel web utilizaremos **4 pulsadores** y **11 LEDs**, todos virtuales. Con los botones "T" y "S" se **incrementa** y se **decrementa** la dirección. Con ellos podemos recorrer todo el banco. Con "Q" se incrementa el registro actual en **una unidad** y con "R" en **64 unidades**. En los LEDs virtuales "f", "g" y "h" se muestra la dirección actual, y en los LEDs "A"-"H" el dato almacenado en ese registro. Este dato se muestra también en los **LEDs reales**
 
+([12-Bank-8x8-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/12-Bank-8x8-panel.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x8-04.png)
 
 En este **pantallazo** vemos el panel y la placa en el momento de haber guardado el **valor 11000101** en el **registro 5**
 
-(screenshot)    
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x8-05.png)
+
+En este **vídeo** lo vemos en funcionamiento. Primero se recorre el banco comprobando que todos los registros están a **cero**. Luego se almacenan los siguientes valores en los registros consecutivamente: 00000011, 11000000, 00000001, 00000010, 00000100, 00001000, 0001001 y 0001011
+    
 (Video)  
 
 (Fin bancos)  
