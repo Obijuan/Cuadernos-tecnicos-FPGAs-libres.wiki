@@ -416,11 +416,7 @@ En este **pantallazo** vemos el panel y la placa en el momento de haber guardado
 
 En este **vídeo** lo vemos en funcionamiento. Primero se recorre el banco comprobando que todos los registros están a **cero**. Luego se almacenan los siguientes valores en los registros consecutivamente: 00000011, 11000000, 00000001, 00000010, 00000100, 00001000, 0001001 y 0001011
     
-(Video)  
-
-(Fin bancos)  
-TODO
-
+[![Click to see the youtube video](http://img.youtube.com/vi/Rkkcw0OxsE8/0.jpg)](https://www.youtube.com/watch?v=Rkkcw0OxsE8)
 
 ## Memorias síncronas
 
