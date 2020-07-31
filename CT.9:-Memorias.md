@@ -394,12 +394,19 @@ En este **vídeo** se muestra en funcionamiento. Primer se asigna el **valor 3**
 
 (Screenshot)  
 
+(Ejemplo 12: Probando con el panel)  
+(Q: +1, R: +64, S: Inc, T: write)  
+(circuito)  
+(screenshot)    
+(Video)  
 
 
 TODO
 
 
 ## Memorias síncronas
+
+
 
 (TODO)
 
