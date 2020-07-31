@@ -402,7 +402,8 @@ Y por supuesto también está la **implementación en verilog**, que es TOTALMEN
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x8-03.png)
 
-(Ejemplo 12: Probando con el panel)  
+### Ejemplo 12: Probando el Banco 8x8 con el panel web
+
 (Q: +1, R: +64, S: Inc, T: write)  
 (circuito)  
 (screenshot)    
