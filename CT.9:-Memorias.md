@@ -421,7 +421,7 @@ En este **vídeo** lo vemos en funcionamiento. Primero se recorre el banco compr
 
 ## Memorias síncronas
 
-
+(Memoria 8Bytes)   
 
 (TODO)
 
