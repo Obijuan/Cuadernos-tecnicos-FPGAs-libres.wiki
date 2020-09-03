@@ -419,6 +419,14 @@ En este **vídeo** lo vemos en funcionamiento. Primero se recorre el banco compr
     
 [![Click to see the youtube video](http://img.youtube.com/vi/Rkkcw0OxsE8/0.jpg)](https://www.youtube.com/watch?v=Rkkcw0OxsE8)
 
+### Ciclos de operación y cronogramas
+
+TODO
+
+* Ciclos de lectura
+* Ciclos de escritura
+* Ciclos de lectura-escritura-lectura
+
 ## Memorias síncronas
 
 (Memoria 8Bytes)   
