@@ -422,9 +422,21 @@ En este **vídeo** lo vemos en funcionamiento. Primero se recorre el banco compr
 
 ### Ciclos de operación y cronogramas
 
+Las **memorias** tienen **dos modos de funcionamiento**, según el valor de la **señal de control write**. Cuando **write es 0**, la memoria está en **modo de lectura**. Decimos que se realiza un **ciclo de lectura**. Cuando **write es 1**, la memoria está en **modo de escritura**, y decimos que realiza un **ciclo de escritura**
+
+En el caso de los **bancos de registros**, las **lecturas** son **combinacionales**. Esto significa que todo se realiza dentro del mismo ciclo de reloj: en cuanto se coloca la dirección en **addr**, la memoria **devuelve el dato** contenido en ella sin esperar a que llegue un nuevo ciclo de reloj. Sin embargo, las escrituras son **síncronas**: sólo se realiza esta escritura cuando llegue un flanco de subida del reloj. Hasta que no llegue no hay captura. Por eso los **ciclos de escritura** tardan **1 ciclo de reloj** del sistema en realizarse
+
+Para entender mejor esta información sobre la **duración** y la **temporización**, utilizamos unas gráficas llamadas **cronogramas**. 
+
+
+
 TODO
 
 * Ciclos de lectura
+  * Circuito de Lectura del banco de 8x8. Valores almacenados solo de 4 bits
+  * Obtención del cronograma con icerok
+  * Obtener cronograma con gtkwave: Reagrupar señales
+  * Hacer dibujo SVG con cronograma de lectura
 * Ciclos de escritura
 * Ciclos de lectura-escritura-lectura
 
