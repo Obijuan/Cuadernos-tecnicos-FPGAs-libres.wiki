@@ -63,6 +63,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
     * [Implementación del banco 8x8](#implementaci%C3%B3n-del-banco-8x8)  
     * [Ejemplo 12: Probando el banco 8x8 con el panel web](#ejemplo-12-probando-el-banco-8x8-con-el-panel-web)  
   * [Ciclos de operación y cronogramas](#ciclos-de-operaci%C3%B3n-y-cronogramas)  
+    * [Ciclos de lectura](#ciclos-de-lectura)  
 * [Memorias síncronas](#memorias-s%C3%ADncronas)  
 * TODO 
 * [Conclusiones](#conclusiones)
