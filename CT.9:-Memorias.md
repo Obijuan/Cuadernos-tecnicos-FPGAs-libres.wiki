@@ -428,7 +428,7 @@ En el caso de los **bancos de registros**, las **lecturas** son **combinacionale
 
 Para entender mejor esta información sobre la **duración** y la **temporización**, utilizamos unas gráficas llamadas **cronogramas**. 
 
-
+#### Ciclos de lectura
 
 TODO
 
