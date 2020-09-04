@@ -439,7 +439,8 @@ Se usa un **contador de 3 bits** para **seleccionar** el registro (0-7). Al apre
 
 Este es el **cronograma** donde vemos la evolución de las 3 señales de interés: **write**, **addr** y **data**:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x8-crono-02.png)
+
 
 TODO
 
