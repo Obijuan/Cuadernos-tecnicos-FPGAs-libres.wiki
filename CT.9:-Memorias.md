@@ -441,14 +441,18 @@ Este es el **cronograma** donde vemos la evolución de las 3 señales de interé
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x8-crono-02.png)
 
+La **señal clk** es el **reloj del sistema**. En total se han representado 5 ciclos. Se ha marcado con una flecha apuntando hacia arriba los **flancos de subida**. Es en esos instantes cuando se producen los cambios, por eso se han colocado además unas marcas verticales
+
+En el primer ciclo no nos interesa lo que ocurre, por eso los valores de las señales tienen asignado el **valor "XXX"**, que significa: "No nos importa". Puede ser el valor que sea, da igual. En algún momento de este primer ciclo la **señal de rst** se pone **1**, porque el usuario ha apretado el pulsador. A partir de aquí **comenzamos con la captura de los datos**, y los siguientes ciclos serán los que nos interesen
+
+Las **flechas curvas en fuxia** nos indican **relación de causalidad**. Así, al llegar el segundo flanco de subida de clk, como la señal rst está a 1, causa que el **contador se ponga a 0** y por tanto la señal **Addr** tiene el valor **0**. Además la señal write también es 0 por lo que se inicia el primer ciclo de lectura. Esto provoca que aparezca en **Data** el valor de la **posición de memoria 0**, que es 8. El **ciclo de lectura es combinacional** por lo que en cuanto hay una dirección nueva, automáticamente se devuelve su valor, sin esperar a que venga el siguiente ciclo de reloj
+
 
 TODO
 
 * Ciclos de lectura
-  * Circuito de Lectura del banco de 8x8. Valores almacenados solo de 4 bits
   * Obtención del cronograma con icerok
   * Obtener cronograma con gtkwave: Reagrupar señales
-  * Hacer dibujo SVG con cronograma de lectura
 * Ciclos de escritura
 * Ciclos de lectura-escritura-lectura
 
