@@ -452,12 +452,10 @@ Cuando llega el tercer flanco de reloj, como rst es 0 el contador se incrementa 
 
 En los **sucesivos ciclos de reloj ocurre lo mismo**. Al ser **write=0** son ciclos de lectura. La señal Addr se incrementa con cada ciclo: 2,3,4... y la memoria devuelve los datos de esas posiciones: A, B, ...
 
+#### Ciclos de escritura
+
 TODO
 
-* Ciclos de lectura
-  * Obtención del cronograma con icerok
-  * Obtener cronograma con gtkwave: Reagrupar señales
-* Ciclos de escritura
 * Ciclos de lectura-escritura-lectura
 
 ## Memorias síncronas
