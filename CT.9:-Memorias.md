@@ -447,6 +447,9 @@ En el primer ciclo no nos interesa lo que ocurre, por eso los valores de las se�
 
 Las **flechas curvas en fuxia** nos indican **relación de causalidad**. Así, al llegar el segundo flanco de subida de clk, como la señal rst está a 1, causa que el **contador se ponga a 0** y por tanto la señal **Addr** tiene el valor **0**. Además la señal write también es 0 por lo que se inicia el primer ciclo de lectura. Esto provoca que aparezca en **Data** el valor de la **posición de memoria 0**, que es 8. El **ciclo de lectura es combinacional** por lo que en cuanto hay una dirección nueva, automáticamente se devuelve su valor, sin esperar a que venga el siguiente ciclo de reloj
 
+Cuando llega el tercer flanco de reloj, como rst es 0 el contador se incrementa en una unidad, apuntando a la siguiente dirección de memoria: la 1. Esto provoca que la memoria devuelva el valor de dicha posición: 9, ya que como la señal de write es 0, se trata de un ciclo de lectura
+
+En los **sucesivos ciclos de reloj ocurre lo mismo**. Al ser **write=0** son ciclos de lectura. La señal Addr se incrementa con cada ciclo: 2,3,4... y la memoria devuelve los datos de esas posiciones: A, B, ...
 
 TODO
 
