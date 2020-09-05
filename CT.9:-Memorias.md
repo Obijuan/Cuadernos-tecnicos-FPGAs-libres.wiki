@@ -455,11 +455,15 @@ En los **sucesivos ciclos de reloj ocurre lo mismo**. Al ser **write=0** son cic
 
 #### Ciclos de escritura
 
-Para generar los cronogramas del **ciclo de escritura** utilizaremos un **banco de 4x8**, con todos sus registros inicializados a **0**. 
+Para generar los cronogramas del **ciclo de escritura** utilizaremos un **banco de 4x8**, con todos sus registros inicializados a **0**. Al comenzar la captura, el circuito recorre la memoria escribiendo el valor **addr + 1**, donde *addr* es la dirección actual. En lo primeros cuatro ciclos de reloj se escriben los valores 1,2,3 y 0.  En los siguientes 4 ciclos de reloj se lee la memoria secuencialmente para comprobar que efectivamente los valores anteriores se habían escrito
+
+El circuito completo que realiza la captura es el siguiente:
+
+([14-Bank-4x8-ciclo-escritura.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/14-Bank-4x8-ciclo-escritura.ice))
 
 TODO
 
-([14-Bank-4x8-ciclo-escritura.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/14-Bank-4x8-ciclo-escritura.ice))
+
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x8-crono-04.png)
 
