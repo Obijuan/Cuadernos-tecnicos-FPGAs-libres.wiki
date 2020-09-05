@@ -455,6 +455,8 @@ En los **sucesivos ciclos de reloj ocurre lo mismo**. Al ser **write=0** son cic
 
 #### Ciclos de escritura
 
+Para generar los cronogramas del **ciclo de escritura** utilizaremos un **banco de 4x8**, con todos sus registros inicializados a **0**. 
+
 TODO
 
 ([14-Bank-4x8-ciclo-escritura.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/14-Bank-4x8-ciclo-escritura.ice))
