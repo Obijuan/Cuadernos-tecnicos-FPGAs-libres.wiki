@@ -457,6 +457,8 @@ En los **sucesivos ciclos de reloj ocurre lo mismo**. Al ser **write=0** son cic
 
 TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x8-crono-03.png)
+
 * Ciclos de lectura-escritura-lectura
 
 ## Memorias síncronas
