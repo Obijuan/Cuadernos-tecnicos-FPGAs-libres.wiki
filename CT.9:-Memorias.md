@@ -474,7 +474,7 @@ Al llegar el **tercer ciclo de reloj** se repite el proceso: ahora se guarda 2 e
 
 Al final el último ciclo de escritura, la **señal write** se pone a **0** para comenzar los **ciclos de lectura**. En Addr se sitúa la primera dirección: 0 y en din 0+1 (pero como ahora es una lectura, el valor de din nos da igual). Al ser una **lectura combinacional**, por dout se obtiene lo que hay en la dirección 0, que es 1 (el valor que habíamos guardado previamente)
 
-Si nos fijamos en la **evolución de dout** durante los **ciclos de lectura**, obtenemos los valores **1,2,3 y 0**, que justamente son los valores datos a **din** durante los ciclos de escritura
+Si nos fijamos en la **evolución de dout** durante los **ciclos de lectura**, obtenemos los valores **1,2,3 y 0**, que justamente son los valores dados a **din** durante los **ciclos de escritura**
 
 Los **cronogramas contienen mucha información**, de manera **muy compacta.** Por ello entender todo lo que ocurre en ellos lleva un tiempo
 
