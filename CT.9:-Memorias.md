@@ -495,14 +495,6 @@ Durante el **primer ciclo de escritura**, se está escribiendo el valor 1 (din=1
 
 Al comenzar el **segundo ciclo de escritura**, addr se cambia a 1 por lo que por dout sale lo que hay en esa dirección de memoria, que es 0 (dout = 0). Por din se sitúa el nuevo valor a grabar: din=2. Al llegar el **flanco de reloj**, se hace la escritura, por lo que **M1 = 2**. Se pasa a **lectura** (write=0) y por **dout** sale el contenido de la **dirección 1**, que ahora es 2 (dout = 2)
 
-
-
-
-TODO
-
-
-
-
 ## Memorias síncronas
 
 (Memoria 8Bytes)   
