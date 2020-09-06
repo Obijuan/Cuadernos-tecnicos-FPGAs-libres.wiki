@@ -65,6 +65,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
   * [Ciclos de operación y cronogramas](#ciclos-de-operaci%C3%B3n-y-cronogramas)  
     * [Ciclos de lectura](#ciclos-de-lectura)  
     * [Ciclos de escritura](#ciclos-de-escritura)  
+    * [Ciclos de escritura y lectura](#ciclos-de-escritura-y-lectura)  
 * [Memorias síncronas](#memorias-s%C3%ADncronas)  
 * TODO 
 * [Conclusiones](#conclusiones)
