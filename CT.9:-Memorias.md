@@ -460,14 +460,31 @@ Para generar los cronogramas del **ciclo de escritura** utilizaremos un **banco 
 El circuito completo que realiza la captura es el siguiente:
 
 ([14-Bank-4x8-ciclo-escritura.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/14-Bank-4x8-ciclo-escritura.ice))
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x8-crono-04.png)
+
+Este es el **cronograma** obtenido a partir de las mediciones:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x8-crono-03.png)
+
+Al a**pretar el pulsador** para empezar la captura la **señal Trig** se pone a **1** durante un ciclo de reloj (es un tic). Al final del primer ciclo, Trig es 1. Al llegar un flanco de subida del reloj del sistema se coloca **0 en Addr** y **0+1 en Din**. La señal **write** también se pone a **1** para iniciar un **ciclo de escritura**. Por la salida de la memoria, Dout, se muestra el valor actual de la dirección 0, que es 0
+
+En este cronograma se muestran los **contenidos del banco de registros: M0 - M3**, que inicialmente están a 0. Al finalizar el segundo ciclo de reloj del cronograma, **se escribe en M0 el valor 1**, se coloca la nueva dirección: Addr=1 y el nuevo dato a grabar: din = 1+1
+
+Al llegar el **tercer ciclo de reloj** se repite el proceso: ahora se guarda 2 en M1, se coloca la nueva dirección: **Addr=2** y el nuevo dato de entrada: **din = 2+1**. Durante estos cuatro primeros ciclos de escritura la señal write permance siempre a 1
+
+Al final el último ciclo de escritura, la **señal write** se pone a **0** para comenzar los **ciclos de lectura**. En Addr se sitúa la primera dirección: 0 y en din 0+1 (pero como ahora es una lectura, el valor de din nos da igual). Al ser una **lectura combinacional**, por dout se obtiene lo que hay en la dirección 0, que es 1 (el valor que habíamos guardado previamente)
+
+Si nos fijamos en la **evolución de dout** durante los **ciclos de lectura**, obtenemos los valores **1,2,3 y 0**, que justamente son los valores datos a **din** durante los ciclos de escritura
+
+Los **cronogramas contienen mucha información**, de manera **muy compacta.** Por ello entender todo lo que ocurre en ellos lleva un tiempo
 
 TODO
 
 
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x8-crono-04.png)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x8-crono-03.png)
+
+
 
 * Ciclos de lectura-escritura-lectura
 
