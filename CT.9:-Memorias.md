@@ -478,15 +478,28 @@ Si nos fijamos en la **evolución de dout** durante los **ciclos de lectura**, o
 
 Los **cronogramas contienen mucha información**, de manera **muy compacta.** Por ello entender todo lo que ocurre en ellos lleva un tiempo
 
+#### Ciclos de escritura y lectura
+
+En este ejemplo haremos **ciclos de escritura y lectura combinados**. Primero una escritura y luego la lectura, en las 4 direcciones de memoria de un banco de 4x8. La memoria está inicializada a 0
+
+El **circuito** que realiza la **medición** es casi idéntico al usado en el ejemplo de los ciclos de escritura. Pero ahora se usa el **bit menos significativo** del contador como **señal de write**, y los **2 bits más significativos** para la **dirección**. De esta forma para cada una de las 4 direcciones (00, 01, 10, 00) se hace **un ciclo de escritura** (write=1) seguido de **otro de lectura** (write=0)
+
+(Circuito de ejemplo: 15)
+
+El **cronograma** que obtenemos es el siguiente:
+![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT9-Memorias/Bank-8x8-crono-05.png)
+
+Durante el **primer ciclo de escritura**, se está escribiendo el valor 1 (din=1) en la dirección 0 (addr=0). En ese momento, la salida de la memoria es el valor que hay en M0, que todavía es 0. Al llegar el **flanco de reloj** se hace la **escritura**, por lo que **M0 es ahora 1**, y se cambia la señal de **write a 0** para indicar que ahora queremos leer de la memoria. Al ser la **lectura combinacional**, inmediatamente se obtiene por **dout** el valor de la dirección 0, que es 1 (dout=1)
+
+Al comenzar el **segundo ciclo de escritura**, addr se cambia a 1 por lo que por dout sale lo que hay en esa dirección de memoria, que es 0 (dout = 0). Por din se sitúa el nuevo valor a grabar: din=2. Al llegar el **flanco de reloj**, se hace la escritura, por lo que **M1 = 2**. Se pasa a **lectura** (write=0) y por **dout** sale el contenido de la **dirección 1**, que ahora es 2 (dout = 2)
+
+
+
+
 TODO
 
 
 
-
-
-
-
-* Ciclos de lectura-escritura-lectura
 
 ## Memorias síncronas
 
