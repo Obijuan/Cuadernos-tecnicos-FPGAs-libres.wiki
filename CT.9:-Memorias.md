@@ -499,6 +499,7 @@ Al comenzar el **segundo ciclo de escritura**, addr se cambia a 1 por lo que por
 
 (Memoria 16B)
 
+* Introduccion: lectura y escritura tarda 1 ciclo. Dibujo del bloque  
 * Ejemplo 16: Probando la memoria 16B con LEDs y pulsadores   
 
 (TODO)
