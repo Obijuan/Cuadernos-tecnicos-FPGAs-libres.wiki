@@ -485,7 +485,8 @@ En este ejemplo haremos **ciclos de escritura y lectura combinados**. Primero un
 
 El **circuito** que realiza la **medición** es casi idéntico al usado en el ejemplo de los ciclos de escritura. Pero ahora se usa el **bit menos significativo** del contador como **señal de write**, y los **2 bits más significativos** para la **dirección**. De esta forma para cada una de las 4 direcciones (00, 01, 10, 00) se hace **un ciclo de escritura** (write=1) seguido de **otro de lectura** (write=0)
 
-(Circuito de ejemplo: 15)
+([15-Bank-4x8-ciclo-escritura-lectura.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/15-Bank-4x8-ciclo-escritura-lectura.ice))
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x8-crono-06.png)
 
 El **cronograma** que obtenemos es el siguiente:
 ![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT9-Memorias/Bank-8x8-crono-05.png)
