@@ -497,7 +497,9 @@ Al comenzar el **segundo ciclo de escritura**, addr se cambia a 1 por lo que por
 
 ## Memorias síncronas
 
-(Memoria 8Bytes)   
+(Memoria 16B)
+
+* Ejemplo 16: Probando la memoria 16B con LEDs y pulsadores   
 
 (TODO)
 
