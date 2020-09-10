@@ -67,6 +67,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
     * [Ciclos de escritura](#ciclos-de-escritura)  
     * [Ciclos de escritura y lectura](#ciclos-de-escritura-y-lectura)  
 * [Memorias síncronas](#memorias-s%C3%ADncronas)  
+  * [Ejemplo 16: Probando una memoria síncrona de 16B con LEDs y pulsadores](#ejemplo-16-probando-una-memoria-s%C3%ADncrona-de-16b-con-leds-y-pulsadores)
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
