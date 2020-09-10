@@ -505,7 +505,8 @@ En las **memorias síncronas**, tanto la **escritura** como la **lectura** se re
 
 Las **memorias síncronas** se comportan como un **banco de registros** al que se ha añadido **un registro a su salida**, que captura el dato leído de la memoria en cada ciclo del reloj
 
-(Dibujo: Modelo equivalente de una memoria síncrona)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-02.png)
+
 
 (TODO)
 
