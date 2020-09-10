@@ -497,6 +497,20 @@ Al comenzar el **segundo ciclo de escritura**, addr se cambia a 1 por lo que por
 
 ## Memorias síncronas
 
+Las **memorias síncronas** son **prácticamente iguales** a los **bancos de registros**. Tienen las **mismas señales** de entrada y salida, así como la **misma organización**: grupos de bits referenciados mediante su **dirección de memoria**. Así son los **bloques de memoria síncrona** de la colección **iceMem**:
+
+(Dibujo bloque)
+
+La diferencia es que la lectura de las memorias síncronas NO es combinacional, sino que el dato se devuelve en el singuiente ciclo de reloj. En las memorias síncronas, por tanto, tanto la escritura como la lectura tardan 1 ciclo de reloj
+
+(TODO)
+
+Los registros los podemos agrupar en otra organización conocida como banco, a la que también se llama memoria. Cuando hablamos de banco nos estamos refiriendo a pocos registros. Un banco de 8, 16 ó 32 registros, por ejemplo. Al hablar de memoria normalmente pensamos en cantidades mayores de datos: 256 Bytes, 1K, 8K, 32K, etc... Pero conceptualmente son equivalentes
+
+Dentro de un banco, a cada registro se le asigna un número, comenzando por 0. Este número es su dirección. Para leer el valor de un registro del banco, simplemente especificamos su dirección y en la salida obtendremos su valor. Para escribir en un registro indicamos el dato a guardar y la dirección del registro donde guardarlo
+
+Este es el aspecto que tienen los bloques Banco de registros, que se encuentran en el menú Banks de la colección iceMem. Aquí se representa uno genérico, pero las entradas de datos y direcciones tendrán un número de bits concreto
+
 (Memoria 16B)
 
 * Introduccion: lectura y escritura tarda 1 ciclo. Dibujo del bloque  
