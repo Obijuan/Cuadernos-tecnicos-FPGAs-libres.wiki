@@ -507,14 +507,12 @@ Las **memorias síncronas** se comportan como un **banco de registros** al que s
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-02.png)
 
+### Ejemplo 16: Probando una memoria síncrona de 16B con LEDs y pulsadores
 
 (TODO)
 
 
 (Memoria 16B)
-
-* Introduccion: lectura y escritura tarda 1 ciclo. Dibujo del bloque  
-* Ejemplo 16: Probando la memoria 16B con LEDs y pulsadores   
 
 (TODO)
 
