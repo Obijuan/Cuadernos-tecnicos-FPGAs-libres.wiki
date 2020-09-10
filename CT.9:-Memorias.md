@@ -497,9 +497,9 @@ Al comenzar el **segundo ciclo de escritura**, addr se cambia a 1 por lo que por
 
 ## Memorias síncronas
 
-Las **memorias síncronas** son **prácticamente iguales** a los **bancos de registros**. Tienen las **mismas señales** de entrada y salida, así como la **misma organización**: grupos de bits referenciados mediante su **dirección de memoria**. Así son los **bloques de memoria síncrona** de la colección **iceMem**:
+Las **memorias síncronas** son **prácticamente iguales** a los **bancos de registros**. Tienen las **mismas señales** de entrada y salida, así como la **misma organización**: grupos de bits referenciados mediante su **dirección de memoria**. Esta es la pinta que tienen los **bloques de memoria síncrona** de la colección **iceMem**:
 
-(Dibujo bloque)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-01.png)
 
 La diferencia es que la lectura de las memorias síncronas NO es combinacional, sino que el dato se devuelve en el singuiente ciclo de reloj. En las memorias síncronas, por tanto, tanto la escritura como la lectura tardan 1 ciclo de reloj
 
