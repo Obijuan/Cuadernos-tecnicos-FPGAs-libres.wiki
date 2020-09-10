@@ -508,6 +508,10 @@ Las **memorias síncronas** se comportan como un **banco de registros** al que s
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-02.png)
 
+### Memoria síncrona en las FPGAs ice40
+
+(TODO)
+
 ### Ejemplo 16: Probando una memoria síncrona de 16B con LEDs y pulsadores
 
 Probaremos el funcionamiento de una memoria síncrona de 16 posiciones de 1 byte cada una. Las direcciones van desde la 0 hasta la F (15). Se necesitan **4 bits**. La memoria está **inicializada** con valores correspondientes a su dirección. Así, en la dirección 0 hay un 0, en la 1 un 1... y en la 15 un 15
@@ -522,9 +526,16 @@ Mediante **pulsaciones prolongadas** en SW1 y SW2, **modificamos el valor** del 
 En este **vídeo** lo vemos en funcionamiento
 
 (Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 
 ## TODO
+
+* Ej 17: Ejemplo con el panel  web
+* Implementación memoria síncrona 16B
+(verilog)  
+* Cronograma
+
 
 ## Memorias de Doble Puerto
 
