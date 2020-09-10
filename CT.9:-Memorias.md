@@ -510,14 +510,19 @@ Las **memorias síncronas** se comportan como un **banco de registros** al que s
 
 ### Ejemplo 16: Probando una memoria síncrona de 16B con LEDs y pulsadores
 
-(TODO)
+Probaremos el funcionamiento de una memoria síncrona de 16 posiciones de 1 byte cada una. Las direcciones van desde la 0 hasta la F (15). Se necesitan **4 bits**. La memoria está **inicializada** con valores correspondientes a su dirección. Así, en la dirección 0 hay un 0, en la 1 un 1... y en la 15 un 15
 
+Se **navega** por la memoria mediante los **pusaldores SW1** y **SW2**. Con el segundo se avanza a la siguiente posición, y con el primero se retroce una posición. El contenido de cada posición se muestra en los **LEDs**
 
-(Memoria 16B)
+([16-Mem16B-leds.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/16-Mem16B-leds.ice))  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-03.png)
 
-(TODO)
+Mediante **pulsaciones prolongadas** en SW1 y SW2, **modificamos el valor** del dato de la **posición actual**. Con SW1 se incrementa en 1 unidad, y con SW en 64
 
-([16-Mem16B-leds.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/16-Mem16B-leds.ice))
+En este **vídeo** lo vemos en funcionamiento
+
+(Vídeo)
+
 
 ## TODO
 
