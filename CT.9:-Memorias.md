@@ -511,7 +511,11 @@ Las **memorias síncronas** se comportan como un **banco de registros** al que s
 
 ### Memoria síncrona en las FPGAs ice40
 
-(TODO)
+Las FPGAs tienen en su interior unos **bloques lógicos**, llamados **PLBs** en la familia ice40 de Lattice, que contienen **tablas** para implementar **circuitos combinacionales** (LUTs=Look Up Tables) así como **biestables D** para almacenar información.  Con estos elementos construimos los **registros**, los **bancos de registros** y también las **memorias síncronas**. Es lo que hemos hecho en los apartados anteriores de este cuaderno técnico
+
+Sin embargo, como la **memoria** es algo que se **usa mucho**, en práticamente todas las FPGAs podemos encontrar **bloques específicos de memoria**, que en el caso de la familia Ice40 de Lattice se llaman **BRAMS** (Block Rams). Cada BRAM contiene en su interior **4096 bits**. La **FPGA** de la placa **Alhambra II**, la que estamos usando para los ejemplos, es el **modelo ice40HX8K**, que tiene un total de **32 BRAMs**, lo que nos da una **capacidad de almacenamiento** de 32 * 4096 = **131072 bits**
+
+Las **BRAMs son síncronas**, y nos permiten construir memorias síncronas de mayor capacidad. Si lo que estamos usando son **bytes**, la memoria síncrona de **mayor capacidad** posible será de 131072 / 8 = 16384 Bytes = **16KiB**
 
 ### Ejemplo 16: Probando una memoria síncrona de 16B con LEDs y pulsadores
 
