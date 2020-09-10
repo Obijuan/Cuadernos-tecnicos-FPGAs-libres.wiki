@@ -517,6 +517,8 @@ Sin embargo, como la **memoria** es algo que se **usa mucho**, en práticamente 
 
 Las **BRAMs son síncronas**, y nos permiten construir memorias síncronas de mayor capacidad. Si lo que estamos usando son **bytes**, la memoria síncrona de **mayor capacidad** posible será de 131072 / 8 = 16384 Bytes = **16KiB**
 
+(TODO: Dibujo con 11 bloques de memoria síncrona: 16B, 32B, 64B, 128B, 256B, 512B, 1KiB, 2KiB, 4KiB, 8KiB y 16KiB)
+
 ### Ejemplo 16: Probando una memoria síncrona de 16B con LEDs y pulsadores
 
 Probaremos el funcionamiento de una memoria síncrona de 16 posiciones de 1 byte cada una. Las direcciones van desde la 0 hasta la F (15). Se necesitan **4 bits**. La memoria está **inicializada** con valores correspondientes a su dirección. Así, en la dirección 0 hay un 0, en la 1 un 1... y en la 15 un 15
@@ -536,6 +538,7 @@ En este **vídeo** lo vemos en funcionamiento
 
 ## TODO
 
+* Ocupación de BRAMs de la memoria 16B: 1/32 (mostrar pantallazo)
 * Ej 17: Ejemplo con el panel  web
 * Implementación memoria síncrona 16B
 (verilog)  
