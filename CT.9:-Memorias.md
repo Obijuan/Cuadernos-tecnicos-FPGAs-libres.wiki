@@ -519,7 +519,7 @@ Las **BRAMs son síncronas**, y nos permiten construir memorias síncronas de ma
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-04.png)
 
-En este dibujo se muestran algunos de las **memorias síncronas** disponibles en el **menú Smemory** de la **colección iceMem**. Están implementadas utilizando **BRAMs**. Las memorias de **16B** hasta **256B** ocupan una BRAM, pero **NO completa**. Desde la de **512B** hasta la de **16KiB** ocupan **BRAMs completas****, desde 1 hasta las 32 disponibles en las FPGAs iCE40Hx8K** (la que lleva la Alhambra II)
+En este dibujo se muestran algunos de las **memorias síncronas** disponibles en el **menú Smemory** de la **colección iceMem**. Están implementadas utilizando **BRAMs**. Las memorias de **16B** hasta **256B** ocupan una BRAM, pero **NO completa**. Desde la de **512B** hasta la de **16KiB** ocupan **BRAMs completas**, desde 1 hasta las 32 disponibles en las **FPGAs iCE40Hx8K** (la que lleva la Alhambra II)
 
 ### Ejemplo 16: Probando una memoria síncrona de 16B con LEDs y pulsadores
 
