@@ -551,6 +551,12 @@ El **funcionamiento** en **modo manual** es igual que con el banco de registros.
 
 ### Número de bloques RAM (BRAM) usados
 
+Desde **Icestudio** tenemos la opción de ver **qué recursos de la FPGA se están usando** para saber cuánto nos queda disponible, y tener una idea del **tamaño** que ocupa nuestro circuito. Esto lo activamos desde la opción **Ver/Recursos de la FPGA**
+
+(Pantallazo)
+
+
+
 todo
 
 ## TODO
