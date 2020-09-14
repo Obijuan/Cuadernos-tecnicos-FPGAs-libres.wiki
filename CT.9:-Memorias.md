@@ -67,7 +67,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
     * [Ciclos de escritura](#ciclos-de-escritura)  
     * [Ciclos de escritura y lectura](#ciclos-de-escritura-y-lectura)  
 * [Memorias síncronas](#memorias-s%C3%ADncronas)  
-  * [Memoria síncrona en las FPGAs ice40](#memoria-s%C3%ADncrona-en-las-fpgas-ice40)  
+  * [Bloques RAM (BRAMs) en las FPGAs ice40](#bloques-ram-brams-en-las-fpgas-ice40)  
   * [Ejemplo 16: Probando una memoria síncrona de 16B con LEDs y pulsadores](#ejemplo-16-probando-una-memoria-s%C3%ADncrona-de-16b-con-leds-y-pulsadores)
 * TODO 
 * [Conclusiones](#conclusiones)
