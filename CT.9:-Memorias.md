@@ -561,9 +561,7 @@ Al hacerlo, veremos en la **parte inferior **de icestudio una **barra** nueva co
 
 Cuando le damos a **cargar el circuito** (o simplemnte a sintetizarlo) entonces ya **sí** que veremos los recusos empleados. En el caso del **ejemplo 17**, nos fijamos en los dos primeros recursos: **LC** y **RAM**. El primero son los **bloques lógicos**. Este circuito emplea **375 bloques lógicos** (LC) de un total de 7680. Es decir, el **4%**. Y sólo usa **un bloque de RAM**, de los 32 disponibles (**3%**)
 
-(Dibujo)
-
-todo
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-08.png)
 
 ## TODO
 
