@@ -551,20 +551,17 @@ El **funcionamiento** en **modo manual** es igual que con el banco de registros.
 
 ### Número de bloques RAM (BRAM) usados
 
-
+todo
 
 ## TODO
 
+* Implementación memoria síncrona 16B (verilog)  
+* Cronogramas
+* Ejemplo memoria de 1KiB
 
+## Circuitos de aplicación 
 
-(TODO)
-(Mostrar ocupación BRAMS: 1/32)
-* Implementación memoria síncrona 16B
-(verilog)  
-* Cronograma
-
-
-## Memorias de Doble Puerto
+* Circuitos de aplicación: Pensar en dos ejemplos
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
