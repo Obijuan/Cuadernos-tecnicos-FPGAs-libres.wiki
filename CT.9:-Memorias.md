@@ -538,7 +538,11 @@ En este **vídeo** lo vemos en funcionamiento. Primero se muestran en los LEDs l
 
 ### Ejemplo 17: Probando la memoria síncrona de 16B con el panel web
 
+
+
 ## TODO
+
+([17-Mem16B-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/17-Mem16B-panel.ice))
 
 (TODO)
 (Mostrar ocupación BRAMS: 1/32)
