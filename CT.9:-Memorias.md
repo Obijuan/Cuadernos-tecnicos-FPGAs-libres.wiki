@@ -548,6 +548,10 @@ El **funcionamiento** en **modo manual** es igual que con el banco de registros.
 
 [![Click to see the youtube video](http://img.youtube.com/vi/0iCEO0lWBd8/0.jpg)](https://www.youtube.com/watch?v=0iCEO0lWBd8)
 
+### Número de bloques RAM (BRAM) usados
+
+
+
 ## TODO
 
 
