@@ -563,9 +563,12 @@ Cuando le damos a **cargar el circuito** (o simplemnte a sintetizarlo) entonces 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-08.png)
 
+### Implementación de la memoria síncrona
+
+(TODO)
+
 ## TODO
 
-* Implementación memoria síncrona 16B (verilog)  
 * Cronogramas
 * Ejemplo memoria de 1KiB
 
