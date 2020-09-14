@@ -517,7 +517,9 @@ Sin embargo, como la **memoria** es algo que se **usa mucho**, en práticamente 
 
 Las **BRAMs son síncronas**, y nos permiten construir memorias síncronas de mayor capacidad. Si lo que estamos usando son **bytes**, la memoria síncrona de **mayor capacidad** posible será de 131072 / 8 = 16384 Bytes = **16KiB**
 
-(TODO: Dibujo con 11 bloques de memoria síncrona: 16B, 32B, 64B, 128B, 256B, 512B, 1KiB, 2KiB, 4KiB, 8KiB y 16KiB)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-04.png)
+
+En este dibujo se muestran algunos de las **memorias síncronas** disponibles en el **menú Smemory** de la **colección iceMem**. Están implementadas utilizando **BRAMs**. Las memorias de **16B** hasta **256B** ocupan una BRAM, pero **NO completa**. Desde la de **512B** hasta la de **16KiB** ocupan **BRAMs completas****, desde 1 hasta las 32 disponibles en las FPGAs iCE40Hx8K** (la que lleva la Alhambra II)
 
 ### Ejemplo 16: Probando una memoria síncrona de 16B con LEDs y pulsadores
 
