@@ -532,16 +532,18 @@ Se **navega** por la memoria mediante los **pusaldores SW1** y **SW2**. Con el s
 
 Mediante **pulsaciones prolongadas** en SW1 y SW2, **modificamos el valor** del dato de la **posición actual**. Con SW1 se incrementa en 1 unidad, y con SW en 64
 
-En este **vídeo** lo vemos en funcionamiento
+En este **vídeo** lo vemos en funcionamiento. Primero se muestran en los LEDs las posiciones desde la 0 hasta la 3, y se vuelve a la 0 (todos los LEDs apagados). Usando una pulsación larga en SW2 se suma 64 a las posiciones 0 a 3. Se vuelve a 0. Finalmente se recorren las 16 posiciones y se llega a 0 nuevamente
 
 (Vídeo)
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 
+### Ejemplo 17: Probando la memoria síncrona de 16B con el panel web
+
 ## TODO
 
-* Ocupación de BRAMs de la memoria 16B: 1/32 (mostrar pantallazo)
-* Ej 17: Ejemplo con el panel  web
+(TODO)
+(Mostrar ocupación BRAMS: 1/32)
 * Implementación memoria síncrona 16B
 (verilog)  
 * Cronograma
