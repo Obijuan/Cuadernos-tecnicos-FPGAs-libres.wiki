@@ -553,9 +553,15 @@ El **funcionamiento** en **modo manual** es igual que con el banco de registros.
 
 Desde **Icestudio** tenemos la opción de ver **qué recursos de la FPGA se están usando** para saber cuánto nos queda disponible, y tener una idea del **tamaño** que ocupa nuestro circuito. Esto lo activamos desde la opción **Ver/Recursos de la FPGA**
 
-(Pantallazo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-06.png)
 
+Al hacerlo, veremos en la **parte inferior **de icestudio una **barra** nueva con los **recursos de la FPGA**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-07.png)
+
+Cuando le damos a **cargar el circuito** (o simplemnte a sintetizarlo) entonces ya **sí** que veremos los recusos empleados. En el caso del **ejemplo 17**, nos fijamos en los dos primeros recursos: **LC** y **RAM**. El primero son los **bloques lógicos**. Este circuito emplea **375 bloques lógicos** (LC) de un total de 7680. Es decir, el **4%**. Y sólo usa **un bloque de RAM**, de los 32 disponibles (**3%**)
+
+(Dibujo)
 
 todo
 
