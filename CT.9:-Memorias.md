@@ -544,9 +544,9 @@ Este es un ejemplo similar al 16, pero usando el **panel web**. Con los botones 
 ([17-Mem16B-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/17-Mem16B-panel.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-05.png)  
 
+El **funcionamiento** en **modo manual** es igual que con el banco de registros. Depositamos la dirección y obtenemos el contenido que está grabado en ella. En este **vídeo** puedes ver una demostración. Inicialmente el dato guardado en cada posición de memoria es igual a su dirección
 
-Todo: Vídeo
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/0iCEO0lWBd8/0.jpg)](https://www.youtube.com/watch?v=0iCEO0lWBd8)
 
 ## TODO
 
