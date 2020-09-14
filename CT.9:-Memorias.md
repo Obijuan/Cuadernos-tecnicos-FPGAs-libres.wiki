@@ -509,7 +509,7 @@ Las **memorias síncronas** se comportan como un **banco de registros** al que s
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-02.png)
 
-### Memoria síncrona en las FPGAs ice40
+### Bloques Ram (BRAMs) en las FPGAs ice40
 
 Las FPGAs tienen en su interior unos **bloques lógicos**, llamados **PLBs** en la familia ice40 de Lattice, que contienen **tablas** para implementar **circuitos combinacionales** (LUTs=Look Up Tables) así como **biestables D** para almacenar información.  Con estos elementos construimos los **registros**, los **bancos de registros** y también las **memorias síncronas**. Es lo que hemos hecho en los apartados anteriores de este cuaderno técnico
 
