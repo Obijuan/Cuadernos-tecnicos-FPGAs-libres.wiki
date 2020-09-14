@@ -573,6 +573,8 @@ Cuando le damos a **cargar el circuito** (o simplemnte a sintetizarlo) entonces 
 * Cronogramas
 * Ejemplo memoria de 1KiB
 
+* Mapeo de recursos: Misma interfaz que una memoria, pero NO es una memoria, son periféricos
+
 ## Circuitos de aplicación 
 
 * Circuitos de aplicación: Pensar en dos ejemplos
