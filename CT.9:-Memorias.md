@@ -555,7 +555,7 @@ Desde **Icestudio** tenemos la opción de ver **qué recursos de la FPGA se est�
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-06.png)
 
-Al hacerlo, veremos en la **parte inferior **de icestudio una **barra** nueva con los **recursos de la FPGA**:
+Al hacerlo, veremos en la **parte inferior** de icestudio una **barra** nueva con los **recursos de la FPGA**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-07.png)
 
