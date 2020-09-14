@@ -570,6 +570,7 @@ Cuando le damos a **cargar el circuito** (o simplemnte a sintetizarlo) entonces 
 
 ## TODO
 
+* Inicialización de la memoria desde fichero
 * Cronogramas
 * Ejemplo memoria de 1KiB
 
