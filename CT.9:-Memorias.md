@@ -534,7 +534,7 @@ Mediante **pulsaciones prolongadas** en SW1 y SW2, **modificamos el valor** del 
 
 En este **vídeo** lo vemos en funcionamiento. Primero se muestran en los LEDs las posiciones desde la 0 hasta la 3, y se vuelve a la 0 (todos los LEDs apagados). Usando una pulsación larga en SW2 se suma 64 a las posiciones 0 a 3. Se vuelve a 0. Finalmente se recorren las 16 posiciones y se llega a 0 nuevamente
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=JDnZri6UPfk)
+[![Click to see the youtube video](http://img.youtube.com/vi/JDnZri6UPfk/0.jpg)](https://www.youtube.com/watch?v=JDnZri6UPfk)
 
 ### Ejemplo 17: Probando la memoria síncrona de 16B con el panel web
 
