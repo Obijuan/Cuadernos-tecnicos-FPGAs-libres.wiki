@@ -607,7 +607,9 @@ end
 
 Cambiando las constantes **ADDR_WIDTH** y **DATA_WIDTH** implementamos las memorias de todos los tamaños posibles. En este pantallazo se muestra el interior de un **bloque de memoria síncrona de 16B**:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-09.png)
+
+Si la memoria síncrona se implementa directamente con bloques de icestudio (banco de registros + registro en la salida) el sintetizador **NO inferirá** que se trata de una memoria síncrona y **NO usará los bloques BRAM**. Será una **memoria síncrona totalmente funcional**, pero se usarán los bloques lógicos en vez los bloques RAM
 
 (TODO)
 
