@@ -73,6 +73,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
   * [Número de bloques RAM (BRAM) usados](#n%C3%BAmero-de-bloques-ram-bram-usados)  
   * [Implementación de la memoria síncrona](#implementaci%C3%B3n-de-la-memoria-s%C3%ADncrona)  
   * [Cronogramas](#cronogramas)  
+    * [Ciclos de lectura](#ciclos-de-lectura-1)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
