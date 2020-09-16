@@ -566,6 +566,49 @@ Cuando le damos a **cargar el circuito** (o simplemnte a sintetizarlo) entonces 
 
 ### Implementación de la memoria síncrona
 
+El **sintetizador** es la herramienta que lee nuestros diseños "en humano" y a partir de ellos **infiere** cuál es el hardware real a implementar. Luego implementa este hardware con los **recursos internos de la FPGA**. En el caso de las FPGAs de la familia iCE40, para que se **infiera memoria síncrona** y se implemente en los ****bloques BRAM la descripción se hace con este código en verilog (Ejemplo de una memoria síncrona de 16B):
+
+```verilog
+//-- Address with
+localparam ADDR_WIDTH = 4;
+//-- Data with
+localparam DATA_WIDTH = 8;
+
+//-- Size of the memory
+localparam SIZE = 1 << ADDR_WIDTH;
+
+//-- Memory itself
+reg [DATA_WIDTH-1:0] mem[0:SIZE-1];
+
+//-- The data_out is a registered output (not a wire)
+reg data_out;
+
+//-- Reading port: Synchronous
+always @(posedge clk)
+begin
+  data_out <= mem[addr];
+end
+
+//-- Writing port: Synchronous
+always @(posedge clk)
+begin
+    if (wr) mem[addr] <= data_in;
+end
+
+
+//-- Init the memory
+initial begin
+  
+  if (ROMF)
+    $readmemh(ROMF, mem, 0, SIZE-1);
+  
+end
+```
+
+Cambiando las constantes **ADDR_WIDTH** y **DATA_WIDTH** implementamos las memorias de todos los tamaños posibles. En este pantallazo se muestra el interior de un **bloque de memoria síncrona de 16B**:
+
+(Dibujo)
+
 (TODO)
 
 ## TODO
