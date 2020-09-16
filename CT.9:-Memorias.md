@@ -630,6 +630,10 @@ Si la memoria síncrona se implementa directamente con bloques de icestudio (ban
 
 ### Ciclos de escritura y lectura
 
+([20-Smem-16B-ciclo-escritura-lectura.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/20-Smem-16B-ciclo-escritura-lectura.ice))
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem16B-crono-03.png)
+
 TODO
 
 ## TODO
