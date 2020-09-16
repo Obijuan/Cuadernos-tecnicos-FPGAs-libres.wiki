@@ -566,7 +566,7 @@ Cuando le damos a **cargar el circuito** (o simplemnte a sintetizarlo) entonces 
 
 ### Implementación de la memoria síncrona
 
-El **sintetizador** es la herramienta que lee nuestros diseños "en humano" y a partir de ellos **infiere** cuál es el hardware real a implementar. Luego implementa este hardware con los **recursos internos de la FPGA**. En el caso de las FPGAs de la familia iCE40, para que se **infiera memoria síncrona** y se implemente en los ****bloques BRAM la descripción se hace con este código en verilog (Ejemplo de una memoria síncrona de 16B):
+El **sintetizador** es la herramienta que lee nuestros diseños "en humano" y a partir de ellos **infiere** cuál es el hardware real a implementar. Luego implementa este hardware con los **recursos internos de la FPGA**. En el caso de las FPGAs de la familia iCE40, para que se **infiera memoria síncrona** y se implemente en los **bloques BRAM** la descripción se hace con este código en verilog (Ejemplo de una memoria síncrona de 16B):
 
 ```verilog
 //-- Address with
