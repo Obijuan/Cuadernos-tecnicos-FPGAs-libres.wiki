@@ -611,12 +611,13 @@ Cambiando las constantes **ADDR_WIDTH** y **DATA_WIDTH** implementamos las memor
 
 Si la memoria síncrona se implementa directamente con bloques de icestudio (banco de registros + registro en la salida) el sintetizador **NO inferirá** que se trata de una memoria síncrona y **NO usará los bloques BRAM**. Será una **memoria síncrona totalmente funcional**, pero se usarán los bloques lógicos en vez los bloques RAM
 
+### Cronogramas
+
 (TODO)
 
 ## TODO
 
 * Inicialización de la memoria desde fichero
-* Cronogramas
 * Ejemplo memoria de 1KiB
 
 * Mapeo de recursos: Misma interfaz que una memoria, pero NO es una memoria, son periféricos
