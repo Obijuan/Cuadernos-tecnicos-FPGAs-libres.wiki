@@ -614,7 +614,7 @@ Si la memoria síncrona se implementa directamente con bloques de icestudio (ban
 
 ### Cronogramas
 
-(TODO)
+En las **memorias síncronas**, tanto las lecturas (wr=0) como las escrituras (wr=1) **tardan un ciclo de reloj**. Su funcionamiento queda perfectamente detallado en los cronogramas. Sacaremos los mismos **tres cronogramas** que usamos con los Bancos de registros pero aplicados a memorias síncronas, para apreciar las **diferencias**
 
 ### Ciclos de lectura
 
@@ -633,6 +633,8 @@ Si la memoria síncrona se implementa directamente con bloques de icestudio (ban
 ([20-Smem-16B-ciclo-escritura-lectura.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/20-Smem-16B-ciclo-escritura-lectura.ice))
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem16B-crono-03.png)
+
+
 
 TODO
 
