@@ -72,6 +72,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
   * [Ejemplo 17: Probando una memoria síncrona de 16B con el panel web](#ejemplo-17-probando-la-memoria-s%C3%ADncrona-de-16b-con-el-panel-web)  
   * [Número de bloques RAM (BRAM) usados](#n%C3%BAmero-de-bloques-ram-bram-usados)  
   * [Implementación de la memoria síncrona](#implementaci%C3%B3n-de-la-memoria-s%C3%ADncrona)  
+  * [Cronogramas](#cronogramas)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
