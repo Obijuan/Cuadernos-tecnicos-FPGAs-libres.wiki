@@ -667,6 +667,10 @@ Desde que se escribe un valor en una posición hasta que se lee pasan **2 ciclos
 
 ### Ejemplo 21: Memoria síncrona de 1KiB
 
+([21-Mem1KiB-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/21-Mem1KiB-panel.ice))  
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-13.png)
+
 ## TODO
 
 * Inicialización de la memoria desde fichero
