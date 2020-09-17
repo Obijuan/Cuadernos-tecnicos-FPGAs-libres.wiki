@@ -74,6 +74,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
   * [Implementación de la memoria síncrona](#implementaci%C3%B3n-de-la-memoria-s%C3%ADncrona)  
   * [Cronogramas](#cronogramas)  
     * [Ciclos de lectura](#ciclos-de-lectura-1)  
+    * [Ciclos de escritura](#ciclos-de-escritura-1)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
