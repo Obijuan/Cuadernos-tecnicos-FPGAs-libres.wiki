@@ -75,6 +75,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
   * [Cronogramas](#cronogramas)  
     * [Ciclos de lectura](#ciclos-de-lectura-1)  
     * [Ciclos de escritura](#ciclos-de-escritura-1)  
+    * [Ciclos de escritura y lectura](#ciclos-de-escritura-y-lectura-1)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
