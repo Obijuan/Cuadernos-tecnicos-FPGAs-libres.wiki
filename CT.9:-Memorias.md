@@ -665,7 +665,7 @@ En la transición del ciclo 2 al 3 se hace la escritura del valor 1 en la posici
 
 Desde que se escribe un valor en una posición hasta que se lee pasan **2 ciclos de reloj**: uno para realizar la grabación, y otro para la lectura
 
-### Ejemplo 18: Memoria síncrona de 1KiB
+### Ejemplo 21: Memoria síncrona de 1KiB
 
 ## TODO
 
