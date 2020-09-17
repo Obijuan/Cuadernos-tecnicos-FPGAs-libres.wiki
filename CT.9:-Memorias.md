@@ -692,6 +692,11 @@ En este **vídeo** se muetra el ejemplo en acción. Primero se accede a la **dir
 
 TODO
 
+([22-Mem1KiB-panel-fichero.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/22-Mem1KiB-panel-fichero.ice)) ([EX22.list](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/EX22.list))
+
+(Screenshot)
+
+(Pantalla de error si no está el fichero?)
 
 ## Circuitos de aplicación 
 
