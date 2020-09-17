@@ -619,7 +619,7 @@ Si la memoria síncrona se implementa directamente con bloques de icestudio (ban
 
 En las **memorias síncronas**, tanto las lecturas (wr=0) como las escrituras (wr=1) **tardan un ciclo de reloj**. Su funcionamiento queda perfectamente detallado en los cronogramas. Sacaremos los mismos **tres cronogramas** que usamos con los Bancos de registros pero aplicados a una **memoria síncrona de 16 Bytes**
 
-### Ciclos de lectura
+#### Ciclos de lectura
 
 La señal **write** se pone **0** duranto todo el tiempo para realizar un total de **16 ciclos de lectura**. La memoria está inicializada con los valores 0x08 - 0x17, correspondientes a las direcciones 0 - 0xF
 
@@ -636,7 +636,7 @@ En la transición entre el ciclo 1 y 2, en el flanco de subida del reloj la dire
 El contenido de la dirección 0 aparece en el siguiente ciclo de reloj (ciclo 3). En la transición entre el ciclo 2 y 3 aparece el siguiente valor de la dirección, 1, pero en la salida aparece el **dato de la dirección anterior**.  Debido a que es una memoria síncrona y las lecturas tardan un ciclo de reloj, **todas las salidas de la memoria están retrasadas un ciclo de reloj**. A partir del ciclo 3 obtenemos las salidas de la memoria: 8, 9, A...
 
 
-### Ciclos de escritura
+#### Ciclos de escritura
 
 En este ejemplo capturamos el resultado de hacer ****4 ciclos de escritura y luego **4 ciclos de lectura.** La memoria de 16B tiene inicialmente todo su contenido a 0. En el ciclo de **escritura** se escriben los **valores 1,2,3 y 0** (En la posición Addr se escribe el valor Addr+1)
 
@@ -650,7 +650,7 @@ En el cronograma se ha incluido el contenido de las posiciones de memoria: M0-M3
 
 En la transición entre el ciclo 5 y 6 la señal write se pone a 0 para iniciar los **ciclos de lectura**. En el ciclo 6 la dirección es 0, pero la salida de la memoria NO contiene todavía el valor de esa dirección. En el siguiente ciclo, 7 ya sí que aparece. Si se compara este cronograma con el correspondiente del banco de registro se aprecia que es exactamente el mismo, salvo en los ciclos de lectura, que están retrasados un ciclo
 
-### Ciclos de escritura y lectura
+#### Ciclos de escritura y lectura
 
 En este ejemplo se generan **ciclos de escritura** y **lectura** intercalados. Se parte de una **memoria síncrona de 16 Bytes** inicializada a **0**. En cada posición Addr se graba el valor Addr+1 y a continuación se lee: ciclo de escritura segudo de uno de lectura
 
@@ -663,6 +663,8 @@ En la transición del ciclo 2 al 3 se hace la escritura del valor 1 en la posici
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem16B-crono-03.png)
 
 Desde que se escribe un valor en una posición hasta que se lee pasan **2 ciclos de reloj**: uno para realizar la grabación, y otro para la lectura
+
+### Ejemplo 18: Memoria síncrona de 1KiB
 
 ## TODO
 
