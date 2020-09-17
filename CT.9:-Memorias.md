@@ -652,12 +652,17 @@ En la transición entre el ciclo 5 y 6 la señal write se pone a 0 para iniciar 
 
 ### Ciclos de escritura y lectura
 
+En este ejemplo se generan **ciclos de escritura** y **lectura** intercalados. Se parte de una **memoria síncrona de 16 Bytes** inicializada a **0**. En cada posición Addr se graba el valor Addr+1 y a continuación se lee: ciclo de escritura segudo de uno de lectura
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-12.png)
+
+En la transición del ciclo 2 al 3 se hace la escritura del valor 1 en la posición 0 (M0=1), y se cambia write a 0 para iniciar el ciclo de lectura. En la transición del ciclo 3 al 4 es cuando se hace la lectura, devolviendo 1 por Dout
 
 ([20-Smem-16B-ciclo-escritura-lectura.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/20-Smem-16B-ciclo-escritura-lectura.ice))
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem16B-crono-03.png)
 
-
+Desde que se escribe un valor en una posición hasta que se lee pasan **2 ciclos de reloj**: uno para realizar la grabación, y otro para la lectura
 
 ## TODO
 
