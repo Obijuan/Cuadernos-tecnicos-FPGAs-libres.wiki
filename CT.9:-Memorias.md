@@ -677,9 +677,10 @@ Desde que se escribe un valor en una posición hasta que se lee pasan **2 ciclos
 
 ## TODO
 
-* Ejemplo 22: Inicialización de la memoria desde fichero
+### Ejemplo 22: Inicialización de la memoria desde fichero
 
-* Mapeo de recursos: Misma interfaz que una memoria, pero NO es una memoria, son periféricos
+TODO
+
 
 ## Circuitos de aplicación 
 
@@ -687,6 +688,12 @@ Desde que se escribe un valor en una posición hasta que se lee pasan **2 ciclos
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
+## Mapeo de recursos
+
+* Mapeo de recursos: Misma interfaz que una memoria, pero NO es una memoria, son periféricos
+
+
+## TODO
 * Poner panel online en LOVE-FPGA  
 
 (Registros de 5 bits)  
