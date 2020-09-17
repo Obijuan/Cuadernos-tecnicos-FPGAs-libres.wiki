@@ -619,6 +619,8 @@ En las **memorias síncronas**, tanto las lecturas (wr=0) como las escrituras (w
 
 ### Ciclos de lectura
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-10.png)
+
 ([18-Smem-16B-ciclo-lectura.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/18-Smem-16B-ciclo-lectura.ice))  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem16B-crono-01.png)
