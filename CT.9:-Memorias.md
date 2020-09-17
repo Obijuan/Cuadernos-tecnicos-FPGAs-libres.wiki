@@ -76,6 +76,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
     * [Ciclos de lectura](#ciclos-de-lectura-1)  
     * [Ciclos de escritura](#ciclos-de-escritura-1)  
     * [Ciclos de escritura y lectura](#ciclos-de-escritura-y-lectura-1)  
+  * [Ejemplo 21: Memoria síncrona de 1KiB](#ejemplo-21-memoria-s%C3%ADncrona-de-1kib)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
