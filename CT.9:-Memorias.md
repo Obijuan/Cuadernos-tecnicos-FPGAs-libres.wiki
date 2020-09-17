@@ -694,6 +694,8 @@ TODO
 
 ([22-Mem1KiB-panel-fichero.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/22-Mem1KiB-panel-fichero.ice)) ([EX22.list](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/EX22.list))
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-15.png)
+
 (Screenshot)
 
 (Pantalla de error si no está el fichero?)
