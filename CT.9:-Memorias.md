@@ -671,6 +671,8 @@ Desde que se escribe un valor en una posición hasta que se lee pasan **2 ciclos
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-13.png)
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-14.png)
+
 ## TODO
 
 * Inicialización de la memoria desde fichero
