@@ -615,15 +615,24 @@ Si la memoria síncrona se implementa directamente con bloques de icestudio (ban
 
 ### Cronogramas
 
-En las **memorias síncronas**, tanto las lecturas (wr=0) como las escrituras (wr=1) **tardan un ciclo de reloj**. Su funcionamiento queda perfectamente detallado en los cronogramas. Sacaremos los mismos **tres cronogramas** que usamos con los Bancos de registros pero aplicados a memorias síncronas, para apreciar las **diferencias**
+En las **memorias síncronas**, tanto las lecturas (wr=0) como las escrituras (wr=1) **tardan un ciclo de reloj**. Su funcionamiento queda perfectamente detallado en los cronogramas. Sacaremos los mismos **tres cronogramas** que usamos con los Bancos de registros pero aplicados a una **memoria síncrona de 16 Bytes**
 
 ### Ciclos de lectura
 
+La señal **write** se pone **0** duranto todo el tiempo para realizar un total de **16 ciclos de lectura**. La memoria está inicializada con los valores 0x08 - 0x17, correspondientes a las direcciones 0 - 0xF
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-10.png)
+
+El **contador de 4 bits** de las direcciones está funcionando todo el tiempo. Al apretar el **pulsador SW1**, se inicializa a 0 y comienza la **captura**. En el cronograma sólo se representan **5 ciclos de reloj**
+
+En la transición entre el ciclo 1 y 2, en el flanco de subida del reloj la dirección (Addr) vale 0. Pero ahora, como las lecturas **NO SON COMBINACIONALES**, por la salida de la memoria **NO tendremos el contenido de la dirección 0** (que es 8), sino otro valor que no nos interesa (se ha marcado como xx)
 
 ([18-Smem-16B-ciclo-lectura.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/18-Smem-16B-ciclo-lectura.ice))  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem16B-crono-01.png)
+
+El contenido de la dirección 0 aparece en el siguiente ciclo de reloj (ciclo 3). En la transición entre el ciclo 2 y 3 aparece el siguiente valor de la dirección, 1, pero en la salida aparece el **dato de la dirección anterior**.  Debido a que es una memoria síncrona y las lecturas tardan un ciclo de reloj, **todas las salidas de la memoria están retrasadas un ciclo de reloj**. A partir del ciclo 3 obtenemos las salidas de la memoria: 8, 9, A...
+
 
 ### Ciclos de escritura
 
