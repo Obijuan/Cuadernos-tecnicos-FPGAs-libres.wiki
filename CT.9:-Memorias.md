@@ -667,11 +667,23 @@ Desde que se escribe un valor en una posición hasta que se lee pasan **2 ciclos
 
 ### Ejemplo 21: Memoria síncrona de 1KiB
 
-([21-Mem1KiB-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/21-Mem1KiB-panel.ice))  
+En este ejemplo se usa una **memoria de 1KiB** (1024 bytes) desde el **panel web**. Las **direcciones** son de **10 bits**. Desde el panel se usan los switches "s" y "t" para los 2 bits de mayor peso y los switches "a"-"h" para los 8 bits restantes. Con los switches "A"-"H" se introduce el **dato de 8 bits** y con pulsador "Q" se graba ese dato en la dirección actual
 
+([21-Mem1KiB-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/21-Mem1KiB-panel.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-13.png)
 
+Las direcciones accesibles son desde la 0x000 hasta la 0x3FF. Para hacer pruebas, la memoria tiene dos posiciones con valores grabados:  la **dirección 0x100** contiene el **valor 0xAA** y la **0x300** el **0x55**. Esto se especifica en la caja de contenido de la memoria, en su parte superior, colocando la **dirección en hexadecimal** con el **prefijo @** y a continuación el **valor** de esa posición (También en hexadecimal):
+
+```
+@100 AA 
+@300 55 
+```
+
+En este **pantallazo** se muestra el **panel de control** en el que se ha establecido la dirección 0x300, y en los LEDS se comprueba que el valor ahí almacenado es el 0x55
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-14.png)
+
+En este **vídeo** se muetra el ejemplo en acción. Primero se accede a la **dirección 0x100**, y su contenido, **0xAA**, aparece en los leds. Luego se cambia a la **dirección 0x300**, y vemos **0x55**. Después se va a la dirección 1 y se graba el valor **0xFF**. Si accedes a otras posiciones de memoria y luego volvemos a la 1, veremos que efectivamente ese valor ha quedado guardado
 
 (Video)
 
