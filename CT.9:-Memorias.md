@@ -637,19 +637,26 @@ El contenido de la dirección 0 aparece en el siguiente ciclo de reloj (ciclo 3)
 
 ### Ciclos de escritura
 
+En este ejemplo capturamos el resultado de hacer ****4 ciclos de escritura y luego **4 ciclos de lectura.** La memoria de 16B tiene inicialmente todo su contenido a 0. En el ciclo de **escritura** se escriben los **valores 1,2,3 y 0** (En la posición Addr se escribe el valor Addr+1)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-11.png)
+
+En el cronograma se ha incluido el contenido de las posiciones de memoria: M0-M3. En la transición entre el ciclo 2 y 3 se **guarda** el primer valor, M0 = 1. Y en los siguientes ciclos el resto de valores: M1=2, M2=3 y M3 = 0
+
 ([19-Smem-16B-ciclo-escritura.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/19-Smem-16B-ciclo-escritura.ice))
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem16B-crono-02.png)
 
+En la transición entre el ciclo 5 y 6 la señal write se pone a 0 para iniciar los **ciclos de lectura**. En el ciclo 6 la dirección es 0, pero la salida de la memoria NO contiene todavía el valor de esa dirección. En el siguiente ciclo, 7 ya sí que aparece. Si se compara este cronograma con el correspondiente del banco de registro se aprecia que es exactamente el mismo, salvo en los ciclos de lectura, que están retrasados un ciclo
+
 ### Ciclos de escritura y lectura
+
 
 ([20-Smem-16B-ciclo-escritura-lectura.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/20-Smem-16B-ciclo-escritura-lectura.ice))
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem16B-crono-03.png)
 
 
-
-TODO
 
 ## TODO
 
