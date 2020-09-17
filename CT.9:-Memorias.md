@@ -674,7 +674,6 @@ Desde que se escribe un valor en una posición hasta que se lee pasan **2 ciclos
 ## TODO
 
 * Inicialización de la memoria desde fichero
-* Ejemplo memoria de 1KiB
 
 * Mapeo de recursos: Misma interfaz que una memoria, pero NO es una memoria, son periféricos
 
