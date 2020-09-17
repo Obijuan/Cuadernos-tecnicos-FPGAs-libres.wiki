@@ -685,9 +685,7 @@ En este **pantallazo** se muestra el **panel de control** en el que se ha establ
 
 En este **vídeo** se muetra el ejemplo en acción. Primero se accede a la **dirección 0x100**, y su contenido, **0xAA**, aparece en los leds. Luego se cambia a la **dirección 0x300**, y vemos **0x55**. Después se va a la dirección 1 y se graba el valor **0xFF**. Si accedes a otras posiciones de memoria y luego volvemos a la 1, veremos que efectivamente ese valor ha quedado guardado
 
-(Video)
-
-## TODO
+[![Click to see the youtube video](http://img.youtube.com/vi/DqZmmisI9n8/0.jpg)](https://www.youtube.com/watch?v=DqZmmisI9n8)
 
 ### Ejemplo 22: Inicialización de la memoria desde fichero
 
