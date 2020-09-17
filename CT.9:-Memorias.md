@@ -673,9 +673,11 @@ Desde que se escribe un valor en una posición hasta que se lee pasan **2 ciclos
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-14.png)
 
+(Video)
+
 ## TODO
 
-* Inicialización de la memoria desde fichero
+* Ejemplo 22: Inicialización de la memoria desde fichero
 
 * Mapeo de recursos: Misma interfaz que una memoria, pero NO es una memoria, son periféricos
 
