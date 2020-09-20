@@ -751,9 +751,13 @@ Veremos **dos circuitos de ejemplos** que utilizan **memorias síncronas de 16 b
 
 ### Ejemplo 23: Secuencia programable en los LEDs
 
-### TODO
+En este primer ejemplo se **reproduce una secuencia** de 16 estados en los **LEDs**. Al arrancar el circuito, se recorre la memoria enviando los datos a los LEDs, con un tiempo de 100ms (es un parámetro que se puede modificar). Esta secuencia se reproce todo el rato. Cuando se aprieta el **botón SW1** se entra en el **modo de carga**. Los 16 bytes que se reciban por el **puerto serie** se almacenan **secuencialmente** en la memoria. Una vez realizada la carga se pasa automáticamente al **modo reproducción**, donde se verá la nueva secuencia en los LEDs
 
 ([23-Secuencia-programable-leds.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/23-Secuencia-programable-leds.ice))
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-18.png)
+
+### TODO
 
 * Circuitos de aplicación: Pensar en dos ejemplos. Navegar por la memoria, volcado de memoria, acumulador? Suma de todos los elementos de la memoria?
 
