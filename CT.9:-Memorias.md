@@ -759,6 +759,24 @@ Este es el **circuito completo**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-18.png)
 
+ Las acciones de **reproducir** la secuencia (modo secuencia) y de **carga** (modo upload) se implementan mediante **dos máquinas de contar**: la máquina 0 y la máquina 1. Según el modo, la dirección que le llega a la memoria proviene de la máquina 0 ó de la 1. Esto lo determina la **señal upload_on**, que se activa cuando estamos en **modo de carga**. En caso contrario se está en **modo de reproducción**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-18-2.png)
+
+La **entrada de datos** a la memoria, **din**, llega del puerto serie. La **señal write** se activa cada vez que llega un dato y **estamos en modo de carga** (el usuario ha pulsado el botón SW1). En caso contrario, todo lo que llegue por el **puerto serie se ignora**
+
+La **máquina de reproducción** (máquina 0) se activa al **encenderse el circuito**. Empieza a contar desde 0 hasta 15 enviando la dirección (addr0) a la memoria. Por los LEDs se muestra el contenido actual. Por cada dirección de memoria, la máquina activa el pulso exec que enciende un temporizador de 100ms. Al cumplirse el tiempo, se emite un pulso para que la máquina pase a la siguiente dirección
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-18-3.png)
+
+La máquina se pone en **bucle infinito**, de forma que al terminar emite una señal por done, que hace que la máquina vuelva a arrancar, comenzando un **nuevo ciclo de reproducción**
+
+La máquina de carga (máquina 1) está apagada inicialmente (upload_on es 0). Cuando se aprieta el pulsador SW1 arranca, y upload_on se pone a 1. En este estado, al recibirse un dato por el puerto serie aparece un pulso en write que hace que ese dato se guarde en la primera direccióbn (indicada por addr1). Un ciclo después se pasa a la siguiente dirección (addr1 se incrementa en 1)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-18-4.png)
+
+Durante toda la carga, la señal **upload_on** está a 1, por lo que el **multiplexor** de la memoria usa la dirección que llega de la máquina 1 (addr1) y **habilita la señal de write** para que se puedan realizar las escrituras
+
 (TODO)
 
 ### TODO
