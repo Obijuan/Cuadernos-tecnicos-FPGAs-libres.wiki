@@ -700,9 +700,12 @@ Como ejemplo, usaremos el **mismo circuito** del ejemplo 21: una **memoria de 1K
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-15.png)
 
+En este **pantallazo** se muestra el fragmento del circuito de ejemplo donde está la memoria pasándole como **parámetro** el **nombre del fichero**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-16.png)
 
 
-(Screenshot)
+
 
 (Pantalla de error si no está el fichero?)
 
