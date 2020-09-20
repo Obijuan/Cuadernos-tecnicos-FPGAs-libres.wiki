@@ -777,6 +777,10 @@ La máquina de carga (máquina 1) está apagada inicialmente (upload_on es 0). C
 
 Durante toda la carga, la señal **upload_on** está a 1, por lo que el **multiplexor** de la memoria usa la dirección que llega de la máquina 1 (addr1) y **habilita la señal de write** para que se puedan realizar las escrituras
 
+Cuando el circuito está en **modo carga**, los bytes se pueden enviar desde **cualquier terminal de comunicaciones serie**. Para poder hacer secuencias más interesantes, es mejor enviar los **datos en hexadecimal**. Podemos utilizar por ejemplo el [ScriptCommunicator](https://github.com/szieke/ScriptCommunicator_serial-terminal)
+
+Este es un **pantallazo** del Scriptcommunicator en el que se ha cargado una **secuencia nueva** en la memoria (la que muestra en el vídeo de ejemplo a continuación)
+
 (Vídeo: Ejemplo de uso, mediante script comunicator)  
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
