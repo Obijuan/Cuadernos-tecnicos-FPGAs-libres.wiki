@@ -708,9 +708,9 @@ El **fichero** con el contenido de la memoria **debe estar situado en el mismo d
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-17.png)
 
-Este es el contenido del fichero EX22.list usado en este ejemplo:
+Este es el contenido del **fichero EX22.list** usado en este ejemplo:
 
-```
+```c
 //-- Direcion 0
 10
 11
