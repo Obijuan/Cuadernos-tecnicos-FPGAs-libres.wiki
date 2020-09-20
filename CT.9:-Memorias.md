@@ -690,11 +690,17 @@ En este **vídeo** se muetra el ejemplo en acción. Primero se accede a la **dir
 
 ### Ejemplo 22: Inicialización de la memoria desde fichero
 
-TODO
+Los **valores** a situar en **la memoria** se pueden establecer usando **dos mecanismos** diferentes. Uno es el que hemos usado hasta ahora: mediante el componente de Icestudidio situado en el **menú Basico/Memorias**. En esa caja escribimos los valores en **hexadecimal** que se sitúan en la memoria, de forma consecutiva
+
+También es posible tener los datos en un **fichero de texto externo**, con el **mismo formato** usando en la caja de memoria. La carga de la memoria se realiza duante el proceso de **síntesis**. Hay que colocar el elemento de icestudio **Basico/Constante** con el **nombre del fichero** entre comillas. El fichero debe tener la **extensión .list** para que icestudio lo pueda reconocer
+
+Como ejemplo, usaremos el **mismo circuito** del ejemplo 21: una **memoria de 1KiB** accesible desde el **panel web**. El contenido de la memoria se inicializa desde el **fichero EX22.list**
 
 ([22-Mem1KiB-panel-fichero.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/22-Mem1KiB-panel-fichero.ice)) ([EX22.list](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/EX22.list))
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-15.png)
+
+
 
 (Screenshot)
 
