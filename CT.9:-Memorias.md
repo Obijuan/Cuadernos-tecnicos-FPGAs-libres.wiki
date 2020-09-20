@@ -704,10 +704,44 @@ En este **pantallazo** se muestra el fragmento del circuito de ejemplo donde est
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-16.png)
 
+El **fichero** con el contenido de la memoria **debe estar situado en el mismo directorio** donde está nuestro **proyecto .ice** de icestudio. Si está situado en otro directorio, o estamos usando un nombre de fichero incorrecto, al sintetizar/cargar nos aparecerá una **notificación en rojo** en la parte inferior derecha con el mensaje: **"El archivo EX22.list no existe"**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-17.png)
 
+Este es el contenido del fichero EX22.list usado en este ejemplo:
 
-(Pantalla de error si no está el fichero?)
+```
+//-- Direcion 0
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+1a
+1b
+1c
+1d
+1e
+1f
+@80 //-- Direccion 0x80
+F0 
+F1
+@100 //-- Direccion 0x100
+C0
+C1
+C2
+@300 //-- Direccion 0x300
+70
+71
+72
+```
+
+Todos los números están en **hexadecimal**. El **prefijo @** se usa para establecer la **nueva dirección**, a partir de la cual se situarán los siguientes datos. Los **caracteres //** se utilizan para insertar **comentarios**
 
 ## Circuitos de aplicación 
 
