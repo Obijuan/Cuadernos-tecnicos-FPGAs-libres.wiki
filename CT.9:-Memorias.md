@@ -79,6 +79,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
   * [Ejemplo 21: Memoria síncrona de 1KiB](#ejemplo-21-memoria-s%C3%ADncrona-de-1kib)  
   * [Ejemplo 22: Inicialización de la memoria desde fichero](#ejemplo-22-inicializaci%C3%B3n-de-la-memoria-desde-fichero)  
 * [Circuitos de aplicación](#circuitos-de-aplicaci%C3%B3n)  
+  * [Ejemplo 23: Secuencia programable en los LEDs](#ejemplo-23-secuencia-programable-en-los-leds)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
