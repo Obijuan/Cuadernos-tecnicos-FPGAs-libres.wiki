@@ -837,6 +837,12 @@ El **volcado** se controla mediante **una máquina de contar de 4 bits**, que di
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-2.png)
 
+El **dato** se envía en el **siguiente ciclo de reloj**, que es lo que tarda la memoria en devolverlo, por eso se coloca el **biestable D** entre la **etiqueta txmit** y la **entrada txmit**. Cuando se ha terminado de enviar el dato, se emite **un pulso por next** y la máquina de contar se **incrementa en una unidad** para apuntar a la **siguiente dirección a volcar**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-3.png)
+
+
+
 ### TODO
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
