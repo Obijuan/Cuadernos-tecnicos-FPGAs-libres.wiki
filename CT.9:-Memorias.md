@@ -826,15 +826,18 @@ En este **Vídeo** lo vemos en funcionamiento. Se cargan **dos secuencias difere
 
 ### Ejemplo 24: Incremento y volcado de memoria
 
+En este ejemplo se realiza un **volcado de la memoria de 16 bytes** al PC cada vez que se aprieta el **pulsador SW1**. Los datos recibidos se pueden ver usando un **programa de comunicaciones serie** que permita la **visualización en hexadecimal**. Mediante el **pulsador SW2** se **incrementa** el dato apuntado por un contador, que inicialmente tiene la dirección 0. Además, este contador se incrementa para ***apuntar a la siguiente dirección**. De esta forma **modificamos el contenido de la memoria** y podemos comprobar los resultados en el volcado
+
+Este es el **circuito completo**:
 
 ([24-Volcado-incremento.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/24-Volcado-incremento.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-1.png)
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 
 ### TODO
 
-
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
