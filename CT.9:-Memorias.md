@@ -790,11 +790,11 @@ Y en este **vídeo** lo vemos en **funcionamiento**. Primero se está reproducie
 
 #### Carga de la secuencia desde un programa en python
 
-
-
 (Ejemplo desde un programa en python)  
 
 (Vídeo haciendo carga desde el programa en python)  
+
+[![Click to see the youtube video](http://img.youtube.com/vi/pNM29zThtHA/0.jpg)](https://www.youtube.com/watch?v=pNM29zThtHA)
 
 
 ### TODO
