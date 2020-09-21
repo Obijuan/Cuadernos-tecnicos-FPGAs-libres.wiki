@@ -926,7 +926,7 @@ Al **ejecutarlo** se queda esperando a recibir el volcado. Si apretamos el **pul
 
 El **fichero data.raw** se puede ver con un **visualizador hexadecimal**. Desde la consola de Linux se puede ver muy fácilmente con el **comando hd** (hexdump):
 
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-9.png)
 
 (Vídeo 2)
 
