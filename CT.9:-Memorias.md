@@ -833,7 +833,7 @@ Este es el **circuito completo**:
 ([24-Volcado-incremento.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/24-Volcado-incremento.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-1.png)
 
-El **volcado** se controla mediante **una máquina de contar de 4 bits**, que direcciona la memoria empezando desde la dirección 0 y termianndo en la 15 (0x0F). La máquina se **activa** con el pulsador SW1. Al activarse, la **señal dump_on** se pone a 1. Por cada dirección se emite un pulso por txmit para realizar la **transmisión serie del dato**
+El **volcado** se controla mediante **una máquina de contar de 4 bits**, que direcciona la memoria empezando desde la dirección 0 y termianndo en la 15 (0x0F). La máquina se **activa** con el pulsador SW1. Al activarse, la **señal dump_on** se pone a 1. Por cada dirección se emite un **pulso por txmit** para realizar la **transmisión serie del dato**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-2.png)
 
