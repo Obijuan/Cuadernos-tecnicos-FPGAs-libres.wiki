@@ -847,7 +847,7 @@ Con el **pulsador SW2** se graba en la **posición actual** (Addr0) el **dato in
 
 La **memoria** se direcciona mediante la dirección proveniente de la máquina 1 (addr1, en el modo de volcado) o bien de la dirección actual de incremento. Se hace mediante un **multiplexor de 2 a 1** cuyo selector es el estado de la máquina 1. En el **modo de volcado** se accede mediante *addr1*, en el resto de casos mediante *addr0*
 
-La **señal write **y el dato a grabar (din) sólo se usan en el **modo de incremento**, por lo que no hay multiplexor. En la **salida** de la memoria hay un **demultiplexor de 1 a 2** para enviar el dato bien al **puerto serie**, o bien al **sumador** para su incremento, según el estado de la **máquina de volcar**. Si está activa se envía al puerto serie. De lo contrario se envía al incrementador. 
+La **señal write** y el dato a grabar (din) sólo se usan en el **modo de incremento**, por lo que no hay multiplexor. En la **salida** de la memoria hay un **demultiplexor de 1 a 2** para enviar el dato bien al **puerto serie**, o bien al **sumador** para su incremento, según el estado de la **máquina de volcar**. Si está activa se envía al puerto serie. De lo contrario se envía al incrementador. 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-5.png)
 
