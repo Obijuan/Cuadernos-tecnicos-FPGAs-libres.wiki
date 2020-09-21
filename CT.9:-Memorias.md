@@ -867,7 +867,9 @@ Las posiciones de memoria 1,2 y 3 (columnas 2, 3 y 4) se han **incrementado** co
 
 En este **vídeo** se muestra en **funcionamiento**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/NWTCg_dZPw0/0.jpg)](https://www.youtube.com/watch?v=NWTCg_dZPw0)
+
+#### Lectura del volcado desde un programa en python
 
 (Ejemplo usando un progarma en python para recibir los datos)
 
