@@ -826,6 +826,10 @@ En este **Vídeo** lo vemos en funcionamiento. Se cargan **dos secuencias difere
 
 ### Ejemplo 24: Incremento y volcado de memoria
 
+
+([24-Volcado-incremento.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/24-Volcado-incremento.ice))  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-1.png)
+
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ### TODO
