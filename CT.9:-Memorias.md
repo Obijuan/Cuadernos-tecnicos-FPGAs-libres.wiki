@@ -80,6 +80,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
   * [Ejemplo 22: Inicialización de la memoria desde fichero](#ejemplo-22-inicializaci%C3%B3n-de-la-memoria-desde-fichero)  
 * [Circuitos de aplicación](#circuitos-de-aplicaci%C3%B3n)  
   * [Ejemplo 23: Secuencia programable en los LEDs](#ejemplo-23-secuencia-programable-en-los-leds)  
+    * [Carga de la secuencia desde un programa en python](#carga-de-la-secuencia-desde-un-programa-en-python)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
@@ -788,6 +789,8 @@ Y en este **vídeo** lo vemos en **funcionamiento**. Primero se está reproducie
 [![Click to see the youtube video](http://img.youtube.com/vi/-rLYsxa1SS8/0.jpg)](https://www.youtube.com/watch?v=-rLYsxa1SS8)
 
 #### Carga de la secuencia desde un programa en python
+
+
 
 (Ejemplo desde un programa en python)  
 
