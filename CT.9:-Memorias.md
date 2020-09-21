@@ -851,9 +851,23 @@ La **señal write **y el dato a grabar (din) sólo se usan en el **modo de incre
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-5.png)
 
-### TODO
+(Pantallazo script communicator)  
+
+(Pantallazo script communicator tras el incremento de la posición 0)  
+
+(Vídeo)  
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+(Ejemplo usando un progarma en python para recibir los datos)
+
+(Vídeo 2)
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### TODO
+
+
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
