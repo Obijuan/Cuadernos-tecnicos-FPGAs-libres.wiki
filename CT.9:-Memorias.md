@@ -787,7 +787,7 @@ Y en este **vídeo** lo vemos en **funcionamiento**. Primero se está reproducie
 
 [![Click to see the youtube video](http://img.youtube.com/vi/-rLYsxa1SS8/0.jpg)](https://www.youtube.com/watch?v=-rLYsxa1SS8)
 
-
+#### Carga de la secuencia desde un programa en python
 
 (Ejemplo desde un programa en python)  
 
