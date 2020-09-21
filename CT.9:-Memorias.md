@@ -81,6 +81,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
 * [Circuitos de aplicación](#circuitos-de-aplicaci%C3%B3n)  
   * [Ejemplo 23: Secuencia programable en los LEDs](#ejemplo-23-secuencia-programable-en-los-leds)  
     * [Carga de la secuencia desde un programa en python](#carga-de-la-secuencia-desde-un-programa-en-python)  
+  * [Ejemplo 24: Incremento y volcado de memoria](#ejemplo-24-incremento-y-volcado-de-memoria)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
