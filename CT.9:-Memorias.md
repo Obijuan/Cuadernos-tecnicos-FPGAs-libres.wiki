@@ -863,7 +863,7 @@ Si nos fijamos en la **primera columna** vemos cómo efectivamente del primer al
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-8.png)
 
-Las posiciones de memoria 1,2 y 3 (columnas 1, 2 y 3) se han **incrementado** con respecto al volcado anterior. Pero el resto han permanecido igual
+Las posiciones de memoria 1,2 y 3 (columnas 2, 3 y 4) se han **incrementado** con respecto al volcado anterior. Pero el resto han permanecido igual
 
 En este **vídeo** se muestra en **funcionamiento**
 
