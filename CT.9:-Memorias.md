@@ -785,8 +785,9 @@ Este es un **pantallazo** del Scriptcommunicator en el que se ha cargado una **s
 
 Y en este **vídeo** lo vemos en **funcionamiento**. Primero se está reproduciendo la **secuencia inicial**, en la que hay un LED que se desplaza hacia arriba y hacia abajo. Al apretar el **botón SW1** esta secuencia se para: se ha entrado en **modo de carga**. Desde el Script Communicator se envía la **nueva secuencia de 16 Bytes** pulsando el botón de **send**. La nueva secuencia se reproduce en los LEDs
 
-(Vídeo: Ejemplo de uso, mediante script comunicator)  
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/-rLYsxa1SS8/0.jpg)](https://www.youtube.com/watch?v=-rLYsxa1SS8)
+
+
 
 (Ejemplo desde un programa en python)  
 
