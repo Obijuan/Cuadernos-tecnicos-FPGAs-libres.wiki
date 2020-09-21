@@ -790,16 +790,46 @@ Y en este **vídeo** lo vemos en **funcionamiento**. Primero se está reproducie
 
 #### Carga de la secuencia desde un programa en python
 
-(Ejemplo desde un programa en python)  
+La secuencia la podemos cargar desde **nuestros propios programas**, en vez desde el programa de comunicaciones serie. Este es un ejemplo de un **programa en python** que envía una secuencia prefijada
 
-(Vídeo haciendo carga desde el programa en python)  
+([Seq01-upload.py](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/software/Ejemplo-23-Secuencia/Seq01-upload.py))
+
+```python
+#!/usr/bin/env python3
+# -*- coding: iso-8859-15 -*-
+from serial import Serial
+import time
+
+SERIAL = "/dev/ttyUSB1"
+SEQ = b"\x03\x0c\x30\xc0\xc0\x30\x0c\x03\x00\x00\x00\x00\x00\x00\x00\x00"
+
+# ------------------ Main
+if __name__ == "__main__":
+
+    # -- Open the serial port
+    sp = Serial(SERIAL, 115200)
+    time.sleep(0.2)
+
+    print("Uploading the sequence to the FPGA..")
+    sp.write(SEQ)
+    time.sleep(0.5)
+    sp.close()
+```
+
+Deberás **cambiar el nombre del dispositivo serie** (SERIAL) para poner el que tengas en tu sistema opererativo
+
+En este **Vídeo** lo vemos en funcionamiento. Se cargan **dos secuencias diferentes**, arrancando dos programas en python desde la consola.
 
 [![Click to see the youtube video](http://img.youtube.com/vi/pNM29zThtHA/0.jpg)](https://www.youtube.com/watch?v=pNM29zThtHA)
 
 
+### Ejemplo 24: Incremento y volcado de memoria
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 ### TODO
 
-### Ejemplo 24: Incremento y volcado de memoria
+
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
