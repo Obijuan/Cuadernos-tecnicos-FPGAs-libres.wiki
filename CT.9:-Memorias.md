@@ -928,27 +928,24 @@ El **fichero data.raw** se puede ver con un **visualizador hexadecimal**. Desde 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-10.png)
 
-(Vídeo 2)
+En este **vídeo** se muestra en funcionamiento
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
-### TODO
-
-
-
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/8wUiA4oph8Y/0.jpg)](https://www.youtube.com/watch?v=8wUiA4oph8Y)
 
 ## Mapeo de recursos
 
+
+
+### TODO
+
 * Mapeo de recursos: Misma interfaz que una memoria, pero NO es una memoria, son periféricos
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 
 
 ## TODO
 * Poner panel online en LOVE-FPGA  
-
-(Registros de 5 bits)  
-(Registros de 6 bits)  
-(Registros de 7 bits)  
 
 ## Conclusiones
 
