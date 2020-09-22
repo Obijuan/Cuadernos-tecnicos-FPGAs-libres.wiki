@@ -935,7 +935,11 @@ En este **vídeo** se muestra en funcionamiento
 
 ## Mapeo de recursos en memoria
 
+Hemos visto que **una memoria** es en realidad un **conjunto de registros** a los que se les **asigna una dirección**: sus posiciones de memoria. Para **acceder** a estos registros tenemos **unas señales de interfaz**: la **dirección** (addr), el **dato** a grabar (din), la **señal de escritura** (write) y el **dato de salida** (dout)
 
+Esta **interfaz** se usa muchísimo para **intercambiar información** entre **dos circuitos**. Principalmente entre un **procesador** (cpu) y un **periférico**. En vez de trabajar con memoria "normal", algunas posiciones de memoria se usan para enviar datos a un periférico o leer información de él
+
+El **esquema de organización** de todas las **direcciones usadas** para acceder tanto a memoria real como a los periféricos se denomina **mapa de memoria**.
 
 ### TODO
 
