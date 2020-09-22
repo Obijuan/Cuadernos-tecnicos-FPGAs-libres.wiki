@@ -943,10 +943,15 @@ El **esquema de organización** de todas las **direcciones usadas** para acceder
 
 ### TODO
 
-* Mapeo de recursos: Misma interfaz que una memoria, pero NO es una memoria, son periféricos
+(Dibujo CPU + mapa memoria. General)  
+(Dibujo CPU + mapa emmoria. Separación buses: DAtos, Dirección, control....  
+(Ejemplo 25: Mapa de memoria de 6 bits)  
+(Dibujo del mapa de mamoria)  
+(Circuito de ejemplo)  
+(Pantallazo)  
+(vídeo) 
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
 
 
 ## TODO
