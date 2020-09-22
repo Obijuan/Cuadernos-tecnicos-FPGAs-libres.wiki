@@ -948,7 +948,9 @@ El **esquema de organización** de todas las **direcciones usadas** para acceder
 (Ejemplo 25: Mapa de memoria de 6 bits)  
 (Dibujo del mapa de mamoria)  
 (Circuito de ejemplo)  
+  * Ejemplo 25-0: Meter dos bloques: uno de la parte del panel y otra del mapa de memoria entero
 (Pantallazo)  
+(Implementación): Usando codificadores y multiplexores
 (vídeo) 
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
