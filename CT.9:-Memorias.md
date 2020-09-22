@@ -83,6 +83,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
     * [Carga de la secuencia desde un programa en python](#carga-de-la-secuencia-desde-un-programa-en-python)  
   * [Ejemplo 24: Incremento y volcado de memoria](#ejemplo-24-incremento-y-volcado-de-memoria)  
     * [Lectura del volcado desde un programa en python](#lectura-del-volcado-desde-un-programa-en-python)  
+* [Mapeo de recursos en memoria](#mapeo-de-recursos-en-memoria)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
@@ -932,7 +933,7 @@ En este **vídeo** se muestra en funcionamiento
 
 [![Click to see the youtube video](http://img.youtube.com/vi/8wUiA4oph8Y/0.jpg)](https://www.youtube.com/watch?v=8wUiA4oph8Y)
 
-## Mapeo de recursos
+## Mapeo de recursos en memoria
 
 
 
