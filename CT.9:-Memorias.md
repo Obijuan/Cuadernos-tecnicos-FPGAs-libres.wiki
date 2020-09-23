@@ -84,7 +84,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
   * [Ejemplo 24: Incremento y volcado de memoria](#ejemplo-24-incremento-y-volcado-de-memoria)  
     * [Lectura del volcado desde un programa en python](#lectura-del-volcado-desde-un-programa-en-python)  
 * [Mapeo de recursos en memoria](#mapeo-de-recursos-en-memoria)  
-  * [Mapa de memoria de ejemplo de 6 bits](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-01.png)
+  * [Mapa de memoria de ejemplo de 6 bits](#mapa-de-memoria-de-ejemplo-de-6-bits)
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
