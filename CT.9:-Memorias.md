@@ -989,6 +989,8 @@ En este **vídeo** lo vemos en funcionamiento. Primero se accede a las posicione
 
 [![Click to see the youtube video](http://img.youtube.com/vi/c_NIoVIzPew/0.jpg)](https://www.youtube.com/watch?v=c_NIoVIzPew)
 
+### Implementación del mapa de memoria de 6 bits
+
 
 ### TODO
 
