@@ -952,8 +952,6 @@ Los datos leidos de esta mapa de memoria se devuelven por el **Bus de datos de s
 
 ### TODO
 
-(Dibujo CPU + mapa memoria. General)  
-(Dibujo CPU + mapa emmoria. Separación buses: DAtos, Dirección, control....  
 (Ejemplo 25: Mapa de memoria de 6 bits)  
 (Dibujo del mapa de mamoria)  
 (Circuito de ejemplo)  
