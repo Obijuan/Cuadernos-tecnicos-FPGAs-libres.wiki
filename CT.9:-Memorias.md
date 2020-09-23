@@ -85,7 +85,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
     * [Lectura del volcado desde un programa en python](#lectura-del-volcado-desde-un-programa-en-python)  
 * [Mapeo de recursos en memoria](#mapeo-de-recursos-en-memoria)  
   * [Mapa de memoria de ejemplo de 6 bits](#mapa-de-memoria-de-ejemplo-de-6-bits)
-  * [Ejemplo 25: Accediendo al mapa de memoria desde el panel web](#ejemplo-25-1-accediendo-al-mapa-de-memoria-desde-el-panel-web)  
+  * [Ejemplo 25: Accediendo al mapa de memoria desde el panel web](#ejemplo-25-accediendo-al-mapa-de-memoria-desde-el-panel-web)  
   * [Implementación del mapa de memoria de 6 bits](#implementaci%C3%B3n-del-mapa-de-memoria-de-6-bits)  
 * TODO 
 * [Conclusiones](#conclusiones)
