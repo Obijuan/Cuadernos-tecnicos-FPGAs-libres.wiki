@@ -965,6 +965,11 @@ En este mapa de memoria vemos que hay **zonas NO usadas**. Esto suele ser muy t�
 
 ### Ejemplo 25-1: Accediendo al mapa de memoria desde el panel web
 
+Este es un **ejemplo de circuito** que nos permite acceder al **mapa de memoria** anterior (direcciones de 6 bits) desde el **panel web**, y así probar y comprender cómo funciona. Primero lo probaremos y luego veremos cómo está implementado
+
+([25-Mapa-memoria-6bits.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/25-Mapa-memoria-6bits.ice))
+
+(Screenshot)
 
 
 ### TODO
