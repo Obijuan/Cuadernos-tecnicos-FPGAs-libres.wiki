@@ -939,7 +939,15 @@ Hemos visto que **una memoria** es en realidad un **conjunto de registros** a lo
 
 Esta **interfaz** se usa muchísimo para **intercambiar información** entre **dos circuitos**. Principalmente entre un **procesador** (cpu) y un **periférico**. En vez de trabajar con memoria "normal", algunas posiciones de memoria se usan para enviar datos a un periférico o leer información de él
 
-El **esquema de organización** de todas las **direcciones usadas** para acceder tanto a memoria real como a los periféricos se denomina **mapa de memoria**.
+El **esquema de organización** de todas las **direcciones usadas** para acceder tanto a memoria real como a los periféricos se denomina **mapa de memoria**. En esta figura se muestra la idea. Se dispone de un **mapa de memoria genérico**, en el que hay memoria ROM (de sólo lectura), memoria RAM (lectura y escritura) y varios periféricos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-01.png)
+
+Hay un **circuito principal** que accede a este mapa de memoria utilizando la **interfaz estándar** de la memoria: Dirección, dato a escribir y señal de write. Esta interfaz se agrupa en lo que se denominal el **bus de direcciones** (que llevan la dirección a la que se quiere acceder), el **bus de datos de entrada** (los datos a escribir) y el **bus de control** con las señales de control necesarias. En nuestras memorias sólo hemos usado la **señal write**, por lo que nuestro bus de control es de sólo una señal
+
+Los datos leidos de esta mapa de memoria se devuelven por el **Bus de datos de salida**, y son procesados por el **circuito principal**. De cara al circuito principal, **el acceso es a una memoria normal**. Sin embargo, **dependiendo de la dirección usada**, se accede a un tipo diferente de elemento. En este dibujo tenemos memoria ROM, memoria RAM y varios periféricos
+
+### Mapa de memoria de ejemplo de 6 bits
 
 ### TODO
 
