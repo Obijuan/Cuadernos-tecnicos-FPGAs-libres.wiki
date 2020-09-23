@@ -977,16 +977,19 @@ El bloque del **mapa de meoria** tiene una **interfaz** muy parecida a la de las
 
 Tiene también la **salida outp** con el valor escrito en el **puerto de salida**. Esta salida está conecatda a los **LEDs**
 
+(Pantallazo puerto salida)  
+(Pantallazo puerto de entrada)  
+(vídeo) 
 
-
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 
 ### TODO
 
-(Implementación): Usando codificadores y multiplexores
-(vídeo) 
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+(Implementación): Usando codificadores y multiplexores
+
 
 ## TODO
 * Poner panel online en LOVE-FPGA  
