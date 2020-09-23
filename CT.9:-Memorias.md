@@ -950,10 +950,18 @@ Los datos leidos de esta mapa de memoria se devuelven por el **Bus de datos de s
 
 ### Mapa de memoria de ejemplo de 6 bits
 
+Para concretar las ideas vamos a utilizar un **mapa de memoria de ejemplo**. Utilizaremos **direcciones de 6 bits**, que van desde la 0x00 hasta la 0x3F (en hexadecimal). En binario van desde la 000000 hasta la 111111. El **espacio total** direccionable es de **64 bytes**. Pero dentro de este espacio no todas las posiciones se utilizan. Este es el **esquema** del **mapa de memoria**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-02.png)
+
+Las direcciones desde la **0x00** hasta la **0x0F** están ocupadas por una **memoria ROM de 16 Bytes**. Es decir, es una **memoria de sólo lectura**. Las escrituras de datos en esa zona no tendrán efecto. A continuación hay una **memoria RAM de 8 Bytes**, que ocupa las direcciones **0x10** hasta la **0x17**. En esta memoria podemos **leer y escribir** datos
+
+En la **dirección 0x20** hay un **puerto de salida**. Es una **posición de memoria especial**, cuyo efecto es **sacar hacia el exterior** de la FPGA el dato que se haya **escrito** en ella. En nuestro ejemplo este puerto de salida lo conectaremos a los **8 LEDs** de la Alhambra II. Se trata de un puerto de lectura y escritura. Todo lo escrito en él se sacará por lo LEDs.Y todo lo que se haya escrito se podrá leer en cualquier momento
+
+Finalmente, en la **dirección 0x21** hay un **puerto de entrada**. Al leer de esta posición lo que estamos leyendo en realidad es **información que llega desde el exterior de la FPGA**. Como ejemplo, conectaremos los **pulsadores SW1** y **SW2** de la Alhambra II a este puerto. Cualquier **lectura** nos devolverá el **estado de los pulsadores**. Se trata de un **puerto de sólo lectura**: Si escribimos un valor en él, simplemente se ignora (¡¡no se puede escribir nada en los pulsadores!!)
+
 ### TODO
 
-(Ejemplo 25: Mapa de memoria de 6 bits)  
-(Dibujo del mapa de mamoria)  
 (Circuito de ejemplo)  
   * Ejemplo 25-0: Meter dos bloques: uno de la parte del panel y otra del mapa de memoria entero
 (Pantallazo)  
