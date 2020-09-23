@@ -87,6 +87,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
   * [Mapa de memoria de ejemplo de 6 bits](#mapa-de-memoria-de-ejemplo-de-6-bits)
   * [Ejemplo 25: Accediendo al mapa de memoria desde el panel web](#ejemplo-25-accediendo-al-mapa-de-memoria-desde-el-panel-web)  
   * [Implementación del mapa de memoria de 6 bits](#implementaci%C3%B3n-del-mapa-de-memoria-de-6-bits)  
+    * [Ejemplo 25-1: Memoria ROM](#ejemplo-25-1-memoria-rom)
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
