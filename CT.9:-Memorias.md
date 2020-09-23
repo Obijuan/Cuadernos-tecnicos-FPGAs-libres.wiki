@@ -85,7 +85,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
     * [Lectura del volcado desde un programa en python](#lectura-del-volcado-desde-un-programa-en-python)  
 * [Mapeo de recursos en memoria](#mapeo-de-recursos-en-memoria)  
   * [Mapa de memoria de ejemplo de 6 bits](#mapa-de-memoria-de-ejemplo-de-6-bits)
-  * [Ejemplo 25-1: Accediendo al mapa de memoria desde el panel web](#ejemplo-25-1-accediendo-al-mapa-de-memoria-desde-el-panel-web)  
+  * [Ejemplo 25: Accediendo al mapa de memoria desde el panel web](#ejemplo-25-1-accediendo-al-mapa-de-memoria-desde-el-panel-web)  
   * [Implementación del mapa de memoria de 6 bits](#implementaci%C3%B3n-del-mapa-de-memoria-de-6-bits)  
 * TODO 
 * [Conclusiones](#conclusiones)
@@ -964,7 +964,7 @@ Finalmente, en la **dirección 0x21** hay un **puerto de entrada**. Al leer de e
 
 En este mapa de memoria vemos que hay **zonas NO usadas**. Esto suele ser muy típico. Se dejan **reservadas para futuros usos**: mapeo de periféricos nuevos, o ampliación de memoria. Como en esas posiciones no hay nada, **tanto las escrituras como las lecturas no tendrán ningún efecto**
 
-### Ejemplo 25-1: Accediendo al mapa de memoria desde el panel web
+### Ejemplo 25: Accediendo al mapa de memoria desde el panel web
 
 Este es un **ejemplo de circuito** que nos permite acceder al **mapa de memoria** anterior (direcciones de 6 bits) desde el **panel web**, y así probar y comprender cómo funciona. Primero lo probaremos y luego veremos cómo está implementado
 
@@ -992,14 +992,27 @@ En este **vídeo** lo vemos en funcionamiento. Primero se accede a las posicione
 
 ### Implementación del mapa de memoria de 6 bits
 
-![]()
+Para implementar el **mapa de memoria** se utilizan **comparadores**, **codificadores**, **multiplexores**, **registros** y **las memorias**. Los **comparadores** se usan para **detectar** a qué **zona del mapa de memoria** se está accediendo: ROM, RAM, puerto de salida ó puerto de entrada. El **codificador** convierte esta información en un **número** que indica la zona: **0** es la **ROM**, **1** es la **RAM**, **2** es el **puerto de salida** y **3** es el **puerto de entrada**
+
+El **multiplexor** se usa para seleccionar de dónde viene el dato leido y devolverlo por el **bus de datos de salida**. Los **registros** de 8 bits los empleamos para implementar los puertos, tanto de entrada como de salida
+
+El **circuito completo**, que se encuentra **dentro del bloque** del mapa de memoria del ejemplo 25, es este:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-06.png)
+
+En las siguientes secciones se explica todo con más detalle, implementando el mapa de memoria incrementalmente
+
+#### Ejemplo 25-1: Memoria ROM
+
 
 
 ### TODO
 
 
 
-(Implementación): Usando codificadores y multiplexores
+(Ejemplo 25-2: Memoria RAM)  
+(Ejemplo 25-3: Puerto de salida)  
+(Ejemplo 25-4: Puerot de entrada)  
 
 
 ## TODO
