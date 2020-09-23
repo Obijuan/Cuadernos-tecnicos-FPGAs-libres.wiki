@@ -977,8 +977,14 @@ El bloque del **mapa de meoria** tiene una **interfaz** muy parecida a la de las
 
 Tiene también la **salida outp** con el valor escrito en el **puerto de salida**. Esta salida está conecatda a los **LEDs**
 
-(Pantallazo puerto salida)  
-(Pantallazo puerto de entrada)  
+En este **pantallazo** se muestra el estado de la placa una vez que se ha escrito el **valor 0xA8** en el **puerto de salida** (0x20). Vemos que en los **LEDs** se puede ver el valor escrito. En los interruptores de la dirección está la dirección 0x20 (100000). En los **LEDs virtuales** vemos también el valor escrito: 0xA8, ya que es un puerto de lectura/escritura
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-04.png)
+
+En este otro pantallazo se está accediendo al **puerto de entrada**, en la **dirección 0x21**. Como se está apretando el **pulsador SW1** el valor leído es 0x02. Se puede ver que ell bit 1 (LED virtual "G") del panel está activado, y el resto a 0
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-05.png)
+
 (vídeo) 
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
