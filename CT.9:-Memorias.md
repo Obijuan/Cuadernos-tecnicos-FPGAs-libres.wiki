@@ -1020,11 +1020,10 @@ El dato que sale del mapa de memoria sólo es **válido** si estamos accediendo 
 
 Si quisiéramos que la ROM estuviese mapeada en otra dirección, por ejemplo en las direcciones 0x20 - 0x2F, utilizaríamos el valor 2'b10 en el comparador (bloque 2)
 
+#### Ejemplo 25-2: Añadiendo la memoria RAM al mapa
+
 ### TODO
 
-
-
-(Ejemplo 25-2: Memoria RAM)  
 (Ejemplo 25-3: Puerto de salida)  
 (Ejemplo 25-4: Puerot de entrada)  
 
