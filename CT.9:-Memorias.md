@@ -969,7 +969,7 @@ Este es un **ejemplo de circuito** que nos permite acceder al **mapa de memoria*
 
 ([25-Mapa-memoria-6bits.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/25-Mapa-memoria-6bits.ice))
 
-(Screenshot)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-03.png)
 
 
 ### TODO
