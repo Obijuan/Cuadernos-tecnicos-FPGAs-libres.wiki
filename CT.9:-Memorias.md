@@ -1005,12 +1005,20 @@ En las siguientes secciones se explica todo con más detalle, implementando el m
 
 #### Ejemplo 25-1: Memoria ROM
 
-Comenzamos añadiendo al mapa de memoria sólo la **memoria ROM**. El mapa de memoria completo tiene **direcciones de 6 bits**. Es decir, un tamaño total de **64 bytes** (2 elevado a 6). La ROM tiene un tamaño de **16 Bytes**: utiliza **direcciones de 4 bits**. Los dos bits de mayor peso, hasta llegar a 6, nos indican **el bloque de 16 bytes** en el que se situará la ROM
+Comenzamos añadiendo al mapa de memoria sólo la **memoria ROM**. El mapa de memoria completo tiene **direcciones de 6 bits**. Es decir, un tamaño total de **64 bytes** (2 elevado a 6). La ROM tiene un tamaño de **16 Bytes**: utiliza **direcciones de 4 bits**. Los **dos bits de mayor peso**, hasta llegar a 6, nos indican **el bloque de 16 bytes** en el que se situará la ROM
 
-En total, el mapa de memoria lo podemos descomponer en 4 bloques de 16 bytes (4 * 16 = 64). Cada bloque tiene número igual a sus dos bits de mayor peso: El bloque 00, 01, 10 y 11. Queremos situar la ROM en el **bloque 0**, para que se encuentre mapeado entre las **direcciones 0x00 - 0x0F** (000000 - 001111 en binario). Es el bloque 0. Es decir, que cuando los **dos bits de mayor peso** son **0** signfica que estamos accediendo al bloque de la ROM. Esa será la condición que utilizaremos para saber si estamos accediendo a la ROM
+En total, el mapa de memoria lo podemos **descomponer** en **4 bloques** de 16 bytes (4 * 16 = 64). Cada bloque tiene número igual a sus dos bits de mayor peso: El bloque 00, 01, 10 y 11. Queremos situar la ROM en el **bloque 0**, para que se encuentre mapeado entre las **direcciones 0x00 - 0x0F** (000000 - 001111 en binario). Es el bloque 0. Es decir, que cuando los **dos bits de mayor peso** son **0** signfica que estamos accediendo al bloque de la ROM. Esa será la condición que utilizaremos para saber si estamos accediendo a la ROM
 
+Este es el **circuito**:
 
+([25-1-Mapa-memoria-6bits-ROM.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/25-1-Mapa-memoria-6bits-ROM.ice))
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-07.png)
 
+Mediante un **comparador de 2 bits** se comprueba que el **número del bloque** al que se accede es el **0**. En ese caso se activa la **señal cs_rom **(chip select rom) para indicar que se está accediendo a la ROM. Los 4 bits de menor peso de la dirección se llevan a la entrada de dirección de la memoria.  Como queremos que sea de **sólo lectura**, conectamos un **0** a su **entrada write**: será imposible escribir nada
+
+El dato que sale del mapa de memoria sólo es **válido** si estamos accediendo a la ROM. En caso contario se saca un **0.** Esto se hace con una **puerta AND de habilitación**, usando la señal cs_rom
+
+Si quisiéramos que la ROM estuviese mapeada en otra dirección, por ejemplo en las direcciones 0x20 - 0x2F, utilizaríamos el valor 2'b10 en el comparador (bloque 2)
 
 ### TODO
 
