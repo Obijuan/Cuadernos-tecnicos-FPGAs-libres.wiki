@@ -86,6 +86,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
 * [Mapeo de recursos en memoria](#mapeo-de-recursos-en-memoria)  
   * [Mapa de memoria de ejemplo de 6 bits](#mapa-de-memoria-de-ejemplo-de-6-bits)
   * [Ejemplo 25-1: Accediendo al mapa de memoria desde el panel web](#ejemplo-25-1-accediendo-al-mapa-de-memoria-desde-el-panel-web)  
+  * [Implementación del mapa de memoria de 6 bits](#implementaci%C3%B3n-del-mapa-de-memoria-de-6-bits)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
@@ -990,6 +991,8 @@ En este **vídeo** lo vemos en funcionamiento. Primero se accede a las posicione
 [![Click to see the youtube video](http://img.youtube.com/vi/c_NIoVIzPew/0.jpg)](https://www.youtube.com/watch?v=c_NIoVIzPew)
 
 ### Implementación del mapa de memoria de 6 bits
+
+![]()
 
 
 ### TODO
