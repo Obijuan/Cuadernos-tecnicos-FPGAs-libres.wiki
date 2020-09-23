@@ -960,6 +960,12 @@ En la **dirección 0x20** hay un **puerto de salida**. Es una **posición de mem
 
 Finalmente, en la **dirección 0x21** hay un **puerto de entrada**. Al leer de esta posición lo que estamos leyendo en realidad es **información que llega desde el exterior de la FPGA**. Como ejemplo, conectaremos los **pulsadores SW1** y **SW2** de la Alhambra II a este puerto. Cualquier **lectura** nos devolverá el **estado de los pulsadores**. Se trata de un **puerto de sólo lectura**: Si escribimos un valor en él, simplemente se ignora (¡¡no se puede escribir nada en los pulsadores!!)
 
+En este mapa de memoria vemos que hay **zonas NO usadas**. Esto suele ser muy típico. Se dejan **reservadas para futuros usos**: mapeo de periféricos nuevos, o ampliación de memoria. Como en esas posiciones no hay nada, **tanto las escrituras como las lecturas no tendrán ningún efecto**
+
+### Ejemplo 25-1: Accediendo al mapa de memoria desde el panel web
+
+
+
 ### TODO
 
 (Circuito de ejemplo)  
