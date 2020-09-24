@@ -20,13 +20,13 @@ Todos los ejemplos se han probado con [Icestudio nightly-build 0.5.1n200523-dev]
 
 # Colección
 
-* [LOVE-FPGA-Collection-0.1.0.zip](https://github.com/FPGAwars/LOVE-FPGA-Collection/archive/v0.1.0.zip): Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/LOVE-FPGA-Collection/releases)
+* iceMem-Collection-0.1.0.zip: Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/iceMem/releases)
 
 # Ejemplos 
 
-Todos los **ejemplos** de este cuaderno técnico están accesibles desde el menú **Archivo/Ejemplos/CT8-Examples** de Icestudio, una vez instalada y selecciona la [colección LOVE-FPGA](https://github.com/FPGAwars/LOVE-FPGA-Collection)
+Todos los **ejemplos** de este cuaderno técnico están accesibles desde el menú **Archivo/Ejemplos/CT9-Examples** de Icestudio, una vez instalada y selecciona la [colección iceMem](https://github.com/FPGAwars/iceMem)
 
-También los podrás encontrar en el [repositorio de este cuaderno ténico](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT8-componentes-virtuales/Examples)
+También los podrás encontrar en el [repositorio de este cuaderno técnico](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT9-Memorias/Examples)
 
 # Contenido
 
