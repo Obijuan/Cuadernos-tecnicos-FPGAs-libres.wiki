@@ -1044,6 +1044,10 @@ Por último, usamos un **multiplexor de 2 a 1** para devolver por el **bus de sa
 
 #### Ejemplo 25-3: Añadiendo un puerto de salida al mapa
 
+Añadiremos un **puerto de salida** de **1 byte** al nuestro mapa, y lo situaremos por ejemplo en la **dirección 0x20**. La salida de este pueto la conectamos a los LEDs para comprobar que efectivamente estamos enviando información hacia el exterior. El circuito completo está en este fichero: [25-3-Mapa-memoria-6bits-ROM-RAM-OUTP.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/25-3-Mapa-memoria-6bits-ROM-RAM-OUTP.ice). Comentaremos las partes nuevas que hay que **añadir** a nuestro ejemplo anterior para disponer del puerto de salida
+
+
+
 ### TODO
 
 (Ejemplo 25-4: Puerto de entrada)  
