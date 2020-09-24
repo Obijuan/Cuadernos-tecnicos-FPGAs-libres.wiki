@@ -90,6 +90,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
     * [Ejemplo 25-1: Memoria ROM](#ejemplo-25-1-memoria-rom)
     * [Ejemplo 25-2: Añadiendo la memoria RAM al mapa](#ejemplo-25-2-a%C3%B1adiendo-la-memoria-ram-al-mapa)  
     * [Ejemplo 25-3: Añadiendo un puerto de salida al mapa](#ejemplo-25-3-a%C3%B1adiendo-un-puerto-de-salida-al-mapa)
+    * [Ejemplo 25-4: Añadiendo un puerto de entrada al mapa](#ejemplo-25-4-a%C3%B1adiendo-un-puerto-de-entrada-al-mapa)  
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
