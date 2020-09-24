@@ -99,10 +99,11 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
 
 Empezaremos nuestro viaje desde lo más básico: el **biestable D**. Ya lo conocemos y sabemos usar, pero lo utilizaremos como **punto de partida** para ir construyendo **los registros** y las **memorias** a partir de él. Al fin y al cabo, las memorias no son más que elementos que nos permite **almacenar bits** de forma **organizada**. Y la unidad mínima de almacenamiento es el Biestable D, que guarda **un bit de información**
 
+(TODO:Dibujo: Biestable D, registro de 1 bit, Registro de N bits, Banco de registros, Memoria síncrona)
+
 Aprenderemos a usar las **señales de interfaz** de las memorias: **dirección**, **dato de entrada**, **señal de escritura** y **dato de salida**. Esta interfaz es muy importante. No sólo sirve para almacenar datos en las memorias y luego recuperarlos, sino que se ha convertido en una **manera estándar** de comunicar unos circuitos con otros. Por ejemplo, la comunicación entre un procesador y sus periféricos se realiza normalmente mediante el **mapeado de recursos**, que usa esta misma interfaz de acceso a memoria
 
-
-
+Este cuaderno técnico es **muy práctico**. Haremos circuitos desde el principio para comprener el funcionamiento de los elementos presentados, e ir asimilando de forma práctica los conceptos. Para trabajar más fácilmente con las memorias, utilizaremos un **panel web** con **componentes virtuales**
 
 ## Panel de pruebas
 
