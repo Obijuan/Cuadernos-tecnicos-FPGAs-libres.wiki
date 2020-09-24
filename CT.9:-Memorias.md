@@ -1063,6 +1063,15 @@ El volcado del dato por el **bus de salida** (dout) se hace a través de un **mu
 
 #### Ejemplo 25-4: Añadiendo un puerto de entrada al mapa
 
+Por último añadimos un **puerto de entrada de 8 bits**, situado en la **dirección 0x21**, justo a continuación del puerto de lectura. El **ejemplo completo** está en este fichero: [25-4-Mapa-memoria-6bits-ROM-RAM-OUTP-INP.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/25-4-Mapa-memoria-6bits-ROM-RAM-OUTP-INP.ice)
+
+Al ser un elmento de 1 byte, necesitamos usar los 6 bits para saber si se está accediendo a él o no. Utilizamos un **comparador de 6 bits** para comparar la dirección de acceso con la dirección del puerto (0x21). Si se accede a esa dirección, se activa la **señal cs_inp**. El puerto se implementa mediante un **registro de 8 bits** que **captura los datos de entrada** cuando se **activa la señal cs_imp**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-14.png)
+
+Los datos de entrada son genéricos. En este **ejemplo** lo que se lee son los **dos pulsadores de la placa Alhambra II**, y se sitúan en los **bits 0** y **1** del puerto. El resto de bits del puerto se dejan a 0 (todas las lecturas tendrán 0 en los bits 7 - 2)
+
+
 
 ### TODO
 
