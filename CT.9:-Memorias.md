@@ -1015,13 +1015,15 @@ Este es el **circuito**:
 ([25-1-Mapa-memoria-6bits-ROM.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/25-1-Mapa-memoria-6bits-ROM.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-07.png)
 
-Mediante un **comparador de 2 bits** se comprueba que el **número del bloque** al que se accede es el **0**. En ese caso se activa la **señal cs_rom **(chip select rom) para indicar que se está accediendo a la ROM. Los 4 bits de menor peso de la dirección se llevan a la entrada de dirección de la memoria.  Como queremos que sea de **sólo lectura**, conectamos un **0** a su **entrada write**: será imposible escribir nada
+Mediante un **comparador de 2 bits** se comprueba que el **número del bloque** al que se accede es el **0**. En ese caso se activa la **señal cs_rom** (chip select rom) para indicar que se está accediendo a la ROM. Los 4 bits de menor peso de la dirección se llevan a la entrada de dirección de la memoria.  Como queremos que sea de **sólo lectura**, conectamos un **0** a su **entrada write**: será imposible escribir nada
 
 El dato que sale del mapa de memoria sólo es **válido** si estamos accediendo a la ROM. En caso contario se saca un **0.** Esto se hace con una **puerta AND de habilitación**, usando la señal cs_rom
 
 Si quisiéramos que la ROM estuviese mapeada en otra dirección, por ejemplo en las direcciones 0x20 - 0x2F, utilizaríamos el valor 2'b10 en el comparador (bloque 2)
 
 #### Ejemplo 25-2: Añadiendo la memoria RAM al mapa
+
+Añadiremos al mapa anterior la **memoria RAM de 8 Bytes**, situada en las direcciones 0x10 - 0x17 (010000 - 010111). El circuito completo está en este archivo: [](), pero mostraremos aquí **sólo los cambios** que hay que hacer en el circuito anterior
 
 ### TODO
 
