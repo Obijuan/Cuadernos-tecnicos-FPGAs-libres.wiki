@@ -34,6 +34,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)
+* [Panel de pruebas](#panel-de-pruebas)  
 * [Del bit al registro](#del-bit-al-registro)
   * [El ladrillo básico: Biestable D](#el-ladrillo-b%C3%A1sico-biestable-d)  
   * [Registro de 1 bit](#registro-de-1-bit)  
