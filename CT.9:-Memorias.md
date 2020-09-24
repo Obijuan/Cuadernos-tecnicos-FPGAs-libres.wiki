@@ -1119,17 +1119,16 @@ TODO
 
 # Enlaces
 
+* [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
+* [Icestudio, Nigthly builds](https://icestudio.io/)
 * [Colección iceMem](https://github.com/FPGAwars/iceMem). Colección de Icestudio con registros y memorias
 * [Cuaderno ténico 8: Entrada y Salida de bits con componentes virtuales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales)
-* [Tutorial 28: Biestables de datos y cambio](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-28:-Biestables-de-datos-y-cambio)
-
 * [LOVE-FPGA: Paneles y componentes virtuales](https://github.com/FPGAwars/LOVE-FPGA/wiki)
 * [Colección LOVE-FPGA](https://github.com/FPGAwars/LOVE-FPGA-Collection)
-* [VideoBlogl Capítulo 37: WebSerial y FPGAs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-37:-Webserial-y-FPGAs)
-* [Icestudio, Nigthly builds](https://icestudio.io/)
+* [Tutorial 28: Biestables de datos y cambio](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-28:-Biestables-de-datos-y-cambio)
+
 * [Jedi Collection](https://github.com/FPGAwars/Collection-Jedi)
 * [STDIO Collection](https://github.com/FPGAwars/Collection-stdio)
-* [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
 * [VideoBlog: Píldoras de conocimiento](https://github.com/Obijuan/videoblog/wiki)
 * [Tutorial 4: Mi primer circuito. Encendiendo un LED](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-4:-Mi-primer-circuito.-Encendiendo-un-led)
 * [Tutorial 6: Bombeando bits](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-6:-Bombeando-bits)
