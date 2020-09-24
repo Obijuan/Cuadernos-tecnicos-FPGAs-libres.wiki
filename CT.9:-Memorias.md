@@ -97,7 +97,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
 
 ## Introducción
 
-Empezaremos nuestro viaje desde lo más básico: el **biestable D**. Ya lo conocemos y sabemos usar, pero lo utilizaremos como **punto de partida** para ir construyendo **los registros** y las **memorias** a partir de él. Al fin y al cabo, las memorias no son más que elementos que nos permite **almacenar bits** de forma **organizada**. Y la unidad mínima de almacenamiento es el Biestable D, que guarda **un bit de información**
+Empezaremos nuestro viaje desde lo más básico: el **biestable D**. Ya lo conocemos y sabemos usar, pero lo utilizaremos como **punto de partida** para ir construyendo **los registros** y las **memorias** a partir de él. Al fin y al cabo, las memorias no son más que elementos que nos permite **almacenar bits** de forma **organizada**. Y la unidad mínima de almacenamiento es el **Biestable D**, que guarda **un bit de información**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Intro-01.png)
 
