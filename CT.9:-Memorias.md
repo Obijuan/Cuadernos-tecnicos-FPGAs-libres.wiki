@@ -125,6 +125,8 @@ En cada **ejemplo** se detalla el uso de los **interruptores**, **pulsadores** y
 
 Los **circuitos digitales**, por muy complejos que sean, se construyen a patir de **tres tipos** de elementos: **cables**, **puertas lógicas** y **biestables**. Los **cables** son los que conectan todos los elmentos entre sí, y permiten que los bits circulen de unos a otros. Las **puertas lógicas** son las que **modifican** los bits y los **combinan** para obtener otros nuevos como resultado. Los **biestables** son los elementos que **almacenan bits**, de manera que podemos recordar qué ocurrió en el pasado
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Intro-02.png)
+
 ### El ladrillo básico: Biestable D
 
 El biestable **más básico** es el **biestable D**. Es el **ladrillo** con el que se pueden construir el resto de elementos de almacenamiento: registros, bancos y memorias. Ya lo conocemos del [Tutorial 28: Biestables de datos y cambio](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-28:-Biestables-de-datos-y-cambio). En la **colección Jedi** lo reconocemos por el símbolo de la **chincheta**:
