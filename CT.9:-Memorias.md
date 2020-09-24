@@ -89,6 +89,7 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
   * [Implementación del mapa de memoria de 6 bits](#implementaci%C3%B3n-del-mapa-de-memoria-de-6-bits)  
     * [Ejemplo 25-1: Memoria ROM](#ejemplo-25-1-memoria-rom)
     * [Ejemplo 25-2: Añadiendo la memoria RAM al mapa](#ejemplo-25-2-a%C3%B1adiendo-la-memoria-ram-al-mapa)  
+    * [Ejemplo 25-3: Añadiendo un puerto de salida al mapa](#ejemplo-25-3-a%C3%B1adiendo-un-puerto-de-salida-al-mapa)
 * TODO 
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
@@ -1041,11 +1042,11 @@ Por último, usamos un **multiplexor de 2 a 1** para devolver por el **bus de sa
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-10.png)
 
-#### Ejemplo 25-3: Añadiendo un pueto de salida al mapa
+#### Ejemplo 25-3: Añadiendo un puerto de salida al mapa
 
 ### TODO
 
-(Ejemplo 25-4: Puerot de entrada)  
+(Ejemplo 25-4: Puerto de entrada)  
 
 
 ## TODO
