@@ -1071,9 +1071,13 @@ Al ser un elmento de 1 byte, necesitamos usar los 6 bits para saber si se está 
 
 Los datos de entrada son genéricos. En este **ejemplo** lo que se lee son los **dos pulsadores de la placa Alhambra II**, y se sitúan en los **bits 0** y **1** del puerto. El resto de bits del puerto se dejan a 0 (todas las lecturas tendrán 0 en los bits 7 - 2)
 
+Como en esta mapa final tenemos 4 zonas, en el **codificador** asignamos el número 3 a este puerto. Tenemos así las siguientes asignaciones: 0 ROM, 1 RAM, 2 Puerto de salida y 3 para el puerto de entrada. Este número de 2 bits está en la **señal Sel**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-15.png)
 
-### TODO
+Y lo mismo para el **multiplexor** de acceso al **bus de salida**: Simplemente añadimos a la entrada i3 la salida del registro del puerto de entrada
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-16.png)
 
 
 ## TODO
