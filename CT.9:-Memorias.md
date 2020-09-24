@@ -104,6 +104,8 @@ TODO
 
 ## Panel de pruebas
 
+URL: [Panel de pruebas](https://fpgawars.github.io/LOVE-FPGA/Releases/v0.1.0/CT9/panel.html)
+
 ## Del Bit al registro
 
 Los **circuitos digitales**, por muy complejos que sean, se construyen a patir de **tres tipos** de elementos: **cables**, **puertas lógicas** y **biestables**. Los **cables** son los que conectan todos los elmentos entre sí, y permiten que los bits circulen de unos a otros. Las **puertas lógicas** son las que **modifican** los bits y los **combinan** para obtener otros nuevos como resultado. Los **biestables** son los elementos que **almacenan bits**, de manera que podemos recordar qué ocurrió en el pasado
