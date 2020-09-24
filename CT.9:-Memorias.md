@@ -2,13 +2,11 @@
 
 # Descripción
 
-TODO
-
-Las memorias son importantísimas. Es el lugar donde almacenamos grandes cantidades de información y datos para que otros circuitos, como los procesadores, los puedan usar y crear nuevos datos a partir de ellos
+Las memorias son **importantísimas**. Es el lugar donde almacenamos grandes cantidades de información y datos para que otros circuitos, como los procesadores, los puedan usar y crear nuevos datos a partir de ellos
 
 # Vídeo
 
-TODO
+Pendiente de hacer
 
 * **Fecha**: 
 
@@ -18,7 +16,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 # Icestudio
 
-Todos los ejemplos se han probado con [Icestudio nightly-build 0.5.1n200403](https://icestudio.io/#lk-download). Usa esta versión o superior
+Todos los ejemplos se han probado con [Icestudio nightly-build 0.5.1n200523-dev](https://icestudio.io/#lk-download). Usa esta versión o superior
 
 # Colección
 
