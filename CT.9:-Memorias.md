@@ -1023,7 +1023,15 @@ Si quisiéramos que la ROM estuviese mapeada en otra dirección, por ejemplo en 
 
 #### Ejemplo 25-2: Añadiendo la memoria RAM al mapa
 
-Añadiremos al mapa anterior la **memoria RAM de 8 Bytes**, situada en las direcciones 0x10 - 0x17 (010000 - 010111). El circuito completo está en este archivo: [](), pero mostraremos aquí **sólo los cambios** que hay que hacer en el circuito anterior
+Añadiremos al mapa anterior la **memoria RAM de 8 Bytes**, situada en las direcciones 0x10 - 0x17 (010000 - 010111). El circuito completo está en este archivo: [25-2-Mapa-memoria-6bits-ROM-RAM.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/25-2-Mapa-memoria-6bits-ROM-RAM.ice), pero mostraremos aquí **sólo los cambios** que hay que hacer en el circuito anterior
+
+La memoria a colocar en el mapa es de **8 bytes** (tiene 3 bits de direcciones), pero las direcciones del mapa de memoria son de 6 bits. Los 3 bits de mayor peso nos dividen los 64 bytes del mapa de memoria completo en 8 bloques de 8 bytes (8 * 8 = 64). Desde el bloque 0 hasta el bloque 7. Nosotros queremos colocar la RAM a partir de la dirección 0x10, que es el bloque 2 (010). Por tanto, se divide la dirección en **dos campos de 3 bits**, uno para indicar el **bloque 2**, y otro con la **dirección** a la que acceder **dentro de ese bloque**
+
+Utilizamos un **comparador de 3 bits** para comprobar si el **bloque es el 2**, y activar la **señal cs_ram** Esta señal nos indica que se está accediendo a la zona de la RAM, y permanece a 0 en caso contrario
+
+La RAM es de **lectura/escritura**. La escritura sólo se realiza si llega un pulso por la **señal write** Y la **señal cs_ram está activada**. En ese caso se almacena en la dirección indicada por addr[2:0] el dato  recibido por **din**
+
+(Screenshot)
 
 ### TODO
 
