@@ -1050,7 +1050,16 @@ Como el **puerto es de 1 byte**, puede estar situado en cualquiera de las 64 pos
 
 El puerto en sí se implementa mediante un **registro de 8 bits**. La escritura en el puerto sólo se realiza si llega un **pulso** por la **señal de write** y la **señal cs_outp está activa.** En ese caso **el dato se guarda en el registro**. Y además se saca por los **LEDs** para comprobar que la escritura es correcta
 
-(Pantallazo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-11.png)
+
+Como en este nuevo mapa tenemos **3 zonas**, hay utilizar un **codificador de 4 a 2**, que devuelve un número de 2 bits por Sel con el número de la zona accedida: 0 para la ROM, 1 para la RAM y 2 para el puerto de salida. La cuarta entrada del codificador se pone a 0. La **señal Sel** sólo es válida si **valid es 1**. En caso contrario, cuando **valid es 0**, significa que se está accediendo a una **zona fuera del mapa de memoria**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-12.png)
+
+El volcado del dato por el **bus de salida** (dout) se hace a través de un **multiplexor de 4 a 1**, utilizando una **puerta AND de validación** que devuelve 0 cuando se accede a una zona fuera del mapa
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-13.png)
+
 
 ### TODO
 
