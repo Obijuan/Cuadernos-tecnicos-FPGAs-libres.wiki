@@ -1083,10 +1083,6 @@ Y lo mismo para el **multiplexor** de acceso al **bus de salida**: Simplemente a
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-16.png)
 
-
-## TODO
-* Poner panel online en LOVE-FPGA  
-
 ## Conclusiones
 
 TODO
