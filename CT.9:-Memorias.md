@@ -108,8 +108,7 @@ En muchos de los **ejemplos** de este cuaderno ténico utilizaremos [este panel 
 
 * [Panel web de pruebas para las memorias](https://fpgawars.github.io/LOVE-FPGA/Releases/v0.1.0/CT9/panel.html)
 
-
-[CT8](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales)
+El uso de los **paneles web** y los **componetes virtuales** está descrito en el [Cuadernot ténico 8: Entrada y Salida de bits con componentes virtuales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales)
 
 ## Del Bit al registro
 
@@ -1108,6 +1107,8 @@ TODO
 * Nand2Tetris
 
 # Enlaces
+
+* [Cuaderno ténico 8: Entrada y Salida de bits con componentes virtuales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales)
 
 * [LOVE-FPGA: Paneles y componentes virtuales](https://github.com/FPGAwars/LOVE-FPGA/wiki)
 * [Colección LOVE-FPGA](https://github.com/FPGAwars/LOVE-FPGA-Collection)
