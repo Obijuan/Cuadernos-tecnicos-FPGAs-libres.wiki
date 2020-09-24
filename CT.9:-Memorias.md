@@ -101,7 +101,7 @@ Empezaremos nuestro viaje desde lo más básico: el **biestable D**. Ya lo conoc
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Intro-01.png)
 
-Aprenderemos a usar las **señales de interfaz** de las memorias: **dirección**, **dato de entrada**, **señal de escritura** y **dato de salida**. Esta interfaz es muy importante. No sólo sirve para almacenar datos en las memorias y luego recuperarlos, sino que se ha convertido en una **manera estándar** de comunicar unos circuitos con otros. Por ejemplo, la comunicación entre un procesador y sus periféricos se realiza normalmente mediante el **mapeado de recursos**, que usa esta misma interfaz de acceso a memoria
+Aprenderemos a usar las **señales de interfaz** de las memorias: **dirección**, **dato de entrada**, **señal de escritura** y **dato de salida**. Esta interfaz es muy importante. No sólo sirve para almacenar datos en las memorias y luego recuperarlos, sino que se ha convertido en una **manera estándar** de comunicar unos circuitos con otros. Por ejemplo, la comunicación entre un **procesador** y sus **periféricos** se realiza normalmente mediante el **mapeado de recursos**, que usa esta misma interfaz de acceso a memoria
 
 Este cuaderno técnico es **muy práctico**. Haremos circuitos desde el principio para comprener el funcionamiento de los elementos presentados, e ir asimilando de forma práctica los conceptos. Para trabajar más fácilmente con las memorias, utilizaremos un **panel web** con **componentes virtuales**
 
