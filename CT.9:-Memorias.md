@@ -1060,10 +1060,10 @@ El volcado del dato por el **bus de salida** (dout) se hace a través de un **mu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-13.png)
 
+#### Ejemplo 25-4: Añadiendo un puerto de entrada al mapa
+
 
 ### TODO
-
-(Ejemplo 25-4: Puerto de entrada)  
 
 
 ## TODO
