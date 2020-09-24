@@ -1041,11 +1041,10 @@ Por último, usamos un **multiplexor de 2 a 1** para devolver por el **bus de sa
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-10.png)
 
-
+#### Ejemplo 25-3: Añadiendo un pueto de salida al mapa
 
 ### TODO
 
-(Ejemplo 25-3: Puerto de salida)  
 (Ejemplo 25-4: Puerot de entrada)  
 
 
