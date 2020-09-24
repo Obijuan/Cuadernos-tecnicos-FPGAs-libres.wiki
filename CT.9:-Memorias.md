@@ -117,7 +117,7 @@ Este es el **panel** que usaremos:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/panel-01.png)
 
-Tiene **8 interruptores** para introducir **direcciones de memorias**, otros **8** para introducir los **datos a grabar** y **4 interruptores auxiliares**, para otros usos, según el ejemplo. Además hay **4 pulsadores genéricos**, usados para realizar **diferentes acciones** según el **ejemplo**. Y finalmente hay **16 LEDs virtuales** para mostrar las salidas. Uno pensado para las **direcciones**, aunque su uso depende del circuito de ejemplo y **8** para mostrar los **datos de salida de la memoria**
+Tiene **8 interruptores** para introducir **direcciones de memoria**, otros **8** para introducir los **datos a grabar** y **4 interruptores auxiliares**, para otros usos, según el ejemplo. Además hay **4 pulsadores genéricos**, usados para realizar **diferentes acciones** según el **ejemplo**. Y finalmente hay **16 LEDs virtuales** para mostrar las salidas. Uno pensado para las **direcciones**, aunque su uso depende del circuito de ejemplo y **8** para mostrar los **datos de salida de la memoria**
 
 En cada **ejemplo** se detalla el uso de los **interruptores**, **pulsadores** y **LEDs**
 
