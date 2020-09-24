@@ -1,5 +1,4 @@
-(En construcción...)
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Portada/CT9-portada.png)
 
 # Descripción
 
