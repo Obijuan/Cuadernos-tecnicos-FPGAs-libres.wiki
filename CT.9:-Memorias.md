@@ -104,7 +104,12 @@ TODO
 
 ## Panel de pruebas
 
-URL: [Panel de pruebas](https://fpgawars.github.io/LOVE-FPGA/Releases/v0.1.0/CT9/panel.html)
+En muchos de los **ejemplos** de este cuaderno ténico utilizaremos [este panel web de prueba](https://fpgawars.github.io/LOVE-FPGA/Releases/v0.1.0/CT9/panel.html) para aprender el **funcionamiento de las memorias**:
+
+* [Panel web de pruebas para las memorias](https://fpgawars.github.io/LOVE-FPGA/Releases/v0.1.0/CT9/panel.html)
+
+
+[CT8](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales)
 
 ## Del Bit al registro
 
