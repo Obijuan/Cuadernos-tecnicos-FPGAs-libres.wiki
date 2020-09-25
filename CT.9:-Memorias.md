@@ -184,7 +184,7 @@ Es el mismo circuito del ejemplo 1: un registro de 1 bit que captura el dato que
 ([01-Reg-1bit-01.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/01-Reg-1bit-01.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-1bit-05.png)
 
-En este **pantallazo** se muestra el **estado del panel** y de la **placa** cuando se acaba de capturar el bit 1 en el registro
+En este **pantallazo** se muestra el **estado del panel** y de la **placa** cuando se acaba de capturar un 1 en el registro
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-1bit-06.png)
 
