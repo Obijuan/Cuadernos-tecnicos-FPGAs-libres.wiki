@@ -179,7 +179,7 @@ Cuando **load** se pone a **1**, se selecciona el bit *data* para su captura al 
 
 ### Ejemplo 2: Registro de 1 Bit y panel web
 
-Es el mismo circuito del ejemplo 1: un registro de 1 bit que captura el dato que le llega por la entrada. Pero ahora se utilizan **elementos del panel web** de prueba. El **interruptor "q"** selecciona el dato a cargar y el **pulsador "Q"** realiza la captura. La salida del registro se muestra por el **LED "h"**, y su entrada por el **LED "a"**
+Es el mismo circuito del ejemplo 1: un registro de 1 bit que captura el dato que le llega por la entrada. Pero ahora se utilizan **elementos**  del [panel web de prueba](https://fpgawars.github.io/LOVE-FPGA/Releases/v0.1.0/CT9/panel.html). El **interruptor "q"** selecciona el dato a cargar y el **pulsador "Q"** realiza la captura. La salida del registro se muestra por el **LED "h"**, y su entrada por el **LED "a"**
 
 ([02-Reg-1bit-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/02-Reg-1bit-panel.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-1bit-05.png)
