@@ -208,7 +208,7 @@ Para comprobar el funcionamiento del **registro de 2 bits** utilizamos el circui
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-2bits-02.png)
 
-En este **pantallazo** se muestra la placa cuando se ha seleccionado el **número 2** y se ha **capturado** en el registros. Hay en total 4 LEDs encendidos: 7 y 6, y 1 y 0
+En este **pantallazo** se muestra la placa cuando se ha seleccionado el **número 3** y se ha **capturado** en el registro. Hay en total 4 LEDs encendidos: 7 y 6, y 1 y 0 (ya que 3 en binario es 11)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-2bits-03.jpg)
 
