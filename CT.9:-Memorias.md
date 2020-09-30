@@ -200,7 +200,7 @@ Colocando **varios Registros de 1 bit en paralelo** construirmos **registros de 
 
 Las señales de manejo **son las mismas** que para el registro de 1 bit: el dato de 2 bits llega por **d**, la **señal load** se usa para su captura, y **q** es la salida del dato de 2 bits
 
-#### Ejemplo 3: Registro de 2 bits y pulsadores
+#### Ejemplo 3: Registro de 2 bits. Prueba con pulsadores y LEDs
 
 Para comprobar el funcionamiento del **registro de 2 bits** utilizamos el circuito mostrado a continuación. Con el **pulsador 1** se incrementa un contador que contiene el dato a guardar en el registro. Con el **pulsador 2** se captura este dato en el registro, y se ve en los **LEDs 1** y **0**
 
