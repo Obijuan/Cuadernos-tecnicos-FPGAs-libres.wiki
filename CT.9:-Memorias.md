@@ -20,6 +20,8 @@ Todos los ejemplos se han probado con [Icestudio nightly-build 0.5.1n200523-dev]
 
 # Colección
 
+(Pendiente de hacer el .zip. [El repo es este](https://github.com/FPGAwars/iceMem))
+
 * iceMem-Collection-0.1.0.zip: Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/iceMem/releases)
 
 # Ejemplos 
