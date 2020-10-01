@@ -248,9 +248,11 @@ Y en este **vídeo** lo vemos en acción: Se están **capturando** los valores 1
 
 ### Registro de N Bits
 
-Los **registros de N bits** funcionan **exactamente igual** que el **registro de 2 bits**, con la diferencia del **tamaño del dato** de entrada y salida, que en vez de 2 bits es de **N bits**
+Los **registros de N bits** funcionan **exactamente igual** que el **registro de 2 bits**, con la diferencia del **tamaño del dato** de entrada y salida, que en vez de 2 bits es de **N bits**. En este dibujo se muestran registros de 1, 2, 3, 4 y 8 bits que están en la colección iceMem
 
-También su **construcción** a partir de otros bloques: No hay más que colocar **N registros de 1 bit en paralelo**, con la **señal load común**, y haciendo que cada registro almacene uno de los bits que llegan por la entrada. Los **bits de salida** de cada registro se agrupan por último en un **bus de N bits** para sacarlo al externo
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-Nbit-01.png)
+
+Para crearlos no hay más que colocar **N registros de 1 bit en paralelo**, con la **señal load común**, y haciendo que cada registro **almacene uno de los bits** que llegan por la entrada. Los **bits de salida** de cada registro se agrupan por último en un **bus de N bits** para sacarlo al externo. También se pueden construir **a partir de otros registros** colocándolos en **paralelo**. Por ejemplo, uno de 16-bits lo creamos a partir de dos de 8 bits
 
 No haremos ejemplos específicos de registros de N bits. Pero los usaremos en los ejemplos venideros
 
