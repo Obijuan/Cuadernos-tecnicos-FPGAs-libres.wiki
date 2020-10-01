@@ -252,7 +252,7 @@ Los **registros de N bits** funcionan **exactamente igual** que el **registro de
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-Nbit-01.png)
 
-Para crearlos no hay más que colocar **N registros de 1 bit en paralelo**, con la **señal load común**, y haciendo que cada registro **almacene uno de los bits** que llegan por la entrada. Los **bits de salida** de cada registro se agrupan por último en un **bus de N bits** para sacarlo al externo. También se pueden construir **a partir de otros registros** colocándolos en **paralelo**. Por ejemplo, uno de 16-bits lo creamos a partir de dos de 8 bits
+Para crearlos no hay más que colocar **N registros de 1 bit en paralelo**, con la **señal load común**, y haciendo que cada registro **almacene uno de los bits** que llegan por la entrada. Los **bits de salida** de cada registro se agrupan por último en un **bus de N bits** para sacarlo al exterior. También se pueden construir **a partir de otros registros** colocándolos en **paralelo**. Por ejemplo, uno de 16-bits lo creamos a partir de dos de 8 bits
 
 No haremos ejemplos específicos de registros de N bits. Pero los usaremos en los ejemplos venideros
 
