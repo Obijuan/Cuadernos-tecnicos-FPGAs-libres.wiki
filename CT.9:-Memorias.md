@@ -264,7 +264,7 @@ Los registros los podemos agrupar en otra organización conocida como **banco**,
 
 Dentro de un banco, a cada registro se le **asigna un número**, comenzando por 0. Este número es su **dirección**. Para **leer** el valor de un registro del banco, simplemente especificamos su **dirección** y en la salida obtendremos su valor. Para **escribir** en un registro indicamos **el dato a guardar** y la **dirección del registro** donde guardarlo
 
-Este es el aspecto que tienen los **bloques Banco de registros**, que se encuentran en el menú Banks de la colección iceMem. Aquí se representa uno **genérico**, pero las entradas de datos y direcciones tendrán un número de bits concreto
+Este es el aspecto que tienen los **bloques Banco de registros**, que se encuentran en el **menú Banks** de la colección **iceMem**. Aquí se representa uno **genérico**, pero las entradas de datos y direcciones tendrán un número de bits concreto
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-01.png)
 
