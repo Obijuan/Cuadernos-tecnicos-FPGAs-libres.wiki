@@ -358,7 +358,7 @@ Para acceder a **8 registros** las direcciones son de **3 bits**. Así, tenemos 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x1-01.png)
 
-Veremos algunos **ejemplos** para familiarizarnos. Son muy parecidos a los anterioers, pero cambiando la **anchura del bus de direcciones**
+Veremos algunos **ejemplos** para familiarizarnos. Son muy parecidos a los anteriores, pero con una mayor **anchura del bus de direcciones**
 
 #### Ejemplo 8: Probando el banco de 8 registros de 1 bit, con LEDs y pulsadores
 
