@@ -410,7 +410,7 @@ La **implementación en bloques** es muy sencilla: sólo hay que **agrupar las s
 
 #### Ejemplo 10: Probando el banco 8x1 con salida paralelo
 
-Probaremos el ****banco 8x1 con salida en paralelo con los **pulsadores virtuales** "Q" y "R". Con "R" se incrementa la **dirección del registro actual**, y con "Q" se **cambia de estado** (toggle). En los **LEDs virtuales** "A"-"H" se muestra el banco de registros al completo (salida en paralelo) y también en los **LEDs reales** 7-0 
+Probaremos el **banco 8x1** con salida en paralelo con los **pulsadores virtuales** "Q" y "R". Con "R" se incrementa la **dirección del registro actual**, y con "Q" se **cambia de estado** (toggle). En los **LEDs virtuales** "A"-"H" se muestra el banco de registros al completo (salida en paralelo) y también en los **LEDs reales** 7-0 
 
 ([10-Bank-8x1-paralell-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/10-Bank-8x1-paralell-panel.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x1-08.png)
