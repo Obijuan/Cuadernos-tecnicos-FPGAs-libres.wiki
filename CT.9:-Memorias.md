@@ -675,7 +675,7 @@ El contenido de la dirección 0 aparece en el siguiente ciclo de reloj (ciclo 3)
 
 #### Ciclos de escritura
 
-En este ejemplo capturamos el resultado de hacer ****4 ciclos de escritura y luego **4 ciclos de lectura.** La memoria de 16B tiene inicialmente todo su contenido a 0. En el ciclo de **escritura** se escriben los **valores 1,2,3 y 0** (En la posición Addr se escribe el valor Addr+1)
+En este ejemplo capturamos el resultado de hacer **4 ciclos de escritura** y luego **4 ciclos de lectura.** La memoria de 16B tiene inicialmente todo su contenido a 0. En el ciclo de **escritura** se escriben los **valores 1,2,3 y 0** (En la posición Addr se escribe el valor Addr+1)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-11.png)
 
