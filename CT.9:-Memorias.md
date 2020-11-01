@@ -569,7 +569,7 @@ En este dibujo se muestran algunos de las **memorias síncronas** disponibles en
 
 Probaremos el funcionamiento de una memoria síncrona de **16 posiciones** de **1 byte** cada una. Las direcciones van desde la 0 hasta la 0xF (15). Se necesitan **4 bits**. La memoria está **inicializada** con valores correspondientes a su dirección. Así, en la dirección 0 hay un 0, en la 1 un 1... y en la 15 un 15
 
-Se **navega** por la memoria mediante los **pusaldores SW1** y **SW2**. Con el segundo se avanza a la siguiente posición, y con el primero se retroce una posición. El contenido de cada posición se muestra en los **LEDs**
+Se **navega** por la memoria mediante los **pulsadores SW1** y **SW2**. Con el segundo se avanza a la siguiente posición, y con el primero se retroce una posición. El contenido de cada posición se muestra en los **LEDs**
 
 ([16-Mem16B-leds.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/16-Mem16B-leds.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-03.png)
