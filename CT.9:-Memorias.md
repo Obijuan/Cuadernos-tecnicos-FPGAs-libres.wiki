@@ -582,7 +582,7 @@ En este **vídeo** lo vemos en funcionamiento. Primero se muestran en los LEDs l
 
 ### Ejemplo 17: Probando la memoria síncrona de 16B con el panel web
 
-Este es un ejemplo similar al 16, pero usando el **panel web**. Con los botones 'T' y 'W' se **incrementa/decrementa** la dirección actual. En cada posición de memoria se tiene grabado un dato igual a su dirección. Con los botones 'R' y 'Q' se **suma** al dato actual un **1** ó un **64**. El **dato actual** se muestra tanto en los **LEDs físicos** como en los **LEDs virtuales** "A"-"H"
+Este es un ejemplo similar al 16, pero usando el **panel web**. Con los botones 'T' y 'S' se **incrementa/decrementa** la dirección actual. En cada posición de memoria se tiene grabado un dato igual a su dirección. Con los botones 'R' y 'Q' se **suma** al dato actual un **1** ó un **64**. El **dato actual** se muestra tanto en los **LEDs físicos** como en los **LEDs virtuales** "A"-"H"
 
 ([17-Mem16B-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/17-Mem16B-panel.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-05.png)  
