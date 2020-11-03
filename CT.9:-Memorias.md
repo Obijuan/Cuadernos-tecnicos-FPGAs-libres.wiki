@@ -1016,7 +1016,7 @@ En este **vídeo** lo vemos en funcionamiento. Primero se accede a las posicione
 
 ### Implementación del mapa de memoria de 6 bits
 
-Para implementar el **mapa de memoria** se utilizan **comparadores**, **codificadores**, **multiplexores**, **registros** y **las memorias**. Los **comparadores** se usan para **detectar** a qué **zona del mapa de memoria** se está accediendo: ROM, RAM, puerto de salida ó puerto de entrada. El **codificador** convierte esta información en un **número** que indica la zona: **0** es la **ROM**, **1** es la **RAM**, **2** es el **puerto de salida** y **3** es el **puerto de entrada**
+Para implementar el **mapa de memoria** se utilizan **comparadores**, **codificadores**, **multiplexores**, **registros** y **las memorias**. Los **comparadores** se usan para **detectar** a qué **zona del mapa de memoria** se está accediendo: ROM, RAM, puerto de salida o puerto de entrada. El **codificador** convierte esta información en un **número** que indica la zona: **0** es la **ROM**, **1** es la **RAM**, **2** es el **puerto de salida** y **3** es el **puerto de entrada**
 
 El **multiplexor** se usa para seleccionar de dónde viene el dato leido y devolverlo por el **bus de datos de salida**. Los **registros** de 8 bits los empleamos para implementar los puertos, tanto de entrada como de salida
 
