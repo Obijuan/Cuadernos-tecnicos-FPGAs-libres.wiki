@@ -305,7 +305,7 @@ La otra posible **implementación** es en **verilog**, que es más compacta, per
 
 #### Ejemplo 6: Probando el banco 2x1 con el panel web
 
-Haremos el **mismo ejemplo 5**, pero ahora usando el **panel de test** es vez de los pulsadores. Cuando trabajemos con bancos y memorias de mayor tamaño ya usaremos siempre los paneles web, que tienen un mayor número de pulsadores y LEDs
+Haremos el **mismo ejemplo 5**, pero ahora usando el **panel de prueba** en vez de los pulsadores. Cuando trabajemos con bancos y memorias de mayor tamaño ya usaremos siempre los paneles web, que tienen un mayor número de pulsadores y LEDs
 
 El **interruptor "h"** se usa para introducir la **dirección del registro** (0/1), con el **interruptor "H"** el dato que queremos almacenar en ese registro (0/1) y por último, con el **pulsador "Q"** se **graba** el dato en el registro actual.
 
