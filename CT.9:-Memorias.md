@@ -796,11 +796,11 @@ Este es el **circuito completo**:
 
 La **entrada de datos** a la memoria, **din**, llega del puerto serie. La **señal write** se activa cada vez que llega un dato y **estamos en modo de carga** (el usuario ha pulsado el botón 1). En caso contrario, todo lo que llegue por el **puerto serie se ignora**
 
-La **máquina de reproducción** (máquina 0) se activa al **encenderse el circuito**. Empieza a contar desde 0 hasta 15 enviando la dirección (addr0) a la memoria. Por los LEDs se muestra el contenido actual. Por cada dirección de memoria, la máquina activa el pulso exec que enciende un temporizador de 100ms. Al cumplirse el tiempo, se emite un pulso para que la máquina pase a la siguiente dirección
+La **máquina de reproducción** (máquina 0) se activa al **encenderse el circuito**. Empieza a contar desde 0 hasta 15 enviando la dirección (addr0) a la memoria. Por los LEDs se muestra el contenido actual. Por cada dirección de memoria, la máquina activa el pulso *exec* que enciende un temporizador de 100ms. Al cumplirse el tiempo, se emite un pulso para que la máquina pase a la siguiente dirección
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-18-3.png)
 
-La máquina se pone en **bucle infinito**, de forma que al terminar emite una señal por done, que hace que la máquina vuelva a arrancar, comenzando un **nuevo ciclo de reproducción**
+La máquina se pone en **bucle infinito**, de forma que al terminar emite una señal por *done*, que hace que la máquina vuelva a arrancar, comenzando un **nuevo ciclo de reproducción**
 
 La máquina de carga (máquina 1) está apagada inicialmente (upload_on es 0). Cuando se aprieta el pulsador SW1 arranca, y upload_on se pone a 1. En este estado, al recibirse un dato por el puerto serie aparece un pulso en write que hace que ese dato se guarde en la primera direccióbn (indicada por addr1). Un ciclo después se pasa a la siguiente dirección (addr1 se incrementa en 1)
 
