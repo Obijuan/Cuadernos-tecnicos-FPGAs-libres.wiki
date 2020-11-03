@@ -884,11 +884,11 @@ La **señal write** y el dato a grabar (din) sólo se usan en el **modo de incre
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-6.png)
 
-Efectivamente se corresponden con los que se había situado inicialmente en la memoria. Si apretamos una vez el **pulsador SW2**, se **incrementará** el valor de la **posición 0** (que estaba a 0, por lo que pasa a valer 1). Realizamos un nuevo **volcado** apretando SW1 para comprobarlo
+Efectivamente se corresponden con los que se había situado inicialmente en la memoria. Si apretamos una vez el **pulsador 2**, se **incrementará** el valor de la **posición 0** (que estaba a 0, por lo que pasa a valer 1). Realizamos un nuevo **volcado** apretando SW1 para comprobarlo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-7.png)
 
-Si nos fijamos en la **primera columna** vemos cómo efectivamente del primer al segundo volcado ha cambiado. El resto de la memoria **permanece igual**. Ahora apretamos el **pulsador SW2** varias veces más, para incrementar las siguientes posiciones de memoria. Esto es lo que veremos en el terminal si apretamos, por ejemplo, 3 veces más:
+Si nos fijamos en la **primera columna** vemos cómo efectivamente del primer al segundo volcado ha cambiado. El resto de la memoria **permanece igual**. Ahora apretamos el **pulsador 2** varias veces más, para incrementar las siguientes posiciones de memoria. Esto es lo que veremos en el terminal si apretamos, por ejemplo, 3 veces más:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-8.png)
 
