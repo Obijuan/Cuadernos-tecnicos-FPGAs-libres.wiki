@@ -427,9 +427,9 @@ Como último ejemplo de bancos de registros vamos a probar el **banco de 8 regis
 
 #### Ejemplo 11: Probando el Banco 8x8 con LEDs y pulsadores
 
-Para **comprobar experimentalmente** el funcionamiento del **banco 8x8** utilizaremos este **circuito de ejemplo** que nos permite **ver el contenido** de los 8 registros en los LEDs. Inicialmente se muestra el registro 0, que tiene el valor 0 (por lo que los LEDs estarán apagados). Con el **pulsador SW2** se incrementa la dirección, por lo que vemos el siguiente registro. Al llegar al registro 7 y apretar SW2, se comienza de nuevo por el registro 0
+Para **comprobar experimentalmente** el funcionamiento del **banco 8x8** utilizaremos este **circuito de ejemplo** que nos permite **ver el contenido** de los 8 registros en los LEDs. Inicialmente se muestra el registro 0, que tiene el valor 0 (por lo que los LEDs estarán apagados). Con el **pulsador 2** se incrementa la dirección, por lo que vemos el siguiente registro. Al llegar al registro 7 y apretar SW2, se comienza de nuevo por el registro 0
 
-Además, con el **pulsador SW1 incrementamos en una unidad** el registro actual. Si realizamos una **pulsación larga de SW1**, lo **incrementamos en 64 unidades**. Así es más fácil hacer pruebas con números mayores
+Además, con el **pulsador 1 incrementamos en una unidad** el registro actual. Si realizamos una **pulsación larga de SW1**, lo **incrementamos en 64 unidades**. Así es más fácil hacer pruebas con números mayores
 
 ([11-Bank-8x8-leds.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/11-Bank-8x8-leds.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x8-01.png)
