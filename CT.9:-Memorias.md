@@ -360,7 +360,7 @@ Veremos algunos **ejemplos** para familiarizarnos. Son muy parecidos a los anter
 
 #### Ejemplo 8: Probando el banco de 8 registros de 1 bit, con LEDs y pulsadores
 
-Para **probar** el banco de 8 registros utilizaremos el **pulsador 2** para **incrementar la dirección**, que además se muestra por los LEDS del 7 al 5. Por el **LED0** se muestra el **contenido del registro actual**. Con el **pulsador 1** cambiamos de estado el bit almacenado en el registro actual: si había 0 se guarada 1 y si había 1 se guarda cero. Así son más cómodas las pruebas
+Utilizaremos el **pulsador 2** para **incrementar la dirección**, que además se muestra por los LEDS del 7 al 5. Por el **LED0** se muestra el **contenido del registro actual**. Con el **pulsador 1** cambiamos de estado el bit almacenado en el registro actual: si había 0 se guarada 1 y si había 1 se guarda cero. Así son más cómodas las pruebas
 
 ([08-Bank-8x1-01.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/08-Bank-8x1-01.ice))
 
