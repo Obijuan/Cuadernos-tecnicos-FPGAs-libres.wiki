@@ -948,7 +948,7 @@ if __name__ == "__main__":
     serial_p.close()
 ```
 
-Al **ejecutarlo** se queda esperando a recibir el volcado. Si apretamos el **pulsador SW1** obtenemos lo siguiente:
+Al **ejecutarlo** se queda esperando a recibir el volcado. Si apretamos el **pulsador 1** obtenemos lo siguiente:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-9.png)
 
