@@ -237,7 +237,7 @@ Es el mismo circuito del **ejemplo 3**: un **registro de 2 bits** que captura el
 ([04-Reg-2bits-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/04-Reg-2bits-panel.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-2bits-06.png)  
 
-En este **pantallazo** vemos su aspecto cuando por la entrada del registro tras haber introducido el número 3 (11 en binario) y haberse captura en el registro
+En este **pantallazo** vemos su aspecto cuando por la entrada del registro se ha introducido el número 3 (11 en binario) y se ha realizado su captura
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-2bits-07.png)
 
