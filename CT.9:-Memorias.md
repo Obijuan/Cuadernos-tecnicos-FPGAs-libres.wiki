@@ -4,15 +4,31 @@
 
 Las memorias son **importantísimas**. Es el lugar donde almacenamos grandes cantidades de información y datos para que otros circuitos, como los procesadores, los puedan usar, y crear nuevos datos a partir de ellos. Estudiaremos las memorias empezando desde **lo más básico**: los biestables D que almacenan 1 bit. Terminaremos mostrando cómo implementar **mapas de memoria**, con diferentes recursos mapeados
 
-# Vídeo
+# Vídeos
 
-Pendiente de hacer
+## Vídeo 1: Del biestable D al registro
 
-* **Fecha**: 
+* **Fecha**: 03-Nov-2020
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/x2YvcWnVVhc/0.jpg)](https://www.youtube.com/watch?v=x2YvcWnVVhc)
+
+## Vídeo 2: Banco de registros
+
+TODO
+
+## Vídeo 3: Memorias síncronas
+
+TODO
+
+## Vídeo 4: Circuitos de aplicación
+
+TODO
+
+## Vídeo 5: Mapeo de recursos en memoria
+
+TODO
 
 # Icestudio
 
