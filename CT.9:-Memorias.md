@@ -870,7 +870,7 @@ El **dato** se envía en el **siguiente ciclo de reloj**, que es lo que tarda la
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-3.png)
 
-Con el **pulsador SW2** se graba en la **posición actual** (Addr0) el **dato incrementado** en una unidad. Además se incrementa otro **contador de 4 bits**, para apuntar a la **siguiente posición**
+Con el **pulsador 2** se graba en la **posición actual** (Addr0) el **dato incrementado** en una unidad. Además se incrementa otro **contador de 4 bits**, para apuntar a la **siguiente posición**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-4.png)
 
