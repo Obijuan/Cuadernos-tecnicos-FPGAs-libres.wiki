@@ -782,7 +782,7 @@ Veremos **dos circuitos de ejemplo** que utilizan **memorias síncronas de 16 by
 
 ### Ejemplo 23: Secuencia programable en los LEDs
 
-En este primer ejemplo se **reproduce una secuencia** de 16 estados en los **LEDs**. Al arrancar el circuito, se recorre la memoria enviando los datos a los LEDs, con un tiempo de 100ms (es un parámetro que se puede modificar). Esta secuencia se reproce todo el rato. Cuando se aprieta el **botón SW1** se entra en el **modo de carga**. Los 16 bytes que se reciban por el **puerto serie** se almacenan **secuencialmente** en la memoria. Una vez realizada la carga se pasa automáticamente al **modo reproducción**, donde se verá la nueva secuencia en los LEDs
+En este primer ejemplo se **reproduce una secuencia** de 16 estados en los **LEDs**. Al arrancar el circuito, se recorre la memoria enviando los datos a los LEDs, con un tiempo de 100ms (es un parámetro que se puede modificar). Esta secuencia se reproduce todo el rato. Cuando se aprieta el **botón SW1** se entra en el **modo de carga**. Los 16 bytes que se reciban por el **puerto serie** se almacenan **secuencialmente** en la memoria. Una vez realizada la carga se pasa automáticamente al **modo reproducción**, donde se verá la nueva secuencia en los LEDs
 
 Este es el **circuito completo**:
 
