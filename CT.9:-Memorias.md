@@ -1010,7 +1010,7 @@ En este otro pantallazo se está accediendo al **puerto de entrada**, en la **di
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-05.png)
 
-En este **vídeo** lo vemos en funcionamiento. Primero se accede a las posiciones de la **ROM**: **0x00**, **0x01**, **0x02**, **0x03** y **0x04**. Se intenta escribir un valor, pero no se puede. Luego se muestran las direcciones **0x10** y **0x11** que se corresponden con la **RAM**. En la dirección se guarda el **valor 0x07** para mostrar que sí se puede escribir. Luego se escribe el **valor 0xC3** en el **puerto de salida**, en la dirección **0x20**, por lo que aparece en los **LEDs**. Finalmente se accede al **puerto de entrada** de la **dirección 0x21**. Al apretar los **pulsadores** se puede ver su valor en los bits 1 y 0 de los ***LEDs virtuales**
+En este **vídeo** lo vemos en funcionamiento. Primero se accede a las posiciones de la **ROM**: **0x00**, **0x01**, **0x02**, **0x03** y **0x04**. Se intenta escribir un valor, pero no se puede. Luego se muestran las direcciones **0x10** y **0x11** que se corresponden con la **RAM**. En la dirección se guarda el **valor 0x07** para mostrar que sí se puede escribir. Luego se escribe el **valor 0xC3** en el **puerto de salida**, en la dirección **0x20**, por lo que aparece en los **LEDs**. Finalmente se accede al **puerto de entrada** de la **dirección 0x21**. Al apretar los **pulsadores** se puede ver su valor en los bits 1 y 0 de los **LEDs virtuales**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/c_NIoVIzPew/0.jpg)](https://www.youtube.com/watch?v=c_NIoVIzPew)
 
