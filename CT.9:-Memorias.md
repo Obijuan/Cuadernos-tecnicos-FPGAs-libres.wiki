@@ -1122,7 +1122,7 @@ Todo esto lo usaremos en **cuadernos técnicos venideros** para implementar **nu
 # Créditos y agradecimientos
 
 * [Carlos Venegas](https://github.com/cavearr). Muchísimas gracias por toda tu ayuda y tus aportaciones :smile: 
-* Nand2Tetris
+* [Nand2Tetris](https://www.nand2tetris.org/). Muchas gracias al proyecto Nand2Tetris, que es toda una inspiración
 
 # Enlaces
 
@@ -1134,14 +1134,7 @@ Todo esto lo usaremos en **cuadernos técnicos venideros** para implementar **nu
 * [Colección LOVE-FPGA](https://github.com/FPGAwars/LOVE-FPGA-Collection)
 * [Tutorial 28: Biestables de datos y cambio](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-28:-Biestables-de-datos-y-cambio)
 * [Tutorial 29: Registros y comparadores](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-29:-Registros-y-comparadores)
+* [Nand2Tetris](https://www.nand2tetris.org/)
 * [Jedi Collection](https://github.com/FPGAwars/Collection-Jedi)
 * [STDIO Collection](https://github.com/FPGAwars/Collection-stdio)
-* [VideoBlog: Píldoras de conocimiento](https://github.com/Obijuan/videoblog/wiki)
-* [Tutorial 4: Mi primer circuito. Encendiendo un LED](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-4:-Mi-primer-circuito.-Encendiendo-un-led)
-* [Tutorial 6: Bombeando bits](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-6:-Bombeando-bits)
-* [Tutorial 8: Pines y LEDs externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos)
-* [Tutorial 9: Pulsadores y entradas](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-9:-Pulsadores-y-entradas)
-* [Tutorial 10: Interruptores y pulsadores externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-12:-Interruptores-y-pulsadores-externos)
-* [Tutorial 30: Puerto Serie](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie)
-* [Simulador web del ordenador ALTAIR](https://s2js.com/altair/)
 
