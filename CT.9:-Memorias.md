@@ -232,7 +232,7 @@ Ambas implementaciones, mediante bloque o mdiante Verilog, **son exactamente igu
 
 #### Ejemplo 4: Registro de 2 bits y panel web
 
-Es el mismo circuito del **ejemplo 3**: un **registro de 2 bits** que captura el dato que le llega por la entrada. Pero ahora se utilizan elementos del [panel web de prueba](https://fpgawars.github.io/LOVE-FPGA/Releases/v0.1.0/CT9/panel.html). Por los **interruptores "A"** y **"B"** se introduce el **número de 2 bits**, y con el **pulsador "Q"** se realiza la captura. La **salida del registro** se muestra por los **LEDs virtuales LED "G"** y **"H"**, y su entrada por los **LEDs "A"** y **"B"**
+Es el mismo circuito del **ejemplo 3**: un **registro de 2 bits** que captura el dato que le llega por la entrada. Pero ahora se utilizan elementos del [panel web de prueba](https://fpgawars.github.io/LOVE-FPGA/Releases/v0.1.0/CT9/panel.html). Por los **interruptores "A"** y **"B"** se introduce el **número de 2 bits**, y con el **pulsador "Q"** se realiza la captura. La **salida del registro** se muestra por los **LEDs virtuales** "G" y "H", y su entrada por los **LEDs** "A" y "B"
 
 ([04-Reg-2bits-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/04-Reg-2bits-panel.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-2bits-06.png)  
