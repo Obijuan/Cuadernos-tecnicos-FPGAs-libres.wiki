@@ -723,7 +723,7 @@ En este **vídeo** se muestra el ejemplo en acción. Primero se accede a la **di
 
 ### Ejemplo 22: Inicialización de la memoria desde fichero
 
-Los **valores** a situar en **la memoria** se pueden establecer usando **dos mecanismos** diferentes. Uno es el que hemos usado hasta ahora: mediante el componente de Icestudidio situado en el **menú Basico/Memorias**. En esa caja escribimos los valores en **hexadecimal** que se sitúan en la memoria, de forma consecutiva
+Los **valores** a situar en **la memoria** se pueden establecer usando **dos mecanismos** diferentes. Uno es el que hemos usado hasta ahora: mediante el componente de Icestudio situado en el **menú Basico/Memorias**. En esa caja escribimos los valores en **hexadecimal** que se sitúan en la memoria, de forma consecutiva
 
 También es posible tener los datos en un **fichero de texto externo**, con el **mismo formato** usando en la caja de memoria. La carga de la memoria se realiza duante el proceso de **síntesis**. Hay que colocar el elemento de icestudio **Basico/Constante** con el **nombre del fichero** entre comillas. El fichero debe tener la **extensión .list** para que icestudio lo pueda reconocer
 
