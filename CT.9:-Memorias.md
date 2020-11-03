@@ -802,7 +802,7 @@ La **máquina de reproducción** (máquina 0) se activa al **encenderse el circu
 
 La máquina se pone en **bucle infinito**, de forma que al terminar emite una señal por *done*, que hace que la máquina vuelva a arrancar, comenzando un **nuevo ciclo de reproducción**
 
-La máquina de carga (máquina 1) está apagada inicialmente (upload_on es 0). Cuando se aprieta el pulsador 1 arranca, y upload_on se pone a 1. En este estado, al recibirse un dato por el puerto serie aparece un pulso en write que hace que ese dato se guarde en la primera direccióbn (indicada por addr1). Un ciclo después se pasa a la siguiente dirección (addr1 se incrementa en 1)
+La máquina de carga (máquina 1) está apagada inicialmente (upload_on es 0). Cuando se aprieta el pulsador 1 arranca, y upload_on se pone a 1. En este estado, al recibirse un dato por el puerto serie aparece un pulso en *write* que hace que ese dato se guarde en la primera direccióbn (indicada por addr1). Un ciclo después se pasa a la siguiente dirección (addr1 se incrementa en 1)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-18-4.png)
 
