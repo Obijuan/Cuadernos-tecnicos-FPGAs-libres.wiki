@@ -16,13 +16,11 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 # Icestudio
 
-Todos los ejemplos se han probado con [Icestudio nightly-build 0.5.1n200523-dev](https://icestudio.io/#lk-download). Usa esta versión o superior
+Todos los ejemplos se han probado con [Icestudio nightly-build 0.5.1n201009](https://icestudio.io/#lk-download). Usa esta versión o superior
 
 # Colección
 
-(Pendiente de hacer el .zip. [El repo es este](https://github.com/FPGAwars/iceMem))
-
-* iceMem-Collection-0.1.0.zip: Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/iceMem/releases)
+* [iceMem-Collection-0.1.0.zip](https://github.com/FPGAwars/iceMem/archive/v0.1.0.zip): Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/iceMem/releases)
 
 # Ejemplos 
 
