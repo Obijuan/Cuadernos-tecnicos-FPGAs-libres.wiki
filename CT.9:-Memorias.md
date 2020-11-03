@@ -900,7 +900,7 @@ En este **vídeo** se muestra en **funcionamiento**
 
 #### Lectura del volcado desde un programa en python
 
-Los bytes provenientes del **circuito del volcado** los podemos obtener desde **nuestros propios programas** en vez de usar un terminal de comunicaciones serie. Este es ejemplo en python que recibe los 16 bytes, los imprime en la pantalla y los guarda en el fichero data.raw (en binario). Finaliza cuando se pulsa **ctrl-c**
+Los bytes provenientes del **circuito del volcado** los podemos obtener desde **nuestros propios programas** en vez de usar un terminal de comunicaciones serie. Este es un ejemplo en python que recibe los 16 bytes, los imprime en la pantalla y los guarda en el fichero data.raw (en binario). Finaliza cuando se pulsa **ctrl-c**
 
 ([dump-download.py](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/software/Ejemplo-24-volcado/dump-download.py))
 
