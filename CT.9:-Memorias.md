@@ -1133,7 +1133,7 @@ Todo esto lo usaremos en **cuadernos técnicos venideros** para implementar **nu
 * [LOVE-FPGA: Paneles y componentes virtuales](https://github.com/FPGAwars/LOVE-FPGA/wiki)
 * [Colección LOVE-FPGA](https://github.com/FPGAwars/LOVE-FPGA-Collection)
 * [Tutorial 28: Biestables de datos y cambio](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-28:-Biestables-de-datos-y-cambio)
-
+* [Tutorial 29: Registros y comparadores](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-29:-Registros-y-comparadores)
 * [Jedi Collection](https://github.com/FPGAwars/Collection-Jedi)
 * [STDIO Collection](https://github.com/FPGAwars/Collection-stdio)
 * [VideoBlog: Píldoras de conocimiento](https://github.com/Obijuan/videoblog/wiki)
