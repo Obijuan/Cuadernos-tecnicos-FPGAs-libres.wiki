@@ -337,7 +337,7 @@ Este bloque se encuentra en el **menú Banks/01-bit-regs/Bank-2x1-paralell**. Su
 
 #### Ejemplo 7: Probando el Banco 2x1 con salida en paralelo
 
-Para comprobar su funcionamiento usamos el mismo anterior (ejemplo 6) pero con el Banco 2x1 con salidas en paralelo. Estas salidas se muestran por los **LEDs virtuales** "A" y "B" así como por los **LEDs reales** 3 y 4
+Para comprobar su funcionamiento usamos el mismo ejemplo anterior (ejemplo 6) pero con el Banco 2x1 con salidas en paralelo. Estas salidas se muestran por los **LEDs virtuales** "A" y "B" así como por los **LEDs reales** 3 y 4
 
 ([07-Bank-2x1-paralell-panel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/07-Bank-2x1-paralell-panel.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-10.png)
