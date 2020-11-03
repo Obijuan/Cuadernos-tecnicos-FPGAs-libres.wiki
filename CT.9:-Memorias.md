@@ -527,7 +527,7 @@ Los **cronogramas contienen mucha información**, de manera **muy compacta.** Po
 
 En este ejemplo haremos **ciclos de escritura y lectura combinados**. Primero una escritura y luego la lectura, en las 4 direcciones de memoria de un banco de 4x8. La memoria está inicializada a 0
 
-El **circuito** que realiza la **medición** es casi idéntico al usado en el ejemplo de los ciclos de escritura. Pero ahora se usa el **bit menos significativo** del contador como **señal de write**, y los **2 bits más significativos** para la **dirección**. De esta forma para cada una de las 4 direcciones (00, 01, 10, 00) se hace **un ciclo de escritura** (write=1) seguido de **otro de lectura** (write=0)
+El **circuito** que realiza la **medición** es casi idéntico al usado en el ejemplo de los ciclos de escritura. Pero ahora se usa el **bit menos significativo** del contador como **señal de write**, y los **2 bits más significativos** para la **dirección**. De esta forma para cada una de las 4 direcciones (00, 01, 10, 11) se hace **un ciclo de escritura** (write=1) seguido de **otro de lectura** (write=0)
 
 ([15-Bank-4x8-ciclo-escritura-lectura.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/15-Bank-4x8-ciclo-escritura-lectura.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x8-crono-06.png)
