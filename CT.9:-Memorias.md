@@ -123,7 +123,7 @@ En cada **ejemplo** se detalla el uso de los **interruptores**, **pulsadores** y
 
 ## Del Bit al registro
 
-Los **circuitos digitales**, por muy complejos que sean, se construyen a patir de **tres tipos** de elementos: **cables**, **puertas lógicas** y **biestables**. Los **cables** son los que conectan todos los elmentos entre sí, y permiten que los bits circulen de unos a otros. Las **puertas lógicas** son las que **modifican** los bits y los **combinan** para obtener otros nuevos como resultado. Los **biestables** son los elementos que **almacenan bits**, de manera que podemos recordar qué ocurrió en el pasado
+Los **circuitos digitales**, por muy complejos que sean, se construyen a patir de **tres tipos** de elementos: **cables**, **puertas lógicas** y **biestables**. Los **cables** son los que conectan todos los elementos entre sí, y permiten que los bits circulen de unos a otros. Las **puertas lógicas** son las que **modifican** los bits y los **combinan** para obtener otros nuevos como resultado. Los **biestables** son los elementos que **almacenan bits**, de manera que podemos recordar qué ocurrió en el pasado
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Intro-02.png)
 
@@ -1085,7 +1085,7 @@ El volcado del dato por el **bus de salida** (dout) se hace a través de un **mu
 
 Por último añadimos un **puerto de entrada de 8 bits**, situado en la **dirección 0x21**, justo a continuación del puerto de lectura. El **ejemplo completo** está en este fichero: [25-4-Mapa-memoria-6bits-ROM-RAM-OUTP-INP.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/25-4-Mapa-memoria-6bits-ROM-RAM-OUTP-INP.ice)
 
-Al ser un elmento de 1 byte, necesitamos usar los 6 bits para saber si se está accediendo a él o no. Utilizamos un **comparador de 6 bits** para comparar la dirección de acceso con la dirección del puerto (0x21). Si se accede a esa dirección, se activa la **señal cs_inp**. El puerto se implementa mediante un **registro de 8 bits** que **captura los datos de entrada** cuando se **activa la señal cs_imp**
+Al ser un elemento de 1 byte, necesitamos usar los 6 bits para saber si se está accediendo a él o no. Utilizamos un **comparador de 6 bits** para comparar la dirección de acceso con la dirección del puerto (0x21). Si se accede a esa dirección, se activa la **señal cs_inp**. El puerto se implementa mediante un **registro de 8 bits** que **captura los datos de entrada** cuando se **activa la señal cs_imp**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-14.png)
 
