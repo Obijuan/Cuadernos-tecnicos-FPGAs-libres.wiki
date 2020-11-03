@@ -153,7 +153,7 @@ Como recordatorio y para familiarizarnos con el **almacenamiento de bits** verem
 
 #### Ejemplo 1: Registro de 1 bit
 
-Es un **ejemplo** del funcionamiento de la **captura de datos**. La salida del registro se muestra en el **LED0**. Con el pulsador 1 establecer el valor de entrada: 0 ó 1. Este valor se muestra en el **LED7**. Cuando se aprieta el **botón 2** se **captura** el dato en el registro, mostrándose en el LED0
+Es un **ejemplo** del funcionamiento de la **captura de datos**. La salida del registro se muestra en el **LED0**. Con el pulsador 1 establecemos el valor de entrada: 0 ó 1. Este valor se muestra en el **LED7**. Cuando se aprieta el **botón 2** se **captura** el dato en el registro, mostrándose en el LED0
 
 ([01-Reg-1bit-01.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/01-Reg-1bit-01.ice))
 
@@ -1132,9 +1132,8 @@ Todo esto lo usaremos en **cuadernos técnicos venideros** para implementar **nu
 * [Cuaderno ténico 8: Entrada y Salida de bits con componentes virtuales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales)  
 * [LOVE-FPGA: Paneles y componentes virtuales](https://github.com/FPGAwars/LOVE-FPGA/wiki)
 * [Colección LOVE-FPGA](https://github.com/FPGAwars/LOVE-FPGA-Collection)
-
-
 * [Tutorial 28: Biestables de datos y cambio](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-28:-Biestables-de-datos-y-cambio)
+
 * [Jedi Collection](https://github.com/FPGAwars/Collection-Jedi)
 * [STDIO Collection](https://github.com/FPGAwars/Collection-stdio)
 * [VideoBlog: Píldoras de conocimiento](https://github.com/Obijuan/videoblog/wiki)
