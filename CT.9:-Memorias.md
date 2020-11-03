@@ -880,7 +880,7 @@ La **señal write** y el dato a grabar (din) sólo se usan en el **modo de incre
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-5.png)
 
-**Cargamos** el circuito y lo probamos. Al apretar el **pulsador SW1**, se hace un **volcado de la memoria** en su estado inicial. Desde el programa de comunicaciones serie (Por ejemplo el Script Communicator) podemos ver los bytes recibidos
+**Cargamos** el circuito y lo probamos. Al apretar el **pulsador 1**, se hace un **volcado de la memoria** en su estado inicial. Desde el programa de comunicaciones serie (Por ejemplo el Script Communicator) podemos ver los bytes recibidos
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-19-6.png)
 
