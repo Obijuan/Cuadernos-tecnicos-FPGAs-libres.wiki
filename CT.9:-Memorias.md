@@ -1109,6 +1109,8 @@ Hemos hecho un recorrido desde el **elemento mínimo** de memoria: un **biestabl
 
 Los componentes de memoria para **Icestudio** están disponibles en la **colección icemem**, así como ejemplos de uso
 
+Todo esto lo usaremos en **cuadernos técnicos venideros** para implementar **nuestro propio computador**
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
