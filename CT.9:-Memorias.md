@@ -331,7 +331,7 @@ El banco de dos registros de 1 bit con salida en paralelo es **exactmente igual*
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-08.png)
 
-Este bloque se encuentra en el **menú Banks/01-bit-regs/Bank-2x1-paralell**. Su implementación es directa: sólo hay que agrupar las salidas de los registros 0 y 1 en un **bus de dos registros**
+Este bloque se encuentra en el **menú Banks/01-bit-regs/Bank-2x1-paralell**. Su implementación es directa: sólo hay que agrupar las salidas de los registros 0 y 1 en un **bus de dos bits**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-2x1-09.png)
 
