@@ -998,7 +998,7 @@ Este es un **ejemplo de circuito** que nos permite acceder al **mapa de memoria*
 
 El bloque del **panel web** genera la **dirección** a la que acceder, **introducida por el usuario**, así como el **dato a guardar** y la **señal de write** en caso de escritura. El dato leído del mapa de memoria se introduce en este bloque para sacarlo por los **LEDs virtuales**
 
-El bloque del **mapa de memoria** tiene una **interfaz** muy parecida a la de las memorias. Recibe la **dirección**, el **dato a escribir** y la **señal de escritura** (write) y devuelve el **dato leído** (en caso de lectura). Además, tiene la **entrada inp** que es lo que se leerá por el **puerto de entrada**. Está conectada a los **dos pulsadores** SW1 y SW2, que se lee ne los **bits 1** y **0** del puerto de entrada
+El bloque del **mapa de memoria** tiene una **interfaz** muy parecida a la de las memorias. Recibe la **dirección**, el **dato a escribir** y la **señal de escritura** (write) y devuelve el **dato leído** (en caso de lectura). Además, tiene la **entrada inp** que es lo que se leerá por el **puerto de entrada**. Está conectada a los **dos pulsadores** 1 y 2, que se lee en los **bits 1** y **0** del puerto de entrada
 
 Tiene también la **salida outp** con el valor escrito en el **puerto de salida**. Esta salida está conecatda a los **LEDs**
 
