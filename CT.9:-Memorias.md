@@ -660,7 +660,7 @@ La señal **write** se pone **0** duranto todo el tiempo para realizar un total 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-10.png)
 
-El **contador de 4 bits** de las direcciones está funcionando todo el tiempo. Al apretar el **pulsador SW1**, se inicializa a 0 y comienza la **captura**. En el cronograma sólo se representan **5 ciclos de reloj**
+El **contador de 4 bits** de las direcciones está funcionando todo el tiempo. Al apretar el **pulsador 1**, se inicializa a 0 y comienza la **captura**. En el cronograma sólo se representan **5 ciclos de reloj**
 
 En la transición entre el ciclo 1 y 2, en el flanco de subida del reloj la dirección (Addr) vale 0. Pero ahora, como las lecturas **NO SON COMBINACIONALES**, por la salida de la memoria **NO tendremos el contenido de la dirección 0** (que es 8), sino otro valor que no nos interesa (se ha marcado como xx)
 
