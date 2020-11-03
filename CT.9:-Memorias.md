@@ -1000,7 +1000,7 @@ El bloque del **panel web** genera la **dirección** a la que acceder, **introdu
 
 El bloque del **mapa de memoria** tiene una **interfaz** muy parecida a la de las memorias. Recibe la **dirección**, el **dato a escribir** y la **señal de escritura** (write) y devuelve el **dato leído** (en caso de lectura). Además, tiene la **entrada inp** que es lo que se leerá por el **puerto de entrada**. Está conectada a los **dos pulsadores** 1 y 2, que se lee en los **bits 1** y **0** del puerto de entrada
 
-Tiene también la **salida outp** con el valor escrito en el **puerto de salida**. Esta salida está conecatda a los **LEDs**
+Tiene también la **salida outp** con el valor escrito en el **puerto de salida**. Esta salida está conectada a los **LEDs**
 
 En este **pantallazo** se muestra el estado de la placa una vez que se ha escrito el **valor 0xA8** en el **puerto de salida** (0x20). Vemos que en los **LEDs** se puede ver el valor escrito. En los interruptores de la dirección está la dirección 0x20 (100000). En los **LEDs virtuales** vemos también el valor escrito: 0xA8, ya que es un puerto de lectura/escritura
 
