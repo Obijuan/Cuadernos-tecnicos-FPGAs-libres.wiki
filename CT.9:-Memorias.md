@@ -972,7 +972,7 @@ El **esquema de organización** de todas las **direcciones usadas** para acceder
 
 Hay un **circuito principal** que accede a este mapa de memoria utilizando la **interfaz estándar** de la memoria: Dirección, dato a escribir y señal de write. Esta interfaz se agrupa en lo que se denominal el **bus de direcciones** (que llevan la dirección a la que se quiere acceder), el **bus de datos de entrada** (los datos a escribir) y el **bus de control** con las señales de control necesarias. En nuestras memorias sólo hemos usado la **señal write**, por lo que nuestro bus de control es de sólo una señal
 
-Los datos leidos de esta mapa de memoria se devuelven por el **Bus de datos de salida**, y son procesados por el **circuito principal**. De cara al circuito principal, **el acceso es a una memoria normal**. Sin embargo, **dependiendo de la dirección usada**, se accede a un tipo diferente de elemento. En este dibujo tenemos memoria ROM, memoria RAM y varios periféricos
+Los datos leidos de este mapa de memoria se devuelven por el **Bus de datos de salida**, y son procesados por el **circuito principal**. De cara al circuito principal, **el acceso es a una memoria normal**. Sin embargo, **dependiendo de la dirección usada**, se accede a un tipo diferente de elemento. En este dibujo tenemos memoria ROM, memoria RAM y varios periféricos
 
 ### Mapa de memoria de ejemplo de 6 bits
 
