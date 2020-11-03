@@ -794,7 +794,7 @@ Este es el **circuito completo**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-18-2.png)
 
-La **entrada de datos** a la memoria, **din**, llega del puerto serie. La **señal write** se activa cada vez que llega un dato y **estamos en modo de carga** (el usuario ha pulsado el botón SW1). En caso contrario, todo lo que llegue por el **puerto serie se ignora**
+La **entrada de datos** a la memoria, **din**, llega del puerto serie. La **señal write** se activa cada vez que llega un dato y **estamos en modo de carga** (el usuario ha pulsado el botón 1). En caso contrario, todo lo que llegue por el **puerto serie se ignora**
 
 La **máquina de reproducción** (máquina 0) se activa al **encenderse el circuito**. Empieza a contar desde 0 hasta 15 enviando la dirección (addr0) a la memoria. Por los LEDs se muestra el contenido actual. Por cada dirección de memoria, la máquina activa el pulso exec que enciende un temporizador de 100ms. Al cumplirse el tiempo, se emite un pulso para que la máquina pase a la siguiente dirección
 
