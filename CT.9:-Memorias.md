@@ -241,7 +241,7 @@ En este **pantallazo** vemos su aspecto cuando por la entrada del registro se ha
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-2bits-07.png)
 
-Y en este **vídeo** lo vemos en acción: Se están **capturando** los valores 1, 2, 3 y 0
+Y en este **vídeo** lo vemos en acción: se están **capturando** los valores 1, 2, 3 y 0
 
 [![Click to see the youtube video](http://img.youtube.com/vi/vd2wBs9Z__0/0.jpg)](https://www.youtube.com/watch?v=vd2wBs9Z__0)
 
