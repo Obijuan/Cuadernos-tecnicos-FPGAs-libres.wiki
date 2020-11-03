@@ -778,7 +778,7 @@ Todos los números están en **hexadecimal**. El **prefijo @** se usa para estab
 
 ## Circuitos de aplicación 
 
-Veremos **dos circuitos de ejemplos** que utilizan **memorias síncronas de 16 bytes**. El primero **reproduce una secuencia** de 16 estados en los **LEDs**. Esta secuencia se **reprogramar** enviando los **datos desde el PC**. El segundo ejemplo nos permite **modificar los datos** almacenados en la memoria y realizar un **volcado al PC** para ver su contenido
+Veremos **dos circuitos de ejemplo** que utilizan **memorias síncronas de 16 bytes**. El primero **reproduce una secuencia** de 16 estados en los **LEDs**. Esta secuencia se **reprogramar** enviando los **datos desde el PC**. El segundo ejemplo nos permite **modificar los datos** almacenados en la memoria y realizar un **volcado al PC** para ver su contenido
 
 ### Ejemplo 23: Secuencia programable en los LEDs
 
