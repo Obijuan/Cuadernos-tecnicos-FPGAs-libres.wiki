@@ -173,7 +173,7 @@ En este **vídeo** se muestra el **funcionamiento**. Todo lo que se muestra en e
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Reg-1bit-04.png)
 
-Se implementa a partir de un **Biestable D** y un **multiplexor** de 2 a 1. El Biestable-D está constantemente capturando los datos, con cada ciclo de reloj del sistema. Mediante el multiplexor seleccionamos lo que queremos que captura. Así, siempre que la **señal load** esté a **0**, el registro captura su propio valor (*curr_bit*), y permanece en el mismo estado
+Se implementa a partir de un **Biestable D** y un **multiplexor** de 2 a 1. El Biestable-D está constantemente capturando los datos, con cada ciclo de reloj del sistema. Mediante el multiplexor seleccionamos lo que queremos que capture. Así, siempre que la **señal load** esté a **0**, el registro captura su propio valor (*curr_bit*), y permanece en el mismo estado
 
 Cuando **load** se pone a **1**, se selecciona el bit *data* para su captura al llegar el siguiente ciclo de reloj
 
