@@ -511,7 +511,7 @@ Este es el **cronograma** obtenido a partir de las mediciones:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x8-crono-03.png)
 
-Al **apretar el pulsador** para empezar la captura. la **señal Trig** se pone a **1** durante un ciclo de reloj (es un tic). Al final del primer ciclo, Trig es 1. Al llegar un flanco de subida del reloj del sistema se coloca **0 en Addr** y **0+1 en Din**. La señal **write** también se pone a **1** para iniciar un **ciclo de escritura**. Por la salida de la memoria, Dout, se muestra el valor actual de la dirección 0, que es 0
+Al **apretar el pulsador** para empezar la captura, la **señal Trig** se pone a **1** durante un ciclo de reloj (es un tic). Al final del primer ciclo, Trig es 1. Al llegar un flanco de subida del reloj del sistema se coloca **0 en Addr** y **0+1 en Din**. La señal **write** también se pone a **1** para iniciar un **ciclo de escritura**. Por la salida de la memoria, Dout, se muestra el valor actual de la dirección 0, que es 0
 
 En este cronograma se muestran los **contenidos del banco de registros: M0 - M3**, que inicialmente están a 0. Al finalizar el segundo ciclo de reloj del cronograma, **se escribe en M0 el valor 1**, se coloca la nueva dirección: Addr=1 y el nuevo dato a grabar: din = 1+1
 
