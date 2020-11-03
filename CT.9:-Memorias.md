@@ -2,7 +2,7 @@
 
 # Descripción
 
-Las memorias son **importantísimas**. Es el lugar donde almacenamos grandes cantidades de información y datos para que otros circuitos, como los procesadores, los puedan usar y crear nuevos datos a partir de ellos
+Las memorias son **importantísimas**. Es el lugar donde almacenamos grandes cantidades de información y datos para que otros circuitos, como los procesadores, los puedan usar y crear nuevos datos a partir de ellos. Estudiaremos las memorias empezando desde **lo más básico**: los biestables D que almacenan 1 bit. Terminaremos mostrando cómo implementar **mapas de memoria**, con diferentes recursos mapeados
 
 # Vídeo
 
