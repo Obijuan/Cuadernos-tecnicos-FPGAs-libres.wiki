@@ -1103,7 +1103,11 @@ Y lo mismo para el **multiplexor** de acceso al **bus de salida**: Simplemente a
 
 ## Conclusiones
 
-TODO
+Las **memorias** no sólo son uno de los **elementos fundamentales** de los computadores, sino que su **interfaz** se ha extendido para implementar la **comunicación con periféricos**. De esta forma, los circuitos ven al resto de circuitos como posiciones de memoria, e intercambian información como si lo hicieron con una memoria
+
+Hemos hecho un recorrido desde el **elemento mínimo** de memoria: un ***biestable**, hasta la construcción de un **mapa de memoria** que incluye distintos tipos de recursos: ROM, RAM y periféricos. Por el camino hemos pasado por los **registros**, **bancos de registros** y **memorias síncronas**
+
+Los componentes de memoria para **Icestudio** están disponibles en la **colección icemem**, así como ejemplos de uso
 
 # Autor
 
