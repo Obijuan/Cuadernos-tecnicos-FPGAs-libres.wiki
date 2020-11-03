@@ -572,7 +572,7 @@ Se **navega** por la memoria mediante los **pulsadores 1** y **2**. Con el segun
 ([16-Mem16B-leds.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/16-Mem16B-leds.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Smem-03.png)
 
-Mediante **pulsaciones prolongadas** en SW1 y SW2, **modificamos el valor** del dato de la **posición actual**. Con SW1 se incrementa en 1 unidad, y con SW en 64
+Mediante **pulsaciones prolongadas** en SW1 y SW2, **modificamos el valor** del dato de la **posición actual**. Con SW1 se incrementa en 1 unidad, y con SW2 en 64
 
 En este **vídeo** lo vemos en funcionamiento. Primero se muestran en los LEDs las posiciones desde la 0 hasta la 3, y se vuelve a la 0 (todos los LEDs apagados). Usando una pulsación larga en SW2 se suma 64 a las posiciones 0 a 3. Se vuelve a 0. Finalmente se recorren las 16 posiciones y se llega a 0 nuevamente
 
