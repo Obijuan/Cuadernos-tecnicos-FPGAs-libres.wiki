@@ -482,7 +482,7 @@ Este es un **fragmento del circuito de pruebas** que usaremos para generar su cr
 (Ejemplo completo: [13-Bank-8x8-ciclo-lectura.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Examples/13-Bank-8x8-ciclo-lectura.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/Bank-8x8-crono-01.png)
 
-Se usa un **contador de 3 bits** para **seleccionar** el registro (0-7). Al apretar el **pulsador SW1** el contador se pone a 0 y **comenzamos la captura**. Aparece una **dirección nueva en cada ciclo de reloj**. Sólo nos quedamos con los **4 bits de menor peso** del dato de salida de la memoria, ya que en el sistema de captura de datos sólo disponemos de 8 canales
+Se usa un **contador de 3 bits** para **seleccionar** el registro (0-7). Al apretar el **pulsador 1** el contador se pone a 0 y **comenzamos la captura**. Aparece una **dirección nueva en cada ciclo de reloj**. Sólo nos quedamos con los **4 bits de menor peso** del dato de salida de la memoria, ya que en el sistema de captura de datos sólo disponemos de 8 canales
 
 Este es el **cronograma** donde vemos la evolución de las 3 señales de interés: **write**, **addr** y **data**:
 
