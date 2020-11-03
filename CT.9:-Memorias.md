@@ -1006,7 +1006,7 @@ En este **pantallazo** se muestra el estado de la placa una vez que se ha escrit
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-04.png)
 
-En este otro pantallazo se está accediendo al **puerto de entrada**, en la **dirección 0x21**. Como se está apretando el **pulsador SW1** el valor leído es 0x02. Se puede ver que ell bit 1 (LED virtual "G") del panel está activado, y el resto a 0
+En este otro pantallazo se está accediendo al **puerto de entrada**, en la **dirección 0x21**. Como se está apretando el **pulsador 1** el valor leído es 0x02. Se puede ver que ell bit 1 (LED virtual "G") del panel está activado, y el resto a 0
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-05.png)
 
