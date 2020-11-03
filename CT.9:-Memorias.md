@@ -1057,7 +1057,7 @@ La RAM es de **lectura/escritura**. La escritura sólo se realiza si llega un pu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-08.png)
 
-Al acceder a la **RAM** se activa la **señal cs_ram**, y al acceder a la **ROM** se activa **cs_rom**. Estas señales son mutuamente excluyentes: si hay una activada la otra no puede estar (la ram y la rom están en direcciones diferentes del mapa). Utilizando un **codificador de 2 a 1** obtenemos un **número de 1 bit** que nos indica a qué zona estamos accediendo (sel)**. Si **sel es 0**, estamos accediendo a la **ROM**, y si **sel es 1** a la **RAM**. Este número sólo es válido si la señal **valid está a 1**. En caso contrario, si **valid es 0**, significa que se accede a otra **zona diferente** de la ROM y la RAM (y por tanto la señal sel se ignora)
+Al acceder a la **RAM** se activa la **señal cs_ram**, y al acceder a la **ROM** se activa **cs_rom**. Estas señales son mutuamente excluyentes: si hay una activada la otra no puede estar (la ram y la rom están en direcciones diferentes del mapa). Utilizando un **codificador de 2 a 1** obtenemos un **número de 1 bit** que nos indica a **qué zona estamos accediendo** (sel). Si **sel es 0**, estamos accediendo a la **ROM**, y si **sel es 1** a la **RAM**. Este número sólo es válido si la señal **valid está a 1**. En caso contrario, si **valid es 0**, significa que se accede a otra **zona diferente** de la ROM y la RAM (y por tanto la señal sel se ignora)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT9-Memorias/map-io-09.png)
 
