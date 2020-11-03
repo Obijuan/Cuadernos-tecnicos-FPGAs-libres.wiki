@@ -517,7 +517,7 @@ En este cronograma se muestran los **contenidos del banco de registros: M0 - M3*
 
 Al llegar el **tercer ciclo de reloj** se repite el proceso: ahora se guarda 2 en M1, se coloca la nueva dirección: **Addr=2** y el nuevo dato de entrada: **din = 2+1**. Durante estos cuatro primeros ciclos de escritura la señal write permance siempre a 1
 
-Al final el último ciclo de escritura, la **señal write** se pone a **0** para comenzar los **ciclos de lectura**. En Addr se sitúa la primera dirección: 0 y en din 0+1 (pero como ahora es una lectura, el valor de din nos da igual). Al ser una **lectura combinacional**, por dout se obtiene lo que hay en la dirección 0, que es 1 (el valor que habíamos guardado previamente)
+Al final del último ciclo de escritura, la **señal write** se pone a **0** para comenzar los **ciclos de lectura**. En Addr se sitúa la primera dirección: 0 y en din 0+1 (pero como ahora es una lectura, el valor de din nos da igual). Al ser una **lectura combinacional**, por dout se obtiene lo que hay en la dirección 0, que es 1 (el valor que habíamos guardado previamente)
 
 Si nos fijamos en la **evolución de dout** durante los **ciclos de lectura**, obtenemos los valores **1,2,3 y 0**, que justamente son los valores dados a **din** durante los **ciclos de escritura**
 
