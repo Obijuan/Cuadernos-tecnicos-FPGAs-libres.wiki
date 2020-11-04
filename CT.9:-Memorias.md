@@ -6,7 +6,7 @@ Las memorias son **importantísimas**. Es el lugar donde almacenamos grandes can
 
 # Vídeos
 
-## Vídeo 1: Del biestable D al registro
+### Vídeo 1: Del biestable D al registro
 
 * **Fecha**: 03-Nov-2020
 
