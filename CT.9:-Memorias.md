@@ -12,11 +12,15 @@ Las memorias son **importantísimas**. Es el lugar donde almacenamos grandes can
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi/x2YvcWnVVhc/0.jpg)](https://www.youtube.com/watch?v=x2YvcWnVVhc)
+[![Click to see the youtube video](http://img.youtube.com/vi/x2YvcWnVVhc/0.jpg)](https://www.youtube.com/watch?v=x2YvcWnVVhc&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=39%5D)
 
 ## Vídeo 2: Banco de registros
 
-TODO
+* **Fecha**: 04-Nov-2020
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/ufhYHGrLlhI/0.jpg)](https://www.youtube.com/watch?v=ufhYHGrLlhI&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=40)
 
 ## Vídeo 3: Memorias síncronas
 
