@@ -24,7 +24,11 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ## Vídeo 3: Memorias síncronas
 
-TODO
+* **Fecha**: 05-Nov-2020
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/nlVtQxu_SZI/0.jpg)](https://www.youtube.com/watch?v=nlVtQxu_SZI&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=41)
 
 ## Vídeo 4: Circuitos de aplicación
 
