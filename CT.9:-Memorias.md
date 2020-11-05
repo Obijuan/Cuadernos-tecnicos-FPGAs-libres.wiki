@@ -30,11 +30,37 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/nlVtQxu_SZI/0.jpg)](https://www.youtube.com/watch?v=nlVtQxu_SZI&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=41)
 
-## Vídeo 4: Circuitos de aplicación
+## Vídeo 4: Ejemplo de aplicación: Secuencia programable en los LEDs
+
+* **Fecha**: 05-Nov-2020
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 TODO
 
-## Vídeo 5: Mapeo de recursos en memoria
+## Víde 5: Ejemplo de aplicación: Volcado de memoria al PC
+
+
+* **Fecha**: 05-Nov-2020
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+
+TODO
+
+## Vídeo 6: Mapeo de recursos en memoria
+
+
+* **Fecha**: 05-Nov-2020
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 
 TODO
 
