@@ -1187,4 +1187,4 @@ Todo esto lo usaremos en **cuadernos técnicos venideros** para implementar **nu
 * [Nand2Tetris](https://www.nand2tetris.org/)
 * [Jedi Collection](https://github.com/FPGAwars/Collection-Jedi)
 * [STDIO Collection](https://github.com/FPGAwars/Collection-stdio)
-
+* [Vídeoblog: Píldoras de conocimiento](https://github.com/Obijuan/videoblog/wiki)  
