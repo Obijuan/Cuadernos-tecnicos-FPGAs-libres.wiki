@@ -46,10 +46,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
-
-TODO
+[![Click to see the youtube video](http://img.youtube.com/vi/Cb3tc0mheuU/0.jpg)](https://www.youtube.com/watch?v=Cb3tc0mheuU&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=43)
 
 ## Vídeo 6: Mapeo de recursos en memoria
 
