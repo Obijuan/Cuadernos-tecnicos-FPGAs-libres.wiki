@@ -1,0 +1,78 @@
+![]()
+
+# Descripción
+
+TODO
+
+# Vídeos
+
+### Vídeo 1: TODO
+
+* **Fecha**: 
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+
+# Icestudio
+
+Todos los ejemplos se han probado con Icestudio nightly-build xxx. Usa esta versión o superior
+
+# Colección
+
+* iceInput: Colección para este cuaderno técnico. Descargar e instalar. Usa esta versión o superior (TODO)
+
+# Ejemplos 
+
+Todos los **ejemplos** de este cuaderno técnico están accesibles desde el menú **Archivo/Ejemplos/CT10** de Icestudio, una vez instalada y selecciona la colección iceInput
+
+También los podrás encontrar en el repositorio de este cuaderno técnico (TODO)
+
+# Contenido
+
+* [Introducción](#introducci%C3%B3n)
+* TODO  
+* [Conclusiones](#conclusiones)
+* [Autor](#autor)
+* [Licencia](#licencia)
+* [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
+* [Enlaces](#enlaces)
+
+## Introducción
+
+TODO
+
+
+
+## Conclusiones
+
+TODO
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/logos-urjc-gsyc-peloto.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Créditos y agradecimientos
+
+* [Carlos Venegas](https://github.com/cavearr). Muchísimas gracias por toda tu ayuda y tus aportaciones :smile: 
+
+# Enlaces
+
+* [Icestudio, Nigthly builds](https://icestudio.io/)
+* [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
+* [Cuaderno ténico 8: Entrada y Salida de bits con componentes virtuales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales)  
+* [LOVE-FPGA: Paneles y componentes virtuales](https://github.com/FPGAwars/LOVE-FPGA/wiki)
+* [Colección LOVE-FPGA](https://github.com/FPGAwars/LOVE-FPGA-Collection)
+* [Tutorial 28: Biestables de datos y cambio](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-28:-Biestables-de-datos-y-cambio)
+* [Tutorial 29: Registros y comparadores](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-29:-Registros-y-comparadores)
+* [Nand2Tetris](https://www.nand2tetris.org/)
+* [Jedi Collection](https://github.com/FPGAwars/Collection-Jedi)
+* [STDIO Collection](https://github.com/FPGAwars/Collection-stdio)
+* [Vídeoblog: Píldoras de conocimiento](https://github.com/Obijuan/videoblog/wiki)  
