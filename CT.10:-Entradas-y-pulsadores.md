@@ -47,11 +47,13 @@ TODO
 
 (Dibujo general con todas las etapas en la entrada)
 
-## Etapa mecánica: Pulsadores
+### Etapa mecánica: Pulsadores
 
 TODO
 
 (Recopilar todos los tipos de pulsadores a utilizar en el cuaderno técnico)
+
+(1: Pulsador típico de PCB en protoboard)  
 
 ## Conclusiones
 
