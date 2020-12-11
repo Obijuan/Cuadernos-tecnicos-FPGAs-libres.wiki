@@ -26,6 +26,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 
 | Numero  |  Título |
 |---|-----------------------------------------------|
+| 10| [Entradas y Pulsadores](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores) |
 |   | [I2C Esclavo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-I2C-Esclavo) |
 |   | I2C maestro |
 |   | Sensor capacitivo SPI CAP1188 |
