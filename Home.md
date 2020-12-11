@@ -32,7 +32,6 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 |   | Sensor capacitivo SPI CAP1188 |
 |   | Multiplexado de LEDs |
 |   | Matriz de 8x8 LEDs |
-|  | Control de entrada. Pulsadores |
 |   | Memoria Flash serie SPI |
 |   | Cámara Términa SPI |
 |   | Cámara SPI |
