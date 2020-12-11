@@ -43,7 +43,15 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
 
 TODO
 
+## Etapas de entrada
 
+(Dibujo general con todas las etapas en la entrada)
+
+## Etapa mecánica: Pulsadores
+
+TODO
+
+(Recopilar todos los tipos de pulsadores a utilizar en el cuaderno técnico)
 
 ## Conclusiones
 
