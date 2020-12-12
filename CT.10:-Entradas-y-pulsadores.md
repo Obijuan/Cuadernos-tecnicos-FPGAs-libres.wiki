@@ -55,6 +55,15 @@ TODO
 
 (1: Pulsador típico de PCB en protoboard)  
 
+## TODO
+
+
+Tutorial 9: Pulsadores y entradas:
+https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-9:-Pulsadores-y-entradas
+
+Tutorial 12: Interruptores y pulsadores externos:
+https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-12:-Interruptores-y-pulsadores-externos
+
 ## Conclusiones
 
 TODO
