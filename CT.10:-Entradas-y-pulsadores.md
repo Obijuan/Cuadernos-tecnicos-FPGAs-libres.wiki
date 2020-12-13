@@ -41,6 +41,8 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
 
 ## Introducción
 
+La **información del exterior** la introducimos en la **FPGA** por sus **pines de entradas**. En el [cuaderno técnico 3: Pines de Entrada salida](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.3:-Pines-de-Entrada-Salida) hay más información sobre la configuración de los pines como entradas
+
 TODO
 
 ## Etapas de entrada
@@ -85,6 +87,7 @@ TODO
 # Enlaces
 
 * [Icestudio, Nigthly builds](https://icestudio.io/)
+* [cuaderno técnico 3: Pines de Entrada salida](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.3:-Pines-de-Entrada-Salida)  
 * [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
 * [Cuaderno ténico 8: Entrada y Salida de bits con componentes virtuales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales)  
 * [LOVE-FPGA: Paneles y componentes virtuales](https://github.com/FPGAwars/LOVE-FPGA/wiki)
