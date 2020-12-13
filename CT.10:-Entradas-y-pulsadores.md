@@ -47,7 +47,7 @@ En este cuaderno técnico nos centraremos en las **entradas de 1 bit**, que prov
 
 Aunque en la mayoría de dibujos y ejemplos utilizaremos un pulsador, las ideas son aplicables a otros periféricos que proporcionen una entrada de un bit
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/intro-01.png)
 
 En esta figura se muestra el **proceso simplificado** de entrada de datos. En el exterior de la FPGA hay un **elemento físico** (un pulsador en el dibujo) que proporciona **una entrada de 1 bit**. En el interior de la FPGA obtenemos una **señal de estado** binaria, que nos indica cómo se encuentra ese elemento: **1 activado** (pulsado) y **0 no activado** (no pulsado)
 
