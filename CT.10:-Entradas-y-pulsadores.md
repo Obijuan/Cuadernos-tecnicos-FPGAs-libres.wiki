@@ -51,7 +51,11 @@ Aunque en la mayoría de dibujos y ejemplos utilizaremos un pulsador, las ideas 
 
 En esta figura se muestra el **proceso simplificado** de entrada de datos. En el exterior de la FPGA hay un **elemento físico** (un pulsador en el dibujo) que proporciona **una entrada de 1 bit**. En el interior de la FPGA obtenemos una **señal de estado** binaria, que nos indica cómo se encuentra ese elemento: **1 activado** (pulsado) y **0 no activado** (no pulsado)
 
-(Animación)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Intro-02.gif)
+
+En esta **animación** se muestra el ejemplo con el pulsador. La señal obtenida en el interior de la FPGA, tras su procesador (que veremos más adelante), nos indica el estado del pulsador: si está apretado o no
+
+### Señal de estado
 
 TODO
 
