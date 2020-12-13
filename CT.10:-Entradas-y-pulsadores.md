@@ -58,6 +58,8 @@ En esta **animación** se muestra el ejemplo con el pulsador. La señal obtenida
 
 ### Señal de estado
 
+La **señal del pulsador** se procesa en diferentes **etapas** o fases, que iremos viendo. Hay un **procesado exterior**, realizado con electrónica externa a la FPGA, y un **procesado interno**, dentro de la FPGA
+
 (Dibujo: procesado interno/externo + etapa lógica)  
 (Dibujo: Señal de estado + señal de cambio?) (igual todavía no)....
 
