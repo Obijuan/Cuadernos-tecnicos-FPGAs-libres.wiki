@@ -60,8 +60,13 @@ En esta **animación** se muestra el ejemplo con el pulsador. La señal obtenida
 
 La **señal del pulsador** se procesa en diferentes **etapas** o fases, que iremos viendo. Hay un **procesado exterior**, realizado con electrónica externa a la FPGA, y un **procesado interno**, dentro de la FPGA
 
-(Dibujo: procesado interno/externo + etapa lógica)  
-(Dibujo: Señal de estado + señal de cambio?) (igual todavía no)....
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/senal-estado-01.png)
+
+Como resultado, obtenemos al final una **señal estable** que llamaremos **señal de estado,** que indica cómo se encuentra el pulsador. La señal de estado tiene **lógica positiva**: Un 1 indica pulsado y un 0 no pulsado. En las etapas de procesado se añade opcionalmente una **puerta NOT** para lograr que la señal de estado sea de lógica positiva
+
+Por tanto, la **señal de estado** nos indica cómo se encuentra el **dispositivo de entrada**, y **siempre será de lógica positiva** con independencia del tipo de dispositivo conectado. La etapa donde se recibe la señal de estado la denominaremos **etapa lógica**
+
+(Dibujo: Señal de estado) (igual todavía no)....
 
 TODO
 
