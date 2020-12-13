@@ -58,6 +58,9 @@ En esta **animación** se muestra el ejemplo con el pulsador. La señal obtenida
 
 ### Señal de estado
 
+(Dibujo: procesado interno/externo + etapa lógica)  
+(Dibujo: Señal de estado + señal de cambio?) (igual todavía no)....
+
 TODO
 
 ## Etapas de entrada
