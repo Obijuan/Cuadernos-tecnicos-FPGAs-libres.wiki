@@ -54,7 +54,7 @@ En esta figura se muestra el **proceso simplificado** de entrada de datos. En el
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Intro-02.gif)
 
-En esta **animación** se muestra el ejemplo con el pulsador. La señal obtenida en el interior de la FPGA, tras su procesador (que veremos más adelante), nos indica el estado del pulsador: si está apretado o no
+En esta **animación** se muestra el ejemplo con el pulsador. La señal obtenida en el interior de la FPGA, tras su procesado (que veremos más adelante), nos indica el **estado** del pulsador: si está apretado o no
 
 ### Señal de estado
 
