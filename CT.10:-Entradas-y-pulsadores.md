@@ -43,6 +43,10 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
 
 La **información del exterior** la introducimos en la **FPGA** por sus **pines de entradas**. En el [cuaderno técnico 3: Pines de Entrada salida](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.3:-Pines-de-Entrada-Salida) hay más información sobre la configuración de los pines como entradas
 
+En este cuaderno técnico nos centraremos en las **entradas de 1 bit**, que provienen de **elementos físicos** como pulsadores, interruptores, sensores de infrarrojos, etc. En el [Tutorial 9: Pulsadores y entradas](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-9:-Pulsadores-y-entradas) vimos el funcionamiento básico de las entradas y en el [Tutorial 12: Interruptores y pulsadores externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-12:-Interruptores-y-pulsadores-externos) explicamos el funcionamiento de los pulsadores y los interruptores externos
+
+Aunque en la mayoría de dibujos y ejemplos utilizaremos un pulsador, las ideas son aplicables a otros periféricos que proporcionen una entrada de un bit
+
 TODO
 
 ## Etapas de entrada
@@ -89,6 +93,7 @@ TODO
 * [Icestudio, Nigthly builds](https://icestudio.io/)
 * [cuaderno técnico 3: Pines de Entrada salida](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.3:-Pines-de-Entrada-Salida)  
 * [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
+* [Tutorial 9: Pulsadores y entradas](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-9:-Pulsadores-y-entradas)
 * [Cuaderno ténico 8: Entrada y Salida de bits con componentes virtuales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales)  
 * [LOVE-FPGA: Paneles y componentes virtuales](https://github.com/FPGAwars/LOVE-FPGA/wiki)
 * [Colección LOVE-FPGA](https://github.com/FPGAwars/LOVE-FPGA-Collection)
