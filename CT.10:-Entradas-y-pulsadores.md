@@ -31,7 +31,8 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
 
 # Contenido
 
-* [Introducción](#introducci%C3%B3n)
+* [Introducción](#introducci%C3%B3n)  
+  * [Señal de estado](#se%C3%B1al-de-estado)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
