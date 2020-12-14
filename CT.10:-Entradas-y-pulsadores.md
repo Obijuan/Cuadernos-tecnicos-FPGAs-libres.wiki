@@ -70,7 +70,7 @@ Por tanto, la **señal de estado** nos indica cómo se encuentra el **dispositiv
 
 A partir de la **etapa lógica**, da igual la procecendia de la señal. Puede venir de un periférico exterior, de otro circuito dentro de la FPGA, de un biestable... En las etapas posteriores se detectan los **cambios de la señal de estado** y para el caso de los pulsadores se determinará el **tipo de evento**: botón apretado, botón liberado, doble pulsación o pulsación larga. Pero este procesamiento será genérico para cualquier otra señal de estado
 
-## Etapas de entrada
+## Etapas de entrada previas a la señal de estado
 
 (Dibujo general con todas las etapas en la entrada)
 
