@@ -80,6 +80,10 @@ En esta **tabla** se resumen todas las **etapas previas** a la obtención de la 
 
 ### Etapa física
 
+En esta etapa están los **elementos físicos**: pulsadores, interruptores, micro-switches...
+
+#### Pulsadores
+
 TODO
 
 (Recopilar todos los tipos de pulsadores a utilizar en el cuaderno técnico)
