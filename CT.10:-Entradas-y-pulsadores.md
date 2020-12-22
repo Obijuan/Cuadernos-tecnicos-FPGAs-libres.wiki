@@ -35,6 +35,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
   * [Señal de estado](#se%C3%B1al-de-estado)  
 * [Etapas de entrada previas a la señal de estado](#etapas-de-entrada-previas-a-la-se%C3%B1al-de-estado)  
   * [Etapa física](#etapa-f%C3%ADsica)  
+    * [Pulsadores](#pulsadores)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
