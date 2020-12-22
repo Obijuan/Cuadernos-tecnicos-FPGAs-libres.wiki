@@ -43,7 +43,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
 * [Enlaces](#enlaces)
 
-## Introducción
+# Introducción
 
 La **información del exterior** la introducimos en la **FPGA** por sus **pines de entradas**. En el [cuaderno técnico 3: Pines de Entrada salida](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.3:-Pines-de-Entrada-Salida) hay más información sobre la configuración de los pines como entradas
 
@@ -59,7 +59,7 @@ En esta figura se muestra el **proceso simplificado** de entrada de datos. En el
 
 En esta **animación** se muestra el ejemplo con el pulsador. La señal obtenida en el interior de la FPGA, tras su procesado (que veremos más adelante), nos indica el **estado** del pulsador: si está apretado o no
 
-### Señal de estado
+## Señal de estado
 
 La **señal del pulsador** se procesa en diferentes **etapas** o fases, que iremos viendo. Hay un **procesado exterior**, realizado con electrónica externa a la FPGA, y un **procesado interno**, dentro de la FPGA
 
@@ -73,17 +73,17 @@ Por tanto, la **señal de estado** nos indica cómo se encuentra el **dispositiv
 
 A partir de la **etapa lógica**, da igual la procecendia de la señal. Puede venir de un periférico exterior, de otro circuito dentro de la FPGA, de un biestable... En las etapas posteriores se detectan los **cambios de la señal de estado** y para el caso de los pulsadores se determinará el **tipo de evento**: botón apretado, botón liberado, doble pulsación o pulsación larga. Pero este procesamiento será genérico para cualquier otra señal de estado
 
-## Etapas de entrada previas a la señal de estado
+# Etapas de entrada previas a la señal de estado
 
 En esta **tabla** se resumen todas las **etapas previas** a la obtención de la **señal de estado**. En los siguientes apartados las veremos con más detalle
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapas-previas.png)
 
-### Etapa física
+## Etapa física
 
 En esta etapa están los **elementos físicos**: pulsadores, interruptores, micro-switches...
 
-#### Pulsadores
+### Pulsadores
 
 Los **pulsadores** tienen **2 patas**. Al ejercer **fuerza** sobre su parte superior las dos patas se **conectan** eléctricamente. Al dejar de apretar esta conexión se **interrumpe**
 
