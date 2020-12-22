@@ -33,7 +33,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
 
 * [Introducción](#introducci%C3%B3n)  
   * [Señal de estado](#se%C3%B1al-de-estado)  
-* [Estapas de estado previas a la señal de estado](#etapas-de-entrada-previas-a-la-se%C3%B1al-de-estado)  
+* [Etapas de entrada previas a la señal de estado](#etapas-de-entrada-previas-a-la-se%C3%B1al-de-estado)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
