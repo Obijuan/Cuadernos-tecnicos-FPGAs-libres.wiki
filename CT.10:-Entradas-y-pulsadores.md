@@ -87,6 +87,8 @@ En esta etapa están los **elementos físicos**: pulsadores, interruptores, micr
 
 Los **pulsadores** tienen **2 patas**. Al ejercer **fuerza** sobre su parte superior las dos patas se **conectan** eléctricamente. Al dejar de apretar esta conexión se **interrumpe**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-1.png)
+
 (Dibujo)
 
 TODO
