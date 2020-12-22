@@ -94,6 +94,8 @@ Hay muchísimos tipos de pulsadores diferentes
 
 #### Pulsadores para circuito impreso
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-2.png)
+
 (Dibujo)
 
 TODO
