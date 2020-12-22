@@ -85,6 +85,10 @@ En esta etapa están los **elementos físicos**: pulsadores, interruptores, micr
 
 #### Pulsadores
 
+Los **pulsadores** tienen **2 patas**. Al ejercer **fuerza** sobre su parte superior las dos patas se **conectan** eléctricamente. Al dejar de apretar esta conexión se **interrumpe**
+
+(Dibujo)
+
 TODO
 
 (Recopilar todos los tipos de pulsadores a utilizar en el cuaderno técnico)
