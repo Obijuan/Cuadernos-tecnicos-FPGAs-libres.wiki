@@ -89,6 +89,10 @@ Los **pulsadores** tienen **2 patas**. Al ejercer **fuerza** sobre su parte supe
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-1.png)
 
+Hay muchísimos tipos de pulsadores diferentes
+
+#### Pulsadores para circuito impreso
+
 (Dibujo)
 
 TODO
