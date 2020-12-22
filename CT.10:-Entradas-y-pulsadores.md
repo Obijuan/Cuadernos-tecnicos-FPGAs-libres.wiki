@@ -73,9 +73,11 @@ A partir de la **etapa lógica**, da igual la procecendia de la señal. Puede ve
 
 ## Etapas de entrada previas a la señal de estado
 
-(Dibujo general con todas las etapas en la entrada)
+En esta **tabla** se resumen todas las **etapas previas** a la obtención de la **señal de estado**. En los siguientes apartados las veremos con más detalle
 
-### Etapa mecánica: Pulsadores
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapas-previas.png)
+
+### Etapa física
 
 TODO
 
