@@ -112,6 +112,8 @@ En esta **foto** se puede ver el **circuito real**, montado sobre un **panel de 
 
 ##### Pulsador en placa de circuito impreso
 
+Este tipo de pulsadores suelen estar **soldados en un PCB** (Printed Circuit Board). También están disponibles en kits de sensores, que son muy útiles para hacer pruebas rápidas. Por ejemplo, en el [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html)
+
 (Placa de adafruit)....
 
 TODO
@@ -154,12 +156,5 @@ TODO
 * [Tutorial 9: Pulsadores y entradas](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-9:-Pulsadores-y-entradas)
 * [Tutorial 12: Interruptores y pulsadores externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-12:-Interruptores-y-pulsadores-externos)  
 * [Tutorial 16: Sensores de Infrarojos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-16:-Sensores-de-Infrarrojos-(IR))  
-* [Cuaderno ténico 8: Entrada y Salida de bits con componentes virtuales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales)  
-* [LOVE-FPGA: Paneles y componentes virtuales](https://github.com/FPGAwars/LOVE-FPGA/wiki)
-* [Colección LOVE-FPGA](https://github.com/FPGAwars/LOVE-FPGA-Collection)
-* [Tutorial 28: Biestables de datos y cambio](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-28:-Biestables-de-datos-y-cambio)
-* [Tutorial 29: Registros y comparadores](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-29:-Registros-y-comparadores)
-* [Nand2Tetris](https://www.nand2tetris.org/)
-* [Jedi Collection](https://github.com/FPGAwars/Collection-Jedi)
-* [STDIO Collection](https://github.com/FPGAwars/Collection-stdio)
+* [Kit de 37 sensores compatible Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html). Bricogeek
 * [Vídeoblog: Píldoras de conocimiento](https://github.com/Obijuan/videoblog/wiki)  
