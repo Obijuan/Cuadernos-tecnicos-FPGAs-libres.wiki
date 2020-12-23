@@ -101,7 +101,10 @@ Son pulsadores que tiene **4 patas** y que se insertan bien en **placas de proto
 
 ##### Pulsador en protoboard
 
-(Dibujo)
+Para **conectar** un pulsador **directamente** a la placa Alhambra-II se necesitan dos cables. Uno se conecta a masa (GND) y el otro a la entrada de la FPGA. En este ejemplo se ha conectado a la **entrada D0**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-3.png)
+
 
 TODO
 
