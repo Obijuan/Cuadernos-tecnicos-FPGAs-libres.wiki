@@ -105,7 +105,7 @@ Para **conectar** un pulsador **directamente** a la placa Alhambra-II se necesit
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-3.png)
 
-En esta foto se puede ver el **circuito real**, montado sobre un un **panel de corcho**
+En esta **foto** se puede ver el **circuito real**, montado sobre un **panel de corcho**
 
 (Foto)
 
@@ -115,18 +115,17 @@ En esta foto se puede ver el **circuito real**, montado sobre un un **panel de c
 
 TODO
 
+Pulsador en PCBPrint  
+Pulsador cherry: teclas  
+Pulsador casero: Papel  
+Pulsador electfreak!
+
+
 (Recopilar todos los tipos de pulsadores a utilizar en el cuaderno técnico)
 
-(1: Pulsador típico de PCB en protoboard)  
 
 ## TODO
 
-
-Tutorial 9: Pulsadores y entradas:
-https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-9:-Pulsadores-y-entradas
-
-Tutorial 12: Interruptores y pulsadores externos:
-https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-12:-Interruptores-y-pulsadores-externos
 
 ## Conclusiones
 
