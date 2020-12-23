@@ -98,6 +98,8 @@ Son pulsadores que tiene **4 patas** y que se insertan bien en **placas de proto
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-2.png)
 
+##### Pulsador en protoboard
+
 (Dibujo)
 
 TODO
