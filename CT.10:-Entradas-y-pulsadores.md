@@ -105,6 +105,13 @@ Para **conectar** un pulsador **directamente** a la placa Alhambra-II se necesit
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-3.png)
 
+En esta foto se puede ver el **circuito real**, montado sobre un un **panel de corcho**
+
+(Foto)
+
+##### Pulsador en placa de circuito impreso
+
+(Placa de adafruit)....
 
 TODO
 
