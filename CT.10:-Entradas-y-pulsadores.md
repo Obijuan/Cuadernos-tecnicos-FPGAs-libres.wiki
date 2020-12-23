@@ -128,6 +128,7 @@ Pulsador electfreak!
 
 (Recopilar todos los tipos de pulsadores a utilizar en el cuaderno técnico)
 
+[Pulsador capacitivo](https://www.adafruit.com/product/1374)
 
 ## TODO
 
