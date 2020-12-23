@@ -116,6 +116,9 @@ Este tipo de pulsadores suelen estar **soldados en un PCB** (Printed Circuit Boa
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-5.png)
 
+Aunque el conector tiene 3 pines, sólo se utiliza dos: el que se conecta a GND y el que lleva la señal de salida. En esta foto se muestra su **conexión** a la placa **Alhambra II**:
+
+(Dibujo)
 
 (Placa de adafruit)....
 
