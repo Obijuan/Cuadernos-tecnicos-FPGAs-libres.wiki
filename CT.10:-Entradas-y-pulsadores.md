@@ -130,6 +130,8 @@ Pulsador electfreak!
 
 [Pulsador capacitivo](https://www.adafruit.com/product/1374)
 
+[Gamepad PCB](https://www.adafruit.com/product/2934)
+
 ## TODO
 
 
