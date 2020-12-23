@@ -90,9 +90,11 @@ Los **pulsadores** tienen **2 patas**. Al ejercer **fuerza** sobre su parte supe
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-1.png)
 
-Hay muchísimos tipos de pulsadores diferentes
+Hay muchísimos tipos de pulsadores diferentes. En los siguientes apartados veremos algunos de ellos
 
 #### Pulsadores para circuito impreso
+
+Son pulsadores que tiene **4 patas** y que se insertan bien en **placas de prototipado** (protoboards) o en **circuitos impresos**. Aunque físicamente tienen 4 patas, sólo tienen 2 desde el punto de vista eléctrico. El **micro-pulsador** es un ejemplo de estos botones
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-2.png)
 
