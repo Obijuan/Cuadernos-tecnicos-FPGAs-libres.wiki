@@ -154,7 +154,7 @@ Aunque el conector tiene 3 pines, sólo se utiliza dos: el que se conecta a GND 
 
 TODO
 
-Pulsador en PCBPrint  
+Pulsador 4 teclas: game-pad
 Pulsador cherry: teclas  
 Pulsador casero: Papel  
 Pulsador electfreak!
