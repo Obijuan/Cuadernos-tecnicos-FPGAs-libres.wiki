@@ -39,6 +39,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Pulsadores para circuito impreso](#pulsadores-para-circuito-impreso)  
         * [Conexión en protoboard](#conexi%C3%B3n-en-protoboard)  
         * [Conexión en PCBprint](#conexi%C3%B3n-en-pcbprint)  
+        * [Conexión en PCB Protitpo](#conexi%C3%B3n-en-pcb-prototipo)  
         * [Pulsador en placa de circuito impreso](#pulsador-en-placa-de-circuito-impreso)  
 
 * TODO  
