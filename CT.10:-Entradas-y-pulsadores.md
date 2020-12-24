@@ -131,9 +131,11 @@ Nos podemos crear nuestros **propios PCBs prototipos** con los pulsadores y hace
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-9.jpg)
 
-En la versión de la foto, que usamos en este cuaderno ténico, **NO** se han colocado las resistencias de pull-up. En esta otra foto se muestra la conexión de uno de los pulsadores a la Alhambra II
+En la versión de la foto, que usamos en este cuaderno ténico, **NO** se han colocado las resistencias de pull-up. En esta figura se muestra el **pinout** de los pulsadores 
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-10.png)
+
+En esta otra foto se muestra la conexión de uno de los pulsadores a la Alhambra II
 
 (pinout)
 
