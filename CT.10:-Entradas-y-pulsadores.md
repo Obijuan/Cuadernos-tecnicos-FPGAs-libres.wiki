@@ -127,7 +127,13 @@ En este cuaderno técnico utilizaremos la vesión que **NO** lleva resistencia, 
 
 ##### Conexión en PCB Prototipo
 
+Nos podemos crear nuestros **propios PCBs prototipos** con los pulsadores y hacerlos de forma casera, para luego, una vez validados mandarlos a fabricar si fuese preciso. Un ejemplo es la [tarjeta Skypads 2.0](http://www.iearobotics.com/wiki/index.php?title=Skypads_2.0) que incorpora **8 pulsadores** dispuestos formando dos crucetas como en los **mandos de las consolas** de videojuegos
+
+(Fotos)
+
 TODO
+
+
 
 ##### Pulsador en placa de circuito impreso
 
