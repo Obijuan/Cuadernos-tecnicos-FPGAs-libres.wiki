@@ -135,10 +135,9 @@ En la versión de la foto, que usamos en este cuaderno ténico, **NO** se han co
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-10.png)
 
-En esta otra foto se muestra la conexión de uno de los pulsadores a la Alhambra II
+En esta otra foto se muestra la conexión del **botón 1** a la Alhambra II
 
-(pinout)
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-11.png)
 
 ##### Pulsador en placa de circuito impreso
 
