@@ -149,6 +149,7 @@ Aunque el conector tiene 3 pines, sólo se utiliza dos: el que se conecta a GND 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-6.png)
 
+##### PCB comercial: PiGrrl Gamepad
 
 (Placa de adafruit)....
 
