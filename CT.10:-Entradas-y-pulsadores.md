@@ -141,7 +141,7 @@ En esta otra foto se muestra la conexión del **botón 1** a la Alhambra II
 
 ##### PCB Comecial: KY004. Un pulsador
 
-Este tipo de pulsadores suelen estar **soldados en un PCB** (Printed Circuit Board). También están disponibles en kits de sensores, que son muy útiles para hacer pruebas rápidas. Por ejemplo, en el [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html) está el **sensor KY004** que simplemente un **pulsador** soldado en su propia placa, junto a pines macho para su conexión
+Existen muchos PCBs comerciales que vienen con pulsadores soldados. Un ejemplo es el **Sensor KY004** que viene en el [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html). Tiene un único pulsador y **pines macho** para su conexión
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-5.png)
 
@@ -196,4 +196,5 @@ TODO
 * [Tutorial 12: Interruptores y pulsadores externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-12:-Interruptores-y-pulsadores-externos)  
 * [Tutorial 16: Sensores de Infrarojos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-16:-Sensores-de-Infrarrojos-(IR))  
 * [Kit de 37 sensores compatible Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html). Bricogeek
+* [tarjeta Skypads 2.0](http://www.iearobotics.com/wiki/index.php?title=Skypads_2.0), con 8 pulsadores dispuestos en dos crucetas
 * [Vídeoblog: Píldoras de conocimiento](https://github.com/Obijuan/videoblog/wiki)  
