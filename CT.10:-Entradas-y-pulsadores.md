@@ -122,7 +122,7 @@ El PCBPrint Alhambra Button se puede montar **con** o **sin resistencia** de **p
 
 En este cuaderno técnico utilizaremos la vesión que **NO** lleva resistencia, lo que nos permite **conectar el pulsador directamente** a la placa **Alhambra II** usando sólo **dos cables**
 
-(Dibujo conexión) 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-8.png)
 
 ##### Pulsador en placa de circuito impreso
 
@@ -134,7 +134,6 @@ Aunque el conector tiene 3 pines, sólo se utiliza dos: el que se conecta a GND 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-6.png)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-8.png)
 
 (Placa de adafruit)....
 
