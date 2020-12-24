@@ -124,6 +124,10 @@ En este cuaderno técnico utilizaremos la vesión que **NO** lleva resistencia, 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-8.png)
 
+##### Conexión en PCB Prototipo
+
+TODO
+
 ##### Pulsador en placa de circuito impreso
 
 Este tipo de pulsadores suelen estar **soldados en un PCB** (Printed Circuit Board). También están disponibles en kits de sensores, que son muy útiles para hacer pruebas rápidas. Por ejemplo, en el [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html) está el **sensor KY004** que simplemente un **pulsador** soldado en su propia placa, junto a pines macho para su conexión
