@@ -116,9 +116,9 @@ En esta **foto** se puede ver el **circuito real**, montado sobre un **panel de 
 
 Los **pulsadores para Circuito impreso** los podemos situar sobre nuestros propios soportes hechos con **impresora 3D**. En el [repositorio PCBPrints](https://github.com/PCBPrints/PCbPrints) puedes encontrar diferentes diseños de PCBPrints: para leds, pulsadores, interruptores, etc. En el [Tutorial 12: Interruptores y pulsadores externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-12:-Interruptores-y-pulsadores-externos) utilizamos el [PCBPrint Alhambra Button](https://github.com/PCBPrints/Alhambra-button/wiki). En el enlace están las **instrucciones de montaje**
 
-El PCBPrint Alhambra Button se puede montar **con** o **sin resistencia** de **pull-down**
+El PCBPrint Alhambra Button se puede montar **con** o **sin resistencia** de **pull-down**  
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-7.png)
 
 En este cuaderno técnico utilizaremos la vesión que **NO** lleva resistencia, lo que nos permite **conectar el pulsador directamente** a la placa **Alhambra II** usando sólo **dos cables**
 
