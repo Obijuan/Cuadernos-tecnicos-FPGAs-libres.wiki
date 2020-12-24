@@ -129,10 +129,13 @@ En este cuaderno técnico utilizaremos la vesión que **NO** lleva resistencia, 
 
 Nos podemos crear nuestros **propios PCBs prototipos** con los pulsadores y hacerlos de forma casera, para luego, una vez validados mandarlos a fabricar si fuese preciso. Un ejemplo es la [tarjeta Skypads 2.0](http://www.iearobotics.com/wiki/index.php?title=Skypads_2.0) que incorpora **8 pulsadores** dispuestos formando dos crucetas como en los **mandos de las consolas** de videojuegos
 
-(Fotos)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-9.jpg)
 
-TODO
+En la versión de la foto, que usamos en este cuaderno ténico, **NO** se han colocado las resistencias de pull-up. En esta otra foto se muestra la conexión de uno de los pulsadores a la Alhambra II
 
+(Dibujo)
+
+(pinout)
 
 
 ##### Pulsador en placa de circuito impreso
