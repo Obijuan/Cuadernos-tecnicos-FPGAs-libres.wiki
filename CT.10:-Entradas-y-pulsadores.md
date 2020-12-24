@@ -37,7 +37,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
   * [Etapa física](#etapa-f%C3%ADsica)  
     * [Pulsadores](#pulsadores)  
       * [Pulsadores para circuito impreso](#pulsadores-para-circuito-impreso)  
-        * [Pulsador en protoboard](#pulsador-en-protoboard)  
+        * [Conexión en protoboard](##conexi%C3%B3n-en-protoboard)  
         * [Pulsador en placa de circuito impreso](#pulsador-en-placa-de-circuito-impreso)  
 * TODO  
 * [Conclusiones](#conclusiones)
