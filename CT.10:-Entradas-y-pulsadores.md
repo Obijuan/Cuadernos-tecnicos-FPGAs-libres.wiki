@@ -229,4 +229,5 @@ TODO
 * [Tutorial 16: Sensores de Infrarojos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-16:-Sensores-de-Infrarrojos-(IR))  
 * [Kit de 37 sensores compatible Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html). Bricogeek
 * [tarjeta Skypads 2.0](http://www.iearobotics.com/wiki/index.php?title=Skypads_2.0), con 8 pulsadores dispuestos en dos crucetas
+* [PCB OBPushButton](https://www.elecfreaks.com/octopus-digital-pushbutton-brick-obpushbutton-blue.html) de ElecFreaks
 * [Vídeoblog: Píldoras de conocimiento](https://github.com/Obijuan/videoblog/wiki)  
