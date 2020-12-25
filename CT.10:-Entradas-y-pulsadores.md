@@ -41,6 +41,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [Conexión en PCBprint](#conexi%C3%B3n-en-pcbprint)  
         * [Conexión en PCB Protitpo](#conexi%C3%B3n-en-pcb-prototipo)  
         * [PCB comercial: KY004. Un pulsador](#pcb-comecial-ky004-un-pulsador)  
+        * [PCB comercial: Octopus pushbutton](#pcb-comecial-octopus-pushbutton)  
         * [PCB comercial: PIGRRL gamepad](#pcb-comercial-pigrrl-gamepad)  
 
 * TODO  
