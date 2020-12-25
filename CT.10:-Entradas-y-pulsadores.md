@@ -182,6 +182,9 @@ En esta **foto** se muestra la conexión del **botón 1** al pin **D0** de la Al
 
 Pulsador cherry: teclas  
 
+* https://github.com/Obijuan/FPGA-keyboard/wiki
+* https://github.com/Obijuan/3D-parts/wiki/PCBPrint-para-Pulsadores-Cherry-mx
+
 #### Pulsadores caseros
 
 Pulsador casero: Papel  
