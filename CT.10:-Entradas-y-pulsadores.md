@@ -184,7 +184,7 @@ Las **teclas de los ordenadores** son **pulsadores**. Hay varias implementacione
 
 Los **teclados más avanzados**, como los de los gamers, son **mecánicos**. Utilizan pulsadores especializados implementados con muelles. Sobre ese pulsador se conecta un capuchón: la tecla visible. Un modelo muy popular son los [Cherry-mx](https://www.cherrymx.de/en/mx-original/mx-black.html)
 
-(Foto de las cherry con los capuchones de tecla)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-17.png)
 
 (PDBPrints Cherry)
 
