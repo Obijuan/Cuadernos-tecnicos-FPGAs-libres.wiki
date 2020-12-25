@@ -165,7 +165,8 @@ También se puede conectar usando el **cable estándar de 3 hilos**
 
 ##### PCB comercial: PiGrrl Gamepad
 
-(Placa de adafruit)....
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-14.png)
+
 
 #### Pulsadores caseros
 
