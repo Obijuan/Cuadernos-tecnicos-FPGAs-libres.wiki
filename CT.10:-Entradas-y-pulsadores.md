@@ -43,7 +43,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [PCB comercial: KY004. Un pulsador](#pcb-comecial-ky004-un-pulsador)  
         * [PCB comercial: Octopus pushbutton](#pcb-comecial-octopus-pushbutton)  
         * [PCB comercial: PIGRRL gamepad](#pcb-comercial-pigrrl-gamepad)  
-      * [Pulsadores tipo Tecla](#pulsadores-tipo-tecla)  
+      * [Pulsadores tipo Tecla de PC](#pulsadores-tipo-tecla-de-pc)  
 
 * TODO  
 * [Conclusiones](#conclusiones)
