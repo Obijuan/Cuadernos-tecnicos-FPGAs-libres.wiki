@@ -249,3 +249,4 @@ TODO
 * [Vídeoblog: Píldoras de conocimiento](https://github.com/Obijuan/videoblog/wiki)  
 * [Ingeniería inversa de un teclado de PC](https://github.com/Obijuan/FPGA-keyboard/wiki)  
 * [Pulsador cherry black]([Cherry](https://www.cherrymx.de/en/mx-original/mx-black.html))  
+* [PCBPrint para Pulsadores Cherry-mx](https://github.com/Obijuan/3D-parts/wiki/PCBPrint-para-Pulsadores-Cherry-mx)  
