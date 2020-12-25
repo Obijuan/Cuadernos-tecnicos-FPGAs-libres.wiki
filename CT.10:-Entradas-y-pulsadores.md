@@ -192,16 +192,15 @@ Estos pulsadores se pueden **soldar** en un **circuito impreso**, o bien montarl
 
 Los **capuchones** pueden ser bien los originales de las teclas o una versión **impresa en 3D**
 
+En esta **foto** está conectado este PCBPrint directamente al **pin D0** de la Alhambra II mediante **dos cables**. Tiene acoplado el capuchón de la **tecla 5**
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-19.png)
 
-En esta foto vemos un mini-teclado formado por **4 teclas** solocadas sobre un **bloque de gomaespuma**. Los **cables** se han soldado directamente a los **pines** de los pulsadores
+Los cherry-mx también se pueden colocar sobre otro soporte para construir nuestros propios teclados a medida. En esta foto vemos un mini-teclado formado por **4 teclas** solocadas sobre un **bloque de gomaespuma**. Los **cables** se han soldado directamente a los **pines** de los pulsadores
 
 (Foto del teclado cutre) 
 
-(PDBPrints Cherry)
-
-(Foto de la conexión de una tecla a la Alhambra II)
+(Foto de la conexión del teclado a la Alhambra II)
 
 * https://github.com/Obijuan/3D-parts/wiki/PCBPrint-para-Pulsadores-Cherry-mx
 
