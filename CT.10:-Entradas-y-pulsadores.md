@@ -155,7 +155,7 @@ Aunque el conector tiene 3 pines, sólo se utiliza dos: el que se conecta a GND 
 
 El [PCB OBPushButton](https://www.elecfreaks.com/octopus-digital-pushbutton-brick-obpushbutton-blue.html) de ElecFreaks tiene un único pulsador, al que se le ha acoplado un **capuchón** para que la pulsación sea más sencilla
 
-(Dibujo de las partes del componente)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-12.png)
 
 Por defecto el pulsador se **conecta directamente** usando **2 cables**, pero incluye un tercero de VCC por si se le quiere soldar una resistencia de pull-up. En esta foto se muestra un ejemplo de conexión a la placa Alhambra II, usando sólo 2 cables
 
