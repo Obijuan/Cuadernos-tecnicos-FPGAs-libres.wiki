@@ -180,9 +180,12 @@ En esta **foto** se muestra la conexión del **botón 1** al pin **D0** de la Al
 
 #### Pulsadores tipo Tecla de PC
 
-Pulsador cherry: teclas  
+Las **teclas de los ordenadores** son **pulsadores**. Hay varias implementaciones. La más típica es utilizando **membranas de silicona**. Aquí puedes encontrar [más información sobre su principio de funcionamiento](https://github.com/Obijuan/FPGA-keyboard/wiki#principio-de-funcionamiento)
 
-* https://github.com/Obijuan/FPGA-keyboard/wiki
+Los teclados **más avanzados**, como los de los gamers, son **mecánicos**. Utilizan pulsadores especializados implementados con muelles. Sobre ese pulsador se conecta un capuchón: la tecla visible. Un modelo muy popular son los [Cherry](https://www.cherrymx.de/en/mx-original/mx-black.html)
+
+
+* 
 * https://github.com/Obijuan/3D-parts/wiki/PCBPrint-para-Pulsadores-Cherry-mx
 
 #### Pulsadores caseros
@@ -244,3 +247,4 @@ TODO
 * [tarjeta Skypads 2.0](http://www.iearobotics.com/wiki/index.php?title=Skypads_2.0), con 8 pulsadores dispuestos en dos crucetas
 * [PCB OBPushButton](https://www.elecfreaks.com/octopus-digital-pushbutton-brick-obpushbutton-blue.html) de ElecFreaks
 * [Vídeoblog: Píldoras de conocimiento](https://github.com/Obijuan/videoblog/wiki)  
+* [Ingeniería inversa de un teclado de PC](https://github.com/Obijuan/FPGA-keyboard/wiki)
