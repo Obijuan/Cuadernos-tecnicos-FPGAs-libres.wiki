@@ -171,7 +171,7 @@ El [PiGrrl Gamepad PCB](https://tienda.bricogeek.com/varios/1065-pigrrl-gamepad-
 
 Este es el **pinout** de la placa:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-15.png)
 
 (Dibujo de la conexión a la Alhambra II)
 
