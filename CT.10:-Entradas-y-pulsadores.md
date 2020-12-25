@@ -178,7 +178,7 @@ En esta **foto** se muestra la conexión del **botón 1** al pin **D0** de la Al
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-16.png)
 
-#### Pulsadores tipo Tecla
+#### Pulsadores tipo Tecla de PC
 
 Pulsador cherry: teclas  
 
