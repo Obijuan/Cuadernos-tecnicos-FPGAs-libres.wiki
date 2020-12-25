@@ -177,15 +177,15 @@ En esta **foto** se muestra la conexión del **botón 1** al pin **D0** de la Al
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-16.png)
 
+#### Pulsadores tipo Tecla
+
+Pulsador cherry: teclas  
+
 #### Pulsadores caseros
 
 Pulsador casero: Papel  
 
 TODO
-
-#### Pulsadores para teclas
-
-Pulsador cherry: teclas  
 
 #### Pulsadores en teclados
 
