@@ -159,10 +159,9 @@ El [PCB OBPushButton](https://www.elecfreaks.com/octopus-digital-pushbutton-bric
 
 Por defecto el pulsador se **conecta directamente** usando **2 cables**, pero incluye un tercero de VCC por si se le quiere soldar una resistencia de pull-up. En esta foto se muestra un ejemplo de conexión a la placa Alhambra II, usando sólo 2 cables
 
-(Foto de la conexión a la Alhambra II)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-13.png)
 
 También se puede conectar usando el **cable estándar de 3 hilos**
-
 
 ##### PCB comercial: PiGrrl Gamepad
 
