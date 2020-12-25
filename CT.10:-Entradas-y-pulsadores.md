@@ -186,7 +186,16 @@ Los **teclados más avanzados**, como los de los gamers, son **mecánicos**. Uti
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-17.png)
 
-Estos pulsadores se pueden **soldar** en un **circuito impreso**, o bien montarlos sobre algún **soporte casero**. En esta foto vemos un mini-teclado formado por **4 teclas** solocadas sobre un **bloque de gomaespuma**. Los **cables** se han soldado directamente a los **pines** de los pulsadores
+Estos pulsadores se pueden **soldar** en un **circuito impreso**, o bien montarlos sobre algún **soporte casero**. Por ejemplo en un soporte **impreso en 3D**. En esta foto vemos [el PCBPrint Cherry-mx](https://github.com/Obijuan/3D-parts/wiki/PCBPrint-para-Pulsadores-Cherry-mx)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-18.png)
+
+Los **capuchones** pueden ser bien los originales de las teclas o una versión **impresa en 3D**
+
+
+TODO
+
+En esta foto vemos un mini-teclado formado por **4 teclas** solocadas sobre un **bloque de gomaespuma**. Los **cables** se han soldado directamente a los **pines** de los pulsadores
 
 (Foto del teclado cutre) 
 
