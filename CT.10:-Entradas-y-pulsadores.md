@@ -153,7 +153,16 @@ Aunque el conector tiene 3 pines, sólo se utiliza dos: el que se conecta a GND 
 
 ##### PCB comecial: Octopus pushbutton
 
-https://www.elecfreaks.com/octopus-digital-pushbutton-brick-obpushbutton-blue.html
+El [PCB OBPushButton](https://www.elecfreaks.com/octopus-digital-pushbutton-brick-obpushbutton-blue.html) de ElecFreaks tiene un único pulsador, al que se le ha acoplado un **capuchón** para que la pulsación sea más sencilla
+
+(Dibujo de las partes del componente)
+
+Por defecto el pulsador se **conecta directamente** usando **2 cables**, pero incluye un tercero de VCC por si se le quiere soldar una resistencia de pull-up. En esta foto se muestra un ejemplo de conexión a la placa Alhambra II, usando sólo 2 cables
+
+(Foto de la conexión a la Alhambra II)
+
+También se puede conectar usando el **cable estándar de 3 hilos**
+
 
 ##### PCB comercial: PiGrrl Gamepad
 
