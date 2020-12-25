@@ -186,6 +186,10 @@ Los **teclados más avanzados**, como los de los gamers, son **mecánicos**. Uti
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-17.png)
 
+Estos pulsadores se pueden **soldar** en un **circuito impreso**, o bien montarlos sobre algún **soporte casero**. En esta foto vemos un mini-teclado formado por **4 teclas** solocadas sobre un **bloque de gomaespuma**. Los **cables** se han soldado directamente a los **pines** de los pulsadores
+
+(Foto del teclado cutre) 
+
 (PDBPrints Cherry)
 
 (Foto de la conexión de una tecla a la Alhambra II)
