@@ -168,13 +168,29 @@ También se puede conectar usando el **cable estándar de 3 hilos**
 
 (Placa de adafruit)....
 
+#### Pulsadores caseros
+
+Pulsador casero: Papel  
+
 TODO
 
-Pulsador 4 teclas: game-pad
-Pulsador cherry: teclas  
-Pulsador casero: Papel  
-Pulsador electfreak!
+#### Pulsadores para teclas
 
+Pulsador cherry: teclas  
+
+#### Pulsadores en teclados
+
+* Normal: Numerico. 12 teclas (4x3)
+* Hexadecimal de membrana
+* Numérico con teclas
+
+#### Shields con pulsadores  
+
+* Joystick shield (funduino)
+* Edchina
+* Guitarra
+* Placa de Manuel
+* Shield del LCD...
 
 (Recopilar todos los tipos de pulsadores a utilizar en el cuaderno técnico)
 
