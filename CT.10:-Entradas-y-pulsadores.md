@@ -157,7 +157,7 @@ El [PCB OBPushButton](https://www.elecfreaks.com/octopus-digital-pushbutton-bric
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-12.png)
 
-Por defecto el pulsador se **conecta directamente** usando **2 cables**, pero incluye un tercero de VCC por si se le quiere soldar una resistencia de pull-up. En esta foto se muestra un ejemplo de conexión a la placa Alhambra II, usando sólo 2 cables
+Por defecto el pulsador se **conecta directamente** usando **2 cables**, pero incluye un tercero de VCC por si se le quiere soldar una resistencia de pull-up. En esta foto se muestra un **ejemplo de conexión** a la placa Alhambra II, usando sólo **2 cables**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-13.png)
 
