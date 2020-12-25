@@ -173,7 +173,9 @@ Este es el **pinout** de la placa:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-15.png)
 
-(Dibujo de la conexión a la Alhambra II)
+En esta **foto** se muestra la conexión del **botón 1** al pin **D0** de la Alhambra II
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-16.png)
 
 #### Pulsadores caseros
 
