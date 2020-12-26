@@ -49,6 +49,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [Mini-teclados caseros con pulsadores Cherry-mx](#mini-teclados-caseros-con-pulsadores-cherry-mx)  
       * [Pulsadores de mini-teclados](#pulsadores-de-mini-teclados)  
         * [Mini-teclado hexadecimal de membrana](#mini-teclado-hexadecimal-de-membrana)  
+        * [Mini-teclado de 12 teclas](#mini-teclado-num%C3%A9rico-de-12-teclas)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
