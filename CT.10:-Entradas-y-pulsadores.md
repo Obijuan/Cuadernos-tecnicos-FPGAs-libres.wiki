@@ -202,14 +202,15 @@ En esta **foto** está conectado este PCBPrint directamente al **pin D0** de la 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-19.png)
 
-Los cherry-mx también se pueden colocar sobre otro soporte para construir nuestros propios teclados a medida. En esta foto vemos un mini-teclado formado por **4 teclas** solocadas sobre un **bloque de gomaespuma**. Los **cables** se han soldado directamente a los **pines** de los pulsadores
+##### Mini-teclados caseros con pulsadores Cherry-mx
+
+Los cherry-mx también se pueden colocar sobre otro soporte para construir **nuestros propios teclados a medida**. En esta foto vemos un mini-teclado formado por **4 teclas** colocadas sobre un **bloque de goma espuma**. Los **cables** se han soldado directamente a los **pines** de los pulsadores
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-20.png)
 
 En esta **foto*** se muestra la conexión de la **tecla "1"** al **pin D0** de la Alhambra II
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-21.png)
-
 
 #### Pulsadores caseros
 
