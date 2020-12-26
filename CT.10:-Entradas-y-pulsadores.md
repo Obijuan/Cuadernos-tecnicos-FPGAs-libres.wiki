@@ -189,7 +189,9 @@ Los **teclados más avanzados**, como los de los gamers, son **mecánicos**. Uti
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-17.png)
 
-Estos pulsadores se pueden **soldar** en un **circuito impreso**, o bien montarlos sobre algún **soporte casero**. Por ejemplo en un soporte **impreso en 3D**. En esta foto vemos [el PCBPrint Cherry-mx](https://github.com/Obijuan/3D-parts/wiki/PCBPrint-para-Pulsadores-Cherry-mx)
+##### PCBPrint para pulsadores Cherry-mx
+
+Los pulsadores Cherry-mx se pueden **soldar** en un **circuito impreso**, o bien montarlos sobre algún **soporte casero**. Por ejemplo en un soporte **impreso en 3D**. En esta foto vemos [el PCBPrint Cherry-mx](https://github.com/Obijuan/3D-parts/wiki/PCBPrint-para-Pulsadores-Cherry-mx)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-18.png)
 
