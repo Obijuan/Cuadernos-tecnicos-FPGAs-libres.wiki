@@ -247,7 +247,7 @@ Es un **teclado matricial**, muy común, que tiene las doce teclas dispuestas en
 
 En esta foto se muestra la **conexión de la tecla 1** al **pin D0** de la placa Alhambra II
 
-(Foto)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-27.png)
 
 ##### Teclado numérico de PC
 
