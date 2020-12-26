@@ -212,17 +212,19 @@ En esta **foto** se muestra la conexión de la **tecla "1"** al **pin D0** de la
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-21.png)
 
+#### Pulsadores de mini-teclados
+
+* Normal: Numerico. 12 teclas (4x3)
+* Hexadecimal de membrana
+* Numérico con teclas
+
+TODO
+
 #### Pulsadores caseros
 
 Pulsador casero: Papel  
 
 TODO
-
-#### Pulsadores en teclados
-
-* Normal: Numerico. 12 teclas (4x3)
-* Hexadecimal de membrana
-* Numérico con teclas
 
 #### Shields con pulsadores  
 
