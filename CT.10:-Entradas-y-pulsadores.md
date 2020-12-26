@@ -50,6 +50,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Pulsadores de mini-teclados](#pulsadores-de-mini-teclados)  
         * [Mini-teclado hexadecimal de membrana](#mini-teclado-hexadecimal-de-membrana)  
         * [Mini-teclado de 12 teclas](#mini-teclado-num%C3%A9rico-de-12-teclas)  
+        * [Teclado numérico de PC](#teclado-num%C3%A9rico-de-pc)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
