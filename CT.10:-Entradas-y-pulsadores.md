@@ -236,8 +236,7 @@ Uno muy típico es el **teclado hexadecimal**, que tiene **16 teclas** distribui
 
 En esta foto se muestra la **tecla 1** conectada al **pin D0** de la Alhambra II
 
-(Conexión a la Alhambra II)
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-25.png)
 
 ##### Mini-teclado numérico de 12 teclas
 
