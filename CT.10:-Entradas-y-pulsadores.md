@@ -221,7 +221,8 @@ En este **diagrama** se representa su **conexionado eléctrico**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-22.png)
 
-(Dibujo teclado físico con pines)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-23.png)
+
 
 ##### Mini-teclado hexadecimal
 
