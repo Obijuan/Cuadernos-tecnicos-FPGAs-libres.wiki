@@ -208,7 +208,7 @@ Los cherry-mx también se pueden colocar sobre otro soporte para construir **nue
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-20.png)
 
-En esta **foto*** se muestra la conexión de la **tecla "1"** al **pin D0** de la Alhambra II
+En esta **foto** se muestra la conexión de la **tecla "1"** al **pin D0** de la Alhambra II
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-21.png)
 
