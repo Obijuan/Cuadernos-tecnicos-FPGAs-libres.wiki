@@ -182,7 +182,9 @@ En esta **foto** se muestra la conexión del **botón 1** al pin **D0** de la Al
 
 Las **teclas de los ordenadores** son **pulsadores**. Hay varias implementaciones. La más típica es utilizando **membranas de silicona**. Aquí puedes encontrar [más información sobre su principio de funcionamiento](https://github.com/Obijuan/FPGA-keyboard/wiki#principio-de-funcionamiento)
 
-Los **teclados más avanzados**, como los de los gamers, son **mecánicos**. Utilizan pulsadores especializados implementados con muelles. Sobre ese pulsador se conecta un capuchón: la tecla visible. Un modelo muy popular son los [Cherry-mx](https://www.cherrymx.de/en/mx-original/mx-black.html)
+##### Pulsadores Cherry-mx
+
+Los **teclados más avanzados**, como los de los gamers, son **mecánicos**. Utilizan pulsadores especializados implementados con muelles. Sobre ese pulsador se conecta un **capuchón**: la tecla visible. Un modelo muy popular son los [Cherry-mx](https://www.cherrymx.de/en/mx-original/mx-black.html)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-17.png)
 
