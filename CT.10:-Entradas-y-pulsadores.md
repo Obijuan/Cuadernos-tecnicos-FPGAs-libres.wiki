@@ -241,6 +241,9 @@ En esta foto se muestra la **tecla 1** conectada al **pin D0** de la Alhambra II
 
 ##### Mini-teclado numérico de 12 teclas
 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-26.png)
+
 https://tienda.bricogeek.com/pulsadores-y-teclados/84-teclado-matricial-de-12-botones.html
 
 * Normal: Numerico. 12 teclas (4x3)
