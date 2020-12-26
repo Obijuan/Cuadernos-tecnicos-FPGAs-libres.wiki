@@ -46,7 +46,8 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Pulsadores tipo Tecla de PC](#pulsadores-tipo-tecla-de-pc)  
         * [Pulsadores cherry-mx](#pulsadores-cherry-mx)  
         * [PCBPrint para pulsadores Cherry-mx](#pcbprint-para-pulsadores-cherry-mx)  
-        * [Mini-teclados caseros con pulsadores Cherry-mx](#mini-teclados-caseros-con-pulsadores-cherry-mx)
+        * [Mini-teclados caseros con pulsadores Cherry-mx](#mini-teclados-caseros-con-pulsadores-cherry-mx)  
+      * [Pulsadores de mini-teclados](#pulsadores-de-mini-teclados)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
