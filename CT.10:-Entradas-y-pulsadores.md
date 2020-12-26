@@ -44,6 +44,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [PCB comercial: Octopus pushbutton](#pcb-comecial-octopus-pushbutton)  
         * [PCB comercial: PIGRRL gamepad](#pcb-comercial-pigrrl-gamepad)  
       * [Pulsadores tipo Tecla de PC](#pulsadores-tipo-tecla-de-pc)  
+        * [Pulsadores cherry-mx](#pulsadores-cherry-mx)  
 
 * TODO  
 * [Conclusiones](#conclusiones)
