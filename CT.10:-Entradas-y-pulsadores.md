@@ -232,12 +232,12 @@ Los **teclados de membrana** son planos. Cada pulsador es una pequeña ondulaci�
 
 Uno muy típico es el **teclado hexadecimal**, que tiene **16 teclas** distribuidas en una **matriz de 4 filas** y **4 columnas**
 
-(Foto con pinout)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-24.png)
+
+En esta foto se muestra la **tecla 1** conectada al **pin D0** de la Alhambra II
 
 (Conexión a la Alhambra II)
 
-
-* Hexadecimal de membrana
 
 ##### Mini-teclado numérico de 12 teclas
 
