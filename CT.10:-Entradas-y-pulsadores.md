@@ -202,8 +202,6 @@ Los cherry-mx también se pueden colocar sobre otro soporte para construir nuest
 
 (Foto de la conexión del teclado a la Alhambra II)
 
-* https://github.com/Obijuan/3D-parts/wiki/PCBPrint-para-Pulsadores-Cherry-mx
-
 #### Pulsadores caseros
 
 Pulsador casero: Papel  
@@ -227,8 +225,6 @@ TODO
 (Recopilar todos los tipos de pulsadores a utilizar en el cuaderno técnico)
 
 [Pulsador capacitivo](https://www.adafruit.com/product/1374)
-
-[Gamepad PCB](https://www.adafruit.com/product/2934)
 
 ## TODO
 
@@ -266,3 +262,4 @@ TODO
 * [Ingeniería inversa de un teclado de PC](https://github.com/Obijuan/FPGA-keyboard/wiki)  
 * [Pulsador cherry black]([Cherry](https://www.cherrymx.de/en/mx-original/mx-black.html))  
 * [PCBPrint para Pulsadores Cherry-mx](https://github.com/Obijuan/3D-parts/wiki/PCBPrint-para-Pulsadores-Cherry-mx)  
+* [Gamepad PCB](https://www.adafruit.com/product/2934)  
