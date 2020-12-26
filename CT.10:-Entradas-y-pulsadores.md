@@ -241,13 +241,13 @@ En esta foto se muestra la **tecla 1** conectada al **pin D0** de la Alhambra II
 
 ##### Mini-teclado numérico de 12 teclas
 
-Es un **teclado matricial**, muy común, que tiene las doce teclas dispuestas en **4 filas** y **3 columnas**, y 7 pines. Tiene diez teclas con los dígitos del 0 al 9 y dos acicionales: el asterisco (*) y el hastash (#)
+Es un **teclado matricial**, muy común, que tiene las doce teclas dispuestas en **4 filas** y **3 columnas**, y 7 pines. Tiene diez teclas con los dígitos del 0 al 9 y dos acicionales: el asterisco (*) y el hastash (#). Este es el [modelo Sparkfun COM-14662](https://tienda.bricogeek.com/pulsadores-y-teclados/84-teclado-matricial-de-12-botones.html)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-26.png)
 
-https://tienda.bricogeek.com/pulsadores-y-teclados/84-teclado-matricial-de-12-botones.html
+En esta foto se muestra la **conexión de la tecla 1** al **pin D0** de la placa Alhambra II
 
-* Normal: Numerico. 12 teclas (4x3)
+(Foto)
 
 ##### Teclado numérico de PC
 
