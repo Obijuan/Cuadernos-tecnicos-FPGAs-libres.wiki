@@ -226,7 +226,16 @@ Y este sería un posible **teclado de 16 teclas**. Se han representado los **pin
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-23.png)
 
-##### Mini-teclado hexadecimal
+##### Mini-teclado hexadecimal de membrana
+
+Los **teclados de membrana** son planos. Cada pulsador es una pequeña ondulación de una membrana que al pulsarlo se deforma y recupera su posición original al soltarlo. Se pueden encontrar muchos modelos diferentes en esta [página de aliexpress](https://es.aliexpress.com/item/32959668749.html)
+
+Uno muy típico es el **teclado hexadecimal**, que tiene **16 teclas** distribuidas en una **matriz de 4 filas** y **4 columnas**
+
+(Foto con pinout)
+
+(Conexión a la Alhambra II)
+
 
 * Hexadecimal de membrana
 
