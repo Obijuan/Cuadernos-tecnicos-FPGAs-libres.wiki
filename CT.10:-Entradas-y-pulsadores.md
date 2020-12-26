@@ -221,8 +221,9 @@ En este **diagrama** se representa su **conexionado eléctrico**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-22.png)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-23.png)
+Y este sería un posible **teclado de 16 teclas**. Se han representado los **pines** en la parte inferior. Según el fabricante del teclado, la colocación de los pines puede variar. En este se han puesto primero las columnas y luego las filas, pero pueden estar ordenados de cualquier otra manera
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-23.png)
 
 ##### Mini-teclado hexadecimal
 
