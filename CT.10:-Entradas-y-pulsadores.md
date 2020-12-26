@@ -215,6 +215,10 @@ En esta **foto** se muestra la conexión de la **tecla "1"** al **pin D0** de la
 
 #### Pulsadores de mini-teclados
 
+Los teclados están formados por **una matriz de pulsadores**. Cada pulsador conecta una **fila** con una **columna**. Así, un teclado de 16 teclas estará distribuido en una matriz de 4x4. Tendrá 4 filas y 4 columnas. En total dispondrá 8 **cables de conexión** (los correspondientes a las 4 filas y los de las 4 columnas)
+
+(Dibujo esquemático de un teclado matricial)  
+
 * Normal: Numerico. 12 teclas (4x3)
 * Hexadecimal de membrana
 * Numérico con teclas
