@@ -48,7 +48,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [PCBPrint para pulsadores Cherry-mx](#pcbprint-para-pulsadores-cherry-mx)  
         * [Mini-teclados caseros con pulsadores Cherry-mx](#mini-teclados-caseros-con-pulsadores-cherry-mx)  
       * [Pulsadores de mini-teclados](#pulsadores-de-mini-teclados)  
-        * [Mini-teclado hexadecimal](#mini-teclado-hexadecimal)  
+        * [Mini-teclado hexadecimal de membrana](#mini-teclado-hexadecimal-de-membrana)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
