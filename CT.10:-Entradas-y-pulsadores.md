@@ -272,6 +272,10 @@ La [Arduino Joystick shield](https://tienda.bricogeek.com/shields-arduino/839-ar
 
 (Foto de la shield y de los pines asociados a cada elemento)  
 
+(Todos los pulsadores van conectados directmente a los pines, sin resistencias de pull-up externas)  
+
+TODO
+
 * Edchina
 * Guitarra
 * Placa de Manuel
