@@ -268,7 +268,7 @@ Hay muchas **shields** para **Arduino UNO** que incluyen pulsadores, además de 
 
 ##### Arduino Joystick shield
 
-La [Arduino Joystick shield](https://tienda.bricogeek.com/shields-arduino/839-arduino-joystick-shield.html) tiene un **joystick** con dos **potenciómetros analógicos** y pulsador central, **cuatro pulsadores** con los controles arriba/abajo/izquierda/derecha y **dos pulsadores adicionales**. Un total de **7 pulsadores**
+La [Arduino Joystick shield](https://tienda.bricogeek.com/shields-arduino/839-arduino-joystick-shield.html) tiene un **joystick** con dos **potenciómetros analógicos** y pulsador central, **cuatro pulsadores** con los controles arriba/abajo/izquierda/derecha y **dos pulsadores adicionales**. Un total de **7 pulsadores**: A, B, C, D, E, F y J
 
 (Foto de la shield y de los pines asociados a cada elemento)  
 
