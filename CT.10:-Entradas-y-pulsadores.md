@@ -260,12 +260,6 @@ En esta **foto** se muestra la conexión de la **tecla Backspace** al **pin D0**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/jelly-02.png)
 
-#### Pulsadores caseros
-
-Pulsador casero: Papel  
-
-TODO
-
 #### Shields con pulsadores  
 
 * Joystick shield (funduino)
@@ -273,6 +267,12 @@ TODO
 * Guitarra
 * Placa de Manuel
 * Shield del LCD...
+
+#### Pulsadores caseros
+
+Pulsador casero: Papel  
+
+TODO
 
 (Recopilar todos los tipos de pulsadores a utilizar en el cuaderno técnico)
 
