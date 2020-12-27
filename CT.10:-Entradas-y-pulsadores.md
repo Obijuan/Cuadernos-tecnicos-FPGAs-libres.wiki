@@ -256,9 +256,9 @@ Los **teclados números USB** son muy útiles para usar sus teclas para diferent
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/jelly-01.png)
 
-* Numérico con teclas
+En esta **foto** se muestra la conexión de la **tecla Backspace** al **pin D0** de la placa Alhambra II.
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/jelly-02.png)
 
 #### Pulsadores caseros
 
