@@ -254,7 +254,7 @@ En esta foto se muestra la **conexión de la tecla 1** al **pin D0** de la placa
 
 Los **teclados números USB** son muy útiles para usar sus teclas para diferentes proyectos, como calculadoras o introducción de datos en general. Los podemos hackear para **eliminar la parte de USB** y conectarlos directamente a la FPGA, como se muestra en estas **instrucciones**:  [Teclado numérico USB Jelly Comb](https://github.com/Obijuan/FPGA-keyboard/wiki/Teclado-num%C3%A9rico-USB-Jelly-Comb)
 
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/jelly-01.png)
 
 * Numérico con teclas
 
