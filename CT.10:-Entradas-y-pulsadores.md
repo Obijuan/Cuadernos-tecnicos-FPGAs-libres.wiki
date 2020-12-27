@@ -263,6 +263,10 @@ En esta **foto** se muestra la conexión de la **tecla Backspace** al **pin D0**
 
 #### Shields con pulsadores  
 
+Hay muchas **shields** para **Arduino UNO** que incluyen pulsadores, además de otros periféricos. Estas shields son compatibles con la Alhambra II
+
+##### Joystick shield
+
 * Joystick shield (funduino)
 * Edchina
 * Guitarra
