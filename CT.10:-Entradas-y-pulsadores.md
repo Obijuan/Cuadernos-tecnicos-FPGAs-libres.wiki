@@ -51,6 +51,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [Mini-teclado hexadecimal de membrana](#mini-teclado-hexadecimal-de-membrana)  
         * [Mini-teclado de 12 teclas](#mini-teclado-num%C3%A9rico-de-12-teclas)  
         * [Teclado numérico de PC](#teclado-num%C3%A9rico-de-pc)  
+      * [Shields con pulsadores](#shields-con-pulsadores)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
