@@ -285,7 +285,7 @@ En esta **foto** se muestra la shield conectada a la Alhambra II
 
 https://store.prometec.net/producto/lcd-keypad-shield/  
 https://www.iberobotics.com/producto/shield-display-pantalla-lcd-16x2-teclado-compatible-arduino/  
-
+https://www.prometec.net/lcd-keypad-shield/  
 TODO
 
 * Edchina
