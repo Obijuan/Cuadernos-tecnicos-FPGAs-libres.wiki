@@ -283,9 +283,17 @@ En esta **foto** se muestra la shield conectada a la Alhambra II
 
 ##### LCD Keypad shield
 
+Esta shield dispone de un **display LCD** y 5 pulsadores: [LCD Keypad Shield](https://store.prometec.net/producto/lcd-keypad-shield/). Se trata de **pulsadores analógicos**, que están conectados a través de resistencias en serie al **pin analógico A0**. Dependiendo del botón pulsado, se obtiene un número (de 10 bits) proporcional a la tensión. En esta foto se muestra el **patillaje**:
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/display-shield-1.png)
 
-https://store.prometec.net/producto/lcd-keypad-shield/  
+En este cuaderno técnico nos centraremos en pulsadores digitales, y no analógicos
+
+Aquí se puede ver conectado a la Alhambra II. El pin analógico A0 se lee también en digital desde el **pin DD0**. La lectura será de 1. Al apretar algunos de los botones: x, x, x se pone a 0. Los restas hacen que siempre esté a 1
+
+(Foto)
+
+
 https://www.iberobotics.com/producto/shield-display-pantalla-lcd-16x2-teclado-compatible-arduino/  
 https://www.prometec.net/lcd-keypad-shield/  
 TODO
