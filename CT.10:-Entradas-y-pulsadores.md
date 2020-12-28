@@ -54,6 +54,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Shields con pulsadores](#shields-con-pulsadores)  
         * [Arduino Joystick shield](#arduino-joystick-shield)  
         * [LCD Keypad shield](#lcd-keypad-shield)  
+        * [Edubásica V2.0](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#edub%C3%A1sica-v20)
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
@@ -295,7 +296,7 @@ Aquí se puede ver la shield conectada a la Alhambra II. El **pin analógico A0*
 
 Puedes encontrar más información sobre esta shield en estos enlaces: [Info 1](https://www.iberobotics.com/producto/shield-display-pantalla-lcd-16x2-teclado-compatible-arduino/) y [Info 2](https://www.prometec.net/lcd-keypad-shield/)
 
-##### Shield Edubásica V2.0
+##### Edubásica V2.0
 
 TODO
 
