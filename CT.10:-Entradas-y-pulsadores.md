@@ -289,19 +289,20 @@ Esta shield dispone de un **display LCD** y 5 pulsadores: [LCD Keypad Shield](ht
 
 En este cuaderno técnico nos centraremos en **pulsadores digitales**, y no analógicos
 
-Aquí se puede ver la shield conectada a la Alhambra II. El **pin analógico A0** se lee también en digital desde el **pin DD0**. La lectura será de 1. Al apretar algunos de los botones: x, x, x se pone a 0. Los restas hacen que siempre esté a 1
+Aquí se puede ver la shield conectada a la Alhambra II. El **pin analógico A0** se lee también en digital desde el **pin DD0**. La lectura será de 1. Al apretar algunos de los botones: up, down, right se pone a 0. Los restas hacen que siempre esté a 1
 
-(Foto)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/display-shield-2.png)
 
+Puedes encontrar más información sobre esta shield en estos enlaces: [Info 1](https://www.iberobotics.com/producto/shield-display-pantalla-lcd-16x2-teclado-compatible-arduino/) y [Info 2](https://www.prometec.net/lcd-keypad-shield/)
 
-https://www.iberobotics.com/producto/shield-display-pantalla-lcd-16x2-teclado-compatible-arduino/  
-https://www.prometec.net/lcd-keypad-shield/  
+##### Shield Edubásica V2.0
+
 TODO
 
 * Edchina
 * Guitarra
-* Placa de Manuel
-* Shield del LCD...
+
+
 
 #### Pulsadores caseros
 
