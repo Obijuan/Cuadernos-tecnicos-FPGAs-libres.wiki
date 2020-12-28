@@ -53,6 +53,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [Teclado numérico de PC](#teclado-num%C3%A9rico-de-pc)  
       * [Shields con pulsadores](#shields-con-pulsadores)  
         * [Arduino Joystick shield](#arduino-joystick-shield)  
+        * [LCD Keypad shield](#lcd-keypad-shield)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
