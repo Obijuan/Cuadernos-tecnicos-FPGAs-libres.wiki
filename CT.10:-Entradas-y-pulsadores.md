@@ -283,8 +283,8 @@ En esta **foto** se muestra la shield conectada a la Alhambra II
 
 ##### LCD Keypad shield
 
-https://store.prometec.net/producto/lcd-keypad-shield/
-
+https://store.prometec.net/producto/lcd-keypad-shield/  
+https://www.iberobotics.com/producto/shield-display-pantalla-lcd-16x2-teclado-compatible-arduino/  
 
 TODO
 
