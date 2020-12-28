@@ -278,7 +278,7 @@ Todos los pulsadores están **conectados directamente** a los pines Dx, **SIN re
 
 En esta **foto** se muestra la shield conectada a la Alhambra II
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Joystick-2.png)
 
 
 TODO
