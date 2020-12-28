@@ -283,6 +283,8 @@ En esta **foto** se muestra la shield conectada a la Alhambra II
 
 ##### LCD Keypad shield
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/display-shield-1.png)
+
 https://store.prometec.net/producto/lcd-keypad-shield/  
 https://www.iberobotics.com/producto/shield-display-pantalla-lcd-16x2-teclado-compatible-arduino/  
 https://www.prometec.net/lcd-keypad-shield/  
