@@ -280,6 +280,9 @@ En esta **foto** se muestra la shield conectada a la Alhambra II
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Joystick-2.png)
 
+##### LCD Keypad shield
+
+
 
 TODO
 
