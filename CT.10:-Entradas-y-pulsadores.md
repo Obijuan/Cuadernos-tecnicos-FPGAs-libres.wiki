@@ -313,9 +313,14 @@ En esta **foto** se muestra la **edubásica** conectada a la **Alhambra II**
 
 ##### Echidna Shield
 
+La [Echidna Shield](http://echidna.es/hardware/echidna-shield/) es una tarjeta educativa para conectar a Arduino. Por eso también se puede conectar directamente a la Alhambra II. 
+
+Dispone de **3 pulsadores** conectados a través de una **resistencia de pull-down**. Pero dos de ellos, el del joystick y el derecho son el mismo: están conectados al mismo pin (D2). Además tiene un **Joystick**, **acelerómetro**, **sensor de luz**, **LEDs** y un **zumbador**
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/echidna-01.png)
 
-http://echidna.es/hardware/echidna-shield/
+(FOTO)
+
 
 TODO
 
