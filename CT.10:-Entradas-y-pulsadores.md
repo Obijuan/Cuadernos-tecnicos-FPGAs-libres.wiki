@@ -305,7 +305,7 @@ Dispone de **3 LEDs**, un **pulsador de entrada**, un **potenciómetro**, un **s
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/edubasica-1.png)
 
-En este cuaderno técnico sólo nos interesa **el pulsador**, que está conectado al **pin D2**. La conexión del pulsador es directa, **SIN  resistencia de pull-up**
+En este cuaderno técnico sólo nos interesa **el pulsador**, que está conectado al **pin D2**. El pulsador tiene una **resistencia de pull-down**, y funciona con **lógica positiva**: Al apretarse devuelve **1**, y al liberarse **0**
 
 En esta **foto** se muestra la **edubásica** conectada a la **Alhambra II**
 
