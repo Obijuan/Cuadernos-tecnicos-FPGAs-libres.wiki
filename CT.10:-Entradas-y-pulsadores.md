@@ -300,6 +300,7 @@ Puedes encontrar más información sobre esta shield en estos enlaces: [Info 1](
 
 La [EDUBASICA](https://edubasica.github.io/) es una **tarjeta de prototipado** rápido para conectar a Arduino. Como la **Alhambra II** es compatible con Arduino uno, también la podemos usar para nuestros **proyectos con FPGAs**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/edubasica-1.png)
 
 
 TODO
