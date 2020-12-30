@@ -56,6 +56,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [LCD Keypad shield](#lcd-keypad-shield)  
         * [Edubásica V2.0](#edub%C3%A1sica-v20)  
         * [Echidna shield](#echidna-shield)  
+        * [Fenderino Guitar Shield](#fenderino-guitar-shield)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
