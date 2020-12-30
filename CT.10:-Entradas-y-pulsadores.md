@@ -323,7 +323,9 @@ En esta **foto** se muestra la **Echidna shield** conectada a la **Alhambra II**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/echidna-02.png)
 
+##### Fenderino Guitar Shield
 
+https://abierto.cc/shop/product/30869/fenderino-guitar-shield-arduino-board-included/
 
 TODO
 
