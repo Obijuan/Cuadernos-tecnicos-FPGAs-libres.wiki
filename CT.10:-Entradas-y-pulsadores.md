@@ -319,7 +319,10 @@ Dispone de **3 pulsadores** conectados a través de una **resistencia de pull-do
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/echidna-01.png)
 
-(FOTO)
+En esta **foto** se muestra la **Echidna shield** conectada a la **Alhambra II**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/echidna-02.png)
+
 
 
 TODO
