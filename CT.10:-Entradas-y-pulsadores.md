@@ -313,7 +313,7 @@ En esta **foto** se muestra la **edubásica** conectada a la **Alhambra II**
 
 ##### Echidna Shield
 
-http://echidna.es/
+http://echidna.es/hardware/echidna-shield/
 
 TODO
 
