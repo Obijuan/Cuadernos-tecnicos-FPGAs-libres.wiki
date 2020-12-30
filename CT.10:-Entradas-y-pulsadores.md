@@ -55,7 +55,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [Arduino Joystick shield](#arduino-joystick-shield)  
         * [LCD Keypad shield](#lcd-keypad-shield)  
         * [Edubásica V2.0](#edub%C3%A1sica-v20)  
-        * [Echidna](#echidna)  
+        * [Echidna shield](#echidna-shield)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
