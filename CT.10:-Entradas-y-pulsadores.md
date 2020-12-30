@@ -54,7 +54,8 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Shields con pulsadores](#shields-con-pulsadores)  
         * [Arduino Joystick shield](#arduino-joystick-shield)  
         * [LCD Keypad shield](#lcd-keypad-shield)  
-        * [Edubásica V2.0](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#edub%C3%A1sica-v20)
+        * [Edubásica V2.0](#edub%C3%A1sica-v20)  
+        * [Echidna](#echidna)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
