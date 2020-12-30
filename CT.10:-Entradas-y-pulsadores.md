@@ -308,6 +308,8 @@ En este cuaderno técnico sólo nos interesa **el pulsador**, que está conectad
 
 En esta **foto** se muestra la **edubásica** conectada a la **Alhambra II**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/edubasica-2.png)
+
 TODO
 
 * Edchina
