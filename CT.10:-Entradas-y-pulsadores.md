@@ -327,7 +327,7 @@ En esta **foto** se muestra la **Echidna shield** conectada a la **Alhambra II**
 ##### Fenderino Guitar Shield
 
 https://abierto.cc/shop/product/30869/fenderino-guitar-shield-arduino-board-included/
-
+https://github.com/abierto-cc/fenderino
 TODO
 
 * Guitarra
