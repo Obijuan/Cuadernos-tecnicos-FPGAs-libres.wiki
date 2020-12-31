@@ -331,22 +331,20 @@ https://github.com/abierto-cc/fenderino
 https://sites.google.com/abierto.cc/fenderino  (Instrucciones de montaje)
 TODO
 
-* Guitarra
-
-
-
 #### Pulsadores caseros
 
 Pulsador casero: Papel  
 
 TODO
 
-(Recopilar todos los tipos de pulsadores a utilizar en el cuaderno técnico)
-
 [Pulsador capacitivo](https://www.adafruit.com/product/1374)
 
 ## TODO
 
+* Finales de carrera
+* Switches
+* Micro-switches
+* revisar sensores de los chinos: switch magnético, tilt, IR....
 
 ## Conclusiones
 
