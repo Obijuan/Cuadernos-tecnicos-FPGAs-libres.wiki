@@ -67,6 +67,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * Conexion en protoboard
         * PCBs con micro-switches
     * Sensores
+  * Etapa 1: Procesamiento externo
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
@@ -364,6 +365,10 @@ TODO
 * Switches
 * Micro-switches
 * revisar sensores de los chinos: switch magnético, tilt, IR....
+
+## Etapa 1: Procesamiento externo
+
+TODO
 
 ## Conclusiones
 
