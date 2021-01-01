@@ -361,7 +361,11 @@ Para crear nuestros **pulsadores caseros** sólo hay que encontrar la manera de 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-1.png)
 
-Pulsador casero: Papel  
+(Foto: cables conectados a la alhambra)  
+
+(Foto: Chincheta de cabeza metálica)  
+
+Pulsador casero: Papel  + cinta conductora
 
 TODO
 
