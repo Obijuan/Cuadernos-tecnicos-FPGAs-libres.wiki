@@ -326,9 +326,12 @@ En esta **foto** se muestra la **Echidna shield** conectada a la **Alhambra II**
 
 ##### Fenderino Guitar Shield
 
-https://abierto.cc/shop/product/30869/fenderino-guitar-shield-arduino-board-included/
-https://github.com/abierto-cc/fenderino
-https://sites.google.com/abierto.cc/fenderino  (Instrucciones de montaje)
+El [Fenderino Guitar Shield](https://abierto.cc/shop/product/30868/fenderino-guitar-shield-without-arduino-board/) tiene forma de **guitarra** y dispone de **8 pulsadores**, un **interruptor** de 3 posiciones, 4 **LEDs**, un **potenciómetro** y un **zumbador**. El essquema completo está disponible en [este repositorio de github](https://github.com/abierto-cc/fenderino)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/fenderino-guitar-01.png)
+
+
+
 TODO
 
 #### Pulsadores caseros
@@ -380,3 +383,4 @@ TODO
 * [Pulsador cherry black]([Cherry](https://www.cherrymx.de/en/mx-original/mx-black.html))  
 * [PCBPrint para Pulsadores Cherry-mx](https://github.com/Obijuan/3D-parts/wiki/PCBPrint-para-Pulsadores-Cherry-mx)  
 * [Gamepad PCB](https://www.adafruit.com/product/2934)  
+* [Fenderino guitar shield](https://sites.google.com/abierto.cc/fenderino) (Instrucciones de montaje)
