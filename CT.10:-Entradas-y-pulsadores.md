@@ -339,13 +339,15 @@ En esta **foto** se muestra el Fenderino conectado a la **Alhambra II**
 
 TODO
 
+[Pulsador capacitivo](https://www.adafruit.com/product/1374)
+
 #### Pulsadores caseros
 
 Pulsador casero: Papel  
 
 TODO
 
-[Pulsador capacitivo](https://www.adafruit.com/product/1374)
+
 
 ## TODO
 
