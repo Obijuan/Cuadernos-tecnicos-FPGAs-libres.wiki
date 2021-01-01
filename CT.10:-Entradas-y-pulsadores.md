@@ -58,6 +58,15 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [Echidna shield](#echidna-shield)  
         * [Fenderino Guitar Shield](#fenderino-guitar-shield)  
       * [Pulsadores capacitivos](#pulsadores-capacitivos)  
+      * Pulsadores caseros
+    * Interruptores
+      * Interruptores para circuito impreso
+        * Conexión en protoboard
+        * PCBprint Switch 
+      * Microinterruptores
+        * Conexion en protoboard
+        * PCBs con micro-switches
+    * Sensores
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
