@@ -341,7 +341,7 @@ El [Fenderino Guitar Shield](https://abierto.cc/shop/product/30868/fenderino-gui
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/fenderino-guitar-01.png)
 
-En esta **foto** se muestra el Fenderino conectado a la **Alhambra II**
+Los pulsadores van conectados **directamente** a los pines de la FPGA. En el Fenderino **NO hay** procesamiento de las señales: ni resistencias de pull-up ni de pull-down. En esta **foto** se muestra el Fenderino conectado a la **Alhambra II**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/fenderino-guitar-02.png)
 
