@@ -57,6 +57,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [Edubásica V2.0](#edub%C3%A1sica-v20)  
         * [Echidna shield](#echidna-shield)  
         * [Fenderino Guitar Shield](#fenderino-guitar-shield)  
+      * [Finales de carrera]()
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
@@ -334,6 +335,9 @@ En esta **foto** se muestra el Fenderino conectado a la **Alhambra II**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/fenderino-guitar-02.png)
 
+#### Finales de carrera
+
+TODO
 
 #### Pulsadores caseros
 
