@@ -330,7 +330,9 @@ El [Fenderino Guitar Shield](https://abierto.cc/shop/product/30868/fenderino-gui
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/fenderino-guitar-01.png)
 
+En esta **foto** se muestra el Fenderino conectado a la **Alhambra II**
 
+(Foto)
 
 TODO
 
