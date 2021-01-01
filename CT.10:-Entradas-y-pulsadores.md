@@ -57,7 +57,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [Edubásica V2.0](#edub%C3%A1sica-v20)  
         * [Echidna shield](#echidna-shield)  
         * [Fenderino Guitar Shield](#fenderino-guitar-shield)  
-      * [Finales de carrera]()
+      * [Finales de carrera](#finales-de-carrera)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
