@@ -335,7 +335,7 @@ En esta **foto** se muestra el Fenderino conectado a la **Alhambra II**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/fenderino-guitar-02.png)
 
-#### Finales de carrera
+#### Pulsadores capacitivos
 
 TODO
 
