@@ -351,9 +351,9 @@ Los **pulsadores capacitivos** no tienen partes mecánicas, por lo que tienen un
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/capacitivo-AT42QT1010-1.png)
 
-TODO
+La salida del pulsador entra directamente en la FPGA, **sin necesidad** de **procesamiento externo ni interno**. En esta **foto** se muestra el pulsador conectado al pin D0 de la **Alhambra II**
 
-[Pulsador capacitivo](https://www.adafruit.com/product/1374)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/capacitivo-AT42QT1010-2.png)
 
 #### Pulsadores caseros
 
