@@ -359,6 +359,8 @@ La salida del pulsador entra directamente en la FPGA, **sin necesidad** de **pro
 
 Para crear nuestros **pulsadores caseros** sólo hay que encontrar la manera de que **dos cables se unan** o **se separen**. La forma más sencilla es directamente uniéndolos **manualmente**. Un cable lo conectamos a **GND** y el otro a unos de los **pines de la FPGA**, como por ejemplo el **pin D0**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-1.png)
+
 Pulsador casero: Papel  
 
 TODO
