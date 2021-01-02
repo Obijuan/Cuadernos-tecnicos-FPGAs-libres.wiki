@@ -62,7 +62,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [Mediante dos cables](#mediante-dos-cables)  
         * [Pulsador de papel](#pulsador-de-papel)  
     * [Interruptores](#interruptores)  
-      * Interruptores para circuito impreso
+      * [Interruptores para circuito impreso](#interruptor-para-circuito-impreso)
         * Conexión en protoboard
         * PCBprint Switch 
       * Microinterruptores
