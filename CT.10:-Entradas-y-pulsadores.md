@@ -374,13 +374,15 @@ El pulsador es **más cómodo de usar** si en el extremo de uno de los cables co
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-3.png)
 
+##### Pulsador de papel
 
 ## TODO
 
-* Finales de carrera
+
 * Switches
 * Micro-switches
 * revisar sensores de los chinos: switch magnético, tilt, IR....
+* Finales de carrera
 
 ## Etapa 1: Procesamiento externo
 
