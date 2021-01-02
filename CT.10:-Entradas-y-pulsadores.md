@@ -409,7 +409,11 @@ Hay varios **tipos de interruptores** según las posiciones estables que tienen 
 
 En esta figura se muestra a la izquierda el interruptor que conecta la pata 1 con la 2. Al **aplicar una fuerza** en el sentido indicado, el interruptor cambia de posición y ahora conecta la pata 2 con la 3. Para volver a la posición anterior hay que aplicar una fuerza en el sentido contrario
 
-También hay **pulsadores de 3 posiciones** y **3 patas**. En la posición central no hay nada conectado. En una posición se conecta la pata 1 con la 2 y en la otra la 2 con la 3
+También hay **pulsadores de 3 posiciones** y **3 patas**. En la posición central no hay nada conectado. En una posición se conecta la pata 1 con la 2 y en la otra la 2 con la 3. Cuando está en la posición central se puede mover hacia una u otra
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-2.png)
+
+También hay **interruptores de dos posiciones** que conectan o no dos patas. La diferencia con el pulsador es que ambas posiciones son **estables**
 
 * Interruptores para circuito impreso
   * Conexión en protoboard
