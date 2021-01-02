@@ -381,7 +381,8 @@ Utilizaremos **papel** para construir un **pulsador muy sencillo**, que es capaz
 
 El pulsador está formado por **dos partes**: la **base** y la propia **tecla**. La base es una superficie plana, como otro papel, un cartón, etc... y permanece **inmóvil**. La tecla está formada por una **tira de papel** con **varios pliegues**, y es la **párte móvil**
 
-(Dibujos esquemáticos del pulsador de papel)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-4.png)
+
 
 (Foto del pulsador)  
 
