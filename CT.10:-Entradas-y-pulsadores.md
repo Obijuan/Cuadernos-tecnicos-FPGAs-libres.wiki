@@ -385,6 +385,8 @@ El pulsador está formado por **dos partes**: la **base** y la propia **tecla**.
 
 Este es un **esquema del funcionamiento**. Cuando el pulsador se aprieta, los pliegues laterales de papel se doblan y las **tiras de cobre** entran en contacto con el **trozo de cobre superior**, cerrándose el circuito
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-5.png)  
+
 (Foto del pulsador)  
 
 (Foto con la conexión a la Alhambra II)
