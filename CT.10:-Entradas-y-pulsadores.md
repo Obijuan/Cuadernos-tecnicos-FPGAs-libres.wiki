@@ -415,6 +415,8 @@ También hay **pulsadores de 3 posiciones** y **3 patas**. En la posición centr
 
 También hay **interruptores de dos posiciones** que conectan o no dos patas. La diferencia con el pulsador es que ambas posiciones son **estables**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-3.png)
+
 * Interruptores para circuito impreso
   * Conexión en protoboard
   * PCBprint Switch 
