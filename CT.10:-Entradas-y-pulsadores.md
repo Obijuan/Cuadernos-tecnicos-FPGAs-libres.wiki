@@ -365,12 +365,9 @@ En esta **foto** vemos el montaje con la placa **Alhambra II**. Se han conectado
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-2.png)
 
-(Foto: Chincheta de cabeza metálica)  
+El pulsador es **más cómodo de usar** si en el extremo de uno de los cables colocamos una **chincheta metálica**. Ahora para activar el pulsador sólo hay que tocar con el macho de un cable sobre la cabeza de la chincheta. También es posible utilizar **clips** o cualquier otro elemento metálico (tiras de cobre, papel de aluminio, etc...) para falicitar el uso del pulsador (Imaginación al poder)
 
-Pulsador casero: Papel  + cinta conductora
-
-TODO
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-3.png)
 
 
 ## TODO
