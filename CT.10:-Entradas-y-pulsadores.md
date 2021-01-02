@@ -361,7 +361,9 @@ Para crear nuestros **pulsadores caseros** sólo hay que encontrar la manera de 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-1.png)
 
-(Foto: cables conectados a la alhambra)  
+En esta **foto** vemos el montaje con la placa **Alhambra II**. Se han conectado **dos cables**, hembra-macho, uno a **GND** y otro al **pin D0**. Cuando se los dos machos se toquen, el pulsador está **apretado**, y al no haber contacto está **no apretado**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-2.png)
 
 (Foto: Chincheta de cabeza metálica)  
 
