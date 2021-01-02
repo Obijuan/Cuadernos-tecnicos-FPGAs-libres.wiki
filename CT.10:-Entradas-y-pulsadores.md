@@ -377,7 +377,13 @@ El pulsador es **más cómodo de usar** si en el extremo de uno de los cables co
 
 ##### Pulsador de papel
 
+Utilizaremos **papel** para construir un **pulsador muy sencillo**, que es capaz de **volver** a su **posición original**. Como elementos metálicos utilizamos tiras de cobre, que se cortan muy fácilmente (como si fuesen papel). Además usaremos **dos cables macho-hembra**, para conectar fácilmente con la FPGA
 
+(Dibujos esquemáticos del pulsador de papel)
+
+(Foto del pulsador)  
+
+(Foto con la conexión a la Alhambra II)
 
 ## TODO
 
