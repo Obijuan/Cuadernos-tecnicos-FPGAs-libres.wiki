@@ -387,11 +387,13 @@ El pulsador está formado por **dos partes**: la **base** y la propia **tecla**.
 
 (Foto con la conexión a la Alhambra II)
 
-## TODO
-
+### Interruptores
 
 * Switches
 * Micro-switches
+
+## TODO
+
 * revisar sensores de los chinos: switch magnético, tilt, IR....
 * Finales de carrera
 
