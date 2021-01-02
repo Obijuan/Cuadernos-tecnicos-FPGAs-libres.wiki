@@ -379,6 +379,8 @@ El pulsador es **más cómodo de usar** si en el extremo de uno de los cables co
 
 Utilizaremos **papel** para construir un **pulsador muy sencillo**, que es capaz de **volver** a su **posición original**. Como elementos metálicos utilizamos tiras de cobre, que se cortan muy fácilmente (como si fuesen papel). Además usaremos **dos cables macho-hembra**, para conectar fácilmente con la FPGA
 
+El pulsador está formado por **dos partes**: la **base** y la propia **tecla**. La base es una superficie plana, como otro papel, un cartón, etc... y permanece **inmóvil**. La tecla está formada por una **tira de papel** con **varios pliegues**, y es la **párte móvil**
+
 (Dibujos esquemáticos del pulsador de papel)
 
 (Foto del pulsador)  
