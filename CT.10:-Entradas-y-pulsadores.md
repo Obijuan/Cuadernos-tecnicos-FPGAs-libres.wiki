@@ -60,6 +60,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Pulsadores capacitivos](#pulsadores-capacitivos)  
       * [Pulsadores caseros](#pulsadores-caseros)  
         * [Mediante dos cables](#mediante-dos-cables)  
+        * [Pulsador de papel](#pulsador-de-papel)  
     * Interruptores
       * Interruptores para circuito impreso
         * Conexión en protoboard
@@ -375,6 +376,8 @@ El pulsador es **más cómodo de usar** si en el extremo de uno de los cables co
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-3.png)
 
 ##### Pulsador de papel
+
+
 
 ## TODO
 
