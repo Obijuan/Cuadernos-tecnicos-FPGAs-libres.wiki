@@ -395,7 +395,10 @@ En estas imágenes se muestran el **pulsador de papel** en sus dos estados: **ap
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-7.png)
 
-(Foto con la conexión a la Alhambra II)
+En esta **foto** se muestra el **botón de papel** conectado a la placa **Alhambra II**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-8.png)
+
 
 ### Interruptores
 
