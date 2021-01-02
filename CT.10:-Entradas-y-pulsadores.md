@@ -387,6 +387,8 @@ Este es un **esquema del funcionamiento**. Cuando el pulsador se aprieta, los pl
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-5.png)  
 
+En esta foto se muestra un **botón de papel** construido de esta manera. A las **tiras de cobre** inferiores se le han soldado **dos cables**. Uno se conecta a **GND** y el otro es el que lleva la **señal del pulsador**, como cualquiera de los pulsadores que ya hemos visto
+
 (Foto del pulsador)  
 
 (Foto con la conexión a la Alhambra II)
