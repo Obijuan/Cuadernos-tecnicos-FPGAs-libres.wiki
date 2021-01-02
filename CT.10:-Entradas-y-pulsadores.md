@@ -417,7 +417,8 @@ También hay **interruptores de dos posiciones** que conectan o no dos patas. La
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-3.png)
 
-* Interruptores para circuito impreso
+#### Interruptor para circuito impreso
+
   * Conexión en protoboard
   * PCBprint Switch 
 * Microinterruptores
