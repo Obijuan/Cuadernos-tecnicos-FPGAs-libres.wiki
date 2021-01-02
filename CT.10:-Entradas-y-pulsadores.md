@@ -391,6 +391,10 @@ En esta foto se muestra un **botón de papel** construido de esta manera. A las 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-6.png)
 
+En estas imágenes se muestran el **pulsador de papel** en sus dos estados: **apretado** y **no apretado**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-7.png)
+
 (Foto con la conexión a la Alhambra II)
 
 ### Interruptores
