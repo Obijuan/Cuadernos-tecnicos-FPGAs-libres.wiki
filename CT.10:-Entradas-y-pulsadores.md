@@ -399,11 +399,15 @@ En esta **foto** se muestra el **botón de papel** conectado a la placa **Alhamb
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-8.png)
 
-
 ### Interruptores
 
-* Switches
-* Micro-switches
+* Interruptores para circuito impreso
+  * Conexión en protoboard
+  * PCBprint Switch 
+* Microinterruptores
+  * Conexion en protoboard
+  * PCBs con micro-switches
+
 
 ## TODO
 
