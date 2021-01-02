@@ -61,7 +61,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Pulsadores caseros](#pulsadores-caseros)  
         * [Mediante dos cables](#mediante-dos-cables)  
         * [Pulsador de papel](#pulsador-de-papel)  
-    * Interruptores
+    * [Interruptores](#interruptores)  
       * Interruptores para circuito impreso
         * Conexión en protoboard
         * PCBprint Switch 
