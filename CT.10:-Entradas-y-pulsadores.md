@@ -401,6 +401,16 @@ En esta **foto** se muestra el **botón de papel** conectado a la placa **Alhamb
 
 ### Interruptores
 
+Los **interruptores** son similares a los pulsadores: conectan o no partes conductoras. Sin embargo, en el caso de los interruptores ambas posiciones son **estables**. Para pasar de una posición a otra hay que aplicar una **fuerza**. En el caso de los pulsadores hay una posición estable y otra que sólo dura mientras se aplica la fuerza de presión
+
+Hay varios **tipos de interruptores** según las posiciones estables que tienen y las partes conducatoras que conectan. Por un lado están los **pulsadores de dos posiciones** y **3 patas**. Según en la posición en la que está el pulsador, se conecta una pata con otra. Para pasar de un estado a otro hay que aplicar una fuerza
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-1.png) 
+
+En esta figura se muestra a la izquierda el interruptor que conecta la pata 1 con la 2. Al **aplicar una fuerza** en el sentido indicado, el interruptor cambia de posición y ahora conecta la pata 2 con la 3. Para volver a la posición anterior hay que aplicar una fuerza en el sentido contrario
+
+También hay **pulsadores de 3 posiciones** y **3 patas**. En la posición central no hay nada conectado. En una posición se conecta la pata 1 con la 2 y en la otra la 2 con la 3
+
 * Interruptores para circuito impreso
   * Conexión en protoboard
   * PCBprint Switch 
