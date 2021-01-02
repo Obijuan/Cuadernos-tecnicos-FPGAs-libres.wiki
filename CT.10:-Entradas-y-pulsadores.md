@@ -383,7 +383,7 @@ El pulsador está formado por **dos partes**: la **base** y la propia **tecla**.
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-4.png)
 
-Este es un **esquema del funcionamiento**. Cuando el pulsador se aprieta, los pliegues laterales de papel se doblan y las **tiras de cobre** entran en contacto con el **trozo de cobre superior**, cerrándose el circuito
+Este es un **esquema del funcionamiento**. Cuando el pulsador se aprieta, los pliegues laterales de papel se doblan y las **tiras de cobre** entran en contacto con el **trozo de cobre superior**, cerrándose el circuito. Al dejar de apretar, el pulsador de papel se **endereza** y **deja de haber contacto eléctrico**. Aunque la parte superior se queda ligeramente curvada
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-5.png)  
 
