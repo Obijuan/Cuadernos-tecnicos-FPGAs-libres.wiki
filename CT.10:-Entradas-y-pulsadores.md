@@ -441,10 +441,11 @@ En esta **foto** vemos la conexión del interruptor a la **Alhambra II**, usando
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-7.png)
 
+##### Conexión en PCBPrint
 
 TODO:
 
-  * PCBprint Switch 
+
 * Microinterruptores
   * Conexion en protoboard
   * PCBs con micro-switches
