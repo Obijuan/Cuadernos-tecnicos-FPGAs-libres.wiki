@@ -421,9 +421,15 @@ También hay **interruptores de dos posiciones** que conectan o no dos patas. La
 
 #### Interruptor para circuito impreso
 
+Son interruptores con sus **3 patas**, que se insertan bien en placas de prototipado (protoboards) o en circuitos impresos (PCBs). Existen muchísimos interruptores diferentes. Uno que hemos usado mucho en los [tutoriales de electrónica digital para makers](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki) es este modelo:
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-4.png)
 
-  * Conexión en protoboard
+En el [tutorial 12: Interruptores y pulsadores externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-12:-Interruptores-y-pulsadores-externos) se conectan las tres patas de estos interruptores. Una a VCC (1), otra a GND (0) y la central es la señal del interruptor. En los **ejemplos de interruptores** de las siguientes secciones ****sólo conectaremos dos patas: una a **GND** y otra será la **señal del interruptor** (on/off)
+
+##### Conexión en protoboard
+
+
   * PCBprint Switch 
 * Microinterruptores
   * Conexion en protoboard
