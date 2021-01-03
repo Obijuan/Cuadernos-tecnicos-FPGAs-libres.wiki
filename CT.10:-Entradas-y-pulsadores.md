@@ -63,7 +63,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [Pulsador de papel](#pulsador-de-papel)  
     * [Interruptores](#interruptores)  
       * [Interruptores para circuito impreso](#interruptor-para-circuito-impreso)
-        * Conexión en protoboard
+        * [Conexión en protoboard](#conexi%C3%B3n-en-protoboard-1)  
         * PCBprint Switch 
       * Microinterruptores
         * Conexion en protoboard
