@@ -443,6 +443,10 @@ En esta **foto** vemos la conexión del interruptor a la **Alhambra II**, usando
 
 ##### Conexión en PCBPrint
 
+En [el repositorio de las PCBprints](https://github.com/PCBPrints/PCbPrints) encontramos varios modelos. Uno es la [Alhambra Switch](https://github.com/PCBPrints/Alhambra-switch/wiki), que utilizamos mucho en los [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-8.png)
+
 TODO:
 
 
