@@ -429,6 +429,12 @@ En el [tutorial 12: Interruptores y pulsadores externos](https://github.com/Obij
 
 ##### Conexión en protoboard
 
+Igual que con los pulsadores, una **forma muy rápida** de probar un **interruptor** para circuito impreso es pincharlo en una placa de **prototipado** (protoboard). Para conectarlo a la placa **Alhambra-II** sólo necesitamos **dos cables**, uno conectado a **GND** y el otro a una **entrada de la FPGA**. En este ejemplo está conectado a la **entrada D0**:
+
+(Dibujo de la conexión en fritzing)  
+(Foto de la conexión real)  
+
+TODO:
 
   * PCBprint Switch 
 * Microinterruptores
