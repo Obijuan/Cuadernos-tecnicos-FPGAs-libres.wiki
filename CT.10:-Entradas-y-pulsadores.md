@@ -453,6 +453,9 @@ Tiene un conector macho acodado que da acceso a los tres pines del interruptor. 
 
 Este es otro modelo de [PCBPrint con interruptor](https://github.com/PCBPrints/PCbPrints/tree/master/PCBPrint_common_switch) creado por [Diego Lale](https://twitter.com/diego_lale)
 
+(Foto del PCBprint de diego)  
+(Foto conexión a la Alhambra II)  
+
 TODO:
 
 
