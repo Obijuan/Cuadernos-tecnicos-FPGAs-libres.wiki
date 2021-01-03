@@ -439,8 +439,8 @@ Igual que con los pulsadores, una **forma muy rápida** de probar un **interrupt
 
 En esta **foto** vemos la conexión del interruptor a la **Alhambra II**, usando sólo **dos cables**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-7.png)
 
-(Foto de la conexión real)  
 
 TODO:
 
