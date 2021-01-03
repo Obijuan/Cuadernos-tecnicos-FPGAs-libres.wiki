@@ -425,7 +425,7 @@ Son interruptores con sus **3 patas**, que se insertan bien en placas de prototi
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-4.png)
 
-En el [tutorial 12: Interruptores y pulsadores externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-12:-Interruptores-y-pulsadores-externos) se conectan las tres patas de estos interruptores. Una a VCC (1), otra a GND (0) y la central es la señal del interruptor. En los **ejemplos de interruptores** de las siguientes secciones ****sólo conectaremos dos patas: una a **GND** y otra será la **señal del interruptor** (on/off)
+En el [tutorial 12: Interruptores y pulsadores externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-12:-Interruptores-y-pulsadores-externos) se conectan las tres patas de estos interruptores. Una a VCC (1), otra a GND (0) y la central es la señal del interruptor. En los **ejemplos de interruptores** de las siguientes secciones **sólo conectaremos dos patas**: una a **GND** y otra será la **señal del interruptor** (on/off)
 
 ##### Conexión en protoboard
 
