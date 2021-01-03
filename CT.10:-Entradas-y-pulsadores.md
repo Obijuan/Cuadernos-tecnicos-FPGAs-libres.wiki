@@ -403,6 +403,8 @@ En esta **foto** se muestra el **botón de papel** conectado a la placa **Alhamb
 
 Los **interruptores** son similares a los pulsadores: conectan o no partes conductoras. Sin embargo, en el caso de los interruptores ambas posiciones son **estables**. Para pasar de una posición a otra hay que aplicar una **fuerza**. En el caso de los pulsadores hay una posición estable y otra que sólo dura mientras se aplica la fuerza de presión
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-05.gif)
+
 Hay varios **tipos de interruptores** según las posiciones estables que tienen y las partes conducatoras que conectan. Por un lado están los **pulsadores de dos posiciones** y **3 patas**. Según en la posición en la que está el pulsador, se conecta una pata con otra. Para pasar de un estado a otro hay que aplicar una fuerza
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-1.png) 
