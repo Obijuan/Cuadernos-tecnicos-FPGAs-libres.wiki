@@ -69,7 +69,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [Conexion en protoboard](#conexi%C3%B3n-en-protoboard-2)  
         * [PCBs con arrays de micro-interruptores](#pcbs-con-arrays-de-microinterruptores)  
           * [Placa con pulsadores y switches de Diego Lale](#placa-con-pulsadores-y-switches-de-diego-lale)  
-          * [Icesbreaker DIP Switch PMOD](#icebreaker-dip-switch-pmod)  
+          * [IceBreaker DIP Switch PMOD](#icebreaker-dip-switch-pmod)  
     * Sensores
   * Etapa 1: Procesamiento externo
 * TODO  
