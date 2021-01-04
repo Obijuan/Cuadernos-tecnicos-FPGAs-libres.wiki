@@ -70,6 +70,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [PCBs con arrays de micro-interruptores](#pcbs-con-arrays-de-microinterruptores)  
           * [Placa con pulsadores y switches de Diego Lale](#placa-con-pulsadores-y-switches-de-diego-lale)  
           * [IceBreaker DIP Switch PMOD](#icebreaker-dip-switch-pmod)  
+          * [PMOD Switch V10](#pmod-switch-v10)  
     * Sensores
   * Etapa 1: Procesamiento externo
 * TODO  
