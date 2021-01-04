@@ -65,7 +65,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Interruptores para circuito impreso](#interruptor-para-circuito-impreso)
         * [Conexión en protoboard](#conexi%C3%B3n-en-protoboard-1)  
         * [Conexión en PCBprint](#conexi%C3%B3n-en-pcbprint-1)  
-      * Microinterruptores
+      * [Microinterruptores](#microinterruptores-en-array)  
         * Conexion en protoboard
         * PCBs con micro-switches
     * Sensores
