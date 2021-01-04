@@ -66,7 +66,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [Conexión en protoboard](#conexi%C3%B3n-en-protoboard-1)  
         * [Conexión en PCBprint](#conexi%C3%B3n-en-pcbprint-1)  
       * [Microinterruptores en Array](#microinterruptores-en-array)  
-        * Conexion en protoboard
+        * [Conexion en protoboard](#conexi%C3%B3n-en-protoboard-2)  
         * PCBs con micro-switches
     * Sensores
   * Etapa 1: Procesamiento externo
