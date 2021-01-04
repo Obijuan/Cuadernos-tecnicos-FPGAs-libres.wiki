@@ -461,6 +461,11 @@ Esta es la **conexión** al **pin D0** de la placa **Alhambra II**:
 
 #### Microinterruptores en array
 
+Los **microinterruptores** se utilizan mucho para introducir códigos, números o valores para diferentes configuraciones. Como se usan mucho, existen componentes electrónicos que encapsulan **varios microinterruptores**. Cada uno de ellos tiene sólo **dos patas** y el interrupción funciona conectando o desconectando las patas (igual a un pulsador, pero las posiciones son estables)
+
+(Foto de microinterruptores)
+
+
 TODO:
 
   * Conexion en protoboard
