@@ -493,6 +493,9 @@ En estas **fotos** se muestra la **shield** conectada a la placa **Alhambra II**
 
 ###### Icebreaker Dip-Switch PMOD
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-16.png)
+
+
 TODO:
 
 
