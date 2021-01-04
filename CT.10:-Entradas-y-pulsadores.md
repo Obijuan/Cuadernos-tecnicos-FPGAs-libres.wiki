@@ -463,7 +463,7 @@ Esta es la **conexión** al **pin D0** de la placa **Alhambra II**:
 
 Los **microinterruptores** se utilizan mucho para introducir códigos, números o valores para diferentes configuraciones. Como se usan mucho, existen componentes electrónicos que encapsulan **varios microinterruptores**. Cada uno de ellos tiene sólo **dos patas** y el interrupción funciona conectando o desconectando las patas (igual a un pulsador, pero las posiciones son estables)
 
-(Foto de microinterruptores)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-12.png)
 
 
 TODO:
