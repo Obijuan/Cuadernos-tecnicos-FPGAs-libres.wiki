@@ -473,7 +473,8 @@ La forma más fácil y rápida para probar los **arrays de microswitches** es us
 
 En esta foto se muestra la conexión del **interruptor 1** de un **array de 4 microinterruptores** a la placa **Alhambra II**. La señal de GND (azul) se lleva mediante dos cables. Uno **macho-hembra** desde el **pin D0** a la protoboard y otro plano desde este cable al interruptor S1. Se ha hecho así para que sea **más fácil** de accionar el **switch S1** con el dedo
 
-(Foto)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-14.png)
+
 
 TODO:
 
