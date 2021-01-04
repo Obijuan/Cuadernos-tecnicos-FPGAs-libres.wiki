@@ -499,7 +499,7 @@ La [IceBreaker Dip Switch](https://1bitsquared.com/products/pmod-dip-switch) es 
 
 La placa lleva resistencias de **pull-down** para leer directamente el valor de los switches desde nuestros circuitos. En esta foto se muestra el micro-interruptor S1 conectado a la Alhambra II. La conexión se puede hacer mediante **3 cables**: GND, VCC y señal del interruptor (se usa la resistencia de pull-down):
 
-(Foto)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-17.png)
 
 o mediante **dos cables**. En este caso no se usa la resistencia de pull-down, sino que es una conexión de ambos cables a través del interruptor
 
