@@ -465,10 +465,10 @@ Los **microinterruptores** se utilizan mucho para introducir códigos, números 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-12.png)
 
+##### Conexión en Protoboard
 
 TODO:
 
-  * Conexion en protoboard
   * PCBs con micro-switches
 
 
