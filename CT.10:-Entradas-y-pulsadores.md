@@ -501,9 +501,12 @@ La placa lleva resistencias de **pull-down** para leer directamente el valor de 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-17.png)
 
-o mediante **dos cables**. En este caso no se usa la resistencia de pull-down, sino que es una conexión de ambos cables a través del interruptor
+o mediante **dos cables**. En este caso no se usa la resistencia de pull-down, sino que es una conexión de ambos cables a través del interruptor. Observa que el **cable negro** va conectado a **GND** en la **Alhmabra II** pero al **pin 3v3** en la placa de los switches
 
-(Foto)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-18.png)
+
+###### PMOD switch v1.0
+
 
 
 TODO:
