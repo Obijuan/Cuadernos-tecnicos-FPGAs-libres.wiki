@@ -508,7 +508,7 @@ o mediante **dos cables**. En este caso no se usa la resistencia de pull-down, s
 
 ###### PMOD switch v1.0
 
-
+https://github.com/wuxx/icesugar
 
 TODO:
 
