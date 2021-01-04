@@ -455,14 +455,14 @@ Este es otro modelo de [PCBPrint con interruptor](https://github.com/PCBPrints/P
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-10.png)
 
-Esta es la **conexión** al pin D0 de la placa **Alhambra II**:
+Esta es la **conexión** al **pin D0** de la placa **Alhambra II**:
 
-(Foto conexión a la Alhambra II)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-11.png)
+
+#### Microinterruptores en array
 
 TODO:
 
-
-* Microinterruptores
   * Conexion en protoboard
   * PCBs con micro-switches
 
