@@ -477,6 +477,12 @@ En esta foto se muestra la conexión del **interruptor 1** de un **array de 4 mi
 
 ##### PCBs con Arrays de microinterruptores
 
+Hay muchas placas que integran **arrays de microinterruptores** para hacer pruebas. Mostraremos algunas de ellas
+
+###### Placa con pulsadores y switches de Diego Lale
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/laleboard-swx2-1.png)
+
 TODO:
 
 
