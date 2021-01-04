@@ -482,7 +482,7 @@ Hay muchas placas que integran **arrays de microinterruptores** para hacer prueb
 
 ###### Placa con pulsadores y switches de Diego Lale
 
-[Diego Lale](https://twitter.com/diego_lale) es un make Español que ha realizado muchísimas contribuciones. Una de ellas son un conjunto de **shields para Arduino** que incluyen diferentes periféricos de carácter educativo. Esta es una shield que incluye un **array de dos microinterruptores**, 3 pulsadores, un potenciómetro y dos LEDs RGB
+[Diego Lale](https://twitter.com/diego_lale) es un *Maker Español* que ha realizado muchísimas contribuciones. Una de ellas son un conjunto de **shields para Arduino** que incluyen diferentes periféricos de carácter educativo. Esta es una shield que incluye un **array de dos microinterruptores**, 3 pulsadores, un potenciómetro y dos LEDs RGB
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/laleboard-swx2-1.png)
 
