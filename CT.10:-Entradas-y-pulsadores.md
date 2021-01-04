@@ -493,6 +493,8 @@ En estas **fotos** se muestra la **shield** conectada a la placa **Alhambra II**
 
 ###### IceBreaker Dip-Switch PMOD
 
+La [IceBreaker Dip Switch](https://1bitsquared.com/products/pmod-dip-switch) es una mini-placa con **8 micro-interruptores**, que es compatible con la [interfaz PMOD](https://en.wikipedia.org/wiki/Pmod_Interface). Se puede conectar directamente a placas como la IceBreaker o Icesugar que tiene conectores PMOD
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-16.png)
 
 
