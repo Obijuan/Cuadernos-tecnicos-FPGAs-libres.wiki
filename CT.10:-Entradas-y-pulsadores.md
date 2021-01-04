@@ -67,7 +67,8 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [Conexión en PCBprint](#conexi%C3%B3n-en-pcbprint-1)  
       * [Microinterruptores en Array](#microinterruptores-en-array)  
         * [Conexion en protoboard](#conexi%C3%B3n-en-protoboard-2)  
-        * [PCBs con arrays de micro-interruptores](#pcbs-con-arrays-de-microinterruptores)
+        * [PCBs con arrays de micro-interruptores](#pcbs-con-arrays-de-microinterruptores)  
+          * [Placa con pulsadores y switches de Diego Lale](#placa-con-pulsadores-y-switches-de-diego-lale)  
     * Sensores
   * Etapa 1: Procesamiento externo
 * TODO  
