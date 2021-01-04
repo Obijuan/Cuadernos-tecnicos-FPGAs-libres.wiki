@@ -467,6 +467,10 @@ Los **microinterruptores** se utilizan mucho para introducir códigos, números 
 
 ##### Conexión en Protoboard
 
+La forma más fácil y rápida para probar los **arrays de microswitches** es usando una **placa de prototipado**. En esta figura se muestra un **array de 8 microinterruptores**, donde sólo se ha conectado el **interruptor S1**. Se usan **dos cables**: uno para ****GND y otro para la **señal del interruptor**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-13.png)
+
 TODO:
 
   * PCBs con micro-switches
