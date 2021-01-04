@@ -475,10 +475,9 @@ En esta foto se muestra la conexión del **interruptor 1** de un **array de 4 mi
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-14.png)
 
+##### PCBs con Arrays de microinterruptores
 
 TODO:
-
-  * PCBs con micro-switches
 
 
 ## TODO
