@@ -510,9 +510,13 @@ o mediante **dos cables**. En este caso no se usa la resistencia de pull-down, s
 
 La placa con FPGA [icesugar](https://github.com/wuxx/icesugar) tiene conectores de tipo **PMOD**. Uno de sus periféricos es un **array de 8 micro-interruptores**, similar a la iceBreaker DIP Switch, pero con una disposición de pines ligeramente diferente
 
-(Foto del pmod)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-19.png)
 
-(Foto de conexión a la Alhambra II)
+La placa lleva resistencias de pull-down por lo que podemos realizar los **dos tipos de conexión** para un interruptor: con 2 ó 3 cables. En esta foto se muestra la conexión del **interruptor S1** al **pin D0** utilizando **3 cables**
+
+(Foto de conexión a la Alhambra II con 3 cables)  
+
+(Foto de la conexión con 2 cables)
 
 ### Sensores
 
