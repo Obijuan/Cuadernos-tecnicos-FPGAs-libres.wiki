@@ -516,7 +516,9 @@ La placa lleva **resistencias de pull-down** por lo que podemos realizar los **d
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-20.png)
 
-(Foto de la conexión con 2 cables)
+En esta foto se muestra la conexión del **interruptor S1** con **dos cables**. Observa que el **cable negro** va conectado a **GND** en la **Alhmabra II** pero al **pin 3v3** en la placa de los switches
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-21.png)
 
 ### Sensores
 
