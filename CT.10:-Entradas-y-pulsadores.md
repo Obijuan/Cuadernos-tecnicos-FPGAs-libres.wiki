@@ -533,9 +533,11 @@ La **señal de estado** puede provenir de un **pulsador**, de un **interruptor**
 
 TODO:
 * Shock sensor (pines - y s. No resistencia de pull-up)
-
-
-* revisar sensores de los chinos: switch magnético, tilt, IR....
+* Tilt (mercurio)
+* Infrarojo en H
+* Int. magnético (reed)
+* Detector hall
+* Sensor IR proximidad
 
 http://tienda.bricogeek.com/upload/datasheets/SEN-0060/37-en-1-especificaciones.pdf
 
