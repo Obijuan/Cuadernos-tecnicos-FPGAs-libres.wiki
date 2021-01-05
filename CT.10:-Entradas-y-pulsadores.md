@@ -72,6 +72,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
           * [IceBreaker DIP Switch PMOD](#icebreaker-dip-switch-pmod)  
           * [PMOD Switch V10](#pmod-switch-v10)  
     * [Sensores](#sensores)  
+      * [Finales de carrera](#finales-de-carrera)  
   * Etapa 1: Procesamiento externo
 * TODO  
 * [Conclusiones](#conclusiones)
