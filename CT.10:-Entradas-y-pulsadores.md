@@ -527,6 +527,9 @@ La **señal de estado** puede provenir de un **pulsador**, de un **interruptor**
 
 #### Finales de carrera 
 
+(Foto de los finales de carrera)
+
+(Foto de la conexión a la Alhambra II)  
 
 TODO:
 
