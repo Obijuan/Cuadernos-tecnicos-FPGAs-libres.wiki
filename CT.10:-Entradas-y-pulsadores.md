@@ -535,6 +535,7 @@ TODO:
 
 * revisar sensores de los chinos: switch magnético, tilt, IR....
 
+http://tienda.bricogeek.com/upload/datasheets/SEN-0060/37-en-1-especificaciones.pdf
 
 ## TODO
 
