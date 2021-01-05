@@ -508,15 +508,22 @@ o mediante **dos cables**. En este caso no se usa la resistencia de pull-down, s
 
 ###### PMOD switch v1.0
 
-https://github.com/wuxx/icesugar
+La placa con FPGA [icesugar](https://github.com/wuxx/icesugar) tiene conectores de tipo **PMOD**. Uno de sus periféricos es un **array de 8 micro-interruptores**, similar a la iceBreaker DIP Switch, pero con una disposición de pines ligeramente diferente
+
+(Foto del pmod)  
+
+(Foto de conexión a la Alhambra II)
+
+### Sensores
 
 TODO:
+
+* Finales de carrera
+* revisar sensores de los chinos: switch magnético, tilt, IR....
 
 
 ## TODO
 
-* revisar sensores de los chinos: switch magnético, tilt, IR....
-* Finales de carrera
 
 ## Etapa 1: Procesamiento externo
 
