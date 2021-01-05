@@ -532,6 +532,8 @@ La **señal de estado** puede provenir de un **pulsador**, de un **interruptor**
 (Foto de la conexión a la Alhambra II)  
 
 TODO:
+* Shock sensor (pines - y s. No resistencia de pull-up)
+
 
 * revisar sensores de los chinos: switch magnético, tilt, IR....
 
