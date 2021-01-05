@@ -512,7 +512,7 @@ La placa con FPGA [icesugar](https://github.com/wuxx/icesugar) tiene conectores 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-19.png)
 
-La placa lleva resistencias de pull-down por lo que podemos realizar los **dos tipos de conexión** para un interruptor: con 2 ó 3 cables. En esta foto se muestra la conexión del **interruptor S1** al **pin D0** utilizando **3 cables**
+La placa lleva **resistencias de pull-down** por lo que podemos realizar los **dos tipos de conexión** para un interruptor: con 2 ó 3 cables. En esta foto se muestra la conexión del **interruptor S1** al **pin D0** utilizando **3 cables**
 
 (Foto de conexión a la Alhambra II con 3 cables)  
 
