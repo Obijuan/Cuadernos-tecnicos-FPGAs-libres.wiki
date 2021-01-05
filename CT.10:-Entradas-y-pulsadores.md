@@ -522,9 +522,13 @@ En esta foto se muestra la conexión del **interruptor S1** con **dos cables**. 
 
 ### Sensores
 
+La **señal de estado** puede provenir de un **pulsador**, de un **interruptor** o de un **sensor digital** de entrada de **1 bit**. En esta sección veremos algunos de estos sensores. Muchos de ellos son en realidad pulsadores o interruptores, y por tanto se tratan exactamente igual que los que hemos visto hasta ahora
+
+#### Finales de carrera 
+
+
 TODO:
 
-* Finales de carrera
 * revisar sensores de los chinos: switch magnético, tilt, IR....
 
 
