@@ -537,6 +537,8 @@ TODO:
 
 http://tienda.bricogeek.com/upload/datasheets/SEN-0060/37-en-1-especificaciones.pdf
 
+https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html
+
 ## TODO
 
 
