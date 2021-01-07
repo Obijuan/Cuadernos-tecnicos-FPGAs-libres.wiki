@@ -561,7 +561,9 @@ Como elementos móviles se utilizan **esferas metálicas** o **mercurio**
 
 Dentro del [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html) está el **KY0172**, que es un **sensor de inclinación** (Tilt sensor) de mercurio
 
-(Foto del sensor)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-07.png)
+
+Se puede conectar usando dos o tres patas. En esta **figura** se muestra la conexión al **pin D0** de la Alhambra II usando sólo **dos cables**, que se corresponden con las dos patas de salida del sensor
 
 (Foto de la conexión a la Alhambra II)
 
