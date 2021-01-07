@@ -550,9 +550,12 @@ Se puede conectar usando dos o tres patas. En esta **figura** se muestra la cone
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-05.png)
 
+#### Sensor de inclinación
+
+* Tilt (mercurio)
 
 TODO:
-* Tilt (mercurio)
+
 * Int. magnético (reed)
 * Detector hall
 * Infrarojo en H
