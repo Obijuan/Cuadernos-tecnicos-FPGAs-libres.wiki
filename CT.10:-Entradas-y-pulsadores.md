@@ -542,9 +542,15 @@ Los **sensores de choque** se activan cuando se recibe un **impacto** o una **vi
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-03.png)
 
+Dentro del [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html) está el **KY02**, que es un **sensor de choque** (Shock sensor)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-04.png)
+
+Se puede conectar usando dos o tres patas. En esta **figura** se muestra la conexión al **pin D0** de la Alhambra II usando sólo **dos cables**, que se corresponden con las dos patas de salida del sensor
+
+(Dibujo)
 
 TODO:
-* Shock sensor (pines - y s. No resistencia de pull-up)
 * Tilt (mercurio)
 * Infrarojo en H
 * Int. magnético (reed)
