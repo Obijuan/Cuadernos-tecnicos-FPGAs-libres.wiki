@@ -538,6 +538,9 @@ Los finales de carrera los podemos encontrar como elementos aislados o bien inte
 
 #### Sensor de choque
 
+Los **sensores de choque** se activan cuando se recibe un **impacto** o una **vibración**. Consisten en un **muelle metálico** en cuyo interior hay un **hilo conductor** que en condiciones normales no toca el muelle. El conjunto muello-hilo se encuentra dentro de una **carcasa protectora**. Cuando hay un **golpe** o una vibración, el **muelle** entra en contacto con el **hilo central**, y las dos patas del sensor entra en **contacto eléctrico** 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-03.png)
 
 
 TODO:
