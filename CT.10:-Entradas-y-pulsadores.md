@@ -570,7 +570,7 @@ Se puede conectar usando dos o tres patas. En esta **figura** se muestra la cone
 
 #### Sensor magnético
 
-(reed)  
+(reed)  (Interruptor de lengueta)  
 (Hall)
 
 #### Sensores de Infrarrojos
