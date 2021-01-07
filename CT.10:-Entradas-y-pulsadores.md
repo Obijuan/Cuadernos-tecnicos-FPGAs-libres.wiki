@@ -527,7 +527,12 @@ La **señal de estado** puede provenir de un **pulsador**, de un **interruptor**
 
 #### Finales de carrera 
 
-(Foto de los finales de carrera)
+Los [Finales de carrera](https://es.wikipedia.org/wiki/Sensor_final_de_carrera) se usan como **sensores de contacto**. Funcionan como un pulsador, en el que sólo la posición de reposo es estable. Tienen una **pestaña** más larga que es la que abre o cierra el contacto cuando un elemento lo empuja. Una aplicación muy típica de estos sensores es en las **impresoras 3D**, para detectar cuándo el cabezal ha llegado a su posición de origen
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-01.png)
+
+Los finales de carrera los podemos encontrar como elementos aislados o bien integrados en una placa de circuito impreso (PCB). En esta foto se muestra un **final de carrera **en PCB conectado al **pin D0** de la Alhambra II. Sólo se usan **dos cables** (igual que en los pulsadores)
+
 
 (Foto de la conexión a la Alhambra II)  
 
