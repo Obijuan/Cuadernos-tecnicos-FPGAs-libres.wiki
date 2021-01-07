@@ -559,8 +559,6 @@ Como elementos móviles se utilizan **esferas metálicas** o **mercurio**
 
 (Dibujo)
 
-* Tilt (mercurio)
-
 TODO:
 
 * Int. magnético (reed)
