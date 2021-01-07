@@ -565,7 +565,7 @@ Dentro del [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-a
 
 Se puede conectar usando dos o tres patas. En esta **figura** se muestra la conexión al **pin D0** de la Alhambra II usando sólo **dos cables**, que se corresponden con las dos patas de salida del sensor
 
-(Foto de la conexión a la Alhambra II)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-08.png)
 
 #### Sensor magnético
 
