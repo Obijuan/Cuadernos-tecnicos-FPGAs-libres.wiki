@@ -557,7 +557,9 @@ Los **sensores de inclinación** de un bit se activan cuando se alcanza un **det
 
 Como elementos móviles se utilizan **esferas metálicas** o **mercurio**
 
-(Dibujo del principio de funcionamiento)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-06.png)
+
+Dentro del [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html) está el **KY0172**, que es un **sensor de inclinación** (Tilt sensor) de mercurio
 
 (Foto del sensor)
 
