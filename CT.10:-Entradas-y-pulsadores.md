@@ -74,6 +74,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Sensores](#sensores)  
       * [Finales de carrera](#finales-de-carrera)  
       * [Sensor de choque](#sensor-de-choque)  
+      * [Sensor de inclinación](#sensor-de-inclinaci%C3%B3n)  
   * Etapa 1: Procesamiento externo
 * TODO  
 * [Conclusiones](#conclusiones)
