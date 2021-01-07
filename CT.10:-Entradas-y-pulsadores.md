@@ -73,6 +73,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
           * [PMOD Switch V10](#pmod-switch-v10)  
     * [Sensores](#sensores)  
       * [Finales de carrera](#finales-de-carrera)  
+      * [Sensor de choque](#sensor-de-choque)  
   * Etapa 1: Procesamiento externo
 * TODO  
 * [Conclusiones](#conclusiones)
