@@ -533,8 +533,11 @@ Los [Finales de carrera](https://es.wikipedia.org/wiki/Sensor_final_de_carrera) 
 
 Los finales de carrera los podemos encontrar como elementos aislados o bien integrados en una placa de circuito impreso (PCB). En esta foto se muestra un **final de carrera** en PCB conectado al **pin D0** de la Alhambra II. Sólo se usan **dos cables** (igual que en los pulsadores)
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-02.png)
 
-(Foto de la conexión a la Alhambra II)  
+#### Sensor de choque
+
+
 
 TODO:
 * Shock sensor (pines - y s. No resistencia de pull-up)
