@@ -557,14 +557,24 @@ Los **sensores de inclinación** de un bit se activan cuando se alcanza un **det
 
 Como elementos móviles se utilizan **esferas metálicas** o **mercurio**
 
-(Dibujo)
+(Dibujo del principio de funcionamiento)  
+
+(Foto del sensor)
+
+(Foto de la conexión a la Alhambra II)
+
+#### Sensor magnético
+
+(reed)  
+(Hall)
+
+#### Sensores de Infrarrojos
+
+* Infrarojo en H
+* Sensor IR proximidad
 
 TODO:
 
-* Int. magnético (reed)
-* Detector hall
-* Infrarojo en H
-* Sensor IR proximidad
 
 http://tienda.bricogeek.com/upload/datasheets/SEN-0060/37-en-1-especificaciones.pdf
 
