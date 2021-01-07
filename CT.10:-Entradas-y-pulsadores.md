@@ -531,7 +531,7 @@ Los [Finales de carrera](https://es.wikipedia.org/wiki/Sensor_final_de_carrera) 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-01.png)
 
-Los finales de carrera los podemos encontrar como elementos aislados o bien integrados en una placa de circuito impreso (PCB). En esta foto se muestra un **final de carrera **en PCB conectado al **pin D0** de la Alhambra II. Sólo se usan **dos cables** (igual que en los pulsadores)
+Los finales de carrera los podemos encontrar como elementos aislados o bien integrados en una placa de circuito impreso (PCB). En esta foto se muestra un **final de carrera** en PCB conectado al **pin D0** de la Alhambra II. Sólo se usan **dos cables** (igual que en los pulsadores)
 
 
 (Foto de la conexión a la Alhambra II)  
