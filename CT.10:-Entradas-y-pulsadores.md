@@ -602,6 +602,10 @@ Se conecta usando **tres cables**, porque es un sensor activo, que necesita alim
 
 #### Sensor de Infrarrojos
 
+Los **sensores de infrarrojos** tienen dos partes: un emisor y un receptor. El emisor es un LED que emite luz infraroja en vez de visible. El detector es el que da la salida del sensor: se recibe infrarrojos o no. En el [tutorial 16 de Electrónica digital para makers](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-16:-Sensores-de-Infrarrojos-(IR)) utilizamos estos sensores para diferenciar del color blanco/negro así como detectar objetos cercanos
+
+
+
 * Infrarojo en H (KY010)
 * Sensor IR proximidad
 
