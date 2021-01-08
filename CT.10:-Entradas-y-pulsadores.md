@@ -591,7 +591,11 @@ Se puede conectar usando dos o tres patas. En esta **figura** se muestra la cone
 
 ##### Sensor de efecto Hall
 
+Los **sensores magnéticos** de [Efecto Hall](https://es.wikipedia.org/wiki/Efecto_Hall) permiten medir el campo magnético, pero también se pueden utilizar como detectores de campo magnético binario, mediante la detección de un umbral. Esto es lo que hace el **sensor KY003** que viene en el [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html) 
 
+(Dibujo)  
+
+(Conexión a la Alhambra II)
 
 #### Sensores de Infrarrojos
 
