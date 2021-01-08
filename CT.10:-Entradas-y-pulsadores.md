@@ -609,10 +609,9 @@ Los **sensores de infrarrojos** tienen dos partes: un emisor y un receptor. El e
 
 En otros sensores el **emisor** enfoca directamente al **receptor** y si hay un objeto entre medias se deja de recibir el IR y se detecta. Es el sensor usado para los encoders o para detectar una tarjeta de crédito por ejemplo:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-14.png)
 
-* Infrarojo en H (KY010)
-* Sensor IR proximidad
+El **sensor KY010** del [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html) es de este tipo
 
 TODO:
 
