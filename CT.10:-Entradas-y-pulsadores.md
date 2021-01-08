@@ -599,7 +599,7 @@ Se conecta usando **tres cables**, porque es un sensor activo, que necesita alim
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-13.png)
 
-#### Sensores de Infrarrojos
+#### Sensor de Infrarrojos
 
 * Infrarojo en H (KY010)
 * Sensor IR proximidad
