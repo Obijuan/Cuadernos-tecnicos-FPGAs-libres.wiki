@@ -597,7 +597,7 @@ Los **sensores magnéticos** de [Efecto Hall](https://es.wikipedia.org/wiki/Efec
 
 Se conecta usando **tres cables**, porque es un sensor activo, que necesita alimentación.  En esta **figura** se muestra la conexión al **pin D0** de la Alhambra II
 
-(Conexión a la Alhambra II)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-13.png)
 
 #### Sensores de Infrarrojos
 
