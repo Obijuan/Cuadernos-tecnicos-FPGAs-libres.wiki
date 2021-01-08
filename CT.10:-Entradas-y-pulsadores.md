@@ -613,6 +613,12 @@ En otros sensores el **emisor** enfoca directamente al **receptor** y si hay un 
 
 El **sensor KY010** del [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html) es de este tipo
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-15.png)
+
+Se conecta usando **tres cables**, porque es un sensor activo, que necesita alimentación.  En esta **figura** se muestra la conexión al **pin D0** de la Alhambra II
+
+(Dibujo)
+
 TODO:
 
 
