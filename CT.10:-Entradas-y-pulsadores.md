@@ -581,7 +581,9 @@ Los [sensores magnéticos de lengüeta](https://es.wikipedia.org/wiki/Reed_switc
 
 Dentro del [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html) está el **KY021**, que es un **sensor magnético de lengüeta** (reed sensor)
 
-(Dibujo sensor)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-10.png)
+
+Se puede conectar usando dos o tres patas. En esta **figura** se muestra la conexión al **pin D0** de la Alhambra II usando sólo **dos cables**, que se corresponden con las dos patas de salida del sensor
 
 (Dibujo conexioón al sensor)
 
