@@ -599,7 +599,7 @@ Los **sensores magnéticos** de [Efecto Hall](https://es.wikipedia.org/wiki/Efec
 
 #### Sensores de Infrarrojos
 
-* Infrarojo en H
+* Infrarojo en H (KY010)
 * Sensor IR proximidad
 
 TODO:
