@@ -575,7 +575,7 @@ Los **sensores magnéticos** detectan la presencia de un **campo magnético**. E
 
 ##### Sensor de lengueta
 
-Los sensores magnéticos de lengüeta (reed sensors)  son iguales a un interruptor, con **dos partes metálicas** que se **unen** cuando hay un **campo magnético** y se separan en caso contrario
+Los [sensores magnéticos de lengüeta](https://es.wikipedia.org/wiki/Reed_switch) (reed sensors)  son iguales a un interruptor, con **dos partes metálicas** que se **unen** cuando hay un **campo magnético** y se separan en caso contrario
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-09.png)
 
