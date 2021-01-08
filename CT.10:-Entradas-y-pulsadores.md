@@ -560,7 +560,7 @@ Como elementos móviles se utilizan **esferas metálicas** o **mercurio**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-06.png)
 
-Dentro del [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html) está el **KY0172**, que es un **sensor de inclinación** (Tilt sensor) de mercurio
+Dentro del [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html) está el **KY017**, que es un **sensor de inclinación** (Tilt sensor) de mercurio
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-07.png)
 
@@ -576,7 +576,13 @@ Los **sensores magnéticos** detectan la presencia de un **campo magnético**. E
 
 Los sensores magnéticos de lengüeta (reed sensors)  son iguales a un interruptor, con **dos partes metálicas** que se **unen** cuando hay un **campo magnético** y se separan en caso contrario
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-09.png)
+
+Dentro del [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html) está el **KY021**, que es un **sensor magnético de lengüeta** (reed sensor)
+
+(Dibujo sensor)
+
+(Dibujo conexioón al sensor)
 
 ##### Sensor de efecto Hall
 
