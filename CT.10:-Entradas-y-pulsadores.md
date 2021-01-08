@@ -78,6 +78,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Sensor magnético](#sensor-magn%C3%A9tico)  
         * [Sensor de lengüeta](#sensor-de-lengueta)  
         * [Sensor de efecto Hall](#sensor-de-efecto-hall)  
+      * [Sensor de infrarrojos](#sensor-de-infrarrojos)  
   * Etapa 1: Procesamiento externo
 * TODO  
 * [Conclusiones](#conclusiones)
