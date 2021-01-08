@@ -570,8 +570,17 @@ Se puede conectar usando dos o tres patas. En esta **figura** se muestra la cone
 
 #### Sensor magnético
 
-(reed)  (Interruptor de lengueta)  
-(Hall)
+Los **sensores magnéticos** detectan la presencia de un **campo magnético**. En este tutorial veremos dos sensores magnéticos digitales, que devuelve un 1 cuando hay un campo magnético y 0 cuando no: **sensores de lengüeta** (reed sensor) y de **sensores de efecto hall**
+
+##### Sensor de lengueta
+
+Los sensores magnéticos de lengüeta (reed sensors)  son iguales a un interruptor, con **dos partes metálicas** que se **unen** cuando hay un **campo magnético** y se separan en caso contrario
+
+(Dibujo)
+
+##### Sensor de efecto Hall
+
+
 
 #### Sensores de Infrarrojos
 
