@@ -77,6 +77,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Sensor de inclinación](#sensor-de-inclinaci%C3%B3n)  
       * [Sensor magnético](#sensor-magn%C3%A9tico)  
         * [Sensor de lengüeta](#sensor-de-lengueta)  
+        * [Sensor de efecto Hall](#sensor-de-efecto-hall)  
   * Etapa 1: Procesamiento externo
 * TODO  
 * [Conclusiones](#conclusiones)
