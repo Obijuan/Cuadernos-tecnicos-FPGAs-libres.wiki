@@ -617,14 +617,7 @@ El **sensor KY010** del [kit de 37 sensores para Arduino](https://tienda.bricoge
 
 Se conecta usando **tres cables**, porque es un sensor activo, que necesita alimentación.  En esta **figura** se muestra la conexión al **pin D0** de la Alhambra II
 
-(Dibujo)
-
-TODO:
-
-
-http://tienda.bricogeek.com/upload/datasheets/SEN-0060/37-en-1-especificaciones.pdf
-
-https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-16.png)
 
 ## TODO
 
@@ -668,3 +661,8 @@ TODO
 * [PCBPrint para Pulsadores Cherry-mx](https://github.com/Obijuan/3D-parts/wiki/PCBPrint-para-Pulsadores-Cherry-mx)  
 * [Gamepad PCB](https://www.adafruit.com/product/2934)  
 * [Fenderino guitar shield](https://sites.google.com/abierto.cc/fenderino) (Instrucciones de montaje)
+* [Kit de 37 sensores para arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html), en BricoGeek
+* [Kit de 27 sensores para arduino](http://tienda.bricogeek.com/upload/datasheets/SEN-0060/37-en-1-especificaciones.pdf) (PDF)
+
+
+
