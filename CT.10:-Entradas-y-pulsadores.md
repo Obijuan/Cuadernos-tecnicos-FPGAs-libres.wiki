@@ -629,6 +629,10 @@ Por ejemplo, en el caso de un **pulsador**, una de sus patas la conectamos a GND
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-18.png)
 
+Este procesamiento se puede realizar mediante **resistencias de pull-up** o **resistencias de pull-down**
+
+### Resistencia de pull-up
+
 TODO
 
 ## Conclusiones
