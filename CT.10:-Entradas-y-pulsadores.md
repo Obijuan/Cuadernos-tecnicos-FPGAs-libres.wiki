@@ -80,6 +80,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [Sensor de efecto Hall](#sensor-de-efecto-hall)  
       * [Sensor de infrarrojos](#sensor-de-infrarrojos)  
   * [Etapa 1: Procesamiento externo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#etapa-1-procesamiento-externo)  
+    * [Resistencia de pull-up](#resistencia-de-pull-up)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
