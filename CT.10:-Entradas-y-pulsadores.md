@@ -619,8 +619,6 @@ Se conecta usando **tres cables**, porque es un sensor activo, que necesita alim
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-16.png)
 
-## TODO
-
 
 ## Etapa 1: Procesamiento externo
 
