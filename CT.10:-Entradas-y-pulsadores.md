@@ -621,7 +621,11 @@ Se conecta usando **tres cables**, porque es un sensor activo, que necesita alim
 
 ## Etapa 1: Procesamiento externo
 
-![]()
+El **pin de salida** del pulsador, interruptor o sensor que llega hasta nuestro circuito en la FPGA debe ser **digital**, y tener alguno de estos dos valores: **0** ó **1**. Por ello se debe colocar un **circuito adicional**, si fuese necesario, para **garantizar** que siempre llegan sólo estos **dos niveles**
+
+Por ejemplo, en el caso de un **pulsador**, una de sus patas la conectamos a GND (0), pero la otra queda "al aire". Si apretamos el botón, la señal de salida será **0**, pero cuando **NO** está apretado **NO HAY SEÑAL**. El pin **NO** está conectado a nada, **está al aire**. Esto **NO es válido** cuando se trabaja en electrónica digital. Sólo son posibles los valores 0 ó 1
+
+(Dibujo esquemático)
 
 TODO
 
