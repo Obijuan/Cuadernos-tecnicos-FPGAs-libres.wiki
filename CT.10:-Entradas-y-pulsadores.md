@@ -79,7 +79,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
         * [Sensor de lengüeta](#sensor-de-lengueta)  
         * [Sensor de efecto Hall](#sensor-de-efecto-hall)  
       * [Sensor de infrarrojos](#sensor-de-infrarrojos)  
-  * Etapa 1: Procesamiento externo
+  * [Etapa 1: Procesamiento externo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#etapa-1-procesamiento-externo)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
@@ -619,8 +619,9 @@ Se conecta usando **tres cables**, porque es un sensor activo, que necesita alim
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-16.png)
 
-
 ## Etapa 1: Procesamiento externo
+
+![]()
 
 TODO
 
