@@ -636,6 +636,26 @@ Este procesamiento se puede realizar mediante **resistencias de pull-up** o **re
 
 TODO
 
+### Resistencia de pull-down
+
+TODO
+
+## Etapa 2: Pull-up interno
+
+TODO
+
+## Etapa 3: Sincronización
+
+TODO
+
+## Etapa 4: Lógica positiva
+
+TODO
+
+## Etapa 5: Antirrebotes
+
+TODO
+
 ## Conclusiones
 
 TODO
