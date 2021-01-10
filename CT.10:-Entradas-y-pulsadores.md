@@ -630,7 +630,9 @@ Por ejemplo, en el caso de un **pulsador**, una de sus patas la conectamos a GND
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-18.png)
 
-Este procesamiento se puede realizar mediante **resistencias de pull-up** o **resistencias de pull-down**
+Cuando el elemento de entrada es **activo** (consume energía por lo que necesita alimentación), como por ejemplo un sensor de IR, su señal de salida ya es digital (0/1) y **NO** necesita procesamiento adicional, por lo que esta etapa es innecesaria. El sensor se conecta directamente a nuestro circuito de la FPGA
+
+Sin embargo, cuando se trata de un **elemento pasivo**, como un pulsador o un interruptor, este procesamiento se puede realizar mediante **resistencias de pull-up** o **resistencias de pull-down**
 
 ### Resistencia de pull-up
 
