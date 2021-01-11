@@ -636,6 +636,18 @@ Sin embargo, cuando se trata de un **elemento pasivo**, como un pulsador o un in
 
 ### Resistencia de pull-up
 
+Las **resistencias de pull-up** se colocan entre la salida del pulsador/interruptor y la señal de alimentación (VCC). Los valores de esta resistencia deben estar comprendidos en el **rango 1K - 100K**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-02.png)
+
+Cuando el pulsador **NO está apretado**, por el pin de la FPGA llega la señal de alimentación (VCC), a través de la resistencia R. Se recibe un **1 lógico**. Al apretar el pulsador, por el pin de la FPGA llega GND, que es un **0 lógico**. De esta forma garantizamos que siempre llega bien un 1 ó un 0
+
+Al colocar la resistencia de pull-up el pulsador se comporta con **lógica negativa**: 0-apretado, 1-NO apretado. Por ello, en las etapas posteriores colocaremos una **puerta NOT** para obtener la señal de estado con lógica positiva
+
+(Dibujo fritzing con la conexión de un pulsador a la Alhambra II y una resistencia de pull-up)  
+
+(Dibujo del escenario real: conexión a la alhambra II)
+
 TODO
 
 ### Resistencia de pull-down
