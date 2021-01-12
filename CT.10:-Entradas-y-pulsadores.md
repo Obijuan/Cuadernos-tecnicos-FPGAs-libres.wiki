@@ -665,8 +665,11 @@ Al colocar la resistencia de pull-down el pulsador se comporta con **lógica pos
 
 En este **dibujo** se muestra la conexión de un pulsador a la **Alhambra II** a través de una **resistencia de pull-down**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-08.png)
 
-TODO
+Y este es el **montaje real**. El pulsador está conectado al **pin D0**. Se ha utilizado una resistencia de pull-down de **4K7**
+
+![]()
 
 ## Etapa 2: Pull-up interno
 
