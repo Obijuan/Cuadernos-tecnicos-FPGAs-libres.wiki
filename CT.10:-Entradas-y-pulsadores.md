@@ -644,9 +644,9 @@ Cuando el pulsador **NO está apretado**, por el pin de la FPGA llega la señal 
 
 Al colocar la resistencia de pull-up el pulsador se comporta con **lógica negativa**: 0-apretado, 1-NO apretado. Por ello, en las etapas posteriores colocaremos una **puerta NOT** para obtener la señal de estado con lógica positiva
 
-En este **dibujo** se muestra la conexión de un pulsador a la Alhambra II a través de una resistencia de pull-up
+En este **dibujo** se muestra la conexión de un pulsador a la **Alhambra II** a través de una **resistencia de pull-up**
 
-(Dibujo: Fritzing)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-05.png)
 
 Y este es el **montaje real**
 
