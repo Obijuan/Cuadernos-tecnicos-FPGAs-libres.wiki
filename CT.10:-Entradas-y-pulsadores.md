@@ -655,9 +655,10 @@ Y este es el **montaje real**. El pulsador está conectado al **pin D0**. Se ha 
 
 ### Resistencia de pull-down
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-03.png)
+Las **resistencias de down** se colocan entre la salida del pulsador/interruptor y la señal de GND. Los valores de esta resistencia deben estar comprendidos en el **rango 1K - 100K**
 
-https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-04.png
+![]()
+
 
 TODO
 
