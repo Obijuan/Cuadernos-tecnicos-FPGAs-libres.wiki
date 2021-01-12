@@ -650,9 +650,7 @@ En este **dibujo** se muestra la conexión de un pulsador a la **Alhambra II** a
 
 Y este es el **montaje real**
 
-(Dibujo del escenario real: conexión a la alhambra II)
-
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-06.png)
 
 ### Resistencia de pull-down
 
