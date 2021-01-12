@@ -669,7 +669,7 @@ En este **dibujo** se muestra la conexión de un pulsador a la **Alhambra II** a
 
 Y este es el **montaje real**. El pulsador está conectado al **pin D0**. Se ha utilizado una resistencia de pull-down de **4K7**
 
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-09.png)
 
 ## Etapa 2: Pull-up interno
 
