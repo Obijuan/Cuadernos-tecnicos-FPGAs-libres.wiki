@@ -676,6 +676,8 @@ Y este es el **montaje real**. El pulsador está conectado al **pin D0**. Se ha 
 
 TODO
 
+(Dibujo de los bloques de pull-ups: de 1 bit y varios buses)
+
 ## Etapa 3: Sincronización
 
 TODO
