@@ -655,9 +655,15 @@ Y este es el **montaje real**. El pulsador está conectado al **pin D0**. Se ha 
 
 ### Resistencia de pull-down
 
-Las **resistencias de down** se colocan entre la salida del pulsador/interruptor y la señal de GND. Los valores de esta resistencia deben estar comprendidos en el **rango 1K - 100K**
+Las **resistencias de down** se colocan entre la salida del pulsador/interruptor y **GND**. Los valores de esta resistencia deben estar comprendidos en el **rango 1K - 100K**
 
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-07.png)
+
+Cuando el pulsador **NO está apretado**, por el pin de la FPGA llega GND, a través de la resistencia R. Se recibe un **0 lógico**. Al apretar el pulsador, por el pin de la FPGA llega VCC, que es un **1 lógico**. De esta forma garantizamos que siempre llega bien un 1 ó un 0
+
+Al colocar la resistencia de pull-down el pulsador se comporta con **lógica positiva**: 1-apretado, 0-NO apretado. Y por tanto no hace falta incluir ninguna puerta NOT adicional en las etapas siguientes
+
+En este **dibujo** se muestra la conexión de un pulsador a la **Alhambra II** a través de una **resistencia de pull-down**
 
 
 TODO
