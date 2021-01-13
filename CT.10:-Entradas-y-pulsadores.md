@@ -682,9 +682,25 @@ Estos bloques nos permiten también **configurar** si queremos utilizar una **re
 
 ### Bloques pull-up de 1 pin
 
-Para configurar el estado del pull-up interno de un pin de la FPGA utilizamos el **componente pull-up-x01** que se encuentra en el **menú pull-up** de la colección **iceInputs**. El 
+Para configurar el estado del **pull-up interno** de un pin de la FPGA utilizamos el **componente pull-up-x01** que se encuentra en el **menú Pull-up** de la colección **iceInputs**. El aspecto de este bloque es el siguiente:
 
-(Dibujo de los bloques de pull-ups: de 1 bit y varios buses)
+(TODO: bloque pull-up en svg en colección iceinput)  
+(TODO: Dibujo con bloque Pull-up y explicación de entradas/salidas y el parámetro on)
+
+(Recalcar la importancia de que la entrada pin debe estar conectada directametne a un pin de entrada de la FPGA  )
+
+(Implementación del bloque pull-up)  
+
+(Ejemplo 1: Pulsador con pull-up interno: Estado del pulsador en el LED0)  
+(Ejemplo 2: Pulsador con pull-up no conectado: Estado del pulsador en el LED0)  
+
+(Mostrar un ejemplo con el mensaje de error si se conecta a otro componente que NO es un pin)
+
+(Ejemplo 3: Dos pulsadores de entrada con pull-up) --> Introducción al bloque de 2 pines (o tal vez esto en el apartado siguiente)
+
+### Bloques pull-up de varios pines
+
+TODO
 
 ## Etapa 3: Sincronización
 
