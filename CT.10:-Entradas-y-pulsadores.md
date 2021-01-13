@@ -672,6 +672,8 @@ Y este es el **montaje real**. El pulsador está conectado al **pin D0**. Se ha 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-09.png)
 
+Los **dos pulsadores** de la placa **Alhambra II**, el **SW1** y el **SW2**, utilizan resistencias de **pull-down**. Por eso los podemos leer directamente desde nuestros circuitos, y con lógica positiva
+
 ## Etapa 2: Pull-up interno
 
 TODO
