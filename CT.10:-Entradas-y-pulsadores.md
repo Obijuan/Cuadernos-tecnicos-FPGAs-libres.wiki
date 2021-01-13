@@ -683,7 +683,7 @@ Estos bloques nos permiten también **configurar** si queremos utilizar una **re
 
 ### Bloques pull-up de 1 pin
 
-Para configurar el estado del **pull-up interno** de un pin de la FPGA utilizamos el **componente pull-up-x01** que se encuentra en el **menú Pull-up** de la colección **iceInputs**. El aspecto de este bloque es el siguiente:
+Para configurar el estado del **pull-up interno** de un pin de la FPGA utilizamos el **componente pull-up-x01** que se encuentra en el **menú Pull-up** de la colección [iceInputs](https://github.com/FPGAwars/iceInputs). El aspecto de este bloque es el siguiente:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-01-pull-up-x01.png)
 
