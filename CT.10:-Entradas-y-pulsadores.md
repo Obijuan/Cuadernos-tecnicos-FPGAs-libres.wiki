@@ -684,7 +684,6 @@ Estos bloques nos permiten también **configurar** si queremos utilizar una **re
 
 Para configurar el estado del **pull-up interno** de un pin de la FPGA utilizamos el **componente pull-up-x01** que se encuentra en el **menú Pull-up** de la colección **iceInputs**. El aspecto de este bloque es el siguiente:
 
-(TODO: bloque pull-up en svg en colección iceinput)  
 (TODO: Dibujo con bloque Pull-up y explicación de entradas/salidas y el parámetro on)
 
 (Recalcar la importancia de que la entrada pin debe estar conectada directametne a un pin de entrada de la FPGA  )
