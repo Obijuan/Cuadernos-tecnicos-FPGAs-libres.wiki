@@ -687,9 +687,15 @@ Para configurar el estado del **pull-up interno** de un pin de la FPGA utilizamo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-01-pull-up-x01.png)
 
-(Recalcar la importancia de que la entrada pin debe estar conectada directametne a un pin de entrada de la FPGA  )
+Como se trata de un **bloque especial de configuración**, sólo puede estar conectado a un **pin de entrada de la FPGA**. Por ello, su entrada pin no se puede conectar a otro elemento que no sea una entrada. En caso de hacerlo se obtendrá un **mensaje de error**
+
+Tiene un **parámetro de entrada**, on, que determina si el pull-up está activo o no. Por defecto, si no indicamos ningún valor al parámetro on, estará activado. Con un valor **0** lo **desactivamos**, y con un 1 queda activo
+
+#### Implementación
 
 (Implementación del bloque pull-up)  
+
+#### Ejemplo 1: Un pulsador con pull-up interno
 
 (Ejemplo 1: Pulsador con pull-up interno: Estado del pulsador en el LED0)  
 (Ejemplo 2: Pulsador con pull-up no conectado: Estado del pulsador en el LED0)  
