@@ -693,7 +693,27 @@ Como se trata de un **bloque especial de configuración**, sólo puede estar con
 
 #### Implementación
 
-(Implementación del bloque pull-up)  
+El bloque pull-up-0x1 se implementa en **verilog**, instanciando el **módulo SB_IO** y pasando el parámetro on. Haciendo doble click en el bloque se muestra cómo está hecho
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-02-pull-up-x01.png)
+
+Este es el **código verilog**
+
+```verilog
+wire din, dout, outen;
+
+assign o = din;
+
+SB_IO #(
+    .PIN_TYPE(6'b 1010_01),
+    .PULLUP(ON)
+) io_pin (
+    .PACKAGE_PIN(i),
+    .OUTPUT_ENABLE(outen),
+    .D_OUT_0(dout),
+    .D_IN_0(din)
+);
+```
 
 #### Ejemplo 1: Un pulsador con pull-up interno
 
