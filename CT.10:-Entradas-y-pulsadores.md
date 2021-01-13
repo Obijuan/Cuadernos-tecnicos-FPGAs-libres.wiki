@@ -725,8 +725,13 @@ En este ejemplo se configura la **resistencia de pull-up interna** asociada al p
 
 Mientras el pulsador NO esté apretado, el LED0 estará encendido. Al apretar el pulsador, el LED0 se apaga, y al soltarlo se vuelve a encender. Debido al pull-up, el pulsador está funcionando con **lógica inversa** (1-no apretado, 0 apretado)
 
-En esta **foto** se meustra el montaje
+En esta **foto** se muestra el **montaje**
 
+(Dibujo montaje)  
+
+(Vídeo)  
+
+#### Ejemplo 2: Un pulsador con pull-up interno no conectado
 
 (Ejemplo 2: Pulsador con pull-up no conectado: Estado del pulsador en el LED0)  
 
