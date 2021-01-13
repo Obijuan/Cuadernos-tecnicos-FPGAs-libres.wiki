@@ -727,7 +727,7 @@ Mientras el pulsador NO esté apretado, el LED0 estará encendido. Al apretar el
 
 En esta **foto** se muestra el **montaje**
 
-(Dibujo montaje)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-04-pull-up-x01.png)
 
 (Vídeo)  
 
