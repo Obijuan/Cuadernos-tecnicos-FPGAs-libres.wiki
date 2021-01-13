@@ -84,7 +84,8 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Resistencia de pull-down](#resistencia-de-pull-down)  
   * [Etapa 2: Pull-up interno](#etapa-2-pull-up-interno)  
     * [Bloques pull-up de 1 pin](#bloques-pull-up-de-1-pin)  
-      * [Implementación](#implementaci%C3%B3n)
+      * [Implementación](#implementaci%C3%B3n)  
+      * [Ejemplo 1: Un pulsador con pull-up interno](#ejemplo-1-un-pulsador-con-pull-up-interno)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
