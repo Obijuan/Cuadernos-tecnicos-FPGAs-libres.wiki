@@ -744,7 +744,7 @@ Otra posibilidad para **desactivarla** es **quitar el bloque pull-up**. Pero res
 
 Si a partir de este ejemplo queremos probar el **pulsador externo** del ejemplo 1, sólo había que cambiar la entrada de SW1 a **D0** y el poner el **parámetro on a 1**
 
-#### ERROR: No wire found for port PACKAGE_PIN...
+#### Ejemplo 3: ERROR: No wire found for port PACKAGE_PIN...
 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-06-pull-up-x01.png)
