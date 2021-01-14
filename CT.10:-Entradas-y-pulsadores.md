@@ -747,6 +747,8 @@ Si a partir de este ejemplo queremos probar el **pulsador externo** del ejemplo 
 #### ERROR: No wire found for port PACKAGE_PIN...
 
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-06-pull-up-x01.png)
+
 ```
 There are errors in the Design...  
 ERROR: No wire found for port 
