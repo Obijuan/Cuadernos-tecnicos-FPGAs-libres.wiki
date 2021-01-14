@@ -763,7 +763,11 @@ PACKAGE_PIN on destination cell
 
 #### Ejemplo 4: Dos pulsadores de entrada con pull-up
 
-Introducción al bloque de 2 pines (o tal vez esto en el apartado siguiente)
+Los bloques pull-up se usan uno por cada entrada. Así, si queremos conectar **dos pulsadores** en los **pines D0** y **D1** por ejemplo, hay que conectar en ellos **dos bloques de pull-up**. Es lo que se hace en este ejemplo. Las salidas se muestran por **LED0** y **LED1** **respectivamente
+
+(Hacer ejemplo)
+
+(Introducción al bloque de 2 pines (o tal vez esto en el apartado siguiente)
 
 ### Bloques pull-up de varios pines
 
