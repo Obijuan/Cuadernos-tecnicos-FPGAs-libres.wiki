@@ -742,7 +742,7 @@ La **activación** o no de la **resistencia interna** de pull-up la **controlamo
 
 Otra posibilidad para **desactivarla** es **quitar el bloque pull-up**. Pero resulta muy cómodo y útil poder activarla/desconectarla mediante este parámetro, sin tener que estar eliminado y volviendo a colocar el bloque en las pruebas
 
-TODO
+Si a partir de este ejemplo queremos probar el **pulsador externo** del ejemplo 1, sólo había que cambiar la entrada de SW1 a **D0** y el poner el **parámetro on a 1**
 
 #### Error de conexión incorrecta
 
