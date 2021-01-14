@@ -765,7 +765,11 @@ PACKAGE_PIN on destination cell
 
 Los bloques pull-up se usan uno por cada entrada. Así, si queremos conectar **dos pulsadores** en los **pines D0** y **D1** por ejemplo, hay que conectar en ellos **dos bloques de pull-up**. Es lo que se hace en este ejemplo. Las salidas se muestran por **LED0** y **LED1** respectivamente
 
-(Hacer ejemplo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-07-pull-up-x01.png)
+
+Para probarlo conectamos **dos pulsadores** directamente, uno en una **protoboard** y el otro en una **PCBprint**, con la resistencia externa de pull-up sin colocar, a la placa Alhambra II
+
+(Dibujo del escenario)
 
 (Introducción al bloque de 2 pines (o tal vez esto en el apartado siguiente)
 
