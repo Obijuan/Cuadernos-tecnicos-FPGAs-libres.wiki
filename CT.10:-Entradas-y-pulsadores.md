@@ -744,7 +744,16 @@ Otra posibilidad para **desactivarla** es **quitar el bloque pull-up**. Pero res
 
 Si a partir de este ejemplo queremos probar el **pulsador externo** del ejemplo 1, sólo había que cambiar la entrada de SW1 a **D0** y el poner el **parámetro on a 1**
 
-#### Error de conexión incorrecta
+#### ERROR: No wire found for port PACKAGE_PIN...
+
+
+```
+There are errors in the Design...  
+ERROR: No wire found for port 
+PACKAGE_PIN on destination cell
+ xxxxx.io_pin
+```
+
 
 (Mostrar un ejemplo con el mensaje de error si se conecta a otro componente que NO es un pin)
 
