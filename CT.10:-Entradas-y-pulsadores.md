@@ -740,8 +740,6 @@ La **activación** o no de la **resistencia interna** de pull-up la **controlamo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-05-pull-up-x01.png)
 
-(Ejemplo 2: Pulsador con pull-up no conectado: Estado del pulsador en el LED0)  
-
 Otra posibilidad para **desactivarla** es **quitar el bloque pull-up**. Pero resulta muy cómodo y útil poder activarla/desconectarla mediante este parámetro, sin tener que estar eliminado y volviendo a colocar el bloque en las pruebas
 
 TODO
