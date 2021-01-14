@@ -747,8 +747,11 @@ Si a partir de este ejemplo queremos probar el **pulsador externo** del ejemplo 
 
 #### Ejemplo 3: ERROR: No wire found for port PACKAGE_PIN...
 
+Los bloques pull-up son especiales: su **entrada pin** tiene que estar conectada a un **pin de entrada** de la FPGA. Si se conecta a algún elemento activo, como por ejemplo una puerta NOT, obtendremos el **mensaje de error** que vemos en este **pantallazo**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-06-pull-up-x01.png)
+
+El **texto del mensaje** se pone a continuación, para que pueda ser indexado en los buscadores:
 
 ```
 There are errors in the Design...  
@@ -757,10 +760,9 @@ PACKAGE_PIN on destination cell
  xxxxx.io_pin
 ```
 
+#### Ejemplo 4: Dos pulsadores de entrada con pull-up
 
-(Mostrar un ejemplo con el mensaje de error si se conecta a otro componente que NO es un pin)
-
-(Ejemplo 3: Dos pulsadores de entrada con pull-up) --> Introducción al bloque de 2 pines (o tal vez esto en el apartado siguiente)
+Introducción al bloque de 2 pines (o tal vez esto en el apartado siguiente)
 
 ### Bloques pull-up de varios pines
 
