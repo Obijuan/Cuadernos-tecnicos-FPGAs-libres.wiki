@@ -729,7 +729,9 @@ En esta **foto** se muestra el **montaje**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-04-pull-up-x01.png)
 
-(Vídeo)  
+Y en este **Vídeo** se muestra en funcionamiento
+
+[![Click to see the youtube video](http://img.youtube.com/vi/4Mr-Y8xdl8Y/0.jpg)](https://www.youtube.com/watch?v=4Mr-Y8xdl8Y)
 
 #### Ejemplo 2: Un pulsador con pull-up interno no conectado
 
