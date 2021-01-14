@@ -769,9 +769,9 @@ Los bloques pull-up se usan uno por cada entrada. Así, si queremos conectar **d
 
 Para probarlo conectamos **dos pulsadores** directamente, uno en una **protoboard** y el otro en una **PCBprint**, con la resistencia externa de pull-up sin colocar, a la placa Alhambra II
 
-(Dibujo del escenario)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-08-pull-up-x01.png)
 
-(Introducción al bloque de 2 pines (o tal vez esto en el apartado siguiente)
+(Vídeo)
 
 ### Bloques pull-up de varios pines
 
