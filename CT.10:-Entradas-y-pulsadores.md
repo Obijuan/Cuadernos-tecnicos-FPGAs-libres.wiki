@@ -87,6 +87,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Implementación](#implementaci%C3%B3n)  
       * [Ejemplo 1: Un pulsador con pull-up interno](#ejemplo-1-un-pulsador-con-pull-up-interno)  
       * [Ejemplo 2: Un pulsador con el pull-interno desconectado](#ejemplo-2-un-pulsador-con-pull-up-interno-no-conectado)  
+      * [Ejemplo 3: ERROR: no wire found for port PACKAGE_PIN](#ejemplo-3-error-no-wire-found-for-port-package_pin)
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
