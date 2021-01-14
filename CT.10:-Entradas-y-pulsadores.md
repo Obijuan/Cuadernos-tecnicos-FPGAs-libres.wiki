@@ -740,6 +740,10 @@ La **activación** o no de la **resistencia interna** de pull-up la **controlamo
 
 (Ejemplo 2: Pulsador con pull-up no conectado: Estado del pulsador en el LED0)  
 
+Otra posibilidad para **desactivarla** es **quitar el bloque pull-up**. Pero resulta muy cómodo y útil poder activarla/desconectarla mediante este parámetro, sin tener que estar eliminado y volviendo a colocar el bloque en las pruebas
+
+TODO
+
 #### Error de conexión incorrecta
 
 (Mostrar un ejemplo con el mensaje de error si se conecta a otro componente que NO es un pin)
