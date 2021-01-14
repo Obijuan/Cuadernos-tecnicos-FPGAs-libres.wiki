@@ -736,7 +736,7 @@ Y en este **Vídeo** se muestra en funcionamiento
 
 #### Ejemplo 2: Un pulsador con pull-up interno no conectado
 
-La activación o no de la **resistencia interna** de pull-up la **controlamos** con el **parámetro on** del bloque pull-up. Si queremos desactivarla sólo hay que pasarle como parámetro el **valor 0**. Para activarla lo ponemos a 1 ó eliminamos el parámetro, ya que por defecto se activa
+La **activación** o no de la **resistencia interna** de pull-up la **controlamos** con el **parámetro on** del bloque pull-up. Si queremos desactivarla sólo hay que pasarle como parámetro el **valor 0**. Para activarla lo ponemos a 1 ó eliminamos el parámetro, ya que por defecto se activa
 
 (Ejemplo 2: Pulsador con pull-up no conectado: Estado del pulsador en el LED0)  
 
