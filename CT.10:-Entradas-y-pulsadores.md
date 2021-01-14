@@ -771,7 +771,9 @@ Para probarlo conectamos **dos pulsadores** directamente, uno en una **protoboar
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-08-pull-up-x01.png)
 
-(Vídeo)
+En este **vídeo** se muestra en funcionamiento
+
+[![Click to see the youtube video](http://img.youtube.com/vi/DP0Ve7fEvN0/0.jpg)](https://www.youtube.com/watch?v=DP0Ve7fEvN0)
 
 ### Bloques pull-up de varios pines
 
