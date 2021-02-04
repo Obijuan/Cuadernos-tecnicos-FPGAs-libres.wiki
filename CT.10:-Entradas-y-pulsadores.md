@@ -793,9 +793,43 @@ Estos bloques ya se puede implementar a partir otros bloques de pull-up. En este
 
 La salida del **separador de bus** se puede conectar a los bloques pull-ups ya que se trata de un **bloque pasivo**: son simplemente cables. Y no se produce ningún mensaje de error
 
-TODO
+En el menú **pull-up/verilog** se encuentra la implementación del **bloque en verilog**. Se utiliza un bloque de código donde se instancian dos bloques SB_IO, cada uno para el pull-up de una de las dos entradas
 
-(Implementación en verilog??)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-11-pull-up-x02.png)
+
+Este es el código verilog del bloque:
+
+```verilog
+wire [1:0] din;
+wire [1:0] dout;
+wire outen;
+
+assign o = { din[1], din[0] };
+
+SB_IO #(
+    .PIN_TYPE(6'b 1010_01),
+    .PULLUP(ON)
+) io_pin0 (
+    .PACKAGE_PIN(i[0]),
+    .OUTPUT_ENABLE(outen),
+    .D_OUT_0(dout),
+    .D_IN_0(din[0])
+);
+
+SB_IO #(
+    .PIN_TYPE(6'b 1010_01),
+    .PULLUP(ON)
+) io_pin1 (
+    .PACKAGE_PIN(i[1]),
+    .OUTPUT_ENABLE(outen),
+    .D_OUT_0(dout),
+    .D_IN_0(din[1])
+);
+```
+
+#### Ejemplo 5: Dos pulsadores de entrada y un bloque de pull-up
+
+TODO
 
 ## Etapa 3: Sincronización
 
