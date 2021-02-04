@@ -836,9 +836,10 @@ En este ejemplo se conectan **dos pulsadores externos** a dos leds, usando resis
 
 El **escenario** de prueba y el **vídeo** son los mismos que los del [ejemplo 4](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#ejemplo-4-dos-pulsadores-de-entrada-con-pull-up)
 
+#### Ejemplo 6: Conexión de 4 micro-switches
+
 TODO
 
-(Ejemplo de conexión de un bloque de 4 swithces)
 
 ## Etapa 3: Sincronización
 
