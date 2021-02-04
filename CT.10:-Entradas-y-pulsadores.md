@@ -795,6 +795,8 @@ La salida del **separador de bus** se puede conectar a los bloques pull-ups ya q
 
 TODO
 
+(Implementación en verilog??)
+
 ## Etapa 3: Sincronización
 
 TODO
