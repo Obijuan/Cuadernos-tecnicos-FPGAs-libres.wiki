@@ -834,9 +834,7 @@ En este ejemplo se conectan **dos pulsadores externos** a dos leds, usando resis
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-12-pull-up-x02.png)
 
-El **escenario** de prueba y el **vídeo** son los mismos que los del ejemplo 4
-
-(Dibujo)
+El **escenario** de prueba y el **vídeo** son los mismos que los del [ejemplo 4](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#ejemplo-4-dos-pulsadores-de-entrada-con-pull-up)
 
 TODO
 
