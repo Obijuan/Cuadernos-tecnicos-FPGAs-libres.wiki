@@ -784,6 +784,8 @@ Si queremos conectar **varios pulsadores** que precisen de un **pull-up interno*
 
 En este dibujo se muestra el **bloque pull-up-x2**. Tiene una **entrada de bus** de **2 bits**, que se debe conectar directamente a un grupo de 2 pines de entrada, y una **salida en bus** también de 2 bits. El **parámetro on** controla la **activación de TODOS** los pull-ups internos a la vez. Si queremos conectar pulsadores diferentes, unos requiriendo pull-ups internos y otros no, entonces debemos usar bloques separados
 
+#### Implementación
+
 TODO
 
 ## Etapa 3: Sincronización
