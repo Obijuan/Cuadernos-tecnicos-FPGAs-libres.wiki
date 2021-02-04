@@ -832,6 +832,10 @@ SB_IO #(
 
 En este ejemplo se conectan **dos pulsadores externos** a dos leds, usando resistencias de pull-up internas. Es exactamente **el mismo ejemplo que el 4**, pero utilizando un **único bloque de pull-up**, por lo que se simplifica todo
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-12-pull-up-x02.png)
+
+El **escenario** de prueba y el **vídeo** son los mismos que los del ejemplo 4
+
 (Dibujo)
 
 TODO
