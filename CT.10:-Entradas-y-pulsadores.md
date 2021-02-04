@@ -780,7 +780,9 @@ En este **vídeo** se muestra en funcionamiento
 
 Si queremos conectar **varios pulsadores** que precisen de un **pull-up interno**, tenemos dos opciones. Una es colocar en **paralelo** tantos bloques **pull-up** como necesitemos. Pero también podemos utilizar los **bloques pull-up de bu**s, que ya incorporan internamente los bloques en paralelo por nosotros, y nos facilitan las conexiones: **pull-up-x2**, **pull-up-x3**, **pull-up-x4**...
 
-(Dibujo de bloques de pull-x2, pull-x4, pull-x8,... o sólo 1 bus?)....
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-09-pull-up-x02.png)
+
+En este dibujo se muestra el **bloque pull-up-x2**. Tiene una **entrada de bus** de **2 bits**, que se debe conectar directamente a un grupo de 2 pines de entrada, y una **salida en bus** también de 2 bits. El **parámetro on** controla la **activación de TODOS** los pull-ups internos a la vez. Si queremos conectar pulsadores diferentes, unos requiriendo pull-ups internos y otros no, entonces debemos usar bloques separados
 
 TODO
 
