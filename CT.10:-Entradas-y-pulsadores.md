@@ -778,6 +778,10 @@ En este **vídeo** se muestra en funcionamiento
 
 ### Bloques pull-up de varios pines
 
+Si queremos conectar **varios pulsadores** que precisen de un **pull-up interno**, tenemos dos opciones. Una es colocar en **paralelo** tantos bloques **pull-up** como necesitemos. Pero también podemos utilizar los **bloques pull-up de bu**s, que ya incorporan internamente los bloques en paralelo por nosotros, y nos facilitan las conexiones: **pull-up-x2**, **pull-up-x3**, **pull-up-x4**...
+
+(Dibujo de bloques de pull-x2, pull-x4, pull-x8,... o sólo 1 bus?)....
+
 TODO
 
 ## Etapa 3: Sincronización
