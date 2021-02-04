@@ -830,7 +830,13 @@ SB_IO #(
 
 #### Ejemplo 5: Dos pulsadores de entrada y un bloque de pull-up
 
+En este ejemplo se conectan **dos pulsadores externos** a dos leds, usando resistencias de pull-up internas. Es exactamente **el mismo ejemplo que el 4**, pero utilizando un **único bloque de pull-up**, por lo que se simplifica todo
+
+(Dibujo)
+
 TODO
+
+(Ejemplo de conexión de un bloque de 4 swithces)
 
 ## Etapa 3: Sincronización
 
