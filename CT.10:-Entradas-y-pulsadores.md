@@ -786,6 +786,12 @@ En este dibujo se muestra el **bloque pull-up-x2**. Tiene una **entrada de bus**
 
 #### Implementación
 
+Estos bloques ya se puede implementar a partir otros bloques de pull-up. En este dibujo se muestra cómo está construir el bloque **pull-up-x2** a partir de los bloques **pull-up-x1** conectados en **paralelo**. El **bus de entrada** se separa en dos cables, y a cada uno se le conecta un bloque de pull-up. Luego sus salidas se integran en el bus final de salida. 
+
+(Dibujo)
+
+La salida del **separador de bus** se puede conectar a los bloques pull-ups ya que se trata de un **bloque pasivo**: son simplemente cables. Y no se produce ningún mensaje de error
+
 TODO
 
 ## Etapa 3: Sincronización
