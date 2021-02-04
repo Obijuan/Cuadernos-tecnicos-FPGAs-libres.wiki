@@ -91,6 +91,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Ejemplo 4: Dos pulsadores de entrada con pull-up](#ejemplo-4-dos-pulsadores-de-entrada-con-pull-up)  
     * [Bloques pull-up de varios pines](#bloques-pull-up-de-varios-pines)  
       * [Implementación](#implementaci%C3%B3n-1)
+      * [Ejemplo 5: Dos pulsadores y un bloque de pull-up](#ejemplo-5-dos-pulsadores-de-entrada-y-un-bloque-de-pull-up)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
