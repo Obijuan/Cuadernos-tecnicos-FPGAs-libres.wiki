@@ -706,7 +706,7 @@ El bloque pull-up-0x1 se implementa en **verilog**, instanciando el **módulo SB
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-02-pull-up-x01.png)
 
-Este es el **código verilog**
+Este es el **código verilog**. Se instancia el **bloque SB_IO**, y se le pasa como parámetro **ON**, para establecer la configuración del pull-up. Se configura como **entrada** poniendo **OUTPUT_ENABLE** a **0**. El pin **D_OUT_0** no se usa, y se pone a 0. Se especifica que el pin de entrada es **i**, y el de salida del bloque **o**
 
 ```verilog
 //-- Place the IO block, configured as  
