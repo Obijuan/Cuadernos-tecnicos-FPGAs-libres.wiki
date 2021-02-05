@@ -866,6 +866,10 @@ El **escenario** de prueba y el **vídeo** son los mismos que los del [ejemplo 4
 
 #### Ejemplo 6: Conexión de 4 micro-switches
 
+Conectamos un **array de 4 micro-interruptores** activando sus cuatro pull-ups mediante el **bloque pull-up-x4**
+
+(Dibujo circuito)
+
 TODO
 
 
