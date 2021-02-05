@@ -874,6 +874,8 @@ Este es el **escenario** de prueba. Se ha colocado el **array de micro-switches*
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-14-pull-up-x04.png)
 
+Como los pull-ups están activados, los switches funcionan en **lógica negativa**. Cuando están off (posición hacia abajo), como en la imagen anterior, los LEDs están encendidos. En este vídeo los vemos en acción:
+
 (Vídeo)
 
 TODO
