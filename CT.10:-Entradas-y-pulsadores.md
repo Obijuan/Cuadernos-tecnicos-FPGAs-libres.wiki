@@ -868,7 +868,8 @@ El **escenario** de prueba y el **vídeo** son los mismos que los del [ejemplo 4
 
 Conectamos un **array de 4 micro-interruptores** activando sus cuatro pull-ups mediante el **bloque pull-up-x4**
 
-(Dibujo circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-13-pull-up-x04.png)
+
 
 TODO
 
