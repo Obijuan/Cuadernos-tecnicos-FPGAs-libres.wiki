@@ -810,7 +810,7 @@ En el menú **pull-up/verilog** se encuentra la implementación del **bloque en 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-11-pull-up-x02.png)
 
-Este es el código verilog del bloque:
+Este es el código verilog del bloque. Las instancias se hacen de forma **genérica**, determinadas por el **parámetro N**. Como en este bloque hay **2 pull-ups**, se establece **N=2**, pero **el código es genérico** para cualquier número de pull-ups. Simplemente hay que asignar a N el número de bits de los buses de entrada o salida
 
 ```verilog
 //-- Number of pull-ups
