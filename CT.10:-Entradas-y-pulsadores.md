@@ -876,10 +876,7 @@ Este es el **escenario** de prueba. Se ha colocado el **array de micro-switches*
 
 Como los pull-ups están activados, los switches funcionan en **lógica negativa**. Cuando están off (posición hacia abajo), como en la imagen anterior, los LEDs están encendidos. En este vídeo los vemos en acción:
 
-(Vídeo)
-
-TODO
-
+[![Click to see the youtube video](http://img.youtube.com/vi/jFpsnW4hRPs/0.jpg)](https://www.youtube.com/watch?v=jFpsnW4hRPs)
 
 ## Etapa 3: Sincronización
 
