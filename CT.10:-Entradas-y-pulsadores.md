@@ -813,31 +813,47 @@ En el menú **pull-up/verilog** se encuentra la implementación del **bloque en 
 Este es el código verilog del bloque:
 
 ```verilog
-wire [1:0] din;
-wire [1:0] dout;
-wire outen;
+//-- Number of pull-ups
+//-- It should be equal to the number of
+//-- bits in the input and output buses
+localparam N = 2;
 
-assign o = { din[1], din[0] };
+genvar i;
 
-SB_IO #(
-    .PIN_TYPE(6'b 1010_01),
-    .PULLUP(ON)
-) io_pin0 (
-    .PACKAGE_PIN(i[0]),
-    .OUTPUT_ENABLE(outen),
-    .D_OUT_0(dout),
-    .D_IN_0(din[0])
-);
+generate 
 
-SB_IO #(
-    .PIN_TYPE(6'b 1010_01),
-    .PULLUP(ON)
-) io_pin1 (
-    .PACKAGE_PIN(i[1]),
-    .OUTPUT_ENABLE(outen),
-    .D_OUT_0(dout),
-    .D_IN_0(din[1])
-);
+  //-- Place N IO blocks configured
+  //-- as input with pull-up
+  for (i = 0; i < N; i = i + 1) begin
+  
+    SB_IO 
+      #(
+        .PIN_TYPE(6'b 1010_01),
+        
+        //-- The pull-up is activated or not
+        //-- depeding on the ON parameter
+        .PULLUP(ON)
+       )
+       
+      input_pin (
+      
+        //-- Input pin
+        .PACKAGE_PIN( in[i] ),
+        
+        //-- Block Output
+        .D_IN_0( o[i] ),
+        
+         //-- Configured as input
+        .OUTPUT_ENABLE(1'b0),
+        
+         //-- Not used
+        .D_OUT_0(1'b0)
+        
+      );
+  end
+  
+endgenerate
+
 ```
 
 #### Ejemplo 5: Dos pulsadores de entrada y un bloque de pull-up
