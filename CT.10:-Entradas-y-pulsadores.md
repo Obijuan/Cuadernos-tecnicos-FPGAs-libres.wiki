@@ -881,6 +881,8 @@ Como los pull-ups están activados, los switches funcionan en **lógica negativa
 
 ## Etapa 3: Sincronización
 
+Los circuitos que diseñamos en la FPGA son **síncronos**.
+
 TODO
 
 ## Etapa 4: Lógica positiva
