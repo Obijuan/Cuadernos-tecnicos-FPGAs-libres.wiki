@@ -885,6 +885,8 @@ Los circuitos que estamos diseñando en la FPGA son **síncronos**. Estos circui
 
 Los **circuitos síncronos** están gobernados por **una única señal de reloj**, que llega a **todos los biestables a la vez**, de forma que los datos **se capturan a la vez** en todos los lugares, y los bits de información se desplazan por todo el circuito al compás de este reloj 
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-01-reloj.png)
+
 TODO
 
 ## Etapa 4: Lógica positiva
