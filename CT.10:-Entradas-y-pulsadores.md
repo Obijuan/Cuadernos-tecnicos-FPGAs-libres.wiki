@@ -881,7 +881,9 @@ Como los pull-ups están activados, los switches funcionan en **lógica negativa
 
 ## Etapa 3: Sincronización
 
-Los circuitos que diseñamos en la FPGA son **síncronos**.
+Los circuitos que estamos diseñando en la FPGA son **síncronos**. Estos circuitos son **más fiables**, **más fáciles de analizar** y nos permiten obtener de una forma **más directa** su **frecuencia de funcionamiento** y las partes del circuito que la determinan
+
+Los **circuitos síncronos** están gobernados por **una única señal de reloj**, que llega a **todos los biestables a la vez**, de forma que los datos **se capturan a la vez** en todos los lugares, y los bits de información se desplazan por todo el circuito al compás de este reloj 
 
 TODO
 
