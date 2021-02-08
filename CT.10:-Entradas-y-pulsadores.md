@@ -883,7 +883,7 @@ Como los pull-ups están activados, los switches funcionan en **lógica negativa
 
 Los circuitos que diseñamos son **síncronos**, y están gobernados por una **única señal de reloj**. Las señales que llegan del **exterior** por lo pines son **asíncronas**: significa que **pueden llegar en cualquier momento**. Según el momento en el que llegan, relativo al reloj del sistema, la captura de estas señales **puede NO ser válida**, originándose el problema de la **metaestabilidad**
 
-La **solución** es sencilla: Basta con insertar un **bloque de sincronización** (Bloque sync), formado por la unión en cadena de ***dos bietables tipo D**. En las siguientes secciones vamos a profundizar más sobre la causa de estos problemas
+La **solución** es sencilla: Basta con insertar un **bloque de sincronización** (Bloque sync), formado por la unión en cadena de **dos bietables tipo D**. En las siguientes secciones vamos a profundizar más sobre la causa de estos problemas
 
 ### Circuitos síncronos
 
