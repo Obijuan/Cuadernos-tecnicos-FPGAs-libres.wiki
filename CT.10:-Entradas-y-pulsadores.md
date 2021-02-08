@@ -881,11 +881,48 @@ Como los pull-ups están activados, los switches funcionan en **lógica negativa
 
 ## Etapa 3: Sincronización
 
+Los circuitos que diseñamos son **síncronos**, y están gobernados por una **única señal de reloj**. Las señales que llegan del **exterior** por lo pines son **asíncronas**: significa que **pueden llegar en cualquier momento**. Según el momento en el que llegan, relativo al reloj del sistema, la captura de estas señales **puede NO ser válida**, originándose el problema de la **metaestabilidad**
+
+La **solución** es sencilla: Basta con insertar un **bloque de sincronización** (Bloque sync), formado por la unión en cadena de ***dos bietables tipo D**. En las siguientes secciones vamos a profundizar más sobre la causa de estos problemas
+
+### Circuitos síncronos
+
 Los circuitos que estamos diseñando en la FPGA son **síncronos**. Estos circuitos son **más fiables**, **más fáciles de analizar** y nos permiten obtener de una forma **más directa** su **frecuencia de funcionamiento** y las partes del circuito que la determinan
 
 Los **circuitos síncronos** están gobernados por **una única señal de reloj**, que llega a **todos los biestables a la vez**, de forma que los datos **se capturan a la vez** en todos los lugares, y los bits de información se desplazan por todo el circuito al compás de este reloj 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-01-reloj.png)
+
+Asumiemos que las capturas se realizan siempre en **Flanco de subida del reloj**
+
+### Señales estables
+
+TODO
+
+(Qué son señales estables)  
+(Criterio de diseño: Sólo pueden llegar flancos de subida cuando la señal es estable: solo se pueden capturar señales estables)
+
+### Metaestabilidad: captura de señales transitorias
+
+TODO
+
+### El bloque Sync
+
+TODO
+
+#### Implementación
+
+TODO
+
+### Ejemplo 7: Un pulsador
+
+TODO
+
+### Ejemplo 8: Dos pulsadores
+
+TODO
+
+### Ejemplo 9: 8 switches
 
 TODO
 
