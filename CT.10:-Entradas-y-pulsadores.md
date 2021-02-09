@@ -901,7 +901,13 @@ Asumiemos que las capturas se realizan siempre en **Flanco de subida del reloj**
 
 Las señales digital **no cambian** de valor **instantaneamente** sino que tardan un tiempo. Durante este tiempo las tensiones van desde la del estado inicial hasta la del estdo final. Mientras la señal tiene estos **valores intermedios** se trata de una **señal INDEFINIDA**. El hardware no sabe si es un 0 ó un 1. Sólo al cabo de un determinado tiempo la señal pasa a tener un **valor ESTABLE**
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-02-senales-estables.png)
+
+Los **circuitos síncronos** se diseñan de forma que los **flanco de subida** del reloj **NUNCA ocurran** cuando haya alguna transición en las señales. O lo que es lo mismo: **Un circuito síncrono está bien diseñado si el flanco de subida del reloj llega cuando TODAS las señales son estables**, y tiene por tanto un valor definido
+
+Si el flanco de subida llega durante la transición de una señal, se capturaría un **valor INDEFINIDO**. Esto se quiere evitar a toda costa
+
+### Señal de reloj
 
 TODO
 
