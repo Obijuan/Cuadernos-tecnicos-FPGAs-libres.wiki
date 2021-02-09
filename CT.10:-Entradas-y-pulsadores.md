@@ -899,6 +899,10 @@ Asumiemos que las capturas se realizan siempre en **Flanco de subida del reloj**
 
 ### Señales estables
 
+Las señales digital **no cambian** de valor **instantaneamente** sino que tardan un tiempo. Durante este tiempo las tensiones van desde la del estado inicial hasta la del estdo final. Mientras la señal tiene estos **valores intermedios** se trata de una **señal INDEFINIDA**. El hardware no sabe si es un 0 ó un 1. Sólo al cabo de un determinado tiempo la señal pasa a tener un **valor ESTABLE**
+
+(Dibujo)
+
 TODO
 
 (Qué son señales estables)  
