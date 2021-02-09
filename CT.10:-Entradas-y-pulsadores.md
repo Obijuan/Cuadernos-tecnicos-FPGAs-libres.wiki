@@ -927,7 +927,7 @@ Sin embargo, las señales que llegan por los pines de entrada **pueden llegar EN
 
 Dependiendo de cuándo llegue un 1 por el **pin de la entrada**, el dato capturado en el **biestable D** será **válido** o **NO**.
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-04-meta-2.png)
 
 TODO
 
