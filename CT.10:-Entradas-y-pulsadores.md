@@ -95,6 +95,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Ejemplo 6: Conexión de 4 micro-switches](#ejemplo-6-conexi%C3%B3n-de-4-micro-switches)  
   * [Etapa 3: Sincronización](#etapa-3-sincronizaci%C3%B3n)  
     * [Circuitos síncronos](#circuitos-s%C3%ADncronos)  
+    * [Señales estables](#se%C3%B1ales-estables)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
