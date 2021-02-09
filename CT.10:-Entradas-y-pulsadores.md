@@ -930,7 +930,7 @@ Dependiendo de cuándo llegue un 1 por el **pin de la entrada**, el dato captura
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-04-meta-2.png)
 
-En este dibujo se muestran **tres flancos de subida de reloj+*, y tres instantes diferentes en los que la **entrada asíncrona** que viene del exterior (PIN) **cambia**. En el **primer flanco** se captura un **0** correctamente, ya que durante ese tiempo la entrada tiene un **valor estable de 0**. En el **segundo flanco de subida** la entrada es también **estable**, con valor de **1**. El biestable captura un 1 perfectamente
+En este dibujo se muestran **tres flancos de subida de reloj**, y tres instantes diferentes en los que la **entrada asíncrona** que viene del exterior (PIN) **cambia**. En el **primer flanco** se captura un **0** correctamente, ya que durante ese tiempo la entrada tiene un **valor estable de 0**. En el **segundo flanco de subida** la entrada es también **estable**, con valor de **1**. El biestable captura un 1 perfectamente
 
 Sin embargo, durante el **tercer flanco** también se produce un **cambio en la entrada**. Se captura un valor que está entre 0 y 1, lo que provoca el **problema de la metaestabilidad**. El biestable D entra un estado metaestable: **no es ni 0 ni 1**.
 
