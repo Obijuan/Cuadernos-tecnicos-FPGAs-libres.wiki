@@ -910,10 +910,11 @@ Si el flanco de subida llega durante la transición de una señal, se capturarí
 
 ### Señal de reloj
 
-TODO
+La **señal de reloj** hace que se capturen los datos en sus flancos de subida. Sin embargo, para que **las capturas sean correctas**, hay un tiempo durante la transición del reloj en el que l**as señales a capturar deben permanecer estables**. Los circuitos síncronos se diseñan para que esta regla se cumpla siempre. O lo que es lo mismo, la señal de reloj tiene unas **zonas prohibidas** donde **NO PUEDEN HABER CAMBIOS EN LAS SEÑALES**
 
-(Qué son señales estables)  
-(Criterio de diseño: Sólo pueden llegar flancos de subida cuando la señal es estable: solo se pueden capturar señales estables)
+(Dibujo)
+
+TODO
 
 ### Metaestabilidad: captura de señales transitorias
 
