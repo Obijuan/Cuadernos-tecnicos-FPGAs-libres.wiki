@@ -97,7 +97,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Circuitos síncronos](#circuitos-s%C3%ADncronos)  
     * [Señales estables](#se%C3%B1ales-estables)  
     * [Señal de reloj](#se%C3%B1al-de-reloj)  
-    * [Metaestabilidad: Caputra de señales transitorias](#metaestabilidad-captura-de-se%C3%B1ales-transitorias)  
+    * [Metaestabilidad: Captura de señales transitorias](#metaestabilidad-captura-de-se%C3%B1ales-transitorias)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
