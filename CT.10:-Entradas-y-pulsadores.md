@@ -917,6 +917,17 @@ La **señal de reloj** hace que se capturen los datos en sus flancos de subida. 
 
 ### Metaestabilidad: captura de señales transitorias
 
+En los **circuitos síncronos** bien diseñados está **garantizado**, por el propio diseño, que nunca habrá cambios de las señales en las zonas prohibidas del reloj. O lo que es lo mismo, que cuando lleguen los flancos de subida **todas las señales serán estable** y tendrá un valor determinado
+
+Sin embargo, las señales que llegan por los pines de entrada **pueden llegar EN CUALQUIER MOMENTO**, ya que son asíncronas
+
+**Analicemos** este circuito, en el que la **entrada del pin** se captura en un **biestable D**, al llegar el **flanco de subida** del reloj
+
+(Dibujo)
+
+Dependiendo de cuándo llegue un 1 por el **pin de la entrada**, el dato capturado en el biestable D será **válido** o **NO**.
+
+
 TODO
 
 ### El bloque Sync
