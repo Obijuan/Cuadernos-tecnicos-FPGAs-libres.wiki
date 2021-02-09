@@ -94,6 +94,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Ejemplo 5: Dos pulsadores y un bloque de pull-up](#ejemplo-5-dos-pulsadores-de-entrada-y-un-bloque-de-pull-up)  
       * [Ejemplo 6: Conexión de 4 micro-switches](#ejemplo-6-conexi%C3%B3n-de-4-micro-switches)  
   * [Etapa 3: Sincronización](#etapa-3-sincronizaci%C3%B3n)  
+    * [Circuitos síncronos](#circuitos-s%C3%ADncronos)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
