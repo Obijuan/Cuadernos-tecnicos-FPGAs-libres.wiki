@@ -945,7 +945,7 @@ Una forma de solucionarlo es añadir un **segundo biestable D** que **capture el
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-04-meta-4.png)
 
-Para entender por qué ocurre esto vamos a hace un dibujo comparativo de las **dos situaciones**. En ambos casos supondremos que **inicialmente los dos biestables están a 0**, y que la **entrada** (pin) camia de **0* a **1** en el **flanco de reloj**, generando un **problema de metaestabilidad** en el primer biestable. A partir de ahí la entrada del pin permanece a 1 de forma **estable** durante el resto de flancos
+Para entender por qué ocurre esto vamos a hace un dibujo comparativo de las **dos situaciones**. En ambos casos supondremos que **inicialmente los dos biestables están a 0**, y que la **entrada** (pin) camia de **0** a **1** en el **flanco de reloj**, generando un **problema de metaestabilidad** en el primer biestable. A partir de ahí la entrada del pin permanece a 1 de forma **estable** durante el resto de flancos
 
 En el primer caso (izquierda), vemos lo que ocurre si **el bit metaestable converge a 0**. Eso lo representamos mediante **xx0**: significa que se ha capturado un **valor indefinido**, pero que al cabo de un tiempo ha convergido a 0 (este tiempo es menor que el periodo del reloj)
 
