@@ -98,6 +98,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Señales estables](#se%C3%B1ales-estables)  
     * [Señal de reloj](#se%C3%B1al-de-reloj)  
     * [Metaestabilidad: Captura de señales transitorias](#metaestabilidad-captura-de-se%C3%B1ales-transitorias)  
+    * [Biestables encadenados](#soluci%C3%B3n-biestables-encadenados)  
     * [El bloque Sync](#el-bloque-sync)  
 * TODO  
 * [Conclusiones](#conclusiones)
