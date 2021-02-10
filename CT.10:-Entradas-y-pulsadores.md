@@ -989,7 +989,16 @@ begin
   q <= q1;
 end
 ```
-### Ejemplo 7: Un pulsador
+
+#### Ejemplo 7: Midiendo el bloque con IceRok
+
+Para **comprobar** que el **bloque Sync-x01** funciona correctamente haremos mediciones con el analizador lógico integrado: **IceRok**. Por la entrada del bloque introduciremos un *tic** proveniendo de un pulsador y comprobaremos que por su salida se obtiene el **mismo pulso** pero **retrasado dos tics de reloj**
+
+ 
+
+TODO
+
+#### Ejemplo 8: Un pulsador: Pull-up + sincronización
 
 TODO
 
