@@ -985,7 +985,7 @@ begin
   //-- First D Flip-Flop
   q1 <= d;
   
-  //-- Secondo D Flip-flop
+  //-- Second D Flip-flop
   q <= q1;
 end
 ```
