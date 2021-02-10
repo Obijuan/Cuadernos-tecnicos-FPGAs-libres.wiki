@@ -101,6 +101,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Biestables encadenados](#soluci%C3%B3n-biestables-encadenados)  
     * [El bloque Sync de un pin](#el-bloque-sync-de-1-pin)  
       * [Implementación](#implementaci%C3%B3n-2)  
+      * [Ejemplo 7: Midiendo el bloque con IceRok](#ejemplo-7-midiendo-el-bloque-con-icerok)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
