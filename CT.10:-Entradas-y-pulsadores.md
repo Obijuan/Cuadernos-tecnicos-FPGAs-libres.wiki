@@ -955,9 +955,11 @@ En el segundo caso lo que ocurre es que el **bit metaestable converge a 1**. Lo 
 
 ### El bloque Sync de 1 pin
 
-TODO
+El **bloque Sync** está disponible en el **menú Sync/Sync-x01** de la colección IceInput. Por su entrada se debe conectar bien el **pin de entrada** o bien la **salida del bloque pull-up**. Como este bloque se usa para resolver el **problema de la metaestabilidad+*, siempre debe ser **el primer elemento** (sin contar el pull-up interno). Este es el aspecto que tiene:
 
-(Dibujo del bloque. De 1 bit y de bus...)
+(Dibujo)
+
+TODO
 
 #### Implementación
 
