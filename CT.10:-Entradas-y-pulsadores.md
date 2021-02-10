@@ -937,7 +937,7 @@ Sin embargo, durante el **tercer flanco** también se produce un **cambio en la 
 
 ### Solución: Biestables encadenados
 
-Cuando el **biestable** ha entrado en **metaestabilidad+*, su salida tendrá un valor a un **nivel intermedio**, que no se sabe si es 0 ó 1. Este valor **convergerá aleatoriamente** a **0** ó a **1** al cabo de un tiempo
+Cuando el **biestable** ha entrado en **metaestabilidad**, su salida tendrá un valor a un **nivel intermedio**, que no se sabe si es 0 ó 1. Este valor **convergerá aleatoriamente** a **0** ó a **1** al cabo de un tiempo
 
 (Dibujo)
 
