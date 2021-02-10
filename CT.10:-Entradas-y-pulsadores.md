@@ -949,12 +949,9 @@ Para entender por qué ocurre esto vamos a hace un dibujo comparativo de las **d
 
 En el primer caso (izquierda), vemos lo que ocurre si **el bit metaestable converge a 0**. Eso lo representamos mediante **xx0**: significa que se ha capturado un **valor indefinido**, pero que al cabo de un tiempo ha convergido a 0 (este tiempo es menor que el periodo del reloj)
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-04-meta-5.png)
 
 En el segundo caso lo que ocurre es que el **bit metaestable converge a 1**. Lo representamos mediante **xx1**. Si nos fijamos en el valor del **segundo biestable**, en el primer caso ha tardado **3 ciclos de reloj** en ponerse a 1, mientras que en el **segundo caso** sólo **2**
-
-
-TODO
 
 ### El bloque Sync
 
