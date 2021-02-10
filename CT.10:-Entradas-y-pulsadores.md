@@ -995,7 +995,7 @@ end
 
 Para **comprobar** que el **bloque Sync-x01** funciona correctamente haremos mediciones con el analizador lógico integrado: **IceRok**. Por la entrada del bloque introduciremos un *tic** proveniendo de un pulsador y comprobaremos que por su salida se obtiene el **mismo pulso** pero **retrasado dos tics de reloj**
 
- 
+(Dibujo) 
 
 TODO
 
@@ -1003,11 +1003,17 @@ TODO
 
 TODO
 
-### Ejemplo 8: Dos pulsadores
+### Bloque Sync para varios pines
+
+(Dibujo)
+
+#### Implementación
+
+#### Ejemplo 9: Dos pulsadores
 
 TODO
 
-### Ejemplo 9: 8 switches
+#### Ejemplo 10: 8 switches
 
 TODO
 
