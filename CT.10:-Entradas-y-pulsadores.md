@@ -934,6 +934,16 @@ En este dibujo se muestran **tres flancos de subida de reloj**, y tres instantes
 
 Sin embargo, durante el **tercer flanco** también se produce un **cambio en la entrada**. Se captura un valor que está entre 0 y 1, lo que provoca el **problema de la metaestabilidad**. El biestable D entra un estado metaestable: **no es ni 0 ni 1**.
 
+### Solución: Biestables encadenados
+
+Cuando el **biestable** ha entrado en **metaestabilidad+*, su salida tendrá un valor a un **nivel intermedio**, que no se sabe si es 0 ó 1. Este valor **convergerá aleatoriamente** a **0** ó a **1** al cabo de un tiempo
+
+(Dibujo)
+
+
+
+TODO
+
 ### El bloque Sync
 
 TODO
