@@ -964,6 +964,14 @@ Por su salida obtenemos una **señal sincronizada con el reloj del sistema**, si
 
 #### Implementación
 
+El **bloque de sincronización** de un pin se implementa mediante la unión en **serie** de **dos biestables** de **tipo D**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-05-sync-02.png)
+
+En el **menú Sync/Verilog/Sync-x01** está disponible el mismo componente pero implementado en **verilog**:
+
+(Dibujo)
+
 TODO
 
 ### Ejemplo 7: Un pulsador
