@@ -959,8 +959,7 @@ El **bloque Sync** está disponible en el **menú Sync/Sync-x01** de la colecci�
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-05-sync-01.png)
 
-
-TODO
+Por su salida obtenemos una **señal sincronizada con el reloj del sistema**, sin problemas de metaestabilidad, y lista para usarse en las siguientes etapas
 
 #### Implementación
 
