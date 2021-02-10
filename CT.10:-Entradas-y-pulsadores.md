@@ -943,7 +943,9 @@ Cuando el **biestable** ha entrado en **metaestabilidad**, su salida tendrá un 
 
 Una forma de solucionarlo es añadir un **segundo biestable D** que **capture el valor estable**. Esto garantizará que saldrá un valor estable que ya se puede conectar al resto de elementos de nuestro circuito. El **precio a pagar** es que la señal tendrá un **retardo**. Y que este retardo puede ser de **2** ó **3 ciclos**, según que el **bit metaestable** converga a un valor distinto del original o el mismo
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-04-meta-4.png)
+
+(Dibujo aclaratorio de porqué a veces tarda 2 ciclos y otras veces 3)
 
 
 
