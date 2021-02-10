@@ -99,7 +99,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Señal de reloj](#se%C3%B1al-de-reloj)  
     * [Metaestabilidad: Captura de señales transitorias](#metaestabilidad-captura-de-se%C3%B1ales-transitorias)  
     * [Biestables encadenados](#soluci%C3%B3n-biestables-encadenados)  
-    * [El bloque Sync](#el-bloque-sync)  
+    * [El bloque Sync de un pin](#el-bloque-sync-de-1-pin)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
