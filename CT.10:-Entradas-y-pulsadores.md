@@ -957,6 +957,8 @@ En el segundo caso lo que ocurre es que el **bit metaestable converge a 1**. Lo 
 
 TODO
 
+(Dibujo del bloque. De 1 bit y de bus...)
+
 #### Implementación
 
 TODO
