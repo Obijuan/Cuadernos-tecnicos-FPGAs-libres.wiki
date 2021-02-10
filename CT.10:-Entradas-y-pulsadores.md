@@ -970,10 +970,25 @@ El **bloque de sincronización** de un pin se implementa mediante la unión en *
 
 En el **menú Sync/Verilog/Sync-x01** está disponible el mismo componente pero implementado en **verilog**:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-05-sync-03.png)
 
-TODO
+La entrada **d** se captura en el **primer biestable** y se saca por la **señal q1**. Esta señal se toma de entrada para el **segundo biestable**, cuya **salida q** es la del bloque de sincronización
 
+Este es el **código verilog**:
+
+```verilog
+reg q1 = 0;
+reg q = 0;
+
+always @(posedge clk) 
+begin
+  //-- First D Flip-Flop
+  q1 <= d;
+  
+  //-- Secondo D Flip-flop
+  q <= q1;
+end
+```
 ### Ejemplo 7: Un pulsador
 
 TODO
