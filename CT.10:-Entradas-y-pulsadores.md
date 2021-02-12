@@ -993,11 +993,17 @@ end
 
 #### Ejemplo 7: Midiendo el bloque con IceRok
 
-Para **comprobar** que el **bloque Sync-x01** funciona correctamente haremos mediciones con el analizador lógico integrado: **IceRok**. Por la entrada del bloque introduciremos un *tic** proveniendo de un pulsador y comprobaremos que por su salida se obtiene el **mismo pulso** pero **retrasado dos tics de reloj**
+Para **comprobar** que el **bloque Sync-x01** funciona correctamente hacemos mediciones con el analizador lógico integrado: **IceRok**. Por la entrada del bloque introducimos un *tic** proveniendo de un pulsador y comprobamos que por su salida se obtiene el **mismo pulso** pero **retrasado dos tics de reloj**
 
-(Dibujo) 
+Este es el circuito utilizado para la **medición**:
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-05-sync-04.png)
+
+En este pantallazo vemos el resultado obtenido, visualizado con [Pulseview](https://sigrok.org/wiki/PulseView). En la perte superior está el tic de entrada y en la inferior el de salida
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-05-sync-04.png)
+
+Se comprueba que el de salida está **retrasado dos tics** con respecto a la entrada
 
 #### Ejemplo 8: Un pulsador: Pull-up + sincronización
 
