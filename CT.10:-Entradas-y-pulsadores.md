@@ -1017,12 +1017,11 @@ El escenario y el vídeo de prueba son los mismos que los del [ejemplo 1](#ejemp
 
 ### Bloque Sync para varios pines
 
-Para conectar **varios pulsadores** o **varios switches** podemos utilizar las versiones de buses de los **bloques pull-ups** y de **sincronización** 
+Para conectar **varios pulsadores** o **varios switches** podemos utilizar las versiones de buses de los **bloques pull-ups** y de **sincronización**. En esta figura se muestra el **bloque sync-x08**, que tiene las entradas y salidas de **8 bits**
 
-TODO
-El **bloque Sync** está disponible en el **menú Sync/Sync-x01** de la colección IceInput. Por su entrada se debe conectar bien el **pin de entrada** o bien la **salida del bloque pull-up**. Como este bloque se usa para resolver el **problema de la metaestabilidad**, siempre debe ser **el primer elemento** (sin contar el pull-up interno). Este es el aspecto que tiene:
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-06-sync-06.png)
 
-(Dibujo)
+Estos bloques de bus **simplifican mucho** los circuitos cuando tenemos varias entradas iguales
 
 #### Implementación
 
