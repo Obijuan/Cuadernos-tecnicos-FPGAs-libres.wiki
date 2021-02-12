@@ -1021,9 +1021,11 @@ Para conectar **varios pulsadores** o **varios switches** podemos utilizar las v
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-06-sync-06.png)
 
-Estos bloques de bus **simplifican mucho** los circuitos cuando tenemos varias entradas iguales
+Estos bloques de bus **simplifican mucho** los circuitos cuando tenemos **varias entradas iguales**
 
 #### Implementación
+
+TODO
 
 #### Ejemplo 9: Dos pulsadores
 
