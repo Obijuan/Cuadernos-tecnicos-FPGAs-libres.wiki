@@ -1001,7 +1001,7 @@ Este es el circuito utilizado para la **medición**:
 
 En este pantallazo vemos el resultado obtenido, visualizado con [Pulseview](https://sigrok.org/wiki/PulseView). En la parte superior está el **tic de entrada** y en la inferior el de **salida**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-05-sync-05.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-06-sync-04.png)
 
 Se comprueba que el de salida está **retrasado dos tics** con respecto a la entrada
 
