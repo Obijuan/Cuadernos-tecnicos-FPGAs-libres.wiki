@@ -103,6 +103,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Implementación](#implementaci%C3%B3n-2)  
       * [Ejemplo 7: Midiendo el bloque con IceRok](#ejemplo-7-midiendo-el-bloque-con-icerok)  
       * [Ejemplo 8: Un pulsador: Pull-up + Sincronizacion](#ejemplo-8-un-pulsador-pull-up--sincronizaci%C3%B3n)  
+    * [Bloque Sync para varios pines](#bloque-sync-para-varios-pines)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
