@@ -994,7 +994,7 @@ end
 
 #### Ejemplo 7: Midiendo el bloque con IceRok
 
-Para **comprobar** que el **bloque Sync-x01** funciona correctamente hacemos mediciones con el analizador lógico integrado: **IceRok**. Por la entrada del bloque introducimos un *tic** proveniendo de un pulsador y comprobamos que por su salida se obtiene el **mismo pulso** pero **retrasado dos tics de reloj**
+Para **comprobar** que el **bloque Sync-x01** funciona correctamente hacemos mediciones con el analizador lógico integrado: **IceRok**. Por la entrada del bloque introducimos un **tic** proveniendo de un pulsador y comprobamos que por su salida se obtiene el **mismo pulso** pero **retrasado dos tics de reloj**
 
 Este es el circuito utilizado para la **medición**:
 
