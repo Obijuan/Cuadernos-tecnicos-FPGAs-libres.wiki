@@ -1008,9 +1008,11 @@ Se comprueba que el de salida está **retrasado dos tics** con respecto a la ent
 
 #### Ejemplo 8: Un pulsador: Pull-up + sincronización
 
+Conectamos un pulsador al LED, incluyendo las etapas 2 y 3: activación del pull-up interno y el bloque de sincronización. El **bloque SYNC** se debe situar **SIEMPRE** bien a continuación del pull-up, o bien directamente en el pin de entrada si no hay pull-up inteno
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-06-sync-05.png)
 
-TODO
+El escenario y el vídeo de prueba son los mismos que los del [ejemplo 1](#ejemplo-1-un-pulsador-con-pull-up-interno)
 
 ### Bloque Sync para varios pines
 
