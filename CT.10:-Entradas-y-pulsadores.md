@@ -1008,6 +1008,8 @@ Se comprueba que el de salida está **retrasado dos tics** con respecto a la ent
 
 #### Ejemplo 8: Un pulsador: Pull-up + sincronización
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-06-sync-05.png)
+
 TODO
 
 ### Bloque Sync para varios pines
