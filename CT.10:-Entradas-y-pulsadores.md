@@ -1073,7 +1073,7 @@ endgenerate
 
 **Ambas implementaciones**, la de bloques y la de Verilog, son equivalentes. **Consumen** exactamente **los mismos recursos**
 
-#### Ejemplo 9: 8 Switches con pull+up y Sincronización
+#### Ejemplo 9: 8 Switches con pull-up y Sincronización
 
 TODO
 
