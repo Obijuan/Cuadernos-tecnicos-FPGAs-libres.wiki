@@ -1087,7 +1087,7 @@ En este **vídeo** se muestra el funcionamiento
 
 [![Click to see the youtube video](http://img.youtube.com/vi/FqpsrmOjsqw/0.jpg)](https://www.youtube.com/watch?v=FqpsrmOjsqw)
 
-## Etapa 4: Lógica positiva
+## Etapa 4: Normalización: Lógica positiva
 
 TODO
 
