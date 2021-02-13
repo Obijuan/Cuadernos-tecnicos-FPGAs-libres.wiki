@@ -1075,6 +1075,14 @@ endgenerate
 
 #### Ejemplo 9: 8 Switches con pull-up y Sincronización
 
+En este ejemplo se conectan **8 switches** a través de sus **8 resistencias de pull-up** y con **sincronización**. Su estado se muestra en los **LEDs**. Sólo se usan componentes de bus, por lo que el circuito se simplifica mucho
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-06-sync-09.png)
+
+(Dibujo escenario)
+
+(Vídeo)  
+
 TODO
 
 ## Etapa 4: Lógica positiva
