@@ -1036,7 +1036,7 @@ En el menú **Sync/Verilog** se pueden encontrar las **implementaciones en Veril
 
 Este es el **código verilog**:
 
-```
+```verilog
 //-- Number of bits in the bus
 localparam N = 2;
 
