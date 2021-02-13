@@ -105,7 +105,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Ejemplo 8: Un pulsador: Pull-up + Sincronizacion](#ejemplo-8-un-pulsador-pull-up--sincronizaci%C3%B3n)  
     * [Bloque Sync para varios pines](#bloque-sync-para-varios-pines)  
       * [Implementación](#implementaci%C3%B3n-3)  
-      * [Ejemplo 9: 8 swithces con pull-up y sincronización](#ejemplo-9-8-switches-con-pullup-y-sincronizaci%C3%B3n)  
+      * [Ejemplo 9: 8 swithces con pull-up y sincronización](#ejemplo-9-8-switches-con-pull-up-y-sincronizaci%C3%B3n)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
