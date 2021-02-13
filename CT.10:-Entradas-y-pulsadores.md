@@ -1058,7 +1058,7 @@ generate
       //-- First D Flip-Flop
       qs[i][0] <= d[i];
   
-      //-- Secondo D Flip-flop
+      //-- Second D Flip-flop
       qs[i][1] <= qs[i][0];
     end
 
