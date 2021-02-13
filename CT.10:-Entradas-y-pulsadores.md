@@ -1081,11 +1081,11 @@ En este ejemplo se conectan **8 switches** a través de sus **8 resistencias de 
 
 Este es el **escenario** de pruebas. Se han usado **dos** bloques de **4 micro-switches** cada uno, conectados a la placa **Alhambra II** a través de los pines **D0** - **D7**. Su estado se muestra por los **LEDs**
 
-(Dibujo escenario)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-06-sync-10.png)
 
-(Vídeo)  
+En este **vídeo** se muestra el funcionamiento
 
-TODO
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ## Etapa 4: Lógica positiva
 
