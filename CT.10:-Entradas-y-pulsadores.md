@@ -1085,7 +1085,7 @@ Este es el **escenario** de pruebas. Se han usado **dos** bloques de **4 micro-s
 
 En este **vídeo** se muestra el funcionamiento
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/FqpsrmOjsqw/0.jpg)](https://www.youtube.com/watch?v=FqpsrmOjsqw)
 
 ## Etapa 4: Lógica positiva
 
