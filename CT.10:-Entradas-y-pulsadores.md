@@ -1099,6 +1099,8 @@ Utilizamos el **bloque not-wire** que permite activar la NOT con un parámetro. 
 
 TODO
 
+(Dibujo) del bloque
+
 ## Etapa 5: Antirrebotes
 
 TODO
