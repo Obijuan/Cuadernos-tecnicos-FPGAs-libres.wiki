@@ -107,6 +107,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Implementación](#implementaci%C3%B3n-3)  
       * [Ejemplo 9: 8 swithces con pull-up y sincronización](#ejemplo-9-8-switches-con-pull-up-y-sincronizaci%C3%B3n)  
   * [Etapa 4: Normalización. Lógica positiva](#etapa-4-normalizaci%C3%B3n-l%C3%B3gica-positiva)  
+    * [Bloques Not-wire de 1 bit](#bloques-not-wire-de-1-bit)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
