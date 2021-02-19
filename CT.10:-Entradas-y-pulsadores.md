@@ -1095,7 +1095,7 @@ La etapa 4 es de **normalización**. Hace que a su salida se obtenga una señal 
 
 Utilizamos el **bloque not-wire** que permite activar la NOT con un parámetro. Cuando está desactivada el componente se comporta como un **cable**
 
-### Bloques not-wire de 1 bit
+### Bloque Not-wire de 1 bit
 
 TODO
 
