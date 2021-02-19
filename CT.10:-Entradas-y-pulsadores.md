@@ -1105,7 +1105,19 @@ El bloque Not-wire-x01 se encuentra en el **menú Not-wire**. Tiene un parámetr
 #### Implementación
 
 TODO
+* (Dibujo) bloque Not-wire
+* Hacer el Not-wire en verilog
+* Implementación en verilog
 
+#### Ejemplo 10: Probando el bloque Not-Wire-x1
+
+TODO
+
+(Mostrar que cuando NOT no activada, no se consumen los recursos...)
+
+(Ejemplo 11: Probando pulsador de la Alhambra II)
+* Pull-up: off
+* NOT: off
 
 ## Etapa 5: Antirrebotes
 
