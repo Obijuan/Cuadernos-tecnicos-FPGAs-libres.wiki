@@ -1101,6 +1101,8 @@ El bloque Not-wire-x01 se encuentra en el **menú Not-wire**. Tiene un parámetr
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x01.png)
 
+#### Implementación
+
 TODO
 
 
