@@ -1112,9 +1112,15 @@ Sin embargo, cuando el parámetro es **1**, el efecto de la XOR es que **niega**
 
 Dado que por una de las entradas de la XOR llega el **parámetro**, que siempre **es constante**, el **sintetizador** puede realizar las **simplificaciones** oportunas. Así, cuando **no queremos la NOT**, el parámetro vale **0**, y al simplicarlo **elimina también la XOR+* (porque el circuito equivalente es un cable). Y cuando el parámetro **vale 1**, el sintetizador **deja sólo una puerta NOT**. El resultado es que **no se consumen recursos adicionales por tener el bloque Not-wire**
 
-TODO
-* Hacer el Not-wire en verilog
-* Implementación en verilog
+Este es un pantallazo de la implementación en **verilog**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x03.png)
+
+El **código verilog** está disponible aquí. Es una XOR entre el parámetro y la entrada del bloque
+
+```verilog
+assign o = K ^ i;
+```
 
 #### Ejemplo 10: Probando el bloque Not-Wire-x1
 
