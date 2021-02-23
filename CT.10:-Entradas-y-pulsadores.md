@@ -1123,13 +1123,17 @@ El **código verilog** está disponible aquí. Es una XOR entre el parámetro y 
 assign o = K ^ i;
 ```
 
-#### Ejemplo 10: Probando el bloque Not-Wire-x1
+#### Ejemplo 10: Recursos consumidos por Not-Wire-x1
+
+TODO
+
+#### Ejemplo 11: Probando el bloque Not-Wire-x1
 
 TODO
 
 (Mostrar que cuando NOT no activada, no se consumen los recursos...)
 
-(Ejemplo 11: Probando pulsador de la Alhambra II)
+(Ejemplo 12: Probando pulsador de la Alhambra II)
 * Pull-up: off
 * NOT: off
 
