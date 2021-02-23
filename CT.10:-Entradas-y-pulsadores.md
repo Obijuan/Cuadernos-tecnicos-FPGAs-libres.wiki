@@ -1127,11 +1127,14 @@ assign o = K ^ i;
 
 TODO
 
+(Mostrar que cuando NOT no activada, no se consumen los recursos...)  
+(Desactivar las reglas)
+
 #### Ejemplo 11: Probando el bloque Not-Wire-x1
 
 TODO
 
-(Mostrar que cuando NOT no activada, no se consumen los recursos...)
+
 
 (Ejemplo 12: Probando pulsador de la Alhambra II)
 * Pull-up: off
