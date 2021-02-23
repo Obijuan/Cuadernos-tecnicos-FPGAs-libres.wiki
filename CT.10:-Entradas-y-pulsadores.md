@@ -1104,8 +1104,15 @@ El bloque Not-wire-x01 se encuentra en el **menú Not-wire**. Tiene un parámetr
 
 #### Implementación
 
+La puerta NOT opcional se implementan con una **puerta XOR**. Por una de sus entradas se introduce el **valor del parámetro k** (0/1). Y por la otra la **entrada** al bloque Not-wire. Cuando el parámetro es **0**, por la salida de la XOR se obtendrá lo mismo que por la otra entrada, es decir, el mismo valor que entra al componente Not-wire. La puerta XOR se comporta como **un cable**
+
+Sin embargo, cuando el parámetro es **1**, el efecto de la XOR es que **niega** la otra entrada, comportándose como una **puerta NOT**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x02.png)
+
+Dado que por una de las entradas de la XOR llega el **parámetro**, que siempre **es constante**, el **sintetizador** puede realizar las **simplificaciones** oportunas. Así, cuando **no queremos la NOT**, el parámetro vale **0**, y al simplicarlo **elimina también la XOR+* (porque el circuito equivalente es un cable). Y cuando el parámetro **vale 1**, el sintetizador **deja sólo una puerta NOT**. El resultado es que **no se consumen recursos adicionales por tener el bloque Not-wire**
+
 TODO
-* (Dibujo) bloque Not-wire
 * Hacer el Not-wire en verilog
 * Implementación en verilog
 
