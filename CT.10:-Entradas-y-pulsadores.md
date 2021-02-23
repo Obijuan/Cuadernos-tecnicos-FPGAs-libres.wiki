@@ -109,7 +109,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
   * [Etapa 4: Normalización. Lógica positiva](#etapa-4-normalizaci%C3%B3n-l%C3%B3gica-positiva)  
     * [Bloques Not-wire de 1 bit](#bloque-not-wire-de-1-bit)  
       * [Implementación](#implementaci%C3%B3n-4)  
-      * [Ejemplo 10: Recursos consumidos por Not-Wire-x1(#ejemplo-10-recursos-consumidos-por-not-wire-x1)    
+      * [Ejemplo 10: Recursos consumidos por Not-Wire-x1](#ejemplo-10-recursos-consumidos-por-not-wire-x1)    
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
