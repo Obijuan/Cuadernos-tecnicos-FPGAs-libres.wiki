@@ -1162,7 +1162,7 @@ Cambiamos el parámetro a 1, para activar la puerta NOT:
 Y el número de **celdas lógicas** es de **3**. Lo mismo que la puerta NOT
 TODO
 
-#### Ejemplo 11: Probando el bloque Not-Wire-x1
+#### Ejemplo 10: Probando el bloque Not-Wire-x1
 
 TODO
 
