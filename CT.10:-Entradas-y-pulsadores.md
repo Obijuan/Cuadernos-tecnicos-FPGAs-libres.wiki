@@ -1174,11 +1174,9 @@ Al **apretar** el pulsador el **LED0** se enciende. Al **liberarlo** se **apaga*
 
 Y en este **vídeo** se muestra en funcionamiento
 
-(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi/BXZUwovVOPo/0.jpg)](https://www.youtube.com/watch?v=BXZUwovVOPo)
 
-TODO
-
-
+#### Ejemplo 11: Probando el pulsador de la Alhambra II
 
 (Ejemplo 12: Probando pulsador de la Alhambra II)
 * Pull-up: off
