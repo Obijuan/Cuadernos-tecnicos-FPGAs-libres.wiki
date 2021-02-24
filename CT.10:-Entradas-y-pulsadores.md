@@ -1170,7 +1170,7 @@ En este ejemplo conectamos **un pulsador directamnete** al **pin D0**. Por ello 
 
 Al **apretar** el pulsador el **LED0** se enciende. Al **liberarlo** se **apaga**. Este es el **escenario**
 
-(Foto escenario)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x11.png)
 
 Y en este **vídeo** se muestra en funcionamiento
 
