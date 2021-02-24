@@ -1179,9 +1179,29 @@ Y en este **vídeo** se muestra en funcionamiento
 
 #### Ejemplo 11: Probando el pulsador de la Alhambra II
 
-(Ejemplo 12: Probando pulsador de la Alhambra II)
-* Pull-up: off
-* NOT: off
+TODO
+
+(Dibujo circuito)
+
+### Bloque Not-wire de varios bits
+
+TODO
+
+#### Implementación
+
+TODO
+
+#### Ejemplo 12: Conexión de 8 switches
+
+TODO
+
+### Parámetros de Configuración de los diferentes pulsadores
+
+TODO
+
+(Recopilar los parametros de configuración: pull-down, pull-up, pull-up interno)
+
+(Hacer todas las traducciones pendientes)  
 
 ## Etapa 5: Antirrebotes
 
