@@ -1161,7 +1161,6 @@ Cambiamos el parámetro a 1, para activar la puerta NOT:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x09.png)  
 
 Y el número de **celdas lógicas** es de **3**. Lo mismo que la puerta NOT
-TODO
 
 #### Ejemplo 10: Probando el bloque Not-Wire-x1
 
