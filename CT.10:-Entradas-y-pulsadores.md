@@ -110,6 +110,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Bloques Not-wire de 1 bit](#bloque-not-wire-de-1-bit)  
       * [Implementación](#implementaci%C3%B3n-4)  
       * [Experimento: Recursos consumidos por Not-wire-x1](#experimento-recursos-consumidos-por-not-wire-x1)  
+      * [Ejemplo 10: Probando el bloque Not-wire-x1](#ejemplo-10-probando-el-bloque-not-wire-x1)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
