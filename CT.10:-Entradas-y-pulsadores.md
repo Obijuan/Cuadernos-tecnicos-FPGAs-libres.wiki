@@ -1123,7 +1123,16 @@ El **código verilog** está disponible aquí. Es una XOR entre el parámetro y 
 assign o = K ^ i;
 ```
 
-#### Ejemplo 10: Recursos consumidos por Not-Wire-x1
+#### Experimento: Recursos consumidos por Not-Wire-x1
+
+Vamos a comprobar que los **recursos consumidos** por Not-Wire-x1 varían según el parámetro utilizado, y que además son **iguales** a los componentes **cable** o **puerta NOT** en cada caso
+
+Para hacer el experimento vamos a **desactivar las reglas** de la placa Alhambra II en la opción **Editar/Preferencias/Reglas de la placa**. Por defecto están activadas. Lo que hacen estas reglas es conectar a 0 los LEDS de la Alhambra II que no se estén usando, para que estén apagados (si no se hace esto, los pies de la FPGA están en alta impedancia y LEDs lucen tímidamente)
+
+Estas **reglas** están **activadas por defecto**. Vamos a la opción **Editar/Preferencias/Reglas de la placa** y vemos que tienen una marca (tic) en la derecha
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x04.png)
+
 
 TODO
 
