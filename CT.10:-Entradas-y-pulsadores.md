@@ -1179,9 +1179,13 @@ Y en este **vídeo** se muestra en funcionamiento
 
 #### Ejemplo 11: Probando el pulsador de la Alhambra II
 
-TODO
+El circuito del ejemplo 10 tiene la ventaja de ser **muy general**. Nos sirve para **conectar cualquier tipo** de pulsador: **Conexión directa** o pulsadores con **pull-down** o **pull-up externas**. Lo único que hay que hacer es cambiar el **valor** de los **parámetros pull-up** y **not**
 
-(Dibujo circuito)
+Los **pulsadores** de la placa **Alhambra II** tienen un **pull-down externo**, y funcionan con **lógica positiva**. Usanto este circuito general los conectamos asignando los valores **pull-up=0** y **not=0**. Es decir, sin pull-up interno y sin puerta NOT 
+
+(dibujo)
+
+TODO
 
 ### Bloque Not-wire de varios bits
 
