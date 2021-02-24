@@ -1133,11 +1133,34 @@ Estas **reglas** están **activadas por defecto**. Vamos a la opción **Editar/P
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x04.png)
 
+Pulsamos en la opción. Si volver a abrir el menú para analizar su estado, vemos que la marca ha desaparecido: **Las reglas están desactivadas**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x05.png)
+
+En estas condiciones hacemos un circuito que conecte el pulsador **SW1** con el **LED0**. Tiene sólo un **cable**. Activamos la opción **Ver/Recursos de la FPGA** y sintetizamos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x06.png)
+
+Consume **2** bloques I/O (IO), uno por cada pin, y **1** celda lógica (LC)
+
+Ahora hacemos lo mismo añadiendo una **puerta NOT**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x07.png)
+
+Los bloques IO siguen siendo los mismos, porque no hemos añadido pines adicionales. Sin embargo ahora se necesitan **3 celdas lógicas**
+
+Ahora **repetimos los experimentos** pero usando el componente **Not-wire-x1** y los parámetros 0 y 1. Empezamos con el parámetro 0: es decir, queremos que el componente se comporte como un cable
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x08.png)  
+
+Y efectivamente consume los mismos recursos que el cable: **1 celda lógica**
+
+Cambiamos el parámetro a 1, para activar la puerta NOT:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x09.png)  
+
+Y el número de **celdas lógicas** es de **3**. Lo mismo que la puerta NOT
 TODO
-
-(Mostrar que cuando NOT no activada, no se consumen los recursos...)  
-(Desactivar las reglas)
 
 #### Ejemplo 11: Probando el bloque Not-Wire-x1
 
