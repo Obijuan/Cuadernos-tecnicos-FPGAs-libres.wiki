@@ -1164,6 +1164,18 @@ Y el número de **celdas lógicas** es de **3**. Lo mismo que la puerta NOT
 
 #### Ejemplo 10: Probando el bloque Not-Wire-x1
 
+En este ejemplo conectamos **un pulsador directamnete** al **pin D0**. Por ello tenemos que **activar los pull-ups internos**. Para que la señal sea de **lógica positiva** tenemos que **activar la puerta Not**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x10.png)
+
+Al **apretar** el pulsador el **LED0** se enciende. Al **liberarlo** se **apaga**. Este es el **escenario**
+
+(Foto escenario)
+
+Y en este **vídeo** se muestra en funcionamiento
+
+(Vídeo)
+
 TODO
 
 
