@@ -1207,8 +1207,6 @@ En el menú **Not-wire/Verilog** se pueden encontrar las **implementaciones en V
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-02-not-wire-x8-2.png)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-06-sync-08.png)
-
 Este es el **código verilog**:
 
 ```verilog
