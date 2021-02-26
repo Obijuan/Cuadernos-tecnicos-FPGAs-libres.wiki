@@ -114,6 +114,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Ejemplo 11: Probando el pulsador de la Alhambra II](#ejemplo-11-probando-el-pulsador-de-la-alhambra-ii)  
     * [Bloque Not-wire de varios bits](#bloque-not-wire-de-varios-bits)  
       * [Implementación](#implementaci%C3%B3n-5)  
+      * [Ejemplo 12: Conexión de 8 Switches](#ejemplo-12-conexi%C3%B3n-de-8-switches)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
