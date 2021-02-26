@@ -1199,7 +1199,55 @@ Estos bloques de bus **simplifican mucho** los circuitos cuando tenemos **varias
 
 #### Implementación
 
+Los **bloques Not-wire** de bus están implementados colocando en **paralelo** bloques **Not-wire-x1**. Por ejemplo el bloque **Not-wire-x8** está implementando mediante dos bloques Not-wire-x01 en paralelo, como se muestra en la imagen:
+
 TODO
+
+(Dibujo)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-06-sync-07.png)
+
+En el menú **Sync/Verilog** se pueden encontrar las **implementaciones en Verilog**. Estas implementaciones son **paramétricas**, siendo **N** el número de bits del bus. Como ejemplo se muestra en esta imagen la implementación del bloque **Sync-x02-verilog**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-06-sync-08.png)
+
+Este es el **código verilog**:
+
+```verilog
+//-- Number of bits in the bus
+localparam N = 2;
+
+//-- Use 2 bits for each sync unit
+//-- qs[0] First sync unit
+//-- qs[1] Second sync unit
+//-- ...
+reg [1:0] qs[0:N-1];
+
+genvar i;
+
+generate
+
+  //-- Place N Sync blocks in paralell
+  for (i = 0; i < N; i = i + 1) begin
+
+    always @(posedge clk) 
+    begin
+      //-- First D Flip-Flop
+      qs[i][0] <= d[i];
+  
+      //-- Second D Flip-flop
+      qs[i][1] <= qs[i][0];
+    end
+
+    //-- Output wire
+    assign q[i] = qs[i][1];
+    
+  end  //-- For
+
+endgenerate
+```
+
+**Ambas implementaciones**, la de bloques y la de Verilog, son equivalentes. **Consumen** exactamente **los mismos recursos**
 
 #### Ejemplo 12: Conexión de 8 switches
 
