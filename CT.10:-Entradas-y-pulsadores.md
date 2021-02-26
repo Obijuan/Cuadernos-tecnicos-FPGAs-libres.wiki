@@ -1192,6 +1192,8 @@ El **escenario** está compuesto sólo por la placa Alhambra II. Al apretar **SW
 
 TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/etapa-4-02-not-wire-x08-1.svg)
+
 #### Implementación
 
 TODO
