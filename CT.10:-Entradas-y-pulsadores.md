@@ -1199,13 +1199,11 @@ Estos bloques de bus **simplifican mucho** los circuitos cuando tenemos **varias
 
 #### Implementación
 
-Los **bloques Not-wire** de bus están implementados colocando en **paralelo** bloques **Not-wire-x1**. Por ejemplo el bloque **Not-wire-x8** está implementando mediante dos bloques Not-wire-x01 en paralelo, como se muestra en la imagen:
+Los **bloques Not-wire** de bus están implementados colocando en **paralelo** bloques **Not-wire-x1**. Por ejemplo el bloque **Not-wire-x8** está implementando mediante **dos bloques Not-wire-x01 en paralelo**, como se muestra en la imagen:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-02-not-wire-x8-1.png)
 
 TODO
-
-(Dibujo)
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-06-sync-07.png)
 
 En el menú **Sync/Verilog** se pueden encontrar las **implementaciones en Verilog**. Estas implementaciones son **paramétricas**, siendo **N** el número de bits del bus. Como ejemplo se muestra en esta imagen la implementación del bloque **Sync-x02-verilog**
 
