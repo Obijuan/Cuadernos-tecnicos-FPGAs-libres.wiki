@@ -1190,9 +1190,15 @@ El **escenario** está compuesto sólo por la placa Alhambra II. Al apretar **SW
 
 ### Bloque Not-wire de varios bits
 
-TODO
+Para conectar **varios pulsadores** o **varios switches** podemos utilizar las versiones de **buses** de los **bloques pull-ups**, **sincronización** y **Not-wire**. En esta figura se muestra el **bloque not-wire-x08**, que tiene las entradas y salidas de **8 bits**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/etapa-4-02-not-wire-x08-1.svg)
+
+Estos bloques de bus **simplifican mucho** los circuitos cuando tenemos **varias entradas iguales**
+
+TODO
+
+
 
 #### Implementación
 
