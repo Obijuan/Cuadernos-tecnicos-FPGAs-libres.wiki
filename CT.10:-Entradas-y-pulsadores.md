@@ -113,6 +113,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Ejemplo 10: Probando el bloque Not-wire-x1](#ejemplo-10-probando-el-bloque-not-wire-x1)  
       * [Ejemplo 11: Probando el pulsador de la Alhambra II](#ejemplo-11-probando-el-pulsador-de-la-alhambra-ii)  
     * [Bloque Not-wire de varios bits](#bloque-not-wire-de-varios-bits)  
+      * [Implementación](#implementaci%C3%B3n-5)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
