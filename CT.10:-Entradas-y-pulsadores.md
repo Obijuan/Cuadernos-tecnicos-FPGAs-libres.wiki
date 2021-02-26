@@ -115,6 +115,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Bloque Not-wire de varios bits](#bloque-not-wire-de-varios-bits)  
       * [Implementación](#implementaci%C3%B3n-5)  
       * [Ejemplo 12: Conexión de 8 Switches](#ejemplo-12-conexi%C3%B3n-de-8-switches)  
+
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
@@ -1234,12 +1235,9 @@ endgenerate
 
 En este ejemplo se amplía el circuito del ejemplo 9, en el que **se conectan 8 switches** a los 8 LEDs. Se añade un **bloque Not-wire-x8** de **8 bits** para que todas las señales sean ahora de **lógica positiva**
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-02-not-wire-x8-3.png)
 
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-06-sync-09.png)
-
-Este es el **escenario** de pruebas. Se han usado **dos** bloques de **4 micro-switches** cada uno, conectados a la placa **Alhambra II** a través de los pines **D0** - **D7**. Su estado se muestra por los **LEDs**
+El escenario es el mismo que el del ejemplo 9: Se han usado **dos** bloques de **4 micro-switches** cada uno, conectados a la placa **Alhambra II** a través de los pines **D0** - **D7**. Su estado se muestra por los **LEDs**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-06-sync-10.png)
 
