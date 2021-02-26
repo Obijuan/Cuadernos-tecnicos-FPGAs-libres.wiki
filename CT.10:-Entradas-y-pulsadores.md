@@ -1196,10 +1196,6 @@ Para conectar **varios pulsadores** o **varios switches** podemos utilizar las v
 
 Estos bloques de bus **simplifican mucho** los circuitos cuando tenemos **varias entradas iguales**
 
-TODO
-
-
-
 #### Implementación
 
 TODO
