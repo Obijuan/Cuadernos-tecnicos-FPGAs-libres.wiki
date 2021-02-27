@@ -119,7 +119,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
   * [Etapa 5: Antirrebotes](#etapa-5-antirrebotes)  
     * [Ejemplo 13: Circuito detector de rebotes](#ejemplo-13-circuito-detector-de-rebotes)  
     * [Midiendo los rebotes](#midiendo-los-rebotes)  
-    * []()
+    * [El bloque Debouncer](#el-bloque-debouncer)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
