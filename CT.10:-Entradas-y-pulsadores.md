@@ -1248,6 +1248,18 @@ En este **vídeo** se muestra el funcionamiento
 
 ### Parámetros de Configuración de los diferentes pulsadores
 
+Cualquier pulsador, switch o sensor lo podemos leer de forma genérica conectando los bloques de las **etapas 2**,**3** y **4**, y configurando adecuadamente los **parámetros pull-up** y **not**. El primero activa el pull-up interno y el segundo añade una Not para **normalizar la señal** y que sea de **lógica positiva**
+
+En esta **tabla** se resumen los valores de los **parámetros** para las difentes configuraciones:
+
+| Configuración | Pull-up  | NOT  | Descripción |
+|---------------|----------|------|-------------|
+| Cable         | 0        | 0    | Todo desactivado. Usar con pulsadores con pull-down externo y sensores que proporcionan señal en lógica positiva |
+| Cable negado  | 0        | 1    | NOT activada. Usar con pulsadores con pull-up externo y sensores que proporcionan señal en lógica negativa |
+| Directa       | 1        | 1    | Pull-up interno y Not activads. Usar para la conexión directa de pulsadores, swithces y sensores que no tienen electrónica externa |
+
+
+
 TODO
 
 (Recopilar los parametros de configuración: pull-down, pull-up, pull-up interno)
