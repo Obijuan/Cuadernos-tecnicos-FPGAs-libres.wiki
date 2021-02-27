@@ -1289,7 +1289,7 @@ El **escenario** se muestra en esta imagen. El pulsador está conectado en el *p
 
 En este vídeo se muestra el funcionamiento. Cada vez que se aprieta el pulsador, se incrementa el contador, y se ve en los LEDs. En la primera pulsación el contador muestra el **valor 17** (10001 en binario). Esto significa que se han **detectado 17 flancos de subida** (17 rebotes). Al soltar el botón el contador se incrementa en 2, por lo que se han recibido **dos rebotes**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/kJQ8fN97wJo/0.jpg)](https://www.youtube.com/watch?v=kJQ8fN97wJo)
 
 Con el **botón SW1** el contador se pone a cero para analizar la siguiente pulsación. En la siguiente el contador muestra 22 (10110) al apretar, y no se incrementa al soltar (al soltar no han llegado rebotes esta vez). En la tercera aparecen 77 rebotes (1001101), 69 al apretar y 8 al soltar
 
