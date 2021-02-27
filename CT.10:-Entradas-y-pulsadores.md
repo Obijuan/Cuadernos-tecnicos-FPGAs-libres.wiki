@@ -1274,6 +1274,10 @@ Estas oscilaciones se denominan **rebotes** y se producen en los **pulsadores me
 
 La **etapa de antirrebotes** se encarga de limpiar estas oscilaciones y obtener a su salida una **señal digital perfecta**, con el **estado del pulsador**
 
+### Ejemplo 13: Circuito detector de rebotes
+
+TODO
+
 ### Midiendo los rebotes
 
 (Montar un circuito con pulsador externo y medir con el analizador lógico externo un rebote...)  
