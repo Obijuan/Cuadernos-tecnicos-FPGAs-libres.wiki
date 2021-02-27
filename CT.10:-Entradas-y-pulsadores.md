@@ -115,6 +115,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Bloque Not-wire de varios bits](#bloque-not-wire-de-varios-bits)  
       * [Implementación](#implementaci%C3%B3n-5)  
       * [Ejemplo 12: Conexión de 8 Switches](#ejemplo-12-conexi%C3%B3n-de-8-switches)  
+    * [Parámetros de configuración de los diferentes pulsadores](#par%C3%A1metros-de-configuraci%C3%B3n-de-los-diferentes-pulsadores)  
 
 * TODO  
 * [Conclusiones](#conclusiones)
