@@ -1315,7 +1315,7 @@ Ahora se apecian **dos flancos de subida**: Hay dos rebotes
 
 Estas mediciones las repetimos varias veces, y el patrón del rebote cambia, pero siempre el **transitorio** está por debajo de los **5ms**
 
-### El bloque debouncer 
+### El bloque debouncer de un pin
 
 (Dibujo del bloque debouncer)  
 (Circuito de ejemplo: 14)  
