@@ -1266,6 +1266,28 @@ La configuración con pull-up interno activado y NOT desactivada es la **directa
 
 TODO
 
+(Introducción a la etapa)  
+
+### Midiendo los rebotes
+
+(Montar un circuito con pulsador externo y medir con el analizador lógico externo un rebote...)  
+(Foto escenario con pulsador)  
+(Pensar en circuito para ver rebotes en los leds...)
+(Dibujo mostrando los rebotes  )
+(Foto del escenario de la medición  )
+
+### El bloque debouncer 
+
+(Dibujo del bloque debouncer)  
+(Circuito de ejemplo)  
+(Medición y comprobación de que no hay rebotes)  
+
+
+
+
+
+
+
 ## Conclusiones
 
 TODO
