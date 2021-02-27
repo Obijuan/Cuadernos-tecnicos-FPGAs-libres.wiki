@@ -1281,7 +1281,13 @@ Para **comprobar los rebotes** de los pulsadores podemos utilizar un circuito mu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-01-intro-2.png)
 
-TODO
+La **señal input** se saca también por el **pin D0** para medirla con un **analizador lógico externo**
+
+El **escenario** se muestra en esta imagen:
+
+(Foto escenario) 
+
+(Vídeo del funcionamiento, donde se vean los leds del contador)  
 
 ### Midiendo los rebotes
 
