@@ -1297,11 +1297,8 @@ Se ve claramente que **hay rebotes en el pulsador**. Luego volveremos a probar e
 
 ### Midiendo los rebotes
 
-(Sabemos que hay rebotes... vamos a medir para obtener más información... cuanto tiempo duran?)
+Hemos comprobado que con este pulsador **hay rebotes**. Ahora vamos a obtener **más información** con el **analizador lógico**, para hacernos una idea de cuánto tiempo tarda en **estabilizarse la señal**. Usamos el **mismo escenario** que el del apartado anterior, y capturamos la señal del botón con el **Pulseview**
 
-(Montar un circuito con pulsador externo y medir con el analizador lógico externo un rebote...)  
-(Foto escenario con pulsador)  
-(Pensar en circuito para ver rebotes en los leds...)
 (Dibujo mostrando los rebotes  )
 (Foto del escenario de la medición  )
 
