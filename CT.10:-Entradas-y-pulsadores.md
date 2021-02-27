@@ -1264,6 +1264,8 @@ La configuración con pull-up interno activado y NOT desactivada es la **directa
 
 ## Etapa 5: Antirrebotes
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/etapa-5-01-intro-1.svg)
+
 TODO
 
 (Introducción a la etapa)  
