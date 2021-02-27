@@ -1320,11 +1320,12 @@ Estas mediciones las repetimos varias veces, y el patrón del rebote cambia, per
 (Dibujo del bloque debouncer)  
 (Circuito de ejemplo: 14)  
 (Medición y comprobación de que no hay rebotes)  
+(Implementación)  
+(Hacer version en verilog?)  
 
+### El bloque debouncer de varios pines
 
-
-
-
+(Ejemplo: 8 Switches)  
 
 
 ## Conclusiones
