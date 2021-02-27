@@ -1264,11 +1264,15 @@ La configuración con pull-up interno activado y NOT desactivada es la **directa
 
 ## Etapa 5: Antirrebotes
 
+Cuando **apretamos** un **pulsador**, nos gustaría obtener una **señal digital perfecta**, como la mostrada en la siguiente figura: Mientras el pulsador está en **reposo**, su salida es **0**. Al **apretar** el pulsador pasa a **1** y al **soltarlo** cambia a **0** 
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/etapa-5-01-intro-1.svg)
 
-TODO
+Sin embargo, en la realidad **NO es así**. Al apretar el pulsador aparece un **transitorio** en el que la **señal cambia** de 0 a 1 y de 1 a cero, hasta que se **estabiliza** (régimen estable). Permanece en este estado hasta que se suelta el botón, y aparece otro **régimen transitorio** similar, hasta que finalmente se alcanza el **régimen estable** donde la salida tiene el **valor 0**
 
-(Introducción a la etapa)  
+Estas oscilaciones se denominan **rebotes** y se producen en los **pulsadores mecánicos**, donde dos metales entran en contacto. La **duración** de este transitorio dependen del tipo de pulsador. Típicamente dura menos de 5ms
+
+La **etapa de antirrebotes** se encarga de limpiar estas oscilaciones y obtener a su salida una **señal digital perfecta**, con el **estado del pulsador**
 
 ### Midiendo los rebotes
 
