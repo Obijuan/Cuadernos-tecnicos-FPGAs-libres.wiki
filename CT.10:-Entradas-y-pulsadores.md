@@ -118,8 +118,8 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Parámetros de configuración de los diferentes pulsadores](#par%C3%A1metros-de-configuraci%C3%B3n-de-los-diferentes-pulsadores)  
   * [Etapa 5: Antirrebotes](#etapa-5-antirrebotes)  
     * [Ejemplo 13: Circuito detector de rebotes](#ejemplo-13-circuito-detector-de-rebotes)  
-
-
+    * [Midiendo los rebotes](#midiendo-los-rebotes)  
+    * []()
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
