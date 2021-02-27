@@ -1283,13 +1283,21 @@ Para **comprobar los rebotes** de los pulsadores podemos utilizar un circuito mu
 
 La **señal input** se saca también por el **pin D0** para medirla con un **analizador lógico externo**
 
-El **escenario** se muestra en esta imagen:
+El **escenario** se muestra en esta imagen. El pulsador está conectado en el *pin D13**. En el **D0** está conectado el **canal 0** del **analizador lógico**:
 
-(Foto escenario) 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-01-intro-3.png)
 
-(Vídeo del funcionamiento, donde se vean los leds del contador)  
+En este vídeo se muestra el funcionamiento. Cada vez que se aprieta el pulsador, se incrementa el contador, y se ve en los LEDs. En la primera pulsación el contador muestra el **valor 17** (10001 en binario). Esto significa que se han **detectado 17 flancos de subida** (17 rebotes). Al soltar el botón el contador se incrementa en 2, por lo que se han recibido **dos rebotes**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+Con el **botón SW1** el contador se pone a cero para analizar la siguiente pulsación. En la siguiente el contador muestra 22 (10110) al apretar, y no se incrementa al soltar (al soltar no han llegado rebotes esta vez). En la tercera aparecen 77 rebotes (1001101), 69 al apretar y 8 al soltar
+
+Se ve claramente que **hay rebotes en el pulsador**. Luego volveremos a probar este circuito pero añadiendo el bloque antirrebotes
 
 ### Midiendo los rebotes
+
+(Sabemos que hay rebotes... vamos a medir para obtener más información... cuanto tiempo duran?)
 
 (Montar un circuito con pulsador externo y medir con el analizador lógico externo un rebote...)  
 (Foto escenario con pulsador)  
@@ -1312,6 +1320,7 @@ El **escenario** se muestra en esta imagen:
 ## Conclusiones
 
 TODO
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 # Autor
 
