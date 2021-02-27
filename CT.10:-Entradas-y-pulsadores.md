@@ -1243,7 +1243,7 @@ El escenario es el mismo que el del [ejemplo 9](#ejemplo-9-8-switches-con-pull-u
 
 En este **vídeo** se muestra el funcionamiento
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/HdBwiJjCa-c/0.jpg)](https://www.youtube.com/watch?v=HdBwiJjCa-c)
 
 ### Parámetros de Configuración de los diferentes pulsadores
 
