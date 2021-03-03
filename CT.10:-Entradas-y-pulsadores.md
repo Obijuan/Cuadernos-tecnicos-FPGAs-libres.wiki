@@ -1317,11 +1317,14 @@ Estas mediciones las repetimos varias veces, y el patrón del rebote cambia, per
 
 ### El bloque debouncer de un pin
 
-El bloque **Debouncer-x01** se encuentra en el **menú Debouncer**
+El bloque **Debouncer-x01** se encuentra en el **menú Debouncer**. Por la entrada llega el bit de la etapa 4. Tiene que recibir una señal normalizada (en lógica positiva). Por su salida se obtine la **señal de estado**, lista para usarse por las etapas siguientes. Es una señal totalmente limpia
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/etapa-5-02-debouncerx1-01.svg)
+
+#### Implementación
 
 TODO
 
-(Dibujo del bloque debouncer)  
 (Circuito de ejemplo: 14)  
 (Medición y comprobación de que no hay rebotes)  
 (Implementación)  
