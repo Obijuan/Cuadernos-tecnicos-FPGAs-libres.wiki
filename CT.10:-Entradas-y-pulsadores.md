@@ -1371,8 +1371,19 @@ En la parte superior está la señal con los rebotes. En la inferior la señal s
 
 ### El bloque debouncer de varios pines
 
-(Ejemplo: 8 Switches)  
+TODO:
 
+(Montar 8 switches)  
+(Hacer ejemplo con 1 switch)  
+(Crear debouncer-x2)  
+(Crear debouncer-x3)  
+(Crear debouncer-x4)  
+(crear debouncer-x8)  
+(Ejemplo 16: lectura de 8 switches)  
+(Dibujo del bloque debouncer-x08)  
+(Implementación del debouncer-x02)  
+(Escenario)  
+(Vídeo)  
 
 ## Conclusiones
 
