@@ -1356,9 +1356,12 @@ El **escenario** es similar al del [Ejemplo 13](#ejemplo-13-circuito-detector-de
 
 En este **vídeo** se muestra su funcionamiento. Ahora el contador **SÓLO se incrementa** de **uno en uno**. Sólo llega un flanco de subida por cada pulsación. Nuestro **antirrebotes funciona correctamente**
 
-(Vídeo de prueba)  
+#### Midiendo la señal de estado
 
 TODO
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-02-debouncer-x1-05.png)
+
 
 (Medición y comprobación de que no hay rebotes)  
 
