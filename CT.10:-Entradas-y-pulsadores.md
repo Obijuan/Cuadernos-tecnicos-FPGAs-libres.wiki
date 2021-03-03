@@ -1357,6 +1357,10 @@ El **escenario** es similar al del [Ejemplo 13](#ejemplo-13-circuito-detector-de
 
 En este **vídeo** se muestra su funcionamiento. Ahora el contador **SÓLO se incrementa** de **uno en uno**. Sólo llega un flanco de subida por cada pulsación. Nuestro **antirrebotes funciona correctamente**
 
+TODO
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 #### Midiendo la señal de estado
 
 TODO
