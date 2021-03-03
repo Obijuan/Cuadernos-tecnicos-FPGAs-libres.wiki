@@ -1317,6 +1317,10 @@ Estas mediciones las repetimos varias veces, y el patrón del rebote cambia, per
 
 ### El bloque debouncer de un pin
 
+El bloque **Debouncer-x01** se encuentra en el **menú Debouncer**
+
+TODO
+
 (Dibujo del bloque debouncer)  
 (Circuito de ejemplo: 14)  
 (Medición y comprobación de que no hay rebotes)  
