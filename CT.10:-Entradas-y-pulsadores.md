@@ -1334,9 +1334,11 @@ El **contador** es el que determina si la señal es estable. Está contanto a la
 
 Si por el contrario se produce un cambio en la señal de entrada antes de que el contador llegue al overflow, significa que **todavía no se ha estabilidado**, por lo que **el contador se pone a cero**
 
+#### Ejemplo 14: Probando el bloque antirrebotes con un LED
 
+Este es ejemplo es para probar el **bloque antirrebores**, junto al resto de etapas. La **señal de estado** generada se muestra por el **LED0**. Como se está conectando un pulsador directamente, se necesita el **pull-up** y el **NOT** de la etapa 4
 
-
+(Dibujo)
 
 TODO
 
