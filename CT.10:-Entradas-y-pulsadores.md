@@ -1341,6 +1341,10 @@ Este es ejemplo es para probar el **bloque antirrebores**, junto al resto de eta
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-02-debouncer-x1-03.png)
 
+El **escenario** es el mismo que el del  [Ejemplo 10: Probando el bloque Not-wire-x1](#ejemplo-10-probando-el-bloque-not-wire-x1), donde se probaba el bloque not-wire-x01. El vídeo es similar. Al **apretar** el pulsador se **enciende** el LED0 y al **soltarlo** se **apaga**.Pero la señal ahora no tiene rebotes, aunque no se aprecia a simple vista
+
+#### Ejemplo 15: Prueba con el circuito detector de rebotes
+
 TODO
 
 (Medición y comprobación de que no hay rebotes)  
