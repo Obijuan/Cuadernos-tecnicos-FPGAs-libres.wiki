@@ -1324,7 +1324,7 @@ El bloque **Debouncer-x01** se encuentra en el **menú Debouncer**. Por la entra
 
 #### Implementación
 
-La implementación del antirrebotes se ha hecho don dos **biestables D**, un **contador de 16 bits** y una **puerta XOR**. En el biestable D de salida es donde se almacena el **valor** que es **estable**. La señal se considera estable si han transcurrido al menos **5.5ms** aproximadamente sin que cambie. Si cumple esa condición ese valor se captura en el biestable de salida
+La implementación del antirrebotes se ha hecho con dos **biestables D**, un **contador de 16 bits** y una **puerta XOR**. En el biestable D de salida es donde se almacena el **valor** que es **estable**. La señal se considera estable si han transcurrido al menos **5.5ms** aproximadamente sin que cambie. Si cumple esa condición ese valor se captura en el biestable de salida
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-02-debouncer-x1-02.png)
 
