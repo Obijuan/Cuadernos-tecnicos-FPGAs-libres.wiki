@@ -1324,6 +1324,20 @@ El bloque **Debouncer-x01** se encuentra en el **menú Debouncer**. Por la entra
 
 #### Implementación
 
+La implementación del antirrebotes se ha hecho don dos **biestables D**, un **contador de 16 bits** y una **puerta XOR**. En el biestable D de salida es donde se almacena el **valor** que es **estable**. La señal se considera estable si han transcurrido al menos **5.5ms** aproximadamente sin que cambie. Si cumple esa condición ese valor se captura en el biestable de salida
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-02-debouncer-x1-02.png)
+
+En la entrada hay un **circuito detector de cambios**, formado por otro **biestable D** y una **puerta XOR**. Cada vez que llega un **flanco** de **subida** o **bajada** por la entrada, se genera un **tic** que reinicia el **contador**
+
+El **contador** es el que determina si la señal es estable. Está contanto a la **velocidad** del **reloj del sistema**. Si llega hasta su valor máximo (2 elevado a 16) y vuelve a empezar, significa que ha transcurrido el tiempo requerido para considerar la señal estable. Se usa el **tic de overflow** para capturar el valor estable en el biestable de salida
+
+Si por el contrario se produce un cambio en la señal de entrada antes de que el contador llegue al overflow, significa que **todavía no se ha estabilidado**, por lo que **el contador se pone a cero**
+
+
+
+
+
 TODO
 
 (Circuito de ejemplo: 14)  
