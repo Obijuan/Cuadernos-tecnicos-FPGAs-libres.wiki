@@ -120,6 +120,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Ejemplo 13: Circuito detector de rebotes](#ejemplo-13-circuito-detector-de-rebotes)  
     * [Midiendo los rebotes](#midiendo-los-rebotes)  
     * [El bloque Debouncer](#el-bloque-debouncer-de-un-pin)  
+      * [Implementación](#implementaci%C3%B3n-6)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
