@@ -1352,7 +1352,9 @@ Para **comprobar** que efectivamente **los rebotes han desaparecido**, usamos el
 
 El **escenario** es similar al del [Ejemplo 13](#ejemplo-13-circuito-detector-de-rebotes), pero ahora están conectados los **canales 0** y **1** del analizador
 
-(Dibujo escenario)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-02-debouncer-x1-06.png)
+
+En este **vídeo** se muestra su funcionamiento. Ahora el contador **SÓLO se incrementa** de **uno en uno**. Sólo llega un flanco de subida por cada pulsación. Nuestro **antirrebotes funciona correctamente**
 
 (Vídeo de prueba)  
 
