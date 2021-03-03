@@ -1339,14 +1339,12 @@ Si por el contrario se produce un cambio en la señal de entrada antes de que el
 
 Este es ejemplo es para probar el **bloque antirrebores**, junto al resto de etapas. La **señal de estado** generada se muestra por el **LED0**. Como se está conectando un pulsador directamente, se necesita el **pull-up** y el **NOT** de la etapa 4
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-02-debouncer-x1-03.png)
 
 TODO
 
-(Circuito de ejemplo: 14)  
 (Medición y comprobación de que no hay rebotes)  
-(Implementación)  
-(Hacer version en verilog?)  
+
 
 ### El bloque debouncer de varios pines
 
