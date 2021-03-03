@@ -124,6 +124,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Ejemplo 14: Probando el bloque intirrebotes con un LED](#ejemplo-14-probando-el-bloque-antirrebotes-con-un-led)  
       * [Ejemplo 15: Prueba con el circuito detector de rebotes](#ejemplo-15-prueba-con-el-circuito-detector-de-rebotes)  
       * [Midiendo la señal de estado](#midiendo-la-se%C3%B1al-de-estado)  
+    * [El bloque Debouncer de varios pines](#el-bloque-debouncer-de-varios-pines)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
