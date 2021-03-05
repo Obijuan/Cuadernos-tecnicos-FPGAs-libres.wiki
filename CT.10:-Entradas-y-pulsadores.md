@@ -1370,6 +1370,8 @@ En la parte superior está la señal con los rebotes. En la inferior la señal s
 
 ### El bloque debouncer de varios pines
 
+Para conectar **varios pulsadores** o **varios switches** podemos utilizar las versiones de **buses** de los **bloques pull-ups**, **sincronización**, **Not-wire** y **Debouncer**. En esta figura se muestra el **bloque debouncer-x08**, que tiene las entradas y salidas de **8 bits**
+
 TODO:
 
 (Dibujo del bloque debouncer-x08)  
