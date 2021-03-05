@@ -1372,8 +1372,6 @@ En la parte superior está la señal con los rebotes. En la inferior la señal s
 
 TODO:
 
-(Montar 8 switches)  
-(Hacer ejemplo con 1 switch)  
 (Crear debouncer-x2)  
 (Crear debouncer-x3)  
 (Crear debouncer-x4)  
