@@ -1372,9 +1372,10 @@ En la parte superior está la señal con los rebotes. En la inferior la señal s
 
 Para conectar **varios pulsadores** o **varios switches** podemos utilizar las versiones de **buses** de los **bloques pull-ups**, **sincronización**, **Not-wire** y **Debouncer**. En esta figura se muestra el **bloque debouncer-x08**, que tiene las entradas y salidas de **8 bits**
 
-TODO:
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/etapa-5-debouncerx8-01.svg)
 
-(Dibujo del bloque debouncer-x08)  
+#### Implementación
+
 (Implementación del debouncer-x02)  
 (Escenario)  
 (Vídeo)  
