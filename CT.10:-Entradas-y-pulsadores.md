@@ -1397,7 +1397,7 @@ El **vídeo** es también el mismo que el del ejemplo 12
 
 [![Click to see the youtube video](http://img.youtube.com/vi/HdBwiJjCa-c/0.jpg)](https://www.youtube.com/watch?v=HdBwiJjCa-c)
 
-## Bloques para pulsadores
+# Bloques para pulsadores
 
 (TODO): Bloques que contengan todas las etapas y estén listos para usarse  
 Bloque ya configurados para botones específicos: Alhambra-II, icebreaker...  
