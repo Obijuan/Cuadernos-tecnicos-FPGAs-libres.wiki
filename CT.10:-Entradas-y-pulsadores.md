@@ -126,6 +126,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Midiendo la señal de estado](#midiendo-la-se%C3%B1al-de-estado)  
     * [El bloque Debouncer de varios pines](#el-bloque-debouncer-de-varios-pines)  
       * [Implementación](#implementaci%C3%B3n-7)  
+      * [Ejemplo 16: Conexión de 8 swtiches](#ejemplo-16-conexi%C3%B3n-de-8-switches)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
