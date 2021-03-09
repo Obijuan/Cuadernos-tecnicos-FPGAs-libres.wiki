@@ -1377,6 +1377,10 @@ Para conectar **varios pulsadores** o **varios switches** podemos utilizar las v
 
 #### Implementación
 
+Los **bloques Debouncer** de bus están implementados colocando en **paralelo** bloques **Debouncer-x1**. Por ejemplo el bloque **Debouncer-x2** está implementando mediante **dos bloques Debouncer-x01 en paralelo**, como se muestra en la imagen:
+
+![]()
+
 (Implementación del debouncer-x02)  
 (Escenario)  
 (Vídeo)  
