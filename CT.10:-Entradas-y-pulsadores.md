@@ -1379,9 +1379,10 @@ Para conectar **varios pulsadores** o **varios switches** podemos utilizar las v
 
 Los **bloques Debouncer** de bus están implementados colocando en **paralelo** bloques **Debouncer-x1**. Por ejemplo el bloque **Debouncer-x2** está implementando mediante **dos bloques Debouncer-x01 en paralelo**, como se muestra en la imagen:
 
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-03-debouncer-x8-1.png)
 
-(Implementación del debouncer-x02)  
+#### Ejemplo 16: Conexión de 8 switches
+
 (Escenario)  
 (Vídeo)  
 
