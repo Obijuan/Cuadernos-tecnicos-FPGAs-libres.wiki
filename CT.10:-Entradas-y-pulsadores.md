@@ -1383,19 +1383,17 @@ Los **bloques Debouncer** de bus están implementados colocando en **paralelo** 
 
 #### Ejemplo 16: Conexión de 8 switches
 
-En este ejemplo se amplía el circuito del [ejemplo 12](), en el que **se conectan 8 switches** a los 8 LEDs. Se añade un **bloque Not-wire-x8** de **8 bits** para que todas las señales sean ahora de **lógica positiva**
+En este ejemplo se amplía el circuito del [ejemplo 12](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#ejemplo-12-conexi%C3%B3n-de-8-switches), en el que **se conectan 8 switches** a los 8 LEDs. Se añade un **bloque Debouncer-x8** de **8 bits** para **eliminar los rebotes** y generar las **señales de estado** finales
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-02-not-wire-x8-3.png)
+![]()
 
-El escenario es el mismo que el del [ejemplo 9](#ejemplo-9-8-switches-con-pull-up-y-sincronizaci%C3%B3n): Se han usado **dos** bloques de **4 micro-switches** cada uno, conectados a la placa **Alhambra II** a través de los pines **D0** - **D7**. Su estado se muestra por los **LEDs**
+El escenario es el mismo que el del [ejemplo 12](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#ejemplo-12-conexi%C3%B3n-de-8-switches): Se han usado **dos** bloques de **4 micro-switches** cada uno, conectados a la placa **Alhambra II** a través de los pines **D0** - **D7**. Su estado se muestra por los **LEDs**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-06-sync-10.png)
 
-En este **vídeo** se muestra el funcionamiento
+El **vídeo** es también el mismo que el del ejemplo 12
 
-
-(Escenario)  
-(Vídeo)  
+[![Click to see the youtube video](http://img.youtube.com/vi/HdBwiJjCa-c/0.jpg)](https://www.youtube.com/watch?v=HdBwiJjCa-c)
 
 ## Bloques para pulsadores
 
