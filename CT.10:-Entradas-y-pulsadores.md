@@ -1399,7 +1399,15 @@ El **vídeo** es también el mismo que el del ejemplo 12
 
 # Bloques para pulsadores
 
-(TODO): Bloques que contengan todas las etapas y estén listos para usarse  
+Para **utilizar** los interruptores y pulsadores fácilmente en nuestros circuitos usamos los bloques **button** que ya tienen incorporadas todas las **etapas de procesamiento**. A la salida nos devuelven la señal de estado
+
+## Botones genéricos: Bloque button
+
+
+
+
+TODO
+(TODO):
 Bloque ya configurados para botones específicos: Alhambra-II, icebreaker...  
 Bloques para pruebas: con sonidos...  
 Ejemplos con diferentes pulsadores y placas   
