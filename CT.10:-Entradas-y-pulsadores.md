@@ -1402,13 +1402,31 @@ El **vídeo** es también el mismo que el del ejemplo 12
 
 Para **utilizar** los interruptores y pulsadores fácilmente en nuestros circuitos usamos los bloques **button** que ya tienen incorporadas todas las **etapas de procesamiento**. A la salida nos devuelven la señal de estado
 
+(TODO: dibujo resumen con todos los tipos de bloques de botón creados)  
+
 ## Botones genéricos: Bloque button
 
+(TODO: Versión de 2,3,4 y 8 bits  )  
 
+(Descripción)  
+(Dibujo del bloque Button, versión de 1 bit)   
+(Dibujo del bloque button, version de n-bits)  
 
+(Ejemplo 17: Pulsador de la Alhambra II)  
+(Ejemplo 18: Conexión de los 2 pulsadores de la Alhambra II)  
+(Ejemplo 19: Conexión directa de un pulsador)  
 
-TODO
-(TODO):
+## Botones directos: Bloque button_direct  
+
+(Ejemplo 20: Un pulsador externo)  
+(Ejemplo 21: los 8 switches)  
+
+## Botones con salida tic  
+
+# Otros sensores  
+
+TODO  
+(TODO):  
 Bloque ya configurados para botones específicos: Alhambra-II, icebreaker...  
 Bloques para pruebas: con sonidos...  
 Ejemplos con diferentes pulsadores y placas   
