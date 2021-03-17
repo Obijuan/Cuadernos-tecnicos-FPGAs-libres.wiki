@@ -1406,7 +1406,7 @@ Para **utilizar** los interruptores y pulsadores fácilmente en nuestros circuit
 
 ## Botones genéricos: Bloque button
 
-(TODO: Versión de 2,3,4 y 8 bits  )  
+(TODO: Versión de 3,4 y 8 bits  )  
 
 (Descripción)  
 (Dibujo del bloque Button, versión de 1 bit)   
