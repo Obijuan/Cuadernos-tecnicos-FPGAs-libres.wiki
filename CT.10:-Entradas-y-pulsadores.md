@@ -129,6 +129,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
       * [Ejemplo 16: Conexión de 8 swtiches](#ejemplo-16-conexi%C3%B3n-de-8-switches)  
 * [Bloques para pulsadores](#bloques-para-pulsadores)  
   * [Botones genéricos: Bloque button](#botones-gen%C3%A9ricos-bloque-button)  
+    * [Implementación]()
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
