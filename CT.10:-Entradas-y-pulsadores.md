@@ -1463,7 +1463,9 @@ Al apretar SW1 se enciende el LED0 y al apretar SW2 el LED1. Al soltar los pulsa
 
 ### Ejemplo 19: Conexión directa de un pulsador
 
-TODO
+(Pantallazo)  
+
+TODO  
 (Mismo escenario y video que el ejemplo 10)  
 
 ## Botones directos: Bloque button_direct  
