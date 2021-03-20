@@ -1447,13 +1447,10 @@ Las **versiones de buses** se implementan **conectando en paralelo** varios bloq
 
 Los **pulsadores de la Alhambra II** tiene **resistencias de pull-down externas** por lo que su **lógica es positiva**. Para configurarlos hay que **desactivar el pull-up interno** y **no activar la not**. Es decir, **ambos parámetros a 0**. Dado que este es el valor por defecto, basta con colocar **directamente** el bloque Button-x1
 
-(Dibujo del ejemplo)  
-
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-05.png)
 
 TODO
 
-(Ejemplo 17: Pulsador de la Alhambra II)  
 (Ejemplo 18: Conexión de los 2 pulsadores de la Alhambra II)  
 (Ejemplo 19: Conexión directa de un pulsador)  
 
