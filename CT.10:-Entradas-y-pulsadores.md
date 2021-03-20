@@ -1454,9 +1454,15 @@ El **escenario** está compuesto sólo por la placa Alhambra II. Al apretar **SW
 
 ### Ejemplo 18: Conexión de los dos pulsadores de la Alhambra II
 
-TODO
+Para conectar los **dos pulsadores de la Alhambra II** a dos **LEDs**, usamos el bloque **Button-x02**. Se puede hacer lo mismo colocando dos bloques Button-x01 en paralelo, pero así el circuito es más compacto
 
-(Ejemplo 19: Conexión directa de un pulsador)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-06.png)
+
+Al apretar SW1 se enciende el LED0 y al apretar SW2 el LED1. Al soltar los pulsadores los LEDs se apagan. El **escenario** está compuesto sólo por la placa Alhambra II
+
+### Ejemplo 19: Conexión directa de un pulsador
+
+TODO
 
 ## Botones directos: Bloque button_direct  
 
