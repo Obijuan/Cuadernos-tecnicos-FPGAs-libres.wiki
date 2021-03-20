@@ -1412,7 +1412,9 @@ El **bloque button** nos permite configurar un **pulsador**. Tiene **dos paráme
 * **pup**: Activar o no el pull-up interno
 * **not**: Añadir o no un inverso a la salida
 
-Se encuentra situado en la **colección iceinput**, en el **menú Buttons**. Este es el aspecto que tiene:
+Por **defecto** ambos parámetros están a **0**
+
+El bloque se encuentra situado en la **colección iceinput**, en el **menú Buttons**. Este es el aspecto que tiene:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/button-gen-01.svg)
 
@@ -1431,6 +1433,16 @@ También está la versión de BUS, pensada para conectar varios pulsadores fáci
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/button-gen-02.svg)
 
 ### Implementación
+
+La **implementación** del **bloque Button de 1 bit** se hace mediante la **conexión en serie** de los bloques de las **4 etapas**: pull-up interno, sincronización, normalización y antirrebotes. El **parámetro pup** es el que controla la etapa del pull-up interno y el **parámetro not** la etapa de normalización
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-03.png)
+
+Las **versiones de buses** se implementan **conectando en paralelo** varios bloques **button-x1**. En esta figura se muestra la implementación del bloque **button-x2**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-04.png)
+
+### Ejemplo 17: Pulsador de la Alhambra II
 
 TODO
 
