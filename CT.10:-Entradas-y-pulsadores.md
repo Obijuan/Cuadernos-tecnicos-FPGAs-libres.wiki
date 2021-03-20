@@ -1469,7 +1469,7 @@ En este ejemplo se conecta directamente un pulsador al **pin D0** y su estado se
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-07.png)
 
-El **escenario** es exactamente el mismo que el del ejemplo 10, así como el **vídeo** de funcionamiento
+El **escenario** es exactamente el mismo que el del [ejemplo 10](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#ejemplo-10-probando-el-bloque-not-wire-x1), así como el **vídeo** de funcionamiento
 
 ## Botones directos: Bloque button_direct  
 
