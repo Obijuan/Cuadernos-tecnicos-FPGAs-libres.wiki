@@ -1463,10 +1463,13 @@ Al apretar SW1 se enciende el LED0 y al apretar SW2 el LED1. Al soltar los pulsa
 
 ### Ejemplo 19: Conexión directa de un pulsador
 
-(Pantallazo)  
+Para configurar un **pulsador+* que está **conectado directamente** a la FPGA, **sin circuitos externos**, basta con **activar** la resistencia de **pull-up interna** (pup = 1) y activar también la **NOT** (not = 1) para que la señal de estado sea de **lógica positiva**
 
-TODO  
-(Mismo escenario y video que el ejemplo 10)  
+En este ejemplo se conecta directamente un pulsador al **pin D0** y su estado se muestra por el LED0, de manera que al apretarlo se enciende el LED0 y al soltarlo se apaga
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-07.png)
+
+El **escenario** es exactamente el mismo que el del ejemplo 10, así como el **vídeo** de funcionamiento
 
 ## Botones directos: Bloque button_direct  
 
