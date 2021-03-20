@@ -133,6 +133,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Ejemplo 17: Pulsador de la Alhambra II](#ejemplo-17-pulsador-de-la-alhambra-ii)  
     * [Ejemplo 18: Conexión de los dos pulsadores de la Alhambra II](#ejemplo-18-conexi%C3%B3n-de-los-dos-pulsadores-de-la-alhambra-ii)  
     * [Ejemplo 19: Conexión directa de un pulsador](#ejemplo-19-conexi%C3%B3n-directa-de-un-pulsador)  
+  * [Botones directos: Bloque button_direct](#botones-directos-bloque-button_direct)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
