@@ -1406,6 +1406,13 @@ Para **utilizar** los interruptores y pulsadores fácilmente en nuestros circuit
 
 ## Botones genéricos: Bloque button
 
+El **bloque button** nos permite configurar un **pulsador**. Tiene **dos parámetros**:
+
+* **pup**: Activar o no el pull-up interno
+* **not**: Añadir o no un inverso a la salida
+
+(Dibujo)
+
 (Descripción)  
 (Dibujo del bloque Button, versión de 1 bit)   
 (Dibujo del bloque button, version de n-bits)  
