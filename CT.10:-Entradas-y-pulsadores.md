@@ -1445,6 +1445,12 @@ Las **versiones de buses** se implementan **conectando en paralelo** varios bloq
 
 ### Ejemplo 17: Pulsador de la Alhambra II
 
+Los **pulsadores de la Alhambra II** tiene **resistencias de pull-down externas** por lo que su **lógica es positiva**. Para configurarlos hay que **desactivar el pull-up interno** y **no activar la not**. Es decir, **ambos parámetros a 0**. Dado que este es el valor por defecto, basta con colocar **directamente** el bloque Button-x1
+
+(Dibujo del ejemplo)  
+
+
+
 TODO
 
 (Ejemplo 17: Pulsador de la Alhambra II)  
