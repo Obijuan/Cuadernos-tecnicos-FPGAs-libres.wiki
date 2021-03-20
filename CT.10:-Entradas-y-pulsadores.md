@@ -1449,9 +1449,12 @@ Los **pulsadores de la Alhambra II** tiene **resistencias de pull-down externas*
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-05.png)
 
+El **escenario** está compuesto sólo por la placa Alhambra II. Al apretar **SW1** se **enciende** el LED0 y al soltarlo **se apaga**
+
+### Ejemplo 18: Conexión de los dos pulsadores de la Alhambra II
+
 TODO
 
-(Ejemplo 18: Conexión de los 2 pulsadores de la Alhambra II)  
 (Ejemplo 19: Conexión directa de un pulsador)  
 
 ## Botones directos: Bloque button_direct  
