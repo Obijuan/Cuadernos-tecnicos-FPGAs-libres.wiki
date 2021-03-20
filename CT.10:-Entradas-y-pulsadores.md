@@ -1411,10 +1411,22 @@ El **bloque button** nos permite configurar un **pulsador**. Tiene **dos paráme
 * **pup**: Activar o no el pull-up interno
 * **not**: Añadir o no un inverso a la salida
 
-(Dibujo)
+Se encuentra situado en la **colección iceinput**, en el **menú Buttons**. Este es el aspecto que tiene:
 
-(Descripción)  
-(Dibujo del bloque Button, versión de 1 bit)   
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/button-gen-01.svg)
+
+La **entrada pin** se debe conectar directamente a un **pin de la FPGA**. Por la salida se obtiene la **señal de estado** del pulsador (que es el resultado de pasar por las etapas de pull-up, sincronización, normalización y antirrebotes)
+
+En la siguiente **tabla** se resumen los valores de sus parámetros para la conexión de los **tres tipos** de pulsadores: **pulsadores directos** o pulsadores que tienen **circuitos de adaptación externos** (pull-up o pull-down)
+
+| Tipo de pulsador  | Pup  | NOT  | Descripción                   |
+|-------------------|------|------|-------------------------------|
+| Pull-down externo | 0    | 0    | Ej. Pulsadores de la Alhambra |
+| Pull-up externo   | 0    | 1    |                               |
+| Conexión directa  | 1    | 1    | Conexión del pulsador directamente, sin circuitos externos |
+
+TODO
+
 (Dibujo del bloque button, version de n-bits)  
 
 (Ejemplo 17: Pulsador de la Alhambra II)  
