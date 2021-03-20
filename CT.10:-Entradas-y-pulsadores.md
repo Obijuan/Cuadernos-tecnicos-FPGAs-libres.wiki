@@ -131,6 +131,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
   * [Botones genéricos: Bloque button](#botones-gen%C3%A9ricos-bloque-button)  
     * [Implementación](#implementaci%C3%B3n-8)  
     * [Ejemplo 17: Pulsador de la Alhambra II](#ejemplo-17-pulsador-de-la-alhambra-ii)  
+    * [Ejemplo 18: Conexión de los dos pulsadores de la Alhambra II](#ejemplo-18-conexi%C3%B3n-de-los-dos-pulsadores-de-la-alhambra-ii)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
