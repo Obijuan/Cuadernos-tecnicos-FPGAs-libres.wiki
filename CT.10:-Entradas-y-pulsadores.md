@@ -1476,9 +1476,14 @@ El **escenario** es exactamente el mismo que el del [ejemplo 10](https://github.
 
 La **conexión directa** de botones, sin utilizar circuitos externos, es muy común, por lo que resulta muy útil tener un bloque específico para usarlos, sin tener que establecer ningún valor de los parámetros. Este es el aspecto del bloque **button_direct**:
 
-(dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/button-direct-01.svg)
 
-(Bloque button_direct-x01)  
+Es exactamente igual que el bloque Button, pero sin los parámetros de configuración. También están las **versiones de bus** para la conexión de varios botones en paralelo. En esta figura se muestra el bloque **button_direct-x08**
+
+(Dibujo)
+
+### Implementación
+
 (Bloque button_direct-x02)  
 (Bloque button_direct-x03)  
 (Bloque button_direct-x04)  
