@@ -1484,7 +1484,13 @@ Es exactamente igual que el bloque Button, pero sin los parámetros de configura
 
 ### Implementación
 
-(Implementación)  
+El **bloque button_direct-x01** está implementado a partir del **bloque button** configurando la resistencia de pull-up interna y la puerta NOT para que la salida sea en lógica positiva
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/button_direct-03.png)
+
+Las versiones de varios bits se implementan colocando en **paralelo** bloques **button_direct**. En la figura se muestra la implementación del bloque **button_direct-x02**:
+
+
 
 (Ejemplo 20: Un pulsador externo)  
 (Ejemplo 21: los 8 switches)  
