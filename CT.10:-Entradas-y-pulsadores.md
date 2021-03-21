@@ -135,6 +135,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Ejemplo 19: Conexión directa de un pulsador](#ejemplo-19-conexi%C3%B3n-directa-de-un-pulsador)  
   * [Botones directos: Bloque button_direct](#botones-directos-bloque-button_direct)  
     * [Implementación](#implementaci%C3%B3n-9)  
+    * [Ejemplo 20: Un pulsador externo](#ejemplo-20-un-pulsador-externo)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
