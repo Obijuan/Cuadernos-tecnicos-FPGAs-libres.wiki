@@ -1491,10 +1491,11 @@ El **bloque button_direct-x01** está implementado a partir del **bloque button*
 
 Las versiones de varios bits se implementan colocando en **paralelo** bloques **button_direct**. En la figura se muestra la implementación del bloque **button_direct-x02**:
 
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/button_direct-04.png)
+
+### Ejemplo 20: Un pulsador externo
 
 
-(Ejemplo 20: Un pulsador externo)  
 (Ejemplo 21: los 8 switches)  
 
 ## Botones con salida tic  
