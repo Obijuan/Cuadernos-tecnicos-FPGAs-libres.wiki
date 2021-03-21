@@ -134,6 +134,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Ejemplo 18: Conexión de los dos pulsadores de la Alhambra II](#ejemplo-18-conexi%C3%B3n-de-los-dos-pulsadores-de-la-alhambra-ii)  
     * [Ejemplo 19: Conexión directa de un pulsador](#ejemplo-19-conexi%C3%B3n-directa-de-un-pulsador)  
   * [Botones directos: Bloque button_direct](#botones-directos-bloque-button_direct)  
+    * [Implementación](#implementaci%C3%B3n-9)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
@@ -1490,6 +1491,7 @@ El **bloque button_direct-x01** está implementado a partir del **bloque button*
 
 Las versiones de varios bits se implementan colocando en **paralelo** bloques **button_direct**. En la figura se muestra la implementación del bloque **button_direct-x02**:
 
+![]()
 
 
 (Ejemplo 20: Un pulsador externo)  
