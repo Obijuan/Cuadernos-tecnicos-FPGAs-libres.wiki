@@ -1480,15 +1480,10 @@ La **conexión directa** de botones, sin utilizar circuitos externos, es muy com
 
 Es exactamente igual que el bloque Button, pero sin los parámetros de configuración. También están las **versiones de bus** para la conexión de varios botones en paralelo. En esta figura se muestra el bloque **button_direct-x08**
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/button-direct-02.svg)
 
 ### Implementación
 
-(Bloque button_direct-x03)  
-(Bloque button_direct-x04)  
-(Bloque button_direct-x08)  
-
-(Descripción del botón_direct)  
 (Implementación)  
 
 (Ejemplo 20: Un pulsador externo)  
