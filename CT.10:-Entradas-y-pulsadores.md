@@ -137,6 +137,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Implementación](#implementaci%C3%B3n-9)  
     * [Ejemplo 20: Conexión directa de un pulsador externo](#ejemplo-20-conexi%C3%B3n-directa-de-un-pulsador-externo)  
     * [Ejemplo 21: Conexión directa de 8 switches](#ejemplo-21-conexi%C3%B3n-directa-de-8-switches)  
+  * [Botones con salida Tic](#botones-con-salida-tic)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
