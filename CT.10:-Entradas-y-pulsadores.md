@@ -1474,6 +1474,15 @@ El **escenario** es exactamente el mismo que el del [ejemplo 10](https://github.
 
 ## Botones directos: Bloque button_direct  
 
+(Bloque button_direct-x01)  
+(Bloque button_direct-x02)  
+(Bloque button_direct-x03)  
+(Bloque button_direct-x04)  
+(Bloque button_direct-x08)  
+
+(Descripción del botón_direct)  
+(Implementación)  
+
 (Ejemplo 20: Un pulsador externo)  
 (Ejemplo 21: los 8 switches)  
 
