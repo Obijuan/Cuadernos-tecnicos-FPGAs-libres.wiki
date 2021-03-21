@@ -1474,6 +1474,10 @@ El **escenario** es exactamente el mismo que el del [ejemplo 10](https://github.
 
 ## Botones directos: Bloque button_direct  
 
+La **conexión directa** de botones, sin utilizar circuitos externos, es muy común, por lo que resulta muy útil tener un bloque específico para usarlos, sin tener que establecer ningún valor de los parámetros. Este es el aspecto del bloque **button_direct**:
+
+(dibujo)
+
 (Bloque button_direct-x01)  
 (Bloque button_direct-x02)  
 (Bloque button_direct-x03)  
