@@ -1514,6 +1514,8 @@ El escenario y el vídeo son los mismos que los del [Ejemplo 16](https://github.
 
 ## Botones con salida tic  
 
+(Pensar en qué colección meter los detectores de flancos)  
+
 TODO
 
 # Otros sensores  
