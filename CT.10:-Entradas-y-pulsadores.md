@@ -1509,9 +1509,11 @@ Ejemplo de conexión directa de 8 switches. Sus señeles de estado se muestran p
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/button_direct-06.png)
 
-TODO
+El escenario y el vídeo son los mismos que los del [Ejemplo 16](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#ejemplo-16-conexi%C3%B3n-de-8-switches)  
 
 ## Botones con salida tic  
+
+TODO
 
 # Otros sensores  
 
