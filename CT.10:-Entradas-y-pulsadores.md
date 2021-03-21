@@ -1484,7 +1484,6 @@ Es exactamente igual que el bloque Button, pero sin los parámetros de configura
 
 ### Implementación
 
-(Bloque button_direct-x02)  
 (Bloque button_direct-x03)  
 (Bloque button_direct-x04)  
 (Bloque button_direct-x08)  
