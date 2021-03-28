@@ -1514,9 +1514,16 @@ El escenario y el vídeo son los mismos que los del [Ejemplo 16](https://github.
 
 ## Botones con salida tic  
 
-Para la mayoría de las aplicaciones en las que se usan los pulsadores, no sólo es interesante tener la **señal de estado**, sino también detectar **cuándo** se ha apretado el pulsador. Tanto a los **botones genéricos** como los de **conexión directa** se les puede añadir una salida extra que emite un tic cuando se aprieta el pulsador
+Para la mayoría de las aplicaciones en las que se usan los pulsadores, no sólo es interesante tener la **señal de estado**, sino también detectar **cuándo** se ha apretado el pulsador. Tanto a los **botones genéricos** como los de **conexión directa** se les puede añadir una salida extra que **emite un tic** cuando se aprieta el pulsador
 
-(Dibujo de los botones con salida de tic, en plural y singular...)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/button-tic-01.svg)
+
+También están las versiones de buses para controlar varios pulsadores. Todas las salidas de estado salen por el **bus s**, y todas los tics de tecla pulsada por el **bus press**
+
+(Dibujo bloques en plural)  
+
+(Implementación)  
+
 (Ejemplo 22: Incrementando un contador con el pulsador)   
 (Ejemplo 23: Contando las activaciones de dos switches)  
 
