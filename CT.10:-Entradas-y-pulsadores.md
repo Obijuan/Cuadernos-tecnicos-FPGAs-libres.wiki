@@ -1514,7 +1514,12 @@ El escenario y el vídeo son los mismos que los del [Ejemplo 16](https://github.
 
 ## Botones con salida tic  
 
-(Pensar en qué colección meter los detectores de flancos)  
+Para la mayoría de las aplicaciones en las que se usan los pulsadores, no sólo es interesante tener la **señal de estado**, sino también detectar **cuándo** se ha apretado el pulsador. Tanto a los **botones genéricos** como los de **conexión directa** se les puede añadir una salida extra que emite un tic cuando se aprieta el pulsador
+
+(Dibujo de los botones con salida de tic, en plural y singular...)  
+(Ejemplo 21: Incrementando un contador con el pulsador)   
+(Ejemplo 22: Contando las activaciones de dos switches)  
+
 
 TODO
 
