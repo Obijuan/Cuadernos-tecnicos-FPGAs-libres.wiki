@@ -1518,11 +1518,11 @@ Para la mayoría de las aplicaciones en las que se usan los pulsadores, no sólo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/button-tic-01.svg)
 
-También están las versiones de buses para controlar varios pulsadores. Todas las salidas de estado salen por el **bus s**, y todas los tics de tecla pulsada por el **bus press**
+También están las versiones de buses para controlar varios pulsadores. Todas las salidas de estado salen por el **bus s**, y todas los tics de tecla pulsada por el **bus press**. En esta figura se muestran ejemplos de bloques para **dos pulsadores**
 
-(Dibujo bloques en plural)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/button-tic-02.svg)
 
-(Implementación)  
+### Implementación
 
 (Ejemplo 22: Incrementando un contador con el pulsador)   
 (Ejemplo 23: Contando las activaciones de dos switches)  
