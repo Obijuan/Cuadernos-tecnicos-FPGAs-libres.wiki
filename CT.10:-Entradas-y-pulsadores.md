@@ -1555,7 +1555,7 @@ Se utiliza el bloque **button-direct-tic-x02** para leer **dos switches externos
 
 El **escenario** está formada por un **pack de 4 switches** en una protoboard, de los cuales **sólo dos** están conectados directametne a los pines **D0** y **D1** de la Alhambra II
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/button-tic-03.svg)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-tic-04.png)
 
 TODO
 
