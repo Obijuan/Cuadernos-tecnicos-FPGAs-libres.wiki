@@ -1544,7 +1544,7 @@ En este ejemplo se muestra el uso del **bloque button-tic** para **incrementar u
 
 El **escenario** está compuesto por una **placa Alhambra II**, sin ninguna conexión exterior. En este **vídeo** se muestra el funcionamiento del ejemplo
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/v9tZ8Lu4GoA/0.jpg)](https://www.youtube.com/watch?v=v9tZ8Lu4GoA)
 
 ### Ejemplo 23: Contando las activaciones de dos switches
 
