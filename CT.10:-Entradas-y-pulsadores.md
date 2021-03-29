@@ -1538,7 +1538,13 @@ La implementación del **bloque-direct-tic** se hace a partir del **bloque butto
 
 ### Ejemplo 22: Incrementando un contador con el pulsador de la Alhambra II
 
-TODO
+En este ejemplo se muestra el uso del **bloque button-tic** para **incrementar un contador** de 4 bits cada vez que se **aprieta un pulsador**. Su salida se muestra por los LEDs 0 - 3. El estado del pulsador SW1 (señal de estado) se muestra por el LED7
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-tic-03.png)
+
+El **escenario** está compuesto por una **placa Alhambra II**, sin ninguna conexión exterior. En este **vídeo** se muestra el funcionamiento del ejemplo
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ### Ejemplo 23: Contando las activaciones de dos switches
 
