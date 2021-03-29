@@ -139,6 +139,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Ejemplo 21: Conexión directa de 8 switches](#ejemplo-21-conexi%C3%B3n-directa-de-8-switches)  
   * [Botones con salida Tic](#botones-con-salida-tic)  
     * [Implementación](#implementaci%C3%B3n-10)  
+    * [Ejemplo 22: Incrementando un contador con el pulsador de la Alhlambra II](#ejemplo-22-incrementando-un-contador-con-el-pulsador-de-la-alhambra-ii)  
 * TODO  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
