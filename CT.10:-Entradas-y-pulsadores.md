@@ -1551,7 +1551,7 @@ El **escenario** está compuesto por una **placa Alhambra II**, sin ninguna cone
 
 Se utiliza el bloque **button-direct-tic-x02** para leer **dos switches externos**. Cada vez que alguno de los switches pasa a **ON** se **incrementa un contador** de 3 bits que se muetra por los **LEDs 2-0**. El estado de ambos switches se muestra en los **LEDs 7-6**
 
-(Dibujo circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-tic-05.png)
 
 El **escenario** está formada por un **pack de 4 switches** en una protoboard, de los cuales **sólo dos** están conectados directametne a los pines **D0** y **D1** de la Alhambra II
 
