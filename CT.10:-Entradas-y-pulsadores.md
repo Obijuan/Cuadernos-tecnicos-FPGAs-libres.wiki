@@ -1525,8 +1525,21 @@ También están las versiones de buses para controlar varios pulsadores. Todas l
 
 ### Implementación
 
-(Ejemplo 22: Incrementando un contador con el pulsador)   
-(Ejemplo 23: Contando las activaciones de dos switches)  
+La **implementación** del bloque **button-tic** se realiza a partir de un bloque **button** al que se le añade un **detector de flancos de subida**, de forma que al apretarse el pulsador la señal cambia de 0 a 1 y se **emite un tic** por la salida **press**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-tic-01.png)
+
+En las versiones de **varios botones** se colocan los **bloques button-tic en paralelo**. En esta imagen se muestra la implementación del bloque **button-tic-x02**. Las señales de estado de los dos pulsadores se agrupan en el **bus s**, y los tics de tecla presionada (press) se agrupan en otro **bus press**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-tic-02.png)
+
+La implementación del **bloque-direct-tic** se hace a partir del **bloque button-tic**, estableciendo los valores de los **parámetros** para la gestión de la conexión directa (pull-up=1, not=1)
+
+### Ejemplo 22: Incrementando un contador con el pulsador de la Alhambra II
+
+TODO
+
+### Ejemplo 23: Contando las activaciones de dos switches
 
 
 TODO
