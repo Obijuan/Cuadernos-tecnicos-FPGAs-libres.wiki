@@ -1557,6 +1557,10 @@ El **escenario** está formada por un **pack de 4 switches** en una protoboard, 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-tic-04.png)
 
+En este **vídeo** se muestra el funcionamiento
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 TODO
 
 # Otros sensores  
