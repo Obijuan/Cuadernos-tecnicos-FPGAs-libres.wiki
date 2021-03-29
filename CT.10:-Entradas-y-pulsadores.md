@@ -1559,9 +1559,8 @@ El **escenario** está formada por un **pack de 4 switches** en una protoboard, 
 
 En este **vídeo** se muestra el funcionamiento
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/Ohs8J0AEM7M/0.jpg)](https://www.youtube.com/watch?v=Ohs8J0AEM7M)
 
-TODO
 
 # Otros sensores  
 
