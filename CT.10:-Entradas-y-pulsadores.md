@@ -1633,7 +1633,7 @@ Y en este **vídeo** se muestra el ejemplo en **funcionamiento**
 ## GamePAD PCB
 
 
-![https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/pulsador-15.png]
+![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/pulsador-15.png)
 
 
 ### Ejemplo 28: Controlando un LED con el gamepad
