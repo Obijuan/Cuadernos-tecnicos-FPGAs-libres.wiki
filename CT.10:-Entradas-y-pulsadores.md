@@ -1564,6 +1564,49 @@ En este **vídeo** se muestra el funcionamiento
 
 # Aplicaciones
 
+En esta parte se muestran **ejemplos sencillos** del uso de los **pulsadores** y **switches**, utilizando los bloques de la colección iceInputs. No hace falta saber nada de las secciones anteriores: cómo están implementados esos bloques. Se muestras ejemplos para aprender a usarlos directamente
+
+## Pulsadores de la Placa Alhambra II
+
+Los pulsadores de la placa Alhambra II, SW1 y SW2, incorporan resistencias de **pull-down** por lo que se pueden usar desde nuestros circuitos utilizando los **bloques button** y **button-tic** directamente, sin necesidad de establecer ningún valor para sus parámetros de configuración 
+
+#### Ejemplo 24: Pulsadores en LEDs
+
+#### Ejemplo 25: Pulsadores y sonido
+
+### Conexión directa de pulsadores
+
+#### Ejemplo 26: Pulsadores en LEDs
+
+#### Ejemplo 27: Pulsadores y sonido
+
+(button-direct, button-direct-tic)
+
+### GamePAD PCB
+
+#### Ejemplo 27: Controlando un LED con el gamepad
+
+(Mover arriba y abajo... y con derecha e izquierda cambiar la luminosidad)
+
+### Arduino Joystick Shield
+
+#### Ejemplo 28: Controlando un contador
+
+(más, menos, reset, +16)
+
+### Edubásica
+
+#### Ejemplo 29:
+
+### Edchina
+
+### Fenderino
+
+### Capacitivo
+
+### Icebreaker DIP switch
+
+### PMOD Switch
 
 TODO
 
