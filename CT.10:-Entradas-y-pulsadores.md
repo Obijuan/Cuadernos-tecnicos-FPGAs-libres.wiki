@@ -1626,9 +1626,7 @@ Este es el **escenario**:
 
 Y en este **vídeo** se muestra el ejemplo en **funcionamiento**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
-
+[![Click to see the youtube video](http://img.youtube.com/vi/jVByItntLtg/0.jpg)](https://www.youtube.com/watch?v=jVByItntLtg)
 
 
 
