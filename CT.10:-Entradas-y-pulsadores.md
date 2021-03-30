@@ -142,6 +142,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Ejemplo 22: Incrementando un contador con el pulsador de la Alhlambra II](#ejemplo-22-incrementando-un-contador-con-el-pulsador-de-la-alhambra-ii)  
     * [Ejemplo 23: Contando las activaciones de dos switches](#ejemplo-23-contando-las-activaciones-de-dos-switches)  
 * [Aplicaciones](#aplicaciones)  
+  * [Pulsadores de la placa Alhambra II](#pulsadores-de-la-placa-alhambra-ii)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
