@@ -1616,7 +1616,21 @@ En este **vídeo** se muestra su **funcionamiento**
 
 ### Ejemplo 27: Pulsadores y sonido
 
-(button-direct, button-direct-tic)
+En este ejemplo se usan los bloques **Button_direct_tic-x01** y **Button_direct-x01** para manejar dos pulsadores conectados directamente. Al apretar uno de ellos se mite un **pitido corto** de **50ms**, y al apretar el otro el pitido dura mientras está apretado. Cada pitido se emite por un **zumbador** diferente, conectados a **D0** y **D1**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-06.png)
+
+Este es el **escenario**: 
+
+(Dibujo)
+
+Y en este **vídeo** se muestra el ejemplo en **funcionamiento**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+
+
+
 
 ## GamePAD PCB
 
