@@ -1569,45 +1569,45 @@ En esta parte se muestran **ejemplos sencillos** del uso de los **pulsadores** y
 
 ## Pulsadores de la Placa Alhambra II
 
-Los pulsadores de la placa Alhambra II, SW1 y SW2, incorporan resistencias de **pull-down** por lo que se pueden usar desde nuestros circuitos utilizando los **bloques button** y **button-tic** directamente, sin necesidad de establecer ningún valor para sus parámetros de configuración 
+Los pulsadores de la **placa Alhambra II**, SW1 y SW2, incorporan resistencias de **pull-down** por lo que se pueden usar desde nuestros circuitos utilizando los **bloques button** y **button-tic** directamente, sin necesidad de establecer ningún valor para sus parámetros de configuración 
 
-#### Ejemplo 24: Pulsadores en LEDs
+### Ejemplo 24: Pulsadores en LEDs
 
-#### Ejemplo 25: Pulsadores y sonido
+### Ejemplo 25: Pulsadores y sonido
 
-### Conexión directa de pulsadores
+## Conexión directa de pulsadores
 
-#### Ejemplo 26: Pulsadores en LEDs
+### Ejemplo 26: Pulsadores en LEDs
 
-#### Ejemplo 27: Pulsadores y sonido
+### Ejemplo 27: Pulsadores y sonido
 
 (button-direct, button-direct-tic)
 
-### GamePAD PCB
+## GamePAD PCB
 
-#### Ejemplo 27: Controlando un LED con el gamepad
+### Ejemplo 27: Controlando un LED con el gamepad
 
 (Mover arriba y abajo... y con derecha e izquierda cambiar la luminosidad)
 
-### Arduino Joystick Shield
+## Arduino Joystick Shield
 
-#### Ejemplo 28: Controlando un contador
+### Ejemplo 28: Controlando un contador
 
 (más, menos, reset, +16)
 
-### Edubásica
+## Edubásica
 
-#### Ejemplo 29:
+### Ejemplo 29:
 
-### Edchina
+## Edchina
 
-### Fenderino
+## Fenderino
 
-### Capacitivo
+## Capacitivo
 
-### Icebreaker DIP switch
+## Icebreaker DIP switch
 
-### PMOD Switch
+## PMOD Switch
 
 TODO
 
