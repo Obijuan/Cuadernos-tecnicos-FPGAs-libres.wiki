@@ -1562,13 +1562,10 @@ En este **vídeo** se muestra el funcionamiento
 [![Click to see the youtube video](http://img.youtube.com/vi/Ohs8J0AEM7M/0.jpg)](https://www.youtube.com/watch?v=Ohs8J0AEM7M)
 
 
-# Otros sensores  
+# Aplicaciones
 
-TODO  
-(TODO):  
-Bloque ya configurados para botones específicos: Alhambra-II, icebreaker...  
-Bloques para pruebas: con sonidos...  
-Ejemplos con diferentes pulsadores y placas   
+
+TODO
 
 ## Conclusiones
 
