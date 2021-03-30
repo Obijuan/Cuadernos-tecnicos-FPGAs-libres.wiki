@@ -1611,7 +1611,7 @@ Este es el **escenario**:
 
 En este **vídeo** se muestra su **funcionamiento**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/OOb6AEP5c_w/0.jpg)](https://www.youtube.com/watch?v=OOb6AEP5c_w)
 
 ### Ejemplo 27: Pulsadores y sonido
 
