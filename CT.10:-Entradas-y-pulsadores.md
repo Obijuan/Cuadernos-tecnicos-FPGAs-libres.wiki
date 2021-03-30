@@ -1601,6 +1601,16 @@ Para conectar **pulsadores directamente** a la placa Alhambra II se utilizan los
 
 ### Ejemplo 26: Pulsadores en LEDs
 
+En este ejemplo se usa el bloque **button-direct-x02** para mostrar el estado de ambos pulsadores en los LEDs  0 y 1
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-04.png)
+
+Este es el **escenario**:
+
+(Foto escenario)
+
+(vídeo)
+
 ### Ejemplo 27: Pulsadores y sonido
 
 (button-direct, button-direct-tic)
