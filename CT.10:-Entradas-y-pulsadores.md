@@ -1622,7 +1622,7 @@ En este ejemplo se usan los bloques **Button_direct_tic-x01** y **Button_direct-
 
 Este es el **escenario**: 
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-07.png)
 
 Y en este **vídeo** se muestra el ejemplo en **funcionamiento**
 
@@ -1634,13 +1634,13 @@ Y en este **vídeo** se muestra el ejemplo en **funcionamiento**
 
 ## GamePAD PCB
 
-### Ejemplo 27: Controlando un LED con el gamepad
+### Ejemplo 28: Controlando un LED con el gamepad
 
 (Mover arriba y abajo... y con derecha e izquierda cambiar la luminosidad)
 
 ## Arduino Joystick Shield
 
-### Ejemplo 28: Controlando un contador
+### Ejemplo 29: Controlando un contador
 
 (más, menos, reset, +16)
 
