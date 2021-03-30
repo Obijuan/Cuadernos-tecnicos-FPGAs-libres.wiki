@@ -147,6 +147,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Ejemplo 25: Pulsadores y sonido](#ejemplo-25-pulsadores-y-sonido)  
   * [Conexión Directa de pulsadores](#conexi%C3%B3n-directa-de-pulsadores)  
     * [Ejemplo 26: Pulsadores en LEDs](#ejemplo-26-pulsadores-en-leds)  
+    * [Ejemplo 27: Pulsadores y sonido](#ejemplo-27-pulsadores-y-sonido)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
