@@ -1574,6 +1574,14 @@ Los pulsadores de la **placa Alhambra II**, SW1 y SW2, incorporan resistencias d
 
 ### Ejemplo 24: Pulsadores en LEDs
 
+En este ejemplos se muestra el estado de los **pulsadores SW1** y **SW2** en los **LEDs 0** y **1** respectivamente utilizando el bloque **button** con sus valores por defecto
+
+(Dibujo ejemplo 24)
+
+(Foto escenario)  
+
+(Vídeo)  
+
 ### Ejemplo 25: Pulsadores y sonido
 
 ## Conexión directa de pulsadores
