@@ -1585,6 +1585,14 @@ Al apretar el **pulsador SW1** se emite un **pitido corto** de **50ms**. Se util
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-02.png)
 
+Este es el **escenario**. Hay **dos zumbadores** conectados a los pines **D0** y **D1**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-03.png)
+
+Y en este **vídeo** se muestra su funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 ## Conexión directa de pulsadores
 
 ### Ejemplo 26: Pulsadores en LEDs
