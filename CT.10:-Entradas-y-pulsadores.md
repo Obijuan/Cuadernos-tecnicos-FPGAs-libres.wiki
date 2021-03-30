@@ -144,6 +144,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
 * [Aplicaciones](#aplicaciones)  
   * [Pulsadores de la placa Alhambra II](#pulsadores-de-la-placa-alhambra-ii)  
     * [Ejemplo 24: Pulsadores en LEDs](#ejemplo-24-pulsadores-en-leds)  
+    * [Ejemplo 25: Pulsadores y sonido](#ejemplo-25-pulsadores-y-sonido)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
