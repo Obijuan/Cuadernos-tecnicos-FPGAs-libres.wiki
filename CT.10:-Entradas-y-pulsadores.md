@@ -148,6 +148,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
   * [Conexión Directa de pulsadores](#conexi%C3%B3n-directa-de-pulsadores)  
     * [Ejemplo 26: Pulsadores en LEDs](#ejemplo-26-pulsadores-en-leds)  
     * [Ejemplo 27: Pulsadores y sonido](#ejemplo-27-pulsadores-y-sonido)  
+  * [Gamepad PCB](#gamepad-pcb)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
