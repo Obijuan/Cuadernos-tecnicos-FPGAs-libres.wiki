@@ -1589,9 +1589,9 @@ Este es el **escenario**. Hay **dos zumbadores** conectados a los pines **D0** y
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-03.png)
 
-Y en este **vídeo** se muestra su funcionamiento:
+Y en este **vídeo** se muestra su **funcionamiento**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/33HrGLycW5s/0.jpg)](https://www.youtube.com/watch?v=33HrGLycW5s)
 
 ## Conexión directa de pulsadores
 
