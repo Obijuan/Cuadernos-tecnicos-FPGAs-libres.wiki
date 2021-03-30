@@ -1607,9 +1607,11 @@ En este ejemplo se usa el bloque **button-direct-x02** para mostrar el estado de
 
 Este es el **escenario**:
 
-(Foto escenario)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-05.png)
 
-(vídeo)
+En este **vídeo** se muestra su **funcionamiento**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ### Ejemplo 27: Pulsadores y sonido
 
