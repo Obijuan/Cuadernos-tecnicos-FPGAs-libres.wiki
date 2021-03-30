@@ -143,6 +143,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Ejemplo 23: Contando las activaciones de dos switches](#ejemplo-23-contando-las-activaciones-de-dos-switches)  
 * [Aplicaciones](#aplicaciones)  
   * [Pulsadores de la placa Alhambra II](#pulsadores-de-la-placa-alhambra-ii)  
+    * [Ejemplo 24: Pulsadores en LEDs](#ejemplo-24-pulsadores-en-leds)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
