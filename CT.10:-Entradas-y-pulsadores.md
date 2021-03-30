@@ -1596,6 +1596,8 @@ Y en este **vídeo** se muestra su **funcionamiento**:
 
 ## Conexión directa de pulsadores
 
+Para conectar **pulsadores directamente** a la placa Alhambra II se utilizan los bloques **button_direct**
+
 ### Ejemplo 26: Pulsadores en LEDs
 
 ### Ejemplo 27: Pulsadores y sonido
