@@ -1658,9 +1658,21 @@ Y en este **vídeo** se muestra su **funcionamiento**:
 
 ### Ejemplo 29: Controlando un LED con el gamepad
 
-(Mover arriba y abajo... y con derecha e izquierda cambiar la luminosidad)
+En este ejemplo probamos los **4 botones** del GamePad. Los conectamos a los **pines D0-D3** de la Alhambra II, y un **zumbador** al pin **D13**. Este es el **escenario**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-10.png)
+
+Con las **teclas arriba** y **abajo** se mueve un LED verticalmente en la barra de LEDs. Una posición con cada pulsación. Con los botones **izquierda/derecha** se decrementa o incrementa la **intensidad del LED**. Este control se hace mediante tiempo: cuanto más tiempo esté apretada la tecla mayor será el cambio de brillo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-09.png)
+
+Con cada pulsación de la tecla se emite un pitido corto. Para la lectura de los botones se usa el bloque **button-direct-tic-x04**. Por la **salida s** se tiene un bus con las **señales de estado** de los **4 pulsadores**. Las señales correspondientes a las teclas derecha/izquierda son las que se usan para el control del brillo
+
+La **salida press** es un bus con los **tics** emitidos por cada tecla al apretarse. Los tics correspondientes a las teclas arriba/abajo son los que se usan para incrementar/decrementar el registro que da la ***posición** del LED en la barra (0-7)
+
+En este **vídeo** se puede ver el **funcionamiento**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ## Arduino Joystick Shield
 
