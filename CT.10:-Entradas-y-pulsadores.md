@@ -1660,6 +1660,8 @@ Y en este **vídeo** se muestra su **funcionamiento**:
 
 (Mover arriba y abajo... y con derecha e izquierda cambiar la luminosidad)
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-09.png)
+
 ## Arduino Joystick Shield
 
 ### Ejemplo 29: Controlando un contador
