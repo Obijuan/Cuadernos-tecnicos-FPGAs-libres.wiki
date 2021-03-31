@@ -1653,7 +1653,7 @@ Este es el **escenario**. El **botón 1** se conecta directamente al pin D0, usa
 
 Y en este **vídeo** se muestra su **funcionamiento**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/3aIglE-wJ8Y/0.jpg)](https://www.youtube.com/watch?v=3aIglE-wJ8Y)
 
 ### Ejemplo 29: Controlando un LED con el gamepad
 
