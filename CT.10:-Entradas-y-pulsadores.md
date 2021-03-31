@@ -1679,6 +1679,8 @@ En este **vídeo** se puede ver el **funcionamiento**:
 
 Puesta en marcha del **Arduino Joystick Shield** descrito [en esta sección del cuaderno](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#arduino-joystick-shield)
 
+Este es el **conexionado** de la placa
+
 ![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/Joystick-1.png)
 
 TODO
