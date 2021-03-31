@@ -1643,7 +1643,17 @@ La **conexión** de los botones es **directa**, sin ningún circuito de pull-up 
 
 ### Ejemplo 28: Probando el botón 1
 
+Ejemplo "Hola mundo" de puesta en marcha. Cada vez que se aprieta el **botón 1 del GamePad** se encienden **TODOS los LEDs**. Mediante el bloque **Copy-8** de la colección iceWires se copia la **señal de estado** del pulsador y se **replica** en un **bus de 8 bits** de salida que se lleva a los 8 LEDs
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-08.png)
+
+Este es el **escenario**. El **botón 1** se conecta directamente al pin D0, usando un cable para GND y otro para la señal del pulsador
+
+![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/pulsador-16.png)
+
+Y en este **vídeo** se muestra su **funcionamiento**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ### Ejemplo 29: Controlando un LED con el gamepad
 
