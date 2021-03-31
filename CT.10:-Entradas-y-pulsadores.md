@@ -1677,6 +1677,10 @@ En este **vídeo** se puede ver el **funcionamiento**:
 
 ## Arduino Joystick Shield
 
+Puesta en marcha del **Arduino Joystick Shield** descrito [en esta sección del cuaderno](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#arduino-joystick-shield)
+
+
+
 ### Ejemplo 30: Controlando un contador
 
 (más, menos, reset, +16)
