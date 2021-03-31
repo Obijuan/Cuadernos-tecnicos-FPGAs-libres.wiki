@@ -1672,17 +1672,17 @@ La **salida press** es un bus con los **tics** emitidos por cada tecla al apreta
 
 En este **vídeo** se puede ver el **funcionamiento**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/yxwgSULgUSE/0.jpg)](https://www.youtube.com/watch?v=yxwgSULgUSE)
 
 ## Arduino Joystick Shield
 
-### Ejemplo 29: Controlando un contador
+### Ejemplo 30: Controlando un contador
 
 (más, menos, reset, +16)
 
 ## Edubásica
 
-### Ejemplo 29:
+### Ejemplo 31:
 
 ## Edchina
 
