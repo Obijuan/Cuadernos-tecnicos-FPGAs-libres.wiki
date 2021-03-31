@@ -1632,11 +1632,19 @@ Y en este **vídeo** se muestra el ejemplo en **funcionamiento**
 
 ## GamePAD PCB
 
+Puesta en marcha del **GamePAD** descrito [en esta sección del cuaderno](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#pcb-comercial-pigrrl-gamepad)
+
+Este es el conexionado de la placa
 
 ![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/pulsador-15.png)
 
+La **conexión** de los botones es **directa**, sin ningún circuito de pull-up o pull-down exterior, por lo que para usarlo en nuestros circuitos utilizamos los **bloques button-direct**
 
-### Ejemplo 28: Controlando un LED con el gamepad
+### Ejemplo 28: Probando el botón 1
+
+
+
+### Ejemplo 29: Controlando un LED con el gamepad
 
 (Mover arriba y abajo... y con derecha e izquierda cambiar la luminosidad)
 
