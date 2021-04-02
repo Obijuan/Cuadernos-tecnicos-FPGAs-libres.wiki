@@ -1789,6 +1789,20 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 ## Fenderino Guitar Shield
 
+Puesta en marcha de la placa **Fenderino Guitar Shield** descrita [en esta sección del cuaderno](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#fenderino-guitar-shield)
+
+Este es el **conexionado** de la placa
+
+![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/echidna-01.png)
+
+Tiene **dos pulsadores** con **resistencias de pull-down**, en los pines D2 y D3. Utilizamos los bloques **button** y **button-tic** para leerlos, dejando sus parámetros **pup** y **not** con sus **valores por defecto**
+
+### Ejemplo 34: Probando un pulsador
+
+----
+
+
+
 ## Capacitivo
 
 ## Icebreaker DIP switch
