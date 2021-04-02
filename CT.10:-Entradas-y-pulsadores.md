@@ -1797,7 +1797,7 @@ Este es el **conexionado** de la placa
 
 Tiene un total de **8 pulsadores**, que van conectados directamente a los pines de la FPGA. En el Fenderino NO hay procesamiento de las señales: ni resistencias de pull-up ni de pull-down, por lo que hay que usar los bloques **button-direct** y **button-direct-tic**
 
-### Ejemplo 35: Probando un pulsador
+### Ejemplo 36: Probando un pulsador
 
 ----
 
