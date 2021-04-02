@@ -159,6 +159,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Ejemplo 33: Rotación de LEDs](#ejemplo-33-rotaci%C3%B3n-de-leds)  
   * [Tarjeta Edchina](#tarjeta-edchina)  
     * [Ejemplo 34: Probando un pulsador](#ejemplo-34-probando-un-pulsador)  
+    * [Ejemplo 35: Rotación de LEDs y colores](#ejemplo-35-rotaci%C3%B3n-de-leds-y-colores)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
