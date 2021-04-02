@@ -1762,6 +1762,7 @@ Tiene **dos pulsadores** con **resistencias de pull-down**, en los pines D2 y D3
 
 ### Ejemplo 34: Probando un pulsador
 
+### Ejemplo 35: Rotación de LEDs y colores
 
 ## Fenderino
 
