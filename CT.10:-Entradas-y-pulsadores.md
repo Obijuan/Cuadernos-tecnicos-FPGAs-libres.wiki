@@ -1786,7 +1786,7 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/_1i2huOZNmg/0.jpg)](https://www.youtube.com/watch?v=_1i2huOZNmg)
 
-## Fenderino
+## Fenderino Guitar Shield
 
 ## Capacitivo
 
