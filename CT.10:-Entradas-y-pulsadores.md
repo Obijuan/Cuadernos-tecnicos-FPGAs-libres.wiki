@@ -1729,7 +1729,7 @@ Tiene sólo **un pulsador**, con una **resistencia de pull-down**, conectado al 
 
 ### Ejemplo 32: Probando el pulsador
 
-Este es el ejemplo "Hola mundo" para probar el pulsador y los LEDs. Cada vez que se aprieta el botón se encienden los 3 LEDs a la vez: Rojo, amarillo y verde
+Este es el ejemplo "Hola mundo" para probar el **pulsador** y los **LEDs**. Cada vez que se aprieta el botón se encienden **los 3 LEDs a la vez**: Rojo, amarillo y verde
 
 (Circuito)
 
