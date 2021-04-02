@@ -1751,7 +1751,7 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 ## Tarjeta Edchina
 
-Puesta en marcha de la placa **Edchina** descrita [en esta sección del cuaderno](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#edub%C3%A1sica-v20)
+Puesta en marcha de la placa **Edchina** descrita [en esta sección del cuaderno](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#echidna-shield)
 
 Este es el **conexionado** de la placa
 
