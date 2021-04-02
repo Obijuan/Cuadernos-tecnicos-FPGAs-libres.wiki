@@ -1740,11 +1740,13 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 ### Ejemplo 33: Rotación de LEDs
 
-TODO
+En este ejemplo se utiliza el bloque **button-tic** para cambiar el estado de los LEDs con **cada pulsación**. Los LEDs se encienden siguiente la **secuencia** Verde, Amarillo y Rojo
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-15.png)
 
 En este **vídeo** se muestra el **funcionamiento**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/XO1k6o2da60/0.jpg)](https://www.youtube.com/watch?v=XO1k6o2da60)
 
 ## Tarjeta Edchina
 
