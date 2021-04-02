@@ -1729,6 +1729,14 @@ Tiene sólo **un pulsador**, con una **resistencia de pull-down**, conectado al 
 
 ### Ejemplo 32: Probando el pulsador
 
+Este es el ejemplo "Hola mundo" para probar el pulsador y los LEDs. Cada vez que se aprieta el botón se encienden los 3 LEDs a la vez: Rojo, amarillo y verde
+
+(Circuito)
+
+En este **vídeo** se muestra el **funcionamiento**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 ## Tarjeta Edchina
 
 ## Fenderino
