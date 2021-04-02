@@ -1731,7 +1731,7 @@ Tiene sólo **un pulsador**, con una **resistencia de pull-down**, conectado al 
 
 Este es el ejemplo "Hola mundo" para probar el **pulsador** y los **LEDs**. Cada vez que se aprieta el botón se encienden **los 3 LEDs a la vez**: Rojo, amarillo y verde
 
-(Circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-14.png)
 
 En este **vídeo** se muestra el **funcionamiento**:
 
