@@ -156,6 +156,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Ejemplo 31: Botones y LEDs](#ejemplo-31-botones-y-leds)  
   * [Tarjeta Edubásica](#tarjeta-edub%C3%A1sica)  
     * [Ejemplo 32: Probando el pulsador](#ejemplo-32-probando-el-pulsador)  
+    * [Ejemplo 33: Rotación de LEDs](#ejemplo-33-rotaci%C3%B3n-de-leds)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
