@@ -1694,7 +1694,7 @@ Ejemplo "Hola mundo" de puesta en marcha. Cada vez que se aprieta el **botón A*
 
 Este es el **escenario**. Se tiene la **placa Alhambra II** a la que se le ha colocado encima el **escudo Funduino**
 
-![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/pulsador-16.png)
+![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/Joystick-2.png)
 
 Y en este **vídeo** se muestra su **funcionamiento**:
 
@@ -1702,7 +1702,7 @@ Y en este **vídeo** se muestra su **funcionamiento**:
 
 ### Ejemplo 31: Botones y LEDs
 
-![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/Joystick-2.png)
+
 
 (más, menos, reset, +16)
 
