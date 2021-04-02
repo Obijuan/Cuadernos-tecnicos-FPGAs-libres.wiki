@@ -1778,6 +1778,14 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 ### Ejemplo 35: Rotación de LEDs y colores
 
+Con el **pulsador 1** se cambia el color mostrado en el LED tri-color: Rojo, Azul y Verde. Con el **pulsador 2** se enciende el siguiente LED en la secuencia: Rojo, amarillo y verde. Al apretar cualquier de los pulsadores se emite un **pitido corto**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-18.png)
+
+En este **vídeo** se muestra el **funcionamiento**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 ## Fenderino
 
 ## Capacitivo
