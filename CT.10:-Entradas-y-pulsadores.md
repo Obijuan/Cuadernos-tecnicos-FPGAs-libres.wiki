@@ -1713,16 +1713,15 @@ Cada vez que se aprieta un botón se cambia de estado su LED correspondiente (0-
 
 En este **vídeo** se puede ver el **funcionamiento**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/nSbMD2SZ-Mc/0.jpg)](https://www.youtube.com/watch?v=nSbMD2SZ-Mc)
 
+## Tarjeta Edubásica
 
-(más, menos, reset, +16)
+TODO
 
-## Edubásica
+### Ejemplo 32:
 
-### Ejemplo 31:
-
-## Edchina
+## Tarjeta Edchina
 
 ## Fenderino
 
