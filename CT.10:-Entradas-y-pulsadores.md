@@ -1685,7 +1685,11 @@ Este es el **conexionado** de la placa
 
 Todos los pulsadores están **conectados directamente** a los **pines Dx**, **SIN resistencias** de pull-up externas. Por ello utilizaremos los **bloques button-direct** para la lectura de los pulsadores
 
-### Ejemplo 30: Controlando un contador
+### Ejemplo 30: Probando el botón A
+
+Ejemplo "Hola mundo" de puesta en marcha. Cada vez que se aprieta el **botón A** se encienden **TODOS los LEDs**. Mediante el bloque **Copy-8** de la colección iceWires se copia la **señal de estado** del pulsador y se **replica** en un **bus de 8 bits** de salida que se lleva a los 8 LEDs
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-11.png)
 
 (más, menos, reset, +16)
 
