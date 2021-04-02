@@ -1724,13 +1724,9 @@ Este es el **conexionado** de la placa
 
 ![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/edubasica-1.png)
 
+Tiene sólo **un pulsador**, con una **resistencia de pull-down**, conectado al **pin D2**. Utilizamos el **bloque button** para leerlo, dejando sus parámetros **pup** y **not** con sus **valores por defecto**
 
------
-Todos los pulsadores están **conectados directamente** a los **pines Dx**, **SIN resistencias** de pull-up externas. Por ello utilizaremos los **bloques button-direct** para la lectura de los pulsadores
-
-TODO
-
-### Ejemplo 32:
+### Ejemplo 32: Probando el pulsador
 
 ## Tarjeta Edchina
 
