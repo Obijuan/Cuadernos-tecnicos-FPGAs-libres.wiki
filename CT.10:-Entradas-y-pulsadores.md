@@ -1737,6 +1737,14 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/2q8xywFKU-Q/0.jpg)](https://www.youtube.com/watch?v=2q8xywFKU-Q)
 
+### Ejemplo 33: Rotación de LEDs
+
+TODO
+
+En este **vídeo** se muestra el **funcionamiento**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 ## Tarjeta Edchina
 
 ## Fenderino
