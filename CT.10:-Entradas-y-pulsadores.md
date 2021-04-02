@@ -1735,7 +1735,7 @@ Este es el ejemplo "Hola mundo" para probar el **pulsador** y los **LEDs**. Cada
 
 En este **vídeo** se muestra el **funcionamiento**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/2q8xywFKU-Q/0.jpg)](https://www.youtube.com/watch?v=2q8xywFKU-Q)
 
 ## Tarjeta Edchina
 
