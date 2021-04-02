@@ -1762,6 +1762,15 @@ Tiene **dos pulsadores** con **resistencias de pull-down**, en los pines D2 y D3
 
 ### Ejemplo 34: Probando un pulsador
 
+Este es el ejemplo "Hola mundo" para probar un **pulsador** y los **LEDs**. Cada vez que se aprieta el botón se encienden **los 3 LEDs a la vez**: Rojo, amarillo y verde
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-16.png)
+
+En este **vídeo** se muestra el **funcionamiento**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+
 ### Ejemplo 35: Rotación de LEDs y colores
 
 ## Fenderino
