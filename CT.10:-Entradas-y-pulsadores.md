@@ -1793,7 +1793,7 @@ Puesta en marcha de la placa **Fenderino Guitar Shield** descrita [en esta secci
 
 Este es el **conexionado** de la placa
 
-![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/fenderino-guitar-01.png)e 
+![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/fenderino-guitar-01.png) 
 
 Tiene un total de **8 pulsadores**, que van conectados directamente a los pines de la FPGA. En el Fenderino NO hay procesamiento de las señales: ni resistencias de pull-up ni de pull-down, por lo que hay que usar los bloques **button-direct** y **button-direct-tic**
 
