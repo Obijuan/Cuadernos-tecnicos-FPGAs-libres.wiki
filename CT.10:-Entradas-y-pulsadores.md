@@ -1718,7 +1718,7 @@ En este **vídeo** se puede ver el **funcionamiento**:
 
 ## Tarjeta Edubásica
 
-Puesta en marcha de la placa **Edubásica** descrita [en esta sección del cuaderno](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#arduino-joystick-shield)
+Puesta en marcha de la placa **Edubásica** descrita [en esta sección del cuaderno](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#edub%C3%A1sica-v20)
 
 Este es el **conexionado** de la placa
 
