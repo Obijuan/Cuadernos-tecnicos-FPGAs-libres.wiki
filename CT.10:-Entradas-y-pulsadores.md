@@ -154,6 +154,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
   * [Arduino Joystick Shield](#arduino-joystick-shield-1)  
     * [Ejemplo 30: Probando el botón A](#ejemplo-30-probando-el-bot%C3%B3n-a)  
     * [Ejemplo 31: Botones y LEDs](#ejemplo-31-botones-y-leds)  
+  * [Tarjeta Edubásica](#tarjeta-edub%C3%A1sica)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
