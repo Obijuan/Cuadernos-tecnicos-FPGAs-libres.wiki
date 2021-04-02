@@ -1755,9 +1755,9 @@ Puesta en marcha de la placa **Edchina** descrita [en esta sección del cuaderno
 
 Este es el **conexionado** de la placa
 
-![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/edubasica-1.png)
+![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/echidna-01.png)
 
-Tiene sólo **un pulsador**, con una **resistencia de pull-down**, conectado al **pin D2**. Utilizamos el **bloque button** para leerlo, dejando sus parámetros **pup** y **not** con sus **valores por defecto**
+Tiene **dos pulsadores** con **resistencias de pull-down**, en los pines D2 y D3. Utilizamos los bloques **button** y **button-tic** para leerlos, dejando sus parámetros **pup** y **not** con sus **valores por defecto**
 
 ### Ejemplo 34: Probando un pulsador
 
