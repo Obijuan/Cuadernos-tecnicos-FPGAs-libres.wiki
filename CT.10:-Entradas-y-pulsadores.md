@@ -1698,7 +1698,7 @@ Este es el **escenario**. Se tiene la **placa Alhambra II** a la que se le ha co
 
 Y en este **vídeo** se muestra su **funcionamiento**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/abAC3r3t4Vc/0.jpg)](https://www.youtube.com/watch?v=abAC3r3t4Vc)
 
 ### Ejemplo 31: Botones y LEDs
 
