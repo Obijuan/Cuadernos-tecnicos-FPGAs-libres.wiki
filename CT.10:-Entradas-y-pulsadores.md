@@ -1751,6 +1751,17 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 ## Tarjeta Edchina
 
+Puesta en marcha de la placa **Edchina** descrita [en esta sección del cuaderno](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#edub%C3%A1sica-v20)
+
+Este es el **conexionado** de la placa
+
+![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/edubasica-1.png)
+
+Tiene sólo **un pulsador**, con una **resistencia de pull-down**, conectado al **pin D2**. Utilizamos el **bloque button** para leerlo, dejando sus parámetros **pup** y **not** con sus **valores por defecto**
+
+### Ejemplo 34: Probando un pulsador
+
+
 ## Fenderino
 
 ## Capacitivo
