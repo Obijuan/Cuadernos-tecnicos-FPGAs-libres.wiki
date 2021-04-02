@@ -1772,7 +1772,7 @@ Este es el escenario: Una **Edchina** conectada a la **Alhambra II**:
 
 En este **vídeo** se muestra el **funcionamiento**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/MgftUd5UHJM/0.jpg)](https://www.youtube.com/watch?v=MgftUd5UHJM)
 
 
 ### Ejemplo 35: Rotación de LEDs y colores
