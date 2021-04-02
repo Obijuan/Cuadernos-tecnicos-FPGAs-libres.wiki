@@ -1692,6 +1692,18 @@ Ejemplo "Hola mundo" de puesta en marcha. Cada vez que se aprieta el **botón A*
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-11.png)
 
+Este es el **escenario**. Se tiene la **placa Alhambra II** a la que se le ha colocado encima el **escudo Funduino**
+
+![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/pulsador-16.png)
+
+Y en este **vídeo** se muestra su **funcionamiento**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+### Ejemplo 31: Botones y LEDs
+
+![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/Joystick-2.png)
+
 (más, menos, reset, +16)
 
 ## Edubásica
