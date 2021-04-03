@@ -1931,11 +1931,11 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 ## Icesugar PMOD Switch
 
-Puesta en marcha de la placa **Icesugar PMOD Switch** descrita [en esta sección del cuaderno](hhttps://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#pmod-switch-v10)
+Puesta en marcha de la placa **Icesugar PMOD Switch** descrita [en esta sección del cuaderno](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#pmod-switch-v10)
 
 Este es el **conexionado** de la placa
 
-![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/interruptor-16.png) 
+![]() 
 
 Tiene un total de **8 micro-interruptores**, que van conectados a través de resistencias de pull-up, con lógica positiva. Al conectar un switch se recibe un 1 por el pin correspondiente. Lo podemos usar desde nuestros circuitos mediante los bloques **button** y **button-tic** usando los parámetros por defecto
 
