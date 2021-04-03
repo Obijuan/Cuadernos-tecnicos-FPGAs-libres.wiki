@@ -1842,6 +1842,16 @@ Tiene un total de **3 pulsadores** y **2 switches", que van **conectados directa
 
 ### Ejemplo 39: Pulsadores y Switches
 
+## LaleBot Shield-2
+
+### Ejemplo 40: Test
+
+## LaleBot Shield-3
+
+### Ejemplo 41: Test
+
+
+
 ## Capacitivo
 
 ## Icebreaker DIP switch
