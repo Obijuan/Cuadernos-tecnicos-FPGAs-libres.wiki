@@ -1872,6 +1872,14 @@ Este escudo tiene **dos LEDs**, uno verde y otro rojo, un **zumbador** y un **pu
 
 ### Ejemplo 40: Test
 
+Cada vez que se aprieta el pulsador se emite un **pitido corto** y se cambia de estado los **dos LEDs** rojo y verde
+
+(Circuito)
+
+(Escnerio)
+
+(Vídeo)
+
 ## LaleBot Shield-3
 
 ### Ejemplo 41: Test
