@@ -171,6 +171,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
   * [Lalebot Shield 3](#lalebot-shield-3)  
     * [Ejemplo 41: Test](#ejemplo-41-test)  
   * [IceBreaker DIP switch](#icebreaker-dip-switch)  
+    * [Ejemplo 42: Test](#ejemplo-42-test)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
