@@ -1894,6 +1894,12 @@ Este escudo tiene **un LED**, un **altavoz**, tres sensores de luz (LDRs) y un p
 
 ### Ejemplo 41: Test
 
+Cada vez que se aprieta el pulsador se emite un **pitido corto** y se cambia el **estado del LED**. También se muestra por los **8 LEDs** de la Alhambra II
+
+Este es el **escenario**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-29.png)
+
 
 
 ## Capacitivo
