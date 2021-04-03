@@ -1974,12 +1974,14 @@ Este es el **escenario**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-36.png)
 
-TODO
+En este **vídeo** se muestra el **funcionamiento**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/5Zs_wcD0Re4/0.jpg)](https://www.youtube.com/watch?v=5Zs_wcD0Re4)
 
 ## Conclusiones
 
 TODO
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 
 # Autor
 
