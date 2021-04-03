@@ -1935,11 +1935,11 @@ Puesta en marcha de la placa **Icesugar PMOD Switch** descrita [en esta sección
 
 Este es el **conexionado** de la placa
 
-![]() 
+![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/interruptor-19.png) 
 
 Tiene un total de **8 micro-interruptores**, que van conectados a través de resistencias de pull-up, con lógica positiva. Al conectar un switch se recibe un 1 por el pin correspondiente. Lo podemos usar desde nuestros circuitos mediante los bloques **button** y **button-tic** usando los parámetros por defecto
 
-
+### Ejemplo 43: Test
 
 ## Capacitivo
 
