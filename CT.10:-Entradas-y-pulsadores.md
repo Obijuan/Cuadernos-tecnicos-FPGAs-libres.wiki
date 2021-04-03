@@ -1970,8 +1970,9 @@ El estado del **pulsador capacitivo** se muestra por los **8 LEDs**. Cada vez qu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-35.png)
 
+Este es el **escenario**:
 
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-36.png)
 
 TODO
 
