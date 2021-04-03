@@ -1800,6 +1800,19 @@ Tiene un total de **8 pulsadores**, que van conectados directamente a los pines 
 
 ### Ejemplo 36: Probando un pulsador
 
+Este es el ejemplo "Hola mundo" para probar un **pulsador** y los **LEDs**. Cada vez que se aprieta el botón se encienden **los 4 LEDs a la vez**
+
+![]()
+
+Este es el escenario: Una **Edchina** conectada a la **Alhambra II**:
+
+![]()
+
+En este **vídeo** se muestra el **funcionamiento**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+
 ----
 
 
