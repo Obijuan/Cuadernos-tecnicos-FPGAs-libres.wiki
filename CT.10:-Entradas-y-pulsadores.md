@@ -1948,7 +1948,7 @@ El estado de los **micro-switches** se lee a través del bloque **button-tic-x8*
 
 Este es el **escenario**:
 
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-34.png)
 
 En este **vídeo** se muestra el **funcionamiento**:
 
