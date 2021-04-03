@@ -1854,6 +1854,8 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 ### Ejemplo 39: Pulsadores y Switches
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-24.png)
+
 ## LaleBot Shield-2
 
 ### Ejemplo 40: Test
