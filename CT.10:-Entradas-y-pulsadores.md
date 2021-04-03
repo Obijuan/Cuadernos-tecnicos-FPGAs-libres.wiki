@@ -169,6 +169,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
   * [Lalebot Shield 2](#lalebot-shield-2)  
     * [Ejemplo 40: Test](#ejemplo-40-test)  
   * [Lalebot Shield 3](#lalebot-shield-3)  
+    * [Ejemplo 41: Test](#ejemplo-41-test)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
