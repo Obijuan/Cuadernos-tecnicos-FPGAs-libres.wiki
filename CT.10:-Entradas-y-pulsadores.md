@@ -1832,7 +1832,7 @@ Puesta en marcha de la placa **LaleBot Shield-1** descrita [en esta sección del
 
 Este es el **conexionado** de la placa
 
-![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/fenderino-guitar-01.png) 
+![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/laleboard-swx2-1.png) 
 
 Tiene un total de **3 pulsadores** y **2 switches", que van **conectados directamente** a los pines de la FPGA. NO hay procesamiento de las señales: ni resistencias de pull-up ni de pull-down, por lo que hay que usar los bloques **button-direct** y **button-direct-tic**
 
