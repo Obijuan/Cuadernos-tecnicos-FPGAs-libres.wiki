@@ -172,6 +172,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Ejemplo 41: Test](#ejemplo-41-test)  
   * [IceBreaker DIP switch](#icebreaker-dip-switch)  
     * [Ejemplo 42: Test](#ejemplo-42-test)  
+  * [Icesugar PMOD switch](#icesugar-pmod-switch)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
