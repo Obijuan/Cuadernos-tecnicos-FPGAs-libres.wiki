@@ -577,7 +577,7 @@ Hay muchas placas que integran **arrays de microinterruptores** para hacer prueb
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/laleboard-swx2-1.png)
 
-En estas **fotos** se muestra la **shield** conectada a la placa **Alhambra II**
+En estas **fotos** se muestra la **shield** conectada a la placa **Alhambra II**. Los pulsadores y switches están **conectados directamente** a los pines, sin ninguna resistencia externa (ni pull-up ni pull-down)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-15.png)
 
