@@ -1915,6 +1915,10 @@ Tiene un total de **8 micro-interruptores**, que van conectados a través de res
 
 ### Ejemplo 42: Test
 
+El estado de los **micro-switches** se lee a través del bloque **button-tic-x8** y se muestra en los **8 LEDs** de la placa Alhambra II. Cada vez que un switch pasa a **ON** se emite un **pitido corto**
+
+https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-31.png
+
 ## Icesugar PMOD Switch
 
 ## Capacitivo
