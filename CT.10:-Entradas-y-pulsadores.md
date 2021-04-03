@@ -1942,6 +1942,18 @@ Tiene un total de **8 micro-interruptores**, que van conectados a través de res
 
 ### Ejemplo 43: Test
 
+El estado de los **micro-switches** se lee a través del bloque **button-tic-x8** y se muestra en los **8 LEDs** de la placa Alhambra II. Cada vez que un switch pasa a **ON** se emite un **pitido corto**
+
+![]()
+
+Este es el **escenario**:
+
+![]()
+
+En este **vídeo** se muestra el **funcionamiento**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 ## Capacitivo
 
 
