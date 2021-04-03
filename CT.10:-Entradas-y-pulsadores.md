@@ -1815,6 +1815,16 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 ### Ejemplo 37: Teclas y Notas
 
+En este ejemplo se asigna una nota a cada tecla. Esta nota se toca mientras la tecla correspondiente esté apretada. Dos leds se encienden siempre que hay una tecla apretada
+
+Además, por los otros dos LEDs se muestra el estado del switch de tres posiciones
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-21.png)
+
+En este **vídeo** se muestra el **funcionamiento**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](I)
+
 ## Capacitivo
 
 ## Icebreaker DIP switch
