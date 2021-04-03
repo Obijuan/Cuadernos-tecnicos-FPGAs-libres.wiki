@@ -1835,10 +1835,21 @@ Este es el **conexionado** de la placa
 
 ![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/laleboard-swx2-1.png) 
 
-Tiene un total de **3 pulsadores** y **2 switches", que van **conectados directamente** a los pines de la FPGA. NO hay procesamiento de las señales: ni resistencias de pull-up ni de pull-down, por lo que hay que usar los bloques **button-direct** y **button-direct-tic**
-
+Tiene un total de **3 pulsadores** y **2 switches**, que van **conectados directamente** a los pines de la FPGA. NO hay procesamiento de las señales: ni resistencias de pull-up ni de pull-down, por lo que hay que usar los bloques **button-direct** y **button-direct-tic**
 
 ### Ejemplo 38: Pruebas del pulsador
+
+Este es el ejemplo "Hola mundo" para probar el **pulsador** y los **LEDs**. Cada vez que se aprieta el botón se encienden **los 2 Tri-LEDs** con el **color verde**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-22.png)
+
+Este es el escenario: Un **Fenderino Guitar Shield** conectado a la **Alhambra II**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-20.png)
+
+En este **vídeo** se muestra el **funcionamiento**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/2wc9nEUmPnI/0.jpg)](https://www.youtube.com/watch?v=2wc9nEUmPnI)
 
 ### Ejemplo 39: Pulsadores y Switches
 
