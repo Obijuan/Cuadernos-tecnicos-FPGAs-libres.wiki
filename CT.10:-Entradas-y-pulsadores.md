@@ -1843,13 +1843,13 @@ Este es el ejemplo "Hola mundo" para probar el **pulsador** y los **LEDs**. Cada
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-22.png)
 
-Este es el escenario: Un **Fenderino Guitar Shield** conectado a la **Alhambra II**:
+Este es el escenario: la shield-1 sobre **la placa maestra** conectada a la **Alhambra II**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-20.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-23.png)
 
 En este **vídeo** se muestra el **funcionamiento**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi/2wc9nEUmPnI/0.jpg)](https://www.youtube.com/watch?v=2wc9nEUmPnI)
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ### Ejemplo 39: Pulsadores y Switches
 
