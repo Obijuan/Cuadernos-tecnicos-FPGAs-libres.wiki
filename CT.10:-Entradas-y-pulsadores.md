@@ -1966,8 +1966,10 @@ Este es el **conexionado** de la placa:
 
 ### Ejemplo 44: Test
 
+El estado del **pulsador capacitivo** se muestra por los **8 LEDs**. Cada vez que se aprieta se emite un **pitido corto**
 
-https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#ejemplo-44-test
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-35.png)
+
 
 
 
