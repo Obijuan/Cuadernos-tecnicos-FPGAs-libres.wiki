@@ -1957,6 +1957,18 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 ## Pulsador capacitivo
 
+Puesta en marcha del **pulsador capacitivo** descrito [en esta sección del cuaderno](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#pulsadores-capacitivos)
+
+Este es el **conexionado** de la placa:
+
+![]() 
+
+
+
+### Ejemplo 44: Test
+
+
+
 
 TODO
 
