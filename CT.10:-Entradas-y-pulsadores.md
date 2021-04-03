@@ -165,6 +165,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Ejemplo 37: Teclas y Notas](#ejemplo-37-teclas-y-notas)  
   * [LaleBot Shield-1](#lalebot-shield-1)  
     * [Ejemplo 38: Pruebas del pulsador](#ejemplo-38-pruebas-del-pulsador)  
+    * [Ejemplo 39: Pulsadores y Switches](#ejemplo-39-pulsadores-y-switches)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
