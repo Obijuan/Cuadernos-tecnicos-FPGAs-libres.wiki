@@ -167,6 +167,7 @@ También los podrás encontrar en el repositorio de este cuaderno técnico (TODO
     * [Ejemplo 38: Pruebas del pulsador](#ejemplo-38-pruebas-del-pulsador)  
     * [Ejemplo 39: Pulsadores y Switches](#ejemplo-39-pulsadores-y-switches)  
   * [Lalebot Shield 2](#lalebot-shield-2)  
+    * [Ejemplo 40: Test](#ejemplo-40-test)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
