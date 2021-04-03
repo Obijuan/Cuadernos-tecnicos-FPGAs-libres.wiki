@@ -1854,7 +1854,13 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 ### Ejemplo 39: Pulsadores y Switches
 
+Los tres pulsadores se usan para determinarl el color (rojo, azul, verde). Este canal de color se saca bien por los LEDs tri-color o bien por los LEDs de la Alhambra II en función del estado de los dos switches de la placa
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-24.png)
+
+En este **vídeo** se muestra el **funcionamiento**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ## LaleBot Shield-2
 
