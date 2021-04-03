@@ -1823,7 +1823,7 @@ Además, por los otros dos LEDs se muestra el estado del switch de tres posicion
 
 En este **vídeo** se muestra el **funcionamiento**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](I)
+[![Click to see the youtube video](http://img.youtube.com/vi/O9tC03kvT_w/0.jpg)](https://www.youtube.com/watch?v=O9tC03kvT_w)
 
 ## Capacitivo
 
