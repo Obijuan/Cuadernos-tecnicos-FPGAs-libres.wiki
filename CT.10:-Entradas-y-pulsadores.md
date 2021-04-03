@@ -1882,8 +1882,7 @@ Este es el **escenario**:
 
 En este **vídeo** se muestra el **funcionamiento**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
-
+[![Click to see the youtube video](http://img.youtube.com/vi/VR8WE_Ay1IY/0.jpg)](https://www.youtube.com/watch?v=VR8WE_Ay1IY)
 
 ## LaleBot Shield-3
 
