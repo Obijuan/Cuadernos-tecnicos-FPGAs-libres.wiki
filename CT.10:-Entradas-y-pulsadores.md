@@ -1810,12 +1810,9 @@ Este es el escenario: Un **Fenderino Guitar Shield** conectado a la **Alhambra I
 
 En este **vídeo** se muestra el **funcionamiento**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/2wc9nEUmPnI/0.jpg)](https://www.youtube.com/watch?v=2wc9nEUmPnI)
 
-
-----
-
-
+### Ejemplo 37: Teclas y Notas
 
 ## Capacitivo
 
