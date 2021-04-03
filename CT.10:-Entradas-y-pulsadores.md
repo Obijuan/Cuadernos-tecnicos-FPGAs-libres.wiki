@@ -1954,7 +1954,7 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/NhYKOpSrIk4/0.jpg)](https://www.youtube.com/watch?v=NhYKOpSrIk4)
 
-## Capacitivo
+## Pulsador capacitivo
 
 
 TODO
