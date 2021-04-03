@@ -1849,7 +1849,7 @@ Este es el escenario: la shield-1 sobre **la placa maestra** conectada a la **Al
 
 En este **vídeo** se muestra el **funcionamiento**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/NmR8IkZGvdU/0.jpg)](https://www.youtube.com/watch?v=NmR8IkZGvdU)
 
 ### Ejemplo 39: Pulsadores y Switches
 
