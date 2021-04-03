@@ -1966,6 +1966,8 @@ Este es el **conexionado** de la placa:
 ### Ejemplo 44: Test
 
 
+https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#ejemplo-44-test
+
 
 
 TODO
