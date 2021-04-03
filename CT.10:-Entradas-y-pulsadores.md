@@ -1825,6 +1825,21 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/O9tC03kvT_w/0.jpg)](https://www.youtube.com/watch?v=O9tC03kvT_w)
 
+## LaleBot Shield-1
+
+Puesta en marcha de la placa **LaleBot Shield-1** descrita [en esta sección del cuaderno](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#placa-con-pulsadores-y-switches-de-diego-lale)
+
+Este es el **conexionado** de la placa
+
+![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/fenderino-guitar-01.png) 
+
+Tiene un total de **3 pulsadores** y **2 switches", que van **conectados directamente** a los pines de la FPGA. NO hay procesamiento de las señales: ni resistencias de pull-up ni de pull-down, por lo que hay que usar los bloques **button-direct** y **button-direct-tic**
+
+
+### Ejemplo 38: Pruebas del pulsador
+
+### Ejemplo 39: Pulsadores y Switches
+
 ## Capacitivo
 
 ## Icebreaker DIP switch
