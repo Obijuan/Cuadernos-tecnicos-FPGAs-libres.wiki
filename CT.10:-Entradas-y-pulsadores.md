@@ -1860,7 +1860,7 @@ Los tres pulsadores se usan para determinarl el color (rojo, azul, verde). Este 
 
 En este **vídeo** se muestra el **funcionamiento**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=65MoZQ-xF4o)
+[![Click to see the youtube video](http://img.youtube.com/vi/65MoZQ-xF4o/0.jpg)](https://www.youtube.com/watch?v=65MoZQ-xF4o)
 
 ## LaleBot Shield-2
 
