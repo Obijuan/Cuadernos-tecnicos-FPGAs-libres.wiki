@@ -1961,9 +1961,7 @@ Puesta en marcha del **pulsador capacitivo** descrito [en esta sección del cuad
 
 Este es el **conexionado** de la placa:
 
-![]() 
-
-
+![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/capacitivo-AT42QT1010-1.png) 
 
 ### Ejemplo 44: Test
 
