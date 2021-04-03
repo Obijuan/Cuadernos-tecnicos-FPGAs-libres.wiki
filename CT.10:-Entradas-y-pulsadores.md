@@ -1804,9 +1804,9 @@ Este es el ejemplo "Hola mundo" para probar un **pulsador** y los **LEDs**. Cada
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-19.png)
 
-Este es el escenario: Una **Edchina** conectada a la **Alhambra II**:
+Este es el escenario: Un **Fenderino Guitar Shield** conectado a la **Alhambra II**:
 
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-20.png)
 
 En este **vídeo** se muestra el **funcionamiento**:
 
