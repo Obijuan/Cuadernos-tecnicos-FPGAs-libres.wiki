@@ -1909,9 +1909,11 @@ Puesta en marcha de la placa **Icebreaker DIP Switch** descrita [en esta secció
 
 Este es el **conexionado** de la placa
 
-![]() 
+![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT10-Entradas-Pulsadores/interruptor-16.png) 
 
-Tiene un total de **8 pulsadores**, que van conectados directamente a los pines de la FPGA. En el Fenderino NO hay procesamiento de las señales: ni resistencias de pull-up ni de pull-down, por lo que hay que usar los bloques **button-direct** y **button-direct-tic**
+Tiene un total de **8 micro-interruptores**, que van conectados a través de resistencias de pull-up, con lógica positiva. Al conectar un switch se recibe un 1 por el pin correspondiente. Lo podemos usar desde nuestros circuitos mediante los bloques **button** y **button-tic** usando los parámetros por defecto
+
+### Ejemplo 42: Test
 
 ## Icesugar PMOD Switch
 
