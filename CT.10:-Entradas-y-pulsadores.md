@@ -1865,6 +1865,11 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 ## LaleBot Shield-2
 
+Este escudo tiene **dos LEDs**, uno verde y otro rojo, un **zumbador** y un **pulsador** con **resistencia de pull-down**. Se conecta al escudo maestro
+
+(Dibujo)
+
+
 ### Ejemplo 40: Test
 
 ## LaleBot Shield-3
