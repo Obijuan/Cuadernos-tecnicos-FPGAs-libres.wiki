@@ -1889,7 +1889,7 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 Este escudo tiene **un LED**, un **altavoz**, tres sensores de luz (LDRs) y un pulsador con **resistencia de pull-down**. Se conecta al escudo maestro
 
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-28.png)
 
 ### Ejemplo 41: Test
 
