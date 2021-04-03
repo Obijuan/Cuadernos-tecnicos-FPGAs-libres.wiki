@@ -1867,8 +1867,7 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 Este escudo tiene **dos LEDs**, uno verde y otro rojo, un **zumbador** y un **pulsador** con **resistencia de pull-down**. Se conecta al escudo maestro
 
-(Dibujo)
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-25.png)
 
 ### Ejemplo 40: Test
 
