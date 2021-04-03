@@ -1802,7 +1802,7 @@ Tiene un total de **8 pulsadores**, que van conectados directamente a los pines 
 
 Este es el ejemplo "Hola mundo" para probar un **pulsador** y los **LEDs**. Cada vez que se aprieta el botón se encienden **los 4 LEDs a la vez**
 
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-19.png)
 
 Este es el escenario: Una **Edchina** conectada a la **Alhambra II**:
 
