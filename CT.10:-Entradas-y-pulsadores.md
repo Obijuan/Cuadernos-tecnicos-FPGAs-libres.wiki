@@ -1876,9 +1876,14 @@ Cada vez que se aprieta el pulsador se emite un **pitido corto** y se cambia de 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-26.png)
 
-(Escnerio)
+Este es el **escenario**:
 
-(Vídeo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-27.png)
+
+En este **vídeo** se muestra el **funcionamiento**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 
 ## LaleBot Shield-3
 
