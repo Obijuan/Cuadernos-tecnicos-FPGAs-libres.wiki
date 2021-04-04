@@ -1980,6 +1980,10 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 ## Conclusiones
 
+Pulsador casero:
+
+https://www.youtube.com/watch?v=vs8soAG8KrA
+
 TODO
 
 
