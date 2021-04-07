@@ -2,18 +2,35 @@
 
 # Descripción
 
-TODO
+Viaje al funcionamiento de los pulsadores, desde que se aprietan hasta que se obtiene su información de 1 bit en nuestros circuitos digitales de la FPGA. Ejemplos y bloques de Icestudio para su utilización
 
 # Vídeos
 
-### Vídeo 1: TODO
+### Vídeo 1: Etapas de procesamiento de las entradas
 
-* **Fecha**: 
+* **Fecha**: 07-Abril-2021
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
+### Vídeo 2: La etapa física. Pulsadores y placas
+
+TODO
+
+### Vídeo 3: Etapas 1 y 2. Procesado analógico. Pull-ups y Pull-downs
+
+TODO
+
+### Vídeo 4: Etapas 3 y 4: Sincronización y normalización
+
+### Vídeo 5: Etapa 5: Antirrebotes
+
+TODO
+
+### Vídeo 6: Ejemplos de uso 
+
+TODO
 
 # Icestudio
 
