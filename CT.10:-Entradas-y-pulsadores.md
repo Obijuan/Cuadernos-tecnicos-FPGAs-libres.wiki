@@ -34,17 +34,17 @@ TODO
 
 # Icestudio
 
-Todos los ejemplos se han probado con Icestudio nightly-build xxx. Usa esta versión o superior
+Todos los ejemplos se han probado con **Icestudio 0.5.1w210224**. Usa esta versión o superior
 
 # Colección
 
-* iceInput: Colección para este cuaderno técnico. Descargar e instalar. Usa esta versión o superior (TODO)
+* [iceInput](https://github.com/FPGAwars/iceInputs): Colección para este cuaderno técnico. Descargar e instalar. Usa esta versión o superior (TODO)
 
 # Ejemplos 
 
-Todos los **ejemplos** de este cuaderno técnico están accesibles desde el menú **Archivo/Ejemplos/CT10** de Icestudio, una vez instalada y selecciona la colección iceInput
+Todos los **ejemplos** de este cuaderno técnico están accesibles desde el menú **Archivo/Ejemplos/CT10** de Icestudio, una vez instalada y selecciona la **colección iceInput**
 
-También los podrás encontrar en el repositorio de este cuaderno técnico (TODO)
+También los podrás encontrar en el [repositorio de este cuaderno técnico](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT10-Entradas-Pulsadores/Examples) 
 
 # Contenido
 
