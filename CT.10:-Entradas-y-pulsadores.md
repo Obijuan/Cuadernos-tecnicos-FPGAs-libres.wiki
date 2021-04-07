@@ -745,7 +745,7 @@ Cuando el elemento de entrada es **activo** (consume energía por lo que necesit
 
 Sin embargo, cuando se trata de un **elemento pasivo**, como un pulsador o un interruptor, este procesamiento se puede realizar mediante **resistencias de pull-up** o **resistencias de pull-down**
 
-### Resistencia de pull-up
+## Resistencia de pull-up
 
 Las **resistencias de pull-up** se colocan entre la salida del pulsador/interruptor y la señal de alimentación (VCC). Los valores de esta resistencia deben estar comprendidos en el **rango 1K - 100K**
 
@@ -763,7 +763,7 @@ Y este es el **montaje real**. El pulsador está conectado al **pin D0**. Se ha 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-06.png)
 
-### Resistencia de pull-down
+## Resistencia de pull-down
 
 Las **resistencias de down** se colocan entre la salida del pulsador/interruptor y **GND**. Los valores de esta resistencia deben estar comprendidos en el **rango 1K - 100K**
 
@@ -783,13 +783,13 @@ Y este es el **montaje real**. El pulsador está conectado al **pin D0**. Se ha 
 
 Los **dos pulsadores** de la placa **Alhambra II**, el **SW1** y el **SW2**, utilizan resistencias de **pull-down**. Por eso los podemos leer directamente desde nuestros circuitos, y con lógica positiva
 
-## Etapa 2: Pull-up interno
+# Etapa 2: Pull-up interno
 
 Para facilitar la conexión de pulsadores e interruptores, muchas FPGAs incluyen **resistencias de pull-up configurables** en los bloques de **Entrada/Salida**.  En el [Cuaderno técnico 3](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.3:-Pines-de-Entrada-Salida) vimos los bloques de Entrada/Salida (IO) de las FPGAs de la **familia ICE40** (las FPGAs que usa la placa Alhambra II). Estos bloques son **configurables** y nos permiten determinar si el pin es de entrada, salida o entrada/salida
 
 Estos bloques nos permiten también **configurar** si queremos utilizar una **resistencia de pull-up interna** o no, asociada a ese pin de la FPGA. **Por defecto están desactivadas**
 
-### Bloques pull-up de 1 pin
+## Bloques pull-up de 1 pin
 
 Para configurar el estado del **pull-up interno** de un pin de la FPGA utilizamos el **componente pull-up-x01** que se encuentra en el **menú Pull-up** de la colección [iceInputs](https://github.com/FPGAwars/iceInputs). El aspecto de este bloque es el siguiente:
 
@@ -799,7 +799,7 @@ Tiene un **parámetro de entrada**, on, que determina si el pull-up está activo
 
 Como se trata de un **bloque especial de configuración**, sólo puede estar conectado a un **pin de entrada de la FPGA**. Por ello, su **entrada pin** NO se puede conectar a otro elemento que no sea una entrada. En caso de hacerlo se obtendrá un **mensaje de error**
 
-#### Implementación
+### Implementación
 
 El bloque pull-up-0x1 se implementa en **verilog**, instanciando el **módulo SB_IO** y pasando el parámetro on. Haciendo doble click en el bloque se muestra cómo está hecho
 
@@ -834,7 +834,7 @@ SB_IO
   );
 ```
 
-#### Ejemplo 1: Un pulsador con pull-up interno
+### Ejemplo 1: Un pulsador con pull-up interno
 
 En este ejemplo se configura la **resistencia de pull-up interna** asociada al pin de entrada **D0**. En el pin D0 se conecta un **pulsador** directamente. La salida del bloque pull-up se saca por el **LED0** para ver el estado del pulsador
 
@@ -850,7 +850,7 @@ Y en este **Vídeo** se muestra en funcionamiento
 
 [![Click to see the youtube video](http://img.youtube.com/vi/4Mr-Y8xdl8Y/0.jpg)](https://www.youtube.com/watch?v=4Mr-Y8xdl8Y)
 
-#### Ejemplo 2: Un pulsador con pull-up interno no conectado
+### Ejemplo 2: Un pulsador con pull-up interno no conectado
 
 La **activación** o no de la **resistencia interna** de pull-up la **controlamos** con el **parámetro on** del bloque pull-up. Si queremos desactivarla sólo hay que pasarle como parámetro el **valor 0**. Para activarla lo ponemos a 1 ó eliminamos el parámetro, ya que por defecto se activa
 
@@ -860,7 +860,7 @@ Otra posibilidad para **desactivarla** es **quitar el bloque pull-up**. Pero res
 
 Si a partir de este ejemplo queremos probar el **pulsador externo** del ejemplo 1, sólo había que cambiar la entrada de SW1 a **D0** y el poner el **parámetro on a 1**
 
-#### Ejemplo 3: ERROR: No wire found for port PACKAGE_PIN...
+### Ejemplo 3: ERROR: No wire found for port PACKAGE_PIN...
 
 Los bloques pull-up son especiales: su **entrada pin** tiene que estar conectada a un **pin de entrada** de la FPGA. Si se conecta a algún elemento activo, como por ejemplo una puerta NOT, obtendremos el **mensaje de error** que vemos en este **pantallazo**
 
@@ -875,7 +875,7 @@ PACKAGE_PIN on destination cell
  xxxxx.io_pin
 ```
 
-#### Ejemplo 4: Dos pulsadores de entrada con pull-up
+### Ejemplo 4: Dos pulsadores de entrada con pull-up
 
 Los bloques pull-up se usan uno por cada entrada. Así, si queremos conectar **dos pulsadores** en los **pines D0** y **D1** por ejemplo, hay que conectar en ellos **dos bloques de pull-up**. Es lo que se hace en este ejemplo. Las salidas se muestran por **LED0** y **LED1** respectivamente
 
@@ -889,7 +889,7 @@ En este **vídeo** se muestra en funcionamiento
 
 [![Click to see the youtube video](http://img.youtube.com/vi/DP0Ve7fEvN0/0.jpg)](https://www.youtube.com/watch?v=DP0Ve7fEvN0)
 
-### Bloques pull-up de varios pines
+## Bloques pull-up de varios pines
 
 Si queremos conectar **varios pulsadores** que precisen de un **pull-up interno**, tenemos dos opciones. Una es colocar en **paralelo** tantos bloques **pull-up** como necesitemos. Pero también podemos utilizar los **bloques pull-up de bu**s, que ya incorporan internamente los bloques en paralelo por nosotros, y nos facilitan las conexiones: **pull-up-x2**, **pull-up-x3**, **pull-up-x4**...
 
@@ -897,7 +897,7 @@ Si queremos conectar **varios pulsadores** que precisen de un **pull-up interno*
 
 En este dibujo se muestra el **bloque pull-up-x2**. Tiene una **entrada de bus** de **2 bits**, que se debe conectar directamente a un grupo de 2 pines de entrada, y una **salida en bus** también de 2 bits. El **parámetro on** controla la **activación de TODOS** los pull-ups internos a la vez. Si queremos conectar pulsadores diferentes, unos requiriendo pull-ups internos y otros no, entonces debemos usar bloques separados
 
-#### Implementación
+### Implementación
 
 Estos bloques ya se puede implementar a partir otros bloques de pull-up. En este dibujo se muestra cómo está construir el bloque **pull-up-x2** a partir de los bloques **pull-up-x1** conectados en **paralelo**. El **bus de entrada** se separa en dos cables, y a cada uno se le conecta un bloque de pull-up. Luego sus salidas se integran en el bus final de salida. 
 
@@ -955,7 +955,7 @@ endgenerate
 
 ```
 
-#### Ejemplo 5: Dos pulsadores de entrada y un bloque de pull-up
+### Ejemplo 5: Dos pulsadores de entrada y un bloque de pull-up
 
 En este ejemplo se conectan **dos pulsadores externos** a dos leds, usando resistencias de pull-up internas. Es exactamente **el mismo ejemplo que el 4**, pero utilizando un **único bloque de pull-up**, por lo que se simplifica todo
 
@@ -963,7 +963,7 @@ En este ejemplo se conectan **dos pulsadores externos** a dos leds, usando resis
 
 El **escenario** de prueba y el **vídeo** son los mismos que los del [ejemplo 4](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#ejemplo-4-dos-pulsadores-de-entrada-con-pull-up)
 
-#### Ejemplo 6: Conexión de 4 micro-switches
+### Ejemplo 6: Conexión de 4 micro-switches
 
 Conectamos un **array de 4 micro-interruptores** activando sus cuatro pull-ups mediante el **bloque pull-up-x4**
 
