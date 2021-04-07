@@ -38,7 +38,7 @@ Todos los ejemplos se han probado con **Icestudio 0.5.1w210224**. Usa esta versi
 
 # Colección
 
-* [iceInput](https://github.com/FPGAwars/iceInputs): Colección para este cuaderno técnico. Descargar e instalar. Usa esta versión o superior (TODO)
+* [iceInput](https://github.com/FPGAwars/iceInputs): Colección para este cuaderno técnico. Descargar e instalar. Usa esta versión o superior
 
 # Ejemplos 
 
