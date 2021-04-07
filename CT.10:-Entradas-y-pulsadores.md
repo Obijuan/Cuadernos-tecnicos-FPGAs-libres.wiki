@@ -977,13 +977,13 @@ Como los pull-ups están activados, los switches funcionan en **lógica negativa
 
 [![Click to see the youtube video](http://img.youtube.com/vi/jFpsnW4hRPs/0.jpg)](https://www.youtube.com/watch?v=jFpsnW4hRPs)
 
-## Etapa 3: Sincronización
+# Etapa 3: Sincronización
 
 Los circuitos que diseñamos son **síncronos**, y están gobernados por una **única señal de reloj**. Las señales que llegan del **exterior** por lo pines son **asíncronas**: significa que **pueden llegar en cualquier momento**. Según el momento en el que llegan, relativo al reloj del sistema, la captura de estas señales **puede NO ser válida**, originándose el problema de la **metaestabilidad**
 
 La **solución** es sencilla: Basta con insertar un **bloque de sincronización** (Bloque sync), formado por la unión en cadena de **dos bietables tipo D**. En las siguientes secciones vamos a profundizar más sobre la causa de estos problemas
 
-### Circuitos síncronos
+## Circuitos síncronos
 
 Los circuitos que estamos diseñando en la FPGA son **síncronos**. Estos circuitos son **más fiables**, **más fáciles de analizar** y nos permiten obtener de una forma **más directa** su **frecuencia de funcionamiento** y las partes del circuito que la determinan
 
@@ -993,7 +993,7 @@ Los **circuitos síncronos** están gobernados por **una única señal de reloj*
 
 Asumiemos que las capturas se realizan siempre en **Flanco de subida del reloj**
 
-### Señales estables
+## Señales estables
 
 Las señales digital **no cambian** de valor **instantaneamente** sino que tardan un tiempo. Durante este tiempo las tensiones van desde la del estado inicial hasta la del estdo final. Mientras la señal tiene estos **valores intermedios** se trata de una **señal INDEFINIDA**. El hardware no sabe si es un 0 ó un 1. Sólo al cabo de un determinado tiempo la señal pasa a tener un **valor ESTABLE**
 
@@ -1003,13 +1003,13 @@ Los **circuitos síncronos** se diseñan de forma que los **flanco de subida** d
 
 Si el flanco de subida llega durante la transición de una señal, se capturaría un **valor INDEFINIDO**. Esto se quiere evitar a toda costa
 
-### Señal de reloj
+## Señal de reloj
 
 La **señal de reloj** hace que se capturen los datos en sus flancos de subida. Sin embargo, para que **las capturas sean correctas**, hay un tiempo durante la transición del reloj en el que l**as señales a capturar deben permanecer estables**. Los circuitos síncronos se diseñan para que esta regla se cumpla siempre. O lo que es lo mismo, la señal de reloj tiene unas **zonas prohibidas** donde **NO PUEDEN HABER CAMBIOS EN LAS SEÑALES**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-03-reloj.png)
 
-### Metaestabilidad: captura de señales transitorias
+## Metaestabilidad: captura de señales transitorias
 
 En los **circuitos síncronos** bien diseñados está **garantizado**, por el propio diseño, que nunca habrá cambios de las señales en las zonas prohibidas del reloj. O lo que es lo mismo, que cuando lleguen los flancos de subida **todas las señales serán estable** y tendrá un valor determinado
 
@@ -1027,7 +1027,7 @@ En este dibujo se muestran **tres flancos de subida de reloj**, y tres instantes
 
 Sin embargo, durante el **tercer flanco** también se produce un **cambio en la entrada**. Se captura un valor que está entre 0 y 1, lo que provoca el **problema de la metaestabilidad**. El biestable D entra un estado metaestable: **no es ni 0 ni 1**.
 
-### Solución: Biestables encadenados
+## Solución: Biestables encadenados
 
 Cuando el **biestable** ha entrado en **metaestabilidad**, su salida tendrá un valor a un **nivel intermedio**, que no se sabe si es 0 ó 1. Este valor **convergerá aleatoriamente** a **0** ó a **1** al cabo de un tiempo (tmet)
 
@@ -1045,7 +1045,7 @@ En el primer caso (izquierda), vemos lo que ocurre si **el bit metaestable conve
 
 En el segundo caso lo que ocurre es que el **bit metaestable converge a 1**. Lo representamos mediante **xx1**. Si nos fijamos en el valor del **segundo biestable**, en el primer caso ha tardado **3 ciclos de reloj** en ponerse a 1, mientras que en el **segundo caso** sólo **2**
 
-### El bloque Sync de 1 pin
+## El bloque Sync de 1 pin
 
 El **bloque Sync** está disponible en el **menú Sync/Sync-x01** de la colección IceInput. Por su entrada se debe conectar bien el **pin de entrada** o bien la **salida del bloque pull-up**. Como este bloque se usa para resolver el **problema de la metaestabilidad**, siempre debe ser **el primer elemento** (sin contar el pull-up interno). Este es el aspecto que tiene:
 
@@ -1053,7 +1053,7 @@ El **bloque Sync** está disponible en el **menú Sync/Sync-x01** de la colecci�
 
 Por su salida obtenemos una **señal sincronizada con el reloj del sistema**, sin problemas de metaestabilidad, y lista para usarse en las siguientes etapas
 
-#### Implementación
+### Implementación
 
 El **bloque de sincronización** de un pin se implementa mediante la unión en **serie** de **dos biestables** de **tipo D**
 
@@ -1081,7 +1081,7 @@ begin
 end
 ```
 
-#### Ejemplo 7: Midiendo el bloque con IceRok
+### Ejemplo 7: Midiendo el bloque con IceRok
 
 Para **comprobar** que el **bloque Sync-x01** funciona correctamente hacemos mediciones con el analizador lógico integrado: **IceRok**. Por la entrada del bloque introducimos un **tic** proveniendo de un pulsador y comprobamos que por su salida se obtiene el **mismo pulso** pero **retrasado dos tics de reloj**
 
@@ -1095,7 +1095,7 @@ En este pantallazo vemos el resultado obtenido, visualizado con [Pulseview](http
 
 Se comprueba que el de salida está **retrasado dos tics** con respecto a la entrada
 
-#### Ejemplo 8: Un pulsador: Pull-up + sincronización
+### Ejemplo 8: Un pulsador: Pull-up + sincronización
 
 Conectamos un pulsador al LED, incluyendo las etapas 2 y 3: activación del pull-up interno y el bloque de sincronización. El **bloque SYNC** se debe situar **SIEMPRE** bien a continuación del pull-up, o bien directamente en el pin de entrada si no hay pull-up inteno
 
@@ -1103,7 +1103,7 @@ Conectamos un pulsador al LED, incluyendo las etapas 2 y 3: activación del pull
 
 El escenario y el vídeo de prueba son los mismos que los del [ejemplo 1](#ejemplo-1-un-pulsador-con-pull-up-interno)
 
-### Bloque Sync para varios pines
+## Bloque Sync para varios pines
 
 Para conectar **varios pulsadores** o **varios switches** podemos utilizar las versiones de buses de los **bloques pull-ups** y de **sincronización**. En esta figura se muestra el **bloque sync-x08**, que tiene las entradas y salidas de **8 bits**
 
@@ -1111,7 +1111,7 @@ Para conectar **varios pulsadores** o **varios switches** podemos utilizar las v
 
 Estos bloques de bus **simplifican mucho** los circuitos cuando tenemos **varias entradas iguales**
 
-#### Implementación
+### Implementación
 
 Los **bloques Sync** de bus están implementados colocando en **paralelo** bloques **Sync-0x1**. Por ejemplo el bloque **Sync-x02** está implementando mediante dos bloques Sync-x01 en paralelo, como se muestra en la imagen:
 
@@ -1159,7 +1159,7 @@ endgenerate
 
 **Ambas implementaciones**, la de bloques y la de Verilog, son equivalentes. **Consumen** exactamente **los mismos recursos**
 
-#### Ejemplo 9: 8 Switches con pull-up y Sincronización
+### Ejemplo 9: 8 Switches con pull-up y Sincronización
 
 En este ejemplo se conectan **8 switches** a través de sus **8 resistencias de pull-up** y con **sincronización**. Su estado se muestra en los **LEDs**. Sólo se usan componentes de bus, por lo que el circuito se simplifica mucho
 
@@ -1173,19 +1173,19 @@ En este **vídeo** se muestra el funcionamiento
 
 [![Click to see the youtube video](http://img.youtube.com/vi/FqpsrmOjsqw/0.jpg)](https://www.youtube.com/watch?v=FqpsrmOjsqw)
 
-## Etapa 4: Normalización: Lógica positiva
+# Etapa 4: Normalización: Lógica positiva
 
 La etapa 4 es de **normalización**. Hace que a su salida se obtenga una señal en **lógica positiva**: 0 en reposo y 1 cuando se ha pulsado el botón o activado el sensor. Lo único que hay que hacer es añadir un **puerta NOT si es necesaria**
 
 Utilizamos el **bloque not-wire** que permite activar la NOT con un parámetro. Cuando está desactivada el componente se comporta como un **cable**
 
-### Bloque Not-wire de 1 bit
+## Bloque Not-wire de 1 bit
 
 El bloque Not-wire-x01 se encuentra en el **menú Not-wire**. Tiene un parámetro para indicar si la puerta NOT se activa o no: Si está a **1**, la NOT está conectada. Si está a **0** se comporta como un cable
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x01.png)
 
-#### Implementación
+### Implementación
 
 La puerta NOT opcional se implementan con una **puerta XOR**. Por una de sus entradas se introduce el **valor del parámetro k** (0/1). Y por la otra la **entrada** al bloque Not-wire. Cuando el parámetro es **0**, por la salida de la XOR se obtendrá lo mismo que por la otra entrada, es decir, el mismo valor que entra al componente Not-wire. La puerta XOR se comporta como **un cable**
 
@@ -1205,7 +1205,7 @@ El **código verilog** está disponible aquí. Es una XOR entre el parámetro y 
 assign o = K ^ i;
 ```
 
-#### Experimento: Recursos consumidos por Not-Wire-x1
+### Experimento: Recursos consumidos por Not-Wire-x1
 
 Vamos a comprobar que los **recursos consumidos** por Not-Wire-x1 varían según el parámetro utilizado, y que además son **iguales** a los componentes **cable** o **puerta NOT** en cada caso
 
@@ -1243,7 +1243,7 @@ Cambiamos el parámetro a 1, para activar la puerta NOT:
 
 Y el número de **celdas lógicas** es de **3**. Lo mismo que la puerta NOT
 
-#### Ejemplo 10: Probando el bloque Not-Wire-x1
+### Ejemplo 10: Probando el bloque Not-Wire-x1
 
 En este ejemplo conectamos **un pulsador directamnete** al **pin D0**. Por ello tenemos que **activar los pull-ups internos**. Para que la señal sea de **lógica positiva** tenemos que **activar la puerta Not**
 
@@ -1257,7 +1257,7 @@ Y en este **vídeo** se muestra en funcionamiento
 
 [![Click to see the youtube video](http://img.youtube.com/vi/BXZUwovVOPo/0.jpg)](https://www.youtube.com/watch?v=BXZUwovVOPo)
 
-#### Ejemplo 11: Probando el pulsador de la Alhambra II
+### Ejemplo 11: Probando el pulsador de la Alhambra II
 
 El circuito del ejemplo 10 tiene la ventaja de ser **muy general**. Nos sirve para **conectar cualquier tipo** de pulsador: **Conexión directa** o pulsadores con **pull-down** o **pull-up externas**. Lo único que hay que hacer es cambiar el **valor** de los **parámetros pull-up** y **not**
 
@@ -1267,7 +1267,7 @@ Los **pulsadores** de la placa **Alhambra II** tienen un **pull-down externo**, 
 
 El **escenario** está compuesto sólo por la placa Alhambra II. Al apretar **SW1** se enciende el **LED0** y al soltarlo se apaga. Pero si ahora queremos conectar el pulsador del ejemplo 10, sólo hay que cambiar los parámetros a 1 (pull-up=1, not=1)
 
-### Bloque Not-wire de varios bits
+## Bloque Not-wire de varios bits
 
 Para conectar **varios pulsadores** o **varios switches** podemos utilizar las versiones de **buses** de los **bloques pull-ups**, **sincronización** y **Not-wire**. En esta figura se muestra el **bloque not-wire-x08**, que tiene las entradas y salidas de **8 bits**
 
@@ -1275,7 +1275,7 @@ Para conectar **varios pulsadores** o **varios switches** podemos utilizar las v
 
 Estos bloques de bus **simplifican mucho** los circuitos cuando tenemos **varias entradas iguales**
 
-#### Implementación
+### Implementación
 
 Los **bloques Not-wire** de bus están implementados colocando en **paralelo** bloques **Not-wire-x1**. Por ejemplo el bloque **Not-wire-x8** está implementando mediante **dos bloques Not-wire-x01 en paralelo**, como se muestra en la imagen:
 
@@ -1307,7 +1307,7 @@ endgenerate
 
 **Ambas implementaciones**, la de bloques y la de Verilog, son equivalentes. **Consumen** exactamente **los mismos recursos**
 
-#### Ejemplo 12: Conexión de 8 switches
+### Ejemplo 12: Conexión de 8 switches
 
 En este ejemplo se amplía el circuito del [ejemplo 9](#ejemplo-9-8-switches-con-pull-up-y-sincronizaci%C3%B3n), en el que **se conectan 8 switches** a los 8 LEDs. Se añade un **bloque Not-wire-x8** de **8 bits** para que todas las señales sean ahora de **lógica positiva**
 
@@ -1321,7 +1321,7 @@ En este **vídeo** se muestra el funcionamiento
 
 [![Click to see the youtube video](http://img.youtube.com/vi/HdBwiJjCa-c/0.jpg)](https://www.youtube.com/watch?v=HdBwiJjCa-c)
 
-### Parámetros de Configuración de los diferentes pulsadores
+## Parámetros de Configuración de los diferentes pulsadores
 
 Cualquier pulsador, switch o sensor lo podemos leer de forma genérica conectando los bloques de las **etapas 2**,**3** y **4**, y configurando adecuadamente los **parámetros pull-up** y **not**. El primero activa el pull-up interno y el segundo añade una Not para **normalizar la señal** y que sea de **lógica positiva**
 
@@ -1335,7 +1335,7 @@ En esta **tabla** se resumen los valores de los **parámetros** para las difente
 
 La configuración con pull-up interno activado y NOT desactivada es la **directa negada**, pero no se usará porque los bloques que se conectan a partir de la etapa 4 suponen que la señal está normalizada a lógica positiva
 
-## Etapa 5: Antirrebotes
+# Etapa 5: Antirrebotes
 
 Cuando **apretamos** un **pulsador**, nos gustaría obtener una **señal digital perfecta**, como la mostrada en la siguiente figura: Mientras el pulsador está en **reposo**, su salida es **0**. Al **apretar** el pulsador pasa a **1** y al **soltarlo** cambia a **0** 
 
@@ -1347,7 +1347,7 @@ Estas oscilaciones se denominan **rebotes** y se producen en los **pulsadores me
 
 La **etapa de antirrebotes** se encarga de limpiar estas oscilaciones y obtener a su salida una **señal digital perfecta**, con el **estado del pulsador**
 
-### Ejemplo 13: Circuito detector de rebotes
+## Ejemplo 13: Circuito detector de rebotes
 
 Para **comprobar los rebotes** de los pulsadores podemos utilizar un circuito muy sencillo: Un **contador**. La señal que llega del **pulsador**, tras pasar por las **etapas 2**,**3** y **4**, se introduce por un **detector de flancos** y se lleva a la **entrada cnt** del contador. De esta forma, cada vez que llega un **flanco de subida** por la señal del pulsador **el contador se incrementa en 1**. Y por los **LEDs** podemos ver **cuántos rebotes han llegado**
 
@@ -1367,7 +1367,7 @@ Con el **botón SW1** el contador se pone a cero para analizar la siguiente puls
 
 Se ve claramente que **hay rebotes en el pulsador**. Luego volveremos a probar este circuito pero añadiendo el bloque antirrebotes
 
-### Midiendo los rebotes
+## Midiendo los rebotes
 
 Hemos comprobado que con este pulsador **hay rebotes**. Ahora vamos a obtener **más información** con el **analizador lógico**, para hacernos una idea de cuánto tiempo tarda en **estabilizarse la señal**. Usamos el **mismo escenario** que el del apartado anterior, y capturamos la señal del botón con el **Pulseview**
 
@@ -1387,13 +1387,13 @@ Ahora se apecian **dos flancos de subida**: Hay dos rebotes
 
 Estas mediciones las repetimos varias veces, y el patrón del rebote cambia, pero siempre el **transitorio** está por debajo de los **5ms**
 
-### El bloque debouncer de un pin
+## El bloque debouncer de un pin
 
 El bloque **Debouncer-x01** se encuentra en el **menú Debouncer**. Por la entrada llega el bit de la etapa 4. Tiene que recibir una señal normalizada (en lógica positiva). Por su salida se obtine la **señal de estado**, lista para usarse por las etapas siguientes. Es una señal totalmente limpia
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/etapa-5-02-debouncerx1-01.svg)
 
-#### Implementación
+### Implementación
 
 La implementación del antirrebotes se ha hecho con dos **biestables D**, un **contador de 16 bits** y una **puerta XOR**. En el biestable D de salida es donde se almacena el **valor** que es **estable**. La señal se considera estable si han transcurrido al menos **5.5ms** aproximadamente sin que cambie. Si cumple esa condición ese valor se captura en el biestable de salida
 
@@ -1405,7 +1405,7 @@ El **contador** es el que determina si la señal es estable. Está contanto a la
 
 Si por el contrario se produce un cambio en la señal de entrada antes de que el contador llegue al overflow, significa que **todavía no se ha estabilidado**, por lo que **el contador se pone a cero**
 
-#### Ejemplo 14: Probando el bloque antirrebotes con un LED
+### Ejemplo 14: Probando el bloque antirrebotes con un LED
 
 Este es ejemplo es para probar el **bloque antirrebores**, junto al resto de etapas. La **señal de estado** generada se muestra por el **LED0**. Como se está conectando un pulsador directamente, se necesita el **pull-up** y el **NOT** de la etapa 4
 
@@ -1413,7 +1413,7 @@ Este es ejemplo es para probar el **bloque antirrebores**, junto al resto de eta
 
 El **escenario** es el mismo que el del  [Ejemplo 10](#ejemplo-10-probando-el-bloque-not-wire-x1), donde se probaba el bloque not-wire-x01. El vídeo es similar. Al **apretar** el pulsador se **enciende** el LED0 y al **soltarlo** se **apaga**.Pero la señal ahora no tiene rebotes, aunque no se aprecia a simple vista
 
-#### Ejemplo 15: Prueba con el circuito detector de rebotes
+### Ejemplo 15: Prueba con el circuito detector de rebotes
 
 Para **comprobar** que efectivamente **los rebotes han desaparecido**, usamos el circuito del [Ejemplo 13](#ejemplo-13-circuito-detector-de-rebotes), pero añadiendo el **antirrebotes**. Además, por los **pines D0** y **D1** se sacan respectivamente la señal sin procesar (con rebotes) y la **señal de estado** (sin rebotes), para compararlas
 
@@ -1427,7 +1427,7 @@ En este **vídeo** se muestra su funcionamiento. Ahora el contador **SÓLO se in
 
 [![Click to see the youtube video](http://img.youtube.com/vi/7mPc7PpQVWQ/0.jpg)](https://www.youtube.com/watch?v=7mPc7PpQVWQ)
 
-#### Midiendo la señal de estado
+### Midiendo la señal de estado
 
 Con el circuito del [ejemplo 15](#ejemplo-15-prueba-con-el-circuito-detector-de-rebotes) realizamos las **mediciones** de la señal a la entrada y la salida del **bloque antirrebotes**. Los resultados se muestran en esta imagen
 
@@ -1435,19 +1435,19 @@ Con el circuito del [ejemplo 15](#ejemplo-15-prueba-con-el-circuito-detector-de-
 
 En la parte superior está la señal con los rebotes. En la inferior la señal sin rebotes. Podemos apreciar que efectivamente la señal de salida (input1) es una **señal cuadrada perfecta**, sin reboter. El precio a pagar es que la señal está **retrasada** con respecto a la original un tiempo de **5.5ms + tr**, donde **tr** es lo que tardan los **rebotes**
 
-### El bloque debouncer de varios pines
+## El bloque debouncer de varios pines
 
 Para conectar **varios pulsadores** o **varios switches** podemos utilizar las versiones de **buses** de los **bloques pull-ups**, **sincronización**, **Not-wire** y **Debouncer**. En esta figura se muestra el **bloque debouncer-x08**, que tiene las entradas y salidas de **8 bits**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/etapa-5-debouncerx8-01.svg)
 
-#### Implementación
+### Implementación
 
 Los **bloques Debouncer** de bus están implementados colocando en **paralelo** bloques **Debouncer-x1**. Por ejemplo el bloque **Debouncer-x2** está implementando mediante **dos bloques Debouncer-x01 en paralelo**, como se muestra en la imagen:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-03-debouncer-x8-1.png)
 
-#### Ejemplo 16: Conexión de 8 switches
+### Ejemplo 16: Conexión de 8 switches
 
 En este ejemplo se amplía el circuito del [ejemplo 12](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#ejemplo-12-conexi%C3%B3n-de-8-switches), en el que **se conectan 8 switches** a los 8 LEDs. Se añade un **bloque Debouncer-x8** de **8 bits** para **eliminar los rebotes** y generar las **señales de estado** finales
 
