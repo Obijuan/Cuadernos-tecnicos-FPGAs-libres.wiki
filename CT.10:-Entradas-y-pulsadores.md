@@ -12,7 +12,7 @@ Viaje al funcionamiento de los pulsadores, desde que se aprietan hasta que se ob
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/TWnnmXevXKo/0.jpg)](https://www.youtube.com/watch?v=TWnnmXevXKo&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=47)
 
 ### Vídeo 2: La etapa física. Pulsadores y placas
 
