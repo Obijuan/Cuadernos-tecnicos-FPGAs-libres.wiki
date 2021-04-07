@@ -50,8 +50,8 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
 
 * [Introducción](#introducci%C3%B3n)  
   * [Señal de estado](#se%C3%B1al-de-estado)  
-* [Etapas de entrada previas a la señal de estado](#etapas-de-entrada-previas-a-la-se%C3%B1al-de-estado)  
-  * [Etapa física](#etapa-f%C3%ADsica)  
+  * [Etapas de entrada previas a la señal de estado](#etapas-de-entrada-previas-a-la-se%C3%B1al-de-estado)  
+* [Etapa física](#etapa-f%C3%ADsica)  
     * [Pulsadores](#pulsadores)  
       * [Pulsadores para circuito impreso](#pulsadores-para-circuito-impreso)  
         * [Conexión en protoboard](#conexi%C3%B3n-en-protoboard)  
@@ -229,17 +229,17 @@ Por tanto, la **señal de estado** nos indica cómo se encuentra el **dispositiv
 
 A partir de la **etapa lógica**, da igual la procecendia de la señal. Puede venir de un periférico exterior, de otro circuito dentro de la FPGA, de un biestable... En las etapas posteriores se detectan los **cambios de la señal de estado** y para el caso de los pulsadores se determinará el **tipo de evento**: botón apretado, botón liberado, doble pulsación o pulsación larga. Pero este procesamiento será genérico para cualquier otra señal de estado
 
-# Etapas de entrada previas a la señal de estado
+## Etapas de entrada previas a la señal de estado
 
 En esta **tabla** se resumen todas las **etapas previas** a la obtención de la **señal de estado**. En los siguientes apartados las veremos con más detalle
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapas-previas.png)
 
-## Etapa física
+# Etapa física
 
 En esta etapa están los **elementos físicos**: pulsadores, interruptores, micro-switches...
 
-### Pulsadores
+## Pulsadores
 
 Los **pulsadores** tienen **2 patas**. Al ejercer **fuerza** sobre su parte superior las dos patas se **conectan** eléctricamente. Al dejar de apretar esta conexión se **interrumpe**
 
@@ -247,13 +247,13 @@ Los **pulsadores** tienen **2 patas**. Al ejercer **fuerza** sobre su parte supe
 
 Hay muchísimos tipos de pulsadores diferentes. En los siguientes apartados veremos algunos de ellos
 
-#### Pulsadores para circuito impreso
+### Pulsadores para circuito impreso
 
 Son pulsadores que tiene **4 patas** y que se insertan bien en **placas de prototipado** (protoboards) o en **circuitos impresos**. Aunque físicamente tienen 4 patas, sólo tienen 2 desde el punto de vista eléctrico. El **micro-pulsador** es un ejemplo de estos botones
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-2.png)
 
-##### Conexión en protoboard
+#### Conexión en protoboard
 
 La forma más rápida de probar un pulsador para circuito impreso es pincharlo en una **placa de prototipado** (protoboard). Para **conectar** un pulsador **directamente** a la placa Alhambra-II se necesitan **dos cables**. Uno se conecta a masa (GND) y el otro a la entrada de la FPGA. En este ejemplo se ha conectado a la **entrada D0**
 
@@ -263,7 +263,7 @@ En esta **foto** se puede ver el **circuito real**, montado sobre un **panel de 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-4.png)
 
-#### Conexión en PCBprint
+### Conexión en PCBprint
 
 Los **pulsadores para Circuito impreso** los podemos situar sobre nuestros propios soportes hechos con **impresora 3D**. En el [repositorio PCBPrints](https://github.com/PCBPrints/PCbPrints) puedes encontrar diferentes diseños de PCBPrints: para leds, pulsadores, interruptores, etc. En el [Tutorial 12: Interruptores y pulsadores externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-12:-Interruptores-y-pulsadores-externos) utilizamos el [PCBPrint Alhambra Button](https://github.com/PCBPrints/Alhambra-button/wiki). En el enlace están las **instrucciones de montaje**
 
@@ -275,7 +275,7 @@ En este cuaderno técnico utilizaremos la vesión que **NO** lleva resistencia, 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-8.png)
 
-##### Conexión en PCB Prototipo
+#### Conexión en PCB Prototipo
 
 Nos podemos crear nuestros **propios PCBs prototipos** con los pulsadores y hacerlos de forma casera, para luego, una vez validados mandarlos a fabricar si fuese preciso. Un ejemplo es la [tarjeta Skypads 2.0](http://www.iearobotics.com/wiki/index.php?title=Skypads_2.0) que incorpora **8 pulsadores** dispuestos formando dos crucetas como en los **mandos de las consolas** de videojuegos
 
@@ -289,7 +289,7 @@ En esta otra foto se muestra la conexión del **botón 1** a la Alhambra II
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-11.png)
 
-##### PCB Comecial: KY004. Un pulsador
+#### PCB Comecial: KY004. Un pulsador
 
 Existen muchos PCBs comerciales que vienen con pulsadores soldados. Un ejemplo es el **Sensor KY004** que viene en el [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html). Tiene un único pulsador y **pines macho** para su conexión
 
@@ -299,7 +299,7 @@ Aunque el conector tiene 3 pines, sólo se utiliza dos: el que se conecta a GND 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-6.png)
 
-##### PCB comecial: Octopus pushbutton
+#### PCB comecial: Octopus pushbutton
 
 El [PCB OBPushButton](https://www.elecfreaks.com/octopus-digital-pushbutton-brick-obpushbutton-blue.html) de ElecFreaks tiene un único pulsador, al que se le ha acoplado un **capuchón** para que la pulsación sea más sencilla
 
@@ -311,7 +311,7 @@ Por defecto el pulsador se **conecta directamente** usando **2 cables**, pero in
 
 También se puede conectar usando el **cable estándar de 3 hilos**
 
-##### PCB comercial: PiGrrl Gamepad
+#### PCB comercial: PiGrrl Gamepad
 
 El [PiGrrl Gamepad PCB](https://tienda.bricogeek.com/varios/1065-pigrrl-gamepad-pcb-4-botones.html) es un circuito impreso en el que hay que soldar **4 pulsadores** y un conector de **6 pines macho**. Se pueden los **cuatro micro-pulsadores** compatibles que se quieran. En esta placa se han soldado **4 pulsadores de goma**
 
@@ -325,17 +325,17 @@ En esta **foto** se muestra la conexión del **botón 1** al pin **D0** de la Al
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-16.png)
 
-#### Pulsadores tipo Tecla de PC
+### Pulsadores tipo Tecla de PC
 
 Las **teclas de los ordenadores** son **pulsadores**. Hay varias implementaciones. La más típica es utilizando **membranas de silicona**. Aquí puedes encontrar [más información sobre su principio de funcionamiento](https://github.com/Obijuan/FPGA-keyboard/wiki#principio-de-funcionamiento)
 
-##### Pulsadores Cherry-mx
+#### Pulsadores Cherry-mx
 
 Los **teclados más avanzados**, como los de los gamers, son **mecánicos**. Utilizan pulsadores especializados implementados con muelles. Sobre ese pulsador se conecta un **capuchón**: la tecla visible. Un modelo muy popular son los [Cherry-mx](https://www.cherrymx.de/en/mx-original/mx-black.html)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-17.png)
 
-##### PCBPrint para pulsadores Cherry-mx
+#### PCBPrint para pulsadores Cherry-mx
 
 Los pulsadores Cherry-mx se pueden **soldar** en un **circuito impreso**, o bien montarlos sobre algún **soporte casero**. Por ejemplo en un soporte **impreso en 3D**. En esta foto vemos [el PCBPrint Cherry-mx](https://github.com/Obijuan/3D-parts/wiki/PCBPrint-para-Pulsadores-Cherry-mx)
 
@@ -347,7 +347,7 @@ En esta **foto** está conectado este PCBPrint directamente al **pin D0** de la 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-19.png)
 
-##### Mini-teclados caseros con pulsadores Cherry-mx
+#### Mini-teclados caseros con pulsadores Cherry-mx
 
 Los cherry-mx también se pueden colocar sobre otro soporte para construir **nuestros propios teclados a medida**. En esta foto vemos un mini-teclado formado por **4 teclas** colocadas sobre un **bloque de goma espuma**. Los **cables** se han soldado directamente a los **pines** de los pulsadores
 
@@ -357,7 +357,7 @@ En esta **foto** se muestra la conexión de la **tecla "1"** al **pin D0** de la
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-21.png)
 
-#### Pulsadores de mini-teclados
+### Pulsadores de mini-teclados
 
 Los teclados están formados por **una matriz de pulsadores**. Cada pulsador conecta una **fila** con una **columna**. Así, un teclado de 16 teclas estará distribuido en una matriz de 4x4. Tendrá 4 filas y 4 columnas. En total dispondrá 8 **cables de conexión** (los correspondientes a las 4 filas y los de las 4 columnas)
 
@@ -369,7 +369,7 @@ Y este sería un posible **teclado de 16 teclas**. Se han representado los **pin
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-23.png)
 
-##### Mini-teclado hexadecimal de membrana
+#### Mini-teclado hexadecimal de membrana
 
 Los **teclados de membrana** son planos. Cada pulsador es una pequeña ondulación de una membrana que al pulsarlo se deforma y recupera su posición original al soltarlo. Se pueden encontrar muchos modelos diferentes en esta [página de aliexpress](https://es.aliexpress.com/item/32959668749.html)
 
@@ -381,7 +381,7 @@ En esta foto se muestra la **tecla 1** conectada al **pin D0** de la Alhambra II
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-25.png)
 
-##### Mini-teclado numérico de 12 teclas
+#### Mini-teclado numérico de 12 teclas
 
 Es un **teclado matricial**, muy común, que tiene las doce teclas dispuestas en **4 filas** y **3 columnas**, y 7 pines. Tiene diez teclas con los dígitos del 0 al 9 y dos acicionales: el asterisco (*) y el hastash (#). Este es el [modelo Sparkfun COM-14662](https://tienda.bricogeek.com/pulsadores-y-teclados/84-teclado-matricial-de-12-botones.html)
 
@@ -391,7 +391,7 @@ En esta foto se muestra la **conexión de la tecla 1** al **pin D0** de la placa
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-27.png)
 
-##### Teclado numérico de PC
+#### Teclado numérico de PC
 
 Los **teclados números USB** son muy útiles para usar sus teclas para diferentes proyectos, como calculadoras o introducción de datos en general. Los podemos hackear para **eliminar la parte de USB** y conectarlos directamente a la FPGA, como se muestra en estas **instrucciones**:  [Teclado numérico USB Jelly Comb](https://github.com/Obijuan/FPGA-keyboard/wiki/Teclado-num%C3%A9rico-USB-Jelly-Comb)
 
@@ -401,11 +401,11 @@ En esta **foto** se muestra la conexión de la **tecla Backspace** al **pin D0**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/jelly-02.png)
 
-#### Shields con pulsadores  
+### Shields con pulsadores  
 
 Hay muchas **shields** para **Arduino UNO** que incluyen pulsadores, además de otros periféricos. Estas shields son compatibles con la Alhambra II
 
-##### Arduino Joystick shield
+#### Arduino Joystick shield
 
 La [Arduino Joystick shield](https://tienda.bricogeek.com/shields-arduino/839-arduino-joystick-shield.html) tiene un **joystick** con dos **potenciómetros analógicos** y pulsador central, **cuatro pulsadores** con los controles arriba/abajo/izquierda/derecha y **dos pulsadores adicionales**. Un total de **7 pulsadores**: A, B, C, D, E, F y J
 
@@ -419,7 +419,7 @@ En esta **foto** se muestra la shield conectada a la Alhambra II
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Joystick-2.png)
 
-##### LCD Keypad shield
+#### LCD Keypad shield
 
 Esta shield dispone de un **display LCD** y 5 pulsadores: [LCD Keypad Shield](https://store.prometec.net/producto/lcd-keypad-shield/). Se trata de **pulsadores analógicos**, que están conectados a través de resistencias en serie al **pin analógico A0**. Dependiendo del botón pulsado, se obtiene un número (de 10 bits) proporcional a la tensión. En esta foto se muestra el **patillaje**:
 
@@ -433,7 +433,7 @@ Aquí se puede ver la shield conectada a la Alhambra II. El **pin analógico A0*
 
 Puedes encontrar más información sobre esta shield en estos enlaces: [Info 1](https://www.iberobotics.com/producto/shield-display-pantalla-lcd-16x2-teclado-compatible-arduino/) y [Info 2](https://www.prometec.net/lcd-keypad-shield/)
 
-##### Edubásica V2.0
+#### Edubásica V2.0
 
 La [EDUBASICA](https://edubasica.github.io/) es una **tarjeta de prototipado** rápido para conectar a Arduino. Como la **Alhambra II** es compatible con Arduino uno, también la podemos usar para nuestros **proyectos con FPGAs**
 
@@ -447,7 +447,7 @@ En esta **foto** se muestra la **edubásica** conectada a la **Alhambra II**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/edubasica-2.png)
 
-##### Echidna Shield
+#### Echidna Shield
 
 La [Echidna Shield](http://echidna.es/hardware/echidna-shield/) es una tarjeta educativa para conectar a Arduino. Por eso también se puede conectar directamente a la Alhambra II. 
 
@@ -459,7 +459,7 @@ En esta **foto** se muestra la **Echidna shield** conectada a la **Alhambra II**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/echidna-02.png)
 
-##### Fenderino Guitar Shield
+#### Fenderino Guitar Shield
 
 El [Fenderino Guitar Shield](https://abierto.cc/shop/product/30868/fenderino-guitar-shield-without-arduino-board/) tiene forma de **guitarra** y dispone de **8 pulsadores**, un **interruptor** de 3 posiciones, 4 **LEDs**, un **potenciómetro** y un **zumbador**. El essquema completo está disponible en [este repositorio de github](https://github.com/abierto-cc/fenderino)
 
@@ -469,7 +469,7 @@ Los pulsadores van conectados **directamente** a los pines de la FPGA. En el Fen
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/fenderino-guitar-02.png)
 
-#### Pulsadores capacitivos
+### Pulsadores capacitivos
 
 Los **pulsadores capacitivos** no tienen partes mecánicas, por lo que tienen una mayor duración. Un ejemplo de pulsador capacitivo es el [modelo AT42QT1010 de Adafruit](https://www.adafruit.com/product/1374). Al colocar el dedo sobre el pulsador su **salida** se pone a **1** y al dejar de haber contacto se pone a **0**. En su parte superior dispone de un **LED** que muestra el estado
 
@@ -479,11 +479,11 @@ La salida del pulsador entra directamente en la FPGA, **sin necesidad** de **pro
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/capacitivo-AT42QT1010-2.png)
 
-#### Pulsadores caseros
+### Pulsadores caseros
 
 Para crear nuestros **pulsadores caseros** sólo hay que encontrar la manera de que **dos elementos metálicos se unan** y se **separen**. Se puede hacer de inifitas formas. Aquí mostraremos dos muy sencillas
 
-##### Mediante dos cables
+#### Mediante dos cables
 
 Utilizamos como elementos metálicos **dos cables** que unimos y separamos **manualmente**. Un cable lo conectamos a **GND** y el otro a unos de los **pines de la FPGA**, como por ejemplo el **pin D0**
 
@@ -497,7 +497,7 @@ El pulsador es **más cómodo de usar** si en el extremo de uno de los cables co
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-3.png)
 
-##### Pulsador de papel
+#### Pulsador de papel
 
 Utilizaremos **papel** para construir un **pulsador muy sencillo**, que es capaz de **volver** a su **posición original**. Como elementos metálicos utilizamos tiras de cobre, que se cortan muy fácilmente (como si fuesen papel). Además usaremos **dos cables macho-hembra**, para conectar fácilmente con la FPGA
 
@@ -521,7 +521,7 @@ En esta **foto** se muestra el **botón de papel** conectado a la placa **Alhamb
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-casero-8.png)
 
-### Interruptores
+## Interruptores
 
 Los **interruptores** son similares a los pulsadores: conectan o no partes conductoras. Sin embargo, en el caso de los interruptores ambas posiciones son **estables**. Para pasar de una posición a otra hay que aplicar una **fuerza**. En el caso de los pulsadores hay una posición estable y otra que sólo dura mientras se aplica la fuerza de presión
 
@@ -541,7 +541,7 @@ También hay **interruptores de dos posiciones** que conectan o no dos patas. La
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-3.png)
 
-#### Interruptor para circuito impreso
+### Interruptor para circuito impreso
 
 Son interruptores con sus **3 patas**, que se insertan bien en placas de prototipado (protoboards) o en circuitos impresos (PCBs). Existen muchísimos interruptores diferentes. Aquí se muestran algunos modelos:
 
@@ -553,7 +553,7 @@ Uno que hemos usado mucho en los [tutoriales de electrónica digital para makers
 
 En el [tutorial 12: Interruptores y pulsadores externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-12:-Interruptores-y-pulsadores-externos) se conectan las tres patas de estos interruptores. Una a VCC (1), otra a GND (0) y la central es la señal del interruptor. En los **ejemplos de interruptores** de las siguientes secciones **sólo conectaremos dos patas**: una a **GND** y otra será la **señal del interruptor** (on/off)
 
-##### Conexión en protoboard
+#### Conexión en protoboard
 
 Igual que con los pulsadores, una **forma muy rápida** de probar un **interruptor** para circuito impreso es pincharlo en una placa de **prototipado** (protoboard). Para conectarlo a la placa **Alhambra-II** sólo necesitamos **dos cables**, uno conectado a **GND** y el otro a una **entrada de la FPGA**. En este ejemplo está conectado a la **entrada D0**:
 
@@ -563,7 +563,7 @@ En esta **foto** vemos la conexión del interruptor a la **Alhambra II**, usando
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-7.png)
 
-##### Conexión en PCBPrint
+#### Conexión en PCBPrint
 
 En [el repositorio de las PCBprints](https://github.com/PCBPrints/PCbPrints) encontramos varios modelos. Uno es la [Alhambra Switch](https://github.com/PCBPrints/Alhambra-switch/wiki), que utilizamos mucho en los [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
 
@@ -581,13 +581,13 @@ Esta es la **conexión** al **pin D0** de la placa **Alhambra II**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-11.png)
 
-#### Microinterruptores en array
+### Microinterruptores en array
 
 Los **microinterruptores** se utilizan mucho para introducir códigos, números o valores para diferentes configuraciones. Como se usan mucho, existen componentes electrónicos que encapsulan **varios microinterruptores**. Cada uno de ellos tiene sólo **dos patas** y el interrupción funciona conectando o desconectando las patas (igual a un pulsador, pero las posiciones son estables)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-12.png)
 
-##### Conexión en Protoboard
+#### Conexión en Protoboard
 
 La forma más fácil y rápida para probar los **arrays de microswitches** es usando una **placa de prototipado**. En esta figura se muestra un **array de 8 microinterruptores**, donde sólo se ha conectado el **interruptor S1**. Se usan **dos cables**: uno para **GND** y otro para la **señal del interruptor**
 
@@ -597,11 +597,11 @@ En esta foto se muestra la conexión del **interruptor 1** de un **array de 4 mi
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-14.png)
 
-##### PCBs con Arrays de microinterruptores
+#### PCBs con Arrays de microinterruptores
 
 Hay muchas placas que integran **arrays de microinterruptores** para hacer pruebas. Mostraremos algunas de ellas
 
-###### Placa con pulsadores y switches de Diego Lale
+##### Placa con pulsadores y switches de Diego Lale
 
 [Diego Lale](https://twitter.com/diego_lale) es un *Maker Español* que ha realizado muchísimas contribuciones. Una de ellas son un conjunto de **shields para Arduino** que incluyen diferentes periféricos de carácter educativo. Esta es una shield que incluye un **array de dos microinterruptores**, 3 pulsadores, un potenciómetro y dos LEDs RGB
 
@@ -611,7 +611,7 @@ En estas **fotos** se muestra la **shield** conectada a la placa **Alhambra II**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-15.png)
 
-###### IceBreaker Dip-Switch PMOD
+##### IceBreaker Dip-Switch PMOD
 
 La [IceBreaker Dip Switch](https://1bitsquared.com/products/pmod-dip-switch) es una mini-placa con **8 micro-interruptores**, que es compatible con la [interfaz PMOD](https://en.wikipedia.org/wiki/Pmod_Interface). Se puede conectar directamente a placas como la IceBreaker o Icesugar que tienen conectores PMOD
 
@@ -625,7 +625,7 @@ o mediante **dos cables**. En este caso no se usa la resistencia de pull-down, s
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-18.png)
 
-###### PMOD switch v1.0
+##### PMOD switch v1.0
 
 La placa con FPGA [icesugar](https://github.com/wuxx/icesugar) tiene conectores de tipo **PMOD**. Uno de sus periféricos es un **array de 8 micro-interruptores**, similar a la iceBreaker DIP Switch, pero con una disposición de pines ligeramente diferente
 
@@ -639,11 +639,11 @@ En esta foto se muestra la conexión del **interruptor S1** con **dos cables**. 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-21.png)
 
-### Sensores
+## Sensores
 
 La **señal de estado** puede provenir de un **pulsador**, de un **interruptor** o de un **sensor digital** de entrada de **1 bit**. En esta sección veremos algunos de estos sensores. Muchos de ellos son en realidad pulsadores o interruptores, y por tanto se tratan exactamente igual que los que hemos visto hasta ahora
 
-#### Finales de carrera 
+### Finales de carrera 
 
 Los [Finales de carrera](https://es.wikipedia.org/wiki/Sensor_final_de_carrera) se usan como **sensores de contacto**. Funcionan como un pulsador, en el que sólo la posición de reposo es estable. Tienen una **pestaña** más larga que es la que abre o cierra el contacto cuando un elemento lo empuja. Una aplicación muy típica de estos sensores es en las **impresoras 3D**, para detectar cuándo el cabezal ha llegado a su posición de origen
 
@@ -653,7 +653,7 @@ Los finales de carrera los podemos encontrar como elementos aislados o bien inte
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-02.png)
 
-#### Sensor de choque
+### Sensor de choque
 
 Los **sensores de choque** se activan cuando se recibe un **impacto** o una **vibración**. Consisten en un **muelle metálico** en cuyo interior hay un **hilo conductor** que en condiciones normales no toca el muelle. El conjunto muello-hilo se encuentra dentro de una **carcasa protectora**. Cuando hay un **golpe** o una vibración, el **muelle** entra en contacto con el **hilo central**, y las dos patas del sensor entra en **contacto eléctrico** 
 
@@ -667,7 +667,7 @@ Se puede conectar usando dos o tres patas. En esta **figura** se muestra la cone
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-05.png)
 
-#### Sensor de inclinación
+### Sensor de inclinación
 
 Los **sensores de inclinación** de un bit se activan cuando se alcanza un **determinado ángulo**. Si la inclinación supera o iguala ese ángulo, se activa. De lo contrario permanece a 0. Este tipo de sensores se construye situando **dos elementos metálicos fijos** dentro de una carcasa, junto a otro **elemento móvil** que se mueve con la inclinación. En una posición el elemento móvil conecta los otros dos elementos metálicos. En la otra posición NO
 
@@ -683,11 +683,11 @@ Se puede conectar usando dos o tres patas. En esta **figura** se muestra la cone
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-08.png)
 
-#### Sensor magnético
+### Sensor magnético
 
 Los **sensores magnéticos** detectan la presencia de un **campo magnético**. En este tutorial veremos dos sensores magnéticos digitales, que devuelve un 1 cuando hay un campo magnético y 0 cuando no: **sensores de lengüeta** (reed sensor) y de **sensores de efecto hall**
 
-##### Sensor de lengueta
+#### Sensor de lengueta
 
 Los [sensores magnéticos de lengüeta](https://es.wikipedia.org/wiki/Reed_switch) (reed sensors)  son iguales a un interruptor, con **dos partes metálicas** que se **unen** cuando hay un **campo magnético** y se separan en caso contrario
 
@@ -702,7 +702,7 @@ Se puede conectar usando dos o tres patas. En esta **figura** se muestra la cone
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-11.png)
 
 
-##### Sensor de efecto Hall
+#### Sensor de efecto Hall
 
 Los **sensores magnéticos** de [Efecto Hall](https://es.wikipedia.org/wiki/Efecto_Hall) permiten medir el campo magnético, pero también se pueden utilizar como detectores de campo magnético binario, mediante la detección de un umbral. Esto es lo que hace el **sensor KY003** que viene en el [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html) 
 
@@ -712,7 +712,7 @@ Se conecta usando **tres cables**, porque es un sensor activo, que necesita alim
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-13.png)
 
-#### Sensor de Infrarrojos
+### Sensor de Infrarrojos
 
 Los **sensores de infrarrojos** tienen dos partes: un emisor y un receptor. El emisor es un LED que emite luz infraroja en vez de visible. El detector es el que da la salida del sensor: se recibe infrarrojos o no. En el [tutorial 16 de Electrónica digital para makers](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-16:-Sensores-de-Infrarrojos-(IR)) utilizamos estos sensores para diferenciar del color blanco/negro así como detectar objetos cercanos
 
@@ -731,7 +731,7 @@ Se conecta usando **tres cables**, porque es un sensor activo, que necesita alim
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-16.png)
 
-## Etapa 1: Procesamiento externo
+# Etapa 1: Procesamiento externo
 
 El **pin de salida** del pulsador, interruptor o sensor que llega hasta nuestro circuito en la FPGA debe ser **digital**, y tener alguno de estos dos valores: **0** ó **1**. Por ello se debe colocar un **circuito adicional**, si fuese necesario, para **garantizar** que siempre llegan sólo estos **dos niveles**. Este es el objetivo de la etapa 1
 
