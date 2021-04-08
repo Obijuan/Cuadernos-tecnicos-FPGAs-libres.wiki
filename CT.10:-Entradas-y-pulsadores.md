@@ -16,7 +16,11 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ### Vídeo 2: La etapa física. Pulsadores y placas
 
-TODO
+* **Fecha**: 08-Abril-2021
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/j1BixPMFWGY/0.jpg)](https://www.youtube.com/watch?v=j1BixPMFWGY&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=48)
 
 ### Vídeo 3: Etapas 1 y 2. Procesado analógico. Pull-ups y Pull-downs
 
