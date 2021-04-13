@@ -24,7 +24,12 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ### Vídeo 3: Etapas 1 y 2. Procesado analógico. Pull-ups y Pull-downs
 
-TODO
+* **Fecha**: xx-Abril-2021
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
 
 ### Vídeo 4: Etapas 3 y 4: Sincronización y normalización
 
