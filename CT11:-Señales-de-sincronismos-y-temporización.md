@@ -13,5 +13,7 @@ Estos pulsos son nuestras señales mínimas que usamos para realizar temporizaci
 
 * test-01.ice: Medición de un tic generado manualmente. Se ve cómo viaje a través de 2 biestables. Se ve perfectamente cómo los biestables retrasan
 
+### Circuito sysclk/2 con dos biestables D en serie
+
 
 
