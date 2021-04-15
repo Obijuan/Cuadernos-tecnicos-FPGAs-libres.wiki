@@ -27,7 +27,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 
 | Numero  |  Título |
 |---|-----------------------------------------------|
-|   | Temporizaciones                               |
+|   | Señales de sincronismo y temporización        |
 |   | [I2C Esclavo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-I2C-Esclavo) |
 |   | I2C maestro |
 |   | Sensor capacitivo SPI CAP1188 |
