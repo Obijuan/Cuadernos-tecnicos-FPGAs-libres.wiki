@@ -15,5 +15,9 @@ Estos pulsos son nuestras señales mínimas que usamos para realizar temporizaci
 
 ### Circuito sysclk/2 con dos biestables D en serie
 
+* sysclk-div2.ice: Comprobado! Se genera señal de 6Mhz. Ocupa 4 LC (Sin el medidor)
+* sysclk-div2.ice: Comprobado! La misma señal de 6Mhz, pero ocupa 3 LC (sin el medidor)
+
+El siguiente elemento a crear es el biestable T del sistema. A partir de él conseguimos una señal de reloj del sistema con la frecuencia mitad (sysclk/2)
 
 
