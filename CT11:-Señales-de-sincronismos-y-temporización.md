@@ -20,4 +20,6 @@ Estos pulsos son nuestras señales mínimas que usamos para realizar temporizaci
 
 El siguiente elemento a crear es el biestable T del sistema. A partir de él conseguimos una señal de reloj del sistema con la frecuencia mitad (sysclk/2)
 
+Biestable T listo!
+
 
