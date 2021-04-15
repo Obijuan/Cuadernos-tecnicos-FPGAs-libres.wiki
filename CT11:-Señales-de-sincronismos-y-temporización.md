@@ -11,3 +11,7 @@ Estos pulsos son nuestras señales mínimas que usamos para realizar temporizaci
 * Circuito para experimentar: pulsador manual que genere varios tics que se van retrasando con biestables....
 * Con esa idea de retraso en la cabeza, generamos una señal de reloj que tenga un periodo de 2 ciclos de reloj. Como cada biestable introduce un retarde de 1 ciclo, para generar un retardo de 2 ciclos de reloj hay que colocar dos biestables en serie. Si eso lo metemos en un bucle espacial, en el que un biestable está a 1 y el otro a hacer, obtenemos una señal periódico cuyo periodo es 2 * Tclk. Es decir, que su frecuencia es la mitad que la del reloj del sistema: Tenemos un elemento que genera una señal divisor entre 2
 
+* test-01.ice: Medición de un tic generado manualmente. Se ve cómo viaje a través de 2 biestables. Se ve perfectamente cómo los biestables retrasan
+
+
+
