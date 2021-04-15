@@ -1,0 +1,13 @@
+(Borrador)(Ideas previas)
+
+* Partiendo desde la base, iremoss generando los componentes y señales necesarios para usarlos en otros circuitos: Divisores, señales de temporización de diferentes frecuencias, etc...
+
+El pulso más pequeño con el que podemos trabajar tiene una anchura de 1 ciclo de reloj del sistema. Es lo que llamamos un tic
+
+Estos pulsos son nuestras señales mínimas que usamos para realizar temporizaciones. Una forma fácil de obtener un "tic" para realizar experimentos es mediante el bloque button-tic, que genera un tic con cada pulsación de un botón
+
+* Primera idea: Efecto de los biestables: retrasar.  Retraso de un tic mediante un biestable D
+
+* Circuito para experimentar: pulsador manual que genere varios tics que se van retrasando con biestables....
+* Con esa idea de retraso en la cabeza, generamos una señal de reloj que tenga un periodo de 2 ciclos de reloj. Como cada biestable introduce un retarde de 1 ciclo, para generar un retardo de 2 ciclos de reloj hay que colocar dos biestables en serie. Si eso lo metemos en un bucle espacial, en el que un biestable está a 1 y el otro a hacer, obtenemos una señal periódico cuyo periodo es 2 * Tclk. Es decir, que su frecuencia es la mitad que la del reloj del sistema: Tenemos un elemento que genera una señal divisor entre 2
+
