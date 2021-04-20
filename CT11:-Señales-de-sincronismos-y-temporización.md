@@ -22,4 +22,6 @@ El siguiente elemento a crear es el biestable T del sistema. A partir de él con
 
 Biestable T listo!
 
+## Puerto serie
+
 
