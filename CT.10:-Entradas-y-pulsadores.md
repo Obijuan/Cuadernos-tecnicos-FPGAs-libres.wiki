@@ -49,9 +49,13 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ### Vídeo 6: Etapa 5: Antirrebotes
 
-TODO
+* **Fecha**: 08-Mayo-2021
 
-### Vídeo 7: Ejemplos de uso 
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/cvnKu6khC2E/0.jpg)](https://www.youtube.com/watch?v=cvnKu6khC2E&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=50)
+
+### Vídeo 7: Pulsadores: Ejemplos de uso 
 
 TODO
 
