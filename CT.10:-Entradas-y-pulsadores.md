@@ -1492,7 +1492,7 @@ El **vídeo** es también el mismo que el del ejemplo 12
 
 Para **utilizar** los interruptores y pulsadores fácilmente en nuestros circuitos usamos los bloques **button** que ya tienen incorporadas todas las **etapas de procesamiento**. A la salida nos devuelven la señal de estado
 
-(TODO: dibujo resumen con todos los tipos de bloques de botón creados)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/button-blocks.svg)
 
 ## Botones genéricos: Bloque button
 
