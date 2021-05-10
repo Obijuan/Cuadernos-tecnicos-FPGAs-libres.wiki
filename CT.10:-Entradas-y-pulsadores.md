@@ -1572,7 +1572,7 @@ Al apretar SW1 se enciende el LED0 y al apretar SW2 el LED1. Al soltar los pulsa
 
 ### Ejemplo 19: Conexión directa de un pulsador
 
-Para configurar un **pulsador+* que está **conectado directamente** a la FPGA, **sin circuitos externos**, basta con **activar** la resistencia de **pull-up interna** (pup = 1) y activar también la **NOT** (not = 1) para que la señal de estado sea de **lógica positiva**
+Para configurar un **pulsador** que está **conectado directamente** a la FPGA, **sin circuitos externos**, basta con **activar** la resistencia de **pull-up interna** (pup = 1) y activar también la **NOT** (not = 1) para que la señal de estado sea de **lógica positiva**
 
 En este ejemplo se conecta directamente un pulsador al **pin D0** y su estado se muestra por el LED0, de manera que al apretarlo se enciende el LED0 y al soltarlo se apaga
 
