@@ -600,7 +600,7 @@ En [el repositorio de las PCBprints](https://github.com/PCBPrints/PCbPrints) enc
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-8.png)
 
-Tiene un conector macho acodado que da acceso a los tres pines del interruptor. Típicamente utilizamos tres cables para su conexión. Sin embargo, también podemos utilzar **sólo dos**. La conexión a la **Alhambra II** se muestra en esta **foto**:
+Tiene un conector macho acodado que da acceso a los tres pines del interruptor. Típicamente utilizamos tres cables para su conexión. Sin embargo, también podemos utilizar **sólo dos**. La conexión a la **Alhambra II** se muestra en esta **foto**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-9.png)
 
