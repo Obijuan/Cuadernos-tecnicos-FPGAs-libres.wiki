@@ -1991,6 +1991,7 @@ Este escudo tiene **un LED**, un **altavoz**, tres sensores de luz (LDRs) y un p
 
 Cada vez que se aprieta el pulsador se emite un **pitido corto** y se cambia el **estado del LED**. También se muestra por los **8 LEDs** de la Alhambra II
 
+([41-Lalebot-shield3-01.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/41-Lalebot-shield3-01.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-30.png)
 
 Este es el **escenario**:
