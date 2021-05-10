@@ -1416,7 +1416,7 @@ Se ve claramente que **hay rebotes en el pulsador**. Luego volveremos a probar e
 
 Hemos comprobado que con este pulsador **hay rebotes**. Ahora vamos a obtener **más información** con el **analizador lógico**, para hacernos una idea de cuánto tiempo tarda en **estabilizarse la señal**. Usamos el **mismo escenario** que el del apartado anterior, y capturamos la señal del botón con el **Pulseview**
 
-Esta es la captura de una **pulsación rápida**. En el **tiempo 0** es cuando empiza la captura. En la **marca azúl** es cuando se recibe el primer flanco de subida en la tecla. Vemos que hay un **transitorio**, que acaba antes de llegar a **2ms**. En la parte final, al soltar la tecla, no se aprecia nada en esta imagen
+Esta es la captura de una **pulsación rápida**. En el **tiempo 0** es cuando empieza la captura. En la **marca azúl** es cuando se recibe el primer flanco de subida en la tecla. Vemos que hay un **transitorio**, que acaba antes de llegar a **2ms**. En la parte final, al soltar la tecla, no se aprecia nada en esta imagen
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-01-intro-4.png)
 
