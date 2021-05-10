@@ -462,7 +462,7 @@ Aquí se puede ver la shield conectada a la Alhambra II. El **pin analógico A0*
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/display-shield-2.png)
 
-Puedes encontrar más información sobre esta shield en estos enlaces: [Info 1](https://www.iberobotics.com/producto/shield-display-pantalla-lcd-16x2-teclado-compatible-arduino/) y [Info 2](https://www.prometec.net/lcd-keypad-shield/)
+Puedes encontrar más información sobre esta shield en estos enlaces: [Info 1](https://www.iberobotics.com/producto/shield-display-pantalla-lcd-16x2-teclado-compatible-arduino/) e [Info 2](https://www.prometec.net/lcd-keypad-shield/)
 
 #### Edubásica V2.0
 
