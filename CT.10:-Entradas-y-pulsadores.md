@@ -1375,7 +1375,7 @@ En esta **tabla** se resumen los valores de los **parámetros** para las diferen
 |---------------|----------|------|-------------|
 | Cable         | 0        | 0    | Todo desactivado. Usar con pulsadores con pull-down externo y sensores que proporcionan señal en lógica positiva |
 | Cable negado  | 0        | 1    | NOT activada. Usar con pulsadores con pull-up externo y sensores que proporcionan señal en lógica negativa |
-| Directa       | 1        | 1    | Pull-up interno y Not activads. Usar para la conexión directa de pulsadores, swithces y sensores que no tienen electrónica externa |
+| Directa       | 1        | 1    | Pull-up interno y Not activadas. Usar para la conexión directa de pulsadores, swithces y sensores que no tienen electrónica externa |
 
 La configuración con pull-up interno activado y NOT desactivada es la **directa negada**, pero no se usará porque los bloques que se conectan a partir de la etapa 4 suponen que la señal está normalizada a lógica positiva
 
