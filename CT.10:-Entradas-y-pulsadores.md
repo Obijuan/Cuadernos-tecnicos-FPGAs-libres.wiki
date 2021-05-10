@@ -2080,8 +2080,7 @@ Y por último, este es el vídeo del pulsador casero en funcionamiento:
 
 ## Conclusiones
 
-
-TODO
+La lectura de pulsadores ya no tiene secretos. Conocemos todo lo que ocurre en el proceso de lectura, a nivel de electrónica digital, y samos cómo se implementa utilizando sólo bloques de Icestudio
 
 
 # Autor
