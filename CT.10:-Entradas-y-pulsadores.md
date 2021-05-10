@@ -2071,11 +2071,14 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/5Zs_wcD0Re4/0.jpg)](https://www.youtube.com/watch?v=5Zs_wcD0Re4)
 
+## Pulsador casero
+
+Y por último, este es el vídeo del pulsador casero en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/vs8soAG8KrA/0.jpg)](https://www.youtube.com/watch?v=vs8soAG8KrA)
+
 ## Conclusiones
 
-Pulsador casero:
-
-https://www.youtube.com/watch?v=vs8soAG8KrA
 
 TODO
 
