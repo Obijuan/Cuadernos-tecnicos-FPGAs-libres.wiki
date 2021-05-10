@@ -1203,6 +1203,7 @@ endgenerate
 
 En este ejemplo se conectan **8 switches** a través de sus **8 resistencias de pull-up** y con **sincronización**. Su estado se muestra en los **LEDs**. Sólo se usan componentes de bus, por lo que el circuito se simplifica mucho
 
+([09-sync-x8-pull-up.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/09-sync-x8-pull-up.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-06-sync-09.png)
 
 Este es el **escenario** de pruebas. Se han usado **dos** bloques de **4 micro-switches** cada uno, conectados a la placa **Alhambra II** a través de los pines **D0** - **D7**. Su estado se muestra por los **LEDs**
