@@ -1400,7 +1400,7 @@ Para **comprobar los rebotes** de los pulsadores podemos utilizar un circuito mu
 
 La **señal input** se saca también por el **pin D0** para medirla con un **analizador lógico externo**
 
-El **escenario** se muestra en esta imagen. El pulsador está conectado en el *pin D13**. En el **D0** está conectado el **canal 0** del **analizador lógico**:
+El **escenario** se muestra en esta imagen. El pulsador está conectado en el **pin D13**. En el **D0** está conectado el **canal 0** del **analizador lógico**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-01-intro-3.png)
 
