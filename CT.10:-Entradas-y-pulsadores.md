@@ -344,7 +344,7 @@ También se puede conectar usando el **cable estándar de 3 hilos**
 
 #### PCB comercial: PiGrrl Gamepad
 
-El [PiGrrl Gamepad PCB](https://tienda.bricogeek.com/varios/1065-pigrrl-gamepad-pcb-4-botones.html) es un circuito impreso en el que hay que soldar **4 pulsadores** y un conector de **6 pines macho**. Se pueden los **cuatro micro-pulsadores** compatibles que se quieran. En esta placa se han soldado **4 pulsadores de goma**
+El [PiGrrl Gamepad PCB](https://tienda.bricogeek.com/varios/1065-pigrrl-gamepad-pcb-4-botones.html) es un circuito impreso en el que hay que soldar **4 pulsadores** y un conector de **6 pines macho**. Se pueden usar los **cuatro micro-pulsadores** compatibles que se quieran. En esta placa se han soldado **4 pulsadores de goma**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-14.png)
 
