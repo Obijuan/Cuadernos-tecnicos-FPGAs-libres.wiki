@@ -869,6 +869,7 @@ SB_IO
 
 En este ejemplo se configura la **resistencia de pull-up interna** asociada al pin de entrada **D0**. En el pin D0 se conecta un **pulsador** directamente. La salida del bloque pull-up se saca por el **LED0** para ver el estado del pulsador
 
+([01-pull-up-x1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/01-pull-up-x1.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-03-pull-up-x01.png)
 
 Mientras el pulsador NO esté apretado, el LED0 estará encendido. Al apretar el pulsador, el LED0 se apaga, y al soltarlo se vuelve a encender. Debido al pull-up, el pulsador está funcionando con **lógica inversa** (1-no apretado, 0 apretado)
