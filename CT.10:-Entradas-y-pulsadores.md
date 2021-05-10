@@ -898,6 +898,7 @@ Si a partir de este ejemplo queremos probar el **pulsador externo** del ejemplo 
 
 Los bloques pull-up son especiales: su **entrada pin** tiene que estar conectada a un **pin de entrada** de la FPGA. Si se conecta a algún elemento activo, como por ejemplo una puerta NOT, obtendremos el **mensaje de error** que vemos en este **pantallazo**
 
+([03-pull-up-x1-error.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/03-pull-up-x1-error.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-06-pull-up-x01.png)
 
 El **texto del mensaje** se pone a continuación, para que pueda ser indexado en los buscadores:
