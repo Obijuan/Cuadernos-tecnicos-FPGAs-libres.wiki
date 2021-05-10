@@ -702,7 +702,7 @@ Se puede conectar usando dos o tres patas. En esta **figura** se muestra la cone
 
 Los **sensores de inclinación** de un bit se activan cuando se alcanza un **determinado ángulo**. Si la inclinación supera o iguala ese ángulo, se activa. De lo contrario permanece a 0. Este tipo de sensores se construye situando **dos elementos metálicos fijos** dentro de una carcasa, junto a otro **elemento móvil** que se mueve con la inclinación. En una posición el elemento móvil conecta los otros dos elementos metálicos. En la otra posición NO
 
-Como elementos móviles se utilizan **esferas metálicas** o **mercurio**
+Como elementos móviles se utilizan **esferas metálicas** o de **mercurio**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-06.png)
 
