@@ -502,7 +502,7 @@ Los pulsadores van conectados **directamente** a los pines de la FPGA. En el Fen
 
 ### Pulsadores capacitivos
 
-Los **pulsadores capacitivos** no tienen partes mecánicas, por lo que tienen una mayor duración. Un ejemplo de pulsador capacitivo es el [modelo AT42QT1010 de Adafruit](https://www.adafruit.com/product/1374). Al colocar el dedo sobre el pulsador su **salida** se pone a **1** y al dejar de haber contacto se pone a **0**. En su parte superior dispone de un **LED** que muestra el estado
+Los **pulsadores capacitivos** no tienen partes mecánicas, por lo que su duración es mayor. Un ejemplo de pulsador capacitivo es el [modelo AT42QT1010 de Adafruit](https://www.adafruit.com/product/1374). Al colocar el dedo sobre el pulsador su **salida** se pone a **1** y al dejar de haber contacto se pone a **0**. En su parte superior dispone de un **LED** que muestra el estado
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/capacitivo-AT42QT1010-1.png)
 
