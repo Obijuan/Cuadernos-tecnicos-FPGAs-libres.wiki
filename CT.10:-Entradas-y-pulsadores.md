@@ -1680,6 +1680,7 @@ Los pulsadores de la **placa Alhambra II**, SW1 y SW2, incorporan resistencias d
 
 En este ejemplos se muestra el estado de los **pulsadores SW1** y **SW2** en los **LEDs 0** y **1** respectivamente utilizando el bloque **button-x02** con sus valores por defecto
 
+([24-Alhambra-II-01-leds.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/24-Alhambra-II-01-leds.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-01.png)
 
 ### Ejemplo 25: Pulsadores y sonido
