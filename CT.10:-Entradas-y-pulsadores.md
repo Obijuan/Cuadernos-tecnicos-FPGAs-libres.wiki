@@ -1806,6 +1806,7 @@ Y en este **vídeo** se muestra su **funcionamiento**:
 
 En este ejemplo probamos los **7 botones** del Arduino Joystick Shield. Este es el **escenario**:
 
+([31-Arduino-Joystick-02.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/31-Arduino-Joystick-02.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-12.png)
 
 Cada vez que se aprieta un botón se cambia de estado su LED correspondiente (0-6) y se emite un pitido corto. El LED7 se enciendie siempre que haya un botón apretado (cualquiera de los siete). Este es el **circuito**: 
