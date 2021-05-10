@@ -1395,6 +1395,7 @@ La **etapa de antirrebotes** se encarga de limpiar estas oscilaciones y obtener 
 
 Para **comprobar los rebotes** de los pulsadores podemos utilizar un circuito muy sencillo: Un **contador**. La señal que llega del **pulsador**, tras pasar por las **etapas 2**,**3** y **4**, se introduce por un **detector de flancos** y se lleva a la **entrada cnt** del contador. De esta forma, cada vez que llega un **flanco de subida** por la señal del pulsador **el contador se incrementa en 1**. Y por los **LEDs** podemos ver **cuántos rebotes han llegado**
 
+([13-debouncer-counter.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/13-debouncer-counter.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-01-intro-2.png)
 
 La **señal input** se saca también por el **pin D0** para medirla con un **analizador lógico externo**
