@@ -1369,7 +1369,7 @@ En este **vídeo** se muestra el funcionamiento
 
 Cualquier pulsador, switch o sensor lo podemos leer de forma genérica conectando los bloques de las **etapas 2**,**3** y **4**, y configurando adecuadamente los **parámetros pull-up** y **not**. El primero activa el pull-up interno y el segundo añade una Not para **normalizar la señal** y que sea de **lógica positiva**
 
-En esta **tabla** se resumen los valores de los **parámetros** para las difentes configuraciones:
+En esta **tabla** se resumen los valores de los **parámetros** para las diferentes configuraciones:
 
 | Configuración | Pull-up  | NOT  | Descripción |
 |---------------|----------|------|-------------|
