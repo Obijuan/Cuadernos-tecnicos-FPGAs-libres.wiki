@@ -1614,9 +1614,10 @@ El **escenario** es exactamente el mismo que el del [ejemplo 10](https://github.
 
 Ejemplo de conexión directa de 8 switches. Sus señeles de estado se muestran por los LEDs 0 - 7
 
+([21-button-direct-x8.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/21-button-direct-x8.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/button_direct-06.png)
 
-El escenario y el vídeo son los mismos que los del [Ejemplo 16](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#ejemplo-16-conexi%C3%B3n-de-8-switches)  
+El escenario y el vídeo son los mismos que los del [Ejemplo 16](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#ejemplo-16-conexi%C3%B3n-de-8-switches)   
 
 ## Botones con salida tic  
 
