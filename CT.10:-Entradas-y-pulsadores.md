@@ -1305,6 +1305,7 @@ El circuito del ejemplo 10 tiene la ventaja de ser **muy general**. Nos sirve pa
 
 Los **pulsadores** de la placa **Alhambra II** tienen un **pull-down externo**, y funcionan con **lógica positiva**. Usando este circuito general los conectamos asignando los valores **pull-up=0** y **not=0**. Es decir, sin pull-up interno y sin puerta NOT 
 
+([11-not-wire-x1-Alhambra-II.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/11-not-wire-x1-Alhambra-II.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x12.png)
 
 El **escenario** está compuesto sólo por la placa Alhambra II. Al apretar **SW1** se enciende el **LED0** y al soltarlo se apaga. Pero si ahora queremos conectar el pulsador del ejemplo 10, sólo hay que cambiar los parámetros a 1 (pull-up=1, not=1)
