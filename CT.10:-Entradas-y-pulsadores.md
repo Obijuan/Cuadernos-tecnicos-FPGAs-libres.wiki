@@ -1842,6 +1842,7 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 En este ejemplo se utiliza el bloque **button-tic** para cambiar el estado de los LEDs con **cada pulsación**. Los LEDs se encienden siguiente la **secuencia** Verde, Amarillo y Rojo
 
+([33-Edubasica-02.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/33-Edubasica-02.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-15.png)
 
 En este **vídeo** se muestra el **funcionamiento**:
