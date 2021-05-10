@@ -1953,6 +1953,7 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 Los tres pulsadores se usan para determinarl el color (rojo, azul, verde). Este canal de color se saca bien por los LEDs tri-color o bien por los LEDs de la Alhambra II en función del estado de los dos switches de la placa
 
+([39-Lalebot-shield1-02.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/39-Lalebot-shield1-02.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-24.png)
 
 En este **vídeo** se muestra el **funcionamiento**:
