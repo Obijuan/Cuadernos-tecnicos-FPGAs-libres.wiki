@@ -1303,7 +1303,7 @@ Y en este **vídeo** se muestra en funcionamiento
 
 El circuito del ejemplo 10 tiene la ventaja de ser **muy general**. Nos sirve para **conectar cualquier tipo** de pulsador: **Conexión directa** o pulsadores con **pull-down** o **pull-up externas**. Lo único que hay que hacer es cambiar el **valor** de los **parámetros pull-up** y **not**
 
-Los **pulsadores** de la placa **Alhambra II** tienen un **pull-down externo**, y funcionan con **lógica positiva**. Usanto este circuito general los conectamos asignando los valores **pull-up=0** y **not=0**. Es decir, sin pull-up interno y sin puerta NOT 
+Los **pulsadores** de la placa **Alhambra II** tienen un **pull-down externo**, y funcionan con **lógica positiva**. Usando este circuito general los conectamos asignando los valores **pull-up=0** y **not=0**. Es decir, sin pull-up interno y sin puerta NOT 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x12.png)
 
