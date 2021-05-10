@@ -1791,6 +1791,7 @@ Todos los pulsadores están **conectados directamente** a los **pines Dx**, **SI
 
 Ejemplo "Hola mundo" de puesta en marcha. Cada vez que se aprieta el **botón A** se encienden **TODOS los LEDs**. Mediante el bloque **Copy-8** de la colección iceWires se copia la **señal de estado** del pulsador y se **replica** en un **bus de 8 bits** de salida que se lleva a los 8 LEDs
 
+([30-Arduino-Joystick-01.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/30-Arduino-Joystick-01.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-11.png)
 
 Este es el **escenario**. Se tiene la **placa Alhambra II** a la que se le ha colocado encima el **escudo Funduino**
