@@ -1771,7 +1771,7 @@ Con las **teclas arriba** y **abajo** se mueve un LED verticalmente en la barra 
 
 Con cada pulsación de la tecla se emite un pitido corto. Para la lectura de los botones se usa el bloque **button-direct-tic-x04**. Por la **salida s** se tiene un bus con las **señales de estado** de los **4 pulsadores**. Las señales correspondientes a las teclas derecha/izquierda son las que se usan para el control del brillo
 
-La **salida press** es un bus con los **tics** emitidos por cada tecla al apretarse. Los tics correspondientes a las teclas arriba/abajo son los que se usan para incrementar/decrementar el registro que da la ***posición** del LED en la barra (0-7)
+La **salida press** es un bus con los **tics** emitidos por cada tecla al apretarse. Los tics correspondientes a las teclas arriba/abajo son los que se usan para incrementar/decrementar el registro que da la **posición** del LED en la barra (0-7)
 
 En este **vídeo** se puede ver el **funcionamiento**:
 
