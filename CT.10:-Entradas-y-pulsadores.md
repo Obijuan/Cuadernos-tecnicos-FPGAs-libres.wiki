@@ -1970,6 +1970,7 @@ Este escudo tiene **dos LEDs**, uno verde y otro rojo, un **zumbador** y un **pu
 
 Cada vez que se aprieta el pulsador se emite un **pitido corto** y se cambia de estado los **dos LEDs** rojo y verde
 
+([40-Lalebot-shield2-01.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/40-Lalebot-shield2-01.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-26.png)
 
 Este es el **escenario**:
