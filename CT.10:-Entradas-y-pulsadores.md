@@ -492,7 +492,7 @@ En esta **foto** se muestra la **Echidna shield** conectada a la **Alhambra II**
 
 #### Fenderino Guitar Shield
 
-El [Fenderino Guitar Shield](https://abierto.cc/shop/product/30868/fenderino-guitar-shield-without-arduino-board/) tiene forma de **guitarra** y dispone de **8 pulsadores**, un **interruptor** de 3 posiciones, 4 **LEDs**, un **potenciómetro** y un **zumbador**. El essquema completo está disponible en [este repositorio de github](https://github.com/abierto-cc/fenderino)
+El [Fenderino Guitar Shield](https://abierto.cc/shop/product/30868/fenderino-guitar-shield-without-arduino-board/) tiene forma de **guitarra** y dispone de **8 pulsadores**, un **interruptor** de 3 posiciones, 4 **LEDs**, un **potenciómetro** y un **zumbador**. El esquema completo está disponible en [este repositorio de github](https://github.com/abierto-cc/fenderino)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/fenderino-guitar-01.png)
 
