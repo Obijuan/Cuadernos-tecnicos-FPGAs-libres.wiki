@@ -1033,7 +1033,7 @@ Asumiemos que las capturas se realizan siempre en **Flanco de subida del reloj**
 
 ## Señales estables
 
-Las señales digital **no cambian** de valor **instantaneamente** sino que tardan un tiempo. Durante este tiempo las tensiones van desde la del estado inicial hasta la del estdo final. Mientras la señal tiene estos **valores intermedios** se trata de una **señal INDEFINIDA**. El hardware no sabe si es un 0 ó un 1. Sólo al cabo de un determinado tiempo la señal pasa a tener un **valor ESTABLE**
+Las señales digitales **no cambian** de valor **instantaneamente** sino que tardan un tiempo. Durante este tiempo las tensiones van desde la del estado inicial hasta la del estdo final. Mientras la señal tiene estos **valores intermedios** se trata de una **señal INDEFINIDA**. El hardware no sabe si es un 0 ó un 1. Sólo al cabo de un determinado tiempo la señal pasa a tener un **valor ESTABLE**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-02-senales-estables.png)
 
