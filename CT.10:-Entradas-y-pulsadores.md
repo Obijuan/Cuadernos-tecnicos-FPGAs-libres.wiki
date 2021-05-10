@@ -1938,6 +1938,7 @@ Tiene un total de **3 pulsadores** y **2 switches**, que van **conectados direct
 
 Este es el ejemplo "Hola mundo" para probar el **pulsador** y los **LEDs**. Cada vez que se aprieta el botón se encienden **los 2 Tri-LEDs** con el **color verde**
 
+([38-Lalebot-shield1-01.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/38-Lalebot-shield1-01.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-22.png)
 
 Este es el escenario: la shield-1 sobre **la placa maestra** conectada a la **Alhambra II**:
