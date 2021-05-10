@@ -1354,6 +1354,7 @@ endgenerate
 
 En este ejemplo se amplía el circuito del [ejemplo 9](#ejemplo-9-8-switches-con-pull-up-y-sincronizaci%C3%B3n), en el que **se conectan 8 switches** a los 8 LEDs. Se añade un **bloque Not-wire-x8** de **8 bits** para que todas las señales sean ahora de **lógica positiva**
 
+([12-not-wire-x8-swithces.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/12-not-wire-x8-swithces.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-02-not-wire-x8-3.png)
 
 El escenario es el mismo que el del [ejemplo 9](#ejemplo-9-8-switches-con-pull-up-y-sincronizaci%C3%B3n): Se han usado **dos** bloques de **4 micro-switches** cada uno, conectados a la placa **Alhambra II** a través de los pines **D0** - **D7**. Su estado se muestra por los **LEDs**
