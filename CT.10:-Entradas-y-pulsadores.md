@@ -1004,6 +1004,7 @@ El **escenario** de prueba y el **vídeo** son los mismos que los del [ejemplo 4
 
 Conectamos un **array de 4 micro-interruptores** activando sus cuatro pull-ups mediante el **bloque pull-up-x4**
 
+([06-pull-up-x4-switches.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/06-pull-up-x4-switches.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-13-pull-up-x04.png)
 
 Este es el **escenario** de prueba. Se ha colocado el **array de micro-switches** en una **protoboard**, y se han conectado los 4 micro-switches a la placa Alhambra-II, por los pines **D3** - **D0**
