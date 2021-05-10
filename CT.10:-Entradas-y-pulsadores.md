@@ -1605,6 +1605,7 @@ Las versiones de varios bits se implementan colocando en **paralelo** bloques **
 
 En este ejemplo se conecta directamente un pulsador al **pin D0** y su estado se muestra por el **LED0**, de manera que al apretarlo se enciende el LED0 y al soltarlo se apaga
 
+([20-button-direct-x1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/20-button-direct-x1.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/button_direct-05.png)
 
 El **escenario** es exactamente el mismo que el del [ejemplo 10](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#ejemplo-10-probando-el-bloque-not-wire-x1), así como el **vídeo** de funcionamiento
