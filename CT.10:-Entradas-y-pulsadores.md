@@ -1687,7 +1687,7 @@ En este ejemplos se muestra el estado de los **pulsadores SW1** y **SW2** en los
 
 Al apretar el **pulsador SW1** se emite un **pitido corto** de **50ms**. Se utiliza el bloque **button-tic** que emite un tic por **press** al pulsar el botón. Con el **pulsador SW2** suena otro pitido, que dura mientras el pulsador esté presionado, y se detiene al soltarlo. Se utiliza la **señal de estado** del bloque **button**
 
-([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/25-Alhambra-II-02-sonidos.ice))  
+([25-Alhambra-II-02-sonidos.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/25-Alhambra-II-02-sonidos.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-02.png)
 
 Este es el **escenario**. Hay **dos zumbadores** conectados a los pines **D0** y **D1**
