@@ -1463,6 +1463,7 @@ El **escenario** es el mismo que el del  [Ejemplo 10](#ejemplo-10-probando-el-bl
 
 Para **comprobar** que efectivamente **los rebotes han desaparecido**, usamos el circuito del [Ejemplo 13](#ejemplo-13-circuito-detector-de-rebotes), pero añadiendo el **antirrebotes**. Además, por los **pines D0** y **D1** se sacan respectivamente la señal sin procesar (con rebotes) y la **señal de estado** (sin rebotes), para compararlas
 
+([15-debouncer-counter-2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/15-debouncer-counter-2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-02-debouncer-x1-04.png)
 
 El **escenario** es similar al del [Ejemplo 13](#ejemplo-13-circuito-detector-de-rebotes), pero ahora están conectados los **canales 0** y **1** del analizador
