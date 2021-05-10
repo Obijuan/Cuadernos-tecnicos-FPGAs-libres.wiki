@@ -440,7 +440,7 @@ Hay muchas **shields** para **Arduino UNO** que incluyen pulsadores, además de 
 
 La [Arduino Joystick shield](https://tienda.bricogeek.com/shields-arduino/839-arduino-joystick-shield.html) tiene un **joystick** con dos **potenciómetros analógicos** y pulsador central, **cuatro pulsadores** con los controles arriba/abajo/izquierda/derecha y **dos pulsadores adicionales**. Un total de **7 pulsadores**: A, B, C, D, E, F y J
 
-En este dibujo se muestra los **pines de conexión**. Los **pulsadores** se conectan a las **entradas digitales Dx**, y los **ejes X,Y** del joystick a las **entradas analógicas A0** y **A1** respectivamente
+En este dibujo se muestran los **pines de conexión**. Los **pulsadores** se conectan a las **entradas digitales Dx**, y los **ejes X,Y** del joystick a las **entradas analógicas A0** y **A1** respectivamente
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Joystick-1.png)
 
