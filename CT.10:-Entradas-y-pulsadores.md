@@ -1762,6 +1762,7 @@ Y en este **vídeo** se muestra su **funcionamiento**:
 
 En este ejemplo probamos los **4 botones** del GamePad. Los conectamos a los **pines D0-D3** de la Alhambra II, y un **zumbador** al pin **D13**. Este es el **escenario**:
 
+([29-Gamepad-02.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/29-Gamepad-02.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-10.png)
 
 Con las **teclas arriba** y **abajo** se mueve un LED verticalmente en la barra de LEDs. Una posición con cada pulsación. Con los botones **izquierda/derecha** se decrementa o incrementa la **intensidad del LED**. Este control se hace mediante tiempo: cuanto más tiempo esté apretada la tecla mayor será el cambio de brillo
