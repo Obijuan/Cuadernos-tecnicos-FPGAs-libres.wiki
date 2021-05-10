@@ -1879,6 +1879,7 @@ En este **vídeo** se muestra el **funcionamiento**:
 
 Con el **pulsador 1** se cambia el color mostrado en el LED tri-color: Rojo, Azul y Verde. Con el **pulsador 2** se enciende el siguiente LED en la secuencia: Rojo, amarillo y verde. Al apretar cualquiera de los pulsadores se emite un **pitido corto**
 
+([35-Edchina-02.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/35-Edchina-02.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-18.png)
 
 En este **vídeo** se muestra el **funcionamiento**:
