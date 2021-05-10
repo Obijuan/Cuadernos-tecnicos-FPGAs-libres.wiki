@@ -1863,6 +1863,7 @@ Tiene **dos pulsadores** con **resistencias de pull-down**, en los pines D2 y D3
 
 Este es el ejemplo "Hola mundo" para probar un **pulsador** y los **LEDs**. Cada vez que se aprieta el botón se encienden **los 3 LEDs a la vez**: Rojo, amarillo y verde
 
+([34-Edchina-01.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/34-Edchina-01.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/App-16.png)
 
 Este es el escenario: Una **Edchina** conectada a la **Alhambra II**:
