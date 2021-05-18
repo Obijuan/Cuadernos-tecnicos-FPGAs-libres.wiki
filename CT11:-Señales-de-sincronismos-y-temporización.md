@@ -28,4 +28,10 @@ Tanto el gtkterm como el scriptcommunicator funcionan con una velocidad serie de
 
 El transmisor más básico es uno formado por dos biestables D en serie. El primero es el biestable de Línea, que contiene inicialmente un 1. El segundo contiene el bit de start (0). Por el bit de start llegan una constante "1". Si usamos biestables D del sistema al arrancar la FPGA se realiza el envío
 
+El transmisor serie final está disponible en la colección iceSerial: sys-serial-tx
+
+## Icerok a 12Mbps
+
+
+
 
