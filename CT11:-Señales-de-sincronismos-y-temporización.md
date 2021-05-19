@@ -32,6 +32,6 @@ El transmisor serie final está disponible en la colección iceSerial: sys-seria
 
 ## Icerok a 12Mbps
 
-
+El elemento básico de partida es el contador de 1 bit (antiguo biestable T). Es un elemento que cambia su bit cuando por su entrada se recibe un tic: **counter-x1**.  Se construye a partir de un **registro de 1 bit** y una **puerta Not**
 
 
