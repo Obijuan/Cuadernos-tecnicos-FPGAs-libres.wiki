@@ -34,4 +34,5 @@ El transmisor serie final está disponible en la colección iceSerial: sys-seria
 
 El elemento básico de partida es el contador de 1 bit (antiguo biestable T). Es un elemento que cambia su bit cuando por su entrada se recibe un tic: **counter-x1**.  Se construye a partir de un **registro de 1 bit** y una **puerta Not**
 
+Otro elmento básico es el width, que genera un pulso de N tics de anchura. Vamos a comenzar por el más basico: width-x2: Generar un tic de 2 bits de anchura. Se implementa con la or del tic actual y un tic retrasado: **width-x2**
 
