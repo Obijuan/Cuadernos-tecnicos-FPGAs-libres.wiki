@@ -62,6 +62,7 @@ En el caso de la placa Alhambra II, el reloj es de **12Mhz**, por lo que cada ci
 
 Todo empieza en el **ciclo 0**. Una vez que la FPGA se ha configurado, arranca el ciclo 0 y nuestro circuito empieza a funcionar. Los biestables tendrán sus valores de inicialización listo a partir de este ciclo
 
+En esta figura vemos lo que ocurre con dos señales en los **primeros cuatro ciclos de reloj**. Las señales están inicializadas desde el ciclo 0, y van cambiando sus valores. El primer flanco de subida llega al finalizar el **ciclo 0** y comenzar el **1**
 
 TODO
 * Explicación de los primeros ciclos... 
