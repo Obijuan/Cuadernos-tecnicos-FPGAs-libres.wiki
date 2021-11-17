@@ -50,9 +50,19 @@ Las **señales del sistema** son aquellas que tienen **frecuencias cercanas** a 
 
 Hay una señal que hemos usado muchísimo: **el tic**. Es una señal del sistema que tiene una anchura de **1 ciclo**. Esta señal mínima la usamos para representar **un evento**, como por ejemplo la **pulsación de un botón**, la **llegada de un byte** por el puerto serie, la **orden de escritura** en una memoria...
 
+TODO
+
 (Dibujo)
 * Reloj sistema:  4 ciclos. Dos señales: una de anchura 2, otra es un tic
+* Descripción del dibujo
 
+* Pulso inicial (Tic de arranque) (Señal de arranque)
+  * Tic generado en el primer ciclo de funcionamiento de la FPGA.
+  * Señal más sencilla que podemos generar
+  * Dibujo de la señal
+  * Circuito de generación
+  * Descripción del bloque (start-1-0... o le pongo otro nombre?)
+  
 
 
 TODO
