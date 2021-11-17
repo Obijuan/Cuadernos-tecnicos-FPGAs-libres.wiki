@@ -37,6 +37,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
+* [Arranque del circuito: Ciclo 0](#arranque-del-circuito-ciclo-0)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
