@@ -64,6 +64,14 @@ Todo empieza en el **ciclo 0**. Una vez que la FPGA se ha configurado, arranca e
 
 En esta figura vemos lo que ocurre con dos señales en los **primeros cuatro ciclos de reloj**. Las señales están inicializadas desde el ciclo 0, y van cambiando sus valores. El primer flanco de subida llega al finalizar el **ciclo 0** y comenzar el **1**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/intro-02.png)
+
+La señal superior es una señal para **inicializar circuitos** (señal de reset). En el **ciclo 0 está activa** (1) y luego se pone a **0** en el **resto de ciclos**
+
+La señal inferior emite un `tic` en el ciclo 2 para arrancar otro circuito
+
+En este Cuaderno técnico aprenderemos a generar señales como estas, que se usan para inicializar y arrancar otros circuitos. La clave para trabajar con señales del sistema desde el **ciclo 0** es **medirlas** y **visualizarlas** 
+
 TODO
 * Explicación de los primeros ciclos... 
 * Pulso inicial (Tic de arranque) (Señal de arranque)
