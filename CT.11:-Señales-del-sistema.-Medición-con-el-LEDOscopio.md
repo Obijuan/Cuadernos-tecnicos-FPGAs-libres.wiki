@@ -48,7 +48,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
 
 Las **señales del sistema** son aquellas que tienen **frecuencias cercanas** a la del **reloj del sistema** y que usamos para gobernar a otros circuitos. La unidad del tiempo es el **ciclo**
 
-Hay una señal que hemos usamo muchísimo: **el tic**. Es la señal del sistema que tiene una anchura de **1 ciclo**. Es una señal mínima que usamos para representar **un evento**, como por ejemplo la pulsación de un botón, la llegada de un byte por el puerto serie, la orden de escritura en una memoria...
+Hay una señal que hemos usamo muchísimo: **el tic**. Es una señal del sistema que tiene una anchura de **1 ciclo**. Esta señal mínima la usamos para representar **un evento**, como por ejemplo la **pulsación de un botón**, la **llegada de un byte** por el puerto serie, la **orden de escritura** en una memoria...
 
 
 
