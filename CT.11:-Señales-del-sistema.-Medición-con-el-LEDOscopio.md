@@ -73,8 +73,9 @@ La señal inferior emite un `tic` en el ciclo 2 para arrancar otro circuito
 
 En este Cuaderno técnico aprenderemos a generar señales como estas, que se usan para inicializar y arrancar otros circuitos. La clave para trabajar con señales del sistema desde el **ciclo 0** es **medirlas** y **visualizarlas** 
 
+# LEDOscopio
+
 TODO
-* Explicación de los primeros ciclos... 
 * Pulso inicial (Tic de arranque) (Señal de arranque)
   * Tic generado en el primer ciclo de funcionamiento de la FPGA.
   * Señal más sencilla que podemos generar
