@@ -76,6 +76,10 @@ En este Cuaderno técnico aprenderemos a generar señales como estas, que se usa
 
 # LEDOscopio
 
+Las FPGAs nos permiten diseñar cualquier circuito digital. Dado que el **hardware** funciona **en paralelo**, podemos crear circuitos para **realizar mediciones** y añadirlos a nuestros diseños. El **LEDOscopio** es un analizador lógico extremadamente simple, que nos permite observar **unos pocos ciclos** de una señal en los **LEDs**
+
+(Dibujo bloques LEDOscopios)
+
 TODO
 * Pulso inicial (Tic de arranque) (Señal de arranque)
   * Tic generado en el primer ciclo de funcionamiento de la FPGA.
