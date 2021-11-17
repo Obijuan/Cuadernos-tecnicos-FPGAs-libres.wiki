@@ -54,6 +54,8 @@ En esta figura vemos el estado de dos señales durante 5 ciclos de reloj, desde 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/intro-01.png)
 
+No podemos medir nada menor a un ciclo (es nuestra resolución temporal). Trabajar en ciclos tiene la ventaja de que nos da igual la velocidad real. El circuito para generar un pulso de una anchura determinada (en ciclos) será el mismo para cualquier placa, con independencia de la frecuencia de su reloj
+
 TODO
 * Descripción del dibujo
 * Pulso inicial (Tic de arranque) (Señal de arranque)
