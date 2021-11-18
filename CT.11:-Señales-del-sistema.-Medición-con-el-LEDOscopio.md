@@ -84,9 +84,10 @@ Empezaremos por el **LEDOscopio más simple**: Uno que muestra los primeros **4 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/LEDoscopio-01.png)
 
-(Dibujo bloques LEDOscopios)
 
 TODO
+* Prueba del LEDoscopio con un contador de 2 bits
+* ¿Prueba con una constante a 1? 
 * Pulso inicial (Tic de arranque) (Señal de arranque)
   * Tic generado en el primer ciclo de funcionamiento de la FPGA.
   * Señal más sencilla que podemos generar
