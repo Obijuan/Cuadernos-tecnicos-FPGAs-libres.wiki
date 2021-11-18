@@ -78,9 +78,9 @@ En este Cuaderno técnico aprenderemos a generar señales como estas, que se usa
 
 Las FPGAs nos permiten diseñar cualquier circuito digital. Dado que el **hardware** funciona **en paralelo**, podemos crear circuitos para **realizar mediciones** y añadirlos a nuestros diseños. El **LEDOscopio** es un analizador lógico extremadamente simple, que nos permite observar **unos pocos ciclos** de una señal en los **LEDs**
 
-(Indicar la colección)
+Se encuentra en la [colección iceLedoscope](https://github.com/FPGAwars/iceLedoscope). Y hay de varios tipos
 
-Empezaremos por el LEDOscopio más simple: Uno que muestra los primeros **4 ciclos** de la señal, en 4 LEDs
+Empezaremos por el **LEDOscopio más simple**: Uno que muestra los primeros **4 ciclos** de la señal, en 4 LEDs
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/LEDoscopio-01.png)
 
