@@ -75,7 +75,7 @@ Este es un **esquema simplificado** del **interior** de un **PIO**. Hay más cos
 
 ### Configuración como pin de entrada
 
-Para que el **pin** se configure como **entrada**, hay que **desconectar dount** (levantar el puente levadizo) poniendo **oe** a **0**. Todos los bits que lleguen por el pin accederán a nuestros circuitos a través de **din**
+Para que el **pin** se configure como **entrada**, hay que **desconectar dout** (levantar el puente levadizo) poniendo **oe** a **0**. Todos los bits que lleguen por el pin accederán a nuestros circuitos a través de **din**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT3-Pines-ES/pines-io-07.png)
 
