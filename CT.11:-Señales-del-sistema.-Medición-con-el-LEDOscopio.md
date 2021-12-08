@@ -88,7 +88,12 @@ Empezaremos por el **LEDOscopio más simple**: Uno que muestra los primeros **4 
 TODO
 * Prueba del LEDoscopio con un contador de 2 bits
 * ¿Prueba con una constante a 1? 
-* Pulso inicial (Tic de arranque) (Señal de arranque)
+
+# Start: Señales de arranque
+
+
+## TODO
+  * Tic inicial
   * Tic generado en el primer ciclo de funcionamiento de la FPGA.
   * Señal más sencilla que podemos generar
   * Dibujo de la señal
