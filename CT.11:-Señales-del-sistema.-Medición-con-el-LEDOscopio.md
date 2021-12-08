@@ -39,6 +39,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
 * [Introducción](#introducci%C3%B3n)  
 * [Arranque del circuito: Ciclo 0](#arranque-del-circuito-ciclo-0)  
 * [LEDOscopio](#ledoscopio)  
+* [Start: Señales de arranque](#start-se%C3%B1ales-de-arranque)  
 * TODO
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
