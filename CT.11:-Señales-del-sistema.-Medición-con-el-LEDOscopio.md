@@ -135,7 +135,9 @@ La señal **no constante** más básica que se puede generar la denominamos **se
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-04.png)
 
-Se denomina **señal de start** porque nos sirve para **inicializar** o **arrancar** otros circuitos. Es una señal muy básico pero **MUY IMPORTANTE**. ¿Cómo podemos generar una señal así?. Utilizando los **elementos fundamentales** de los circuitos digitales: un **biestable D** y un **bit constante**.  Los biestables D tienen la **propiedad** de **mantener el valor durante un ciclo de reloj** y luego captura el nuevo valor que llegue por su entrada. Esta operación la repiten en cada ciclo de reloj del sistema
+Se denomina **señal de start** porque nos sirve para **inicializar** o **arrancar** otros circuitos. Es una señal muy básico pero **MUY IMPORTANTE**  
+
+¿Cómo podemos generar una señal así?. Utilizando los **elementos fundamentales** de los circuitos digitales: un **biestable D** y un **bit constante**.  Los biestables D tienen la **propiedad** de **mantener el valor durante un ciclo de reloj** y luego captura el nuevo valor que llegue por su entrada. Esta operación la repiten en cada ciclo de reloj del sistema
 
 (Circuito contante-0-biestable-D, medido con LEDOscopio)
 
