@@ -86,6 +86,7 @@ Empezaremos por el **LEDOscopio más simple**: Uno que muestra los primeros **4 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/LEDoscopio-01.png)
 
 
+
 TODO
 * Prueba del LEDoscopio con un contador de 2 bits
 * ¿Prueba con una constante a 1? 
@@ -96,7 +97,7 @@ Las **señales más básicas** que podemos generar son las constantes: 0 y 1. So
 
 Por ejemplo, en esta gráfica se muestran las señales **a** y **b**, que tienen los valores constantes **1** y **0** respectivamente
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-01.png)
 
 (Circuito de generación y medición con el LEDoscopio 8)
 
