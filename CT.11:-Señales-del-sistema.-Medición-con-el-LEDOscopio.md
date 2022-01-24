@@ -89,11 +89,17 @@ Vamos a hacer un experimento para aprender a usar el LEDOscopio. En esta imagen 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/LEDoscopio-02.png)
 
-En este **circuito de ejemplo** se ha conectado el **bit de menor peso** (bit 0) del contador a un **LEDOscopio de 4-bits**
+En este **circuito de ejemplo** se ha conectado el **bit de menor peso** (bit 0) del contador a un **LEDOscopio de 4-bits**. Al cargarlo en la placa vemos en los LEDs del 0 al 3 el estado en los ciclos del 0 al 3
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/LEDoscopio-03.png)  
 
+Un LED endendido se corresponde con la señal a 1 en ese ciclo, y un LED apagado es la señal a 0
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/LEDoscopio-04.png)
+
+Vemos que hay una correspondencia 1-1 entre los LEDs y los ciclos de la señal. ¡Vemos la señal!
+
+(Dibujo)
 
 # Start: Señales de arranque
 
@@ -114,6 +120,7 @@ Al cargar el circuito y probarlo en la Alhambra II observamos cómo los LEDs 0-3
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-03.png)
 
 La señal no constante más básica que se puede generar la denominamos **señal de start**. Tiene una pinta como la mostrada en esta gráfica. Está a **nivel 1** durante el primero ciclo de reloj, y el resto del tiempo está a **0** (hasta que el circuito se apague)
+
 
 (Dibujo)  
 
