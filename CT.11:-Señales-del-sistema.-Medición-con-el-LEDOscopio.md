@@ -97,9 +97,12 @@ Un LED endendido se corresponde con la señal a 1 en ese ciclo, y un LED apagado
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/LEDoscopio-04.png)
 
-Vemos que hay una correspondencia 1-1 entre los LEDs y los ciclos de la señal. ¡Vemos la señal!
+Observamos que hay una **correspondencia 1-1** entre los LEDs y los ciclos de la señal. **¡Vemos la señal!**
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/LEDoscopio-05.png)
+
+Esta es la maravilla del LEDOscopio, que nos permite observar señales MUY RÁPIDAS (La señal es de 6 MHz), sin necesidad de utilizar equipos externos. Es una herramienta tremendamente útil para **comprobar el funcionamiento** de muchos de nuestros circuitos, y garantizar su funcionamiento
+
 
 # Start: Señales de arranque
 
