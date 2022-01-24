@@ -92,6 +92,22 @@ TODO
 
 # Start: Señales de arranque
 
+Las **señales más básicas** que podemos generar son las constantes: 0 y 1. Son señales que toman un valor inicial (0 ó 1) y lo mantienen durante toda la vida del circuito. Son señales que **No cambian**
+
+Por ejemplo, en esta gráfica se muestran las señales **a** y **b**, que tienen los valores constantes **1** y **0** respectivamente
+
+(Dibujo)
+
+(Circuito de generación y medición con el LEDoscopio 8)
+
+La señal no constante más básica que se puede generar la denominamos **señal de start**. Tiene una pinta como la mostrada en esta gráfica. Está a **nivel 1** durante el primero ciclo de reloj, y el resto del tiempo está a **0** (hasta que el circuito se apague)
+
+(Dibujo)  
+
+Se denomina **señal de start** porque nos sirve para inicializar o arrancar otros circuitos. Es una señal muy básico pero **MUY IMPORTANTE**. ¿Cómo podemos generar una señal así?. Utilizando los elementos más básicos de los circuitos digitales: un **biestable D** y un **bit constante**.  Los biestables D tienen la **propiedad** de **mantener el valor durante un ciclo de reloj** y luego captura el nuevo valor que llegue por su entrada. Esta operación la repiten en cada ciclo de reloj del sistema
+
+(Circuito contante-0-biestable-D, medido con LEDOscopio)
+
 
 ## TODO
   * Start-tic: Señal de arranque: 1-tic de anchura
