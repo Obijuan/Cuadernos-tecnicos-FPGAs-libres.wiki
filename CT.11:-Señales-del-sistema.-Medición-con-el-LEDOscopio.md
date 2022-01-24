@@ -107,7 +107,7 @@ Estas señales se generan con los bloques constantes **0** y **1**. Podemos util
 
 Al cargar el circuito y probarlo en la Alhambra II observamos cómo los LEDs 0-3 se encienden (señal a) y los LEDs 4-7 están apagados (señal b)
 
-(Dibujo) 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-03.png)
 
 La señal no constante más básica que se puede generar la denominamos **señal de start**. Tiene una pinta como la mostrada en esta gráfica. Está a **nivel 1** durante el primero ciclo de reloj, y el resto del tiempo está a **0** (hasta que el circuito se apague)
 
