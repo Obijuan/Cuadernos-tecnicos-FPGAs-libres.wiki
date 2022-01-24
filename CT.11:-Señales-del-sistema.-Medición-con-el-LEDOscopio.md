@@ -91,11 +91,9 @@ Vamos a hacer un experimento para aprender a usar el LEDOscopio. En esta imagen 
 
 En este **circuito de ejemplo** se ha conectado el **bit de menor peso** (bit 0) del contador a un **LEDOscopio de 4-bits**
 
-(Circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/LEDoscopio-03.png)  
 
-TODO
-* Prueba del LEDoscopio con un contador de 2 bits
-* ¿Prueba con una constante a 1? 
+
 
 # Start: Señales de arranque
 
