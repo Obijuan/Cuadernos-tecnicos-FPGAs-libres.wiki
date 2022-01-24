@@ -99,6 +99,10 @@ Por ejemplo, en esta gráfica se muestran las señales **a** y **b**, que tienen
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-01.png)
 
+En el dibujo sólo se muestran sus valores durante los **4 primeros ciclos**, pero permanecen con esos valores durante todo el tiempo, hasta que se quite la alimentación del circuito
+
+Estas señales se generan con los bloques constantes **0** y **1**. Podemos utilizar **dos LEDoscopios de 4 bits** para comprobar sus valores en los  4 primeros ciclos de reloj. Este es el circuito de pruebas:
+
 (Circuito de generación y medición con el LEDoscopio 8)
 
 La señal no constante más básica que se puede generar la denominamos **señal de start**. Tiene una pinta como la mostrada en esta gráfica. Está a **nivel 1** durante el primero ciclo de reloj, y el resto del tiempo está a **0** (hasta que el circuito se apague)
