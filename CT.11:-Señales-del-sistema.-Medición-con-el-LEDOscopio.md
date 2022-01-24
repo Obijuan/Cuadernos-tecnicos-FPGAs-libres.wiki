@@ -139,11 +139,11 @@ Se denomina **señal de start** porque nos sirve para **inicializar** o **arranc
 
 ¿Cómo podemos generar una señal así?. Utilizando los **elementos fundamentales** de los circuitos digitales: un **biestable D** y un **bit constante**.  Los biestables D tienen la **propiedad** de **mantener el valor durante un ciclo de reloj** y luego captura el nuevo valor que llegue por su entrada. Esta operación la repiten en cada ciclo de reloj del sistema
 
-(Circuito contante-0-biestable-D, medido con LEDOscopio)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-05.png)
 
 
 ## TODO
-  * Start-tic: Señal de arranque: 1-tic de anchura
+  * Bloque start
   * Start-w-1-bit: Señal de arranque de anchura configurable: 0-1 ciclos
   * Start-w-2-bits: 0-3 ciclos: Se indica en binario la anchura en ciclos
   * Tic inicial
