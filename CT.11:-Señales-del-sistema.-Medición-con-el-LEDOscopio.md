@@ -94,6 +94,9 @@ TODO
 
 
 ## TODO
+  * Start-tic: Señal de arranque: 1-tic de anchura
+  * Start-w-1-bit: Señal de arranque de anchura configurable: 0-1 ciclos
+  * Start-w-2-bits: 0-3 ciclos: Se indica en binario la anchura en ciclos
   * Tic inicial
   * Tic generado en el primer ciclo de funcionamiento de la FPGA.
   * Señal más sencilla que podemos generar
