@@ -103,6 +103,7 @@ Observamos que hay una **correspondencia 1-1** entre los LEDs y los ciclos de la
 
 Esta es la maravilla del LEDOscopio, que nos permite observar señales MUY RÁPIDAS (La señal es de 6 MHz), sin necesidad de utilizar equipos externos. Es una herramienta tremendamente útil para **comprobar el funcionamiento** de muchos de nuestros circuitos, y garantizar su funcionamiento
 
+Y además nos permite ver lo que ocurre desde el **ciclo 0**, justo al arrancar nuestros circuitos
 
 # Start: Señales de arranque
 
