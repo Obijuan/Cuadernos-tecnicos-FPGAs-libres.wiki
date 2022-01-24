@@ -85,7 +85,13 @@ Empezaremos por el **LEDOscopio más simple**: Uno que muestra los primeros **4 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/LEDoscopio-01.png)
 
+Vamos a hacer un experimento para aprender a usar el LEDOscopio. En esta imagen se muestran las dos señales (de mayor y menos peso) de un **contador de 2 bits** que se incrementa en cada ciclo de reloj (un contador del sistema de 2 bits)
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/LEDoscopio-02.png)
+
+En este **circuito de ejemplo** se ha conectado el **bit de menor peso** (bit 0) del contador a un **LEDOscopio de 4-bits**
+
+(Circuito)
 
 TODO
 * Prueba del LEDoscopio con un contador de 2 bits
