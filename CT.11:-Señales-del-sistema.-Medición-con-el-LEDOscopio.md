@@ -107,6 +107,10 @@ Y además nos permite ver lo que ocurre desde el **ciclo 0**, justo al arrancar 
 
 # Start: Señales de arranque
 
+Comenzamos con el **estudio** de diferentes **señales básico**, y cómo las podemos generar utilizando **componentes fundamentales**
+
+## Introducción
+
 Las **señales más básicas** que podemos generar son las constantes: 0 y 1. Son señales que toman un valor inicial (0 ó 1) y lo mantienen durante toda la vida del circuito. Son señales que **No cambian**
 
 Por ejemplo, en esta gráfica se muestran las señales **a** y **b**, que tienen los valores constantes **1** y **0** respectivamente
@@ -123,7 +127,9 @@ Al cargar el circuito y probarlo en la Alhambra II observamos cómo los LEDs 0-3
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-03.png)
 
-La señal no constante más básica que se puede generar la denominamos **señal de start**. Tiene una pinta como la mostrada en esta gráfica. Está a **nivel 1** durante el primero ciclo de reloj, y el resto del tiempo está a **0** (hasta que el circuito se apague)
+## Construyendo la señal de start
+
+La señal **no constante** más básica que se puede generar la denominamos **señal de start**. Tiene una pinta como la mostrada en esta gráfica. Está a **nivel 1** durante el primero ciclo de reloj, y el resto del tiempo está a **0** (hasta que el circuito se apague)
 
 
 (Dibujo)  
