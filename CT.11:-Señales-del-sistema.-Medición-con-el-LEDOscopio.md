@@ -150,7 +150,11 @@ Se denomina **señal de start** porque nos sirve para **inicializar** o **arranc
 
 Esta **señal de start** la podemos usar directamente a partir del **bloque start**: Genera un tic inicial en el primer ciclo reloj, y luego permanece a 0
 
-(Dibujo bloque)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-07.png)
+
+Su **implementación** es como ya la conocemos:
+
+(Dibujo)
 
 ## TODO
   * Start-w-1-bit: Señal de arranque de anchura configurable: 0-1 ciclos
