@@ -145,8 +145,9 @@ Se denomina **señal de start** porque nos sirve para **inicializar** o **arranc
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-06.png)
 
+## El bloque Start
+
 ## TODO
-  * Bloque start
   * Start-w-1-bit: Señal de arranque de anchura configurable: 0-1 ciclos
   * Start-w-2-bits: 0-3 ciclos: Se indica en binario la anchura en ciclos
   * Tic inicial
