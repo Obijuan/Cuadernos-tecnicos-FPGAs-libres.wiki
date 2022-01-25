@@ -159,6 +159,14 @@ Su **implementación** es como ya la conocemos:
 
 # Retrasando señales
 
+Una **operación básica** que hacemos con las señales es **retrasarlas**: se obtiene la misma señal, con su misma forma, pero que empieza un ciclo más tarde
+
+La operación de traso se implementa con los **Biestables D**. Cada Biestable D retrasa la señal un ciclo. De hecho, se llaman biestables D por esta propiedad: D es de **Delay** (Retraso)
+
+En esta figura se muestra **dos señales de start**. La primera comienza en el ciclo 0 (Señal a), y la segunda (señal b) se ha **retrasado un ciclo**
+
+(Dibujo)
+
 
 
 
