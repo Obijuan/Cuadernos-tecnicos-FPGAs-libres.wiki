@@ -148,6 +148,10 @@ Se denomina **señal de start** porque nos sirve para **inicializar** o **arranc
 
 ## El bloque Start
 
+Esta **señal de start** la podemos usar directamente a partir del **bloque start**: Genera un tic inicial en el primer ciclo reloj, y luego permanece a 0
+
+(Dibujo bloque)
+
 ## TODO
   * Start-w-1-bit: Señal de arranque de anchura configurable: 0-1 ciclos
   * Start-w-2-bits: 0-3 ciclos: Se indica en binario la anchura en ciclos
