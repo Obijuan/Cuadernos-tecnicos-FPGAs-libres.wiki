@@ -165,7 +165,7 @@ La operación de traso se implementa con los **Biestables D**. Cada Biestable D 
 
 En esta figura se muestra **dos señales de start**. La primera comienza en el ciclo 0 (Señal a), y la segunda (señal b) se ha **retrasado un ciclo**
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-09.png)
 
 
 
