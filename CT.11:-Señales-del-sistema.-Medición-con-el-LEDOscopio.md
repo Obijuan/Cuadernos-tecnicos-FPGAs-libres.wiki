@@ -154,17 +154,12 @@ Esta **señal de start** la podemos usar directamente a partir del **bloque star
 
 Su **implementación** es como ya la conocemos:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-08.png)
 
 ## TODO
   * Start-w-1-bit: Señal de arranque de anchura configurable: 0-1 ciclos
   * Start-w-2-bits: 0-3 ciclos: Se indica en binario la anchura en ciclos
-  * Tic inicial
-  * Tic generado en el primer ciclo de funcionamiento de la FPGA.
-  * Señal más sencilla que podemos generar
-  * Dibujo de la señal
-  * Circuito de generación
-  * Descripción del bloque (start-1-0... o le pongo otro nombre?)
+  
   
 
 
