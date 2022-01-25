@@ -43,7 +43,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
   * [Introducción](#introducci%C3%B3n-1)  
   * [Construyendo la secuencia de Start](#construyendo-la-se%C3%B1al-de-start)  
   * [El bloque Start](#el-bloque-start)  
-* TODO
+* [Retrasando señales](#retrasando-se%C3%B1ales)
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
