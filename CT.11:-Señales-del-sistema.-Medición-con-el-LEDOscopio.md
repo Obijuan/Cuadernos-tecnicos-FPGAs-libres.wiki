@@ -141,9 +141,9 @@ Se denomina **señal de start** porque nos sirve para **inicializar** o **arranc
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-05.png)
 
-**Cargamos** el circuito en la placa. Vemos la **señal de start** en los LEDs. El **LED 0** está **encendido** y los **LEDS 1-3 apagados**. Esto significa que hay un tic activo en el ciclo 0, y luego se pone a 0 en el resto de ciclos: es justo una señal de start
+**Cargamos** el circuito en la placa. Vemos la **señal de start** en los LEDs. El **LED 0** está **encendido** y los **LEDS 1-3 apagados**. Esto significa que hay un **tic** activo en el ciclo 0, y luego se pone a 0 en el resto de ciclos: es justo una señal de start
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-06.png)
 
 ## TODO
   * Bloque start
