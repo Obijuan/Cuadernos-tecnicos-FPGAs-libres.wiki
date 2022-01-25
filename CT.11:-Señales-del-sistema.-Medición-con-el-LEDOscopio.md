@@ -156,12 +156,14 @@ Su **implementación** es como ya la conocemos:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-08.png)
 
+
+# Retrasando señales
+
+
+
+
 ## TODO
   * Start-w-1-bit: Señal de arranque de anchura configurable: 0-1 ciclos
   * Start-w-2-bits: 0-3 ciclos: Se indica en binario la anchura en ciclos
   
-  
-
-
-TODO
 
