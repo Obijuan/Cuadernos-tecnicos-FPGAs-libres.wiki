@@ -187,6 +187,14 @@ En esta figura se muestra el resultado. Ahora sólo se enciende el LED 2 (Ciclo 
 
 # Generando una señal patrón
 
+La conexión en serie de Biestables D nos permite **establecer los valores** que se quiere tener **en cada ciclo**, y así podemos generar cualquier **patrón**. En esta figura se muestra una señal con el **patrón 0101**
+
+(Dibujo señal)  
+
+(Circuito para generar el patrón 0101)
+
+(Señal en el LEDOSCOPIO) 
+
 ## TODO
   * Combinación de señales (operaciones)
   * Circuito de activación
