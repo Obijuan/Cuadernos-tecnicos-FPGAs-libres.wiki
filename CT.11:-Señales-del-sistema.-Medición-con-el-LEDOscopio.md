@@ -168,6 +168,7 @@ En este dibujo vemos la salida del LEDOscopio, y cómo la señal b tiene la form
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/retraso-02.png)
 
+Si queremos realizar **retrasos mayores**, basta con **conectar en serie los biestables D**. Una cadena de **N biestables en serie** provoca un **retraso de N ciclos**. En este dibujo se muestran dos biestables D encadenados, que provocan un retraso de 2 ciclos
 
 (Ejemplo: Retraso de dos ciclos)
 
