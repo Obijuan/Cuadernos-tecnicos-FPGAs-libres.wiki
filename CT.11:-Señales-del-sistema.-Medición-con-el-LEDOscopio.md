@@ -154,6 +154,8 @@ Una **operación básica** que hacemos con las señales es **retrasarlas**: se o
 
 La operación de traso se implementa con los **Biestables D**. Cada Biestable D retrasa la señal un ciclo. De hecho, se llaman biestables D por esta propiedad: D es de **Delay** (Retraso)
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/retraso-03.png)
+
 En esta figura se muestra **dos señales de start**. La primera comienza en el ciclo 0 (Señal a), y la segunda (señal b) se ha **retrasado un ciclo**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-09.png)
@@ -162,11 +164,10 @@ La **señal a** se obtiene directamente del **bloque start**. Su salida se intro
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/retraso-01.png)
 
-En este dibujo vemos la salida del LEDOscopio, y cómo la señal b tiene la forma esperada: Es la señal de start retrasada un ciclo, por eso sólo se enciende el LED1 (Ciclo 1)
+En este dibujo vemos la salida del LEDOscopio, y cómo la señal b tiene la forma esperada: Es la **señal de start retrasada un ciclo**, por eso sólo se enciende el LED1 (Ciclo 1)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/retraso-02.png)
 
-(Dibujo del biestable D. Salida: ciclo i. Entrada: lo que saldrán en el ciclo i+1)
 
 (Ejemplo: Retraso de dos ciclos)
 
