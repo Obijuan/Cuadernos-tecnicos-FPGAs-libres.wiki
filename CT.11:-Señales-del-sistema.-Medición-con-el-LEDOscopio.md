@@ -176,7 +176,11 @@ En este diagrama vemos las **señales a**, **b** y **c**. La primera es una señ
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/retraso-05.png)
 
-(Circuito de ejemplo retraso de 2 ciclos)  
+Para comprobarlo usamos este **circuito de ejemplo**. La **señal c** está conectada al LEDOscopio para observar el retraso
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/retraso-06.png)
+
+En esta figura se muestra el resultado. Ahora sólo se enciende el LED 2 (Ciclo 2)
 
 (Dibujo del LEDOscopio)
 
