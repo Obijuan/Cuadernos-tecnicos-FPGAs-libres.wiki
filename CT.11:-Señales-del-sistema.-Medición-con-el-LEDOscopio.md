@@ -172,9 +172,9 @@ Si queremos realizar **retrasos mayores**, basta con **conectar en serie los bie
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/retraso-04.png)
 
-En este diagrama vemos las **señales a**, **b** y **c**. La primera es una señal de start. La segunda está retrasada 1 ciclo, y la tercera 2 ciclos
+En este diagrama vemos las **señales a**, **b** y **c**. La primera es una señal de start. La segunda está retrasada **1 ciclo**, y la tercera **2 ciclos**
 
-(Dibujo de las 3 señales)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/retraso-05.png)
 
 (Circuito de ejemplo retraso de 2 ciclos)  
 
