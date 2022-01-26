@@ -182,10 +182,11 @@ Para comprobarlo usamos este **circuito de ejemplo**. La **señal c** está cone
 
 En esta figura se muestra el resultado. Ahora sólo se enciende el LED 2 (Ciclo 2)
 
-(Dibujo del LEDOscopio)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/retraso-07.png)
+
+# Generando una señal patrón
 
 ## TODO
-  * Generando una señal patrón
   * Combinación de señales (operaciones)
   * Circuito de activación
   * Generando un pulso
