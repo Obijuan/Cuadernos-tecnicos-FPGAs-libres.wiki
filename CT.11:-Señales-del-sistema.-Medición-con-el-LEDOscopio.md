@@ -158,7 +158,10 @@ En esta figura se muestra **dos señales de start**. La primera comienza en el c
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-09.png)
 
-(Circuito que produce señales a y b)
+La **señal a** se obtiene directamente del **bloque start**. Su salida se introduce por el **Biestable D** obteniéndose **la señal b**, que se lee a través del LEDOscopio para ver su forma
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/retraso-01.png)
+
 
 (Dibujo de placa con LEDscopio y las señales que se ven)
 
