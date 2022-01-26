@@ -167,11 +167,25 @@ En esta figura se muestra **dos señales de start**. La primera comienza en el c
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-09.png)
 
+(Circuito que produce señales a y b)
 
+(Dibujo de placa con LEDscopio y las señales que se ven)
 
+(Dibujo del biestable D. Salida: ciclo i. Entrada: lo que saldrán en el ciclo i+1)
+
+(Ejemplo: Retraso de dos ciclos)
+
+(Circuito de ejemplo retraso de 2 ciclos)  
+
+(Dibujo del LEDOscopio)
 
 ## TODO
-  * Start-w-1-bit: Señal de arranque de anchura configurable: 0-1 ciclos
-  * Start-w-2-bits: 0-3 ciclos: Se indica en binario la anchura en ciclos
+  * Generando una señal patrón
+  * Combinación de señales (operaciones)
+  * Circuito de activación
+  * Generando un pulso
+  * Generando un periodo
+  * Detección de flancos de subida y bajada
+  * Retrasando N ciclos una señal: Componente optimizado
   
 
