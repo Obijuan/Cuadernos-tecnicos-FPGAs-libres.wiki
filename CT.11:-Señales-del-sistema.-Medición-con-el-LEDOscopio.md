@@ -35,6 +35,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
   * [Construyendo la secuencia de Start](#construyendo-la-se%C3%B1al-de-start)  
   * [El bloque Start](#el-bloque-start)  
 * [Retrasando señales](#retrasando-se%C3%B1ales)
+* [Generando una señal patrón](#generando-una-se%C3%B1al-patr%C3%B3n)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
