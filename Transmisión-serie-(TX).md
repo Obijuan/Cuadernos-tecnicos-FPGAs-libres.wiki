@@ -63,6 +63,12 @@ Cada vez que apretemos el botón de RESET se recibirá un nuevo valor 0xFF:
 
 La luz de RX de la Alhambra-II emitirá un flash (indicando que el PC ha recibido un dato)
 
+## Midiendo la línea serie
+
+Vamos a realizar mediciones para comprobar que en la línea serie obtenemos la señal correcta. Con este circuito realizamos las medidas con el **LEDOscopio de 8 bits** y con el **Analizador lógico Saleae**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Serial-TX/tx-06.png)
+
 # TODO
 
 
