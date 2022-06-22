@@ -83,6 +83,10 @@ En los LEDs de la Alhambra II vemos lo que ha ocurrido en los primeros 8 ciclos 
 
 El LED0 representa el ciclo 0. El LED7 el ciclo 7
 
+# Transmisor de 1 bit
+
+TODO
+
 # TODO
 
 
