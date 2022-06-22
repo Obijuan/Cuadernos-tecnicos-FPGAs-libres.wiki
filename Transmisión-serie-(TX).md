@@ -25,6 +25,8 @@ En las transmisiones serie asíncronas (puerto serie), la línea de transmisión
 | Celdas lógicas |  1 |
 | Celdas IO      |  1 |
 
+# TODO
+
 
 
 
