@@ -61,6 +61,8 @@ Cada vez que apretemos el botón de RESET se recibirá un nuevo valor 0xFF:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Serial-TX/tx-05.png)
 
+La luz de RX de la Alhambra-II emitirá un flash (indicando que el PC ha recibido un dato)
+
 # TODO
 
 
