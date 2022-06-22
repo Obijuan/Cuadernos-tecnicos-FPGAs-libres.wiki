@@ -23,7 +23,7 @@ En las transmisiones serie asíncronas (puerto serie), la línea de transmisión
 | Elemento | Cantidad |
 |----------|----------|
 | Celdas lógicas |  1 |
-| Celdas IO      |  1 |
+| Celdas IO      |  2 |
 
 # TODO
 
