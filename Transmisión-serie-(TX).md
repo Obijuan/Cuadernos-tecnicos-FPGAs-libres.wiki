@@ -27,7 +27,7 @@ En las transmisiones serie asíncronas (puerto serie), la línea de transmisión
 
 # Transmisión del Bit de start
 
-Las transmisiones serie asíncronas el comienzo del envío de un dato nuevo (una nueva trama) se realiza poniendo a 0 la línea durante un tiempo de bit. Es lo que se llama el **Bit de start**. Como nuestra velocidad es la del reloj del sistema, el bit de start tiene una duracińo de **1 ciclo**
+En las transmisiones serie asíncronas el comienzo del envío de un dato nuevo (una nueva trama) se realiza poniendo a 0 la línea durante un tiempo de bit. Es lo que se llama el **Bit de start**. Como nuestra velocidad es la del reloj del sistema, el bit de start tiene una duracińo de **1 ciclo**
 
 Este circuito pone la línea en reposo en el ciclo 0 (instante inicial). Luego, en el ciclo 1, la pone a 0 (bit de start) y en el resto de ciclos (ciclos > 1) lo deja otra vez a 1
 
