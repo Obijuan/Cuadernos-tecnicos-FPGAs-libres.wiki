@@ -18,6 +18,13 @@ En las transmisiones serie asíncronas (puerto serie), la línea de transmisión
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Serial-TX/tx-01.png)
 
+* **Recursos gastados**
+
+| Elemento | Cantidad |
+|----------|----------|
+| Celdas lógicas |  1 |
+| Celdas IO      |  1 |
+
 
 
 
