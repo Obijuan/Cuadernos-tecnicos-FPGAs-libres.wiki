@@ -14,5 +14,7 @@ Cuanta más información se envíe, más recursos necesitaremos. Por ello, el **
 
 # Transmisor de 0 bits: Reposo
 
-En las transmisiones serie asíncronas (puerto serie), la línea
+En las transmisiones serie asíncronas (puerto serie), la línea de transmisión está a '1' cuando se encuentra en reposo (es decir, cuando no se transmite nada). Por tanto, el circuito transmisor serie más sencillo es aquel que **no hace nada**: Deja la línea siempre en reposo. Es un transmisor de 0 bits
+
+
 
