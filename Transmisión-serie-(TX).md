@@ -38,7 +38,28 @@ El efecto que causa en el receptor (en neustro caso es el ordenador), es que al 
 
 Cada vez que apretemos el botón de **RESET**, se envía el **número 0xFF** a la velocidad de 12_000_000 bps
 
+* **Recursos gastados**
+
+| Elemento | Cantidad |
+|----------|----------|
+| Celdas lógicas |  5 |
+| Celdas IO      |  2 |
+
 ## Comprobando el circuito con el Script Communicator
+
+Para probar su funcionamiento necesitamos utilizar un programa de comunicaciones serie que tenga la opción de **recibir datos crudos** (directamente en binario) así como la posibilidad de **configurarlo** a la velocidad de **12Mbps**. El script communicator cumple estos requitos.
+
+Primero lo configuramos: Es muy importante establecer la velocidad a 12_000_000. Esto lo hacemos desde la pestaña **Serial port** y en la propiedad **Baudrate**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Serial-TX/tx-03.png)
+
+Una vez abierto el puerto serie desde el script communicator, realizamos la carga del circuito y nos aparecerá en la consola el dato 0xFF
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Serial-TX/tx-04.png)
+
+Cada vez que apretemos el botón de RESET se recibirá un nuevo valor 0xFF:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Serial-TX/tx-05.png)
 
 # TODO
 
