@@ -69,6 +69,20 @@ Vamos a realizar mediciones para comprobar que en la línea serie obtenemos la s
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Serial-TX/tx-06.png)
 
+Esta es la señal que vemos con el **Pulse View**. Efectivamente, es un pulso invertido. La señal serie está en reposo, luego llega un pulso a 0 de un ciclo de reloj y después se pone a 1 el resto del tiempo
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Serial-TX/tx-07.png)
+
+Si añadimos el protocolo serie (UART) vemos que evectivamente el elemento recibido es el valor 0xFF
+
+En los LEDs de la Alhambra II vemos lo que ha ocurrido en los primeros 8 ciclos de reloj. En el ciclo 0 la línea está en reposo (1), en el ciclo 1 llega el bit de start (se pone a 0) y en el resto de ciclos la línea vuelve a 1. En los LEDs veremos esto:
+
+| LED0 | LED1 | LED2 | LED3 | LED4 | LED5 | LED6 | LED7 |
+|------|------|------|------|------|------|------|------|
+|  1   |   0  |  1   |   1  |   1  |  1   |   1  |   1  |
+
+El LED0 representa el ciclo 0. El LED7 el ciclo 7
+
 # TODO
 
 
