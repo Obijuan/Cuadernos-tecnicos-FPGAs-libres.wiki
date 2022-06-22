@@ -29,6 +29,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 |---|-----------------------------------------------|
 | 11  | [Señales del sistema. Medición con el LEDOscopio](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.11:-Se%C3%B1ales-del-sistema.-Medici%C3%B3n-con-el-LEDOscopio) |
 |   | [Señales de sincronismo y temporización](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CTx:-Se%C3%B1ales-de-sincronismos-y-temporizaci%C3%B3n)        |
+|   | [Transmisión serie](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Transmisi%C3%B3n-serie-(TX)) |  
 |   | Lectura de teclados (Escaneo)
 |   | [I2C Esclavo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-I2C-Esclavo) |
 |   | I2C maestro |
