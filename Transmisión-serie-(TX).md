@@ -10,6 +10,9 @@ La estructura de la trama a enviar por la línea serie es como la mostrada en es
 
 En las FPGAs se cumple que los circuitos usan **menos recursos** cuanto más cercanas sean las señales de temporización al reloj del sistema. Es decir, que cuanto **más rápido** se hagan las operaciones, **menos recursos** se necesitarán. Por ello, el **transmisor más sencillo** será el que **funcione a la velocidad del reloj del sistema**. Para el caso de la tarjeta Alhambra II, será una velocidad de **12MHz** (Es decir, un transmisor que envía 12 millones de bits por segundo)
 
+Cuanta más información se envíe, más recursos necesitaremos. Por ello, el **transmisor serie más sencillo** será aquel que envíe **un único bit a la velocidad de 12Mhz**
+
 # Transmisor de 0 bits: Reposo
 
+En las transmisiones serie asíncronas (puerto serie), la línea
 
