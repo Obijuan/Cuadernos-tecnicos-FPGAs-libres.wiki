@@ -22,4 +22,10 @@ Estos son los cables en el lado del **programador JTAG**
 
 # Pruebas con Apio
 
+TODO
+
+# Pruebas con Icestudio
+
+TODO
+
 
