@@ -76,11 +76,22 @@ Disable configuration: DONE
 ========================= [SUCCESS] Took 2.15 seconds =========================
 ```
 
-El LED verde (a la derecha del LED rojo) estará encendido:
+El **LED verde** (a la derecha del LED rojo) estará encendido:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/ColorLight-5A-75B-V8.0/ColorLight-03.png)
+
+
+# Pruebas con Icestudio
+
+Este es el mismo circuito pero en Icestudio: simplemente enciende el LED. Funciona con lógica negativa, por lo que hay que ponerlo a 0 para encenderlo
 
 (Dibujo)
 
-# Pruebas con Icestudio
+Este otro ejemplo hace que el LED parpadee. Si se aprieta el botón de pruebas, el LED permanece encendido. Al soltarlo el LED parpadeará
+
+(Dibujo)
+
+
 
 TODO
 
