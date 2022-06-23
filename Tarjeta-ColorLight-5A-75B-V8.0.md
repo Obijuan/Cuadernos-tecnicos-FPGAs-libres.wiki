@@ -89,10 +89,7 @@ Este es el mismo circuito pero en Icestudio: simplemente enciende el LED. Funcio
 
 Este otro ejemplo hace que el LED parpadee. Si se aprieta el botón de pruebas, el LED permanece encendido. Al soltarlo el LED parpadeará
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/ColorLight-5A-75B-V8.0/ColorLight-05.png)
 
-
-
-TODO
 
 
