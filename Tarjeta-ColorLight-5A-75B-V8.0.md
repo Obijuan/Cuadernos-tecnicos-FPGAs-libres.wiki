@@ -85,7 +85,7 @@ El **LED verde** (a la derecha del LED rojo) estará encendido:
 
 Este es el mismo circuito pero en Icestudio: simplemente enciende el LED. Funciona con lógica negativa, por lo que hay que ponerlo a 0 para encenderlo
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/ColorLight-5A-75B-V8.0/ColorLight-04.png)
 
 Este otro ejemplo hace que el LED parpadee. Si se aprieta el botón de pruebas, el LED permanece encendido. Al soltarlo el LED parpadeará
 
