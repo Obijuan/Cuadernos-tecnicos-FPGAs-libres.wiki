@@ -91,5 +91,8 @@ Este otro ejemplo hace que el LED parpadee. Si se aprieta el botón de pruebas, 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/ColorLight-5A-75B-V8.0/ColorLight-05.png)
 
+# Créditos
+
+* Gracias a [Fernando Mosquera](https://github.com/benitoss), por añadir el soporte de la placa ColorLight a Apio/Icestudio, y por la documentación sobre la ColorLight. ¡Gracias!
 
 
