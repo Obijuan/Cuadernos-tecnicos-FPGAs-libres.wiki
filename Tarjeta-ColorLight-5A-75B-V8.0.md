@@ -24,7 +24,7 @@ Estos son los cables en el lado del **programador JTAG**
 
 Una vez instalado apio 0.8.1 ó superior instalamos el paquete de ejemplos:
 
-```
+```bash
 obijuan@Hoth:~/temp$ apio --version
 apio, version 0.8.1
 obijuan@Hoth:~/temp$ apio install examples
@@ -38,7 +38,7 @@ obijuan@Hoth:~/temp$
 
 Y ahora bajamos los **ejemplos** de la ColorLight:
 
-```
+```bash
 obijuan@Hoth:~/temp$ apio examples -d ColorLight-5A-75B-V8/
 Creating ColorLight-5A-75B-V8/ directory ...
 Example 'ColorLight-5A-75B-V8/' has been successfully created!
@@ -47,7 +47,7 @@ obijuan@Hoth:~/temp$
 
 Probamos el ejemplo del **LEDon** para encender el led:
 
-```
+```bash
 obijuan@Hoth:~/temp$ cd ColorLight-5A-75B-V8/Ledon/
 obijuan@Hoth:~/temp/ColorLight-5A-75B-V8/Ledon$ apio upload
 (DEBUG) Profile path: /home/obijuan/.apio/profile.json
@@ -59,7 +59,7 @@ PATH: /home/obijuan/.apio/packages/tools-oss-cad-suite/bin:/home/obijuan/.apio/p
 --------------------------------------------------------------------------------
 yosys -p "synth_ecp5 -json hardware.json" -q ledon.v
 nextpnr-ecp5 --25k --package CABGA256 --json hardware.json --textcfg hardware.config --lpf pinout.lpf -q --timing-allow-fail --force
-sed: can't read /home/obijuan/.apio/packages/tools-oss-cad-suite/etc/fonts/fonts.conf.template: No such file or directory
+sed: cant read /home/obijuan/.apio/packages/tools-oss-cad-suite/etc/fonts/fonts.conf.template: No such file or directory
 ecppack --db /home/obijuan/.apio/packages/tools-oss-cad-suite/share/trellis/database hardware.config hardware.bit
 openFPGALoader -c ft2232 hardware.bit
 write to ram
