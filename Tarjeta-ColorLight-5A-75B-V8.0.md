@@ -12,9 +12,9 @@
 
 Lo primero es alimentar la Colorlight con 5 voltios, usando las bornas con tornillos de la parte superior izquierda (Conector J18)
 
-Para la conexión al programador necesitamos usar 5 cables hembra-hembra. Uno de los cables es GND, y los otros 4 son TCK, TMS, TDI, TDO
+Para la conexión al programador necesitamos usar **5 cables hembra-hembra**. Uno de los cables es **GND**, y los otros 4 son **TCK**, **TMS**, **TDI**, **TDO**
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/ColorLight-5A-75B-V8.0/ColorLight-01.png)
 
 
 
