@@ -1,3 +1,12 @@
+# Contenido
+
+* [Introducción](#introducci%C3%B3n)  
+* [Enlaces de compra](#enlaces-de-compra)  
+* [Conexión para cargar bitstreams](#conexi%C3%B3n-para-cargar-bitstreams)  
+* [Pruebas con Apio](#pruebas-con-apio)  
+* [Pruebas con Icestudio](#pruebas-con-icestudio)  
+* [Créditos](#cr%C3%A9ditos)  
+
 # Introducción
 
 * Información sobre el hardware de la ColorLight-5A-75B V8.0: https://github.com/q3k/chubby75/blob/master/5a-75b/hardware_V8.0.md
