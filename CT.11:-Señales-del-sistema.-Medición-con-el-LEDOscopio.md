@@ -187,7 +187,7 @@ En esta figura se muestra el resultado. Ahora sólo se enciende el LED 2 (Ciclo 
 
 # Generando una señal patrón
 
-La conexión en serie de Biestables D nos permite **establecer los valores** que se quiere tener **en cada ciclo**, y así podemos generar cualquier **patrón**. En esta figura se muestra una señal con el **patrón 0101**. La señal toma un valor diferente en cada ciclo. A partir del quinto ciclo su valor se fija a 0. En esta tabla se muestra este patrón a generar:
+La conexión en serie de Biestables D nos permite **establecer los valores** que se quiere tener **en cada ciclo**, y así podemos generar cualquier **patrón**. En esta figura se muestra una señal con el **patrón 0101**. La señal toma un valor diferente en cada ciclo. A partir del quinto ciclo su valor se fija a 0. En esta tabla se muestra el patrón a generar:
 
 | Ciclo: | Ciclo 0 | Ciclo 1 | Ciclo 2 | Ciclo 3 | Ciclos > 3 |
 |--------|---------|---------|---------|---------|------------|
@@ -195,7 +195,11 @@ La conexión en serie de Biestables D nos permite **establecer los valores** que
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/patron-01.png)  
 
+Para su generación usamos **4 biestables D** conectados **en Serie**. El situado más a la derecha es el que contiene el bit mostrado en el **ciclo 0**. El biestable conectado a su izquierda contiene el bit que se mostrará en el ciclo 1 (con un ciclo de retraso). El de su izquierda el bit que saldrá en el ciclo 2 (dos ciclos de retraso)... y así sucesivamente
+
 (Circuito para generar el patrón 0101)
+
+La **señal s** se visualiza en con el LEDOscopio. Se comprueba que efectivamente en los LEDs aparece el patrón `0101`
 
 (Señal en el LEDOSCOPIO) 
 
