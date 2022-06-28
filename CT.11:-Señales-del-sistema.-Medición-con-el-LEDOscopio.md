@@ -193,7 +193,7 @@ La conexión en serie de Biestables D nos permite **establecer los valores** que
 |--------|---------|---------|---------|---------|------------|
 | Valor: |  0      |    1    |    0    |   1     | 0          |
 
-(Dibujo señal)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/patron-01.png)  
 
 (Circuito para generar el patrón 0101)
 
