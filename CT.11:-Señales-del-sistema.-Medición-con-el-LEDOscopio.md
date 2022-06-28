@@ -197,7 +197,7 @@ La conexión en serie de Biestables D nos permite **establecer los valores** que
 
 Para su generación usamos **4 biestables D** conectados **en Serie**. El situado más a la derecha es el que contiene el bit mostrado en el **ciclo 0**. El biestable conectado a su izquierda contiene el bit que se mostrará en el ciclo 1 (con un ciclo de retraso). El de su izquierda el bit que saldrá en el ciclo 2 (dos ciclos de retraso)... y así sucesivamente
 
-(Circuito para generar el patrón 0101)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/patron-02.png)
 
 La **señal s** se visualiza en con el LEDOscopio. Se comprueba que efectivamente en los LEDs aparece el patrón `0101`
 
