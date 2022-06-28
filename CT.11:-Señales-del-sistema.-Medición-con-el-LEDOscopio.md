@@ -203,6 +203,9 @@ La **señal s** se visualiza en con el LEDOscopio. Se comprueba que efectivament
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/patron-03.png)
 
+TODO
+
+(Generar un patrón usando un registro de desplazamiento de 4 bits)  
 
 ## TODO
   * Combinación de señales (operaciones)
