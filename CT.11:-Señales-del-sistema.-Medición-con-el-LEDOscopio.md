@@ -203,12 +203,13 @@ La **señal s** se visualiza en con el LEDOscopio. Se comprueba que efectivament
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/patron-03.png)
 
-TODO
+# Operaciones con señales
 
-(Generar un patrón usando un registro de desplazamiento de 4 bits)  
+Otra manera de **construir señales** es partir de **señales básicas** y aplicar **operaciones** entre ellas: **Inversiones** (NOT), **uniones** (OR), **intersecciones** (AND) y **diferencias** (XOR)
+
+ 
 
 ## TODO
-  * Combinación de señales (operaciones)
   * Circuito de activación
   * Generando un pulso
   * Generando un periodo
