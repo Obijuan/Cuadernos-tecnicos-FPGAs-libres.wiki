@@ -38,6 +38,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
 * [Generando una señal patrón](#generando-una-se%C3%B1al-patr%C3%B3n)  
 * [Operaciones con señales](#operaciones-con-se%C3%B1ales)  
   * [Inversión (NOT)](#inversi%C3%B3n-not)  
+  * [Union (OR)](#uni%C3%B3n-not)
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
@@ -225,7 +226,7 @@ Este es el resultado. Los LEDs del 1 al 7 están endendidos. El LED0 está apaga
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-03.png)
 
-## Unión (NOT)
+## Unión (OR)
 
 TODO
 
