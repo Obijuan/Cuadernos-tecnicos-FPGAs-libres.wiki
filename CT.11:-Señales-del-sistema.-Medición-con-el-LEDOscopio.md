@@ -221,8 +221,11 @@ La operación de inversión es unaria, y se realiza con la puerta lógica **NOT*
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-02.png)
 
-(Dibujo señal start, señal start invertida y foto de los LEDs)  
+Este es el resultado. Los LEDs del 1 al 7 están endendidos. El LED0 está apagado
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-03.png)
+
+## Unión (NOT)
 
 TODO
 
