@@ -213,13 +213,15 @@ Otra manera de **construir señales** es partir de **señales básicas** y aplic
 
 La operación de "diferencia" es una **XOR** que en realidad no es la típica operación de diferencia (a - b), sino que muestra a nivel 1 los ciclos que son **diferentes** entre las dos señales. Lo que está a 0 significa que es igual en ambas señales
 
-En las siguientes secciones veremos ejemplos de todas estas operaciones, mostrándolas en un LEDOscopio de 8 LEDs
+En las siguientes secciones veremos **ejemplos** de todas estas operaciones, mostrándolas en un LEDOscopio de 8 LEDs
 
 ## Inversión (NOT)
 
-
-
 TODO
+
+* Union
+* Intersección
+* Diferencia
 
 ## TODO
   * Circuito de activación
