@@ -217,9 +217,9 @@ En las siguientes secciones veremos **ejemplos** de todas estas operaciones, mos
 
 ## Inversión (NOT)
 
-La operación de inversión es unaria, y se realiza con la puerta lógica **NOT**. En este ejemplo se invierne una **señal de start** y se muestra en un osciloscopio de 8 LEDs
+La operación de inversión es unaria, y se realiza con la puerta lógica **NOT**. En este ejemplo se invierne una **señal de start** y se muestra en un LEDosciloscopio de 8 LEDs
 
-(Dibujo circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-02.png)
 
 (Dibujo señal start, señal start invertida y foto de los LEDs)  
 
