@@ -38,7 +38,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
 * [Generando una señal patrón](#generando-una-se%C3%B1al-patr%C3%B3n)  
 * [Operaciones con señales](#operaciones-con-se%C3%B1ales)  
   * [Inversión (NOT)](#inversi%C3%B3n-not)  
-  * [Union (OR)](#uni%C3%B3n-not)
+  * [Union (OR)](#uni%C3%B3n-or)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
