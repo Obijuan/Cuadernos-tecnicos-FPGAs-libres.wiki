@@ -208,7 +208,15 @@ La **señal s** se visualiza en con el LEDOscopio. Se comprueba que efectivament
 
 Otra manera de **construir señales** es partir de **señales básicas** y aplicar **operaciones** entre ellas: **Inversiones** (NOT), **uniones** (OR), **intersecciones** (AND) y **diferencias** (XOR)
 
- 
+ ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-01.png)
+
+La operación de "diferencia" es una **XOR** que en realidad no es la típica operación de diferencia (a - b), sino que muestra a nivel 1 los ciclos que son **diferentes** entre las dos señales. Lo que está a 0 significa que es igual en ambas señales
+
+En las siguientes secciones veremos ejemplos de todas estas operaciones, mostrándolas en un LEDOscopio de 8 LEDs
+
+## Inversión (NOT)
+
+TODO
 
 ## TODO
   * Circuito de activación
