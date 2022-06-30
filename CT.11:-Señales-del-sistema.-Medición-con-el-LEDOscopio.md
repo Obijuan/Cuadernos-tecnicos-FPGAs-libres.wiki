@@ -37,6 +37,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
 * [Retrasando señales](#retrasando-se%C3%B1ales)
 * [Generando una señal patrón](#generando-una-se%C3%B1al-patr%C3%B3n)  
 * [Operaciones con señales](#operaciones-con-se%C3%B1ales)  
+  * [Inversión (NOT)](#inversi%C3%B3n-not)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
@@ -215,6 +216,8 @@ La operación de "diferencia" es una **XOR** que en realidad no es la típica op
 En las siguientes secciones veremos ejemplos de todas estas operaciones, mostrándolas en un LEDOscopio de 8 LEDs
 
 ## Inversión (NOT)
+
+
 
 TODO
 
