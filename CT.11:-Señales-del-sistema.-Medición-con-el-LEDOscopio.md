@@ -228,11 +228,11 @@ Este es el resultado. Los LEDs del 1 al 7 están endendidos. El LED0 está apaga
 
 ## Unión (OR)
 
-La operación de unión se realiza con dos señales y la puerta **OR**. Como ejemplo vamos a generar un **pulso de 2 ciclos** de anchura que se pone a uno en el ciclo 1
+La **operación de unión** se realiza con dos señales y la puerta **OR**. Como ejemplo vamos a generar un **pulso de 2 ciclos** de anchura que se pone a uno en el ciclo 1
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-04.png)
 
-Esta señal se podría generar perfectamente como un **patrón** (Como vimos en el apartado anterior), colocando tres biestables D en serie inicializados con los valores 0, 1, 1 y conectando un 0 en la entrada del de la izquierda. Pero en este ejemplo lo vamos a generar utilizando la **operación de Unión** y el retraso
+Esta señal se podría generar perfectamente como un **patrón** (Como vimos en el apartado anterior), colocando **tres biestables D** en serie inicializados con los valores 0, 1, 1 y conectando un 0 en la entrada del de la izquierda. Pero en este ejemplo lo vamos a generar utilizando la **operación de Unión** y retrasos
 
 (Dibujo)
 
