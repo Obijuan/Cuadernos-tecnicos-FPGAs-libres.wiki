@@ -242,9 +242,11 @@ Partimos de una **señal de arranque**, que llamamos a. La **retrasamos un ciclo
 
 De manera algebraica, la expresión de la señal s en función de *a* es la siguiente:
 
-$$
+When $a \ne 0$
+
+```
 s = r(a + r(a))
-$$
+```
 
 Este es el circuito para **generar la señal s** a partir de las operaciones anteriores
 
