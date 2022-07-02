@@ -250,7 +250,9 @@ s = r(a + r(a))
 
 Este es el circuito para **generar la señal s** a partir de las operaciones anteriores
 
-(Ejemplo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-06.png)  
+
+Al cargarlo en la placa vemos la `señal s` en el LEDoscopio de 8 LEDs. Efectivamente, sólo los LEDs 1 y 2 están encendidos
 
 (Dibujo resultado)  
 
