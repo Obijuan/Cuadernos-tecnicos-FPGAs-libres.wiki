@@ -238,7 +238,15 @@ Las **operaciones concretas** para generar esta señal se muestran en este dibuj
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-05.png)  
 
-TODO: Explicación
+Partimos de una **señal de arranque**, que llamamos a. La **retrasamos un ciclo** para generar la señal b. Esto de representamos con la operación `b=r(a)`, donde *r()* es una función que retrasa un ciclo. Ahora obtenemos la suma de las dos funciones: `a+b` para combinarlas. Y finalmente la retrasamos un ciclo para obtener la función s.
+
+De manera algebraica, la expresión de la señal s en función de *a* es la siguiente:
+
+$$
+s = r(a + r(a))
+$$
+
+Este es el circuito para **generar la señal s** a partir de las operaciones anteriores
 
 (Ejemplo)
 
