@@ -234,7 +234,11 @@ La **operación de unión** se realiza con dos señales y la puerta **OR**. Como
 
 Esta señal se podría generar perfectamente como un **patrón** (Como vimos en el apartado anterior), colocando **tres biestables D** en serie inicializados con los valores 0, 1, 1 y conectando un 0 en la entrada del de la izquierda. Pero en este ejemplo lo vamos a generar utilizando la **operación de Unión** y retrasos
 
+Las **operaciones concretas** para generar esta señal se muestran en este dibujo
+
 (Dibujo)
+
+TODO: Explicación
 
 (Ejemplo)
 
