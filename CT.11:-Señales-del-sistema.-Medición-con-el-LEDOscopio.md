@@ -39,6 +39,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
 * [Operaciones con señales](#operaciones-con-se%C3%B1ales)  
   * [Inversión (NOT)](#inversi%C3%B3n-not)  
   * [Union (OR)](#uni%C3%B3n-or)  
+  * [Intersección (AND)](#intersecci%C3%B3n-and)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
