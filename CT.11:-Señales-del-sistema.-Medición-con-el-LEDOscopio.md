@@ -236,7 +236,7 @@ Esta señal se podría generar perfectamente como un **patrón** (Como vimos en 
 
 Las **operaciones concretas** para generar esta señal se muestran en este dibujo
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-05.png)  
 
 TODO: Explicación
 
