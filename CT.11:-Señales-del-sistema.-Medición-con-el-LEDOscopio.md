@@ -263,6 +263,18 @@ La **operación de intersección** se realiza con dos señales y la puerta **AND
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-08.png)
 
+Partimos de una seña inicial (`a`), que es un pulso de 2 ciclos de anchura. En este caso lo generamos como señal patrón, utilizando 2 biestables en serie. Pero en vez de utilizarlos de manera discreta, se ha usado un **Registro de desplazamiento** a la derecha, que en su interior contiene estos dos biestables en serie
+
+Utilizando un biestable del sistema (Sys-DFF) retrasamos este pulso para obtener la señal `b`, que es `r(a)`
+
+Ahora realizamos la intersección de ambas señales, `a` y `b`, por lo que obtenemos la señal final: `s = a.b = a.r(a)`
+
+El circuito de ejemplo que realiza esta operación es el siguiente:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-09.png)
+
+
+(Dibujo resultado)  
 
 TODO
 
