@@ -40,6 +40,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
   * [Inversión (NOT)](#inversi%C3%B3n-not)  
   * [Union (OR)](#uni%C3%B3n-or)  
   * [Intersección (AND)](#intersecci%C3%B3n-and)  
+  * [Diferencia (XOR)](#diferencia-xor)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
