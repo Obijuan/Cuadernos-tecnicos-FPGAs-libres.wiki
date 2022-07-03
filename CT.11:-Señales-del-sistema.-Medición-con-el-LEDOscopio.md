@@ -259,6 +259,9 @@ Al cargarlo en la placa vemos la `señal s` en el LEDoscopio de 8 LEDs. Efectiva
 
 ## Intersección (AND)
 
+La **operación de intersección** se realiza con dos señales y la puerta **AND**. Como ejemplo vamos a realizar la **intersección** de un **pulso inicial** de 2 ciclos con el **mismo pulso** pero **retrasado un ciclo**. Las operaciones y señales intermedias se muestran en esta figura:
+
+
 TODO
 
 * Diferencia
