@@ -273,12 +273,14 @@ El circuito de ejemplo que realiza esta operación es el siguiente:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-09.png)
 
+Al cargarlo en la placa vemos la `señal s` en el LEDoscopio de 8 LEDs. Sólo el LEDs 1 está encendido
 
-(Dibujo resultado)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-10.png)
+
+## Diferencia (XOR)
 
 TODO
 
-* Diferencia
 
 ## TODO
   * Circuito de activación
