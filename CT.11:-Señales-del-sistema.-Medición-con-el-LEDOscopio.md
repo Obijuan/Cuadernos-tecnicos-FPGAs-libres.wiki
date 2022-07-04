@@ -292,14 +292,20 @@ Ahora realizamos la **operación XOR** entre ambas señales, `a` y `b`, por lo q
 
 El circuito de ejemplo que realiza esta operación es el siguiente:
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-13.png)
 
+Al cargarlo en la placa vemos la `señal s` en el LEDoscopio de 8 LEDs. Sólo los LEDs 0 y 2 está encendidos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-12.png)
+
+# Bloque Delay: Retrasando una señal N ciclos
+
+TODO
 
 ## TODO
   * Circuito de activación
   * Generando un pulso
   * Generando un periodo
   * Detección de flancos de subida y bajada
-  * Retrasando N ciclos una señal: Componente optimizado
   
 
