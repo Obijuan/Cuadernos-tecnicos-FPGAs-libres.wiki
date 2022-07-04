@@ -280,6 +280,10 @@ Al cargarlo en la placa vemos la `señal s` en el LEDoscopio de 8 LEDs. Sólo el
 
 ## Diferencia (XOR)
 
+La **operación de diferencia (XOR)** se realiza con dos señales y la puerta **XOR**. Como ejemplo vamos a realizar la **operación XOR** entre las mismas señales de apartado anterior: un **pulso inicial** de 2 ciclos con el **mismo pulso** pero **retrasado un ciclo**. Las operaciones y señales intermedias se muestran en esta figura:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-11.png)
+
 TODO
 
 
