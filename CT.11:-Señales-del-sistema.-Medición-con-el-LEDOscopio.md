@@ -307,4 +307,15 @@ TODO
   * Generando un periodo
   * Detección de flancos de subida y bajada
   
+## Research
+
+El bloque delay es una "máquina" que retrasa un tic de entrada N ciclos. Estamos interesados en entenderlo profundamente, y utilizar los mínimos recursos. Por ello vamos a empezar por el delay más sencillo: 1 ciclo. Y lo vamos escalando.
+
+Los delays tienen que poderse encadenadar, y también con ellos mismos... generando un bucle infinito....
+
+### Delay de 1 ciclo
+
+Ya sabemos cómo retrasar un tic un ciclo: Basta con conectar un biestable D del sistema. Sin embargo, tenemos que utilizar las entradas y salidas estándar para poderlo conectar con el resto de bloques delay.  Vamos a probarlo y vamos a hacer las mediciones oportunas. TAmbién vamos a analizar los recursos usados
+
+
 
