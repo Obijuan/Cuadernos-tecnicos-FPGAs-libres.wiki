@@ -364,18 +364,18 @@ Queremos que el bloque delay disponga de la salidas de busy y n. La implementaci
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Log-temp/Sys-delay-x01-3.png)
 
+* **Recursos**:
 
-
-
-
-
-TODO
-
-
-
-
-
+|  Recurso | Cantidad |
+|----------|----------|
+|  LC      |         |
+|  IO      |         |
 
 
 TODO
+
+#### Implementación 3
+
+TODO
+
 
