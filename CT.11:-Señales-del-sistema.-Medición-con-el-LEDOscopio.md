@@ -333,3 +333,9 @@ El cronograma es el siguiente:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Log-temp/Sys-delay-x01-1.png)
 
+Si realimentamos done con start (volviéndola a meter), entonces busy,n y done quedan siempre a 1. Lo cual tiene sentido porque lo que sale en el ciclo siguiente es lo que había antes, que era 1
+
+### Delay de 2 ciclos
+
+TODO
+
