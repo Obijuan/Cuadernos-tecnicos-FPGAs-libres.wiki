@@ -331,5 +331,5 @@ En el caso del componente Sys-Delay-x01 las tres salidas busy, n y done son en r
 
 El cronograma es el siguiente:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Log-temp/Sys-delay-x01-1.png)
 
