@@ -317,5 +317,19 @@ Los delays tienen que poderse encadenadar, y también con ellos mismos... genera
 
 Ya sabemos cómo retrasar un tic un ciclo: Basta con conectar un biestable D del sistema. Sin embargo, tenemos que utilizar las entradas y salidas estándar para poderlo conectar con el resto de bloques delay.  Vamos a probarlo y vamos a hacer las mediciones oportunas. TAmbién vamos a analizar los recursos usados
 
+Las entradas son:
 
+* start: Tic que se quiere retrasar
+
+Salidas:
+
+* busy: Indica que el bloque delay está en funcionamiento. Arranca un ciclo después del tic de start. Su anchura indica el número de ciclos de resaso. En este caso 1
+* n: Número que indica el ciclo actual. Cuando el ciclo es 0 significa que todavía no ha llegado start
+* done: Tic que aparece cuando el retraso se ha copletado. Esta es la salida del tic start retrasado
+
+En el caso del componente Sys-Delay-x01 las tres salidas busy, n y done son en realidad la misma (es un caso degenerado), pero se mantienen para que se reconozca como un bloque delay
+
+El cronograma es el siguiente:
+
+(Dibujo)
 
