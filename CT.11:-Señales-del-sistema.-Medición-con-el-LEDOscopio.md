@@ -372,8 +372,6 @@ Queremos que el bloque delay disponga de la salidas de busy y n. La implementaci
 |  IO      |     4    |
 
 
-TODO
-
 #### Implementación 3
 
 TODO
