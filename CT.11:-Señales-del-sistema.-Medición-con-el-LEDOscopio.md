@@ -337,5 +337,21 @@ Si realimentamos done con start (volviéndola a meter), entonces busy,n y done q
 
 ### Delay de 2 ciclos
 
+El retraso de 2 ciclos se realiza muy fácilmente colocando 2 biestables D en serie, o bien un registro de desplazamiento de 2 bits. Sin embargo, nos interesa tener una solución general para un retraso de N tics, que consuma menos recursos
+
+Aquí vamos a analizar todas las posiblidadades....
+
+#### Implementación 1
+
+Empezamos por la solución sencilla: un registro de desplazamiento de 2 bits
+
+TODO
+
+
+
+
+
+
+
 TODO
 
