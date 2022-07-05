@@ -347,6 +347,12 @@ Empezamos por la solución sencilla: un registro de desplazamiento de 2 bits
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Log-temp/Sys-delay-x01-2.png)  
 
+* **Recursos**:
+
+|  Recurso | Cantidad |
+|----------|----------|
+|  LC      |  5       |
+|  IO      |  2       |
 
 TODO
 
