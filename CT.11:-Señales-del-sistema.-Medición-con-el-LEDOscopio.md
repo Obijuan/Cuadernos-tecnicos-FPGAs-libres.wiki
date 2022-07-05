@@ -376,4 +376,5 @@ Queremos que el bloque delay disponga de la salidas de busy y n. La implementaci
 
 TODO
 
+Biestable RS + contador de 1-bit
 
