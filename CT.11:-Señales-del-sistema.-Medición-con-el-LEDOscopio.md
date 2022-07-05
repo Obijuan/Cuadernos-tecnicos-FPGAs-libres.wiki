@@ -354,6 +354,15 @@ Empezamos por la solución sencilla: un registro de desplazamiento de 2 bits
 |  LC      |  5       |
 |  IO      |  2       |
 
+#### Implementación 2
+
+Queremos que el bloque delay disponga de la salidas de busy y n. La implementación se logra añadiendo un biestable RS que arranca con start y que se resetea al final, transcurridos los dos ciclos. Esto lo hacemos con la señal de salida del registro de desplazamiento:
+
+(Ejemplo)
+
+
+
+
 TODO
 
 
