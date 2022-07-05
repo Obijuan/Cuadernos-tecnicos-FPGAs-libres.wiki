@@ -368,8 +368,8 @@ Queremos que el bloque delay disponga de la salidas de busy y n. La implementaci
 
 |  Recurso | Cantidad |
 |----------|----------|
-|  LC      |         |
-|  IO      |         |
+|  LC      |     6    |
+|  IO      |     4    |
 
 
 TODO
