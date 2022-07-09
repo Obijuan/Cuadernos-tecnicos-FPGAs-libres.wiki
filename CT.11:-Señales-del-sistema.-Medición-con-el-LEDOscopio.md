@@ -387,7 +387,9 @@ Para realizar el delay de 2 ciclos usamos un contador de 1 bit, que se implement
 |  LC      |    5     |
 |  IO      |    4     |
 
-Vemos que efectivamente la implementación 3 usa menos celdas lógicas la implementación 2
+Vemos que efectivamente la implementación 3 usa menos celdas lógicas que la implementación 2
+
+### Delay de 4 ciclos
 
 TODO
 
