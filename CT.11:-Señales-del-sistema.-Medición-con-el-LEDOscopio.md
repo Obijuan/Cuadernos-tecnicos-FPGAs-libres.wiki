@@ -374,7 +374,19 @@ Queremos que el bloque delay disponga de la salidas de busy y n. La implementaci
 
 #### Implementación 3
 
+La implementación 2 es muy fácil de entender, pero no escala bien. Si ahora queremos, por ejemplo, hacer un retraso de 32 ciclos, habría que usar un registro de desplazamiento de 32 bits (32 biestable). Utilizando un contador conseguimos el mismo resultado pero consumiendo menos biestables
+
+Para realizar el delay de 2 ciclos usamos un contador de 1 bit, que se implementa con un biestable T:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Log-temp/Sys-delay-x01-5.png)
+
+* **Recursos**:
+
+|  Recurso | Cantidad |
+|----------|----------|
+|  LC      |         |
+|  IO      |         |
+
 TODO
 
-Biestable RS + contador de 1-bit
 
