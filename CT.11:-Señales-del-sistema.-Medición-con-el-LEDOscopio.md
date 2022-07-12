@@ -43,6 +43,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
   * [Diferencia (XOR)](#diferencia-xor)  
 * [Bloque Sys-Delay: Retrasando una señal N ciclos](#bloque-sys-delay-retrasando-una-se%C3%B1al-n-ciclos)  
   * [Señales de Interfaz](#se%C3%B1ales-de-interfaz)  
+  * [Sys-Delay de retardo Fijo](#sys-delay-de-retardo-fijo)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
