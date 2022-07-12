@@ -299,11 +299,29 @@ Al cargarlo en la placa vemos la `señal s` en el LEDoscopio de 8 LEDs. Sólo lo
 
 # Bloque Sys-Delay: Retrasando una señal N ciclos
 
-Hay una **operación fundamental**: Retrasar una señal un número determinado de ciclos (N). Ya sabemos cómo hacerlo: basta con color N biestables D del systema encadenados. Así, si queremos retrasar una señal 32 ciclos, bastará poner 32 biestables D encadenados. O lo que es equivalente, un registro de desplazamiento de 32 bits
+Hay una **operación fundamental**: Retrasar una señal un número determinado de ciclos (N). Ya sabemos cómo hacerlo: basta con colocar **N biestables D del systema** encadenados. Así, si queremos retrasar una señal 32 ciclos, hay que encadenar 32 biestables D. O lo que es equivalente, un registro de desplazamiento de 32 bits
 
 Sin embargo, estos retrasos se pueden implementar de manera **más compacta**, gastando **menos recursos**. Es el bloque **Sys-Delay**. Existen diferentes variaciones de este bloque:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-01.png)
+
+Los bloques más óptimos son los que implementan un **retraso fijo**, que es potencia de dos: 2, 4, 8, 16, 32...  Luego están los que implementan un **retraso variable**, a los que se les pasa la **cantidad de ciclos a retrasar** por su **entrada N**. O bien este valor N también se puede pasar como **parámetro**. Los circuitos de retraso variables son más complejos y consumen más recursos
+
+## Señales de Interfaz
+
+Todos los bloques de retraso tienen una **interfaz común**, que no sólo es propia de ellos sino que la tienen todos los circuitos que llamamos **Máquinas simples** (y que analizaremos en otros cuadernos técnicos). Estas señales son:
+
+* **Señales de entrada**:
+  * `start`: Es el tic (pulso de 1-ciclo) que arranca el circuito. Por aquí se introduce el **pulso que queremos retrasar**
+
+* **Señales de salida**:
+  * `busy`: Señal de ocupado. Indica si el bloque de retraso está funcionando, o está inactivo
+  * `done`: Señal de terminado. Es el **pulso de salida** (tic) que se genera cuando se ha cumplido el retraso indicado
+  * `n`: Ciclo actual. Empieza en el ciclo 0 y termina en N-1, donde N es el número de ciclos a retrasar. Es una señal auxiliar que se permite a otros circuitos conocer el *tiempo actual* en ciclos, y realizar las operaciones necesarias
+
+En este **cronograma** se muestra un ejemplo de las señales de interfaz, para un temporiador genéricos que **retrasa N ciclos** el pulso de entrada
+
+(Dibujo)  
 
 ## TODO
   * Circuito de activación
