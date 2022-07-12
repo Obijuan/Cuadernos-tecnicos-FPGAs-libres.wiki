@@ -303,9 +303,7 @@ Hay una **operación fundamental**: Retrasar una señal un número determinado d
 
 Sin embargo, estos retrasos se pueden implementar de manera **más compacta**, gastando **menos recursos**. Es el bloque **Sys-Delay**. Existen diferentes variaciones de este bloque:
 
-(Picture)
-
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-01.png)
 
 ## TODO
   * Circuito de activación
