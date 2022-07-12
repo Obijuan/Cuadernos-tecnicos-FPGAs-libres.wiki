@@ -299,6 +299,12 @@ Al cargarlo en la placa vemos la `señal s` en el LEDoscopio de 8 LEDs. Sólo lo
 
 # Bloque Sys-Delay: Retrasando una señal N ciclos
 
+Hay una **operación fundamental**: Retrasar una señal un número determinado de ciclos (N). Ya sabemos cómo hacerlo: basta con color N biestables D del systema encadenados. Así, si queremos retrasar una señal 32 ciclos, bastará poner 32 biestables D encadenados. O lo que es equivalente, un registro de desplazamiento de 32 bits
+
+Sin embargo, estos retrasos se pueden implementar de manera **más compacta**, gastando **menos recursos**. Es el bloque **Sys-Delay**. Existen diferentes variaciones de este bloque:
+
+(Picture)
+
 TODO
 
 ## TODO
