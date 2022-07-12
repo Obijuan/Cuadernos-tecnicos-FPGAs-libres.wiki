@@ -335,7 +335,23 @@ La **señal n**, que indica el ciclo actual, NO SE HA DIBUJADO, porque su semán
 
 Estos bloques de retardo son los **más optimizados**. Nos permiten realizar un retraso cuyo valor es una **potencia de 2**: 2, 4, 8, 16, 32...  Los valores de la **señal n** de salida, que indica el ciclo actual van desde **0 hasta N-1**, donde N es la potencia de dos. Así, para un bloque de 4 ciclos de retraso, los valores de `n` serán 0,1,2 y 3
 
-(Dibujo bloques)  
+En esta figura se muestran algunos de estos bloques de retardo fijo
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-04.png)
+
+Vamos a Analizar algunos de ellos, para entender su funcionamiento
+
+### Sys-delay-x01: Retardo de 1 ciclo
+
+### Sys-delay-x02: Retardo de 2 ciclos
+
+### Sys-delay-x04: Retardo de 4 ciclos
+
+### Sys-delay-x08: Retardo de 8 ciclos
+
+## Sys-delay de retardo variable
+* Entrada de N
+* Parámetro de N
 
 ## TODO
   * Circuito de activación
