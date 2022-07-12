@@ -347,7 +347,7 @@ El retardo de un ciclo se puede hacer sólo con un biestable D del sistema, sin 
 
 El cronograma se muestra en esta figura:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-05.png)
 
 Las señales `busy`, `done` y `n`, todas de un bit, son iguales
 
