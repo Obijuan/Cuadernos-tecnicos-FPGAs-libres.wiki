@@ -328,6 +328,14 @@ En este **cronograma** se muestra un ejemplo de las **señales de interfaz**, pa
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-03.png)
 
+La **señal n**, que indica el ciclo actual, NO SE HA DIBUJADO, porque su semántica depende del tipo de bloque. En algunos empieza contando desde 0, pero en otros desde 1
+
+## Sys-delay de retardo fijo
+
+Estos bloques de retardo son los **más optimizados**. Nos permiten realizar un retraso cuyo valor es una **potencia de 2**: 2, 4, 8, 16, 32...  Los valores de la **señal n** de salida, que indica el ciclo actual van desde **0 hasta N-1**, donde N es la potencia de dos. Así, para un bloque de 4 ciclos de retraso, los valores de `n` serán 0,1,2 y 3
+
+(Dibujo bloques)  
+
 ## TODO
   * Circuito de activación
   * Generando un pulso
