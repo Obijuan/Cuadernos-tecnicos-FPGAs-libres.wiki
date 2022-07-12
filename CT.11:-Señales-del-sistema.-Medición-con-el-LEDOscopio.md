@@ -326,7 +326,7 @@ En esta figura se muestran las **señales de interfaz** del bloque ejemplo Sys-D
 
 En este **cronograma** se muestra un ejemplo de las **señales de interfaz**, para un **temporiador genéricos** que **retrasa N ciclos** el pulso de entrada
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-03.png)
 
 ## TODO
   * Circuito de activación
