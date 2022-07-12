@@ -297,7 +297,7 @@ Al cargarlo en la placa vemos la `señal s` en el LEDoscopio de 8 LEDs. Sólo lo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-12.png)
 
-# Bloque Delay: Retrasando una señal N ciclos
+# Bloque Sys-Delay: Retrasando una señal N ciclos
 
 TODO
 
