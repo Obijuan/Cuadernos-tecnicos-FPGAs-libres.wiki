@@ -41,7 +41,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
   * [Union (OR)](#uni%C3%B3n-or)  
   * [Intersección (AND)](#intersecci%C3%B3n-and)  
   * [Diferencia (XOR)](#diferencia-xor)  
-* [Bloque Delay: Retrasando una señal N ciclos](#bloque-delay-retrasando-una-se%C3%B1al-n-ciclos)  
+* [Bloque Sys-Delay: Retrasando una señal N ciclos](#bloque-sys-delay-retrasando-una-se%C3%B1al-n-ciclos)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
