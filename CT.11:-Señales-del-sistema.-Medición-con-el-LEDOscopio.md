@@ -320,7 +320,11 @@ Todos los bloques de retraso tienen una **interfaz común**, que no sólo es pro
   * `done`: Señal de terminado. Es el **pulso de salida** (tic) que se genera cuando se ha cumplido el retraso indicado
   * `n`: Ciclo actual. Empieza en el ciclo 0 y termina en N-1, donde N es el número de ciclos a retrasar. Es una señal auxiliar que se permite a otros circuitos conocer el *tiempo actual* en ciclos, y realizar las operaciones necesarias
 
-En este **cronograma** se muestra un ejemplo de las señales de interfaz, para un temporiador genéricos que **retrasa N ciclos** el pulso de entrada
+En esta figura se muestran las **señales de interfaz** del bloque ejemplo Sys-Delay-x08, que sirve para retrasar 8 ciclos el tic de entrada. Pero son las mismas para el resto de bloques Sys-Delay:
+
+(Dibujo)
+
+En este **cronograma** se muestra un ejemplo de las **señales de interfaz**, para un **temporiador genéricos** que **retrasa N ciclos** el pulso de entrada
 
 (Dibujo)  
 
