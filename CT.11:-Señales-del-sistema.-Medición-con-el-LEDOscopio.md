@@ -353,7 +353,7 @@ Las señales `busy`, `done` y `n`, todas de un bit, son iguales
 
 En este ejemplo se realiza la medición con el LEDOscopio, de la señal `done`
 
-(dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-06.png)
 
 Este es el resultado al analizarlo con el LEDoscopio:
 
