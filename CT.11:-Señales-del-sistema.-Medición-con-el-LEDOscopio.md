@@ -343,6 +343,24 @@ Vamos a Analizar algunos de ellos, para entender su funcionamiento
 
 ### Sys-delay-x01: Retardo de 1 ciclo
 
+El retardo de un ciclo se puede hacer sólo con un biestable D del sistema, sin embargo este bloque tiene las señales de interfaz estándar y permite intercambiar unos bloques de delay por otros, sin tener que recablear
+
+El cronograma se muestra en esta figura:
+
+(Dibujo)
+
+Las señales `busy`, `done` y `n`, todas de un bit, son iguales
+
+En este ejemplo se realiza la medición con el LEDOscopio, de la señal `done`
+
+(dibujo)
+
+Este es el resultado al analizarlo con el LEDoscopio:
+
+(Dibujo)
+
+Las etiquetas `n` y `busy` están disponibles para medirlas también con el LEDOscopio. Como son iguales a done, no haremos la medición (se deja como un ejercicio para el lector)
+
 ### Sys-delay-x02: Retardo de 2 ciclos
 
 ### Sys-delay-x04: Retardo de 4 ciclos
