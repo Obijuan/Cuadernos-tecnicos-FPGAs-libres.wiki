@@ -401,7 +401,17 @@ La primera implementación es la más sencilla. Se usa un registro de desplazami
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-12.png)
 
+Esta implementación (medida sin el LEDOscopio) consume 5 bloques lógicos
+
+|  Recurso | Cantidad |
+|----------|----------|
+|  LC      |  5       |
+
 #### Implementación 2
+
+Queremos que el bloque sys-delay disponga de las salidas de `busy` y `n`. La implementación se logra añadiendo un **biestable RS** que arranca con `start` y que se resetea al final, transcurridos los dos ciclos. Esto lo hacemos con la señal de salida del registro de desplazamiento
+
+(Dibujo)
 
 TODO
 
@@ -430,19 +440,6 @@ Los delays tienen que poderse encadenadar, y también con ellos mismos... genera
 El retraso de 2 ciclos se realiza muy fácilmente colocando 2 biestables D en serie, o bien un registro de desplazamiento de 2 bits. Sin embargo, nos interesa tener una solución general para un retraso de N tics, que consuma menos recursos
 
 Aquí vamos a analizar todas las posiblidadades....
-
-#### Implementación 1
-
-Empezamos por la solución sencilla: un registro de desplazamiento de 2 bits
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Log-temp/Sys-delay-x01-2.png)  
-
-* **Recursos**:
-
-|  Recurso | Cantidad |
-|----------|----------|
-|  LC      |  5       |
-|  IO      |  2       |
 
 #### Implementación 2
 
