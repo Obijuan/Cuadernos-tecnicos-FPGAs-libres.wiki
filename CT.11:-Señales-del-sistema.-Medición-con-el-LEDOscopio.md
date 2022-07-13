@@ -454,11 +454,11 @@ El **cronograma** de su funcionamiento se muestra en esta figura:
 
 En este ejemplo se retrasa un tic inicial cuatro ciclos. Se está midiendo la señal `done`, pero está la etiquetas `busy` disponible para conectar al LEDOscopio para realizar su medición
 
-TODO
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-10.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-17.png)
 
 En este dibujo se muestran los resultados de las mediciones de las señales de `busy` y `done`
+
+TODO
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-11.png)
 
