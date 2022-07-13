@@ -383,7 +383,13 @@ La señal `done` está retrasada 2 ciclos con respecto a `start`, según lo espe
 
 #### Ejemplo 12: Midiendo el bloque Sys-delay-x02
 
-TODO
+En este ejemplo se retrasa un tic inicial dos ciclos. Se está midiendo la señal `done`, pero están las etiquetas `busy` y `n` disponibles para conectar al LEDOscopio para realizar su medición
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-10.png)
+
+En este dibujo se muestran los resultados de las mediciones de las señales de `busy` y `done`
+
+(Dibujo)
 
 #### Implementación
 
