@@ -424,6 +424,12 @@ Esta implementación consume un poco más que la anterior: 6 bloques lógicos
 
 #### Implementación 3
 
+La implementación 2 es muy fácil de entender, pero no escala bien. Si ahora queremos, por ejemplo, hacer un retraso de 32 ciclos, habría que usar un registro de desplazamiento de 32 bits (32 biestables). Utilizando un contador conseguimos el mismo resultado pero consumiendo menos biestables
+
+Para realizar el delay de 2 ciclos usamos un contador de 1 bit, que se implementa con un biestable T:
+
+(Dibujo)
+
 TODO
 
 ### Sys-delay-x04: Retardo de 4 ciclos
