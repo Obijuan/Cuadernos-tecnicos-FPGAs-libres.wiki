@@ -371,6 +371,13 @@ La implementación de este bloque es muy sencilla. Se usa un **biestable D del s
 
 ### Sys-delay-x02: Retardo de 2 ciclos
 
+El **retraso de 2 ciclos** se realiza muy fácilmente colocando **2 biestables D del sistema** en serie, o bien un **registro de desplazamiento de 2 bits**. Sin embargo, en el bloque **Sys-Delay-x02** se implementa una solución general que consume menos recursos. En la parte de implementación analizaremos todas las posibilidades de implementación
+
+El **cronograma** se muestra en esta figura:
+
+
+
+
 ### Sys-delay-x04: Retardo de 4 ciclos
 
 ### Sys-delay-x08: Retardo de 8 ciclos
@@ -390,28 +397,6 @@ La implementación de este bloque es muy sencilla. Se usa un **biestable D del s
 El bloque delay es una "máquina" que retrasa un tic de entrada N ciclos. Estamos interesados en entenderlo profundamente, y utilizar los mínimos recursos. Por ello vamos a empezar por el delay más sencillo: 1 ciclo. Y lo vamos escalando.
 
 Los delays tienen que poderse encadenadar, y también con ellos mismos... generando un bucle infinito....
-
-### Delay de 1 ciclo
-
-Ya sabemos cómo retrasar un tic un ciclo: Basta con conectar un biestable D del sistema. Sin embargo, tenemos que utilizar las entradas y salidas estándar para poderlo conectar con el resto de bloques delay.  Vamos a probarlo y vamos a hacer las mediciones oportunas. TAmbién vamos a analizar los recursos usados
-
-Las entradas son:
-
-* start: Tic que se quiere retrasar
-
-Salidas:
-
-* busy: Indica que el bloque delay está en funcionamiento. Arranca un ciclo después del tic de start. Su anchura indica el número de ciclos de resaso. En este caso 1
-* n: Número que indica el ciclo actual. Cuando el ciclo es 0 significa que todavía no ha llegado start
-* done: Tic que aparece cuando el retraso se ha copletado. Esta es la salida del tic start retrasado
-
-En el caso del componente Sys-Delay-x01 las tres salidas busy, n y done son en realidad la misma (es un caso degenerado), pero se mantienen para que se reconozca como un bloque delay
-
-El cronograma es el siguiente:
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Log-temp/Sys-delay-x01-1.png)
-
-Si realimentamos done con start (volviéndola a meter), entonces busy,n y done quedan siempre a 1. Lo cual tiene sentido porque lo que sale en el ciclo siguiente es lo que había antes, que era 1
 
 ### Delay de 2 ciclos
 
