@@ -362,6 +362,12 @@ Este es el resultado al analizarlo con el LEDoscopio:
 
 Las etiquetas `n` y `busy` están disponibles para medirlas también con el LEDOscopio. Como son iguales a done, no haremos la medición (se deja como un ejercicio para el lector)
 
+#### Implementación
+
+La implementación de este bloque es muy sencilla. Se usa un **biestable D del sistema** (Sys-DFF) cuya salida se usa como salida `done`, `busy` y `n`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-08.png)
+
 ### Sys-delay-x02: Retardo de 2 ciclos
 
 ### Sys-delay-x04: Retardo de 4 ciclos
