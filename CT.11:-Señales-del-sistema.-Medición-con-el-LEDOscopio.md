@@ -53,6 +53,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
       * [Implementación 3](#implementaci%C3%B3n-3)  
     * [Sys-delay-x04: Retraso de 4 ciclos](#sys-delay-x04-retardo-de-4-ciclos)  
       * [Ejemplo 16: Midiendo el bloque Sys-Delay-x04](#ejemplo-16-midiendo-el-bloque-sys-delay-x04)  
+      * [Implementación](#implementaci%C3%B3n-1)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
