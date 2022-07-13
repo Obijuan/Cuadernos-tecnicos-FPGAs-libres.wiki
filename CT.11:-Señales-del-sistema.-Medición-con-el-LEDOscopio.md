@@ -394,6 +394,10 @@ En este dibujo se muestran los resultados de las mediciones de las señales de `
 
 #### Implementación 1
 
+Realizaremos **diferentes implementaciones**, para entender el funcionamiento, conocer los recursos empleados y entender mejor la solución definitiva
+
+TODO
+
 ### Sys-delay-x04: Retardo de 4 ciclos
 
 ### Sys-delay-x08: Retardo de 8 ciclos
