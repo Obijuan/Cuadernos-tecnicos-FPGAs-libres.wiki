@@ -447,7 +447,7 @@ El bloque **Sys-delay-x04** retarda 4 ciclos de reloj el tic recibido por su ent
 
 El **cronograma** de su funcionamiento se muestra en esta figura:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-16.png)
 
 #### Ejemplo 16: Midiendo el bloque Sys-delay-x04
 
