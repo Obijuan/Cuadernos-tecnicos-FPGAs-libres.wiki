@@ -47,6 +47,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
     * [Sys-delay-x01: Retardo de 1 ciclo](#sys-delay-x01-retardo-de-1-ciclo)  
       * [Implementación](#implementaci%C3%B3n)  
     * [Sys-delay-x02: Retraso de 2 ciclos](#sys-delay-x02-retardo-de-2-ciclos)  
+      * [Ejemplo 12: Midiendo el bloque Sys-Delay-x02](#ejemplo-12-midiendo-el-bloque-sys-delay-x02)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
