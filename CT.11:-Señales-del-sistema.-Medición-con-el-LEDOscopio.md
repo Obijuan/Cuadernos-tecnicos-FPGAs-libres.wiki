@@ -389,7 +389,7 @@ En este ejemplo se retrasa un tic inicial dos ciclos. Se está midiendo la seña
 
 En este dibujo se muestran los resultados de las mediciones de las señales de `busy` y `done`
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-11.pngs)
 
 #### Implementación
 
