@@ -426,11 +426,17 @@ Esta implementación consume un poco más que la anterior: 6 bloques lógicos
 
 La implementación 2 es muy fácil de entender, pero no escala bien. Si ahora queremos, por ejemplo, hacer un retraso de 32 ciclos, habría que usar un registro de desplazamiento de 32 bits (32 biestables). Utilizando un contador conseguimos el mismo resultado pero consumiendo menos biestables
 
-Para realizar el delay de 2 ciclos usamos un contador de 1 bit, que se implementa con un biestable T:
+Para realizar el delay de 2 ciclos usamos un **contador de 1 bit**, que se implementa con un **biestable T**:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-14.png)
 
-TODO
+La señal de `start` activa el **Biestable RS** para indicar que el circuito está funcionando. Cuando el biestable está activo, el contador tiene un '1' en su entrada de cuenta, y en cada ciclo de reloj del sistema se incrementa. Como el retraso es de sólo 2 bits, cuando se incrementa el contador pasa de 0 a 1, y se desactiva el Biestable RS
+
+Esta es una solución que escala muy bien, y consume poco registros: 5 bloques lógicos (lo mismo que la implemantación 1)
+
+|  Recurso | Cantidad |
+|----------|----------|
+|  LC      |    5     |
 
 ### Sys-delay-x04: Retardo de 4 ciclos
 
@@ -446,35 +452,3 @@ TODO
   * Generando un periodo
   * Detección de flancos de subida y bajada
   
-## Research
-
-El bloque delay es una "máquina" que retrasa un tic de entrada N ciclos. Estamos interesados en entenderlo profundamente, y utilizar los mínimos recursos. Por ello vamos a empezar por el delay más sencillo: 1 ciclo. Y lo vamos escalando.
-
-Los delays tienen que poderse encadenadar, y también con ellos mismos... generando un bucle infinito....
-
-### Delay de 2 ciclos
-
-El retraso de 2 ciclos se realiza muy fácilmente colocando 2 biestables D en serie, o bien un registro de desplazamiento de 2 bits. Sin embargo, nos interesa tener una solución general para un retraso de N tics, que consuma menos recursos
-
-Aquí vamos a analizar todas las posiblidadades....
-
-#### Implementación 3
-
-La implementación 2 es muy fácil de entender, pero no escala bien. Si ahora queremos, por ejemplo, hacer un retraso de 32 ciclos, habría que usar un registro de desplazamiento de 32 bits (32 biestable). Utilizando un contador conseguimos el mismo resultado pero consumiendo menos biestables
-
-Para realizar el delay de 2 ciclos usamos un contador de 1 bit, que se implementa con un biestable T:
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Log-temp/Sys-delay-x01-5.png)
-
-* **Recursos**:
-
-|  Recurso | Cantidad |
-|----------|----------|
-|  LC      |    5     |
-|  IO      |    4     |
-
-Vemos que efectivamente la implementación 3 usa menos celdas lógicas que la implementación 2
-
-TODO
-
-
