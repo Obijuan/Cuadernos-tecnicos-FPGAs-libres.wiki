@@ -484,6 +484,18 @@ El **cronograma** de su funcionamiento se muestra en esta figura:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-21.png)
 
+#### Ejemplo 17: Midiendo el bloque Sys-delay-x08
+
+En este ejemplo se retrasa un tic inicial ocho ciclos. Se está midiendo la señal `done`, pero está la etiquetas `busy` disponible para conectar al LEDOscopio para realizar su medición. Se utiliza un LEDOscopio de 16 bits, pero como la Alhambra-II sólo tiene 8 LEDs, se visualizan en 2 ventanas de 8 bits
+
+TODO
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-17.png)
+
+En este dibujo se muestran los resultados de las mediciones de las señales de `busy` y `done`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-18.png)
+
 
 TODO
 
