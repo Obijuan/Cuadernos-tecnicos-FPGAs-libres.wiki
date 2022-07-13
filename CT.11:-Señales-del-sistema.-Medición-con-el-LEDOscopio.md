@@ -44,6 +44,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
 * [Bloque Sys-Delay: Retrasando una señal N ciclos](#bloque-sys-delay-retrasando-una-se%C3%B1al-n-ciclos)  
   * [Señales de Interfaz](#se%C3%B1ales-de-interfaz)  
   * [Sys-Delay de retardo Fijo](#sys-delay-de-retardo-fijo)  
+    * [Sys-delay-01: Retardo de 1 ciclo](#sys-delay-x01-retardo-de-1-ciclo)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
