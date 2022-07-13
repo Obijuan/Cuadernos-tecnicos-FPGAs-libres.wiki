@@ -396,6 +396,12 @@ En este dibujo se muestran los resultados de las mediciones de las señales de `
 
 Realizaremos **diferentes implementaciones**, para entender el funcionamiento, conocer los recursos empleados y entender mejor la solución definitiva
 
+La primera implementación es la más sencilla. Se usa un registro de desplazamiento de dos bits para retrasar un tic inicial 2 ciclos. Sólo tiene la señal de salida (done), que se mide con el LEDOscopio
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-12.png)
+
+#### Implementación 2
+
 TODO
 
 ### Sys-delay-x04: Retardo de 4 ciclos
