@@ -357,7 +357,7 @@ En este ejemplo se realiza la medición con el LEDOscopio, de la señal `done`
 
 Este es el resultado al analizarlo con el LEDoscopio:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-07.png)
 
 Las etiquetas `n` y `busy` están disponibles para medirlas también con el LEDOscopio. Como son iguales a done, no haremos la medición (se deja como un ejercicio para el lector)
 
