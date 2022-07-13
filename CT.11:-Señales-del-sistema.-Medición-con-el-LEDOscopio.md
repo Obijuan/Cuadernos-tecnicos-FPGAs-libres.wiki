@@ -478,11 +478,11 @@ Esta implementación (medida sin el LEDOscopio) consume 7 bloques lógicos
 
 El bloque para hacer un retardo de 8 ciclos es similar al de 4, y se pone aquí como último ejemplo para entender cómo funcionan los bloques de retardo fijo. El resto de bloques Sys-delay de retardo fijo son similares, pero cambiando el número de bits
 
-TODO
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-15.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-20.png)
 
 El **cronograma** de su funcionamiento se muestra en esta figura:
+
+TODO
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-16.png)
 
