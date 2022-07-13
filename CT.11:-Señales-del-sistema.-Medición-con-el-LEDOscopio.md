@@ -441,6 +441,8 @@ Esta es una solución que escala muy bien, y consume poco registros: 5 bloques l
 
 ### Sys-delay-x04: Retardo de 4 ciclos
 
+TODO
+
 ### Sys-delay-x08: Retardo de 8 ciclos
 
 ## Sys-delay de retardo variable
