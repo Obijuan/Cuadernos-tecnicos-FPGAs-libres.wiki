@@ -441,13 +441,17 @@ Esta es una solución que escala muy bien, y consume poco registros: 5 bloques l
 
 ### Sys-delay-x04: Retardo de 4 ciclos
 
+El bloque **Sys-delay-x04** retarda 4 ciclos de reloj el tic recibido por su entrada
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-15.png)
+
 TODO
 
 El **retraso de 2 ciclos** se realiza muy fácilmente colocando **2 biestables D del sistema** en serie, o bien un **registro de desplazamiento de 2 bits**. Sin embargo, en el bloque **Sys-Delay-x02** se implementa una solución general que consume menos recursos. En la parte de implementación analizaremos todas las posibilidades de implementación
 
 El **cronograma** se muestra en esta figura:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-15.png)
+
 
 TODO
 
