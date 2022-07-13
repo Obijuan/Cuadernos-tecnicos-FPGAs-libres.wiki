@@ -378,6 +378,13 @@ El **cronograma** se muestra en esta figura:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-09.png)
 
+La señal `done` está retrasada 2 ciclos con respecto a `start`, según lo esperado. Ahora la señal de busy es diferente: es un pulso de 2 ciclos de anchura, ya que el componente tarda 2 ciclos en terminar. La señal `n` es de un bit, y coincide con `done`. Indica el ciclo de espera en el que se encuentra, comenzando por 0. Los dos ciclos de espera son n=0 y n=1
+
+#### Ejemplo 12: Midiendo el bloque Sys-delay-x02
+
+TODO
+
+#### Implementación
 
 ### Sys-delay-x04: Retardo de 4 ciclos
 
