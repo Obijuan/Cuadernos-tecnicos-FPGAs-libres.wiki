@@ -45,6 +45,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
   * [Señales de Interfaz](#se%C3%B1ales-de-interfaz)  
   * [Sys-Delay de retardo Fijo](#sys-delay-de-retardo-fijo)  
     * [Sys-delay-01: Retardo de 1 ciclo](#sys-delay-x01-retardo-de-1-ciclo)  
+      * [Implementación](#implementaci%C3%B3n)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
