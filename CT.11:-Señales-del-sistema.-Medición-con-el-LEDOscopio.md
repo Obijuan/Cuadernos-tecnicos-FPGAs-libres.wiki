@@ -391,7 +391,7 @@ En este dibujo se muestran los resultados de las mediciones de las señales de `
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-11.png)
 
-#### Implementación
+#### Implementación 1
 
 ### Sys-delay-x04: Retardo de 4 ciclos
 
@@ -414,10 +414,6 @@ El bloque delay es una "máquina" que retrasa un tic de entrada N ciclos. Estamo
 Los delays tienen que poderse encadenadar, y también con ellos mismos... generando un bucle infinito....
 
 ### Delay de 2 ciclos
-
-El cronograma es el siguiente:
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Log-temp/Sys-delay-x01-4.png)
 
 El retraso de 2 ciclos se realiza muy fácilmente colocando 2 biestables D en serie, o bien un registro de desplazamiento de 2 bits. Sin embargo, nos interesa tener una solución general para un retraso de N tics, que consuma menos recursos
 
