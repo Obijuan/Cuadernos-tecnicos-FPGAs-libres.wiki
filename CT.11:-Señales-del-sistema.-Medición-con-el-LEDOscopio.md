@@ -376,7 +376,7 @@ El **retraso de 2 ciclos** se realiza muy fácilmente colocando **2 biestables D
 
 El **cronograma** se muestra en esta figura:
 
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-09.png)
 
 
 ### Sys-delay-x04: Retardo de 4 ciclos
