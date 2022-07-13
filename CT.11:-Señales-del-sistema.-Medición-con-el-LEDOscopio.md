@@ -458,9 +458,9 @@ En este ejemplo se retrasa un tic inicial cuatro ciclos. Se está midiendo la se
 
 En este dibujo se muestran los resultados de las mediciones de las señales de `busy` y `done`
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-18.png)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-11.png)
+TODO
 
 ### Sys-delay-x08: Retardo de 8 ciclos
 
