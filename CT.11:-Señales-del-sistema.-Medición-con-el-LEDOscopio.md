@@ -51,6 +51,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
       * [Implementación 1](#implementaci%C3%B3n-1)  
       * [Implementacion 2](#implementaci%C3%B3n-2)  
       * [Implementación 3](#implementaci%C3%B3n-3)  
+    * [Sys-delay-x04: Retraso de 4 ciclos](#sys-delay-x04-retardo-de-4-ciclos)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
