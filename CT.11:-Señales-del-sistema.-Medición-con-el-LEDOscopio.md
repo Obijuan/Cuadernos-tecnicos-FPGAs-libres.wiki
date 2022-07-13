@@ -411,7 +411,17 @@ Esta implementación (medida sin el LEDOscopio) consume 5 bloques lógicos
 
 Queremos que el bloque sys-delay disponga de las salidas de `busy` y `n`. La implementación se logra añadiendo un **biestable RS** que arranca con `start` y que se resetea al final, transcurridos los dos ciclos. Esto lo hacemos con la señal de salida del registro de desplazamiento
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-13.png)  
+
+Cuando llega la señal `start`, por un lado entra en el **registro de desplazamiento** para generar el retraso de los 2 ciclos, y por otro activa el **Biestable RS** para indicar que el circuito está ocpado funcionando. La señal de salida `done` se lleva al reset del biestable para desactivarlo, y que `busy` se ponga a cero
+
+Esta implementación consume un poco más que la anterior: 6 bloques lógicos
+
+|  Recurso | Cantidad |
+|----------|----------|
+|  LC      |     6    |
+
+#### Implementación 3
 
 TODO
 
@@ -441,20 +451,6 @@ El retraso de 2 ciclos se realiza muy fácilmente colocando 2 biestables D en se
 
 Aquí vamos a analizar todas las posiblidadades....
 
-#### Implementación 2
-
-Queremos que el bloque delay disponga de la salidas de busy y n. La implementación se logra añadiendo un biestable RS que arranca con start y que se resetea al final, transcurridos los dos ciclos. Esto lo hacemos con la señal de salida del registro de desplazamiento:
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Log-temp/Sys-delay-x01-3.png)
-
-* **Recursos**:
-
-|  Recurso | Cantidad |
-|----------|----------|
-|  LC      |     6    |
-|  IO      |     4    |
-
-
 #### Implementación 3
 
 La implementación 2 es muy fácil de entender, pero no escala bien. Si ahora queremos, por ejemplo, hacer un retraso de 32 ciclos, habría que usar un registro de desplazamiento de 32 bits (32 biestable). Utilizando un contador conseguimos el mismo resultado pero consumiendo menos biestables
@@ -471,8 +467,6 @@ Para realizar el delay de 2 ciclos usamos un contador de 1 bit, que se implement
 |  IO      |    4     |
 
 Vemos que efectivamente la implementación 3 usa menos celdas lógicas que la implementación 2
-
-### Delay de 4 ciclos
 
 TODO
 
