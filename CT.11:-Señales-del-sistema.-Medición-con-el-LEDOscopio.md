@@ -467,13 +467,15 @@ Este bloque ya está implementado de la forma final: Un **biestable RS** para al
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-19.png)
 
-Esta implementación (medida sin el LEDOscopio) consume x bloques lógicos
+Esta implementación (medida sin el LEDOscopio) consume 7 bloques lógicos
 
 |  Recurso | Cantidad |
 |----------|----------|
-|  LC      |  x       |
+|  LC      |  7       |
 
 ### Sys-delay-x08: Retardo de 8 ciclos
+
+TODO
 
 ## Sys-delay de retardo variable
 * Entrada de N
