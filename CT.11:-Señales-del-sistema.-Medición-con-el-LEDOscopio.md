@@ -482,9 +482,8 @@ El bloque para hacer un retardo de 8 ciclos es similar al de 4, y se pone aquí 
 
 El **cronograma** de su funcionamiento se muestra en esta figura:
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-21.png)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-16.png)
 
 TODO
 
