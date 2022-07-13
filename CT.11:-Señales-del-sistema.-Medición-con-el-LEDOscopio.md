@@ -461,7 +461,7 @@ En este dibujo se muestran los resultados de las mediciones de las señales de `
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-18.png)
 
-#### Implementación
+#### Implementación_
 
 TODO
 
