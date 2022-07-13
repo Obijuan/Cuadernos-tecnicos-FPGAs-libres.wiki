@@ -452,7 +452,15 @@ El **cronograma** de su funcionamiento se muestra en esta figura:
 
 #### Ejemplo 16: Midiendo el bloque Sys-delay-x04
 
+En este ejemplo se retrasa un tic inicial cuatro ciclos. Se está midiendo la señal `done`, pero está la etiquetas `busy` disponible para conectar al LEDOscopio para realizar su medición
+
 TODO
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-10.png)
+
+En este dibujo se muestran los resultados de las mediciones de las señales de `busy` y `done`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-11.png)
 
 ### Sys-delay-x08: Retardo de 8 ciclos
 
