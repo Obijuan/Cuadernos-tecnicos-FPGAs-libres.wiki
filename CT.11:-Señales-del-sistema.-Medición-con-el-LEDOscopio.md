@@ -556,13 +556,17 @@ En este cronograma se muestran los valores de las señales cuando se realiza un 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-29.png)  
 
-#### Ejemplo 18: Retraso de 5 ciclos
+#### Ejemplo 18: Retraso de 3 ciclos
 
-En este ejemplo se **retrasa** un tic inicial **5 ciclos**. Dado que el retraso es de 5 ciclos, necesitamos usar al menos un **bloque Sys-Delay-xN de 3 ó más bits**. El que consumiría menos recursos es el de 3 bits, pero el resultado sería el mismo si se usa otro de más bits
+En este ejemplo se **retrasa** un tic inicial **3 ciclos**. Dado que el retraso es de 3 ciclos, necesitamos usar al menos un **bloque Sys-Delay-xN de 2 ó más bits**. El que consumiría menos recursos es el de 2 bits, pero el resultado sería el mismo si se usa otro de más bits
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-30.png)
 
-El retraso se lo estamos introduciendo por la **entrada N**, usando una **constante de 3 bits**. Pero, por supuesto, este valor podría venir de cualquier otro circuito y sólo de una constante
+El retraso se lo estamos introduciendo por la **entrada N**, usando una **constante de 2 bits**. Pero, por supuesto, este valor podría venir de cualquier otro circuito y sólo de una constante
+
+El **cronograma** se muestra en esta figura
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-31.png)
 
 En este dibujo se muestran los resultados de las mediciones de las señales de `busy` y `done`
 
