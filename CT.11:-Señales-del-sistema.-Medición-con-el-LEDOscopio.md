@@ -540,7 +540,16 @@ También es posible indicar un valor **N=0**, si **NO se quiere ningún retardo*
 
 ### Sys-Delay-xN: Retardo por entrada
 
-TODO
+Estos bloques tienen una **entrada de bus**, `N[]`, por donde se indica el **retardo a realizar**. Este valor está comprendido entre 0 (Sin retardo) y N (el retardo que queremos)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-28.png)
+
+> **Note**
+> Es importante indicar que el valor N introducido debe **permanecer constante** durante el funcionamiento del circuito: Debe tener un valor estable mientras la señal busy está a uno. Cuando está a 0, se puede cambiar
+
+Todos los bloques de este tipo son iguales. **La única diferencia** está en el número de bits usados, lo que nos determina el valor máximo (N) de retardo que queremos. Así por ejemplo, en el componente mostrado en este ejemplo el tamaño es de 3 bits. Esto nos permite espeficiar retardos entre 0 y 7 ciclos.
+
+Si necesitamos hacer retardos mayores, hay que incluir un componente con más bits (y que ocupará más recursos)
 
 ### Sys-Delay-xN-K: Retardo por parámetro
 
