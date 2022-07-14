@@ -505,8 +505,19 @@ TODO
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-18.png)
 
+#### Implementación_
 
 TODO
+
+Este bloque ya está implementado de la forma final: Un **biestable RS** para almacenar el estado del circuito (ON/OFF) y un **contador de 2-bits** para llevar la cuenta de los 4 ciclos. La salida **max** del contador, que se pone a uno cuando el contador alcanza el valor máximo (3), se usa como señal `done`. Esta señal es la que se usa también para resetear el biestable RS, y apagar el circuito
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-19.png)
+
+Esta implementación (medida sin el LEDOscopio) consume 7 bloques lógicos
+
+|  Recurso | Cantidad |
+|----------|----------|
+|  LC      |  7       |
 
 ## Sys-delay de retardo variable
 * Entrada de N
