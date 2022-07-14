@@ -56,6 +56,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
       * [Implementación](#implementaci%C3%B3n_)  
     * [Sys-delay-x08: Retardo de 8 ciclos](#sys-delay-x08-retardo-de-8-ciclos)  
       * [Ejemplo 17: Midiendo el bloque Sys-delay-x08](#ejemplo-17-midiendo-el-bloque-sys-delay-x08)  
+      * [Implementación](#implementaci%C3%B3n_-1)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
