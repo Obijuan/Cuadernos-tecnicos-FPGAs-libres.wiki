@@ -573,9 +573,25 @@ En este dibujo se muestran los resultados de las mediciones de las señales de `
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-32.png)
 
-#### Implementación_
+#### Ejemplo 19: Retraso de 5 ciclos
+
+En este ejemplo se **retrasa** un tic inicial **5 ciclos**. Necesitamos usar al menos un **bloque Sys-Delay-xN de 3 ó más bits**
+
+(Dibujo)
+
+En este dibujo se muestran los resultados de las mediciones de las señales de `busy` y `done`
+
+(Dibujo)
 
 TODO
+
+#### Implementación_
+
+Los bloques **Sys-delay-xN** están implementados utilizando un **biestable RS** para almacenar el estado del circuito, y un contador módulo M con reset, cuyo valor inicial es 1
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-33.png)
+
+Este circuito, muy simplificado, funciona perfectamente, aunque sólo es válido cuando la entrada N es estrictamente mayor a 1. Para N=0 ó N=1 el circuito no es válido
 
 ### Sys-Delay-xN-K: Retardo por parámetro
 
