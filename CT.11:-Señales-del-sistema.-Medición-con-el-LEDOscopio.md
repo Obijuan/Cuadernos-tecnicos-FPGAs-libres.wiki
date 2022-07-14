@@ -527,10 +527,13 @@ Estos bloques **consumen más recursos** que los de retardo fijo, por lo que si 
 
 El **retardo N** a utilizar se puede introducir de dos maneras: mediante una entrada de bus, o bien mediante un parámetro. Por ello tenemos dos tipos de bloques: **sys-delay-xN** y **sys-delay-xN-K**
 
-### Entrada N para el retardo
+### Sys-Delay-xN: Retardo por entrada
 
-* Entrada de N
-* Parámetro de N
+TODO
+
+### Sys-Delay-xN-K: Retardo por parámetro
+
+TODO
 
 ## TODO
   * Circuito de activación
