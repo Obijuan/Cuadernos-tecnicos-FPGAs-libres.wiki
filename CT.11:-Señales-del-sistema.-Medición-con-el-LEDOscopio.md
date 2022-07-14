@@ -522,11 +522,13 @@ Esta implementación (medida sin el LEDOscopio) consume 8 bloques lógicos
 
 Esta familia de bloques nos permiten realizar un **retardo de N tics**, donde ahora N NO tiene porqué ser una potencia de 2, sino **cualquier valor**. El **tamaño** de estos bloques depende el número de bits utilizamos para representar el **retardo máximo**. Así, para un bloque de 3 bits, el retardo máximo será de 7 ciclos. El retardo que podemos usar varía entre 0 (sin retardo) y 7 (retardo máximo)
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-26.png)
 
 Estos bloques **consumen más recursos** que los de retardo fijo, por lo que si vamos a utilizar un retardo que es potencia de dos, es mejor usar los de retardo fijo
 
 El **retardo N** a utilizar se puede introducir de dos maneras: mediante una entrada de bus, o bien mediante un parámetro. Por ello tenemos dos tipos de bloques: **sys-delay-xN** y **sys-delay-xN-K**
+
+TODO
 
 ### Sys-Delay-xN: Retardo por entrada
 
