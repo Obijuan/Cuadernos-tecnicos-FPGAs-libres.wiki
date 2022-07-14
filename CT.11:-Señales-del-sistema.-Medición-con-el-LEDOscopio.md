@@ -62,6 +62,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
       * [Ejemplo 18: Retraso de 3 ciclos](#ejemplo-18-retraso-de-3-ciclos)  
       * [Ejemplo 19: Retraso de 5 ciclos](#ejemplo-19-retraso-de-5-ciclos)  
       * [Implementación](#implementaci%C3%B3n_-2)
+    * [Sys-delay-xN-K: Retardo por parámetro](#sys-delay-xn-k-retardo-por-par%C3%A1metro)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
