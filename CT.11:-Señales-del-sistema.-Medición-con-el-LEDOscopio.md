@@ -582,9 +582,7 @@ En este ejemplo se **retrasa** un tic inicial **5 ciclos**. Necesitamos usar al 
 
 En este dibujo se muestran los resultados de las mediciones de las señales de `busy` y `done`
 
-(Dibujo)
-
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-35.png)
 
 #### Implementación_
 
