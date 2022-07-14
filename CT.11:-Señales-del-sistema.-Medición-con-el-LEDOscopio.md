@@ -489,11 +489,19 @@ El **cronograma** de su funcionamiento se muestra en esta figura:
 
 En este ejemplo se retrasa un tic inicial ocho ciclos. Se está midiendo la señal `done`, pero está la etiquetas `busy` disponible para conectar al LEDOscopio para realizar su medición. Se utiliza un LEDOscopio de 16 bits, pero como la Alhambra-II sólo tiene 8 LEDs, se visualizan en 2 ventanas de 8 bits
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-22.png)  
+
+Inicialmente se ve la ventana 0, en la que todos los LEDs están a 0, porque el tic inicial del ciclo 0, al retrasarlo 8 ciclos, se vería en el ciclo 9, que no está visible en la ventana 0. Al apretar el pulsador SW1 se cambia a la ventana 1 y se comprueba que el primer LED efectivamente está encendido
+
+En este dibujo se muestran los resultados de las mediciones de la señal de `Done`, en ambas ventanas:
+
+(Dibujo)
+
+Y en este otro se muestra la señal de `busy` y `done`:
+
 TODO
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-17.png)
-
-En este dibujo se muestran los resultados de las mediciones de las señales de `busy` y `done`
+(Dibujo)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-18.png)
 
