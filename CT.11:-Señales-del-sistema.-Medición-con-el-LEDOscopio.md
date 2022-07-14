@@ -499,11 +499,7 @@ En este dibujo se muestran los resultados de las mediciones de la señal de `Don
 
 Y en este otro se muestra la señal de `busy`:
 
-TODO
-
-(Dibujo)
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-18.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-24.png)
 
 #### Implementación_
 
