@@ -495,9 +495,9 @@ Inicialmente se ve la ventana 0, en la que todos los LEDs están a 0, porque el 
 
 En este dibujo se muestran los resultados de las mediciones de la señal de `Done`, en ambas ventanas:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-23.png)
 
-Y en este otro se muestra la señal de `busy` y `done`:
+Y en este otro se muestra la señal de `busy`:
 
 TODO
 
