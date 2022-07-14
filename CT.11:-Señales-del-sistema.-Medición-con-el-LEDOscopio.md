@@ -551,6 +551,14 @@ Todos los bloques de este tipo son iguales. **La única diferencia** está en el
 
 Si necesitamos hacer retardos mayores, hay que incluir un componente con más bits (y que ocupará más recursos)
 
+#### Ejemplo 18: Retraso de 5 ciclos
+
+TODO
+
+#### Implementación_
+
+TODO
+
 ### Sys-Delay-xN-K: Retardo por parámetro
 
 TODO
