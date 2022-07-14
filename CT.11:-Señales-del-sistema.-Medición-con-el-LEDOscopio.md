@@ -554,6 +554,14 @@ Si necesitamos hacer retardos mayores, hay que incluir un componente con más bi
 
 #### Ejemplo 18: Retraso de 5 ciclos
 
+En este ejemplo se **retrasa** un tic inicial **5 ciclos**. Dado que el retraso es de 5 ciclos, necesitamos usar al menos un **bloque Sys-Delay-xN de 3 ó más bits**. El que consumiría menos recursos es el de 3 bits, pero el resultado sería el mismo si se usa otro de más bits
+
+(Dibujo)
+
+El retraso se lo estamos introduciendo por la **entrada N**, usando una **constante de 3 bits**. Pero, por supuesto, este valor podría venir de cualquier otro circuito y sólo de una constante
+
+En este dibujo se muestran los resultados de las mediciones de las señales de `busy` y `done`
+
 TODO
 
 #### Implementación_
