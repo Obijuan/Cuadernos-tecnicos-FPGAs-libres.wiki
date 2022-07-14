@@ -552,6 +552,10 @@ Todos los bloques de este tipo son iguales. **La única diferencia** está en el
 
 Si necesitamos hacer retardos mayores, hay que incluir un componente con más bits (y que ocupará más recursos)
 
+En este cronograma se muestran los valores de las señales cuando se realiza un **retardo de 5 ciclos**, usando el componente **Sys-Delay-xN** de 3 bits:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-29.png)  
+
 #### Ejemplo 18: Retraso de 5 ciclos
 
 En este ejemplo se **retrasa** un tic inicial **5 ciclos**. Dado que el retraso es de 5 ciclos, necesitamos usar al menos un **bloque Sys-Delay-xN de 3 ó más bits**. El que consumiría menos recursos es el de 3 bits, pero el resultado sería el mismo si se usa otro de más bits
