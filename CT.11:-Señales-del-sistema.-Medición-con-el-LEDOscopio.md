@@ -528,7 +528,13 @@ Estos bloques **consumen más recursos** que los de retardo fijo, por lo que si 
 
 El **retardo N** a utilizar se puede introducir de dos maneras: mediante una entrada de bus, o bien mediante un parámetro. Por ello tenemos dos tipos de bloques: **sys-delay-xN** y **sys-delay-xN-K**
 
-TODO
+La salida de bus `n` indica el ciclo actual, PERO es ligeramente diferente a la salida `n` de los bloques de retardo fijo. Su valor comienza en 1 y llega hasta el número total de ciclos de retraso: N. Así, si queremos especificar un retardo de 5 ciclos, los valores que salen por n son 1, 2, 3, 4 y 5
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-27.png)
+
+La semántica del número de retrasos, N, es **el número total de ciclos**, y NO su valor máximo. Se ha hecho así para que no haya confusión. De esta forma, si queremos un retardo de 7 ciclos, hacemos que N=7
+
+Hay que tener cuidado con los **valores máximos introducidor por N**. Ya que si, por ejemplo, queremos un retardo de 8 ciclos (N=8), necesitamos 4 bits para representar ese valor (Ya que 8 en binario es 1000). En los de retardo fijo, como están optimizados, un retardo de 8 ciclos lo conseguimos con 3 bits
 
 ### Sys-Delay-xN: Retardo por entrada
 
