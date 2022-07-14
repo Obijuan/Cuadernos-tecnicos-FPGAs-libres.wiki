@@ -570,9 +570,7 @@ El **cronograma** se muestra en esta figura
 
 En este dibujo se muestran los resultados de las mediciones de las señales de `busy` y `done`
 
-(Dibujo)
-
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-32.png)
 
 #### Implementación_
 
