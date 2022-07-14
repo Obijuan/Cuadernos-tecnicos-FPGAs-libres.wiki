@@ -504,17 +504,17 @@ Y en este otro se muestra la señal de `busy`:
 
 #### Implementación_
 
-TODO
+La implementación del bloque sys-delay-x08 es la misma que para el resto de bloques de esta familia: Un **biestable RS** y un **contador de 3 bits**. En general, para un retraso R (potencia de 2), se necesita un biestable RS y un contador de N bits, donde 2**N es R
 
-Este bloque ya está implementado de la forma final: Un **biestable RS** para almacenar el estado del circuito (ON/OFF) y un **contador de 2-bits** para llevar la cuenta de los 4 ciclos. La salida **max** del contador, que se pone a uno cuando el contador alcanza el valor máximo (3), se usa como señal `done`. Esta señal es la que se usa también para resetear el biestable RS, y apagar el circuito
+Al arrancar el circuito, con la señal start, se activa el biestable RS. Cuando se alcanza el valor máximo del contador, este biestable se vuelve a poner a 0
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-19.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-25.png)
 
-Esta implementación (medida sin el LEDOscopio) consume 7 bloques lógicos
+Esta implementación (medida sin el LEDOscopio) consume 8 bloques lógicos
 
 |  Recurso | Cantidad |
 |----------|----------|
-|  LC      |  7       |
+|  LC      |  8       |
 
 ## Sys-delay de retardo variable
 * Entrada de N
