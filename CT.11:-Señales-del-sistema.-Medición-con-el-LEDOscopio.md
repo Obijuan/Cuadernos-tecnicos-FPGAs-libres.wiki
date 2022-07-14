@@ -59,7 +59,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
       * [Implementación](#implementaci%C3%B3n_-1)  
   * [Sys-delay de Retardo variable](#sys-delay-de-retardo-variable)  
     * [Sys-Delay-xN: Retardo por Entrada](#sys-delay-xn-retardo-por-entrada)  
-      * [Ejemplo 18: Retraso de 5 ciclos](#ejemplo-18-retraso-de-5-ciclos)  
+      * [Ejemplo 18: Retraso de 3 ciclos](#ejemplo-18-retraso-de-3-ciclos)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
