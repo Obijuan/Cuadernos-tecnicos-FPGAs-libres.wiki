@@ -58,6 +58,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
       * [Ejemplo 17: Midiendo el bloque Sys-delay-x08](#ejemplo-17-midiendo-el-bloque-sys-delay-x08)  
       * [Implementación](#implementaci%C3%B3n_-1)  
   * [Sys-delay de Retardo variable](#sys-delay-de-retardo-variable)  
+    * [Sys-Delay-xN: Retardo por Entrada](#sys-delay-xn-retardo-por-entrada)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
