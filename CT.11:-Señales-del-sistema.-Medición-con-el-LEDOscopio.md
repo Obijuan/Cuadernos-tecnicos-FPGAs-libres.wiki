@@ -566,6 +566,8 @@ El retraso se lo estamos introduciendo por la **entrada N**, usando una **consta
 
 En este dibujo se muestran los resultados de las mediciones de las señales de `busy` y `done`
 
+(Dibujo)
+
 TODO
 
 #### Implementación_
