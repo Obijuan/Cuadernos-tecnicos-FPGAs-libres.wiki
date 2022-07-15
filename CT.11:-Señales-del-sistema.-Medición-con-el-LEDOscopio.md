@@ -620,6 +620,10 @@ La implementación es directa a partir de una **constante** y un bloque **Sys-de
 
 # Generando un pulso
 
+Los **pulsos** son señales que inicialmente están en reposo (0), luego se activan (1) durante un cierno número de ciclos y finalmente vuelven a la situación inicial de reposo. El pulso más corto que se puede generar ya lo conocemos: el tic. Es un pulso que dura sólo 1 ciclo de reloj
+
+Los pulsos **se utilizan muchísimo**. Son las señales que nos indican que ha sucedido un **evento**, como por ejemplo la **existencia de datos disponibles**. Por ejemplo, en los displays de cristal líquito (LCD) hay un señal E que es un pulso de una cierta anchura. Se tiene que enviar para que el LCD capture los datos de entrada. Los pulsos también se usan para **mantener encendido un periférico**, como por ejemplo un LED, durante un **tiempo** 
+
 TODO
 
 # Generando señales periódicas
