@@ -635,6 +635,10 @@ Los pulsos se generan usando un **Biestable RS**. Por su **entrada de set** se i
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Pulso-02.png)
 
+El evento final es el mismo que el inicial, pero **separados N ciclos** en el tiempo. Eso se consigue con un **circuito de retraso**, que ya los conocemos. El evento inicial es un simple **tic**. Por ello, la **estructura general** del generador de pulsos es la mostrada en esta figura:
+
+(Dibujo)
+
 TODO
 
 # Generando señales periódicas
