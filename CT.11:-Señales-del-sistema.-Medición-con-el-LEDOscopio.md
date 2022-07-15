@@ -64,6 +64,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
       * [Implementación](#implementaci%C3%B3n_-2)
     * [Sys-delay-xN-K: Retardo por parámetro](#sys-delay-xn-k-retardo-por-par%C3%A1metro)  
       * [Ejemplo 20: Retraso de 5 ciclos](#ejemplo-20-retraso-de-5-ciclos)  
+      * [Implementación_](#implementaci%C3%B3n_-3)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
