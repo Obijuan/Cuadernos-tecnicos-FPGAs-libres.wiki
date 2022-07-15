@@ -613,7 +613,10 @@ Los resultados son exactamente iguales que en el ejemplo anterior
 
 #### Implementación_
 
-TODO
+La implementación es directa a partir de una **constante** y un bloque **Sys-delay-xN**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-38.png)
+
 
 ## TODO
   * Circuito de activación
