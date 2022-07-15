@@ -620,9 +620,19 @@ La implementación es directa a partir de una **constante** y un bloque **Sys-de
 
 # Generando un pulso
 
-Los **pulsos** son señales que inicialmente están en reposo (0), luego se activan (1) durante un cierno número de ciclos y finalmente vuelven a la situación inicial de reposo. El pulso más corto que se puede generar ya lo conocemos: el tic. Es un pulso que dura sólo 1 ciclo de reloj
+Los **pulsos** son señales que inicialmente están en **reposo** (0), luego se **activan** (1) durante un cierno **número de ciclos** y finalmente vuelven a la situación inicial de reposo. El pulso más corto que se puede generar ya lo conocemos: el tic. Es un pulso que dura sólo 1 ciclo de reloj
 
 Los pulsos **se utilizan muchísimo**. Son las señales que nos indican que ha sucedido un **evento**, como por ejemplo la **existencia de datos disponibles**. Por ejemplo, en los displays de cristal líquito (LCD) hay un señal E que es un pulso de una cierta anchura. Se tiene que enviar para que el LCD capture los datos de entrada. Los pulsos también se usan para **mantener encendido un periférico**, como por ejemplo un LED, durante un **tiempo** 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Pulso-01.png)
+
+Se necesitan dos **evento** para definir un pulso: un evento inicial, que marca el inicio del pulso (transición de 0 a 1) y un evento final, que indica su fin (transición de 1 a 0). Ambos eventos están separados **N ciclos de reloj**
+
+## Implementación de pulsos
+
+Los pulsos se generan usando un **Biestable RS**. Por su **entrada de set** se introduce la señal que arranca el pulso (evento de inicio) mientras que por la **entrada de reset** la señal para terminarlo (evento de fin)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Pulso-02.png)
 
 TODO
 
