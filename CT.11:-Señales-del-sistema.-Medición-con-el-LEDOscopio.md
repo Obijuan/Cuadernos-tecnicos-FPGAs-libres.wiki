@@ -595,7 +595,13 @@ Este circuito, muy simplificado, funciona perfectamente, aunque sólo es válido
 
 ### Sys-Delay-xN-K: Retardo por parámetro
 
+Estos bloques son similar a los anteriores (Sys-Delay-xN) PERO el retraso se introduce como un **parámetro** en vez de como una entrada (es por tanto un valor constante, que no puede cambiar durante la videa del circuito). 
+
 TODO
+
+Estos bloques tienen una **entrada de bus**, `N[]`, por donde se indica el **retardo a realizar**. Este valor está comprendido entre 0 (Sin retardo) y N (el retardo que queremos)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-28.png)
 
 ## TODO
   * Circuito de activación
