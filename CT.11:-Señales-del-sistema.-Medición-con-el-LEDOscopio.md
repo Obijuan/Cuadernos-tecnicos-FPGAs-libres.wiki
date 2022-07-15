@@ -606,9 +606,7 @@ Por el parámetro N se introduce el retraso en ciclos. Este valor tiene que ser 
 
 Este circuito realiza un retraso de 5 ciclos, igual que el ejemplo 19, pero usando el bloque **sys-Delay-xN-K** de 3 bits
 
-TODO
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-34.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-37.png)
 
 Los resultados son exactamente iguales que en el ejemplo anterior
 
