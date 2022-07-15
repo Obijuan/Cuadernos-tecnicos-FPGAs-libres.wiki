@@ -595,13 +595,25 @@ Este circuito, muy simplificado, funciona perfectamente, aunque sólo es válido
 
 ### Sys-Delay-xN-K: Retardo por parámetro
 
-Estos bloques son similar a los anteriores (Sys-Delay-xN) PERO el retraso se introduce como un **parámetro** en vez de como una entrada (es por tanto un valor constante, que no puede cambiar durante la videa del circuito). 
+Estos bloques son similar a los anteriores (Sys-Delay-xN) PERO el retraso se introduce como un **parámetro** en vez de como una entrada (es por tanto un valor constante, que no puede cambiar durante la vida del circuito). 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-36.png)
+
+Por el parámetro N se introduce el retraso en ciclos. Este valor tiene que ser **estrictamente superior a 1**. Los valores N=0 y N=1 NO SON VÁLIDOS
+
+#### Ejemplo 20: Retraso de 5 ciclos
+
+Este circuito realiza un retraso de 5 ciclos, igual que el ejemplo 19, pero usando el bloque **sys-Delay-xN-K** de 3 bits
 
 TODO
 
-Estos bloques tienen una **entrada de bus**, `N[]`, por donde se indica el **retardo a realizar**. Este valor está comprendido entre 0 (Sin retardo) y N (el retardo que queremos)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-34.png)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-28.png)
+Los resultados son exactamente iguales que en el ejemplo anterior
+
+#### Implementación_
+
+TODO
 
 ## TODO
   * Circuito de activación
