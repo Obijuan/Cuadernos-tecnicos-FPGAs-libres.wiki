@@ -617,10 +617,15 @@ La implementación es directa a partir de una **constante** y un bloque **Sys-de
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-38.png)
 
+# Generando un pulso
 
-## TODO
-  * Circuito de activación
-  * Generando un pulso
-  * Generando un periodo
-  * Detección de flancos de subida y bajada
+TODO
+
+# Generando señales periódicas
+
+TODO
+
+# Detección de flancos
+
+TODO
   
