@@ -658,6 +658,14 @@ Lo comprobamos con el LEDOscopio, y vemos que efectivamente este circuito produc
 
 ## Ejemplo 22: Pulso de N ciclos de anchura
 
+El bloque **Sys-Delay-xN** tiene un Biestable RS interno para generar la señal de Busy. Pues bien, esta señal es exactamente el pulso de N ciclos de anchura. Así que para generar un pulso de N ciclos basta con usar un bloque **Sys-Delay-xN**
+
+En este **ejemplo** se genera un pulso de 6 ciclos de anchura, y se mide con el LEDOscopio
+
+(Dibujo circuito)
+
+(Pantallazo LEDOscopio)
+
 TODO
 
 # Generando señales periódicas
