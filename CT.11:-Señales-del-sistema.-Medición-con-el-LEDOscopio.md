@@ -644,9 +644,9 @@ El evento final es el mismo que el inicial, pero **separados N ciclos** en el ti
 
 Como ejemplo usaremos este esquema básico para obtener un **pulso de 2 ciclos de retraso**. El pulso se genera al recibirse un tic inicial. Usamos dos **biestables D del sistema** para generar el retardo, y el biestable RS para obtener el pulso
 
-(Dibujo) 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Pulso-04.png)
 
-El cronograma de este circuito se muestra en esta figura 
+El **cronograma** de este circuito se muestra en esta figura 
 
 (Dibujo)
 
