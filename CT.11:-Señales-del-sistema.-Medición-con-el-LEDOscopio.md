@@ -65,6 +65,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
     * [Sys-delay-xN-K: Retardo por parámetro](#sys-delay-xn-k-retardo-por-par%C3%A1metro)  
       * [Ejemplo 20: Retraso de 5 ciclos](#ejemplo-20-retraso-de-5-ciclos)  
       * [Implementación_](#implementaci%C3%B3n_-3)  
+      * [Ejemplo 21: Pulso de 2 ciclos de anchura](#ejemplo-21-pulso-de-2-ciclos-de-anchura)  
 * [Generando un pulso](#generando-un-pulso)  
   * [Implementación de Pulsos](#implementaci%C3%B3n-de-pulsos)  
 * [Conclusiones](#conclusiones)
