@@ -648,7 +648,7 @@ Como ejemplo usaremos este esquema básico para obtener un **pulso de 2 ciclos d
 
 El **cronograma** de este circuito se muestra en esta figura 
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Pulso-05.png)
 
 Lo comprobamos con el LEDOscopio, y vemos que efectivamente este circuito produce un pulso de 2 ciclos de anchura
 
