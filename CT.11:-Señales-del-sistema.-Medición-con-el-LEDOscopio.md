@@ -662,7 +662,9 @@ El bloque **Sys-Delay-xN** tiene un Biestable RS interno para generar la señal 
 
 En este **ejemplo** se genera un pulso de 6 ciclos de anchura, y se mide con el LEDOscopio
 
-(Dibujo circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Pulso-07.png)
+
+Este es el resultado:
 
 (Pantallazo LEDOscopio)
 
