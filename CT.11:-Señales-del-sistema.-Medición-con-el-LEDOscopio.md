@@ -69,6 +69,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
   * [Implementación de Pulsos](#implementaci%C3%B3n-de-pulsos)  
   * [Ejemplo 21: Pulso de 2 ciclos de anchura](#ejemplo-21-pulso-de-2-ciclos-de-anchura)  
   * [Ejemplo 22: Pulso de N ciclos de anchura](#ejemplo-22-pulso-de-n-ciclos-de-anchura)  
+  * [Pulsos de anchura en ns](#pulsos-de-anchura-en-ns)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
