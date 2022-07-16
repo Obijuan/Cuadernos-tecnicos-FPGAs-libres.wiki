@@ -666,9 +666,7 @@ En este **ejemplo** se genera un pulso de 6 ciclos de anchura, y se mide con el 
 
 Este es el resultado:
 
-(Pantallazo LEDOscopio)
-
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Pulso-08.png)
 
 # Generando señales periódicas
 
