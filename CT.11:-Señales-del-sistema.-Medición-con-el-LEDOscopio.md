@@ -652,7 +652,7 @@ El **cronograma** de este circuito se muestra en esta figura
 
 Lo comprobamos con el LEDOscopio, y vemos que efectivamente este circuito produce un pulso de 2 ciclos de anchura
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Pulso-06.png)
 
 
 ## Ejemplo 22: Pulso de N ciclos de anchura
