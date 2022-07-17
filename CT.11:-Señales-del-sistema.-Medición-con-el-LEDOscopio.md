@@ -696,8 +696,55 @@ Tiempo (ns) = (1 / 12) * 1000 * Ciclos
 | **9**  |  **750**    | 19     | 1583.3      |
 |  10    |  833.3      | 20     | 1666.6      |
 
+Observa que para los ciclos múltiplos de 3, se obtienen tiempos exactos en ns. Por ejemplo, 12 ciclos equivalen a un tiempo de 1000 ns (1ms)
 
-TODO
+Los circuitos de retraso funcionan en ciclos. Pero en muchas aplicaciones nos resulta más sencillo expresarlo en ns. Necesitamos realizar la **conversión de nano segundos a ciclos**. Esto lo hacemos aplicando la siguiente **fórmula**:
+
+```
+Ciclos = Ceil(0.012 * tiempo)  
+```
+Donde *tiempo* es el tiempo en nano-segundos y Ceil() es la función de redonde al alza
+
+Este es el **código en python** para realizar ese cálculo:
+
+```python
+import sys
+import math
+
+if (len(sys.argv) <= 1):
+  print("Retardo no especificado")
+  sys.exit(0);
+
+
+#-- El primer argumetno es el retardo en ns
+R = float(sys.argv[1])
+
+#-- Convertir a Ciclos
+Ciclos = math.ceil(0.012 * R)
+
+#-- Clacular el retardo real
+R_real = Ciclos / 0.012
+
+#-- Calcular el error
+error = abs(R_real - R)
+
+print(f"* Retardo objetivo: {R} ns")
+print(f"* Ciclos: {Ciclos}") 
+print(f"* Retardo real: {R_real:.1f} ns")
+print(f"* Error: {error:.1f} ns")
+```
+
+Este es un ejemplo de uso: Convertir de 800ns a ciclos
+
+```
+obijuan@Hoth:~$ python3 ns2c.py 800
+* Retardo objetivo: 800.0 ns
+* Ciclos: 10
+* Retardo real: 833.3 ns
+* Error: 33.3 ns
+```
+
+Como 800ns no es múltiplo de un periodo, son necesarios 10 ciclos, pero el retardo real entonces es de `833.3ns`, y el error es de `33.3ns`
 
 # Generando señales periódicas
 
