@@ -677,18 +677,24 @@ En la tarjeta **Alhambra II** y muchas otras, el reloj del sistema tiene una **f
 
 No es posible realizar retrasos de cualquier cantidad, sino sólo en múltiplos del periodo de reloj. En esta tabla se muestra la equivalencia entre ciclos y el tiempo en ns
 
-| Ciclos | Tiempo (ns) |
-|--------|-------------|
-|  1     |  83.3       |
-|  2     |  166.6      |
-|  3     |  250        |
-|  4     |  333.3      |
-|  5     |  416.6      |
-|  6     |  500        |
-|  7     |  583.3      |
-|  8     |  666.6      |
-|  9     |  750        |
-|  10    |  833.3      |
+Se calcula utilizando la siguiente fórmula:
+
+```
+Tiempo (ns) = (1 / 12) * 1000 * Ciclos
+```
+
+| Ciclos | Tiempo (ns) | Ciclos | Tiempo (ns) |
+|--------|-------------|--------|-------------|
+|  1     |  83.3       | 11     | 916.6       |
+|  2     |  166.6      | **12** | **1000**    |
+| **3**  |  **250**    | 13     | 1083.3      |
+|  4     |  333.3      | 14     | 1166.6      |
+|  5     |  416.6      | **15** | **1250**    |
+|  **6** |  **500**    | 16     | 1333.3      |
+|  7     |  583.3      | 17     | 1416.6      |
+|  8     |  666.6      | **18** | **1500**    |
+| **9*   |  **750**    | 19     | 1583.3      |
+|  10    |  833.3      | 20     | 1666.6      |
 
 
 TODO
