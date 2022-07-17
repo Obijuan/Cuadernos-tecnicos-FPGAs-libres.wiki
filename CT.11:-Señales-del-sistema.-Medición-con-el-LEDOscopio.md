@@ -671,6 +671,26 @@ Este es el resultado:
 
 # Trabajando en ns
 
+El tiempo se mide en **ciclos**, que son unidades indivisibles. Hablamos de 1,2,3 ó N ciclos, pero no podemos medir 1.5 ciclos, por ejemplo. Dependiendo de la **frecuencia del reloj del sistema**, cada ciclo se corresponde un tiempo,que es igual al **periodo** del reloj (T)
+
+En la tarjeta **Alhambra II** y muchas otras, el reloj del sistema tiene una **frecuencia de 12Mhz**, cuyo periodo es T = 1 / 12Mhz = 83.3ns. Así, un **ciclo de reloj** se corresponde con **83.3 ns**
+
+No es posible realizar retrasos de cualquier cantidad, sino sólo en múltiplos del periodo de reloj. En esta tabla se muestra la equivalencia entre ciclos y el tiempo en ns
+
+| Ciclos | Tiempo (ns) |
+|--------|-------------|
+|  1     |  83.3       |
+|  2     |  166.6      |
+|  3     |  250        |
+|  4     |  333.3      |
+|  5     |  416.6      |
+|  6     |  500        |
+|  7     |  583.3      |
+|  8     |  666.6      |
+|  9     |  750        |
+|  10    |  833.3      |
+
+
 TODO
 
 # Generando señales periódicas
