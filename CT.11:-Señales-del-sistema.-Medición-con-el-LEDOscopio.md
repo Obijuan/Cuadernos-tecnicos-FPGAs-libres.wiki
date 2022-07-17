@@ -736,7 +736,7 @@ print(f"* Error: {error:.1f} ns")
 
 Este es un ejemplo de uso: Convertir de 800ns a ciclos
 
-```
+```bash
 obijuan@Hoth:~$ python3 ns2c.py 800
 * Retardo objetivo: 800.0 ns
 * Ciclos: 10
