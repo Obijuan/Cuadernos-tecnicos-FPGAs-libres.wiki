@@ -746,6 +746,10 @@ obijuan@Hoth:~$ python3 ns2c.py 800
 
 Como 800ns no es múltiplo de un periodo, son necesarios 10 ciclos, pero el retardo real entonces es de `833.3ns`, y el error es de `33.3ns`
 
+TODO
+
+* Bloque ns2cycles: Calcular los ciclos a partir de ns
+
 # Generando señales periódicas
 
 TODO
