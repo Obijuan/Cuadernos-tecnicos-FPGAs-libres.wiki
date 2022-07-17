@@ -669,7 +669,7 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Pulso-08.png)
 
-## Pulsos de anchura en ns
+# Trabajando en ns
 
 TODO
 
