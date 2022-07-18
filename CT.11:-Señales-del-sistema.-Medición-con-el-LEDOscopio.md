@@ -696,7 +696,7 @@ Tiempo (ns) = (1 / 12) * 1000 * Ciclos
 | **9**  |  **750**    | 19     | 1583.3      |
 |  10    |  833.3      | 20     | 1666.6      |
 
-Observa que para los ciclos múltiplos de 3, se obtienen tiempos exactos en ns. Por ejemplo, 12 ciclos equivalen a un tiempo de 1000 ns (1ms)
+Observa que para los **ciclos múltiplos de 3**, se obtienen **tiempos exactos** en ns. Por ejemplo, 12 ciclos equivalen a un tiempo de 1000 ns (1ms)
 
 Los circuitos de retraso funcionan en ciclos. Pero en muchas aplicaciones nos resulta más sencillo expresarlo en ns. Necesitamos realizar la **conversión de nano segundos a ciclos**. Esto lo hacemos aplicando la siguiente **fórmula**:
 
