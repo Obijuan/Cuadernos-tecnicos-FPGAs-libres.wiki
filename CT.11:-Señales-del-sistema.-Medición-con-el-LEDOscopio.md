@@ -70,6 +70,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
   * [Ejemplo 21: Pulso de 2 ciclos de anchura](#ejemplo-21-pulso-de-2-ciclos-de-anchura)  
   * [Ejemplo 22: Pulso de N ciclos de anchura](#ejemplo-22-pulso-de-n-ciclos-de-anchura)  
 * [Trabajando en ns](#trabajando-en-ns)  
+  * [Bloque ns](#bloque-ns)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
