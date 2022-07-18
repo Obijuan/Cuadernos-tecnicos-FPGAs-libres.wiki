@@ -751,7 +751,9 @@ Como 800ns no es múltiplo de un periodo, son necesarios 10 ciclos, pero el reta
 
 TODO
 
-* Bloque ns2cycles: Calcular los ciclos a partir de ns
+(Dibujo bloque)  
+
+(Ejemplo de uso del bloque: retraso en ns)  
 
 # Generando señales periódicas
 
