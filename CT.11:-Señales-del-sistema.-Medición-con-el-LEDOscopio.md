@@ -71,6 +71,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
   * [Ejemplo 22: Pulso de N ciclos de anchura](#ejemplo-22-pulso-de-n-ciclos-de-anchura)  
 * [Trabajando en ns](#trabajando-en-ns)  
   * [Bloque ns](#bloque-ns)  
+* [Detección de flancos](#detecci%C3%B3n-de-flancos)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
