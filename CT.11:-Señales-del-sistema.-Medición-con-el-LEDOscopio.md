@@ -703,7 +703,7 @@ Los circuitos de retraso funcionan en ciclos. Pero en muchas aplicaciones nos re
 ```
 Ciclos = Ceil(0.012 * tiempo)  
 ```
-Donde *tiempo* es el tiempo en nano-segundos y Ceil() es la función de redonde al alza
+Donde *tiempo* es el tiempo en nano-segundos y Ceil() es la función de redondeo al alza
 
 Este es el **código en python** para realizar ese cálculo:
 
