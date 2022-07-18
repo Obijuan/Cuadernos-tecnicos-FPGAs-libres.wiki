@@ -765,7 +765,7 @@ Un retraso de 500ns se corresponde con 6 ciclos, a la frecuencia de 12Mhz, por e
 
 Si lo medimos con un osciloscopio externo, comprobamos que efectivamnete el pulso es de 500ns
 
-(Dibujo del Analizador)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/ns-03.png)
 
 El pulso medido es de 500ns porque esta cantidad se corresponde exactamente con 6 ciclos de reloj. Sin embargo, si se introduce otra cantidad no exacta habrá un error, y el pulso tendrá una anchura diferente a la especificada en el bloque ns
 
