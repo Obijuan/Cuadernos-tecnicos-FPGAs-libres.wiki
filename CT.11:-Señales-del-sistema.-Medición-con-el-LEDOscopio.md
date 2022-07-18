@@ -755,15 +755,19 @@ El bloque **ns** realiza la conversión de nanosegundos a ciclos. Funciona como 
 
 En esta figura se muestra el **bloque ns de 2-bits**. Cómo máximo la salida puede ser 3, que se corresponde a 250ns. Si el número de ns introducidos es mayor que su máximo, el valor de ciclos obtenido será incorrecto
 
-En este ejemplo se muestra un circuito que genera un **retraso de 500ns**
+En este ejemplo se muestra un circuito que genera un **pulso de 500ns** de anchura
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/ns-02.png)
 
-(Dibujo circuito)
+Un retraso de 500ns se corresponde con 6 ciclos, a la frecuencia de 12Mhz, por eso en las mediciones en el LEDOscopio es lo que se ve: 
 
 (Mediciones con LEDOscopio)
 
-Comentar lo de los valores exactos
+Si lo medimos con un osciloscopio externo, comprobamos que efectivamnete el pulso es de 500ns
+
+(Dibujo del Analizador)
+
+El pulso medido es de 500ns porque esta cantidad se corresponde exactamente con 6 ciclos de reloj. Sin embargo, si se introduce otra cantidad no exacta habrá un error, y el pulso tendrá una anchura diferente a la especificada en el bloque ns
 
 # Detección de flancos
 
