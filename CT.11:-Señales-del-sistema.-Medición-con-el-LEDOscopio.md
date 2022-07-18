@@ -749,17 +749,29 @@ Como 800ns no es múltiplo de un periodo, son necesarios 10 ciclos, pero el reta
 
 ## Bloque ns
 
+El bloque **ns** realiza la conversión de nanosegundos a ciclos. Funciona como una **constante**, que sirve para introducirla en los bloques que tienen entrada de ciclos, como los de `delay`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/ns-01.png)
+
+En esta figura se muestra el bloque ns de 2-bits. Cómo máximo la salida puede ser 3, que se corresponde a 250ns. Si el número de ns introducidos es mayor que su máximo, el valor de ciclos obtenido será incorrecto
+
+En este ejemplo se muestra un circuito que genera un **retraso de 500ns**
+
 TODO
 
-(Dibujo bloque)  
+(Dibujo circuito)
 
-(Ejemplo de uso del bloque: retraso en ns)  
+(Mediciones con LEDOscopio)
+
+Comentar lo de los valores exactos
+
+# Detección de flancos
+
+TODO
 
 # Generando señales periódicas
 
 TODO
 
-# Detección de flancos
 
-TODO
   
