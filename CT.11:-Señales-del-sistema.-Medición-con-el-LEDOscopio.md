@@ -759,9 +759,9 @@ En este ejemplo se muestra un circuito que genera un **pulso de 500ns** de anchu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/ns-02.png)
 
-Un retraso de 500ns se corresponde con 6 ciclos, a la frecuencia de 12Mhz, por eso en las mediciones en el LEDOscopio es lo que se ve: 
+Un retraso de 500ns se corresponde con 6 ciclos, a la frecuencia de 12Mhz, por eso en las mediciones en el **LEDOscopio** es lo que se ve: 
 
-(Mediciones con LEDOscopio)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Pulso-08.png)
 
 Si lo medimos con un osciloscopio externo, comprobamos que efectivamnete el pulso es de 500ns
 
