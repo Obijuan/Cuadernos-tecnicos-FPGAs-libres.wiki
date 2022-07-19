@@ -780,7 +780,9 @@ Así, si observamos un **pulso de una anchura de N ciclos**, vemos que está for
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-01.png)
 
+Los flancos los detectamos con unos circuitos que se llaman **detectores de flancos**. Nos indican cuándo ha ocurrido **un cambio en la señal**. Tenemos de tres tipos: Detectores de flancos de subida, de flancos de bajada, o detectores de ambos flancos:
 
+(Dibujo bloques)
 
 
 TODO
