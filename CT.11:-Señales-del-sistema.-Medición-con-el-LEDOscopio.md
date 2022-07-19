@@ -813,7 +813,9 @@ La **señal generada** se pasa por el **detector de Flancos de subida** y se int
 
 ### Retraso 0: Detectando un tic
 
-Retraso 0!! --> Probar con un tic
+El detector de flancos de subida tiene un **retraso de 0 ciclos**. Esto significa que si introducimos un `tic` por su entrada, en la salida obtenemos el mismo `tic`, sin retrasar. En esta figura vemos el cronograma:
+
+
 
 Implementación!
 
