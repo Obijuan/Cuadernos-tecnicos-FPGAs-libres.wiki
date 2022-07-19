@@ -791,6 +791,28 @@ Todos estos bloques emiten por su salida un pulso de 1 ciclo de anchura (tic) cu
 
 TODO
 
+(Dibujo bloque Rising-Edge)  
+
+Dibujo del cronograma genérico
+
+Ejemplo 24:
+
+Cronograma ejemplo 24:
+
+Medición con LEDOScopio
+
+Retraso 0!! --> Probar con un tic
+
+Implementación!
+
+## Detección de flancos de bajada
+
+TODO
+
+## Detección de flancos
+
+TODO
+
 # Generando señales periódicas
 
 TODO
