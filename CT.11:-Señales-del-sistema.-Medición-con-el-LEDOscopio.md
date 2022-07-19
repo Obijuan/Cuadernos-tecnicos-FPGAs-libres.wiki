@@ -813,9 +813,17 @@ La **señal generada** se pasa por el **detector de Flancos de subida** y se int
 
 ### Retraso 0: Detectando un tic
 
-El detector de flancos de subida tiene un **retraso de 0 ciclos**. Esto significa que si introducimos un `tic` por su entrada, en la salida obtenemos el mismo `tic`, sin retrasar. En esta figura vemos el cronograma:
+El detector de flancos de subida tiene un **retraso de 0 ciclos**. Esto significa que si introducimos un `tic` por su entrada, en la salida obtenemos el mismo `tic`, sin retrasar. En esta figura vemos el **cronograma**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-07.png)
 
+En el ejemplo 25 lo comprobamos experimentalmente. Por un lado medimos un pulso inicial (tic) y por otro lado, lo pasamos por el detector de flancos de subida y lo medimos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-08.png)
+
+En esta figura se muestra el resultado de las mediciones. Ambas señales son iguales
+
+(Figura resultados)
 
 Implementación!
 
