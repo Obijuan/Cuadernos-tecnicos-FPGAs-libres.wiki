@@ -72,6 +72,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
 * [Trabajando en ns](#trabajando-en-ns)  
   * [Bloque ns](#bloque-ns)  
 * [Detección de flancos](#detecci%C3%B3n-de-flancos)  
+  * [Deteción de Flancos de subida](#detecci%C3%B3n-de-flancos-de-subida)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
