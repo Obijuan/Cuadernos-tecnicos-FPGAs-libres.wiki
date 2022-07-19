@@ -772,6 +772,17 @@ El pulso medido es de 500ns porque esta cantidad se corresponde exactamente con 
 
 # Detección de flancos
 
+Las señales binarias de nuestros circuitos sólo pueden estar en dos estados: 0 ó 1. Las transiciones de un valor a otro se denominan **flancos** y tenemos dos tipos:
+*  **Flancos de subida**: Transición de 0 a 1. Ocurre un flanco de subida cuando el valor de la señal en un ciclo es 0 y pasa a valer 1 en el ciclo siguiente
+* **Flancos de bajada**: Transición de 1 a 0. El flanco de bajada ocurre cuando la señal vale 1 en un ciclo, y pasa a 0 en el ciclo siguiente
+
+Así, si observamos un **pulso de una anchura de N ciclos**, vemos que está formado por **dos flancos**, uno de **subida** y otro de **bajada**. Entre ambos la señal permanece a 1, sin cambios
+
+(Dibujo pulso)
+
+
+
+
 TODO
 
 # Generando señales periódicas
