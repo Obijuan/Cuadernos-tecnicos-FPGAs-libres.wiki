@@ -778,7 +778,7 @@ Las señales binarias de nuestros circuitos sólo pueden estar en dos estados: 0
 
 Así, si observamos un **pulso de una anchura de N ciclos**, vemos que está formado por **dos flancos**, uno de **subida** y otro de **bajada**. Entre ambos la señal permanece a 1, sin cambios
 
-(Dibujo pulso)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-01.png)
 
 
 
