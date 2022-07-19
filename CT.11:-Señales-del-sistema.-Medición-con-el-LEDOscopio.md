@@ -826,7 +826,7 @@ En esta figura se muestra el resultado de las mediciones. Ambas señales son igu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-09.png)
 
-### Implementación
+### Implementación del detector de Flancos de subida
 
 TODO
 
