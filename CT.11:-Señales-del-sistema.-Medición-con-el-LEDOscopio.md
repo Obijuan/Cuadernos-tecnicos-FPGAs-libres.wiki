@@ -808,7 +808,9 @@ Este es el **circuito**:
 
 La **señal generada** se pasa por el **detector de Flancos de subida** y se introduce en el **LEDOscopio** para **medirla**. El resultado se muestra en esta figura. Se ha incluido también la medición de la señal original, para compararla con el cronograma del apartado anterior
 
-(Cronograma ejemplo 24:)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-06.png)
+
+### Retraso 0: Detectando un tic
 
 Retraso 0!! --> Probar con un tic
 
