@@ -823,9 +823,11 @@ En el ejemplo 25 lo comprobamos experimentalmente. Por un lado medimos un pulso 
 
 En esta figura se muestra el resultado de las mediciones. Ambas señales son iguales
 
-(Figura resultados)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-09.png)
 
-Implementación!
+### Implementación
+
+TODO
 
 ## Detección de flancos de bajada
 
