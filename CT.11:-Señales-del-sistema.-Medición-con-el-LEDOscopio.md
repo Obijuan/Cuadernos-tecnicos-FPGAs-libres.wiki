@@ -828,7 +828,9 @@ En esta figura se muestra el resultado de las mediciones. Ambas señales son igu
 
 ### Implementación del detector de Flancos de subida
 
-TODO
+El detector de flancos de subido utiliza un **biestable D del sistema** para almacenar el valor de la señal en el **ciclo anterior**, y este valor se **compara** con el que tiene en el **ciclo actual**. Si el ciclo anterior era **0** y resulta que ahora la señal vale 1, significa que ha llegado un **flanco de subida**. Esta comparación se hace con una **puerta AND**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-10.png)
 
 ## Detección de flancos de bajada
 
