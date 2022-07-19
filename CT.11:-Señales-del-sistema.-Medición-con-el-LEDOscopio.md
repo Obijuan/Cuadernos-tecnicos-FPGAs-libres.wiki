@@ -782,8 +782,11 @@ Así, si observamos un **pulso de una anchura de N ciclos**, vemos que está for
 
 Los flancos los detectamos con unos circuitos que se llaman **detectores de flancos**. Nos indican cuándo ha ocurrido **un cambio en la señal**. Tenemos de tres tipos: Detectores de flancos de subida, de flancos de bajada, o detectores de ambos flancos:
 
-(Dibujo bloques)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-02.png)
 
+Todos estos bloques emiten por su salida un pulso de 1 ciclo de anchura (tic) cuando detectan el flanco correspondiente
+
+## Detección de flancos de subida
 
 TODO
 
