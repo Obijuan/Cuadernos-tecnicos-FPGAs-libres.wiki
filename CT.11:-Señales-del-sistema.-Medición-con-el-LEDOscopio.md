@@ -73,6 +73,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
   * [Bloque ns](#bloque-ns)  
 * [Detección de flancos](#detecci%C3%B3n-de-flancos)  
   * [Deteción de Flancos de subida](#detecci%C3%B3n-de-flancos-de-subida)  
+  * [Ejemplo 24: Detección de flancos de subida de una señal](#ejemplo-24-detecci%C3%B3n-de-flancos-de-subida-de-una-se%C3%B1al)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
