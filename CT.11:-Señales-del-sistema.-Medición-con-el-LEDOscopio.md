@@ -803,13 +803,11 @@ En este ejemplo se detectan los flancos de subida de una señal como la mostrad 
 
 Este es el **circuito**:
 
-(Ejempo 24)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-05.png)
 
 La **señal generada** se pasa por el **detector de Flancos de subida** y se introduce en el **LEDOscopio** para **medirla**. El resultado se muestra en esta figura. Se ha incluido también la medición de la señal original, para compararla con el cronograma del apartado anterior
 
-Cronograma ejemplo 24:
-
-Medición con LEDOScopio
+(Cronograma ejemplo 24:)
 
 Retraso 0!! --> Probar con un tic
 
