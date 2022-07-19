@@ -789,11 +789,13 @@ Todos estos bloques emiten por su salida un pulso de 1 ciclo de anchura (tic) cu
 
 ## Detección de flancos de subida
 
-TODO
+El bloque para **detectar flancos de subida** se llama **Rising-Edge**. La señal llega por su entrada, y por la salida se genera un `tic` cuando se detecta un flanco de subida
 
-(Dibujo bloque Rising-Edge)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-03.png)
 
-Dibujo del cronograma genérico
+En este **Cronograma** se detalla su funcionamiento. Por la entrada se introdcuen dos pulsos, y por su salida se obtienen 2 tics, cada uno correspondiente a su flanco de subida
+
+(Dibujo del cronograma genérico)
 
 Ejemplo 24:
 
