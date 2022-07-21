@@ -902,9 +902,7 @@ Este es el **circuito**:
 
 La **señal generada** se pasa por el **detector de Flancosa** y se introduce en el **LEDOscopio** para **medirla**. El resultado se muestra en esta figura. Se ha incluido también la medición de la señal original, para compararla con el cronograma del apartado anterior
 
-TODO
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-14.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-22.png)
 
 # Generando señales periódicas
 
