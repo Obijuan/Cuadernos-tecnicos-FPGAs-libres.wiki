@@ -871,9 +871,7 @@ En el ejemplo 27 lo comprobamos experimentalmente. Por un lado medimos un pulso 
 
 En esta figura se muestra el resultado de las mediciones
 
-TODO
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-09.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-17.png)
 
 ## Detección de flancos
 
