@@ -80,7 +80,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
     * [Ejemplo 26: Detección de flancos de bajada de una señal](#ejemplo-26-detecci%C3%B3n-de-flancos-de-bajada-de-una-se%C3%B1al)  
     * [Retraso 0: Detectando un flanco de bajada en un tic](#retraso-0-detectando-un-flanco-de-bajada-en-un-tic)  
     * [Implementación del detector de flancos de bajada](#implementaci%C3%B3n-del-detector-de-flancos-de-bajada)  
-  * [Detección de ambos flancos](#detecci%C3%B3n-de-abmos-flancos)  
+  * [Detección de ambos flancos](#detecci%C3%B3n-de-ambos-flancos)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
@@ -881,7 +881,7 @@ El detector de flancos de bajada utiliza un **biestable D del sistema** para alm
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-18.png)
 
-## Detección de abmos flancos
+## Detección de ambos flancos
 
 TODO
 
