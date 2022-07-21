@@ -891,6 +891,20 @@ En este **Cronograma** se detalla su funcionamiento. Por la entrada se introdcue
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-20.png)
 
+### Ejemplo 28: Detección de flancos de subida y bajada de una señal
+
+TODO
+
+En este ejemplo se detectan los flancos de bajada de una señal como la mostrada en el cronograma anterior: está formada por un pulso de 3 ciclos de anchura, seguido de un de 2 ciclos de anchura. Ambos están separados 1 ciclo, y el primero comienza en el ciclo 1
+
+Este es el **circuito**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-13.png)
+
+La **señal generada** se pasa por el **detector de Flancos de bajada** y se introduce en el **LEDOscopio** para **medirla**. El resultado se muestra en esta figura. Se ha incluido también la medición de la señal original, para compararla con el cronograma del apartado anterior
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-14.png)
+
 # Generando señales periódicas
 
 TODO
