@@ -881,7 +881,7 @@ El detector de flancos de bajada utiliza un **biestable D del sistema** para alm
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-18.png)
 
-## Detección de flancos
+## Detección de abmos flancos
 
 TODO
 
