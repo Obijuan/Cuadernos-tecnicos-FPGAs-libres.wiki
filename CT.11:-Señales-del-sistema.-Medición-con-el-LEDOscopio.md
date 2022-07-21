@@ -913,9 +913,9 @@ En tic, al igual que en el resto de pulsos, hay 2 flancos. Por tanto, cuando int
 
 En el ejemplo 29 lo comprobamos experimentalmente. Por un lado medimos un pulso inicial (tic) y por otro lado, lo pasamos por el detector de flancos de bajada y lo medimos
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-24.png)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-16.png)
+TODO
 
 En esta figura se muestra el resultado de las mediciones
 
