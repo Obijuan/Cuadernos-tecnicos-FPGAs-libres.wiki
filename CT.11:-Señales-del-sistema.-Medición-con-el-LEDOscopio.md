@@ -919,6 +919,14 @@ En esta figura se muestra el resultado de las mediciones
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-25.png)
 
+### Implementación del detector de Flancos
+
+TODO
+
+El detector de flancos de bajada utiliza un **biestable D del sistema** para almacenar el valor de la señal en el **ciclo anterior**, y este valor se **compara** con el que tiene en el **ciclo actual**. Si el ciclo anterior era **1** y resulta que ahora la señal vale 0, significa que ha llegado un **flanco de bajada**. Esta comparación se hace con una **puerta AND**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-18.png)
+
 # Generando señales periódicas
 
 TODO
