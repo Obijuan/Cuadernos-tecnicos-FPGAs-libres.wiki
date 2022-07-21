@@ -859,13 +859,15 @@ La **señal generada** se pasa por el **detector de Flancos de bajada** y se int
 
 ### Retraso 0: Detectando un flanco de bajada en un tic
 
+El detector de flancos de bajada tiene un **retraso de 0 ciclos** con respecto al ciclo en el que la señal se pone a 0. En este cronograma se introduce un `tic` por su entrada. En la salida obtenemos otro `tic` que está retrasado un ciclo:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-15.png)
+
+Sin embargo, NO hay retraso en el flanco de bajada. En la señal de entrada la señal se pone a 0 en el ciclo 2. Y es justo en ese ciclo, el 2, donde la señal de salida se pone a 1, indicando que hay un flanco de bajada. El flanco de bajada se produce en el ciclo 2. Y en ese mismo ciclo se señaliza su aparación
+
+En el ejemplo 27 lo comprobamos experimentalmente. Por un lado medimos un pulso inicial (tic) y por otro lado, lo pasamos por el detector de flancos de bajada y lo medimos
+
 TODO
-
-El detector de flancos de subida tiene un **retraso de 0 ciclos**. Esto significa que si introducimos un `tic` por su entrada, en la salida obtenemos el mismo `tic`, sin retrasar. En esta figura vemos el **cronograma**:
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-07.png)
-
-En el ejemplo 25 lo comprobamos experimentalmente. Por un lado medimos un pulso inicial (tic) y por otro lado, lo pasamos por el detector de flancos de subida y lo medimos
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-08.png)
 
