@@ -915,11 +915,9 @@ En el ejemplo 29 lo comprobamos experimentalmente. Por un lado medimos un pulso 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-24.png)
 
-TODO
-
 En esta figura se muestra el resultado de las mediciones
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-17.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-25.png)
 
 # Generando señales periódicas
 
