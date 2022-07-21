@@ -867,11 +867,11 @@ Sin embargo, NO hay retraso en el flanco de bajada. En la señal de entrada la s
 
 En el ejemplo 27 lo comprobamos experimentalmente. Por un lado medimos un pulso inicial (tic) y por otro lado, lo pasamos por el detector de flancos de bajada y lo medimos
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-16.png)
+
+En esta figura se muestra el resultado de las mediciones
+
 TODO
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-08.png)
-
-En esta figura se muestra el resultado de las mediciones. Ambas señales son iguales
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-09.png)
 
