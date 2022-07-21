@@ -841,9 +841,7 @@ El bloque para **detectar flancos de bajada** se llama **Falling-Edge**. La señ
 
 En este **Cronograma** se detalla su funcionamiento. Por la entrada se introdcuen dos pulsos, y por su salida se obtienen 2 tics, cada uno correspondiente a su flanco de bajada
 
-TODO
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-04.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-12.png)
 
 TODO
 
