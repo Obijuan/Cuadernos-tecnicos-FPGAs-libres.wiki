@@ -77,6 +77,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
     * [Retraso 0: Detectando un tic](#retraso-0-detectando-un-tic)  
     * [Implementación del detector de flancos de subida](#implementaci%C3%B3n-del-detector-de-flancos-de-subida)  
   * [Detección de flancos de bajada](#detecci%C3%B3n-de-flancos-de-bajada)  
+    * [Detección de flancos de bajada](#detecci%C3%B3n-de-flancos-de-bajada)
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
