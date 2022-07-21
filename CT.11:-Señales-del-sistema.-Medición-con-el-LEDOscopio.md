@@ -887,11 +887,9 @@ El bloque para **detectar flancos** se llama **Edges**. La señal llega por su e
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-19.png)
 
-TODO
+En este **Cronograma** se detalla su funcionamiento. Por la entrada se introdcuen dos pulsos, y por su salida se obtienen 4 tics, cada uno correspondiente a un flanco de subida o de bajada
 
-En este **Cronograma** se detalla su funcionamiento. Por la entrada se introdcuen dos pulsos, y por su salida se obtienen 2 tics, cada uno correspondiente a su flanco de bajada
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-12.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-20.png)
 
 # Generando señales periódicas
 
