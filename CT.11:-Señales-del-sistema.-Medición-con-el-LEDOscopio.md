@@ -883,7 +883,17 @@ El detector de flancos de bajada utiliza un **biestable D del sistema** para alm
 
 ## Detección de ambos flancos
 
+El bloque para **detectar flancos** se llama **Edges**. La señal llega por su entrada, y por la salida se genera un `tic` cuando se detecta un flanco de subida o uno de bajada
+
 TODO
+
+
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-11.png)
+
+En este **Cronograma** se detalla su funcionamiento. Por la entrada se introdcuen dos pulsos, y por su salida se obtienen 2 tics, cada uno correspondiente a su flanco de bajada
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-12.png)
 
 # Generando señales periódicas
 
