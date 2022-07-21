@@ -78,6 +78,7 @@ También los podrás encontrar en el [repositorio de este cuaderno técnico](htt
     * [Implementación del detector de flancos de subida](#implementaci%C3%B3n-del-detector-de-flancos-de-subida)  
   * [Detección de flancos de bajada](#detecci%C3%B3n-de-flancos-de-bajada)  
     * [Ejemplo 26: Detección de flancos de bajada de una señal](#ejemplo-26-detecci%C3%B3n-de-flancos-de-bajada-de-una-se%C3%B1al)  
+    * [Retraso 0: Detectando un flanco de bajada en un tic](#retraso-0-detectando-un-flanco-de-bajada-en-un-tic)  
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
 * [Licencia](#licencia)
