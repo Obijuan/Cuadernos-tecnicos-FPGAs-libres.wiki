@@ -922,9 +922,9 @@ En esta figura se muestra el resultado de las mediciones
 
 ### Implementación del detector de Flancos
 
-TODO
+Una forma sencilla de implementar el detector es mediante la unión de los dos detectores: de subida y bajada, usando una puerta OR. Sin embargo, estamos gastando un biestable para cada detector. Es posible realizar una implementación más optimizada usando sólo **un biestable D del sistema** y los circuitos combinacionales necesarios para detectar la relación entre el ciclo anterior y el actual
 
-El detector de flancos de bajada utiliza un **biestable D del sistema** para almacenar el valor de la señal en el **ciclo anterior**, y este valor se **compara** con el que tiene en el **ciclo actual**. Si el ciclo anterior era **1** y resulta que ahora la señal vale 0, significa que ha llegado un **flanco de bajada**. Esta comparación se hace con una **puerta AND**
+Sólo si hay cambios en estos ciclos, significa que ha llegado un flanco de algún tipo. Por ello basta con usar **una puerto XOR** que precisamente se pone a 1 sólo cuando hay cambios
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-26.png)
 
