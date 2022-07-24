@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Portada/CT11-portada.png)
 
 # Descripción
 
