@@ -247,7 +247,7 @@ Para su generación usamos **4 biestables D** conectados **en Serie**. El situad
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/patron-02.png)
 
-La **señal s** se visualiza en con el LEDOscopio. Se comprueba que efectivamente en los LEDs aparece el patrón `0101`
+La **señal s** se visualiza con el LEDOscopio. Se comprueba que efectivamente aparece el patrón `0101` en los LEDs
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/patron-03.png)
 
