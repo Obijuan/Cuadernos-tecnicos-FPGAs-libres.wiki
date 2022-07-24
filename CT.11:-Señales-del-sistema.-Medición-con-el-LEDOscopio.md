@@ -343,7 +343,7 @@ Al cargarlo en la placa vemos la `señal s` en el LEDoscopio de 8 LEDs. Sólo lo
 
 Hay una **operación fundamental**: Retrasar una señal un número determinado de ciclos (N). Ya sabemos cómo hacerlo: basta con colocar **N biestables D del sistema** encadenados. Así, si queremos retrasar una señal 32 ciclos, hay que encadenar 32 biestables D. O lo que es equivalente, un registro de desplazamiento de 32 bits
 
-Sin embargo, en muchas aplicaciones la señal a retrasar es un `tic`, y no una señal con un una forma más compleja. En estos casos se puede implementar de manera **más compacta**, gastando **menos recursos**. Es el bloque **Sys-Delay**. Existen diferentes variaciones de este bloque:
+Sin embargo, en muchas aplicaciones la señal a retrasar es un `tic`, y no una señal con una forma más compleja. En estos casos se puede implementar de manera **más compacta**, gastando **menos recursos**. Es el bloque **Sys-Delay**. Existen diferentes variaciones de este bloque:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-01.png)
 
