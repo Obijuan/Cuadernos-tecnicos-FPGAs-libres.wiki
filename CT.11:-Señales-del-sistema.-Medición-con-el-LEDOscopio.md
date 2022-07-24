@@ -6,28 +6,23 @@ Estudiaremos los **fundamentos de las señales del sistema**: las que funcionan 
 
 # Vídeos
 
+### Vídeo 1: Etapas de procesamiento de las entradas
+
 TODO
-
-Generación y medición de señales del sistema, que se utilizarán en etapas posteriores
-
 
 # Icestudio
 
-Todos los ejemplos se han probado con **Icestudio 0.7.1w202110210410**. Usa esta versión o superior
+Todos los ejemplos se han probado con **Icestudio 0.9.2w202205241105**. Usa esta versión o superior
 
 # Colecciones
 
-* iceSignals
-
- Descargar e instalar. Usa esta versión o superior
+* [iceSignals](https://github.com/FPGAwars/iceSignals): Colección para este cuaderno técnica. Descargar e instalar. Usa esta versión o superior
 
 # Ejemplos 
 
 Todos los **ejemplos** de este cuaderno técnico están accesibles desde el menú **Archivo/Ejemplos/CT11** de Icestudio, una vez instalada y selecciona la **colección iceSignal**
 
-
-TODO
-También los podrás encontrar en el [repositorio de este cuaderno técnico](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT10-Entradas-Pulsadores/Examples) 
+También los podrás encontrar en el [repositorio de este cuaderno técnico](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT11-Senales-sistema-LEDOscopio/Examples) 
 
 # Contenido
 
