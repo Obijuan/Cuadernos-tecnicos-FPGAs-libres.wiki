@@ -929,19 +929,3 @@ Sólo si hay cambios en estos ciclos, significa que ha llegado un flanco de alg�
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-26.png)
 
-# Generando señales periódicas
-
-Las **señales periódicas** se caracterizan porque sólo necesitamos conocer un trozo de la señal, cuya duración denominamos **periodo** (T). Este trozo de señal se repite, generando la señal completa
-
-Como las señales que usamos son digitales, estas señales periódicas están formadas por pulsos que se repiten
-
-(Dibujo señal periódica)
-
-Para **caracterizar** estas señales necesitamos conocer el **periodo** (T), la **anchura del pulso** (W), y la **fase inicial** (𝜙0) (que indica el punto donde comienza nuestra señal). El tiempo lo medimos en ciclos, por lo que T nos indica el número de ciclos que deben transcurrir hasta que la señal se repita. La fase inicial es el ciclo en el que comienza la señal, entre 0 y T-1
-
-(Dibujo de todos los parḿetros)
-
-TODO
-
-
-  
