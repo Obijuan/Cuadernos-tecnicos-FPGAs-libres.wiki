@@ -100,7 +100,7 @@ En esta figura vemos el estado de dos señales durante 5 ciclos de reloj, desde 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/intro-01.png)
 
-No podemos medir nada menor a un ciclo (es nuestra resolución temporal). Trabajar en ciclos tiene la ventaja de que nos da igual la velocidad real. Por ejemplo, el circuito para generar un pulso de una anchura determinada (en ciclos) será el mismo para cualquier placa, con independencia de la frecuencia de su reloj (12Mhz, 16Mhz, 50Mhz, 100Mhz...)
+**No podemos medir nada menor a un ciclo** (es nuestra resolución temporal). Trabajar en ciclos tiene la ventaja de que nos da igual la velocidad real. Por ejemplo, el circuito para generar un pulso de una anchura determinada (en ciclos) será el mismo para cualquier placa, con independencia de la frecuencia de su reloj (12Mhz, 16Mhz, 50Mhz, 100Mhz...)
 
 En el caso de la placa Alhambra II, el reloj es de **12Mhz**, por lo que cada ciclo dura 1/12Mhz = **83.3ns**
 
