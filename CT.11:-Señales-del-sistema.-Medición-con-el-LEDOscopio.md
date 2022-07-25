@@ -590,7 +590,7 @@ En este ejemplo se **retrasa** un tic inicial **3 ciclos**. Dado que el retraso 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-30.png)
 
-El retraso se lo estamos introduciendo por la **entrada N**, usando una **constante de 2 bits**. Pero, por supuesto, este valor podría venir de cualquier otro circuito y sólo de una constante
+El retraso se lo estamos introduciendo por la **entrada N**, usando una **constante de 2 bits**. Pero, por supuesto, este valor podría venir de cualquier otro circuito y NO sólo de una constante
 
 El **cronograma** se muestra en esta figura
 
