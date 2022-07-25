@@ -409,7 +409,7 @@ La implementación de este bloque es muy sencilla. Se usa un **biestable D del s
 
 ### Sys-delay-x02: Retardo de 2 ciclos
 
-El **retraso de 2 ciclos** se realiza muy fácilmente colocando **2 biestables D del sistema** en serie, o bien un **registro de desplazamiento de 2 bits**. Sin embargo, en el bloque **Sys-Delay-x02** se implementa una solución general que consume menos recursos. En la parte de implementación analizaremos todas las posibilidades de implementación
+El **retraso de 2 ciclos** se realiza muy fácilmente colocando **2 biestables D del sistema** en serie, o bien un **registro de desplazamiento de 2 bits**. Sin embargo, en el bloque **Sys-Delay-x02** se implementa una solución general que consume menos recursos, aunque sólo sirve para retrasar señales de tipo `tic`. En la parte de implementación analizaremos todas las posibilidades de implementación
 
 El **cronograma** se muestra en esta figura:
 
