@@ -620,7 +620,7 @@ Este circuito, muy simplificado, funciona perfectamente, aunque sólo es válido
 
 ### Sys-Delay-xN-K: Retardo por parámetro
 
-Estos bloques son similar a los anteriores (Sys-Delay-xN) PERO el retraso se introduce como un **parámetro** en vez de como una entrada (es por tanto un valor constante, que no puede cambiar durante la vida del circuito). 
+Estos bloques son similares a los anteriores (Sys-Delay-xN) PERO el retraso se introduce como un **parámetro** en vez de como una entrada (es por tanto un valor constante, que no puede cambiar durante la vida del circuito). 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-36.png)
 
