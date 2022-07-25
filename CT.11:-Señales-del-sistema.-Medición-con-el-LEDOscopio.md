@@ -441,6 +441,8 @@ Esta implementación (medida sin el LEDOscopio) consume 5 bloques lógicos
 |----------|----------|
 |  LC      |  5       |
 
+La ventaja de esta implementación es que sirve para retrasar **cualquier señal**, y no sólo los `tics`
+
 #### Implementación 2
 
 Queremos que el bloque sys-delay disponga de las salidas de `busy` y `n`. La implementación se logra añadiendo un **biestable RS** que arranca con `start` y que se resetea al final, transcurridos los dos ciclos. Esto lo hacemos con la señal de salida del registro de desplazamiento
