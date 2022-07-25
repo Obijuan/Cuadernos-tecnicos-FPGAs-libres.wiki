@@ -912,7 +912,7 @@ La **señal generada** se pasa por el **detector de Flancosa** y se introduce en
 
 ### Detectando los flancos de un tic
 
-El tic, al igual que en el resto de pulsos, hay 2 flancos. Por tanto, cuando introducimos un `tic` en el detector de flancos se obtiene como salida un pulso de 2 ciclos de anchura, que se corresponde con la unión de los dos `tics` obtenidos por los detectores de subida y bajadas indepedienetes
+En un `tic`, al igual que en el resto de pulsos, hay 2 flancos. Por tanto, cuando introducimos un `tic` en el detector de flancos se obtiene como salida un pulso de 2 ciclos de anchura, que se corresponde con la unión de los dos `tics` obtenidos por los detectores de subida y bajadas indepedienetes
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-23.png)
 
