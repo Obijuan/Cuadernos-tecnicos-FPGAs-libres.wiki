@@ -934,10 +934,7 @@ Sólo si hay cambios en estos ciclos, significa que ha llegado un flanco de alg�
 
 ## Conclusiones
 
-TODO
-
-La lectura de pulsadores ya no tiene secretos. Conocemos todo lo que ocurre en el proceso de lectura, a nivel de electrónica digital, y samos cómo se implementa utilizando sólo bloques de Icestudio
-
+Saber manejar y medir las señales del sistema es necesario para generar las señales de sincronización de nuestros circuitos. También sabemos crear pulsos, lo que será muy útil para construir señales periódicas. Con todo esto ya tendremos las herramientas para implementar **controladores**
 
 # Autor
 
@@ -956,22 +953,7 @@ La lectura de pulsadores ya no tiene secretos. Conocemos todo lo que ocurre en e
 # Enlaces
 
 * [Icestudio, Nigthly builds](https://icestudio.io/)
-* [cuaderno técnico 3: Pines de Entrada salida](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.3:-Pines-de-Entrada-Salida)  
-* [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
-* [Tutorial 9: Pulsadores y entradas](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-9:-Pulsadores-y-entradas)
-* [Tutorial 12: Interruptores y pulsadores externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-12:-Interruptores-y-pulsadores-externos)  
-* [Tutorial 16: Sensores de Infrarojos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-16:-Sensores-de-Infrarrojos-(IR))  
-* [Kit de 37 sensores compatible Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html). Bricogeek
-* [tarjeta Skypads 2.0](http://www.iearobotics.com/wiki/index.php?title=Skypads_2.0), con 8 pulsadores dispuestos en dos crucetas
-* [PCB OBPushButton](https://www.elecfreaks.com/octopus-digital-pushbutton-brick-obpushbutton-blue.html) de ElecFreaks
-* [Vídeoblog: Píldoras de conocimiento](https://github.com/Obijuan/videoblog/wiki)  
-* [Ingeniería inversa de un teclado de PC](https://github.com/Obijuan/FPGA-keyboard/wiki)  
-* [Pulsador cherry black]([Cherry](https://www.cherrymx.de/en/mx-original/mx-black.html))  
-* [PCBPrint para Pulsadores Cherry-mx](https://github.com/Obijuan/3D-parts/wiki/PCBPrint-para-Pulsadores-Cherry-mx)  
-* [Gamepad PCB](https://www.adafruit.com/product/2934)  
-* [Fenderino guitar shield](https://sites.google.com/abierto.cc/fenderino) (Instrucciones de montaje)
-* [Kit de 37 sensores para arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html), en BricoGeek
-* [Kit de 27 sensores para arduino](http://tienda.bricogeek.com/upload/datasheets/SEN-0060/37-en-1-especificaciones.pdf) (PDF)
+
 
 
 
