@@ -565,7 +565,7 @@ La semántica del número de retrasos, N, es **el número total de ciclos**, y N
 
 Hay que tener cuidado con los **valores máximos introducidor por N**. Ya que si, por ejemplo, queremos un retardo de 8 ciclos (N=8), necesitamos 4 bits para representar ese valor (Ya que 8 en binario es 1000). En los de retardo fijo, como están optimizados, un retardo de 8 ciclos lo conseguimos con 3 bits
 
-También es posible indicar un valor **N=0**, si **NO se quiere ningún retardo**. En ese caso, el componente es "transparente", y se comporta como si no estuviese: lo que sale por `done` es la propia señal de `start`. Esto incrementa ligreamente la complejidad del circuito, pero se ha dejado así para facilidad de uso, y el permitir deshabilitar los retardos en nuestros circuitos sin tener que desconectar estos bloques, lo que permite hacer pruebas más fácilmente
+El **valor N** de retraso tiene que ser siempre **>=2**. Es decir, que el **retardo mínimo es 2**. Si queremos utilizar un **retardo de 1**, debemos utilizar bien un **biestable D** del sistema o el **bloque Sys-Delay-x01**
 
 ### Sys-Delay-xN: Retardo por entrada
 
