@@ -612,7 +612,7 @@ En este dibujo se muestran los resultados de las mediciones de las señales de `
 
 #### Implementación_
 
-Los bloques **Sys-delay-xN** están implementados utilizando un **biestable RS** para almacenar el estado del circuito, y un contador módulo M con reset, cuyo valor inicial es 1
+Los bloques **Sys-delay-xN** están implementados utilizando un **biestable RS** para almacenar el estado del circuito, y un **contador módulo M** con reset, cuyo valor inicial es 1
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-33.png)
 
