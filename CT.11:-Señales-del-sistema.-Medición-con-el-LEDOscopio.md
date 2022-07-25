@@ -693,7 +693,7 @@ El tiempo se mide en **ciclos**, que son unidades indivisibles. Hablamos de 1,2,
 
 En la tarjeta **Alhambra II** y muchas otras, el reloj del sistema tiene una **frecuencia de 12Mhz**, cuyo periodo es T = 1 / 12Mhz = 83.3ns. Así, un **ciclo de reloj** se corresponde con **83.3 ns**
 
-No es posible realizar retrasos de cualquier cantidad, sino sólo en múltiplos del periodo de reloj. En esta tabla se muestra la equivalencia entre ciclos y el tiempo en ns
+No es posible realizar retrasos de cualquier cantidad, sino sólo en **múltiplos del periodo de reloj**. En esta tabla se muestra la equivalencia entre **ciclos** y el **tiempo en ns**
 
 Se calcula utilizando la siguiente fórmula:
 
