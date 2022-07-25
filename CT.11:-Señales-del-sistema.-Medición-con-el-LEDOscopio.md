@@ -473,6 +473,8 @@ Esta es una solución que escala muy bien, y consume poco registros: 5 bloques l
 |----------|----------|
 |  LC      |    5     |
 
+Aunque sólo sirve para retrasar el `tic` de entrada (y no una señal genérica)
+
 ### Sys-delay-x04: Retardo de 4 ciclos
 
 El bloque **Sys-delay-x04** retarda 4 ciclos de reloj el tic recibido por su entrada
