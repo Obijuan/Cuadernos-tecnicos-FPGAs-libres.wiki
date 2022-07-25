@@ -429,7 +429,7 @@ En este dibujo se muestran los resultados de las mediciones de las señales de `
 
 #### Implementación 1
 
-Realizaremos **diferentes implementaciones**, para entender el funcionamiento, conocer los recursos empleados y entender mejor la solución definitiva
+Realizaremos **diferentes implementaciones**, para comprender el funcionamiento, conocer los recursos empleados y entender mejor la solución definitiva
 
 La primera implementación es la más sencilla. Se usa un registro de desplazamiento de dos bits para retrasar un tic inicial 2 ciclos. Sólo tiene la señal de salida (done), que se mide con el LEDOscopio
 
