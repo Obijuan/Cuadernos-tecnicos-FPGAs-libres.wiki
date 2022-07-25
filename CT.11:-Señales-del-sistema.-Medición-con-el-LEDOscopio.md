@@ -814,7 +814,7 @@ En este **Cronograma** se detalla su funcionamiento. Por la entrada se introdcue
 
 ### Ejemplo 24: Detección de flancos de subida de una señal
 
-En este ejemplo se detectan los flancos de subida de una señal como la mostrad en el cronograma anterior: está formada por un pulso de 3 ciclos de anchura, seguido de un de 2 ciclos de anchura. Ambos están separados 1 ciclo, y el primero comienza en el ciclo 1
+En este ejemplo se detectan los flancos de subida de una señal como la mostrada en el cronograma anterior: está formada por un pulso de 3 ciclos de anchura, seguido de un de 2 ciclos de anchura. Ambos están separados 1 ciclo, y el primero comienza en el ciclo 1
 
 Este es el **circuito**:
 
