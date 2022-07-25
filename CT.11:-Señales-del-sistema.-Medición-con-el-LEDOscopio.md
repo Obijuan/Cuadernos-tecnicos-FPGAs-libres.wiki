@@ -361,7 +361,7 @@ Todos los bloques de retraso tienen una **interfaz común**, que no sólo es pro
   * `done`: Señal de terminado. Es el **pulso de salida** (tic) que se genera cuando se ha cumplido el retraso indicado
   * `n`: Ciclo actual. Según el bloque de delay, empieza en el ciclo 0 y termina en N-1, o bien empieza en el 1 y termina en el N, donde N es el número de ciclos a retrasar. Es una señal auxiliar que se permite a otros circuitos conocer el *tiempo actual* en ciclos, y realizar las operaciones necesarias
 
-En esta figura se muestran las **señales de interfaz** del bloque ejemplo Sys-Delay-x08, que sirve para retrasar 8 ciclos el tic de entrada. Pero son las mismas para el resto de bloques Sys-Delay
+En esta figura se muestran las **señales de interfaz** del bloque ejemplo **Sys-Delay-x08**, que sirve para retrasar 8 ciclos el tic de entrada. Pero son las mismas para el resto de bloques Sys-Delay
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-02.png)
 
