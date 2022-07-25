@@ -383,9 +383,9 @@ Vamos a Analizar algunos de ellos, para entender su funcionamiento
 
 ### Sys-delay-x01: Retardo de 1 ciclo
 
-El retardo de un ciclo se puede hacer sólo con un biestable D del sistema, sin embargo este bloque tiene las señales de interfaz estándar y permite intercambiar unos bloques de delay por otros, sin tener que recablear
+El retardo de un ciclo se puede hacer con un biestable D del sistema, sin embargo el bloque Sys-delay-x01 tiene **las señales de interfaz estándar** y permite intercambiar unos bloques de delay por otros, sin tener que recablear
 
-El cronograma se muestra en esta figura:
+El **cronograma** se muestra en esta figura:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-05.png)
 
