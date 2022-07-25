@@ -576,7 +576,7 @@ Estos bloques tienen una **entrada de bus**, `N[]`, por donde se indica el **ret
 > **Note**
 > Es importante indicar que el valor N introducido debe **permanecer constante** durante el funcionamiento del circuito: Debe tener un valor estable mientras la señal busy está a uno. Cuando está a 0, se puede cambiar
 
-Todos los bloques de este tipo son iguales. **La única diferencia** está en el número de bits usados, lo que nos determina el valor máximo (N) de retardo que queremos. Así por ejemplo, en el componente mostrado en este ejemplo el tamaño es de 3 bits. Esto nos permite espeficiar retardos entre 0 y 7 ciclos.
+Todos los bloques de este tipo son iguales. **La única diferencia** está en el número de bits usados, lo que nos determina el valor máximo (N) de retardo que queremos. Así por ejemplo, en el componente mostrado en este ejemplo el tamaño es de 3 bits. Esto nos permite espeficiar retardos entre 2 y 7 ciclos.
 
 Si necesitamos hacer retardos mayores, hay que incluir un componente con más bits (y que ocupará más recursos)
 
