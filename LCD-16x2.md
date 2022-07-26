@@ -82,3 +82,9 @@ En la página 58 está el diagrama. Desde que se activa E hasta que los datos es
 Esto significa que una vez que E vale 1, dos ciclos después ya podemos leer el busy. Como el pulso E es de 6 ciclos, dejémoslo en la mitad: Tras 3 ciclos ya se puede leer busy.
 
 Lo primero que voy a hacer es leer BF directamente con el analizador lógico... para comprobar que efectivamente está todo ok.... Vamos a escribir el carácter 'A' y luego chequeamos el busy flag
+
+Esto es lo que hace el ejemplo **06_lcd_basic_8bits-print-a-busy**. Con el pulsador SW1 se hace un ciclo de lectura y no se termina hasta que BF es 0. El valor del BF se muestra en el LED7. Cuando se aprieta SW2 se escribe una 'A' e inmediatamente se entra en el bucle de lectura. Se puede apreciar cómo el LED7 se enciende tímidamente (apenas se ve). La operación de escritura tarda 37 µs (Página 25 del Datasheet), que son 444 ciclos de reloj (se emiten unos 444/12 = 39 ciclos de E, esto se podría ver con el Analizador lógico)
+
+En el ejemplo **07_lcd-basic_8bits-print-aa** al apretar sw2 se imprime una 'A', luego se espera al BF, y se imprime otra 'A'. He tenido que añadir 3 ciclos adicionales de retardo entre el wait y el segundo print, que todavía no tengo muy claros. Tengo que tomar mediciones... pero al menos ya está funcionando....
+
+
