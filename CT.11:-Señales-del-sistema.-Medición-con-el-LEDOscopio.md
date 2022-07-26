@@ -6,8 +6,7 @@ Estudiaremos los **fundamentos de las señales del sistema**: las que funcionan 
 
 # Vídeos
 
-### Vídeo 1: Etapas de procesamiento de las entradas
-
+### Vídeo 1: TODO
 TODO
 
 # Icestudio
@@ -16,13 +15,13 @@ Todos los ejemplos se han probado con **Icestudio 0.9.2w202205241105**. Usa esta
 
 # Colecciones
 
+* [CT11](https://github.com/FPGAwars/CT11-collection): Colección con TODOS los ejemplos de este cuaderno técnico
 * [iceSignals](https://github.com/FPGAwars/iceSignals): Colección para este cuaderno técnica. Descargar e instalar. Usa esta versión o superior
+* [LEDOscopio](https://github.com/FPGAwars/iceLedoscope): Bloques para medir las señales del sistema
 
 # Ejemplos 
 
-Todos los **ejemplos** de este cuaderno técnico están accesibles desde el menú **Archivo/Ejemplos/CT11** de Icestudio, una vez instalada y selecciona la **colección iceSignal**
-
-También los podrás encontrar en el [repositorio de este cuaderno técnico](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT11-Senales-sistema-LEDOscopio/Examples) 
+Todos los **ejemplos** de este cuaderno técnico están accesibles desde el menú **Archivo/Ejemplos/CT11** de Icestudio, una vez instalada y selecciona la **colección CT11**
 
 # Contenido
 
