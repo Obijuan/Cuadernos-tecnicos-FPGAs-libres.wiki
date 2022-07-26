@@ -841,6 +841,7 @@ En este ejemplo se detectan los flancos de subida de una señal como la mostrada
 
 Este es el **circuito**:
 
+([24-rising-edge.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/08-Flancos/24-rising-edge.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-05.png)
 
 La **señal generada** se pasa por el **detector de Flancos de subida** y se introduce en el **LEDOscopio** para **medirla**. El resultado se muestra en esta figura. Se ha incluido también la medición de la señal original, para compararla con el cronograma del apartado anterior
@@ -855,6 +856,7 @@ El detector de flancos de subida tiene un **retraso de 0 ciclos**. Esto signific
 
 En el ejemplo 25 lo comprobamos experimentalmente. Por un lado medimos un pulso inicial (tic) y por otro lado, lo pasamos por el detector de flancos de subida y lo medimos
 
+([25-rising-edge-tic.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/08-Flancos/25-rising-edge-tic.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-08.png)
 
 En esta figura se muestra el resultado de las mediciones. Ambas señales son iguales
@@ -883,6 +885,7 @@ En este ejemplo se detectan los flancos de bajada de una señal como la mostrada
 
 Este es el **circuito**:
 
+([26-rising-edge-tic.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/08-Flancos/26-rising-edge-tic.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-13.png)
 
 La **señal generada** se pasa por el **detector de Flancos de bajada** y se introduce en el **LEDOscopio** para **medirla**. El resultado se muestra en esta figura. Se ha incluido también la medición de la señal original, para compararla con el cronograma del apartado anterior
@@ -899,6 +902,7 @@ Sin embargo, NO hay retraso en el flanco de bajada. En la señal de entrada la s
 
 En el ejemplo 27 lo comprobamos experimentalmente. Por un lado medimos un pulso inicial (tic) y por otro lado, lo pasamos por el detector de flancos de bajada y lo medimos
 
+([27-falling-edge-tic.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/08-Flancos/27-falling-edge-tic.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-16.png)
 
 En esta figura se muestra el resultado de las mediciones
@@ -927,6 +931,7 @@ En este ejemplo se detectan los flancos de subida y bajada de una señal como la
 
 Este es el **circuito**:
 
+([28-edge-detection.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/08-Flancos/28-edge-detection.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-21.png)
 
 La **señal generada** se pasa por el **detector de Flancosa** y se introduce en el **LEDOscopio** para **medirla**. El resultado se muestra en esta figura. Se ha incluido también la medición de la señal original, para compararla con el cronograma del apartado anterior
@@ -941,6 +946,7 @@ En un `tic`, al igual que en el resto de pulsos, hay 2 flancos. Por tanto, cuand
 
 En el ejemplo 29 lo comprobamos experimentalmente. Por un lado medimos un pulso inicial (tic) y por otro lado, lo pasamos por el detector de flancos de bajada y lo medimos
 
+([29-edge-detection-tic.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/08-Flancos/29-edge-detection-tic.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Flanco-24.png)
 
 En esta figura se muestra el resultado de las mediciones
