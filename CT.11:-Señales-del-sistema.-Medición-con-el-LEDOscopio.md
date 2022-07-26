@@ -182,6 +182,7 @@ Se denomina **señal de start** porque nos sirve para **inicializar** o **arranc
 
 ¿Cómo podemos generar una señal así?. Utilizando los **elementos fundamentales** de los circuitos digitales: un **biestable D** y un **bit constante**.  Los biestables D tienen la **propiedad** de **mantener el valor durante un ciclo de reloj** y luego captura el nuevo valor que llegue por su entrada. Esta operación la repiten en cada ciclo de reloj del sistema
 
+([03-start-generation.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/02-Start/03-start-generation.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-05.png)
 
 **Cargamos** el circuito en la placa. Vemos la **señal de start** en los LEDs. El **LED 0** está **encendido** y los **LEDS 1-3 apagados**. Esto significa que hay un **tic** activo en el ciclo 0, y luego se pone a 0 en el resto de ciclos: es justo una señal de start
@@ -213,6 +214,7 @@ En esta figura se muestran **dos señales de start**. La primera comienza en el 
 
 La **señal a** se obtiene directamente del **bloque start**. Su salida se introduce por el **Biestable D** obteniéndose **la señal b**, que se lee a través del LEDOscopio para ver su forma
 
+([04-start-delay-1.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/03-Delay/04-start-delay-1.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/retraso-01.png)
 
 En este dibujo vemos la salida del LEDOscopio, y cómo la señal b tiene la forma esperada: Es la **señal de start retrasada un ciclo**, por eso sólo se enciende el LED1 (Ciclo 1)
@@ -229,6 +231,7 @@ En este diagrama vemos las **señales a**, **b** y **c**. La primera es una señ
 
 Para comprobarlo usamos este **circuito de ejemplo**. La **señal c** está conectada al LEDOscopio para observar el retraso
 
+([05-start-delay-2.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/03-Delay/05-start-delay-2.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/retraso-06.png)
 
 En esta figura se muestra el resultado. Ahora sólo se enciende el LED 2 (Ciclo 2)
