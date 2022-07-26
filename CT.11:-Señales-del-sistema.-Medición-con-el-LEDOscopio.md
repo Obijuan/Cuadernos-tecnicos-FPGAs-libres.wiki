@@ -250,6 +250,7 @@ La conexión en serie de Biestables D nos permite **establecer los valores** que
 
 Para su generación usamos **4 biestables D** conectados **en Serie**. El situado más a la derecha es el que contiene el bit mostrado en el **ciclo 0**. El biestable conectado a su izquierda contiene el bit que se mostrará en el ciclo 1 (con un ciclo de retraso). El de su izquierda el bit que saldrá en el ciclo 2 (dos ciclos de retraso)... y así sucesivamente
 
+([06-pattern-generation-1.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/04-Patron/06-pattern-generation-1.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/patron-02.png)
 
 La **señal s** se visualiza con el LEDOscopio. Se comprueba que efectivamente aparece el patrón `0101` en los LEDs
@@ -270,6 +271,7 @@ En las siguientes secciones veremos **ejemplos** de todas estas operaciones, mos
 
 La operación de inversión es unaria, y se realiza con la puerta lógica **NOT**. En este ejemplo se invierne una **señal de start** y se muestra en un LEDosciloscopio de 8 LEDs
 
+([07-not-operation.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/05-Operaciones/07-not-operation.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-02.png)
 
 Este es el resultado. Los LEDs del 1 al 7 están endendidos. El LED0 está apagado
@@ -298,6 +300,7 @@ s = r(a + r(a))
 
 Este es el circuito para **generar la señal s** a partir de las operaciones anteriores
 
+([08-or-operation.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/05-Operaciones/08-or-operation.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-06.png)  
 
 Al cargarlo en la placa vemos la `señal s` en el LEDoscopio de 8 LEDs. Efectivamente, sólo los LEDs 1 y 2 están encendidos
@@ -318,6 +321,7 @@ Ahora realizamos la intersección de ambas señales, `a` y `b`, por lo que obten
 
 El circuito de ejemplo que realiza esta operación es el siguiente:
 
+([09-and-operation.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/05-Operaciones/09-and-operation.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-09.png)
 
 Al cargarlo en la placa vemos la `señal s` en el LEDoscopio de 8 LEDs. Sólo el LEDs 1 está encendido
@@ -338,6 +342,7 @@ Ahora realizamos la **operación XOR** entre ambas señales, `a` y `b`, por lo q
 
 El circuito de ejemplo que realiza esta operación es el siguiente:
 
+([10-xor-operation.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/05-Operaciones/10-xor-operation.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/operaciones-13.png)
 
 Al cargarlo en la placa vemos la `señal s` en el LEDoscopio de 8 LEDs. Sólo los LEDs 0 y 2 está encendidos
