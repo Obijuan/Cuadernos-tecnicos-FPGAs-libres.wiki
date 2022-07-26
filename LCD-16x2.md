@@ -77,3 +77,8 @@ En el circuito **05_lcd_basic_8bits-print-a** se inicializa el LCD y se imprime 
 
 Ahora que ya lo tengo, voy a leer el bit de busy. Según leo en el datasheet, RS=0 y RW=1. El busy flag (BF) se lee mientras la señal E está a 1. El bit BF se lee por el pin DB7. Por tanto, este pin se debe establecer como E/S configurable
 
+En la página 58 está el diagrama. Desde que se activa E hasta que los datos están listos para ser leidos, debe pasar un tiempo mínimo de tDDr. Una vez que E se pone a 0, los datos están disponibles un tiempo tDHR. tDDR=160ns. tDHR=5ns (mínimo)
+
+Esto significa que una vez que E vale 1, dos ciclos después ya podemos leer el busy. Como el pulso E es de 6 ciclos, dejémoslo en la mitad: Tras 3 ciclos ya se puede leer busy.
+
+Lo primero que voy a hacer es leer BF directamente con el analizador lógico... para comprobar que efectivamente está todo ok.... Vamos a escribir el carácter 'A' y luego chequeamos el busy flag
