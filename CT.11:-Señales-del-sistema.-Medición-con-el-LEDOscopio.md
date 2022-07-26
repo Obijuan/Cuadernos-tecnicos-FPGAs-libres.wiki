@@ -605,6 +605,7 @@ En este cronograma se muestran los valores de las señales cuando se realiza un 
 
 En este ejemplo se **retrasa** un tic inicial **3 ciclos**. Dado que el retraso es de 3 ciclos, necesitamos usar al menos un **bloque Sys-Delay-xN de 2 ó más bits**. El que consumiría menos recursos es el de 2 bits, pero el resultado sería el mismo si se usa otro de más bits
 
+([18-sys-delay-xN-3-ciclos.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/06-bloque-sys-delay/18-sys-delay-xN-3-ciclos.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-30.png)
 
 El retraso se lo estamos introduciendo por la **entrada N**, usando una **constante de 2 bits**. Pero, por supuesto, este valor podría venir de cualquier otro circuito y NO sólo de una constante
@@ -621,6 +622,7 @@ En este dibujo se muestran los resultados de las mediciones de las señales de `
 
 En este ejemplo se **retrasa** un tic inicial **5 ciclos**. Necesitamos usar al menos un **bloque Sys-Delay-xN de 3 ó más bits**
 
+([19-sys-delay-xN-5-ciclos.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/06-bloque-sys-delay/19-sys-delay-xN-5-ciclos.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-34.png)
 
 En este dibujo se muestran los resultados de las mediciones de las señales de `busy` y `done`
@@ -647,6 +649,7 @@ Por el parámetro N se introduce el retraso en ciclos. Este valor tiene que ser 
 
 Este circuito realiza un retraso de 5 ciclos, igual que el ejemplo 19, pero usando el bloque **sys-Delay-xN-K** de 3 bits
 
+([20-sys-delay-xN-K.5-ciclos.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/06-bloque-sys-delay/20-sys-delay-xN-K.5-ciclos.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-37.png)
 
 Los resultados son exactamente iguales que en el ejemplo anterior
