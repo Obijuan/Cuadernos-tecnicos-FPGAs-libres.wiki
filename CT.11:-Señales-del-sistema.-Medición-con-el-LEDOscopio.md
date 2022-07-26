@@ -134,6 +134,7 @@ Vamos a hacer un experimento para aprender a usar el LEDOscopio. En esta imagen 
 
 En este **circuito de ejemplo** se ha conectado el **bit de menor peso** (bit 0) del contador a un **LEDOscopio de 4-bits**. Al cargarlo en la placa vemos en los LEDs del 0 al 3 el estado en los ciclos del 0 al 3
 
+([01-contador-LEDoscopio.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/01-LEDOscopio/01-contador-LEDoscopio.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/LEDoscopio-03.png)  
 
 Un LED endendido se corresponde con la señal a 1 en ese ciclo, y un LED apagado es la señal a 0
@@ -164,6 +165,7 @@ En el dibujo sólo se muestran sus valores durante los **4 primeros ciclos**, pe
 
 Estas señales se generan con los bloques constantes **0** y **1**. Podemos utilizar **dos LEDoscopios de 4 bits** para comprobar sus valores en los  4 primeros ciclos de reloj. Este es el circuito de pruebas:
 
+([02-senales-constantes.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/02-Start/02-senales-constantes.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/start-02.png)
 
 Al cargar el circuito y probarlo en la Alhambra II observamos cómo los LEDs 0-3 se encienden (señal a) y los LEDs 4-7 están apagados (señal b)
