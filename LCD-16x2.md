@@ -54,6 +54,21 @@ Los pasos son:
 * Comando: Return home: 0x02
 * wait 2m
 
+De momento voy a hacer que estas instrucciones se ejecuten manualmente. Así no hay que preocuparse de la temporización. Voy a meter en una memoria de 8x8 las siguientes instrucciones (las que indica el datasheet):
 
+```
+0x38  //-- Function set
+0x38  //-- Function set
+0x38  //-- Function set
+0x38  //-- Function set
+0x08  //-- Display off
+0x01  //-- Display clear
+0x06  //-- Entry mode set
+//-- Aquí ya se podría leer el flag de busy
+0x0F  //-- Display on: Curson on, Blink on
+```
+
+
+El reto es hacer un circuito que envíe esos 8 comandos, manualmente, al LCD
 
 
