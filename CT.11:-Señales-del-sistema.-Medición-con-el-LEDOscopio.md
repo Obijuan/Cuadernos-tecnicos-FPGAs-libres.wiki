@@ -403,6 +403,7 @@ Las señales `busy`, `done` y `n`, todas de un bit, son iguales
 
 En este ejemplo se realiza la medición con el LEDOscopio, de la señal `done`
 
+([11-sys-delay-x01.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/06-bloque-sys-delay/11-sys-delay-x01.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-06.png)
 
 Este es el resultado al analizarlo con el LEDoscopio:
@@ -431,6 +432,7 @@ La señal `done` está retrasada 2 ciclos con respecto a `start`, según lo espe
 
 En este ejemplo se retrasa un tic inicial dos ciclos. Se está midiendo la señal `done`, pero están las etiquetas `busy` y `n` disponibles para conectar al LEDOscopio para realizar su medición
 
+([12-sys-delay-x02.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/06-bloque-sys-delay/12-sys-delay-x02.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-10.png)
 
 En este dibujo se muestran los resultados de las mediciones de las señales de `busy` y `done`
@@ -443,6 +445,7 @@ Realizaremos **diferentes implementaciones**, para comprender el funcionamiento,
 
 La primera implementación es la más sencilla. Se usa un registro de desplazamiento de dos bits para retrasar un tic inicial 2 ciclos. Sólo tiene la señal de salida (done), que se mide con el LEDOscopio
 
+([13-sys-delay-x02-impl-1.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/06-bloque-sys-delay/13-sys-delay-x02-impl-1.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-12.png)
 
 Esta implementación (medida sin el LEDOscopio) consume 5 bloques lógicos
@@ -457,6 +460,7 @@ La ventaja de esta implementación es que sirve para retrasar **cualquier señal
 
 Queremos que el bloque sys-delay disponga de las salidas de `busy` y `n`. La implementación se logra añadiendo un **biestable RS** que arranca con `start` y que se resetea al final, transcurridos los dos ciclos. Esto lo hacemos con la señal de salida del registro de desplazamiento
 
+([14-sys-delay-x02-impl-2.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/06-bloque-sys-delay/14-sys-delay-x02-impl-2.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-13.png)  
 
 Cuando llega la señal `start`, por un lado entra en el **registro de desplazamiento** para generar el retraso de los 2 ciclos, y por otro activa el **Biestable RS** para indicar que el circuito está ocpado funcionando. La señal de salida `done` se lleva al reset del biestable para desactivarlo, y que `busy` se ponga a cero
@@ -473,6 +477,7 @@ La implementación 2 es muy fácil de entender, pero no escala bien. Si ahora qu
 
 Para realizar el delay de 2 ciclos usamos un **contador de 1 bit**, que se implementa con un **biestable T**:
 
+([15-sys-delay-x02-impl-3.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/06-bloque-sys-delay/15-sys-delay-x02-impl-3.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-14.png)
 
 La señal de `start` activa el **Biestable RS** para indicar que el circuito está funcionando. Cuando el biestable está activo, el contador tiene un '1' en su entrada de cuenta, y en cada ciclo de reloj del sistema se incrementa. Como el retraso es de sólo 2 bits, cuando se incrementa el contador pasa de 0 a 1, y se desactiva el Biestable RS
@@ -499,6 +504,7 @@ El **cronograma** de su funcionamiento se muestra en esta figura:
 
 En este ejemplo se retrasa un tic inicial cuatro ciclos. Se está midiendo la señal `done`, pero está la etiquetas `busy` disponible para conectar al LEDOscopio para realizar su medición
 
+([16-sys-delay-x04.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/06-bloque-sys-delay/16-sys-delay-x04.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-17.png)
 
 En este dibujo se muestran los resultados de las mediciones de las señales de `busy` y `done`
@@ -531,6 +537,7 @@ El **cronograma** de su funcionamiento se muestra en esta figura:
 
 En este ejemplo se retrasa un tic inicial ocho ciclos. Se está midiendo la señal `done`, pero está la etiquetas `busy` disponible para conectar al LEDOscopio para realizar su medición. Se utiliza un LEDOscopio de 16 bits, pero como la Alhambra-II sólo tiene 8 LEDs, se visualizan en 2 ventanas de 8 bits
 
+([17-sys-delay-x08.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/06-bloque-sys-delay/17-sys-delay-x08.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/delay-22.png)  
 
 Inicialmente se ve la ventana 0, en la que todos los LEDs están a 0, porque el tic inicial del ciclo 0, al retrasarlo 8 ciclos, se vería en el ciclo 9, que no está visible en la ventana 0. Al apretar el pulsador SW1 se cambia a la ventana 1 y se comprueba que el primer LED efectivamente está encendido
