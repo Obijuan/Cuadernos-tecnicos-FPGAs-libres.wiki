@@ -72,3 +72,5 @@ De momento voy a hacer que estas instrucciones se ejecuten manualmente. Así no 
 El reto es hacer un circuito que envíe esos 8 comandos, manualmente, al LCD
 
 Ya tengo uno funcionando.... El más evolucionado es el **04-lcd-basic-8bits-auto** que nada más arrancar inicializa el LCD y deja el cursor en home parpadeando. Lo he estado probando y funciona muy bien. Cada vez que se le da al reset se vuelve a inicializar. Y lo mismo al alimentarlo desde cero
+
+En el circuito **05_lcd_basic_8bits-print-a** se inicializa el LCD y se imprime una 'A' al apretar el pulsador SW1
