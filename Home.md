@@ -34,6 +34,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 |   | [Panel de 32x32 LEDs RGB](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Panel-de-32x32-LEDs-RGB)  
 |   | Lectura de teclados (Escaneo)
 |   | [I2C Esclavo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-I2C-Esclavo) |
+|   | [LCD 16x2]()
 |   | I2C maestro |
 |   | Sensor capacitivo SPI CAP1188 |
 |   | Multiplexado de LEDs |
