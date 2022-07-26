@@ -684,6 +684,7 @@ El evento final es el mismo que el inicial, pero **separados N ciclos** en el ti
 
 Como ejemplo usaremos este esquema básico para obtener un **pulso de 2 ciclos de retraso**. El pulso se genera al recibirse un tic inicial. Usamos dos **biestables D del sistema** para generar el retardo, y el biestable RS para obtener el pulso
 
+([21-two-cycles-pulse.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/07-Pulsos/21-two-cycles-pulse.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Pulso-04.png)
 
 El **cronograma** de este circuito se muestra en esta figura 
@@ -701,6 +702,7 @@ El bloque **Sys-Delay-xN** tiene un Biestable RS interno para generar la señal 
 
 En este **ejemplo** se genera un pulso de 6 ciclos de anchura, y se mide con el LEDOscopio
 
+([22-N-cycles-pulse.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/07-Pulsos/22-N-cycles-pulse.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/Pulso-07.png)
 
 Este es el resultado:
@@ -794,6 +796,7 @@ En esta figura se muestra el **bloque ns de 2-bits**. Cómo máximo la salida pu
 
 En este ejemplo se muestra un circuito que genera un **pulso de 500ns** de anchura
 
+([23-retardo-500ns.ice](https://github.com/FPGAwars/CT11-collection/raw/main/examples/07-Pulsos/23-retardo-500ns.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT11-Senales-sistema-LEDOscopio/ns-02.png)
 
 Un retraso de 500ns se corresponde con 6 ciclos, a la frecuencia de 12Mhz, por eso en las mediciones en el **LEDOscopio** es lo que se ve: 
