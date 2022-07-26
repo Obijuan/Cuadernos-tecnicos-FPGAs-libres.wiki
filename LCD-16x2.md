@@ -22,9 +22,38 @@ La parte de la inicialización, que funciona muy bien, es esta:
 0C
 06
 02
-7E
-46
 ```
 
 Hay que enviar esos comandos...
+
+En la **página 45** del datasheet se encuentra el **gráfico para la inicialización del LCD**, cuando se usa una conexión de 8 bits de datos
+En la página 24 está la **tabla 6** con el formato de los comandos
+
+La instrucción que se usa es **Function set**, que en nuestro caso le damos el valor 0x38. El comando está descrito en la página 27
+
+Los pasos son:
+
+* Alimentar el LCD
+* Esperar al menos 15ms
+* RS=0, RW=0. Escribir el valor 0x38 
+* Esperar al menos 4.1ms
+* Mismo comando que antes (0x38)
+* Esperar al menos 100µs
+* Mismo comando que antes (0x38)
+* Esperar el tiempo máximo: 2ms
+* Comando 0x38
+* Wait 2m
+* Comando: Display off: 0x08
+* wait 2m
+* Comando: CLS: 0x01
+* wait 2m
+* Comando: Entry mode set: 0x6
+* Wait 2m
+* Comando: Display on: 0xC (sin cursor, y sin blink)
+* wait 2m
+* Comando: Return home: 0x02
+* wait 2m
+
+
+
 
