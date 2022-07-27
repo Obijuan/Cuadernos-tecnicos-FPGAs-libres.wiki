@@ -87,4 +87,6 @@ Esto es lo que hace el ejemplo **06_lcd_basic_8bits-print-a-busy**. Con el pulsa
 
 En el ejemplo **07_lcd-basic_8bits-print-aa** al apretar sw2 se imprime una 'A', luego se espera al BF, y se imprime otra 'A'. He tenido que añadir 3 ciclos adicionales de retardo entre el wait y el segundo print, que todavía no tengo muy claros. Tengo que tomar mediciones... pero al menos ya está funcionando....
 
+## 2022-Jul-27
 
+He agrupado parte del código en otros bloques (refactorización) y se tiene el ejemplo **08-lcd-basic-8bits-print-abcd** que imprime los caracteres 'ABCD' cada vez que se aprieta el botón SW1. Hay que seguir factorizando para hacerlo más sencillo de entender...
