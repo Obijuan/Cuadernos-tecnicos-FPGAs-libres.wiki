@@ -90,3 +90,10 @@ En el ejemplo **07_lcd-basic_8bits-print-aa** al apretar sw2 se imprime una 'A',
 ## 2022-Jul-27
 
 He agrupado parte del código en otros bloques (refactorización) y se tiene el ejemplo **08-lcd-basic-8bits-print-abcd** que imprime los caracteres 'ABCD' cada vez que se aprieta el botón SW1. Hay que seguir factorizando para hacerlo más sencillo de entender...
+
+## 2022-Jul-28
+
+Ya tengo un controlador inicial que está bastante bien estructurado. Es para imprimir un caracter, o ejecutar un comando en el LCD, similar al del transmisor serie. Permite construir controladores de más alto nivel: es el controlador base
+
+Un ejemplo de funcionamiento está en el ejemplo **09-lcd-basic-8-bits-print-aaa**
+
