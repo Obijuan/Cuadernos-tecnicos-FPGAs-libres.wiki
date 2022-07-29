@@ -100,3 +100,18 @@ Un ejemplo de funcionamiento está en el ejemplo **09-lcd-basic-8-bits-print-aaa
 En el ejemplo 10 se envían comandos/caracteres usando registros/biestables  
 En el ejemplo 11 se escribe un mensaje, en las dos lineas, donde los comandos/datos están guardados en una tabla
 
+## 2022-Jul-29
+
+Generación de caracteres: CGRAM. Se pueden definir hasta 8 caracteres de 5x8 píxeles. Los comandos para escribir en la CGRAM se envían por el registro de instrucción (rs=0)
+
+Los códigos de los caracteres definibles son: 0,1,2,...,7
+
+El comando para establecer la CGRAM es (en binario): 0 1 dir dir dir dir dir dir. Para establecer la dirección de la primera file del primer carácter el comando es: 0x40 (posiblemente sea el valor por defecto)
+
+La primera prueba que voy a hacer es esta:
+
+* Comando: 0x40 --> Establecer la dirección de la CGRAM (primera linea del caracter 0)
+* Dato: Poner la primera linea a 1: 0x1F
+* Comando: 0x00 --> Establecer la dirección de la DDRAM (0,0)
+* Dato: Escribir 0x00 --> Imprimir el caracter 0
+
