@@ -115,3 +115,6 @@ La primera prueba que voy a hacer es esta:
 * Comando: 0x00 --> Establecer la dirección de la DDRAM (0,0)
 * Dato: Escribir 0x00 --> Imprimir el caracter 0
 
+OK... Funciona! La CGRAM también se "autoincrementa" de forma que se comienza estableciendo la dirección 0, y luego simplemente se van enviando las líneas de los caracteres. Primero el del 0, luego el 1, luego el 2.... Cuando se han termiando de definir se establece la dirección de la DDRAM y ya se pueden escribir normalmente
+
+En el ejemplo `12_lcd_basic_8bits-print-CGRAM.ice` se han definido 3 caracteres simples y se imprimen
