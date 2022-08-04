@@ -56,7 +56,7 @@ Tomaremos como referencia el **Cronograma** de los **ciclos de escritura**, que 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-01.png)
 
-Observamos que hay muchísima información, que tenemos que procesar. La mayoría de las veces los cronogramas **NO ESTÁN A ESCALA**. Esto significa que a priori no podemos deducir si un tiempo es muy grande o pequeño en comparación con otro. Debemos mirar su valor. En la **página 49** se encuentra la **tablas* con los valores temporales del cronograma
+Observamos que hay muchísima información, que tenemos que procesar. La mayoría de las veces los cronogramas **NO ESTÁN A ESCALA**. Esto significa que a priori no podemos deducir si un tiempo es muy grande o pequeño en comparación con otro. Debemos mirar su valor. En la **página 49** se encuentra la **tabla** con los valores temporales del cronograma
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-02.png)
 
