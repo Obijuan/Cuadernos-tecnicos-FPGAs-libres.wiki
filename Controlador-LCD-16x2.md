@@ -12,6 +12,15 @@ En este cuaderno técnicos **crearemos un controlador básico desde cero**, part
 
 # Conexión física entre LCD y FPGA
 
+El LCD tiene un total de **11 pines de interfaz** con la FPGA, divididos en dos bloques
+
+* **Bus de Control**: 3 bits con las señales de control: `E`, `RS` y `RW`
+* **Bus de Datos**: 8 bits con las señales de datos: `D0` - `D7`
+
+(Picture)
+
+Además dispone de las señales de alimentación (VCC, VSS), la señal para el contraste (VO) y opcionalmente dos pines más (A, K) para activar o no la retroiluminación 
+
 # Log
 
 ## 2022-Jul-26
