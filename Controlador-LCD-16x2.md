@@ -17,9 +17,34 @@ El LCD tiene un total de **11 pines de interfaz** con la FPGA, divididos en dos 
 * **Bus de Control**: 3 bits con las señales de control: `E`, `RS` y `RW`
 * **Bus de Datos**: 8 bits con las señales de datos: `D0` - `D7`
 
-(Picture)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/conexion-01.png)
 
-Además dispone de las señales de alimentación (VCC, VSS), la señal para el contraste (VO) y opcionalmente dos pines más (A, K) para activar o no la retroiluminación 
+Además dispone de las señales de alimentación (`VCC`, `VSS`), la señal para el contraste (`VO`) y opcionalmente dos pines más (`A`, `K`) para activar o no la retroiluminación 
+
+Los datos transmitidos entre la FPGA y el LCD son de **8 bits**, a través de los 8 pines de datos (`D0` - `D7`). Sin embargo, para ahorrar pines, la comunicación se puede realizar usando sólo 4 pines (`D4` - `D7`) y dejando el resto al aire. Así, disponemos de **dos tipos de conexionado**:
+
+* **Interaz de 8 bits**: Se necesitan en total **11 pines** disponibles en la FPGA: 3 para las señales de control y 8 para los datos
+* **Interfaz de 4 bits**: Se necesitan en total **7 pines** en la FPGA: 3 para las señales de control y 4 para los datos
+
+El tipo de conexión a utilizar (8 ó 4 bits) se establece en la **fase de configuración de LCD**. En este cuaderno técnico desarrollaremos controladores para trabajar con interfaces de 4 y 8 bits
+
+# Protocolo de Comunicación entre la FPGA y LCD
+
+Una vez realizadas las **conexiónes físicias**, con todos los cables tirados, lo siguiente es **estudiar** cómo es el **protocolo de comunicación** para el envío de datos desde la FPGA al LCD (escritura), y del LCD a la FPGA (lectura)
+
+En total tenemos 3 señales de control: `E`, `RS` y `RW`
+
+El **sentido de la comunicación** lo determina la **señal RW**:
+* **Escritura**: RW=0. Los datos van de la FPGA al LCD
+* **Lectura**: RW=1. Los datos van desde el LCD a la FPGA
+
+Dentro del LCD hay **2 registros**: El **registro de datos** (DR) y el **registro de instrucción** (IR). Las **escrituras en el registro de instrucción** sirven para enviar **comandos al LCD**, como borrar la pantalla, colocar el cursor en una posición determinada, configurar el LCD, etc... Las **escrituras en el registro de datos** sirven para **imprimir caracteres** o **definir nuestros propios caracteres**
+
+La **selección del registro** a usar se hace mediante la **señal RS**:
+* **Registro de instrucción**: RS=0
+* **Registro de datos**: RS=1
+
+Por último, la **señal E** sirva para indicar el momento exacto en el que realizar la lectura/escritura del registro seleccionado. Se trata de un **pulso activo en flanco de bajada**. Esto significa que tanto la escritura como la lectura se hacen cuando llega un flanco de bajada en `E`
 
 # Log
 
