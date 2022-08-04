@@ -44,7 +44,25 @@ La **selección del registro** a usar se hace mediante la **señal RS**:
 * **Registro de instrucción**: RS=0
 * **Registro de datos**: RS=1
 
-Por último, la **señal E** sirva para indicar el momento exacto en el que realizar la lectura/escritura del registro seleccionado. Se trata de un **pulso activo en flanco de bajada**. Esto significa que tanto la escritura como la lectura se hacen cuando llega un flanco de bajada en `E`
+Por último, la **señal E** sirva para indicar el momento exacto en el que realizar la lectura/escritura del registro seleccionado. Se trata de un **pulso activo en flanco de bajada**. Esto significa que tanto la escritura como la lectura se hacen cuando llega un **flanco de bajada** en `E`
+
+## Cronograma y Temporización
+
+Lo primero que hacemos es buscar el **cronograma** de las operaciones de escritura y lectura, en la **hoja de datos**. Es necesario dedicar bastante tiempo a su estudio, hasta que lo entendamos perfectamente. El cronograma contiene la información sobre **los tiempos** de las señales, que debemos respectar para lograr una implementación correcta
+
+Si violamos alguna de estas **especificaciones**, el funcionamiento no está garantizado. Puede que en nuestro controlador funcione con un LCD concreto, pero que luego no lo haga con otros. O puede que unas veces sí, y otras no. O simplemente puede que no funcione nada. La información del cronograma **son especificaciones** del fabricante, y es nuestra **obligación** como diseñadores **respetarlas**
+
+Tomaremos como referencia el **Cronograma** de los **ciclos de escritura**, que son los más habituales. Se encuentra en la **página 58**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-01.png)
+
+Observamos que hay muchísima información, que tenemos que procesar. La mayoría de las veces los cronogramas **NO ESTÁN A ESCALA**. Esto significa que a priori no podemos deducir si un tiempo es muy grande o pequeño en comparación con otro. Debemos mirar su valor. En la **página 49** se encuentra la **tablas* con los valores temporales del cronograma
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-02.png)
+
+
+
+
 
 # Log
 
