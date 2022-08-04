@@ -1,8 +1,16 @@
+# Descripción
+
+Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de dos filas de 16 caracteres. Creación del controlador de bajo nivel desde cero
+
 # Introducción
 
-Experimentos y puesta en marcha de un display de cristal líquido (LCD) de dos filas de 16 caracteres
+Los **Displays de Cristal líquido** (LCDs) consumen muy poco y se han utilizado durante muchas décadas para mostrar información en los dispositivos electrónicos. Aunque actualmente han sido reemplazados por las pantallas OLED, que permiten mostrar gráficos en color, los LCDs todavía se usan bastante, por su sencillez, bajo consumo y bajo precio
 
-* Hoja de datos del LCD HD4478OU: [HD44780U.pdf](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/Doc/HD44780U.pdf)
+En este cuaderno técnicos **crearemos un controlador básico desde cero**, partiendo de la **hoja de datos**. La mayoría de los LCDs vienen con el **chip HD4478OU** o compatible. Nuestro primer paso será bajarnos esta hoja de datos
+
+* **Hoja de datos del LCD HD4478OU**: [HD44780U.pdf](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/Doc/HD44780U.pdf)
+
+# Conexión física entre LCD y FPGA
 
 # Log
 
