@@ -10,7 +10,7 @@ En este cuaderno técnicos **crearemos un controlador básico desde cero**, part
 
 * **Hoja de datos del LCD HD4478OU**: [HD44780U.pdf](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/Doc/HD44780U.pdf)
 
-# Conexión física entre LCD y FPGA
+# Conexión física entre el LCD y FPGA
 
 El LCD tiene un total de **11 pines de interfaz** con la FPGA, divididos en dos bloques
 
