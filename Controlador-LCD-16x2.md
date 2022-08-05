@@ -60,6 +60,28 @@ Observamos que hay muchísima información, que tenemos que procesar. La mayorí
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-02.png)
 
+En esta figura se muestra el cronograma re-hecho, añadiendo los valores de las temporizaciones (en ns). Las transiciones de las señales se han hecho "cuadradas", suponiendo que tanto los flancos de subida como de bajada son de 0ns. Su tiempo es de 20ns, según la tabla. Este tiempo se ha añadido al resto de tiempos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-03.png)
+
+La clave para entender el cronograma es recordar la definición de dos conceptos: El **tiempo de setup** y el **tiempo de hold**. Antes de escribir cualquier valor en un registro, es necesario que **permanezca estable** durante un tiempo (el tiempo de setup) y luego, tras el flanco corespondiente a su escritura, el dato debe permanecer estable durante el tiempo de hold
+
+Así, vemos que para escribir un dato en el LCD, que se hace en el **flanco de bajada de E**, es preciso que al menos esté puesto en el **bus de datos** con 245ns de antelación, y tras el flanco de bajada, debe permanecer sin cambios al menos 10ns
+
+Estos son los **valores mínimos**. No pueden ser menores, pero sí que pueden ser mayores
+
+También vemos que el periodo de la **señal E** es, al menos, de **1000ns** (1µs). Es decir, que la **frecuencia máxima** de la **señal E** es de **1Mhz**
+
+Ahora ya podemos escribir verbalmente lo que debe ocurrir para poder realizar una escritura en el LCD:
+
+* 1. Establecer el registro a escribir (señal RS). Establecer RW=0 para que sea una escritura. El datoa  escribir también se puede colocar en este instante. La señal E debe estar en reposo (0)
+* 2. Esperar un tiempo mínimo de 85ns
+* 3. Poner la señal E a 1. Y dejarla en estado alto al menos 490 ns
+* 4. Poner la señal E a 0. Dejarla en ese estado al menos 510ns (para que su periodo sea de 1000ns)
+. 5. En este momento ya se podría comenzar otro ciclo de escritura
+
+Esta secuencia **cumple con el cronograma**, pero es más sencilla de implementar. El cronograma lo podemos redibujar así:
+
 
 
 
