@@ -96,9 +96,11 @@ Como referencia partimos del **cronograma de lectura**, disponible en la **pági
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-05.png)
 
+Es muy parecido al de escritura, con algunas diferencias que comentaremos a continuación. Tampoco está a escala, por lo que no queda reflejado qué tiempos son más largos que otro. Los valores los vemos en la **tabla de la página 49**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-06.png)
 
-(Cronograma de lectura)
+TODO
 
 # Log
 
