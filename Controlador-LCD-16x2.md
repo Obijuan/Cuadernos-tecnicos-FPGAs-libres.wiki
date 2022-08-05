@@ -90,6 +90,14 @@ Basta con generar un **ciclo de E desfasado 90 grados**, donde el pulso de 500ns
 
 ### Lectura del LCD
 
+Además de enviar información desde la FPGA al LCD (escritura) también es posible lo contrario: leer desde el LCD. Con ello podemos leer el contenido de la memoria del LCD, que previamente hemos escrito. Sin embargo la principal utilidad de la lectura es **leer el flag de ocupado** (BF, Busy Flag) que nos indica cuándo está el **LCD listo** para realizar la siguiente escritura
+
+Como referencia partimos del **cronograma de lectura**, disponible en la **página 58** de la hoja de datos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-05.png)
+
+
+
 (Cronograma de lectura)
 
 # Log
