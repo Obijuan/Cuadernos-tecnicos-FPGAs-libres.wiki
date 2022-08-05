@@ -52,6 +52,8 @@ Lo primero que hacemos es buscar el **cronograma** de las operaciones de escritu
 
 Si violamos alguna de estas **especificaciones**, el funcionamiento no está garantizado. Puede que en nuestro controlador funcione con un LCD concreto, pero que luego no lo haga con otros. O puede que unas veces sí, y otras no. O simplemente puede que no funcione nada. La información del cronograma **son especificaciones** del fabricante, y es nuestra **obligación** como diseñadores **respetarlas**
 
+### Escritura en LCD
+
 Tomaremos como referencia el **Cronograma** de los **ciclos de escritura**, que son los más habituales. Se encuentra en la **página 58**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-01.png)
@@ -85,6 +87,8 @@ Esta secuencia **cumple con el cronograma**, pero es más sencilla de implementa
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-04.png)
 
 Basta con generar un **ciclo de E desfasado 90 grados**, donde el pulso de 500ns ocupa la parte central. En el comienzo hay 250ns y en la parte final otros 250ns. De esta forma **se cumplen todos los tiempos de setup y hold**. La escritura se simplifica: basta con escribir los valores de Rs,RW y el dato, y generar un **periodo** de una señal de 1Mhz, pero desfasada 90 grados
+
+### Lectura del LCD
 
 (Cronograma de lectura)
 
