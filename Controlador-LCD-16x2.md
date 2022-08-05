@@ -82,9 +82,11 @@ Ahora ya podemos escribir verbalmente lo que debe ocurrir para poder realizar un
 
 Esta secuencia **cumple con el cronograma**, pero es más sencilla de implementar. El cronograma lo podemos redibujar así:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-04.png)
 
+Basta con generar un **ciclo de E desfasado 90 grados**, donde el pulso de 500ns ocupa la parte central. En el comienzo hay 250ns y en la parte final otros 250ns. De esta forma **se cumplen todos los tiempos de setup y hold**. La escritura se simplifica: basta con escribir los valores de Rs,RW y el dato, y generar un **periodo** de una señal de 1Mhz, pero desfasada 90 grados
 
-
+(Cronograma de lectura)
 
 # Log
 
