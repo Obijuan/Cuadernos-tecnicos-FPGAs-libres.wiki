@@ -8,6 +8,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
 * [Conexión física entre el LCD y la FPGA](#conexi%C3%B3n-f%C3%ADsica-entre-el-lcd-y-la-fpga)  
 * [Protocolo de comunicación entre la FPGA y el LCD](#protocolo-de-comunicaci%C3%B3n-entre-la-fpga-y-lcd)   
   * [Cronograma y temporización](#cronograma-y-temporizaci%C3%B3n)  
+    * [Escritura en LCD](#escritura-en-lcd)  
 
 # Introducción
 
