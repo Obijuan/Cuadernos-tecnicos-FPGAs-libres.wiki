@@ -119,7 +119,15 @@ Este es el cronograma que implementaremos, en el que la **señal E** está desfa
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-08.png)
 
+## Bloque LCD-cycle
 
+Este bloque se encarga de **generar la señal E** para realizar ciclos de lectura y de escritura
+
+(Dibujo del bloque)  
+
+(Implementación)  
+
+(Cronograma)  
 
 TODO
 
