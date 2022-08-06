@@ -108,7 +108,7 @@ Observamos que el dato enviado por el LCD **NO ESTÁ LISTO** hasta que no ha pas
 
 Este es el cronograma que implementaremos, en el que la **señal E** está desfasada 90 grados. Se cumplen con las especificaciones del cronograma anterior:
 
-(Cronograma final)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-08.png)
 
 
 
