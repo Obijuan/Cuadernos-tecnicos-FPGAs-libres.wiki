@@ -100,6 +100,10 @@ Es muy parecido al de escritura, con algunas diferencias que comentaremos a cont
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-06.png)
 
+El cronograma re-hecho con los valores de los tiempos es el siguiente:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-07.png)
+
 TODO
 
 # Log
