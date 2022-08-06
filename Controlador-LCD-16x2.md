@@ -131,6 +131,11 @@ Este bloque se encarga de **generar la señal E** para realizar ciclos de lectur
 
 TODO
 
+## Research: Implementando el controlador
+
+* La implementación para un controlador de 8 bits del bloque lcd-cycle ocupa 59 bloques lógicos
+
+
 # Log
 
 ## 2022-Jul-26
