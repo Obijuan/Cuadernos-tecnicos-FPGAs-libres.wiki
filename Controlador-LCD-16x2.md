@@ -4,6 +4,9 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
 
 # Contenido
 
+* [Introducción](#introducci%C3%B3n)  
+* []()
+
 # Introducción
 
 Los **Displays de Cristal líquido** (LCDs) consumen muy poco y se han utilizado durante muchas décadas para mostrar información en los dispositivos electrónicos. Aunque actualmente han sido reemplazados por las pantallas OLED, que permiten mostrar gráficos en color, los LCDs todavía se usan bastante, por su sencillez, bajo consumo y bajo precio
