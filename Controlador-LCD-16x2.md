@@ -142,10 +142,20 @@ Esta es la medición obtenida con el **Pulse View**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-09.png)
 
-Comprobamos que efectivamente el cronograma es el esperado. La señal E está activa durante 500ns (6 ciclos), y está a 0 durante los primeros 250ns (3 ciclos) y los últimos. La señal de busy dura exactamente 1µs (el tiempo de un ciclo de lectura o escritura)
+Comprobamos que efectivamente el cronograma es el esperado. La señal `E` está activa durante **** (6 ciclos), y está a **0** durante los primeros **250ns** (3 ciclos) y los **250ns** últimos. La señal de `busy` dura exactamente **1µs** (el tiempo de un ciclo de lectura o escritura)
 
+|   | Recursos consumidos  |
+|---|---|
+| LC| 51
+
+Esta implementación ocupa 51 bloques lógicos
 
 TODO
+
+* Prueba de dos ciclos consecutivos  
+* Prueba de lectura de la señal de busy  
+* Implementación 2: 4 partes de 250ns
+  
 (Dibujo del bloque)  
 
 (Implementación)  
