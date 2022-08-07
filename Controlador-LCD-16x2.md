@@ -10,6 +10,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Cronograma y temporización](#cronograma-y-temporizaci%C3%B3n)  
     * [Escritura en LCD](#escritura-en-lcd)  
     * [Lectura del LCD](#lectura-del-lcd)
+  * [Bloque LCD-Cycle](#bloque-lcd-cycle)  
 
 # Introducción
 
