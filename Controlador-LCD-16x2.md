@@ -121,7 +121,9 @@ Este es el cronograma que implementaremos, en el que la **señal E** está desfa
 
 ## Bloque LCD-cycle
 
-Este bloque se encarga de **generar la señal E** para realizar ciclos de lectura y de escritura
+Comenzamos la implementación de nuestro controlador por el **bloque LCD-Cycle**: es el encargado de **generar la señal E** para realizar **ciclos de lectura** y de **escritura**
+
+Para implementarlo nos fijamos en la señal E de los cronogramas de lectura y escritura
 
 (Dibujo del bloque)  
 
