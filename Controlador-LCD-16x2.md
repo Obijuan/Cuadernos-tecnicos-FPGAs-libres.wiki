@@ -123,8 +123,28 @@ Este es el cronograma que implementaremos, en el que la **señal E** está desfa
 
 Comenzamos la implementación de nuestro controlador por el **bloque LCD-Cycle**: es el encargado de **generar la señal E** para realizar **ciclos de lectura** y de **escritura**
 
-Para implementarlo nos fijamos en la señal E de los cronogramas de lectura y escritura
+Para implementarlo nos fijamos en la **señal E** de los cronogramas de lectura y escritura. Comenzaremos por la **escritura**. Cuando quereamos realizar un **ciclo de escritura** tenemos que hacer que la señal E permanezca **a 0 durante 250ns**, luego se debe poner ***a 1 durante 500ns** y finalmente volver **a 0 durante otros 250ns**
 
+¿Cómo implementamos esto? La forma más fácil y directa es utilizando los bloques **Sys-delay-xN-k** que vimos en el [Cuaderno técnico 11: Señales del sistema y medición con el LEDOscopio](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.11:-Se%C3%B1ales-del-sistema.-Medici%C3%B3n-con-el-LEDOscopio)
+
+### Ejemplo 1: Primera implementación
+
+Dado que estamos haciendo una implementación para la placa **Alhambra-II**, sabemos que los tiempos de **250ns** y **500ns** se corresponden con **3** y **6 ciclos de reloj** respectivamente. Basta con colocar tres bloques encadenados 
+
+En este ejemplo se genera la señal `E` y se saca por un pin para medirlo con el analizador lógico. Además, se han añadido las señales de `busy` y `done`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-10.png)
+
+La señal `busy` nos indica que actualmente se está realizando un ciclo (de lectura o escritura) y que por tanto no se puede comenzar otro hasta que no finalice el actual. La señal `done` emite un tic cuando este ciclo ha finalizado. La señal de `start` la genera el usuario al apretar el pulsador `SW1`. La medimos también con el analizador lógico ya que es la señal que nos indica el **comienzo del ciclo**
+
+Esta es la medición obtenida con el **Pulse View**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-09.png)
+
+Comprobamos que efectivamente el cronograma es el esperado. La señal E está activa durante 500ns (6 ciclos), y está a 0 durante los primeros 250ns (3 ciclos) y los últimos. La señal de busy dura exactamente 1µs (el tiempo de un ciclo de lectura o escritura)
+
+
+TODO
 (Dibujo del bloque)  
 
 (Implementación)  
