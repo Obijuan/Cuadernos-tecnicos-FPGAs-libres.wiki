@@ -151,11 +151,10 @@ Comprobamos que efectivamente el cronograma es el esperado. La señal `E` está 
 
 Esta implementación ocupa 51 bloques lógicos
 
-TODO
-
-* Prueba de dos ciclos consecutivos  
-* Prueba de lectura de la señal de busy  
+TODO 
 * Implementación 2: 4 partes de 250ns
+* Comprobar que funciona: cronograma y busy
+* Hacer bloque LCD-cycle, con salidas up y down
   
 (Dibujo del bloque)  
 
