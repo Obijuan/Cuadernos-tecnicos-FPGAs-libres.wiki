@@ -149,11 +149,21 @@ Comprobamos que efectivamente el cronograma es el esperado. La señal `E` está 
 |---|---|
 | LC| 51
 
-Esta implementación ocupa 51 bloques lógicos
+Esta implementación ocupa **51 bloques lógicos**
+
+### Ejemplo 2: Cuatro Slots de 250ns
+
+Otra implementación similar es utilizar **4 bloques de retraso de 250ns**, que hacen un total de **1000ns**. Pero en vez de conectarlos en serie, utilizamos una **máquina de contar de 2 bits** para repetir la pausa 4 veces, generando los **4 slots de 250ns**
+
+El valor del cable `n` indica el **número de slot**. Según el valor de `n`, generamos la salida correspondiente. Así, queremos que en los **slots 1** y **2** la señal `E` esté a 1, y en los **slots 0** y **3** (inicial y final) esté a 0
+
+(Circuito del ejemplo)
+
+Además, al final del Slot 2 se genera un tic en la señal `dwn` (down) para indicar que viene el **flanco de bajada** del pulso `E`. Este tic lo usaremos en los **ciclos de lectura**
+
 
 TODO 
-* Implementación 2: 4 partes de 250ns
-* Comprobar que funciona: cronograma y busy
+* Comprobar que funciona la lectura del busy flag
 * Hacer bloque LCD-cycle, con salidas up y down
   
 (Dibujo del bloque)  
