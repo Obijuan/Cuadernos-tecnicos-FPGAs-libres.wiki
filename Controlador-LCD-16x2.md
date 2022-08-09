@@ -148,7 +148,7 @@ Comprobamos que efectivamente el cronograma es el esperado. La señal `E` está 
 
 |   | Recursos consumidos  |
 |---|---|
-| LC| 51
+| LC| 51 |
 
 Esta implementación ocupa **51 bloques lógicos**
 
@@ -162,11 +162,20 @@ El valor del cable `n` indica el **número de slot**. Según el valor de `n`, ge
 
 Además, al final del Slot 2 se genera un tic en la señal `dwn` (down) para indicar que viene el **flanco de bajada** del pulso `E`. Este tic lo usaremos en los **ciclos de lectura**
 
-(Cronograma)
+Este es el cronograma del ejemplo. Es el mismo que el del ejemplo 2, pero se ha incluido la señal `dwn`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-11.png)
+
+|   | Recursos consumidos  |
+|---|---|
+| LC| 49 |
+
+Esta implementación ocupa **49 bloques lógicos**
+
 
 TODO 
 * Comprobar que funciona la lectura del busy flag
-* Hacer bloque LCD-cycle, con salidas up y down
+* Hacer bloque LCD-cycle
   
 (Dibujo del bloque)  
 
