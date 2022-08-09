@@ -12,6 +12,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
     * [Lectura del LCD](#lectura-del-lcd)
   * [Bloque LCD-Cycle](#bloque-lcd-cycle)  
     * [Ejemplo 1: Primera implementación](#ejemplo-1-primera-implementaci%C3%B3n)  
+    * [Ejemplo 2: Cuatro Slots de 250ns](#ejemplo-2-cuatro-slots-de-250ns)  
 
 # Introducción
 
