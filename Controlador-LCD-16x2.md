@@ -172,9 +172,9 @@ Este es el cronograma del ejemplo. Es el mismo que el del ejemplo 2, pero se ha 
 
 Esta implementación ocupa **49 bloques lógicos**
 
+### Descripción del bloque
 
 TODO 
-* Comprobar que funciona la lectura del busy flag
 * Hacer bloque LCD-cycle
   
 (Dibujo del bloque)  
