@@ -176,7 +176,6 @@ Esta implementación ocupa **49 bloques lógicos**
 ### Descripción del bloque
 
 TODO 
-* Hacer bloque LCD-cycle
   
 (Dibujo del bloque)  
 
