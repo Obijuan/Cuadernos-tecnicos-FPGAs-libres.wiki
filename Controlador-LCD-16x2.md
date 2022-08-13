@@ -173,6 +173,10 @@ Este es el cronograma del ejemplo. Es el mismo que el del ejemplo 2, pero se ha 
 
 Esta implementación ocupa **49 bloques lógicos**
 
+### Ejemplo 3: Ciclos y frecuencia del sistema
+
+TODO
+
 ### Descripción del bloque
 
 TODO 
