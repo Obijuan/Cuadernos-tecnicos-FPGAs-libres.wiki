@@ -186,15 +186,17 @@ La división entre 4 es en realidad un desplazamiento de 2 bits hacia la derecha
 
 Y el **cronograma** obtenido es el esperado. Obtenemos un ciclo de 1µs
 
-(Dibujo cronograma de 12 ciclos)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-14.png)
 
-Sin embargo, ahora si ponemos por ejemplo un valor de 8 ciclos, nos aparece un nuevo cronograma en el que los slots son ahora de 2 ciclos. Este cronograma **No cumple especificaciones** (en el caso de la Alhambra II), pero se pone aquí como ejemplo de que nuestro circuito paramétrico funciona bien
+Sin embargo, ahora si ponemos por ejemplo un valor del **periodo de 8 ciclos**, nos aparece un nuevo cronograma en el que **los slots son ahora de 2 ciclos**. Este cronograma **No cumple especificaciones** (en el caso de la Alhambra II), pero se pone aquí como ejemplo de que nuestro circuito paramétrico funciona bien
 
-(Dibujo cronograma de 8 ciclos)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-14.png)
 
-(Dibujo cronograma de 4 ciclos)
+Y este sería el cronograma correspondiente a un **periodo de 4 ciclos**
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-15.png)
+
+Este circuito **está dimensionado para placas de 12Mhz**. Si se quiere utilizar para otras placas hay que usar bloques `sys-delay` de más bits, así como cambiar también el tamaño de la constante. Luego hay que asegurarse que la temporización se cumple (ciclos de E de 1µs)
 
 ### Descripción del bloque
 
