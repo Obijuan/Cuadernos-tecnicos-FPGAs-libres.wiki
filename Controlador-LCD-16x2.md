@@ -176,9 +176,11 @@ Esta implementación ocupa **49 bloques lógicos**
 
 ### Ejemplo 3: Ciclos y frecuencia del sistema
 
-El siguiente paso es especificar **el valor del periodo total en ciclos**. En el ejemplo anterior usábamos el valor T/4, siendo cada slot de 250ns. Ahora calcularemos T/4 a partir de T. Así tenemos un bloque que sólo depende de T (y no hay por qué saber que se implementa con 4 slots de T/4)
+El siguiente paso es especificar **el valor del periodo total en ciclos**. En el ejemplo anterior usábamos el valor **T/4**, siendo cada slot de **250ns**. Ahora calcularemos T/4 a partir de T. Así tenemos un bloque que sólo depende de T (y no hay por qué saber que se implementa con 4 slots de T/4)
 
-Esta operación se realiza muy fácilmente **desplazando 2 bits a la derecha** el número de ciclos. Cada desplazamiento a la derecha se corresponde con una división entre dos. Y se implementa muy fácilmente utilizando el bloque xxx de la iceswires
+Esta operación se realiza muy fácilmente **desplazando 2 bits a la derecha** el número de ciclos, o lo que es lo mismo, **dividiendo entre 4**. Se implementa utilizando el bloque `div4-uint4` de la colección iceArith:
+
+(Dibujo circuito)
 
 TODO
 
