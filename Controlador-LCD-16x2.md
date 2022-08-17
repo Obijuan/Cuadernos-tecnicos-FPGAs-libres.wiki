@@ -174,7 +174,7 @@ Este es el cronograma del ejemplo. Es el mismo que el del ejemplo 2, pero se ha 
 
 Esta implementación ocupa **49 bloques lógicos**
 
-### Ejemplo 3: Ciclos y frecuencia del sistema
+### Ejemplo 3: Periodo en ciclos
 
 El siguiente paso es especificar **el valor del periodo total en ciclos**. En el ejemplo anterior usábamos el valor **T/4**, siendo cada slot de **250ns**. Ahora calcularemos T/4 a partir de T. Así tenemos un bloque que sólo depende de T (y no hay por qué saber que se implementa con 4 slots de T/4)
 
