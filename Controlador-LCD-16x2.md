@@ -182,9 +182,9 @@ En este ejemplo partimos del valor del periodo en ciclos y lo **dividimos entre 
 
 La división entre 4 es en realidad un desplazamiento de 2 bits hacia la derecha. Se implementa utilizando el bloque `div4-uint4` de la colección iceArith
 
-(Dibujo circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-13.png)
 
-Y el cronograma obtenido es el esperado:
+Y el **cronograma** obtenido es el esperado. Obtenemos un ciclo de 1µs
 
 (Dibujo cronograma de 12 ciclos)
 
