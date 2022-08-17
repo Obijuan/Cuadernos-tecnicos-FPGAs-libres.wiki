@@ -176,11 +176,23 @@ Esta implementación ocupa **49 bloques lógicos**
 
 ### Ejemplo 3: Periodo en ciclos
 
-El siguiente paso es especificar **el valor del periodo total en ciclos**. En el ejemplo anterior usábamos el valor **T/4**, siendo cada slot de **250ns**. Ahora calcularemos T/4 a partir de T. Así tenemos un bloque que sólo depende de T (y no hay por qué saber que se implementa con 4 slots de T/4)
+El siguiente paso es especificar **el valor del periodo total en ciclos**. Este valor depende de la **frecuencia del sistema** de cada placa. En el caso de la Alhambra-II, como la frecuencia es de 12Mhz, necesitamos 12 ciclos (1µs * 12Mhz = 12). Pero si tuviésemos una placa, de por ejemplo 24Mhz, necesitaríamos 24 ciclos para tener el mismo periodo de 1µs
 
-Esta operación se realiza muy fácilmente **desplazando 2 bits a la derecha** el número de ciclos, o lo que es lo mismo, **dividiendo entre 4**. Se implementa utilizando el bloque `div4-uint4` de la colección iceArith:
+En este ejemplo partimos del valor del periodo en ciclos y lo **dividimos entre 4** para obtener la duración de los 4 slots. En nuestro ejemplo como el periodo es de 12 ciclos (1µs), los slots son de 3 ciclos (250ns)
+
+La división entre 4 es en realidad un desplazamiento de 2 bits hacia la derecha. Se implementa utilizando el bloque `div4-uint4` de la colección iceArith
 
 (Dibujo circuito)
+
+Y el cronograma obtenido es el esperado:
+
+(Dibujo cronograma de 12 ciclos)
+
+Sin embargo, ahora si ponemos por ejemplo un valor de 8 ciclos, nos aparece un nuevo cronograma en el que los slots son ahora de 2 ciclos. Este cronograma **No cumple especificaciones** (en el caso de la Alhambra II), pero se pone aquí como ejemplo de que nuestro circuito paramétrico funciona bien
+
+(Dibujo cronograma de 8 ciclos)
+
+(Dibujo cronograma de 4 ciclos)
 
 TODO
 
