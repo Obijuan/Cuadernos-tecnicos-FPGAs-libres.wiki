@@ -219,6 +219,16 @@ La **implementación** es la mostrada en el **ejemplo 3**
 
 ### Ejemplo 4: Probando el bloque LCD-cycle
 
+En este ejemplo se prueba el bloque `LCD-cycle` con el analizador lógico, para una tarjeta Alhambra-II, que necesita 12 ciclos de reloj del sistema para generar 1µs
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-02.png)
+
+El cronograma generado es el mismo mostrado en los ejemplos anteriores
+
+## Bloque LCD-cycle-ns
+
+Para hacer más sencilla la utilización del bloque **LCD-cycle**, creamos el bloque `ns` de la colección **iceSignal** que calcula el número de ciclos de reloj necesarios para obtener el tiempo en ns indicado. Para el caso del LCD este tiempo es de **1000ns**
+
 TODO
 
 ## Research: Implementando el controlador
