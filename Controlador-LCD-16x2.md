@@ -215,6 +215,8 @@ La señal `E` se conecta directamente a la entrada E del LCD. La señal `down` e
 
 Finalmente, la señal `done` emite un tic cuando ha finalizado el ciclo completo de acceso. Es decir, que se ha generado un pulso en E y ha transcurrido un total de 1µs desde el comienzo
 
+La **implementación** es la mostrada en el **ejemplo 3**
+
 ### Ejemplo 4: Probando el bloque LCD-cycle
 
 TODO
