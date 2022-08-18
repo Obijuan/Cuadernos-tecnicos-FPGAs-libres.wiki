@@ -15,6 +15,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
     * [Ejemplo 2: Cuatro Slots de 250ns](#ejemplo-2-cuatro-slots-de-250ns)  
     * [Ejemplo 3: Periodo en ciclos](#ejemplo-3-periodo-en-ciclos)  
     * [Descripción del bloque](#descripci%C3%B3n-del-bloque)  
+    * [Ejemplo 4: Probando el bloque LCD-cycle](#ejemplo-4-probando-el-bloque-lcd-cycle)  
 
 # Introducción
 
