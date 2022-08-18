@@ -200,13 +200,21 @@ Este circuito **está dimensionado para placas de 12Mhz**. Si se quiere utilizar
 
 ### Descripción del bloque
 
-TODO 
-  
-(Dibujo del bloque)  
+El bloque **LCD-write** es el encargado de **generar la señal E** para relizar tanto ciclos de lectura como escritura en el LCD. Este bloque es la base para la implementación de los bloques de niveles superiores, y sirve tanto para los LCDs con **interfaces de 4-bits** como **de 8-bits**
 
-(Implementación)  
+En esta figura se muestran todas sus entradas y salidas:
 
-(Cronograma)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-01.png)
+
+Para que sirva para FPGAs con cualquier frecuencia de reloj del sistema, por la entrada `T_cyc` hay que introducir el número de ciclos del sistema necesarios para conseguir un ciclo de 1000ns (1µs). Para el caso de la tarjeta **Alhambra-II**, como tiene un reloj de **12Mhz** se necesitan 12 ciclos
+
+La entrada `start` arranca el ciclo de acceso. La señal `busy` está activa durante todo el ciclo de acceso. Su duración debe ser siempre **superior o igual a 1000ns**. Por ello, en caso de usarse una placa diferente a la Alhambra-II, deberá comprobarse con el analizador lógico que se cumple este requisito (o de lo contrario se están violando las especificaciones del LCD y no nos funcionará)
+
+La señal `E` se conecta directamente a la entrada E del LCD. La señal `down` emite un tic cuando hay un flanco de bajada en E. Se utiliza por los bloques supriores para relizar la lectura de datos del LCD (opcional).
+
+Finalmente, la señal `done` emite un tic cuando ha finalizado el ciclo completo de acceso. Es decir, que se ha generado un pulso en E y ha transcurrido un total de 1µs desde el comienzo
+
+### Ejemplo 4: Probando el bloque LCD-cycle
 
 TODO
 
