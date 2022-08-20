@@ -228,13 +228,23 @@ El cronograma generado es el mismo mostrado en los ejemplos anteriores
 
 ## Bloque LCD-cycle-ns
 
-Para hacer más sencilla la utilización del bloque **LCD-cycle**, creamos el bloque `ns` de la colección **iceSignal** que calcula el número de ciclos de reloj necesarios para obtener el tiempo en ns indicado. Para el caso del LCD este tiempo es de **1000ns**
+Para hacer más sencilla la utilización del bloque **LCD-cycle**, usamos el bloque `ns` de la colección **iceSignal** que calcula el número de ciclos de reloj necesarios para obtener el tiempo en ns indicado. Para el caso del LCD este tiempo es de **1000ns**. Ahora, en vez de trabajar en ciclos, lo hacemos en *ns*. **Los ciclos se calculan automáticamente** en función del **periodo en ns** y de la **frecuencia del reloj del sistema en Hz**
+
+### Ejemplo 5: Periodo en ns
+
+Este ejemplo es el mismo que el 4, pero usando el bloque `ns` y pasando como parámetros la **frecuencia del reloj** y el **periodo para E**. Como es para la tarjeta **Alhambra-II**, utilizamos un valor de **12_000_000 Hz** para la frecuencia del sistema
+
+(Dibujo)  
+
+### Descripción del bloque
+
+(TODO)
+
+### Ejemplo 6: Probando el bloque LCD-cycle-ns
+
+(TODO)
 
 TODO
-
-## Research: Implementando el controlador
-
-* La implementación para un controlador de 8 bits del bloque lcd-cycle ocupa 59 bloques lógicos
 
 
 # Log
