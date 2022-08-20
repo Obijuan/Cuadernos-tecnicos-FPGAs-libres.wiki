@@ -235,7 +235,11 @@ Para hacer más sencilla la utilización del bloque **LCD-cycle**, usamos el blo
 
 Este ejemplo es el mismo que el 4, pero usando el bloque `ns` y pasando como parámetros la **frecuencia del reloj** y el **periodo para E**. Como es para la tarjeta **Alhambra-II**, utilizamos un valor de **12_000_000 Hz** para la frecuencia del sistema
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-03.png)
+
+El parámetro del periodo para E es **el valor objetivo**. El valor real obtenido puede ser diferente. En el caso de un valor de 1000ns para la frecuencia de 12Mhz, las cuentas salen exactas (12 ciclos) y se obtiene el mismo valor que el objetivo. Pero por ejemplo si se especifica una frecuencia de 800ns, se obtendrá una frecuencia real de 666ns (Los ciclos necesarios son 9.6, que se redondean a 10. Y luego se dividen entre 4 para obtener los cilos del slot: 2.5. Pero la división es entera por lo que el valor final del periodo del slot es 2, lo que da un periodo final de 2*4 = 8 ciclos, que equivale a un periodo de 666.6ns)
+
+Si se usa una placa diferente a la Alhambra-II, hay que realizar mediciones para asegurar que el periodo de E salga mayor o igual a 1000ns
 
 ### Descripción del bloque
 
