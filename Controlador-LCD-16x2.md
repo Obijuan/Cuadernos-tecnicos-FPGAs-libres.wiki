@@ -248,9 +248,11 @@ Si se usa una placa diferente a la Alhambra-II, hay que realizar mediciones para
 
 ### Ejemplo 6: Probando el bloque LCD-cycle-ns
 
-(TODO)
+En este ejemplo se usa el bloque `LCD-cycle-ns` directamente, y se miden sus salidas con un analizador lógico. Como se está probando en la placa Alhambra-II, no hay que introducir ningún parámetro porque se usan los valores por defecto (Periodo de E de 1000ns, y frecuencia del reloj de 12Mhz)
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-04.png)
+
+El cronograma es el mismo que en los ejemplos anteriores
 
 
 # Log
