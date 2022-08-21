@@ -244,7 +244,15 @@ Si se usa una placa diferente a la Alhambra-II, hay que realizar mediciones para
 
 ### Descripción del bloque
 
-(TODO)
+El bloque `LCD-cycle-ns` es muy parecido al `LCD-cycle` pero tiene **2 parámetros** de entrada:
+* **Fsys**: Frecuencia del reloj del sistema, en Hz. El valor por defecto es de 12_000_000Hz (12Mhz)
+* **TEns**: Valor objetivo para el periodo de la señal E, en **nanosegundos** (ns). El valor por defecto es de 1000ns
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-05.png)
+
+El parámetro `TEns` típicamente no se modificará, salvo que se esté usando un LCD que tenga unas características diferentes (un valor de 1000ns debería funcionar para la mayoría)
+
+El parámetro `Fsys` sólo se establece si la placa usada tiene una frecuencia de reloj del sistema diferente a 12Mhz
 
 ### Ejemplo 6: Probando el bloque LCD-cycle-ns
 
