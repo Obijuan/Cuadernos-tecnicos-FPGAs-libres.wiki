@@ -286,6 +286,14 @@ Los que tienen interfaz de 8 bits son más rápiodos, pero consumen más pines d
 
 Estos controladores son los **más sencillos**, pero también son **más lentos**. Cada vez que se escribe un comando o un dato, se espera el tiempo máximo para garantizar que se ha escrito antes de escribir el siguiente. Se utiliza un **tiempo de espera fijo**, que es igual al del comando que más tarda.
 
+Lo que más tarda es el primer comando de inicialización del display (4.1ms). Así que, de momento, utilizaremos un valor conservador de 5ms. Cada vez que se imprime un carácter o se ejecuta un comando se espera 5ms
+
+Nuestro controlador, por tanto, tardará 5ms por instrucción/dato. Pasado ese tiempo estará disponible para realizar la siguiente escritura
+
+#### Interfaz de 8 bits
+
+
+
 
 
 
