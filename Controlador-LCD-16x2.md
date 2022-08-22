@@ -263,6 +263,32 @@ En este ejemplo se usa el bloque `LCD-cycle-ns` directamente, y se miden sus sal
 
 El cronograma es el mismo que en los ejemplos anteriores
 
+# Research
+
+## Controladores de nivel 1
+
+Los displays LCD se usan fundamentalmente para escribir información en ellos. Es posible también leer información de su memoria, pero no es una operación frecuente. Así que diseñaremos controladores de SOLO ESCRITURA: Bien para escribir caracteres o bien comandos
+
+Los controladores los agrupamos en dos categorías: en bucle abierto y en bucle cerrado. Y cada uno de ellos, a su vez, tienen una interfaz de datos con el LCD de 8 ó 4 bits: Por tanto tenermos 4 controladores de nivel 1
+
+* Controladores en bucle abierto
+  * Interfaz de 8 bits
+  * INterfaz de 4 bits
+* Controladores en bucle cerrado
+  * Interrfaz de 8 bits
+  * Interfaz de 4 bits
+
+Los controladores en bucle abierto son más sencillos (ocupan menos recursos), pero son más lentos. Por el contrario los controladores en bucle cerrado son más rápidos, pero consumen más recursos.
+
+Los que tienen interfaz de 8 bits son más rápiodos, pero consumen más pines de la FPGA. Los de interfaz de 4 bits son más lentos, pero consumen menos pines de la FPGA
+
+### Controladores en bucle abierto
+
+Estos controladores son los **más sencillos**, pero también son **más lentos**. Cada vez que se escribe un comando o un dato, se espera el tiempo máximo para garantizar que se ha escrito antes de escribir el siguiente. Se utiliza un **tiempo de espera fijo**, que es igual al del comando que más tarda.
+
+
+
+
 
 # Log
 
