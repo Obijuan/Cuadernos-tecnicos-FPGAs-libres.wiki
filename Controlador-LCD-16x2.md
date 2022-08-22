@@ -292,6 +292,8 @@ Nuestro controlador, por tanto, tardará 5ms por instrucción/dato. Pasado ese t
 
 #### Interfaz de 8 bits
 
+Este es el controlador más sencillo. Basta con utilizar el bloque LCD-write-ns seguido de una pausa de 5ms. Con ello tenemos el controlador básico de escritura
+
 
 
 
