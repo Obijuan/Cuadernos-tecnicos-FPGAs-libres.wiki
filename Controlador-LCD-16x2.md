@@ -302,7 +302,7 @@ El **controlador más sencillo** de nivel 1 es el de **bucle abierto** e **inter
 
 El LCD, una vez alimentado, hay que inicializarlo para poder usarlo. Esto se hace enviando una serie de **comandos**. Dado que inicialmente el LCD puede funcionar con una interfaz de 8 ó 4 bits, los 3 primeros comandos son especiales: Hay que escribir el **valor 0x3** en los 4 bits de mayor peso del LCD
 
-Los detalles se encuentran en las **figuras 23** y ****24 de la hoja de datos, en las **páginas 45** y **46**
+Los detalles se encuentran en las **figuras 23** y **24** de la hoja de datos, en las **páginas 45** y **46**
 
 En este apartado iremos poco a poco construyendo ejemplos para inicializar y utilizar el LCD usando el bloque `LCD-cycle-ns`
 
