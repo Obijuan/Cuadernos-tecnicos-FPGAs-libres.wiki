@@ -297,7 +297,11 @@ Todos estos controladores los denominamos **de nivel 1**, ya que se apoyan en el
 
 El **controlador más sencillo** de nivel 1 es el de **bucle abierto** e **interfaz de 8 bits**
 
-## Controlador en Bucle abierto de 8 bits
+# Inicialización del LCD
+
+TODO
+
+# Controlador en Bucle abierto de 8 bits
 
 Este es el controlador más sencillo. Basta con utilizar el bloque LCD-write-ns seguido de una pausa de 5ms. Con ello tenemos el controlador básico de escritura
 
