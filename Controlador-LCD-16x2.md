@@ -263,41 +263,45 @@ En este ejemplo se usa el bloque `LCD-cycle-ns` directamente, y se miden sus sal
 
 El cronograma es el mismo que en los ejemplos anteriores
 
-# Research
+# Familia de controladores
 
-## Controladores de nivel 1
+Aunque también es posible leer información de la memoria del LCD, lo utilizaremos como un periférico **exclusivamente de salida**, por lo que los controladores sólo realizarán la escritura. Y son por tanto, similares a otros controladores de escritura, como el del puerto serie
 
-Los displays LCD se usan fundamentalmente para escribir información en ellos. Es posible también leer información de su memoria, pero no es una operación frecuente. Así que diseñaremos controladores de SOLO ESCRITURA: Bien para escribir caracteres o bien comandos
+En total hay **4 familias de controladores**, agrupadas por dos criterios: Interfaz de datos y feedback
 
-Los controladores los agrupamos en dos categorías: en bucle abierto y en bucle cerrado. Y cada uno de ellos, a su vez, tienen una interfaz de datos con el LCD de 8 ó 4 bits: Por tanto tenermos 4 controladores de nivel 1
+Según el **feedback**, los controladores pueden ser en **Bucle abierto** o **Bucle cerrado**. Según la interfaz los tenemos de 8 y 4 bits
 
-* Controladores en bucle abierto
-  * Interfaz de 8 bits
-  * INterfaz de 4 bits
-* Controladores en bucle cerrado
-  * Interrfaz de 8 bits
-  * Interfaz de 4 bits
+* **Controladores en bucle abierto**: Tras la escritura de datos/commandos en el LCD se espera un **tiempo fijo** para garantizar que se queda libre antes de escribir el siguiente dato. Son los controladores más sencillos, pero son más lentos. Se elige como tiempo de espera el del comando más lento
+* **Controladores en bucle cerrado**: Se lee el **flag de ocupado** (busy flag) del LCD para determinar si se puede escribir o no. Estos controladores son más complejos y consumen más recursos, pero son más rápidos
+* **Interfaz de 8 bits**: Se envía el dato al LCD usando los 8 pines de datos. Son más sencillos y más rápidos, pero se consumen más pines
+* **Interfaz de 8 bits**: Se envía el dato al LCD usando 4 pines de datos. Son más complejos y más lentos, pero consumen menos pines
 
-Los controladores en bucle abierto son más sencillos (ocupan menos recursos), pero son más lentos. Por el contrario los controladores en bucle cerrado son más rápidos, pero consumen más recursos.
+Las **entradas** de los controladores son:
+* `rs`: Indica si escribimos un dato o un comando
+* `dataw[7:0]`: Dato a escribir en el LCD (siempre es de 8 bits)
+* `write`: Tic que realiza la escritura
 
-Los que tienen interfaz de 8 bits son más rápiodos, pero consumen más pines de la FPGA. Los de interfaz de 4 bits son más lentos, pero consumen menos pines de la FPGA
+Las **salidas** son:
+* `rs`: Señal rs del LCD
+* `rw`: Señal rw del LCD
+* `E`: Señal E del LCD
+* `dat[]`: Bus de datos del LCD (será de 8 ó 4 bits según el tipo de interfaz configurado)
+* `busy`: Indica que el controlador del LCD está ocupado escribiendo el DATO. Mientras busy esté a 1 NO se puede realizar ninguna otra escritura
+* `done`: Escritura en el LCD completada
 
-### Controladores en bucle abierto
+(TODO: Dibujo del controlador genérico)
 
-Estos controladores son los **más sencillos**, pero también son **más lentos**. Cada vez que se escribe un comando o un dato, se espera el tiempo máximo para garantizar que se ha escrito antes de escribir el siguiente. Se utiliza un **tiempo de espera fijo**, que es igual al del comando que más tarda.
+Todos estos controladores los denominamos **de nivel 1**, ya que se apoyan en el del nivel 0 (LCD-cycle). El de nivel 0 se encarga de la temporización de los ciclos de lectura/escritura. El de nivel 1 de la temporización a nivel de comandos/datos, y con él ya podemos manejar el LCD
 
-Lo que más tarda es el primer comando de inicialización del display (4.1ms). Así que, de momento, utilizaremos un valor conservador de 5ms. Cada vez que se imprime un carácter o se ejecuta un comando se espera 5ms
+El **controlador más sencillo** de nivel 1 es el de **bucle abierto** e **interfaz de 8 bits**
 
-Nuestro controlador, por tanto, tardará 5ms por instrucción/dato. Pasado ese tiempo estará disponible para realizar la siguiente escritura
-
-#### Interfaz de 8 bits
+## Controlador en Bucle abierto de 8 bits
 
 Este es el controlador más sencillo. Basta con utilizar el bloque LCD-write-ns seguido de una pausa de 5ms. Con ello tenemos el controlador básico de escritura
 
+# Research
 
-
-
-
+## Controladores de nivel 1
 
 
 # Log
