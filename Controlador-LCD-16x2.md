@@ -22,6 +22,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
     * [Ejemplo 6: Probando el bloque LCD-cycle-ns](#ejemplo-6-probando-el-bloque-lcd-cycle-ns)  
 * [Familia de controladores](#familia-de-controladores)  
 * [Inicialización del LCD](#inicializaci%C3%B3n-del-lcd)  
+  * [LCD con Interfaz de 8 bits](#lcd-con-interfaz-de-8-bits)  
 * [Controlador en bucle abierto de 8 bits](#controlador-en-bucle-abierto-de-8-bits)  
 
 # Introducción
