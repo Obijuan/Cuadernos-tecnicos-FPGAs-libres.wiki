@@ -315,6 +315,10 @@ Tras ellos hay que enviar el **comando de configuración** del LCD para una **in
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-01.png)
 
+Por defecto, si partimos de un LCD apagado, lo encendemos y lo configuramos enviando los comandos anteriores, sólo veremos una pantalla en blanco. Para comprobar que funciona vamos a usar el comando **display control**
+
+(Dibujo)
+
 ### Ejemplo 7: Inicialización manual a 8 bits
 
 
