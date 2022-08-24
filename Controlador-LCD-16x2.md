@@ -313,7 +313,7 @@ Primero hay que enviar los 3 primeros comandos que tiene el valor 0x3 en los  4 
 
 Tras ellos hay que enviar el **comando de configuración** del LCD para una **interfaz de 8 bits** y dos líneas: `0x38`. Es el **comando Function set**:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-01.png)
 
 ### Ejemplo 7: Inicialización manual a 8 bits
 
