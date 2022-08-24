@@ -328,6 +328,24 @@ Para enviar esos 5 comandos debemos poner `rs` a 0. La manera más sencilla de e
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-03.png)
 
+La secuencia que se ve en el LCD es la mostrada en esta figura
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-04.png)
+
+Inicialmente el LCD está apagado (sin alimentación). Esto se consigue quitando el cable USB de la Alhambra II. Al alimentar el LCD (conectar la Alhambra por el USB) se enciende y se muestra la primera línea con 16 caracteres negros
+
+En los LEDs se muestra el siguiente comando a enviar cuando se apriete el pulsador `SW1`
+
+Al apretar el pulsador **3 veces** se envían los tres comandos 0x30. El LCD no cambia: se sigue viendo igual que antes
+
+Ahora volvemos a apretar el pulsador SW1 para enviar el comando 0x38. El LCD se configura con una interfaz de 8 bits y la primera línea se apaga. El LCD está encendido pero la pantalla está en blanco
+
+Por último volvemos a pulsar el botón SW1 para enviar el **comando 0x0F**. Se mostrará el cursor parpadeante en la primera posición de la pantalla (Esquina superior izquierda)
+
+**¡El LCD está inicializado y listo para funcionar!**
+
+Esta secuencia es siempre la misma si se parte del LCD apagado. 
+
 TODO
 
 # Controlador en Bucle abierto de 8 bits
