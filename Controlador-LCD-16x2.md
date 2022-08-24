@@ -340,11 +340,15 @@ Al apretar el pulsador **3 veces** se envían los tres comandos 0x30. El LCD no 
 
 Ahora volvemos a apretar el pulsador SW1 para enviar el comando 0x38. El LCD se configura con una interfaz de 8 bits y la primera línea se apaga. El LCD está encendido pero la pantalla está en blanco
 
-Por último volvemos a pulsar el botón SW1 para enviar el **comando 0x0F**. Se mostrará el cursor parpadeante en la primera posición de la pantalla (Esquina superior izquierda)
+Por último volvemos a pulsar el botón SW1 para enviar el **comando 0x0F**. Se mostrará el cursor parpadeante en la primera posición de la pantalla (Esquina superior izquierda). En esta animación se muestra el cursor parpadeando
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-05.gif)
 
 **¡El LCD está inicializado y listo para funcionar!**
 
-Esta secuencia es siempre la misma si se parte del LCD apagado. 
+Esta secuencia es siempre la misma si se parte del LCD apagado. Si una vez inicializado se hace un **reset de la FPGA** y se vuelve a **inicializar el LCD**, la secuencia cambia:
+
+(Dibujo)
 
 TODO
 
