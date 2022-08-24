@@ -371,8 +371,7 @@ El **circuito** es el siguiente:
 
 Ahora, una vez que el cursor está parpadeando, si apretamos el pulsador (la sexta vez desde el encendido del LCD), aparecerá la letra 'A' en la primera posición. Cada vez que se vuelva a apretar el pulsador SW1, aparecerá una nueva 'A' justo a continuación de la otra
 
-(Dibujo Inicialización)  
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-08.png)
 
 
 TODO
