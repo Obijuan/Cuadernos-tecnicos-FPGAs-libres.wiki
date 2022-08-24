@@ -382,7 +382,9 @@ Al apretar el botón de reset el cursor avanza dos posiciones. Al apretar el pul
 
 ### Ejemplo 9: Inicialización manual y completa, e impresión del carácter 'A'
 
-En este circuito se realiza la inicialización completa, de forma manual. TODO
+En este circuito se realiza la **inicialización completa**, de forma manual. Hay que añadir más comandos, para lograr que bien tras la alimentación o bien mediante el reset de la FPGA el LCD comience siempre en el mismo estado
+
+TODO
 
 # Controlador en Bucle abierto de 8 bits
 
