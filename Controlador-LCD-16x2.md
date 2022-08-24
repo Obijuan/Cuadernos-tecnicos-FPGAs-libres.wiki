@@ -321,6 +321,11 @@ Por defecto, si partimos de un LCD apagado, lo encendemos y lo configuramos envi
 
 ### Ejemplo 7: Inicialización manual a 8 bits
 
+Como primer ejemplo, haremos un circuito para inicializar el LCD a 8 bits manualmente. Debemos enviar los comandos: `0x30, 0x30, 0x30, 0x38`. Para comprobar lo que va ocurriendo, cada comando se envía manualmente al apretar el pulsador `SW1`. Además, enviaremos el comando `0x0F` para hacer parpadear el LED, y verificar que el LCD está funcionando
+
+Para enviar esos 5 comandos debemos poner `rs` a 0. La manera más sencilla de enviarlos secuencialmente es conectando 5 registros en cascada, cada uno inicializado con un comando. Las entradas de `load` de estos registros están conectadas al pulsador
+
+(Dibujo circuito)  
 
 TODO
 
