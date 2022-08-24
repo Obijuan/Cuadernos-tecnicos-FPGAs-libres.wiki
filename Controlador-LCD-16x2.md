@@ -348,7 +348,17 @@ Por último volvemos a pulsar el botón SW1 para enviar el **comando 0x0F**. Se 
 
 Esta secuencia es siempre la misma si se parte del LCD apagado. Si una vez inicializado se hace un **reset de la FPGA** y se vuelve a **inicializar el LCD**, la secuencia cambia:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-06.png)
+
+Al hacer reset de la FPGA los pines pasan a Alta impedancia y se producen pulsos espúreos en el LCD (la señal E cambia) por lo que el LCD lo interpreta como una escritura, y avanza el cursor. La FPGA se ha inicializado, pero NO el LCD (porque no se le ha quitado la alimentación). En estas condiciones, al apretar el pulsador SW1 una vez, el LCD recibe el comando 0x30 y la línea superior se pone en negro (aunque se puede seguir viendo cómo parpadea el cursor)
+
+Al apretar el pulsador 2 veces más, se vuelve a enviar el comando 0x30, y no ocurre nada nuevo. Al apretarlo la cuarta vez, el display se configura nuevamente para 8 bits, la línea superior deja de estar negra y se vuelve a ver el cursor parpadeando. Al apretar la quinta vez no ocurre nada (ya que el LCD sigue configurado igual que inicialmente: display on, cursor on y parpadeo on)
+
+**La secuencia de inicialización completa** debe incluir comandos para limpiar el LCD y llevarlo a su posición orignal, de forma que el LCD esté siempre en el mismo estado, independientemente de si la inicialización ha sido tras encenderlo o bien porque se ha hecho un reset de la FPGA
+
+De momento usaremos esta mini-secuencia para comprobar de forma fácil si el LCD funciona o no
+
+### Ejemplo 8: Inicialización manual e impresión del carácter 'A'
 
 TODO
 
