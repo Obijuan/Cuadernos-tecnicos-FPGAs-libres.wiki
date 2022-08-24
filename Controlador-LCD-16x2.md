@@ -326,7 +326,7 @@ Como primer ejemplo, haremos un circuito para inicializar el LCD a 8 bits manual
 
 Para enviar esos 5 comandos debemos poner `rs` a 0. La manera más sencilla de enviarlos secuencialmente es conectando 5 registros en cascada, cada uno inicializado con un comando. Las entradas de `load` de estos registros están conectadas al pulsador
 
-(Dibujo circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-03.png)
 
 TODO
 
