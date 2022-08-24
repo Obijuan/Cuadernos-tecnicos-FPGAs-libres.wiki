@@ -377,7 +377,11 @@ Si en este estado inicializamos la FPGA (botón de reset de la Alhambra II), la 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-09.png)
 
-Al apretar el botón de reset el cursor avanza dos posiciones. Al apretar el pulsador SW1 la primera línea se pone oscura. Al apretar dos veces SW1 vuelve a aprecer lo que había antes. Al enviar los comandos 0x38 y 0x0F se queda igual. Y finalmente al apretarlo la sexta vez se imprime una nueva letra 'A'
+Al apretar el botón de reset el cursor avanza dos posiciones. Al apretar el pulsador SW1 la primera línea se pone oscura. Al apretar dos veces SW1 vuelve a aparecer lo que había antes. Al enviar los comandos 0x38 y 0x0F se queda igual. Y finalmente al apretarlo la sexta vez se imprime una nueva letra 'A'
+
+### Ejemplo 9: Inicialización manual y completa, e impresión del carácter 'A'
+
+En este circuito se realiza la inicialización completa, de forma manual. TODO
 
 # Controlador en Bucle abierto de 8 bits
 
