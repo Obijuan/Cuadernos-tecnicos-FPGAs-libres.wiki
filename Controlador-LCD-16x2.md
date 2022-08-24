@@ -360,6 +360,20 @@ De momento usaremos esta mini-secuencia para comprobar de forma fácil si el LCD
 
 ### Ejemplo 8: Inicialización manual e impresión del carácter 'A'
 
+Para comprobar que la inicialización desde 0 funciona correctamente, vamos a imprimir el carácter 'A'. Para ello hay que poner la señal `rs` a 1 y enviar por el bus de datos el carácter ASCII 'A'
+
+En este nuevo circuito, la señal `rs` está a 0 durante los primeros **5 comandos** y luego debe ponerse a **1**. Hay una manera muy sencilla de hacerlo: colocando **5 biestables DFF en serie**, y un bit a 1 al final
+
+El **circuito** es el siguiente:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-07.png)
+
+Ahora, una vez que el cursor está parpadeando, si apretamos el pulsador (la sexta vez desde el encendido del LCD), aparecerá la letra 'A' en la primera posición. Cada vez que se vuelva a apretar el pulsador SW1, aparecerá una nueva 'A' justo a continuación de la otra
+
+(Dibujo Inicialización)  
+
+
+
 TODO
 
 # Controlador en Bucle abierto de 8 bits
