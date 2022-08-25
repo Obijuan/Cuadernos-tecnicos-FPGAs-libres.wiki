@@ -439,6 +439,22 @@ Este circuito nos sirve de base para **probar nuevos comandos**, o escribir mens
 
 ## LCD con interfaz de 4 bits
 
+La **interfaz de 4 bits** nos permite utilizar el LCD usando **7 pines de la FPGA** en lugar 11. La diferencia a nivel de manejo está en la inicialización,que es ligeramente diferente, y los comandos hay que enviarlos en dos partes de 4 bits: **Primero los 4-bits de mayor peso** y luego **los 4 bits de menor**
+
+Para las pruebas usaremos **dos montajes**. Uno es el mismo que para 8 bits: **LCD amarillo**, conectado a 8 bits, pero SOLO utilizaremos 4 bits de datos. Este montaje nos permite probar tanto los ejemplos para 8 bits como los de 4 bits sin cambiar cables:
+
+(Dibujo)
+
+El otro es la **LCD Shield** conectada a la Alhambra II
+
+(Dibujo)
+
+En esta figura se muestran los pines usados en uno y otro montaje. Los circuitos de ejemplo serán los mismos para ambos montajes, sólo cambiando la asignación de los pines:
+
+(Dibujo)
+
+
+
 TODO
 
 # Controlador en Bucle abierto de 8 bits
