@@ -467,7 +467,7 @@ A partir de este momento el resto de comandos hay que enviarlos en grupos de **d
 
 Tras pulsar el botón SW1 8 veces se puede ver el cursor parpadeando. Esto funciona para los **dos montajes**:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-19-ejemplo-12-resultado.png)
 
 TODO
 
