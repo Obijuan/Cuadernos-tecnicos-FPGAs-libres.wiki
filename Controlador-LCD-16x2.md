@@ -472,6 +472,14 @@ Tras pulsar el botón SW1 8 veces se puede ver el cursor parpadeando. Esto funci
 
 ### Ejemplo 13: Inicialización manual e impresión del carácter 'D'
 
+Para comprobar si la inicialización es correcta, y que el LCD está funcionando con normalidad, hay que comprobar que se imprimen caracteres. Por ello, hay que variar la señal `rs`. Inicialmente a 0. Una vez enviados todos los *nibbles* de configuración hay que poner `rs` a 1 para imprimir un carácter
+
+Por ello hay que **encadenar 8 biestables D**, que producen un 0 en `rs` en las 8 primeras pulsaciones, y a partir de ahí llegarán los 1s
+
+(Dibujo)
+
+
+
 TODO
 
 # Controlador en Bucle abierto de 8 bits
