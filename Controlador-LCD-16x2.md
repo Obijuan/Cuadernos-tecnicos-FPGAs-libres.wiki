@@ -403,6 +403,24 @@ Si ahora se resetea la FPGA y se repite el proceso, el resultado será el mismo.
 
 ### Ejemplo 10: Inicialización manual e impresión desde memoria
 
+El circuito se puede simplificar si los comandos/datos los almacenamos en **una memoria** en vez de en registros aislados. Utilizamos una **tabla de 16 posiciones de 9 bits**. El bit más significativo de estos 9 bits se corresponde con `rs`: es el bit que indica si se trata de un comando o de un dato. Los 8 bits menos significativos contienen el comando/dato
+
+Usamos un contador para referenciar la instrucción actual. Cada vez que se aprieta el pulsador se escribe el comando actual y se incrementa el contador
+
+(Circuito)
+
+En la memoria situamos todos los comandos de inicialización, así como los datos a imprimir en el LCD. En este ejemplo se imprimen los caracteres: "ABC". Como el proceso es **manual**, hay que apretar el pulsador `SW1` 10 veces
+
+Cuando la siguiente instrucción sea la número 10, el pulsador se bloquea, y las sucesivas pulsaciones NO TENDRÁN EFECTO
+
+Tras apretar 10 veces el pulsador, en el LCD obtendremos esto:
+
+(Dibujo LCD)  
+
+La ventaja de usar una memoria es que ahora podemos colocar más comandos/datos simplemente añadiéndolos en la memoria y modificando el número total de instrucciones en el parámetro del comparador
+
+Este circuito nos sirve de base para probar nuvos comandos, o escribir mensajes diferentes. La limitación es que sólo podemos poner 16 comandos. Para poner más, hay que utilizar una memoria más grande
+
 TODO
 
 # Controlador en Bucle abierto de 8 bits
