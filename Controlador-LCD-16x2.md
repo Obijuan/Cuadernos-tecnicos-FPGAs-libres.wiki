@@ -480,9 +480,7 @@ Por ello hay que **encadenar 8 biestables D**, que producen un 0 en `rs` en las 
 
 Tras pulsar 8 veces `SW1`, el cursor estará parpadeando en la primera posición. A partir de ahí, cada vez que se pulse dos veces `SW1` se imprimirá el carácter 'D'
 
-(Dibujo)
-
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-21-ejemplo-13.png)
 
 # Controlador en Bucle abierto de 8 bits
 
