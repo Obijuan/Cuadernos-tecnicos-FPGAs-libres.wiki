@@ -482,6 +482,10 @@ Tras pulsar 8 veces `SW1`, el cursor estará parpadeando en la primera posición
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-21-ejemplo-13.png)
 
+### Ejemplo 14: Inicialización manual y completa, e impresión del carácter 'D'
+
+TODO
+
 # Controlador en Bucle abierto de 8 bits
 
 
