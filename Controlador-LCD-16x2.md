@@ -459,6 +459,10 @@ En esta figura se muestran los pines usados en uno y otro montaje. Los circuitos
 
 ### Ejemplo 12: Inicialización manual a 4 bits
 
+La inicialización a 4 bits comienza de la misma manera que con 8: Se envía tres veces el comando '0x3' (4 bits). La diferencia está en el siguiente comando. Se envía '0x2' para especificar que la interfaz es a 4-bits
+
+A partir de este momento el resto de comandos hay que enviarlos en grupos de dos nibbles
+
 TODO
 
 # Controlador en Bucle abierto de 8 bits
