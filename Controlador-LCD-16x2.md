@@ -491,6 +491,8 @@ Para que la **inicialización sea completa** y el LCD siempre parta del mismo es
 
 Ahora hay que apretar 12 veces el pulsador para inicializar, y otras dos veces para imprmiir el carácter 'D'
 
+### Ejemplo 15: Inicialización manual e impresión desde memoria
+
 TODO
 
 # Controlador en Bucle abierto de 8 bits
