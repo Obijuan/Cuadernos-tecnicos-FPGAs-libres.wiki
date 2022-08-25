@@ -384,11 +384,16 @@ Al apretar el botón de reset el cursor avanza dos posiciones. Al apretar el pul
 
 En este circuito se realiza la **inicialización completa**, de forma manual. Hay que añadir dos comandos más, para lograr que bien tras la alimentación o bien mediante el reset de la FPGA el LCD comience siempre en el mismo estado
 
-TODO
+El primer comando es **Entry mode set**, para establecer el modo de funcionamiento del LCD al escribir un carácter: Mover el cursor a la derecha/izquierda, o bien desplazar la pantalla a derecha/izquierda
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-10.png)
 
+El otro comando a añadir es **CLS**, para **borrar la pantalla** y situar el cursor en su posición original
+
+(Dibujo)  
+
 # Controlador en Bucle abierto de 8 bits
+
 
 Este es el controlador más sencillo. Basta con utilizar el bloque LCD-write-ns seguido de una pausa de 5ms. Con ello tenemos el controlador básico de escritura
 
