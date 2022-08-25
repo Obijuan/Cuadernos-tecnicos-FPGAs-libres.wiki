@@ -461,7 +461,13 @@ En esta figura se muestran los pines usados en uno y otro montaje. Los circuitos
 
 La inicialización a 4 bits comienza de la misma manera que con 8: Se envía tres veces el comando '0x3' (4 bits). La diferencia está en el siguiente comando. Se envía '0x2' para especificar que la interfaz es a 4-bits
 
-A partir de este momento el resto de comandos hay que enviarlos en grupos de dos nibbles
+A partir de este momento el resto de comandos hay que enviarlos en grupos de **dos nibbles**, mandando primero el nibble de mayor peso. El primer comando es el de configurar el LCD a 2 líneas: `0x28`. Luego se envía el que enciende la pantalla, activa el cursor y activa el parpadeo: `0x0F`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-18-ejemplo-12.png)
+
+Tras pulsar el botón SW1 8 veces se puede ver el cursor parpadeando. Esto funciona para los **dos montajes**:
+
+(Dibujo)
 
 TODO
 
