@@ -398,7 +398,7 @@ El nuevo circuito es el mostrado en esta figura. Es el mismo que el del ejemplo 
 
 Al apretar 7 veces el pulsador SW1 se completa la inicialización del LCD, con el cursor parpadeando en la primera posición. Las sucesivas presiones de SW1 imprimen una 'A'
 
-Si ahora se resetea la FPGA y se repite el proceso, el resultado será el mismo
+Si ahora se resetea la FPGA y se repite el proceso, el resultado será el mismo. Ya tenemos el proceso de inicialización listo
 
 # Controlador en Bucle abierto de 8 bits
 
