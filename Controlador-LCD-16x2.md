@@ -485,6 +485,12 @@ Tras pulsar 8 veces `SW1`, el cursor estará parpadeando en la primera posición
 
 ### Ejemplo 14: Inicialización manual y completa, e impresión del carácter 'D'
 
+Para que la **inicialización sea completa** y el LCD siempre parta del mismo estado, bien desde el encendido o bien desde la inicialización de la FPGA, sólo hay que añadir dos comandos adicionales: *entry mode set* (0x06) y *cls* (0x01). Como la interfaz es de 4 bits, hay que añadir **4 registros** de 4-bits y **4 biestables DFF**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-22-ejemplo-14.png)
+
+Ahora hay que apretar 12 veces el pulsador para inicializar, y otras dos veces para imprmiir el carácter 'D'
+
 TODO
 
 # Controlador en Bucle abierto de 8 bits
