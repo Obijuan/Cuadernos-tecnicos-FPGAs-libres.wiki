@@ -441,11 +441,13 @@ Este circuito nos sirve de base para **probar nuevos comandos**, o escribir mens
 
 La **interfaz de 4 bits** nos permite utilizar el LCD usando **7 pines de la FPGA** en lugar 11. La diferencia a nivel de manejo está en la inicialización,que es ligeramente diferente, y los comandos hay que enviarlos en dos partes de 4 bits: **Primero los 4-bits de mayor peso** y luego **los 4 bits de menor**
 
+### Ejemplo 11: Pines de los montajes
+
 Para las pruebas usaremos **dos montajes**. Uno es el mismo que para 8 bits: **LCD amarillo**, conectado a 8 bits, pero SOLO utilizaremos 4 bits de datos. Este montaje nos permite probar tanto los ejemplos para 8 bits como los de 4 bits sin cambiar cables:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-15-montaje-1.jpg)
 
-El otro es la **LCD Shield** conectada a la Alhambra II
+El otro es la **LCD Shield** conectada a la Alhambra II, que es de color azul (Así se distinguen fácilmente)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-16-LCD-shield.jpg)
 
