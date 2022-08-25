@@ -400,6 +400,10 @@ Al apretar 7 veces el pulsador SW1 se completa la inicialización del LCD, con e
 
 Si ahora se resetea la FPGA y se repite el proceso, el resultado será el mismo. Ya tenemos el proceso de inicialización listo
 
+### Ejemplo 10: Inicialización manual e impresión desde memoria
+
+TODO
+
 # Controlador en Bucle abierto de 8 bits
 
 
