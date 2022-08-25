@@ -436,6 +436,8 @@ La ventaja de usar una memoria es que ahora podemos colocar más comandos/datos 
 
 Este circuito nos sirve de base para **probar nuevos comandos**, o escribir mensajes diferentes. La limitación es que sólo podemos poner **16 comandos**. Para poner más, hay que utilizar una memoria más grande
 
+## LCD con interfaz de 4 bits
+
 TODO
 
 # Controlador en Bucle abierto de 8 bits
