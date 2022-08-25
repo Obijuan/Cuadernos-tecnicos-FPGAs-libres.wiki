@@ -415,11 +415,26 @@ Cuando la siguiente instrucción sea la número 10, el pulsador se bloquea, y la
 
 Tras apretar 10 veces el pulsador, en el LCD obtendremos esto:
 
-(Dibujo LCD)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-14.png)
 
-La ventaja de usar una memoria es que ahora podemos colocar más comandos/datos simplemente añadiéndolos en la memoria y modificando el número total de instrucciones en el parámetro del comparador
+Si apretamos más veces, no ocurrirá nada
 
-Este circuito nos sirve de base para probar nuvos comandos, o escribir mensajes diferentes. La limitación es que sólo podemos poner 16 comandos. Para poner más, hay que utilizar una memoria más grande
+La ventaja de usar una memoria es que ahora podemos colocar más comandos/datos simplemente añadiéndolos en la memoria y modificando el número total de instrucciones en el parámetro del comparador. El contenido de la memoria es el siguiente:
+
+```
+0_30 //-- Cmd: Init 0
+0_30 //-- Cmd: Init 1
+0_30 //-- Cmd: Init 2
+0_38 //-- Cmd: Function set: 2-lineas, 8-bits
+0_0F //-- Cmd: Display on, cursor on, blink on
+0_06 //-- Cmd: Entry mode set
+0_01 //-- Cmd: Display CLS
+1_41 //-- Print A
+1_42 //-- Print B
+1_43 //-- Print C
+```
+
+Este circuito nos sirve de base para **probar nuevos comandos**, o escribir mensajes diferentes. La limitación es que sólo podemos poner **16 comandos**. Para poner más, hay que utilizar una memoria más grande
 
 TODO
 
