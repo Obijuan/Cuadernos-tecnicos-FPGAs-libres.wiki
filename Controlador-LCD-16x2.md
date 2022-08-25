@@ -390,7 +390,15 @@ El primer comando es **Entry mode set**, para establecer el modo de funcionamien
 
 El otro comando a añadir es **CLS**, para **borrar la pantalla** y situar el cursor en su posición original
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-11.png)
+
+El nuevo circuito es el mostrado en esta figura. Es el mismo que el del ejemplo 8, pero añadiendo los comandos **0x06** y **0x01**. 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-12.png)
+
+Al apretar 7 veces el pulsador SW1 se completa la inicialización del LCD, con el cursor parpadeando en la primera posición. Las sucesivas presiones de SW1 imprimen una 'A'
+
+Si ahora se resetea la FPGA y se repite el proceso, el resultado será el mismo
 
 # Controlador en Bucle abierto de 8 bits
 
