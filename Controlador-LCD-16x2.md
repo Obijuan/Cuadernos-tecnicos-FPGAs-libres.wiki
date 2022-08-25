@@ -452,67 +452,6 @@ Este es el controlador más sencillo. Basta con utilizar el bloque LCD-write-ns 
 
 ## 2022-Jul-26
 
-Parto del ejemplo 01_lcd_basic_8bits de la colección iceCrystal. Lo he guardado en el repo de cuadernos ténicos, cambiando el patillaje para que funcione con mi setup. Los datos los mando por D0-D7. E-->D8, RW->d9, RS->D10
-
-Ejemplo funciona correctamente, y salen las cadenas FPGAwars en las dos líneas (junto a otros dibujos)
-
-La parte de la inicialización, que funciona muy bien, es esta:
-
-```
-38
-38
-38
-01
-0C
-06
-02
-```
-
-Hay que enviar esos comandos...
-
-En la **página 45** del datasheet se encuentra el **gráfico para la inicialización del LCD**, cuando se usa una conexión de 8 bits de datos
-En la página 24 está la **tabla 6** con el formato de los comandos
-
-La instrucción que se usa es **Function set**, que en nuestro caso le damos el valor 0x38. El comando está descrito en la página 27
-
-Los pasos son:
-
-* Alimentar el LCD
-* Esperar al menos 15ms
-* RS=0, RW=0. Escribir el valor 0x38 
-* Esperar al menos 4.1ms
-* Mismo comando que antes (0x38)
-* Esperar al menos 100µs
-* Mismo comando que antes (0x38)
-* Esperar el tiempo máximo: 2ms
-* Comando 0x38
-* Wait 2m
-* Comando: Display off: 0x08
-* wait 2m
-* Comando: CLS: 0x01
-* wait 2m
-* Comando: Entry mode set: 0x6
-* Wait 2m
-* Comando: Display on: 0xC (sin cursor, y sin blink)
-* wait 2m
-* Comando: Return home: 0x02
-* wait 2m
-
-De momento voy a hacer que estas instrucciones se ejecuten manualmente. Así no hay que preocuparse de la temporización. Voy a meter en una memoria de 8x8 las siguientes instrucciones (las que indica el datasheet):
-
-```
-0x38  //-- Function set
-0x38  //-- Function set
-0x38  //-- Function set
-0x38  //-- Function set
-0x08  //-- Display off
-0x01  //-- Display clear
-0x06  //-- Entry mode set
-//-- Aquí ya se podría leer el flag de busy
-0x0F  //-- Display on: Curson on, Blink on
-```
-
-
 El reto es hacer un circuito que envíe esos 8 comandos, manualmente, al LCD
 
 Ya tengo uno funcionando.... El más evolucionado es el **04-lcd-basic-8bits-auto** que nada más arrancar inicializa el LCD y deja el cursor en home parpadeando. Lo he estado probando y funciona muy bien. Cada vez que se le da al reset se vuelve a inicializar. Y lo mismo al alimentarlo desde cero
