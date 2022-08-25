@@ -443,11 +443,11 @@ La **interfaz de 4 bits** nos permite utilizar el LCD usando **7 pines de la FPG
 
 Para las pruebas usaremos **dos montajes**. Uno es el mismo que para 8 bits: **LCD amarillo**, conectado a 8 bits, pero SOLO utilizaremos 4 bits de datos. Este montaje nos permite probar tanto los ejemplos para 8 bits como los de 4 bits sin cambiar cables:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-15-montaje-1.jpg)
 
 El otro es la **LCD Shield** conectada a la Alhambra II
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-16-LCD-shield.jpg)
 
 En esta figura se muestran los pines usados en uno y otro montaje. Los circuitos de ejemplo serán los mismos para ambos montajes, sólo cambiando la asignación de los pines:
 
