@@ -506,7 +506,7 @@ Cuando el siguiente nibble sea el número 18, el pulsador se bloquea, y las suce
 
 Tras apretar **18 veces** el pulsador, en el LCD obtendremos esto:
 
-(TODO)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-24-ejemplo-15-resultado.png)
 
 Si apretamos más veces, no ocurrirá nada
 
