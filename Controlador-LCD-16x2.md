@@ -496,6 +496,52 @@ Ahora hay que apretar 12 veces el pulsador para inicializar, y otras dos veces p
 
 TODO
 
+El circuito se puede simplificar si los nibbles los almacenamos en **una memoria** en vez de en registros aislados. Utilizamos una **tabla de 32 posiciones de 5 bits**. El bit más significativo de estos 5 bits se corresponde con `rs`: es el bit que indica si se trata de un comando o de un dato. Los 4 bits menos significativos contienen el nibble del comando/dato
+
+Usamos un contador para referenciar el nibble actual. Cada vez que se aprieta el pulsador se escribe el nibble actual y se incrementa el contador
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-14.png)
+
+En la memoria situamos todos los nibbles de los comandos de inicialización, así como los nibbles de los datos a imprimir en el LCD. En este ejemplo se imprimen los caracteres: "ABC". Como el proceso es **manual**, hay que apretar el pulsador `SW1` 18 veces
+
+Cuando el siguiente nibble sea el número 18, el pulsador se bloquea, y las sucesivas pulsaciones NO TENDRÁN EFECTO
+
+Tras apretar 18 veces el pulsador, en el LCD obtendremos esto:
+
+(TODO)
+
+Si apretamos más veces, no ocurrirá nada
+
+La ventaja de usar una memoria es que ahora podemos colocar más comandos/datos simplemente añadiéndolos en la memoria y modificando el número total de instrucciones en el parámetro del comparador. El contenido de la memoria es el siguiente:
+
+```
+0_3 //-- Cmd: Init 0
+0_3 //-- Cmd: Init 1
+0_3 //-- Cmd: Init 2
+0_2 //-- Cmd: Function set: 4--bits
+0_2 //-- Cmd: Lines: 2x16
+0_8
+0_0 //-- cmd: Display on, cursor on, blink on
+0_F
+0_0 //-- Cmd: Entry mode set
+0_6
+0_0 //-- Cmd: Display CLS
+0_1
+1_4 //-- Print A
+1_1
+1_4 //-- Print B
+1_2
+1_4 //-- Print C
+1_3
+```
+
+Este circuito nos sirve de base para **probar nuevos comandos**, o escribir mensajes diferentes. La limitación es que sólo podemos poner **32 nibbles**. Para poner más, hay que utilizar una memoria más grande
+
+
+TODO
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-23-ejemplo-15.png)
+
 # Controlador en Bucle abierto de 8 bits
 
 
