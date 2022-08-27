@@ -537,8 +537,15 @@ Este circuito nos sirve de base para **probar nuevos comandos**, o escribir mens
 
 # Controlador en Bucle abierto de 8 bits
 
+Ahora que ya sabemos **cómo inicializar el LCD manualmente**, e imprimir caracteres, vamos a seguir construyendo el controlador.  Este proceso lo haremos iterativamente, añadiendo nuevos componentes cada vez
 
-Este es el controlador más sencillo. Basta con utilizar el bloque LCD-write-ns seguido de una pausa de 5ms. Con ello tenemos el controlador básico de escritura
+El siguiente paso es hacer que la **inicialización** se haga **automáticamente**, y no tener que estar apretando el pulsador SW1
+
+Esto se consigue generando una pausa de 5ms tras el bloque **LCD-write-ns**, y luego enviando el siguiente comando
+
+## Ejemplo 16: Inicialización e impresión de caracteres de forma automática
+
+TODO
 
 # Research
 
