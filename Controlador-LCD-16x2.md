@@ -569,8 +569,6 @@ TODO
 [f'{ord(c):x}' for c in "Hola"]
 ```
 
-## Controladores de nivel 1
-
 
 # Log
 
