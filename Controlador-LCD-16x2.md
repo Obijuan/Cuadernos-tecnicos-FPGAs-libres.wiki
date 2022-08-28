@@ -151,7 +151,7 @@ Este es el cronograma que implementaremos, en el que la **señal E** está desfa
 
 Comenzamos la implementación de nuestro controlador por el **bloque LCD-Cycle**: es el encargado de **generar la señal E** para realizar **ciclos de lectura** y de **escritura**
 
-Para implementarlo nos fijamos en la **señal E** de los cronogramas de lectura y escritura. Comenzaremos por la **escritura**. Cuando quereamos realizar un **ciclo de escritura** tenemos que hacer que la señal E permanezca **a 0 durante 250ns**, luego se debe poner ***a 1 durante 500ns** y finalmente volver **a 0 durante otros 250ns**
+Para implementarlo nos fijamos en la **señal E** de los cronogramas de lectura y escritura. Comenzaremos por la **escritura**. Cuando quereamos realizar un **ciclo de escritura** tenemos que hacer que la señal `E` permanezca a **0 durante 250ns**, luego se debe poner a **a 1 durante 500ns** y finalmente volver **a 0 durante otros 250ns**
 
 ¿Cómo implementamos esto? La forma más fácil y directa es utilizando los bloques **Sys-delay-xN-k** que vimos en el [Cuaderno técnico 11: Señales del sistema y medición con el LEDOscopio](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.11:-Se%C3%B1ales-del-sistema.-Medici%C3%B3n-con-el-LEDOscopio)
 
