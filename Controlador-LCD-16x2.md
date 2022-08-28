@@ -545,6 +545,16 @@ Esto se consigue generando una pausa de 5ms tras el bloque **LCD-write-ns**, y l
 
 ## Ejemplo 16: Inicialización e impresión de caracteres de forma automática
 
+Partimos del ejemplo 10, en el que se inicializaba manualmente el LCD usando una memoria. Añadimos el bloque de temporización para **esperar 5ms** tras la ejecución de cada comando. También cambiamos el contenido de la memoria para que se imprima el mensaje "HOLA" al apretar el pulsador
+
+(Circuito)
+
+(Resultado)
+
+(Contenido memoria)
+
+
+
 TODO
 
 # Research
