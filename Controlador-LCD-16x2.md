@@ -251,6 +251,8 @@ El cronograma generado es el mismo mostrado en los ejemplos anteriores
 
 Para hacer más sencilla la utilización del bloque **LCD-cycle**, usamos el bloque `ns` de la colección **iceSignal** que calcula el número de ciclos de reloj necesarios para obtener el tiempo en ns indicado. Para el caso del LCD este tiempo es de **1000ns**. Ahora, en vez de trabajar en ciclos, lo hacemos en *ns*. **Los ciclos se calculan automáticamente** en función del **periodo en ns** y de la **frecuencia del reloj del sistema en Hz**
 
+Este cálculo se realiza **durante la síntesis**. Es decir, que este cálculo NO OCUPA RECURSOS EN LA FPGA. El sintetizador calcula los ciclos y esta constante es la que se usa en el circuito. A todos los efectos, el bloque `ns` es como si no estuviese. Es una ayuda para los humanos, para que podamos trabajar en unidades de tiempo en vez de en ciclos del sistema
+
 ### Ejemplo 5: Periodo en ns
 
 Este ejemplo es el mismo que el 4, pero usando el bloque `ns` y pasando como parámetros la **frecuencia del reloj** y el **periodo para E**. Como es para la tarjeta **Alhambra-II**, utilizamos un valor de **12_000_000 Hz** para la frecuencia del sistema
