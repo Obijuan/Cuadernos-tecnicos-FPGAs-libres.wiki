@@ -117,7 +117,9 @@ Ahora ya podemos **describir verbalmente** lo que debe ocurrir para poder realiz
 4. Poner la **señal E** a **0**. Dejarla en ese estado al menos **510ns** (para que su periodo sea de 1000ns)   
 5. En este momento ya se podría **comenzar otro ciclo de escritura**  
 
-Esta secuencia **cumple con el cronograma**, pero es más sencilla de implementar. El cronograma lo podemos redibujar así:
+Sería posible hacer un circuito que cumpla **exactamente** con lo anterior, sin embargo, lo podemos diseñar de forma **más simplificada**  si usamos una temporización aproximada más simétrica
+
+Este **cronograma** cumple con las especificaciones (los tiempos mínimos se garantizan), pero es más sencilla de implementar:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-04.png)
 
