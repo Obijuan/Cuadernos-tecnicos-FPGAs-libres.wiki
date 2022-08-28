@@ -583,7 +583,26 @@ Este es el **contenido de la memoria**, con los **11 comandos** que se envían:
 
 En el ejemplo anterior vemos la pinta que tiene el controlador en bucle abierto de 8 bits: Es básicamente un bloque `LCD-cycle-ns` seguido de una **temporización de 5ms**. Esto lo agrupamos en el nuevo bloque `LCD-write-open-8bits`:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-4.png)
+
+Este controlador tiene **2 parámetros**:
+* **Fsys**: Frecuencia del sistema (en Hz). Por defecto: 12_000_000
+* **ms**: Tiempo de espera del comando. Debe ser el valor del comando más lento. Valor por defecto 5ms
+
+Las **entradas** son:
+* `rs`: Registro del LCD en el que se quiere escribir:
+  * **0**: Registro de Instrucción
+  * **1**: Registro de datos
+* `din[7:0]`: Dato a escribir en el LCD (8-bits)
+* `write`: Tic de escribura. Cuando se recibe se comienza con el proceso de escritura en el LCD
+
+Las **salidas** son:
+* `busy`: Indica que el controlador está ocupado, con el comando anterior. No se pueden enviar nuevos comandos hasta que no haya terminado el actual
+* `rs`: Conexión al Pin rs del LCD
+* `E`: Conexión al pin R del LCD
+* `RW`: Conexión al pin RS del LCD
+* `D[7:0]`: Conexión a los pines de datos del LCD
+* `done`: Tic que indica que la escritura actual ha finalizado (y que por tanto se puede comenzar un nuevo ciclo de escritura) 
 
 TODO
 
