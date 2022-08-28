@@ -34,6 +34,8 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
     * [Ejemplo 14: Inicialización manual y completa, e impresión del carácter 'D'](#ejemplo-14-inicializaci%C3%B3n-manual-y-completa-e-impresi%C3%B3n-del-car%C3%A1cter-d)  
     * [Ejemplo 15: Inicialización manual e impresión desde memoria](#ejemplo-15-inicializaci%C3%B3n-manual-e-impresi%C3%B3n-desde-memoria)  
 * [Controlador en bucle abierto de 8 bits](#controlador-en-bucle-abierto-de-8-bits)  
+  * [Ejemplo 16: Inicialización e impresión de caracteres de forma automática](#ejemplo-16-inicializaci%C3%B3n-e-impresi%C3%B3n-de-caracteres-de-forma-autom%C3%A1tica)  
+  
 
 # Introducción
 
