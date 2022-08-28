@@ -604,6 +604,14 @@ Las **salidas** son:
 * `D[7:0]`: Conexión a los pines de datos del LCD
 * `done`: Tic que indica que la escritura actual ha finalizado (y que por tanto se puede comenzar un nuevo ciclo de escritura) 
 
+La **implementación** del bloque se muestra en esta figura:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-5.png)
+
+Cuando se recibe el tic de `write` se registra el dato de `din[]` y la entrada `rs`. De esta forma, esos valores permanecen estables durante todo el ciclo de escritura. A su vez, el tic de `write` genera un ciclo en la señal `E`. Cuando termina, se ejecuta el temporizador para esperar 5m. Una vez finalizado, se emite un tic de `done`. La señal de `busy` se calcula como la unión entre la señal de busy del bloque LCD-cycle-ns y la del temporizador
+
+## Ejemplo 17: Probando el controlador LCD-write-open-8bits
+
 TODO
 
 # Research
