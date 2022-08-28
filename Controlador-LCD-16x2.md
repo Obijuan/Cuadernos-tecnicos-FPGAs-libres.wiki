@@ -578,7 +578,7 @@ Este es el **contenido de la memoria**, con los **11 comandos** que se envían:
 1_4C //-- Print L
 1_41 //-- Print A
 ```
-
+## Bloque LCD-write-open-8-bits
 
 
 TODO
