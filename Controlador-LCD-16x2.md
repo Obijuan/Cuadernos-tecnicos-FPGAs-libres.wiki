@@ -109,13 +109,13 @@ Estos son los **valores mínimos**. No pueden ser menores, pero sí que pueden s
 
 También vemos que el periodo de la **señal E** es, al menos, de **1000ns** (1µs). Es decir, que la **frecuencia máxima** de la **señal E** es de **1Mhz**
 
-Ahora ya podemos escribir verbalmente lo que debe ocurrir para poder realizar una escritura en el LCD:
+Ahora ya podemos **describir verbalmente** lo que debe ocurrir para poder realizar una **escritura en el LCD**:
 
-* 1. Establecer el registro a escribir (señal RS). Establecer RW=0 para que sea una escritura. El datoa  escribir también se puede colocar en este instante. La señal E debe estar en reposo (0)
-* 2. Esperar un tiempo mínimo de 85ns
-* 3. Poner la señal E a 1. Y dejarla en estado alto al menos 490 ns
-* 4. Poner la señal E a 0. Dejarla en ese estado al menos 510ns (para que su periodo sea de 1000ns)
-. 5. En este momento ya se podría comenzar otro ciclo de escritura
+1. **Establecer el registro a escribir** (señal RS). Establecer RW=0 para que sea una escritura. El dato a  escribir también se puede colocar en este instante. La señal E debe estar en reposo (0)  
+2. **Esperar** un tiempo mínimo de **85ns**  
+3. Poner la **señal E** a **1**. Y dejarla en estado alto al menos **490 ns** 
+4. Poner la **señal E** a **0**. Dejarla en ese estado al menos **510ns** (para que su periodo sea de 1000ns)   
+5. En este momento ya se podría **comenzar otro ciclo de escritura**  
 
 Esta secuencia **cumple con el cronograma**, pero es más sencilla de implementar. El cronograma lo podemos redibujar así:
 
