@@ -557,11 +557,26 @@ Partimos del **ejemplo 10**, en el que se inicializaba manualmente el LCD usando
 
 En esta figura se muestra el resultado: Cada vez que se aprieta el pulsador SW1, aparece el mensaje `HOLA` en la primera posición de la primera línea, y el cursor se queda parpadeando en la posición siguiente a la 'A'
 
-(Resultado)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-02.jpg)
 
-Este es el **contenido de la memoria**, con todos los comandos que se envían:
+Y aquí se puede ver la **animación**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-03.gif)
+
+Este es el **contenido de la memoria**, con los **11 comandos** que se envían:
 
 ```
+0_30 //-- Cmd: Init 0
+0_30 //-- Cmd: Init 1
+0_30 //-- Cmd: Init 2
+0_38 //-- Cmd: Function set: 2-lineas, 8-bits
+0_0F //-- Cmd: Display on, cursor on, blink on
+0_06 //-- Cmd: Entry mode set
+0_01 //-- Cmd: Display CLS
+1_48 //-- Print H
+1_4F //-- Print O
+1_4C //-- Print L
+1_41 //-- Print A
 ```
 
 
