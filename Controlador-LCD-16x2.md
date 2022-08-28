@@ -553,11 +553,16 @@ Esto se consigue generando una pausa de 5ms tras el bloque **LCD-write-ns**, y l
 
 Partimos del **ejemplo 10**, en el que se inicializaba manualmente el LCD usando una memoria. Añadimos el **bloque de temporización** para **esperar 5ms** tras la ejecución de cada comando. También cambiamos el contenido de la memoria para que se imprima el mensaje "HOLA" al apretar el pulsador
 
-(Circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-1.png)  
+
+En esta figura se muestra el resultado: Cada vez que se aprieta el pulsador SW1, aparece el mensaje `HOLA` en la primera posición de la primera línea, y el cursor se queda parpadeando en la posición siguiente a la 'A'
 
 (Resultado)
 
-(Contenido memoria)
+Este es el **contenido de la memoria**, con todos los comandos que se envían:
+
+```
+```
 
 
 
