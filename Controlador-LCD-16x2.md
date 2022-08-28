@@ -581,7 +581,7 @@ Este es el **contenido de la memoria**, con los **11 comandos** que se envían:
 ```
 ## Bloque LCD-write-open-8-bits
 
-En el ejemplo anterior vemos la pinta que tiene el controlador en bucle abierto de 8 bits: Es básicamente un bloque `LCD-cycle-ns` seguido de una temporización de 5ms. Esto lo agrupamos en el nuevo bloque `LCD-write-open-8bits`:
+En el ejemplo anterior vemos la pinta que tiene el controlador en bucle abierto de 8 bits: Es básicamente un bloque `LCD-cycle-ns` seguido de una **temporización de 5ms**. Esto lo agrupamos en el nuevo bloque `LCD-write-open-8bits`:
 
 (Dibujo)
 
