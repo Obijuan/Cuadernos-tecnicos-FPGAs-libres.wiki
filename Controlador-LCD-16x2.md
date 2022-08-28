@@ -141,7 +141,7 @@ El cronograma re-hecho con los valores de los tiempos es el siguiente:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-07.png)
 
-Observamos que el dato enviado por el LCD **NO ESTÁ LISTO** hasta que no ha pasado un tiempo de 385ns desde el flanco de subida de E. Este es un **tiempo máximo**: está garantizado que el dato estará listo, aunque podría estarlo antes. El dato deja de estar disponible 5ns tras el flanco de bajada
+Observamos que el dato enviado por el LCD **NO ESTÁ LISTO** hasta que no ha pasado un tiempo de **385ns** desde el flanco de subida de E. Este es un **tiempo máximo**: está garantizado que el dato estará listo, aunque podría estarlo antes. El dato deja de estar disponible **5ns** tras el flanco de bajada
 
 Este es el cronograma que implementaremos, en el que la **señal E** está desfasada 90 grados. Se cumplen con las especificaciones del cronograma anterior:
 
