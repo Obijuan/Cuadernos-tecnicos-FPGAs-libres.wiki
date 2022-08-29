@@ -655,7 +655,7 @@ El **problema** está en que ahora **hay que distinguir** entre los **4 primeros
 
 ## Ejemplo 18: Impresión de caracteres de forma automática
 
-Iremos haciendo el controlador incrementalmente. Dado que tenemos dos tipos de comandos, los de inicialización de 4bits y los de 8bits (que deben ser troceados), comenzaremos primero haciendo un ejemplo en el que sólo se envían estos últimos. Es un ejemplo que imprime en el LCD la cadena "Test1"
+Iremos haciendo el controlador **incrementalmente**. Dado que tenemos **dos tipos de comandos**, los de inicialización de 4bits y los de 8bits (que deben ser troceados), comenzaremos primero haciendo un ejemplo en el que sólo se envían estos últimos. Es un ejemplo que imprime en el LCD la cadena `"Test1"`
 
 Sin embargo, dado que no se envían los 4 comandos de inicialización, este ejemplo **SOLO FUNCIONA SI PREVIAMENTE HEMOS DEJADO EL LCD INICIALIZADO** (Por ejemplo cargando el ejemplo 15)
 
@@ -665,6 +665,9 @@ Una vez ejecutado, esto es lo que vemos en el LCD (para ambos montajes):
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-9.png)
 
+En la memoria hay 9 comandos (de 8 bits). La máquina de contar los direcciona, para acceder a ellos. Cada comando se separa en su dos nibbles y mediante un multiplexor se decide qué nibble es el que hay que enviar al LCD  
+
+En esta primera implementación...
 
 TODO
 
