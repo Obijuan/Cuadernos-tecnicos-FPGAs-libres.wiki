@@ -38,6 +38,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Bloque LCD-write-open-8-bits](#bloque-lcd-write-open-8-bits)  
   * [Ejemplo 17: Probando el controlador LCD-write-open-8bits](#ejemplo-17-probando-el-controlador-lcd-write-open-8bits)  
 * [Controlador en Bucle abierto de 4 bits](#controlador-en-bucle-abierto-de-4-bits)  
+  * [Ejemplo 18: Inicialización e impresión de caracteres de forma automática](#ejemplo-18-inicializaci%C3%B3n-e-impresi%C3%B3n-de-caracteres-de-forma-autom%C3%A1tica)  
 * (En construcción...)  
 
 # Introducción
