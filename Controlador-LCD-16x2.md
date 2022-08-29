@@ -653,9 +653,17 @@ Cada vez que se envía un nibble hay que **generar un ciclo en la señal** `E`. 
 
 El **problema** está en que ahora **hay que distinguir** entre los **4 primeros comandos de inicialización**, y el resto. Los primeros son de sólo 4 bits: hay que enviar cada nibble y esperar 5 ms. En el resto de comandos hay que enviar sus dos nibbles uno a continuación del otro y luego esperar los 5ms
 
-## Ejemplo 18: Inicialización e impresión de caracteres de forma automática
+## Ejemplo 18: Impresión de caracteres de forma automática
 
-Iremos haciendo el controlador incrementalmente. 
+Iremos haciendo el controlador incrementalmente. Dado que tenemos dos tipos de comandos, los de inicialización de 4bits y los de 8bits (que deben ser troceados), comenzaremos primero haciendo un ejemplo en el que sólo se envían estos últimos. Es un ejemplo que imprime en el LCD la cadena "Test1"
+
+Sin embargo, dado que no se envían los 4 comandos de inicialización, este ejemplo **SOLO FUNCIONA SI PREVIAMENTE HEMOS DEJADO EL LCD INICIALIZADO** (Por ejemplo cargando el ejemplo 15)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-8.png)
+
+Una vez ejecutado, esto es lo que vemos en el LCD (para ambos montajes):
+
+(Dibujo)  
 
 TODO
 
