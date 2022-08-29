@@ -688,6 +688,14 @@ El resultado se muestra en esta figura:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-11.png)
 
+## Ejemplo 20: Inicialización e impresión de caracteres de forma automática. Implementación II
+
+En el ejemplo anterior hemos usado dos bloques `LCD-cycle-ns`, por su sencillez, pero esto no es óptimo. Podemos ahorrar más recursos implementando la misma idea pero de otra forma
+
+Utilizando una máquina de contar de 1 bit, podemos activar dos veces consecutivas un único bloque `LCD-cycle-ns`. Además, tenemos que añadir la condición de que la segunda activación (la del nibble 2) sea opcional: para unos comandos sí queremos que se ejecute, y para otros comandos no
+
+(Circuito)
+
 
 # Research
 
