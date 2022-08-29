@@ -647,13 +647,15 @@ Al apretar el pulsador la máquina de contar arranca y se envía al LCD el coman
 
 # Controlador en Bucle abierto de 4 bits
 
-El controlador en Bucle abierto de 4 bits es similar al de 8 bits: Hay que enviar el dato y luego esperar un tiempo para que se ejecute. Sin embargo, este dato hay que **trocearlo en dos partes de 4-bits** (nibbles) y enviar estas dos partes por separado. Y luego hay que realizar la pausa
+El controlador en Bucle abierto de 4 bits es similar al de 8 bits: Hay que **enviar el dato** y luego **esperar un tiempo** para que se ejecute. Sin embargo, este dato hay que **trocearlo en dos partes de 4-bits** (nibbles) y **enviar estas dos partes por separado**. Y luego hay que **realizar la pausa**
 
-Cada vez que se envía un nibble hay que generar un ciclo en la señal `E`. Entre ambos nibbles no hay que realizar ninguna pausa (se puede hacer directamente)
+Cada vez que se envía un nibble hay que **generar un ciclo en la señal** `E`. Entre ambos nibbles no hay que realizar ninguna pausa (se puede hacer directamente)
 
-El problema está en que ahora **hay que distinguir** entre los **4 primeros comandos de inicialización**, y el resto. Los primeros son de sólo 4 bits: hay que enviar cada nibble y esperar 5 ms. En el resto de comandos hay que enviar sus dos nibbles uno a continuación del otro y luego esperar los 5ms
+El **problema** está en que ahora **hay que distinguir** entre los **4 primeros comandos de inicialización**, y el resto. Los primeros son de sólo 4 bits: hay que enviar cada nibble y esperar 5 ms. En el resto de comandos hay que enviar sus dos nibbles uno a continuación del otro y luego esperar los 5ms
 
 ## Ejemplo 18: Inicialización e impresión de caracteres de forma automática
+
+Iremos haciendo el controlador incrementalmente. 
 
 TODO
 
