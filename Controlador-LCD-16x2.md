@@ -668,6 +668,7 @@ Una vez ejecutado, esto es lo que vemos en el LCD (para ambos montajes):
 
 TODO
 
+(Descripción del circuito)  
 
 # Research
 
