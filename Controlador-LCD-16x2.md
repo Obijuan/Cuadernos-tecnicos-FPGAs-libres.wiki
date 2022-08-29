@@ -40,6 +40,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
 * [Controlador en Bucle abierto de 4 bits](#controlador-en-bucle-abierto-de-4-bits)  
   * [Ejemplo 18: Impresión de caracteres de forma automática](#ejemplo-18-impresi%C3%B3n-de-caracteres-de-forma-autom%C3%A1tica)  
   * [Ejemplo 19: Inicialización e impresión de caracteres de forma automática](#ejemplo-19-inicializaci%C3%B3n-e-impresi%C3%B3n-de-caracteres-de-forma-autom%C3%A1tica)  
+  * [Ejemplo 20: Inicialización e impresión de caracteres de forma automática. Implementación II](#ejemplo-20-inicializaci%C3%B3n-e-impresi%C3%B3n-de-caracteres-de-forma-autom%C3%A1tica-implementaci%C3%B3n-ii)  
 * (En construcción...)  
 
 # Introducción
@@ -694,7 +695,7 @@ En el ejemplo anterior hemos usado dos bloques `LCD-cycle-ns`, por su sencillez,
 
 Utilizando una máquina de contar de 1 bit, podemos activar dos veces consecutivas un único bloque `LCD-cycle-ns`. Además, tenemos que añadir la condición de que la segunda activación (la del nibble 2) sea opcional: para unos comandos sí queremos que se ejecute, y para otros comandos no
 
-(Circuito)
+![]()
 
 
 # Research
