@@ -643,6 +643,9 @@ En la memoria hay en total **15 comandos**. Los 7 primeros son para realizar la 
 
 Al apretar el pulsador la máquina de contar arranca y se envía al LCD el comando situado en la dirección 0. Cuando termina se pasa al siguiente... y así hasta ejecutar los 15
 
+# Controlador en Bucle abierto de 4 bits
+
+TODO
 
 # Research
 
