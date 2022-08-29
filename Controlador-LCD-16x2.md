@@ -667,7 +667,7 @@ Una vez ejecutado, esto es lo que vemos en el LCD (para ambos montajes):
 
 En la memoria hay 9 comandos (de 8 bits). La máquina de contar los direcciona, para acceder a ellos. Cada comando se separa en su dos nibbles y mediante un multiplexor se decide qué nibble es el que hay que enviar al LCD  
 
-En esta primera implementación...
+En esta primera implementación usamos dos bloques `LCD-cycle-ns` conectados en serie. Cada uno de ellos se encarga de un nibble. Lo hacemos así porque es más sencillo. En las sucesivas implementaciones lo optimizaremos
 
 TODO
 
