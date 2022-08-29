@@ -663,15 +663,11 @@ Sin embargo, dado que no se envían los 4 comandos de inicialización, este ejem
 
 Una vez ejecutado, esto es lo que vemos en el LCD (para ambos montajes):
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-9.png)
+
 
 TODO
 
-Ahora que ya sabemos **cómo inicializar el LCD manualmente**, e imprimir caracteres, vamos a seguir construyendo el controlador.  Este proceso lo haremos iterativamente, añadiendo nuevos componentes cada vez
-
-El siguiente paso es hacer que la **inicialización** se haga **automáticamente**, y no tener que estar apretando el pulsador SW1
-
-Esto se consigue generando una pausa de 5ms tras el bloque **LCD-write-ns**, y luego enviando el siguiente comando
 
 # Research
 
