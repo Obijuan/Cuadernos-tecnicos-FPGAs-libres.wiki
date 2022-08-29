@@ -613,7 +613,36 @@ Cuando se recibe el tic de `write` se registra el dato de `din[]` y la entrada `
 
 ## Ejemplo 17: Probando el controlador LCD-write-open-8bits
 
-TODO
+En este ejemplo usamos el controlador `LCD-write-open-8bits` para imprimir el mensaje `FPGAwars` en el LCD al apretar el pulsador `SW1`. Primero se realiza la inicialización y luego se imprime el mensaje
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-6.png)
+
+Además se ha sustituido el comando `0x0F` por `0x0C` para que el cursor ni parpadee ni sea visible. Este es el resultado en el LCD:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-7.png)
+
+En la memoria hay en total **15 comandos**. Los 7 primeros son para realizar la inicialización y los 8 siguientes para imprimir el mensaje en pantalla:
+
+```
+0_30 //-- Cmd: Init 0
+0_30 //-- Cmd: Init 1
+0_30 //-- Cmd: Init 2
+0_38 //-- Cmd: Function set: 2-lineas, 8-bits
+0_0C //-- Cmd: Display on, cursor off, blink off
+0_06 //-- Cmd: Entry mode set
+0_01 //-- Cmd: Display CLS
+1_46 //-- Print F
+1_50 //-- Print P
+1_47 //-- Print G
+1_41 //-- Print A
+1_77 //-- Print w
+1_61 //-- Print a
+1_72 //-- Print r
+1_73 //-- Print s
+```
+
+Al apretar el pulsador la máquina de contar arranca y se envía al LCD el comando situado en la dirección 0. Cuando termina se pasa al siguiente... y así hasta ejecutar los 15
+
 
 # Research
 
