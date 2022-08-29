@@ -674,8 +674,19 @@ Una vez enviado el nibble de menor peso (el segundo), se procede a activar el te
 
 ## Ejemplo 19: Inicialización e impresión de caracteres de forma automática
 
-TODO
+Nos falta completar la parte de la inicialización. Para los cuatro primeros comandos NO hay que enviar el nibble de menos peso, sólo el de mayor. Es decir, que tenemos que hacer que el segundo bloque `LCD-cycle-ns` sea OPCIONAL
 
+Esto lo logramos añadiendo un **demultiplexor** en la señal  `done` del bloque que envía el nibble más significativo (este siempre hay que enviarlo). Según el estado de su señal de selección, envía el tic de `done` al siguiente bloque `LCD-cycle-ns` (para enviar el nibble 2) o bien directamente al temporizador
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-10.png)
+
+La salida del **comparador mayor que** se conecta al demultiplexor. Utilizamos la condición de que los compandos cuya dirección sea mayor o igual a 4 para separar entre los comandos de inicialización y el resto
+
+De esta forma, para los primeros 4 comandos NO se envía el nibble de menor peso. Pero para el resto de comandos (n>=4) sí
+
+El resultado se muestra en esta figura:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-11.png)
 
 
 # Research
