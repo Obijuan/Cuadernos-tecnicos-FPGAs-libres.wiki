@@ -669,6 +669,8 @@ En la memoria hay 9 comandos (de 8 bits). La máquina de contar los direcciona, 
 
 En esta primera implementación usamos dos bloques `LCD-cycle-ns` conectados en serie. Cada uno de ellos se encarga de un nibble. Lo hacemos así porque es más sencillo. En las sucesivas implementaciones lo optimizaremos
 
+Una vez enviado el nibble de menor peso (el segundo), se procede a activar el temporizador para esperar los 5ms de rigor para que el comando se ejecute
+
 TODO
 
 (Descripción del circuito)  
