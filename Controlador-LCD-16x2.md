@@ -671,9 +671,11 @@ En esta primera implementación usamos dos bloques `LCD-cycle-ns` conectados en 
 
 Una vez enviado el nibble de menor peso (el segundo), se procede a activar el temporizador para esperar los 5ms de rigor para que el comando se ejecute
 
+## Ejemplo 19: Inicialización e impresión de caracteres de forma automática
+
 TODO
 
-(Descripción del circuito)  
+
 
 # Research
 
