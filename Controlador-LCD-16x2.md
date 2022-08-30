@@ -816,6 +816,28 @@ Se ve como tras el flanco de subida de `E`, la señal `DB7` se pone a 0. Es deci
 
 ## Ejemplo 23: Ciclo de escritura y de lectura consecutivos
 
+En este experimento generamos **dos ciclos de acceso consecutivos al LCD**. El primero es de **escritura** y el segundo de **lectura**. Esto nos permitirá observar que tras escribir el comando, `BF` se pone 1 para indicar que está ocupado
+
+Estos dos ciclos se generan fácilmente encadenando dos bloques `LCD-cycle-ns`. La señal `rs` se fija a 0. La señal `rw` tiene que tomar inicialmente el valor **0** (Escritura) y luego **1** (Lectura). Esto lo hacemos con un **biestable D** inicializado a **0**, conectado a la constante **1**
+
+El valor a escribir da igual. Usamos por ejemplo el valor `01` que se corresponde con el comando **cls**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-3.png)
+
+En el **cronograma** vemos lo que ha sucedido
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-4.png)
+
+Si observamos el flanco de bajada de la señal E, que es donde se hace la captura, el valor de BF es 1. Efectivmente el LCD está **ocupado** procesando el comando anterior (cls). Hasta que no se ponga nuevamente a 0 no se puede enviar el siguiente comando.
+
+Este valor también se captura en un biestable y se muestra en el `LED7`. Vemos cómo está también encendido
+
+Sin embargo, si ahora volvemos a apretar el pulsador se generan **dos ciclos de lectura** porque la señal `rw` se ha quedado a **1**. El nuevo valor de `BF` es 0 porque ya se ha procesado el comando anterior. Esto también lo pdemos ver en el cronograma
+
+![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/LCD_16x2/LCD-write-controller-busy-5.png)
+
+## Ejemplo 24: xxxxxxxxxxx
+
 TODO
 
 # Research
@@ -829,11 +851,6 @@ TODO
 
 ## 2022-Jul-26
 
-Ahora que ya lo tengo, voy a leer el bit de busy. Según leo en el datasheet, RS=0 y RW=1. El busy flag (BF) se lee mientras la señal E está a 1. El bit BF se lee por el pin DB7. Por tanto, este pin se debe establecer como E/S configurable
-
-En la página 58 está el diagrama. Desde que se activa E hasta que los datos están listos para ser leidos, debe pasar un tiempo mínimo de tDDr. Una vez que E se pone a 0, los datos están disponibles un tiempo tDHR. tDDR=160ns. tDHR=5ns (mínimo)
-
-Esto significa que una vez que E vale 1, dos ciclos después ya podemos leer el busy. Como el pulso E es de 6 ciclos, dejémoslo en la mitad: Tras 3 ciclos ya se puede leer busy.
 
 Lo primero que voy a hacer es leer BF directamente con el analizador lógico... para comprobar que efectivamente está todo ok.... Vamos a escribir el carácter 'A' y luego chequeamos el busy flag
 
