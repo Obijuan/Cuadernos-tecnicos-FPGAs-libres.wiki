@@ -770,7 +770,7 @@ Este es el contenido de la memoria
 1_49
 ```
 
-# Controlador en Bucle cerrado de 4-bits
+# Controlador en Bucle cerrado de 8-bits
 
 TODO
 
