@@ -807,10 +807,11 @@ El **pin DB7** se configura como **E/S** utilizando el bloque **InOut_right** de
 
 El valor que llega por la etiqueta `Pin_DB7` se envía al analizador lógico (para observarlo) y es el valor que se captura en el biestable para mostrarlo en el `LED7`. Esta captura se realiza en el **flanco de bajada** de la señal `dwn`
 
-En esta figura se muestra el resultado observado en el **analizador lógico**:
+En esta figura se muestra el resultado en el **analizador lógico**:
 
-(Figura)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-2.png)
 
+Se ve como tras el flanco de subida de `E`, la señal `DB7` se pone a 0. Es decir, que efectivamente `BF` es 0
 
 # Research
 
