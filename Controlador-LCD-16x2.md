@@ -737,6 +737,10 @@ La implementación es similar a la del ejemplo 20, pero registrando las entradas
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-15.png)
 
+## Ejemplo 21: Probando el controlador LCD-write-open-4-bits
+
+TODO
+
 # Research
 
 ```python
