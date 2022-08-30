@@ -693,10 +693,32 @@ El resultado se muestra en esta figura:
 
 En el ejemplo anterior hemos usado dos bloques `LCD-cycle-ns`, por su sencillez, pero esto no es óptimo. Podemos ahorrar más recursos implementando la misma idea pero de otra forma
 
-Utilizando una máquina de contar de 1 bit, podemos activar dos veces consecutivas un único bloque `LCD-cycle-ns`. Además, tenemos que añadir la condición de que la segunda activación (la del nibble 2) sea opcional: para unos comandos sí queremos que se ejecute, y para otros comandos no
+Utilizando una **máquina de contar de 1 bit**, podemos activar dos veces consecutivas un único bloque `LCD-cycle-ns`. Además, tenemos que añadir la condición de que la segunda activación (la del nibble 2) sea opcional: para unos comandos sí queremos que se ejecute, y para otros comandos no
 
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-12.png)
 
+La lógica para determinar si el segundo nibble (de menor peso) se envía al LCD o no se resume en esta tabla de verdad. Aquí están todos los casos, donde `n1` es el nibble (n1=0: mayor peso, n1=1: menor peso) y `cmd` indica si es un comando normal (cmd=1) o por el contrario es uno de inicialización especial (cmd=0)
+
+La salida de la tabla es la señal `sel` de selección del demultiplexor
+
+| n1 | cmd | sel | Envío del nibble de menor peso|
+|----|-----|-----|-----------|
+| 0  |  0  |  1  | Si  |
+| 0  |  1  |  1  | Sí  |
+| 1  |  0  |  0  | No |
+| 1  |  1  |  1  | Sí |
+
+Observando la columna de la señal `sel`, y desarrollándola por la tercera fila (cuando sel=0), obtenemos la función lógica: 
+```
+sel = not(n1) + cmd
+```
+Se implementa con una **puerta not** y una **or**
+
+Hay una máquina de contar de 4 bits que indica la instrucción actual (n). Cuando n<4, se trata de un comando de inicializacińo especial. Y cuando n>=4 es normal. Esto lo detectamos con el **comparador mayor o igual que**
+
+El resultado se muestra en esta figura:
+
+(Dibujo)
 
 # Research
 
