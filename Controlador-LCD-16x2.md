@@ -773,7 +773,22 @@ Este es el contenido de la memoria
 
 # Controlador en Bucle cerrado de 8-bits
 
+Este controlador es **más complejo**. Ahora, en vez de escribir directamente en el LCD y esperar un tiempo fijo a que el comando termine (esto lo hace en los controladores en bucle abierto), leemos primero del LCD el **flag de busy**, que en la hoja de datos la denotan con las letras `BF` (Busy flag).
+
+Si `BF` es **0**, significa que el LCD está disponible, y se le puede enviar el siguiente comando. Por el contrario, si es **1** hay que seguir esperando
+
+La **ventaja** de los controladores en bucle cerrado es que **son más rápidos**, ya que no se pierde tiempo esperando: Sólo se espera lo justo y necesario. Este tipo de controladores más rápidos nos pueen interesar en aplicaciones en las que nececitemos una ** frecuencia de refresco**, como por ejemplo en **animaciones**
+
+Por contra, estos controladores son **más complejos**
+
+Al igual que hemos hecho con el resto de controladores, lo empezaremos a diseñar incrementalmente a partir del bloque `LCD-cycle-ns`, haciendo **ejemplos** que añaden poco a poco funcionalidad. Y terminaremos encapsulándolo todo en el bloque `LCD-write-close-8-bits`
+
+## Lectura del Busy flag
 TODO
+
+## Ejemplo 22: xxxxxxx
+
+
 
 # Research
 
