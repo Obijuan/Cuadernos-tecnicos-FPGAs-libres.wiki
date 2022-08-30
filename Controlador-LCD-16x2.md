@@ -723,7 +723,19 @@ El resultado se muestra en esta figura:
 
 ## Bloque LCD-write-open-4-bits
 
-TODO
+Esta es la pinta que tiene el bloque `LCD-write-open-4bits`, que es el controlador en bucle abierto de un LCD con interfaz de 4 bits: 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-14.png)
+
+Es muy parecido al bloque `LCD-write-open-8bits`, con la misma interfaz de entrada salvo que tiene una entrada adicional:
+
+* `cmd`: Indica el tipo de comando. 0: Comando especial de inicialización, 1: Comando normal
+
+Los pines del bus de datos son de 4 bits, que se conectan a los 4 bits más significativos del LCD: DB7-DB4
+
+La implementación es similar a la del ejemplo 20, pero registrando las entradas `rs`, `cmd`, `din[]`, para que tengan valores estables durante toda la ejecución del controlador
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-15.png)
 
 # Research
 
