@@ -740,6 +740,14 @@ La implementación es similar a la del ejemplo 20, pero registrando las entradas
 
 ## Ejemplo 21: Probando el controlador LCD-write-open-4-bits
 
+Este es un ejemplo de uso del controlador' LCD-write-open-4-bits'. Al apretar el pulsador `SW1` se inicializa el LCD y se imprime la cadena `Artemis I`
+
+(Circuito)  
+
+(Resultados)  
+ 
+(Contenido memoria)  
+
 TODO
 
 # Research
