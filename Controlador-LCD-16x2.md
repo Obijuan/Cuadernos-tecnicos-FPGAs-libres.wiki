@@ -720,6 +720,10 @@ El resultado se muestra en esta figura:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-13.png)
 
+## Bloque LCD-write-open-4-bits
+
+TODO
+
 # Research
 
 ```python
