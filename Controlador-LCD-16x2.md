@@ -813,6 +813,10 @@ En esta figura se muestra el resultado en el **analizador lógico**:
 
 Se ve como tras el flanco de subida de `E`, la señal `DB7` se pone a 0. Es decir, que efectivamente `BF` es 0
 
+## Ejemplo 23: Ciclo de escritura y de lectura consecutivos
+
+TODO
+
 # Research
 
 ```python
