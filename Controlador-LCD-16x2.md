@@ -718,7 +718,7 @@ Hay una máquina de contar de 4 bits que indica la instrucción actual (n). Cuan
 
 El resultado se muestra en esta figura:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-13.png)
 
 # Research
 
