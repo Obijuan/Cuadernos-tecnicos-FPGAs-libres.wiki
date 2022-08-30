@@ -796,6 +796,19 @@ Es necesario utilizar un **pin de entrada/salida** de la FPGA, que debe ser **co
 
 ## Ejemplo 22: Lectura y medición del Busy Flag
 
+En este primer ejemplo se realiza un ciclo de lectura en el LCD, y se muestra en el **analizador** el resultado. El **Flag de Busy** llega por el pin DB7 del LCD, y se captura en un biestable D conectado al `LED7` para verlo
+
+Como el funcionamiento es manual, cuando se apriete `SW1` para hacer la lectura, **BF estará a 0** (ya que habrán pasado más de 5ms desde la anterior escritura)
+
+El **pin DB7** se configura como **E/S** utilizando el bloque **InOut_right** de la [Colección iceIO](https://github.com/FPGAwars/iceIO/wiki). Se configura como **ENTRADA** cada vez que se emite un ciclo que sea de lectura (rw=1). El resto del tiempo estará configurado como **SALIDA**. El valor que sacamos cuendo no está en salida es **1**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-1.png)
+
+El valor que llega por la etiqueta `Pin_DB7` se envía al analizador lógico (para observarlo) y es el valor que se captura en el biestable para mostrarlo en el `LED7`. Esta captura se realiza en el **flanco de bajada** de la señal `dwn`
+
+En esta figura se muestra el resultado observado en el **analizador lógico**:
+
+(Figura)
 
 
 # Research
