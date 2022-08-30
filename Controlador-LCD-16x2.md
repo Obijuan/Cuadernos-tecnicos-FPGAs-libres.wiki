@@ -740,9 +740,11 @@ La implementación es similar a la del ejemplo 20, pero registrando las entradas
 
 ## Ejemplo 21: Probando el controlador LCD-write-open-4-bits
 
-Este es un ejemplo de uso del controlador' LCD-write-open-4-bits'. Al apretar el pulsador `SW1` se inicializa el LCD y se imprime la cadena `Artemis I`
+Este es un ejemplo de uso del controlador' LCD-write-open-4-bits'. Al apretar el pulsador `SW1` se inicializa el LCD y se imprime la cadena `Artemis I`. Mediante un **comparador Mayor o igual que** indicamos al controlador que los 4 primeros comandos son especiales (sólo se envía el nibble de mayor peso), y que el resto son **comandos normales**
 
-(Circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-16.png)
+
+Esto es lo que aparece en el LCD:
 
 (Resultados)  
  
