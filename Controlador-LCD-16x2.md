@@ -746,7 +746,7 @@ Este es un ejemplo de uso del controlador' LCD-write-open-4-bits'. Al apretar el
 
 Esto es lo que aparece en el LCD:
 
-(Resultados)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-17.png)
  
 (Contenido memoria)  
 
