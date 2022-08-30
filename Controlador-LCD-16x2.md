@@ -785,9 +785,16 @@ Por contra, estos controladores son **más complejos**
 Al igual que hemos hecho con el resto de controladores, lo empezaremos a diseñar incrementalmente a partir del bloque `LCD-cycle-ns`, haciendo **ejemplos** que añaden poco a poco funcionalidad. Y terminaremos encapsulándolo todo en el bloque `LCD-write-close-8-bits`
 
 ## Lectura del Busy flag
-TODO
 
-## Ejemplo 22: xxxxxxx
+El **flag de ocupado** (BF) se lee por el pin de datos del LCD `DB7`. Para leerlo hay que establecer las siguientes señales:
+* `rs` = 0 (Seleccionar registro de instrucciones)
+* `rw` = 1 (Ciclo de lectura)
+
+Y luego emitir el pulso `E` (que ya conocemos)
+
+Es necesario utilizar un **pin de entrada/salida** de la FPGA, que debe ser **configurado como entrada** previamente a la lectura de BF
+
+## Ejemplo 22: Lectura y medición del Busy Flag
 
 
 
