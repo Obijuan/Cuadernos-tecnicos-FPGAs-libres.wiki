@@ -747,8 +747,30 @@ Este es un ejemplo de uso del controlador' LCD-write-open-4-bits'. Al apretar el
 Esto es lo que aparece en el LCD:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-17.png)
- 
-(Contenido memoria)  
+
+Este es el contenido de la memoria
+
+```
+0_30 //-- Cmd Init0,
+0_30 //-- Cmd Init1,
+0_30 //-- Cmd Init2,
+0_20 //-- Cmd: Function set: 4--bits
+0_28 //-- Cmd: Lines: 2x16
+0_0C //-- cmd: Display on, cursor off, blink off
+0_06 //-- Cmd: Entry mode set
+0_01 //-- Cmd: Display CLS
+1_41 //-- Print "Artemis I"
+1_72 
+1_74
+1_65
+1_6d
+1_69,
+1_73,
+1_20,
+1_49
+```
+
+# Controlador en Bucle cerrado de 4-bits
 
 TODO
 
