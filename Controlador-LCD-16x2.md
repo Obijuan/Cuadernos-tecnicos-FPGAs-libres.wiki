@@ -46,6 +46,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
 * [Controlador en bucle cerrado de 8 bits](#controlador-en-bucle-cerrado-de-8-bits)  
   * [Lectura del Busy Flag](#lectura-del-busy-flag)  
   * [Ejemplo 22: Lectura y medición del busy flag](#ejemplo-22-lectura-y-medici%C3%B3n-del-busy-flag)  
+  * [Ejemplo 23: Ciclo de escritura y de lectura consecutivos](#ejemplo-23-ciclo-de-escritura-y-de-lectura-consecutivos)  
 * (En construcción...)  
 
 # Introducción
