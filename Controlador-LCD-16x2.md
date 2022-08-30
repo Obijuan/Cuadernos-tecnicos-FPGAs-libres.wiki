@@ -41,6 +41,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Ejemplo 18: Impresión de caracteres de forma automática](#ejemplo-18-impresi%C3%B3n-de-caracteres-de-forma-autom%C3%A1tica)  
   * [Ejemplo 19: Inicialización e impresión de caracteres de forma automática](#ejemplo-19-inicializaci%C3%B3n-e-impresi%C3%B3n-de-caracteres-de-forma-autom%C3%A1tica)  
   * [Ejemplo 20: Inicialización e impresión de caracteres de forma automática. Implementación II](#ejemplo-20-inicializaci%C3%B3n-e-impresi%C3%B3n-de-caracteres-de-forma-autom%C3%A1tica-implementaci%C3%B3n-ii)  
+  * [Bloque LCD-write-open-4-bits](#bloque-lcd-write-open-4-bits)  
 * (En construcción...)  
 
 # Introducción
