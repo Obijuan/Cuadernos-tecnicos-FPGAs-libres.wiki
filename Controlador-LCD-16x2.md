@@ -836,6 +836,10 @@ Sin embargo, si ahora volvemos a apretar el pulsador se generan **dos ciclos de 
 
 ![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/LCD_16x2/LCD-write-controller-busy-5.png)
 
+## Bloque LCD-cycle-rw
+
+TODO
+
 ## Ejemplo 24: xxxxxxxxxxx
 
 TODO
