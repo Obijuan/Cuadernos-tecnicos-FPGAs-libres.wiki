@@ -839,9 +839,19 @@ Sin embargo, si ahora volvemos a apretar el pulsador se generan **dos ciclos de 
 
 ## Bloque LCD-cycle-rw
 
+Nuestro **controlador en bucle cerrado** tiene que realizar **ciclos de escritura**, igual que el resto de controladores, pero también **ciclos de lectura** para obtener el valor del **flag de busy** (BF)
+
+Para ayudarnos en su diseño, usaremos el bloque `LCD-cycle-rw` que amplía las capacidades del  bloque `LCD-cycle-ns` añadiendo la **lógica necesaria** para realizar la lectura. El valor de los pines de control del LCD (`rw` y  `rs`) depende del tipo de ciclo (lectura/escritura). También depende de tipo de comando usado: **normal** o **especial de inicialización**
+
+Este es el aspecto del bloque `LCD-cycle-rw`:
+
+(Dibujo controlador)
+
 TODO
 
-Es un bloque que emite un ciclo de lectura o escritura (según indique la señal `rw`), que incluye toda la lógica de pegamento necesaria para la lectura del busy flag, así como la implementación de prioridades de las señales
+(Descripción señales de entrada)  
+(prioridades)  
+(implementación)  
 
 ## Ejemplo 24: xxxxxxxxxxx
 
