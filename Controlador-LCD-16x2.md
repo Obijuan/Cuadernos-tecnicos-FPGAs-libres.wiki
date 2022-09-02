@@ -841,6 +841,8 @@ Sin embargo, si ahora volvemos a apretar el pulsador se generan **dos ciclos de 
 
 TODO
 
+Es un bloque que emite un ciclo de lectura o escritura (según indique la señal `rw`), que incluye toda la lógica de pegamento necesaria para la lectura del busy flag, así como la implementación de prioridades de las señales
+
 ## Ejemplo 24: xxxxxxxxxxx
 
 TODO
