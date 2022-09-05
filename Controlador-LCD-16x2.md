@@ -845,7 +845,7 @@ Para ayudarnos en su diseño, usaremos el bloque `LCD-cycle-rw` que amplía las 
 
 Este es el aspecto del bloque `LCD-cycle-rw`:
 
-(Dibujo controlador)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-6.png)
 
 TODO
 
