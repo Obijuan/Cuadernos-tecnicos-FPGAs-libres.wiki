@@ -863,9 +863,21 @@ Estas son las **señales de entrada**:
 
 Estas son las **señales de salida**:
 
+* `busy`: Se pone a 1 mientras se está generando el ciclo de acceso al LCD. Nos permite saber si el controlador está ocupado o está disponible
+* `E`: Conexión al pin `E` del LCD
+* `rw`: Conexión al pin `rw` del LCD
+* `rs`: Conexión al pion `rs` del LCD
+* `oen`: Señal de control para establecer el sentido del pin DB7
+  * **0**: Pin de entrada (para lectura de BF)
+  * **1**: Pin de salida
+* `BF`: Valor del flag de busy del LCD (en caso de haberse realizado un ciclo de lectura). El valor está disponible una vez que el controlador ha terminado
+  * **0**: LCD disponible (no ocupado)
+  * **1**: LCD ocupado
+* `done`: Tic que indica que el controlador ha finaliado. Es seguro leer el flag de Busy (BF)
+
+Esta es la **implementación** del controlador:
 
 
-TODO
 
 (implementación)  
 
