@@ -847,10 +847,26 @@ Este es el aspecto del bloque `LCD-cycle-rw`:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-6.png)
 
+Estas son las **señales de entrada**:
+
+* `cmd`: Indica si se trata de un comando **Normal** o de **Inicialización**. En el caso de ser de inicialización, siempre serán ciclos de escritura. Esta señal **tiene prioridad** sobre `rw` y `rs`. Cuando `cmd` es 0 (Inicialización), entonces `rs` y `rw` serán 0 tambien
+  * **0**: Comando de inicialización. Las señales `rw` y `rs` del display se ponen a 0
+  * **1**: Comando normal
+* `rw`: Indica si se quiere realizar un ciclo de lectura o de escritura. Esta señal tiene **prioridad** sobre `rs`. En caso de realizarse una lectura la señal `rs` del LCD se pone a 0 (para leerse el flag de busy)
+  * **0**: Ciclo de escritura
+  * **1**: Ciclo de lectura. La señal `rs` se pone a 0
+* `rs`: Selección de registro. Se indica el registro objetivo del LCD del que leer/escribir. Su valor está condicionado por las señales de entrada más prioritarias: `rw` y `cmd`
+  * **0**: Registro de instrucción del LCD
+  * **1**: Registro de datos del LCD (Memorias)
+* `pin_BF`: Pin por el que llega la información del flag de busy (BF)
+* `start`: Comenzar un nuevo ciclo (de lectura o escritura) en el LCD
+
+Estas son las **señales de salida**:
+
+
+
 TODO
 
-(Descripción señales de entrada)  
-(prioridades)  
 (implementación)  
 
 ## Ejemplo 24: xxxxxxxxxxx
