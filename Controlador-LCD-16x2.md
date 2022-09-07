@@ -877,9 +877,9 @@ Estas son las **señales de salida**:
 
 Esta es la **implementación** del controlador:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-7.png)
 
-
-(implementación)  
+Está formado por el bloque `LCD-cycle-ns` al que se le ha añadido toda la **lógica combinacional** necesaria para generar las señales de salida en función las entradas (y las prioridades asignadas). En el caso de realizarse una lectura, se captura el flag de busy en el momento preciso, y se deja almacenado en un biestable
 
 ## Ejemplo 24: Probando el bloque LCD-cycle-rw
 
