@@ -881,7 +881,7 @@ Esta es la **implementación** del controlador:
 
 (implementación)  
 
-## Ejemplo 24: xxxxxxxxxxx
+## Ejemplo 24: Probando el bloque LCD-cycle-rw
 
 TODO
 
