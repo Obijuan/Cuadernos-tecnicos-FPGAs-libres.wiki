@@ -892,7 +892,7 @@ Como son dos ciclos consecutivos, en el segundo el bit de busy está a 1. Los re
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-8.png) 
 
-Se comprueba cómo en el segundo ciclo se obtiene el valor del flag de busy. También se puede ver que aunque la señal `rs` la tenemos a **1** en el circuito, al realizarse la lectura se pone a 0. También comprobamos cómo la dirección del pin DB7 cambia (sañal oen) según se trate de un ciclo de lectura o de escritura
+Se comprueba cómo en el segundo ciclo se obtiene el valor del flag de busy. También se puede ver que aunque la señal `rs` la tenemos a **1** en el circuito, al realizarse la lectura se pone a 0. También comprobamos cómo la dirección del pin DB7 cambia (señal `oen`) según se trate de un ciclo de lectura o de escritura
 
 # Research
 
