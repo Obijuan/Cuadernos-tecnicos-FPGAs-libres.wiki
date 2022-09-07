@@ -884,7 +884,15 @@ Está formado por el bloque `LCD-cycle-ns` al que se le ha añadido toda la **l�
 
 ## Ejemplo 24: Probando el bloque LCD-cycle-rw
 
-TODO
+En este circuito de ejemplo se emiten **dos ciclos** de trabajo en el LCD, al apretar el pulsador `SW1`. El primero es de **escritura** y el segundo de **lectura**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-7.png)
+
+Como son dos ciclos consecutivos, en el segundo el bit de busy está a 1. Los resultados los comprobamos con el **analizador lógico**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-8.png) 
+
+Se comprueba cómo en el segundo ciclo se obtiene el valor del flag de busy. También se puede ver que aunque la señal `rs` la tenemos a **1** en el circuito, al realizarse la lectura se pone a 0. También comprobamos cómo la dirección del pin DB7 cambia (sañal oen) según se trate de un ciclo de lectura o de escritura
 
 # Research
 
