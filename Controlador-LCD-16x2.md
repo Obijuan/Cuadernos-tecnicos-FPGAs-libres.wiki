@@ -894,6 +894,10 @@ Como son dos ciclos consecutivos, en el segundo el bit de busy está a 1. Los re
 
 Se comprueba cómo en el segundo ciclo se obtiene el valor del flag de busy. También se puede ver que aunque la señal `rs` la tenemos a **1** en el circuito, al realizarse la lectura se pone a 0. También comprobamos cómo la dirección del pin DB7 cambia (señal `oen`) según se trate de un ciclo de lectura o de escritura
 
+## Bloque LCD-io-8-bits
+
+TODO
+
 ## TODO
 
 * Ejemplo 24 pero con inicialización... para poder probarlo imprimiendo caracters en el LCD...
