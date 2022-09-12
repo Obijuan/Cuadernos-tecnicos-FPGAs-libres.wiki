@@ -897,6 +897,16 @@ Se comprueba cómo en el segundo ciclo se obtiene el valor del flag de busy. Tam
 
 ## Bloque LCD-io-8-bits
 
+El **bloque LCD-io-8-bits** encapsula la lógica necesaria para la configuración del pin D7 (Por donde viene el flag de busy) como entrada/salida, haciendo que los circuitos se simplifiquen
+
+(Dibujo)  
+
+La **implementación** se muestra en esta figura:
+
+(Dibujo implementación)
+
+## Ejemplo 25: Probando el bloque LCD-io-8-bits
+
 TODO
 
 ## TODO
