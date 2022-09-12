@@ -901,6 +901,8 @@ El **bloque LCD-io-8-bits** encapsula la lógica necesaria para la configuració
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-10.png)
 
+(Descripción de los pines)  
+
 La **implementación** se muestra en esta figura:
 
 (Dibujo implementación)
