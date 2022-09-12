@@ -899,7 +899,7 @@ Se comprueba cómo en el segundo ciclo se obtiene el valor del flag de busy. Tam
 
 El **bloque LCD-io-8-bits** encapsula la lógica necesaria para la configuración del pin D7 (Por donde viene el flag de busy) como entrada/salida, haciendo que los circuitos se simplifiquen
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-10.png)
 
 La **implementación** se muestra en esta figura:
 
