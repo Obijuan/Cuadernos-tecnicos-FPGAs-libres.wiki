@@ -50,6 +50,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Bloque LCD-cycle-rw](#bloque-lcd-cycle-rw)  
   * [Ejemplo 24: Probando el bloque LCD-cycle-rw](#ejemplo-24-probando-el-bloque-lcd-cycle-rw)  
   * [Bloque LCD-io-8-bits](#bloque-lcd-io-8-bits)  
+  * [Ejemplo 25: Probando el bloque LCD-io-8-bits](#ejemplo-25-probando-el-bloque-lcd-io-8-bits)  
 * (En construcción...)  
 
 # Introducción
