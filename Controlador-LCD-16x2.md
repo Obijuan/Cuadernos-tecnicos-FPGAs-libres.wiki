@@ -901,11 +901,17 @@ El **bloque LCD-io-8-bits** encapsula la lógica necesaria para la configuració
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-10.png)
 
-(Descripción de los pines)  
+Hay dos **señales de entrada**:
+* `dout[7:0]`: Valor a enviar a los pines del LCD  
+* `oen`: Configuración de la salida: 1-salida, 0-entrada
+
+Estas son las dos señales de salida del bloque:
+* `dpin[7:0]`: A los pines del LCD
+* `DB7_in`: Señal D7 de entrada (por donde llega el Busy flag desde el LCD)
 
 La **implementación** se muestra en esta figura:
 
-(Dibujo implementación)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-11.png)
 
 ## Ejemplo 25: Probando el bloque LCD-io-8-bits
 
