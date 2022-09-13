@@ -916,7 +916,7 @@ La **implementación** se muestra en esta figura:
 
 ## Ejemplo 25: Probando el bloque LCD-io-8-bits
 
-TODO
+Este ejemplo hace **exactamente lo mismo que el 24**, pero se usa el **bloque LCD-io-8-bits**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-12.png)
 
