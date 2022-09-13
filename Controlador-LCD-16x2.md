@@ -922,8 +922,7 @@ Este ejemplo hace **exactamente lo mismo que el 24**, pero se usa el **bloque LC
 
 ## TODO
 
-* Ejemplo 24 pero con inicialización... para poder probarlo imprimiendo caracters en el LCD...
-* Bloque LCD-IO (pensar en el nombre): para configurar pin de busy como E/S
+* Ejemplo: Circuito en bucle, que se quede esperando a que una señal se ponga a 0
 
 # Research
 
