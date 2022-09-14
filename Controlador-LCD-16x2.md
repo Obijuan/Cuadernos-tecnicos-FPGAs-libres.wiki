@@ -51,7 +51,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Ejemplo 24: Probando el bloque LCD-cycle-rw](#ejemplo-24-probando-el-bloque-lcd-cycle-rw)  
   * [Bloque LCD-io-8-bits](#bloque-lcd-io-8-bits)  
   * [Ejemplo 25: Probando el bloque LCD-io-8-bits](#ejemplo-25-probando-el-bloque-lcd-io-8-bits)  
-  * [Ejemplo 26: Circuito de repetición condicional de una acción](#ejemplo-26-circuito-de-repetici%C3%B3n-de-una-acci%C3%B3n)
+  * [Ejemplo 26: Circuito de repetición condicional de una acción](#ejemplo-26-circuito-de-repetici%C3%B3n-condicional-de-una-acci%C3%B3n)
 * (En construcción...)  
 
 # Introducción
