@@ -977,6 +977,12 @@ El tiempo de escritura de los caracteres en el LCD es de 37µs, similar al que h
 
 ## El bloque LCD-wait-8-bits
 
+Este bloque genera los **ciclos del LCD** necesarios, con los **retrasos** necesarios, según la operación a realizar
+
+* **Comandos de inicialización** (cmd=0): Se genera un **ciclo de escritura** y se añade un **retraso de 5ms**  
+* **Comando normal** (cmd=1) de escritura (rw=0): Se genera un **ciclo de escritura** y se añade un **retraso de 8 ciclos**
+* **Lectura** (cmd=1, rw=1): Se genera un **ciclo de lectura** y se **ESPERA** hasta que el flag de **busy se ponga a 0**
+
 ### TODO
 
 
