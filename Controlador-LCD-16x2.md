@@ -985,6 +985,12 @@ Este bloque genera los **ciclos del LCD** necesarios, con los **retrasos** neces
 
 ### TODO
 
+* Añadir temporización (8 ciclos y 5ms) al ejemplo 27
+* Señal de busy que incluya las temporizaciones anteriores  
+* Máquina para enviar los comandos de inicialización
+* Comprobar que la inicialización está ok
+* Añadir un SKIP para que si hay inicializacion no se haga la escritura (solo el primer ciclo)  
+* Comprobar que se pueden escribir caracteres seguidos
 
 
 # Research
