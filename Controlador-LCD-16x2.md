@@ -938,6 +938,13 @@ Este bucle se mantiene hasta que se aprieta el pulsador `SW2` y el flag de busy 
 
 ## Ejemplo 27: Esperando que el busy flag sea 0
 
+En este ejemplo emitimos **dos ciclos** en el LCD. El primero es de **escritura**. Se envía el comando `CLS`. Y a continuación se hace un **ciclo de lectura**. Mientras que el flag de busy sea 1, es decir, mientras el LCD esté ocupado ejecutando el comando CLS, se siguen realizando ciclos de lectura
+
+Una vez que el **flag de busy** se pone a 0, que nos indica que el LCD ha terminado la operación anterior y ya está listo, se enciende el LED0 durante un segundo
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-14.png)
+
+
 
 
 ## TODO
