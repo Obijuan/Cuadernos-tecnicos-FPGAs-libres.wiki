@@ -966,16 +966,16 @@ Este proceso se repite hasta que el flag de busy se pone a 0. La parte final la 
 
 Como estamos leyendo el flag de busy, podemos determine el **tiempo exacto** que tarda el comando en ejecutarse. El valor que hemos medido es de **1.3ms** aproximadamente
 
-Si ahora probamos con otro comando, como por ejemplo el escribir una 'A' (Hay que cambiar rs a 1), vemos que el tiempo que nos sale es de xxxxx:
+Si ahora probamos con otro comando, como por ejemplo el escribir una 'A' (Hay que cambiar rs a 1), vemos que el tiempo que nos sale es de **29.2 µs**:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-17.png)
 
+En la tabla 6 (página 24 de la hoja de datos) se muestran los tiempos máximos de cada instrucción. El tiempo del CLS no está indicado, pero sí el del home (que es de 1.52ms), similar al que hemos obtenido con el CLS
 
+El tiempo de escritura de los caracteres en el LCD es de 37µs, similar al que hemos obtenido nosotros
 
 
 ## TODO
-
-Escribir una 'A' y esperar a que BF se ponga a 0
 
 
 # Research
