@@ -933,11 +933,14 @@ Este principio lo entendemos mejor en el siguiente **circuito de ejemplo**, que 
 
 Se utiliza como máquina de ejemplo un **Delay** de dos ciclos. Esta máquina se arranca al apretar el pulsador `SW1`. También se pone a 1 el Flag de Busy (Biestable RS). Un **demultiplexor** es el encargado de seleccionar lo que se debe hacer en función del estado del **Flag de busy**: Si este flag está a 1, el tic de `done` de la máquina se vuelve a meter por `start`, haciendo un **bucle espacial**
 
-Este bucle se mantiene hasta que se aprieta el pulsador `SW2` y el flag de busy se pone a 0. Entonces hora el demultiplexor selecciona el otro camino y envía el tic hacia la **etiqueta DONE**, lo que provoca que se encienda el LED0 durante 1 segundo.  Ahora la máquina ya no se está ejecutando en bucle
+Este bucle se mantiene hasta que se aprieta el pulsador `SW2` y el flag de busy se pone a 0. Entonces ahora el demultiplexor selecciona el otro camino y envía el tic hacia la **etiqueta DONE**, lo que provoca que se encienda el LED0 durante 1 segundo.  Ahora la máquina ya no se está ejecutando en bucle
 
 ## Ejemplo 27: xxxxxxx
 
 ## TODO
+
+Escribir una 'A' y esperar a que BF se ponga a 0
+
 
 # Research
 
