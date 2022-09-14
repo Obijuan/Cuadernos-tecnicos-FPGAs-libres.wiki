@@ -51,6 +51,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Ejemplo 24: Probando el bloque LCD-cycle-rw](#ejemplo-24-probando-el-bloque-lcd-cycle-rw)  
   * [Bloque LCD-io-8-bits](#bloque-lcd-io-8-bits)  
   * [Ejemplo 25: Probando el bloque LCD-io-8-bits](#ejemplo-25-probando-el-bloque-lcd-io-8-bits)  
+  * [Ejemplo 26: Circuito de repetición condicional de una acción](#ejemplo-26-circuito-de-repetici%C3%B3n-de-una-acci%C3%B3n)
 * (En construcción...)  
 
 # Introducción
@@ -920,7 +921,7 @@ Este ejemplo hace **exactamente lo mismo que el 24**, pero se usa el **bloque LC
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-12.png)
 
-## Ejemplo 26: Circuito de repetición de una acción
+## Ejemplo 26: Circuito de repetición condicional de una acción
 
 El siguiente **comportamiento** a implementar en nuestro controlador es el de **leer el flag de busy** del LCD y **esperar hasta que se ponga a 0**, es decir, **esperar hasta que el LCD termine de ejecutar la acción anterior**
 
