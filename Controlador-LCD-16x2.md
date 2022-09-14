@@ -974,8 +974,10 @@ En la tabla 6 (página 24 de la hoja de datos) se muestran los tiempos máximos 
 
 El tiempo de escritura de los caracteres en el LCD es de 37µs, similar al que hemos obtenido nosotros
 
+## El bloque LCD-wait-8-bits
 
-## TODO
+### TODO
+
 
 
 # Research
