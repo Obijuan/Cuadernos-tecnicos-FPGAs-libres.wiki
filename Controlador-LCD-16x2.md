@@ -954,6 +954,22 @@ En este **cronograma** se muestra el funcionamiento a en los primeros instantes
 4. El tic aparece por la etiqueta `LOOP`, para que se genere un nuevo ciclo de lectura. Ahora en `done` no hay tic
 5. El nuevo ciclo de lectura ha terminado, pero hay que repetirlo nuevamente porque el flag de busy sigue a 1
 
+Este proceso se repite hasta que el flag de busy se pone a 0. La parte final la vemos en este **cronograma**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-16.png)
+
+1. Hay un tic en `LOOP` por lo que se ejecuta un nuevo ciclo de lectura (el último)
+2. Último ciclo de lectura
+3. Se lee el flag de busy, y ahora vale 0
+4. Aparece un tic en `done` (en vez de en loop), ya que no hay que realizar nuevos ciclos de lectura
+5. El tiempo que transcurre entre los dos tics de done indican el tiempo que ha tardado el comando en ejecutarse: 1.3ms
+
+Como estamos leyendo el flag de busy, podemos determine el **tiempo exacto** que tarda el comando en ejecutarse. El valor que hemos medido es de **1.3ms** aproximadamente
+
+Si ahora probamos con otro comando, como por ejemplo el escribir una 'A' (Hay que cambiar rs a 1), vemos que el tiempo que nos sale es de xxxxx:
+
+(Dibujo)  
+
 
 
 
