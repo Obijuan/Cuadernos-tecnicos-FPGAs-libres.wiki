@@ -983,6 +983,8 @@ Este bloque genera los **ciclos del LCD** necesarios, con los **retrasos** neces
 * **Comando normal** (cmd=1) de escritura (rw=0): Se genera un **ciclo de escritura** y se añade un **retraso de 8 ciclos**
 * **Lectura** (cmd=1, rw=1): Se genera un **ciclo de lectura** y se **ESPERA** hasta que el flag de **busy se ponga a 0**
 
+(Dibujo del bloque)
+
 ### TODO
 
 * Añadir temporización (8 ciclos y 5ms) al ejemplo 27
