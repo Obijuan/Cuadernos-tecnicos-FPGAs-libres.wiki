@@ -944,6 +944,16 @@ Una vez que el **flag de busy** se pone a 0, que nos indica que el LCD ha termin
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-14.png)
 
+En este **cronograma** se muestra el funcionamiento a en los primeros instantes
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-15.png)
+
+1. Primero se emite un **ciclo de escritura**. Este ciclo finaliza cuando llega un tic por `done`
+2. Ahora se emite un **ciclo de lectura**
+3. El busy flag se pone a 1 (El LCD está ocupado con el comando CLS)
+4. El tic aparece por la etiqueta `LOOP`, para que se genere un nuevo ciclo de lectura. Ahora en `done` no hay tic
+5. El nuevo ciclo de lectura ha terminado, pero hay que repetirlo nuevamente porque el flag de busy sigue a 1
+
 
 
 
