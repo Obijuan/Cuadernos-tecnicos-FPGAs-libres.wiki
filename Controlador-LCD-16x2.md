@@ -920,6 +920,16 @@ Este ejemplo hace **exactamente lo mismo que el 24**, pero se usa el **bloque LC
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-12.png)
 
+## Ejemplo 26: Circuito de repetición de una acción
+
+El siguiente **comportamiento** a implementar en nuestro controlador es el de **leer el flag de busy** del LCD y **esperar hasta que se ponga a 0**, es decir, **esperar hasta que el LCD termine de ejecutar la acción anterior**
+
+Esto lo implementamos mediante un **bucle espacial**: Hay un tic que recorre una máquina, y al salir de ella vuelve a entrar (la salida está conectada de nuevo con la entrada). Pero si se cumple una condición esta realimentación no se produce, finalizando el bucle
+
+Este principio lo entendemos mejor en el siguiente **circuito de ejemplo**, que se puede probar con pulsadores y LEDs (sin LCD y sin analizador lógico)
+
+(Circuito)
+
 ## TODO
 
 * Ejemplo: Circuito en bucle, que se quede esperando a que una señal se ponga a 0
