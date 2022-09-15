@@ -1015,6 +1015,16 @@ Esto es lo que **sucede** en los puntos marcados en amarillo:
 3. El valor del flag de busy es 1 (Ocupado), por lo que se repite la lectura hasta que sea 0
 4. El flag ya es 0: El controlador termina y se activa el tic de `done`
 
+## TODO
+
+* Ejemplo donde se haga primero una lectura (busy flag) y luego una escritura
+* Añadir al ejemplo el skip en el caso de ser un comando de inicialización
+* Crear la primera versión del controlador LCD-write-busy-8-bits
+* Ejemplo de uso del controlador: imprmir un carácter
+* Ejemplo: Añadir la impresión de varios comandos
+* Ejemplo: Añadir la inicialización
+
+
 # Research
 
 ```python
@@ -1023,15 +1033,6 @@ Esto es lo que **sucede** en los puntos marcados en amarillo:
 
 
 # Log
-
-## 2022-Jul-26
-
-
-Lo primero que voy a hacer es leer BF directamente con el analizador lógico... para comprobar que efectivamente está todo ok.... Vamos a escribir el carácter 'A' y luego chequeamos el busy flag
-
-Esto es lo que hace el ejemplo **06_lcd_basic_8bits-print-a-busy**. Con el pulsador SW1 se hace un ciclo de lectura y no se termina hasta que BF es 0. El valor del BF se muestra en el LED7. Cuando se aprieta SW2 se escribe una 'A' e inmediatamente se entra en el bucle de lectura. Se puede apreciar cómo el LED7 se enciende tímidamente (apenas se ve). La operación de escritura tarda 37 µs (Página 25 del Datasheet), que son 444 ciclos de reloj (se emiten unos 444/12 = 39 ciclos de E, esto se podría ver con el Analizador lógico)
-
-En el ejemplo **07_lcd-basic_8bits-print-aa** al apretar sw2 se imprime una 'A', luego se espera al BF, y se imprime otra 'A'. He tenido que añadir 3 ciclos adicionales de retardo entre el wait y el segundo print, que todavía no tengo muy claros. Tengo que tomar mediciones... pero al menos ya está funcionando....
 
 ## 2022-Jul-27
 
