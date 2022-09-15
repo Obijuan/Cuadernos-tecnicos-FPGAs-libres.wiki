@@ -1022,6 +1022,12 @@ A partir del bloque **LCD-wait-8-bits** ya se puede construir el controlador. Lo
 
 Para enviar un comando normal primero hay que leer del LCD (ciclo de lectura) hasta que el busy flag se ponga a 0, indicando que el LCD está listo para ejecutar el comando. A continuación hay que generar el ciclo de escritura. Es decir, hay que activar 2 veces el bloque **LCD-wait-8-bits**, usando una **máquina de contar de 1 bit**
 
+Esto es lo que se hizo en el **ejemplo 28**
+
+Ahora tenemos que implementar los comandos de inicialización especiales. En estos comandos sólo hay que hacer una escritura, porque el LCD todavía no está inicializado y NO se puede leer el Flag de busy
+
+En este circuito se añade la lógica adicional para la implementación de los comandos de inicialización. Cuando `cmd` es 0, la segunda escritura NO se realiza. Si el comando es normal, entonces se hacen primero la lectura y luego la escritura
+
 (Dibujo circuito)  
 
 
