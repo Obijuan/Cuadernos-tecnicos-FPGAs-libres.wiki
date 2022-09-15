@@ -987,7 +987,13 @@ Este bloque es similar al **LCD-cycle-rw**: generar los ciclos de acceso al LCD 
 
 La **implementación** se muestra en esta figura
 
-(Implementación)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-19.png)
+
+Todo gira en torno al **bloque LCD-cycle-rw**. Si se trata de una lectura y el flag de busy está a uno, se entra en el bucle. Este bucle genera ciclos de lectura hasta que el LCD esté disponible
+
+En el caso de un ciclo de escritura o que el flag de busy esté a cero, se añade un **retraso de 8 ciclos**, y se pasa a la siguiente fase. Este retraso de 8 ciclos se ha añadido **experimentalmente**, para dejar un tiempo entre la lectura y la escritura. Si no se añaden estos ciclos, a veces se "come" caracteres
+
+En la fase 2 se añade el **retardo de 5ms** en caso de tratarse de un **comando especial de inicialización**
 
 ## Ejemplo 28: Probando el bloque LCD-wait-8-bits
 
