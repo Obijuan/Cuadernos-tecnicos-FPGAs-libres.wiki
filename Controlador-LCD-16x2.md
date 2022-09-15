@@ -998,9 +998,15 @@ En la fase 2 se añade el **retardo de 5ms** en caso de tratarse de un **comando
 
 ## Ejemplo 28: Probando el bloque LCD-wait-8-bits
 
-### TODO
+En este circuito realizamos un ciclo de escritura y uno de lectura consecutivos, usando el bloque **LCD-wait-8-bits**. El LCD se queda listo para recibir el siguiente comando, ya que este bloque realiza las esperas necesarias (comprobando que el flag de busy esté a 0)
+
+El comando que se usa es el de impresión: Se imprime el carácter 'A' en el LCD, que sólo se verá si previamente hemos dejado el LCD inicializado (ya que este ejemplo todavía no realiza esta inicialización)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-20.png)
+
+Con el **analizador lógico** vemos el cronograma y comprobamos que funciona correctamente:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-21.png)
 
 
 
