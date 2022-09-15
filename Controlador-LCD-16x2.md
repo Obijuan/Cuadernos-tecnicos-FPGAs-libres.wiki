@@ -1020,11 +1020,14 @@ Esto es lo que **sucede** en los puntos marcados en amarillo:
 
 A partir del bloque **LCD-wait-8-bits** ya se puede construir el controlador. Lo iremos construyendo paso a paso, resolviendo los problemas uno a uno. Primero implementaremos el controlador para **comandos normales**
 
-Para enviar un comando normal primero hay que leer del LCD (ciclo de lectura) hasta que el busy flag se ponga a 0, indicando que el LCD está listo para ejecutar el comando. A continuación hay que generar el ciclo de escritura. Es decir, hay que activar 2 veces el bloque **LCD-wait-8-bits**, usando una máquina de contar de 1 bit
+Para enviar un comando normal primero hay que leer del LCD (ciclo de lectura) hasta que el busy flag se ponga a 0, indicando que el LCD está listo para ejecutar el comando. A continuación hay que generar el ciclo de escritura. Es decir, hay que activar 2 veces el bloque **LCD-wait-8-bits**, usando una **máquina de contar de 1 bit**
+
+(Dibujo circuito)  
+
+
 
 ## TODO
 
-* Ejemplo donde se haga primero una lectura (busy flag) y luego una escritura
 * Añadir al ejemplo el skip en el caso de ser un comando de inicialización
 * Crear la primera versión del controlador LCD-write-busy-8-bits
 * Ejemplo de uso del controlador: imprmir un carácter
