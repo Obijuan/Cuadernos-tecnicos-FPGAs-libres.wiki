@@ -1015,6 +1015,12 @@ Esto es lo que **sucede** en los puntos marcados en amarillo:
 3. El valor del flag de busy es 1 (Ocupado), por lo que se repite la lectura hasta que sea 0
 4. El flag ya es 0: El controlador termina y se activa el tic de `done`
 
+## Ejemplo 29: Implementando el controlador (I): comandos normales
+
+A partir del bloque **LCD-wait-8-bits** ya se puede construir el controlador. Lo iremos construyendo paso a paso, resolviendo los problemas uno a uno. Primero implementaremos el controlador para **comandos normales**
+
+Para enviar un comando normal primero hay que leer del LCD (ciclo de lectura) hasta que el busy flag se ponga a 0, indicando que el LCD está listo para ejecutar el comando. A continuación hay que generar el ciclo de escritura. Es decir, hay que activar 2 veces el bloque **LCD-wait-8-bits**, usando una máquina de contar de 1 bit
+
 ## TODO
 
 * Ejemplo donde se haga primero una lectura (busy flag) y luego una escritura
