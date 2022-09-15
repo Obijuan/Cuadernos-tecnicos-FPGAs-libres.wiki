@@ -977,7 +977,7 @@ El tiempo de escritura de los caracteres en el LCD es de 37µs, similar al que h
 
 ## El bloque LCD-wait-8-bits
 
-Este bloque genera los **ciclos del LCD** necesarios, con los **retrasos** adecuados a la operación a realizar
+Este bloque es similar al **LCD-cycle-rw**: generar los ciclos de acceso al LCD (en lectura y escritura). Su interfaz, además, es la misma. La misión de este bloque es generar los **retrasos** adecuados a la operación a realizar. Se resumen a continuación:
 
 * **Comandos de inicialización** (cmd=0): Se genera un **ciclo de escritura** y se añade un **retraso de 5ms**  
 * **Comando normal** (cmd=1) de escritura (rw=0): Se genera un **ciclo de escritura** y se añade un **retraso de 8 ciclos**
@@ -985,7 +985,7 @@ Este bloque genera los **ciclos del LCD** necesarios, con los **retrasos** adecu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-18.png)
 
-(Misión de este bloque...)  
+La **implementación** se muestra en esta figura
 
 (Implementación)  
 
