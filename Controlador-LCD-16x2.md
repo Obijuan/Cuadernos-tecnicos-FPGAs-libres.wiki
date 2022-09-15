@@ -1000,6 +1000,8 @@ En la fase 2 se añade el **retardo de 5ms** en caso de tratarse de un **comando
 
 ### TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-20.png)
+
 
 
 # Research
