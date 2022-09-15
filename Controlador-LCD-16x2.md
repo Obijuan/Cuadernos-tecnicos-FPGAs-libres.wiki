@@ -1008,7 +1008,12 @@ Con el **analizador lógico** vemos el cronograma y comprobamos que funciona cor
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-21.png)
 
+Esto es lo que **sucede** en los puntos marcados en amarillo:
 
+1. Ciclo de escritura: Se escribe el carácter 'A' en el LCD
+2. Ciclo de lectura: Se lee el flag de busy del LCD
+3. El valor del flag de busy es 1 (Ocupado), por lo que se repite la lectura hasta que sea 0
+4. El flag ya es 0: El controlador termina y se activa el tic de `done`
 
 # Research
 
