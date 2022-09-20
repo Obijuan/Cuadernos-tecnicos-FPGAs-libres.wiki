@@ -55,7 +55,8 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Ejemplo 27: Esperando a que el busy flag sea 0](#ejemplo-27-esperando-que-el-busy-flag-sea-0)  
   * [Bloque LCD-wait-8-bits](#el-bloque-lcd-wait-8-bits)   
   * [Ejemplo 28: Probando el bloque LCD-wait-8-bits](#ejemplo-28-probando-el-bloque-lcd-wait-8-bits)  
-  * [Ejemplo 29: Implementando el controlador (I): Comandos normales](#ejemplo-29-implementando-el-controlador-i-comandos-de-inicializaci%C3%B3n)  
+  * [Ejemplo 29: Implementando el controlador (I): Comandos de inicialización](#ejemplo-29-implementando-el-controlador-i-comandos-de-inicializaci%C3%B3n)  
+  * [Ejemplo 30: Implementando el controlador (II): Comandos de inicialización](#ejemplo-30-implementando-el-controlador-ii-comandos-de-inicializaci%C3%B3n)  
 * (En construcción...)  
 
 # Introducción
