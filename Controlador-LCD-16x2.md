@@ -1044,6 +1044,13 @@ Ahora con sólo apretar el pulsador `SW1` una vez se realiza la inicialización 
 
 ## Ejemplo 31: Implementando el controlador (III): comandos normales y de inicialización
 
+El siguiente paso es hacer una prueba de inicialización seguida de la impresión del carácter 'A'. Ahora la señal `cmd` se mantiene a 0 durante los primeros 6 comandos y luego se pone a 1 para indicar que el séptimo dato es un comando normal
+
+También hay que poner la señal `rs_in` a 0 durante los 6 comandos de inicialización y luego a 1 para hacer la **impresión**
+
+Este es el circuito:  
+
+(Dibujo del circuito 31)  
 
 ## TODO
 
