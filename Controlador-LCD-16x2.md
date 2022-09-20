@@ -1028,13 +1028,21 @@ Ahora tenemos que implementar los **comandos de inicialización especiales**. En
 
 En este circuito se añade la **lógica adicional** para la implementación de los comandos de inicialización. Cuando `cmd` es 0, la lectura NO se realiza (Se salta el bloque *LCD-wait-8-bits*)  
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-22.png)  
+
+El circuito se pruede probar **sin analizador lógico**. Tras apretar 6 veces el pulsador `SW1`, el LCD se inicializa y el cursor se queda parpadeando en la posición (0,0). Observamos, que la inicialización funciona. Efectivamente sólo se realiza un ciclo de escritura con cada pulsación del botón
+
+## Ejemplo 30: Implementando el controlador (II): comandos de inicialización
+
+El siguiente paso es que todos estos comando de inicialización se envíen de golpe, para comprobar que la temporización funciona bien. Por ello colocamos una **máquina de contar** de 3 bits, y hacemos que se ejecute **6 veces**. En cada **ejecución** se envía un **comando de inicialización**
+
 (Dibujo circuito)  
+
 
 
 
 ## TODO
 
-* Añadir al ejemplo el skip en el caso de ser un comando de inicialización
 * Crear la primera versión del controlador LCD-write-busy-8-bits
 * Ejemplo de uso del controlador: imprmir un carácter
 * Ejemplo: Añadir la impresión de varios comandos
