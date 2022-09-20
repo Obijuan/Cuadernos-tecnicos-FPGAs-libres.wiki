@@ -1052,6 +1052,10 @@ Este es el circuito:
 
 (Dibujo del circuito 31)  
 
+Ahora al apretar el pulsador (tras un reset) se inicializa, se borra la pantalla y se imprime una `A`. Si se aprieta una segunda vez se imprimen 7 `A` seguidas (porque las señales `cmd` y `rs_in` están a 1, y el dato está con `A`)  
+
+¡Nuestro controlador funciona! Tanto con comandos de inicialización como con comandos normales
+
 ## TODO
 
 * Crear la primera versión del controlador LCD-write-busy-8-bits
