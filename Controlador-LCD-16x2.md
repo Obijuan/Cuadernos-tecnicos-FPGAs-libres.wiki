@@ -1016,17 +1016,17 @@ Esto es lo que **sucede** en los puntos marcados en amarillo:
 3. El valor del flag de busy es 1 (Ocupado), por lo que se repite la lectura hasta que sea 0
 4. El flag ya es 0: El controlador termina y se activa el tic de `done`
 
-## Ejemplo 29: Implementando el controlador (I): comandos normales
+## Ejemplo 29: Implementando el controlador (I): comandos de inicialización
 
 A partir del bloque **LCD-wait-8-bits** ya se puede construir el controlador. Lo iremos construyendo paso a paso, resolviendo los problemas uno a uno. Primero implementaremos el controlador para **comandos normales**
 
-Para enviar un comando normal primero hay que leer del LCD (ciclo de lectura) hasta que el busy flag se ponga a 0, indicando que el LCD está listo para ejecutar el comando. A continuación hay que generar el ciclo de escritura. Es decir, hay que activar 2 veces el bloque **LCD-wait-8-bits**, usando una **máquina de contar de 1 bit**
+Para enviar un **comando normal** primero hay que leer del LCD (ciclo de lectura) hasta que el busy flag se ponga a 0, indicando que el LCD está listo para ejecutar el comando. A continuación hay que generar el **ciclo de escritura**. Es decir, hay que activar **2 veces** el bloque **LCD-wait-8-bits**, usando una **máquina de contar de 1 bit**
 
 Esto es lo que se hizo en el **ejemplo 28**
 
-Ahora tenemos que implementar los comandos de inicialización especiales. En estos comandos sólo hay que hacer una escritura, porque el LCD todavía no está inicializado y NO se puede leer el Flag de busy
+Ahora tenemos que implementar los **comandos de inicialización especiales**. En estos comandos **sólo hay que hacer una escritura**, porque el LCD todavía no está inicializado y NO se puede leer el Flag de busy. Por ello, **el ciclo de lectura HAY QUE SALTARLO**
 
-En este circuito se añade la lógica adicional para la implementación de los comandos de inicialización. Cuando `cmd` es 0, la segunda escritura NO se realiza. Si el comando es normal, entonces se hacen primero la lectura y luego la escritura
+En este circuito se añade la **lógica adicional** para la implementación de los comandos de inicialización. Cuando `cmd` es 0, la lectura NO se realiza (Se salta el bloque *LCD-wait-8-bits*)  
 
 (Dibujo circuito)  
 
