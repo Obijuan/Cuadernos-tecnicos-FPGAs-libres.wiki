@@ -1037,9 +1037,11 @@ El circuito se pruede probar **sin analizador lógico**. Tras apretar 6 veces el
 
 El siguiente paso es que todos estos comando de inicialización se envíen de golpe, para comprobar que la temporización funciona bien. Por ello colocamos una **máquina de contar** de 3 bits, y hacemos que se ejecute **6 veces**. En cada **ejecución** se envía un **comando de inicialización**
 
-(Dibujo circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-23.png)  
 
+Ahora con sólo apretar el pulsador `SW1` una vez se realiza la inicialización completa y el cursor se pone a parpadear en la posición inicial
 
+## Ejemplo 31: Implementando el controlador (III): comandos normales y de inicialización
 
 
 ## TODO
