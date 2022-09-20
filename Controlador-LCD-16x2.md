@@ -1056,7 +1056,7 @@ Ahora al apretar el pulsador (tras un reset) se inicializa, se borra la pantalla
 
 (Dibujo de la pantalla con una A y luego con 8 Aes)  
 
-¡Nuestro controlador funciona! Tanto con comandos de inicialización como con comandos normales
+**¡Nuestro controlador funciona!** Tanto con comandos de inicialización como con comandos normales
 
 ## TODO
 
