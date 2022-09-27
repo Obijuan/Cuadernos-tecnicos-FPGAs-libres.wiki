@@ -1065,7 +1065,7 @@ TODO
 
 ## TODO
 
-* Crear la primera versión del controlador LCD-write-busy-8-bits
+* Crear la primera versión del controlador LCD-write-busy-8-bits --> Ejemplo 35_temp
 * Ejemplo de uso del controlador: imprmir un carácter
 * Ejemplo: Añadir la impresión de varios comandos
 * Ejemplo: Añadir la inicialización
