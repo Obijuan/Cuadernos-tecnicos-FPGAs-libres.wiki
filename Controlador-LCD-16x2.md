@@ -1054,7 +1054,7 @@ Este es el circuito:
 
 Ahora al apretar el pulsador (tras un reset) se inicializa, se borra la pantalla y se imprime una `A`. Si se aprieta una segunda vez se imprimen 7 `A` seguidas (porque las señales `cmd` y `rs_in` están a 1, y el dato está con `A`)  
 
-(Dibujo de la pantalla con una A y luego con 8 Aes)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-25.png)
 
 **¡Nuestro controlador funciona!** Tanto con comandos de inicialización como con comandos normales
 
