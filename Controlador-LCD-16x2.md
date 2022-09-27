@@ -58,6 +58,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Ejemplo 29: Implementando el controlador (I): Comandos de inicialización](#ejemplo-29-implementando-el-controlador-i-comandos-de-inicializaci%C3%B3n)  
   * [Ejemplo 30: Implementando el controlador (II): Comandos de inicialización](#ejemplo-30-implementando-el-controlador-ii-comandos-de-inicializaci%C3%B3n)  
   * [Ejemplo 31: Implementando el controlador (III): Comandos normales y de inicialización](#ejemplo-31-implementando-el-controlador-iii-comandos-normales-y-de-inicializaci%C3%B3n)  
+  * [Bloque LCD-write-busy-8-bits](#bloque-lcd-write-busy-8-bits)  
 * (En construcción...)  
 
 # Introducción
