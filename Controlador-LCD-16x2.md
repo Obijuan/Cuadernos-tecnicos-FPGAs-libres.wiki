@@ -1058,9 +1058,9 @@ Ahora al apretar el pulsador (tras un reset) se inicializa, se borra la pantalla
 
 **¡Nuestro controlador funciona!** Tanto con comandos de inicialización como con comandos normales
 
-## El Bloque LCD-write-open-8-bits  
+## Bloque LCD-write-open-8-bits  
 
-
+TODO
 
 ## TODO
 
