@@ -1050,7 +1050,7 @@ También hay que poner la señal `rs_in` a 0 durante los 6 comandos de inicializ
 
 Este es el circuito:  
 
-(Dibujo del circuito 31)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-24.png)
 
 Ahora al apretar el pulsador (tras un reset) se inicializa, se borra la pantalla y se imprime una `A`. Si se aprieta una segunda vez se imprimen 7 `A` seguidas (porque las señales `cmd` y `rs_in` están a 1, y el dato está con `A`)  
 
