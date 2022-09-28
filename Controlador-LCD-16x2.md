@@ -1063,6 +1063,10 @@ Ahora al apretar el pulsador (tras un reset) se inicializa, se borra la pantalla
 
 TODO
 
+## Ejemplo 32: Probando el bloque LCD-write-busy-8-bits
+
+TODO
+
 ## TODO
 
 * Crear la primera versión del controlador LCD-write-busy-8-bits --> Ejemplo 35_temp
