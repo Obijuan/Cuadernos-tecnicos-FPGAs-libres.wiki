@@ -1074,12 +1074,18 @@ ESta es la implementación del bloque:
 
 ## Ejemplo 32: Probando el bloque LCD-write-busy-8-bits
 
+En este ejemplo se inicializa el LCD y se imprime el mensaje `LCD-write-busy8` al apretar el pulsador SW1. Los 4 primeros comandos son de inicialización, por lo que `cmd` se pone a 0. El resto de comandos son normales, y `cmd` se pone a 1
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-28.png)
+
+## Ejemplo 33: Midiendo el controlador LCD-write-busy-8-bits
+
 TODO
+
 
 ## TODO
 
 * Limpiar ejemplos temporales
-* Ejemplo 33: Medir el tiempo que tarda el controlador en imprimir el mensaje (comparar con el controlador de 8 bits en bucle abierto)  
 
 
 # Research
