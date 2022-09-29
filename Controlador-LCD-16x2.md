@@ -1063,6 +1063,8 @@ Ahora al apretar el pulsador (tras un reset) se inicializa, se borra la pantalla
 
 TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-26.png)
+
 ## Ejemplo 32: Probando el bloque LCD-write-busy-8-bits
 
 TODO
@@ -1070,7 +1072,6 @@ TODO
 ## TODO
 
 * Limpiar ejemplos temporales
-* Dibujar bloque SVG LCD-write-busy-8-bits
 * Ejemplo 33: Medir el tiempo que tarda el controlador en imprimir el mensaje (comparar con el controlador de 8 bits en bucle abierto)  
 
 
