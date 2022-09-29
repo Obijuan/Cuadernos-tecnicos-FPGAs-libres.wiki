@@ -1085,9 +1085,21 @@ Esto es lo que aparece en el LCD al apretar el pulsador `sw1`
 
 ## Ejemplo 33: Midiendo el controlador LCD-write-busy-8-bits
 
-TODO
+Partimos del ejemplo 32 y sacamos por los pines DD0-DD5 las señales que queremos medir con el **analizador lógico**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-29.png)
+
+Esto es lo que obtenemos con el **PulseView**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-31.png)
+
+El tiempo total que tarda en imprimirse el mensaje es de **21.8ms**. Se ven los 4 comandos iniciales: Son 4 pulsos en E que están separados una distancia de **5ms**. Así, la inicialización tarda 20ms
+
+Ahora ampliamos la zona con los comandos normales, que no son de inicialización:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-32.png)**
+
+El tiempo que tardan es de **1.8ms**. Un tiempo muchísimo más rápido que si hubiésemos utilizado el controlador en bucle abierto, que tardaría 5ms por comando: Un total de 105ms (2 órdenes de magnitud más rápido!!!!)
 
 ## TODO
 
