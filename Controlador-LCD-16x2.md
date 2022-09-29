@@ -1106,8 +1106,6 @@ El tiempo que tardan es de **1.8ms**. Un tiempo muchísimo más rápido que si h
 
 ## TODO
 
-* Limpiar ejemplos temporales
-
 
 # Research
 
