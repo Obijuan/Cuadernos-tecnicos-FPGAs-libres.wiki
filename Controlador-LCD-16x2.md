@@ -1061,9 +1061,15 @@ Ahora al apretar el pulsador (tras un reset) se inicializa, se borra la pantalla
 
 ## Bloque LCD-write-busy-8-bits  
 
-TODO
+En esta figura se muestran todos los pines del bloque `LCD-write-busy-8bits`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-26.png)
+
+La señal de salida `dout` no se conecta directamente a los pines del LCD, sino que tiene que pasar primero por el bloque `LCD-io` para que el pin DB7 se configure como entrada o salida
+
+ESta es la implemantación del bloque:
+
+(Dibujo)
 
 ## Ejemplo 32: Probando el bloque LCD-write-busy-8-bits
 
