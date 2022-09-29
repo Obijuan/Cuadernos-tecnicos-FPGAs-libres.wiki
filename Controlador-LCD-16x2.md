@@ -1101,6 +1101,8 @@ Ahora ampliamos la zona con los comandos normales, que no son de inicialización
 
 El tiempo que tardan es de **1.8ms**. Un tiempo muchísimo más rápido que si hubiésemos utilizado el controlador en bucle abierto, que tardaría 5ms por comando: Un total de 105ms (2 órdenes de magnitud más rápido!!!!)
 
+# Controlador en Bucle abierto de 4 bits
+
 ## TODO
 
 * Limpiar ejemplos temporales
