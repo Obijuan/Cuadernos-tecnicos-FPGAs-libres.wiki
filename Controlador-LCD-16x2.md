@@ -1069,10 +1069,9 @@ TODO
 
 ## TODO
 
-* Crear la primera versión del controlador LCD-write-busy-8-bits --> Ejemplo 35_temp
-* Ejemplo de uso del controlador: imprmir un carácter
-* Ejemplo: Añadir la impresión de varios comandos
-* Ejemplo: Añadir la inicialización
+* Limpiar ejemplos temporales
+* Dibujar bloque SVG LCD-write-busy-8-bits
+* Ejemplo 33: Medir el tiempo que tarda el controlador en imprimir el mensaje (comparar con el controlador de 8 bits en bucle abierto)  
 
 
 # Research
@@ -1083,10 +1082,6 @@ TODO
 
 
 # Log
-
-## 2022-Jul-27
-
-He agrupado parte del código en otros bloques (refactorización) y se tiene el ejemplo **08-lcd-basic-8bits-print-abcd** que imprime los caracteres 'ABCD' cada vez que se aprieta el botón SW1. Hay que seguir factorizando para hacerlo más sencillo de entender...
 
 ## 2022-Jul-28
 
