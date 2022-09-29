@@ -1079,14 +1079,15 @@ En este ejemplo se inicializa el LCD y se imprime el mensaje `LCD-write-busy8` a
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-28.png)
 
-Esto es lo que aparece en el LCD:
+Esto es lo que aparece en el LCD al apretar el pulsador `sw1`
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-30.png)
 
 ## Ejemplo 33: Midiendo el controlador LCD-write-busy-8-bits
 
 TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-29.png)
 
 ## TODO
 
