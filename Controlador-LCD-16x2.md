@@ -1104,6 +1104,8 @@ El tiempo que tardan es de **1.8ms**. Un tiempo muchísimo más rápido que si h
 
 # Controlador en Bucle cerrado de 4 bits
 
+Este es el controlador más **complicado** de todos. Igual que en los casos anterior, este controlador lo iremos constuyendo **incrementalmente**, resolviendo problemas en cada capa. Partimos del bloque `LCD-cycle-ns`.
+
 ## TODO
 
 
