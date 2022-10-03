@@ -1106,9 +1106,15 @@ El tiempo que tardan es de **1.8ms**. Un tiempo muchísimo más rápido que si h
 
 Este es el controlador más **complicado** de todos. Igual que en los casos anterior, este controlador lo iremos constuyendo **incrementalmente**, resolviendo problemas en cada capa. Partimos del bloque `LCD-cycle-ns`
 
-El primero problema a resolver es el de **emitir dos ciclos** seguidos para un **comando normal**, y sólo uno cuando se trata de un **comando de inicialización**. En este caso, además, la señal de `rs` debe ser 0, y la de `rw` también 0. Además, en cada caso se debe enviar en nibble correspondiente (primero el de mayor peso y luego el de menor)
+El primer problema a resolver es el de **emitir dos ciclos** seguidos para un **comando normal**, y sólo uno cuando se trata de un **comando de inicialización**. En este caso, además, la señal de `rs` debe ser 0, y la de `rw` también 0. Además, en cada caso se debe enviar el *nibble* correspondiente (primero el de mayor peso y luego el de menor)
 
-## Ejemplo 34: xxxxx
+## Ejemplo 34: Generando ciclos en E
+
+En este ejemplo se generan uno o dos ciclos en `E` según el tipo de comando. Si es un comando normal (`cmd`=1), se generan dos ciclos (y se multiplexa el dato). Si es un comando de inicialización (`cmd`=0) sólo se emite uno (y sólo se envía el byte de mayor peso del dato)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-33.png)
+
+(Cronograma de los dos comandos)  
 
 ## TODO
 
