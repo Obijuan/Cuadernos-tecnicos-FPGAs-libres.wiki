@@ -1104,7 +1104,11 @@ El tiempo que tardan es de **1.8ms**. Un tiempo muchísimo más rápido que si h
 
 # Controlador en Bucle cerrado de 4 bits
 
-Este es el controlador más **complicado** de todos. Igual que en los casos anterior, este controlador lo iremos constuyendo **incrementalmente**, resolviendo problemas en cada capa. Partimos del bloque `LCD-cycle-ns`.
+Este es el controlador más **complicado** de todos. Igual que en los casos anterior, este controlador lo iremos constuyendo **incrementalmente**, resolviendo problemas en cada capa. Partimos del bloque `LCD-cycle-ns`
+
+El primero problema a resolver es el de emitir dos ciclos seguidos para un comando normal, y sólo uno cuando se trata de un comando de inicialización. En este caso, además, la señal de `rs` debe ser 0, y la de `rw` también 0
+
+## Ejemplo 34: xxxxx
 
 ## TODO
 
