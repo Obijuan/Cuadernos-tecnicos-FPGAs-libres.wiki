@@ -1128,6 +1128,8 @@ Y cuando se emite un comando de inicialización sólo aparece un pulso en `E`
 
 TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-36.png)
+
 ## TODO
 
 
