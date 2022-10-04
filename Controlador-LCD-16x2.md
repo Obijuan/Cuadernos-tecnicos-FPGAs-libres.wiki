@@ -1143,7 +1143,7 @@ Este ejemplo es el mismo que el 34, pero usando el bloque `LCD-cycle-4-bits`. Lo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-38.png)
 
-## Ejemplo 35: xxxx
+## Ejemplo 36: xxxx
 
 El siguiente problema a resolver es el de realizar **la escritura de un dato en dos etapas****: nibble superior y nibble inferior) y la lectura del flag de busy**.  Pero si el **comando es de inicialización**, entonces sólo se realiza la **escritura de un nibble**, o nada en el caso de lectura
 
