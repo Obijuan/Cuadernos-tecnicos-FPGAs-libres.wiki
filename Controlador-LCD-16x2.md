@@ -1126,9 +1126,21 @@ Y cuando se emite un comando de inicialización sólo aparece un pulso en `E`
 
 ## El bloque LCD-cycle-4-bits
 
-TODO
+Este bloque genera 1 ó 2 ciclos de la señal `E` en función de si la señal de entrada `cmd` es 0 (Inicialización) ó 1 (Comando normal). También obtiene el tic de lectura necesario cuando se quiera leer el flag de busy
+
+Estas son las **E/S** del bloque:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-36.png)
+
+La **implementación** se muestra en esta figura:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-37.png)
+
+## Ejemplo 35: Probando el bloque LCD-cycle-4-bits
+
+Este ejemplo es el mismo que el 34, pero usando el bloque `LCD-cycle-4-bits`. Los resultados son los mismos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-38.png)
 
 ## TODO
 
