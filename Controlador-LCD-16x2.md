@@ -64,6 +64,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
 * [Controlador en bucle cerrado de 4 bits](#controlador-en-bucle-cerrado-de-4-bits)  
   * [Ejemplo 34: Generando ciclos en E](#ejemplo-34-generando-ciclos-en-e)  
   * [El bloque LCD-cycle-4-bits](#el-bloque-lcd-cycle-4-bits)  
+  * [Ejemplo 35: Probando el bloque LCD-cycle-4-bits](#ejemplo-35-probando-el-bloque-lcd-cycle-4-bits)  
 * (En construcción...)  
 
 # Introducción
