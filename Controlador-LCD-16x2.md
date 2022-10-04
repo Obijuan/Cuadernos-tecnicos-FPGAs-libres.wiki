@@ -1115,7 +1115,13 @@ En este ejemplo se generan uno o dos ciclos en `E` según el tipo de comando. Si
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-33.png)
 
-(Cronograma de los dos comandos)  
+Esto es lo que sucede cuando se emite un comando normal: Aparecen los dos pulsos en `E`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-34.png)
+
+Y cuando se emite un comando de inicialización sólo aparece un pulso en `E`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-35.png)
 
 ## TODO
 
