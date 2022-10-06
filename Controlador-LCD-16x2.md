@@ -1179,6 +1179,10 @@ Los resultados son los mismos que el ejempo 36
 
 ## El bloque LCD-cycle-rw-4-bits
 
+TODO
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-44.png)
+
 ## TODO
 
 
