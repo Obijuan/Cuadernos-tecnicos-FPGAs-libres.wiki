@@ -1194,7 +1194,7 @@ Este es el mismo ejemplo que el 36 y 37, pero usando el bloque **LCD-cycle-rw-4-
 
 Los resultados son los mismos
 
-## Ejemplo 39: xxxx
+## Ejemplo 39: Añadiendo retardos y esperas
 
 ## TODO
 
