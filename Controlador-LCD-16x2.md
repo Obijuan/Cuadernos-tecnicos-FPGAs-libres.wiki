@@ -1197,6 +1197,19 @@ Los resultados son los mismos
 
 ## Ejemplo 39: Añadiendo retardos y esperas
 
+El siguiente paso es realizar las esperas necesarias según el tipo de comando:
+
+* **Comando de inicialización** (`cmd`=0): La espera es 5ms  
+* **Comando normal** (`cmd`=1): 
+  * En la escritura se esperan 8 ciclos
+  * La lectura se repite mientras que BF=1. En cuanto BF es 0, se termina
+
+En este circuito de ejemplo se imprime una "A" en el LCD (Si es que previamente estaba incializado), y se espera a que BF sea 0: La inicialización se puede realizar previamente cargando el ejemplo 19
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-46.png)
+
+
+
 ## TODO
 
 
