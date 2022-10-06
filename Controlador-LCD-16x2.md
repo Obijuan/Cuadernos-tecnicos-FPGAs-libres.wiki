@@ -1145,9 +1145,19 @@ Este ejemplo es el mismo que el 34, pero usando el bloque `LCD-cycle-4-bits`. Lo
 
 ## Ejemplo 36: Leyendo el flag de Busy
 
-El siguiente problema a resolver es el de realizar **la escritura de un dato en dos etapas**: nibble superior y nibble inferior, y la lectura del flag de busy**.  Pero si el **comando es de inicialización**, entonces sólo se realiza la **escritura de un nibble**, o nada en el caso de lectura
+El siguiente problema a resolver es el de realizar **la escritura de un dato en dos etapas**: nibble superior y nibble inferior, y la lectura del **flag de busy**.  Pero si el **comando es de inicialización**, entonces sólo se realiza la **escritura de un nibble**, o nada en el caso de lectura
 
-(Circuito)  
+En este circuito se realizan dos ciclos. El primero es de escritura (del carácter "A") y el segundo de lectura. El flag de busy se lee y se muestran por el LED7
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-39.png)
+
+Esto es lo que se ve en el **analizador lógico**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-40.png)
+
+Si ahora se vuelve a apretar `SW1`, se realizan dos ciclos de lectura. Ahora el flag de busy está a 0
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-41.png)
 
 ## TODO
 
