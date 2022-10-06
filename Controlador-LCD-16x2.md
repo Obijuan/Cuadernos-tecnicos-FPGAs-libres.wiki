@@ -1165,8 +1165,7 @@ Si ahora se vuelve a apretar `SW1`, se realizan dos ciclos de lectura. Ahora el 
 
 El bloque **LCD-io-4-bits** es el que configura el pin DB7 como Entrada o salida
 
-(Dibujo)  
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-42.png)
 
 
 ## TODO
