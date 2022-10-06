@@ -65,6 +65,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Ejemplo 34: Generando ciclos en E](#ejemplo-34-generando-ciclos-en-e)  
   * [El bloque LCD-cycle-4-bits](#el-bloque-lcd-cycle-4-bits)  
   * [Ejemplo 35: Probando el bloque LCD-cycle-4-bits](#ejemplo-35-probando-el-bloque-lcd-cycle-4-bits)  
+  * [Ejemplo 36: Leyendo el Flag de busy](#ejemplo-36-leyendo-el-flag-de-busy)  
 * (En construcción...)  
 
 # Introducción
