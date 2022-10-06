@@ -1179,9 +1179,15 @@ Los resultados son los mismos que el ejempo 36
 
 ## El bloque LCD-cycle-rw-4-bits
 
-TODO
+El bloque **LCD-cycle-rw-4-bits** nos permite emitir ciclos de escritura o bien ciclos de lectura. En el caso de la lectura se lee el **flag de busy**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-44.png)
+
+La salida `n` indica el nibble a enviar en cada momento: Bien el de mayor peso o bien el de menor
+
+## Ejemplo 38: Probando el bloque LCD-cycle-rw-4-bits
+
+
 
 ## TODO
 
