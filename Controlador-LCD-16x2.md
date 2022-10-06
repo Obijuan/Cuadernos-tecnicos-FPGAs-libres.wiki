@@ -1188,6 +1188,12 @@ La salida `n` indica el nibble a enviar en cada momento: Bien el de mayor peso o
 
 ## Ejemplo 38: Probando el bloque LCD-cycle-rw-4-bits
 
+Este es el mismo ejemplo que el 36 y 37, pero usando el bloque **LCD-cycle-rw-4-bits**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-45.png)  
+
+Los resultados son los mismos
+
 
 
 ## TODO
