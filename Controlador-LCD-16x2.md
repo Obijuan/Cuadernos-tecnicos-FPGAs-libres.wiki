@@ -1217,6 +1217,10 @@ Se comprueba cómo tras efectuarse la escritura, comienza la lectura y el flag d
 
 ## El bloque LCD-wait-4-bits
 
+El bloque **LCD-wait-4-bits** es similar al de 8 bits: Se encarga de las temporizaciones. Tiene las mismas señales de entrada y salida que el de 8 bits, pero el de 4 bits tiene la salida `n` que indica el nibble actual: 0 (de mayor peso) y 1 (de menor peso)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-48.png)
+
 ## TODO
 
 
