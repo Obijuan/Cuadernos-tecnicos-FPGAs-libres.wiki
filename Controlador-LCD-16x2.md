@@ -1214,6 +1214,8 @@ Este es el resultado visto con el **analizador lógico**
 
 Se comprueba cómo tras efectuarse la escritura, comienza la lectura y el flag de busy se pone a 1. Se continúa leyendo el flag de busy hasta que se pone a 0
 
+## El bloque LCD-wait-4-bits
+
 ## TODO
 
 
