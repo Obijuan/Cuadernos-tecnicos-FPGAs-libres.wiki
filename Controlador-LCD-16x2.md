@@ -1173,6 +1173,8 @@ El bloque **LCD-io-4-bits** es el que configura el pin DB7 como Entrada o salida
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-42.png)
 
+(Implementación)
+
 ## Ejemplo 37: Probando el bloque LCD-io-4-bits
 
 Es el mismo ejemplo 36, pero usando el bloque LCD-io-4-bits
@@ -1188,6 +1190,8 @@ El bloque **LCD-cycle-rw-4-bits** nos permite emitir ciclos de escritura o bien 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-44.png)
 
 La salida `n` indica el nibble a enviar en cada momento: Bien el de mayor peso o bien el de menor
+
+(Implementación)
 
 ## Ejemplo 38: Probando el bloque LCD-cycle-rw-4-bits
 
@@ -1221,6 +1225,8 @@ Se comprueba cómo tras efectuarse la escritura, comienza la lectura y el flag d
 El bloque **LCD-wait-4-bits** es similar al de 8 bits: Se encarga de las temporizaciones. Tiene las mismas señales de entrada y salida que el de 8 bits, pero el de 4 bits tiene la salida `n` que indica el nibble actual: 0 (de mayor peso) y 1 (de menor peso)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-48.png)
+
+(Implementación)
 
 ## Ejemplo 40: Probando el bloque LCD-wait-4-bits
 
