@@ -1221,6 +1221,8 @@ El bloque **LCD-wait-4-bits** es similar al de 8 bits: Se encarga de las tempori
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-48.png)
 
+## Ejemplo 40: Probando el bloque LCD-wait-4-bits
+
 ## TODO
 
 
