@@ -1208,7 +1208,11 @@ En este circuito de ejemplo se imprime una "A" en el LCD (Si es que previamente 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-46.png)
 
+Este es el resultado visto con el **analizador lógico**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-47.png)
+
+Se comprueba cómo tras efectuarse la escritura, comienza la lectura y el flag de busy se pone a 1. Se continúa leyendo el flag de busy hasta que se pone a 0
 
 ## TODO
 
