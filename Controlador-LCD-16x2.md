@@ -1235,7 +1235,12 @@ Este es el mismo ejemplo que los anteriores, pero usando el bloque **LCD-wait-4-
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-49.png)
 
-## Ejemplo 41: Implementando el controlador (I): Comandos de inicialización
+## Ejemplo 41: Implementando el controlador (I): Inicialización e impresión de A (Manual)
+
+TODO
+ 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-50.png)  
+
 
 ## TODO
 
