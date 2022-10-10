@@ -1297,6 +1297,12 @@ Sucesivas pulsación de `SW1` añaden grupos de 8 `A`s
 
 ## Bloque LCD-write-busy-4-bits
 
+El bloque `LCD-write-busy-4-bits` es igual al de 8-bits. Las señales son las mismas excepto `dout` que ahora es de 4-bits en vez de 8 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-61.png)
+
+## Ejemplo 43: Probando el bloque LCD-write-busy-4-bits
+
 ## TODO
 
 
