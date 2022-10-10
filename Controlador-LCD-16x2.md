@@ -1270,6 +1270,21 @@ Posteriores pulsaciones de `SW1` harán que aparezcan más caracteres `A`  (Uno 
 
 ## Ejemplo 42: Implementando el controlador (II): Inicialización e impresión de A (Automática)
 
+El siguiente paso es hacer que se envían automáticamente todos los comandos, de inicialización, configuración e impresión, uno detrás de otro para comprobar que funciona bien a la máxima velocidad
+
+Basta con ampliar el ejemplo 41 añadiendo una máquina de contar de 8
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-57.png)
+
+Ahora podemos ver todo lo que pasa en esta captura. Primero se ven los **4 comandos de inicialización** (que duran 5ms). Luego el resto de comandos. El tiempo total que tarda es de **21.408ms**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-58.png)
+
+En esta captura se ve la parte final. Los **ciclos de lectura del flag de busy** hasta que se pone a 0 y se pasa al último ciclo de escritura, donde se imprime la 'A' (Con `rs`=1 y `rw`=0)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-59.png)
+
+
 ## TODO
 
 
