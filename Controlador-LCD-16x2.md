@@ -1237,10 +1237,23 @@ Este es el mismo ejemplo que los anteriores, pero usando el bloque **LCD-wait-4-
 
 ## Ejemplo 41: Implementando el controlador (I): Inicialización e impresión de A (Manual)
 
-TODO
+En este ejemplo se **inicializa el controlador**, y se imprime el carácter `A` con cada pulsación del botón `SW1`. En los **comandos normales**, primero se hace una lectura hasta que el bit de busy es 0, y luego la escritura del comando/dato. En los **comandos de inicialización** sólo se hace la escritura
+
+En total se envían **8 comandos**. Los 4 primeros son de **inicialización** (La señal `cmd` está a 0). Los 4 siguientes son de **configuración** (`cmd` está a 1 pero `rs` es 0). Y el último es un **comando de impresión** (`cmd`=1, `rs`=1)
  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-50.png)  
 
+Esto es lo que se ve en el analizador lógico cuando se envían los **comandos de inicialización** (los 4 primeros):
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-51.png)
+
+Se emite un ciclo de escritura, y luego se esperan 5ms (En los comandos de inicialización hay que esperar 5ms). En esta otra figura se muestra la segunda parte del cronograma, donde se ve que la señal `E` no se vuelve a activar
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-52.png)
+
+Y esta es la captura cuando se envían **comando de configuración**. En total hay 4 pulsos en `E`. Los dos primeros se corresponden con los dos *nibbles* del **ciclo de Lectura** (donde se lee el flag de busy). Los dos últimos son los dos nibbles del **ciclo de escritura**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-53.png)
 
 ## TODO
 
