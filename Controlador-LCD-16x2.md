@@ -74,6 +74,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [El bloque LCD-wait-4-bits](#el-bloque-lcd-wait-4-bits)  
   * [Ejemplo 40: Probando el bloque LCD-wait-4-bits](#ejemplo-40-probando-el-bloque-lcd-wait-4-bits)  
   * [Ejemplo 41: Implementando el controlador (I): Inicialización e impresión de 'A' (Manual)](#ejemplo-41-implementando-el-controlador-i-inicializaci%C3%B3n-e-impresi%C3%B3n-de-a-manual)  
+  * [Ejemplo 42: Implementando el controlador (II): Inicialización e impresión de `A` (Automático)](#ejemplo-42-implementando-el-controlador-ii-inicializaci%C3%B3n-e-impresi%C3%B3n-de-a-autom%C3%A1tica)  
 * (En construcción...)  
 
 # Introducción
