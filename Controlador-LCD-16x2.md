@@ -1326,10 +1326,6 @@ Esta es la lectura en el analizador. Los 22 comandos se ejecutan en un total de 
 
 ## 2022-Jul-28
 
-Ya tengo un controlador inicial que está bastante bien estructurado. Es para imprimir un caracter, o ejecutar un comando en el LCD, similar al del transmisor serie. Permite construir controladores de más alto nivel: es el controlador base
-
-Un ejemplo de funcionamiento está en el ejemplo **09-lcd-basic-8-bits-print-aaa**
-
 En el ejemplo 10 se envían comandos/caracteres usando registros/biestables  
 En el ejemplo 11 se escribe un mensaje, en las dos lineas, donde los comandos/datos están guardados en una tabla
 
