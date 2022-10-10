@@ -1284,6 +1284,17 @@ En esta captura se ve la parte final. Los **ciclos de lectura del flag de busy**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-59.png)
 
+La primera vez que se aprieta el pulsador `SW1` se inicializa el LCD y se imprime una única `A`:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-55.png)
+
+Si se aprieta una vez más, sin haber apretado el reset previamente, aparecerán 8 caracteres `A`:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-60.png)
+
+Sucesivas pulsación de `SW1` añaden grupos de 8 `A`s
+
+## Bloque LCD-write-busy-4-bits
 
 ## TODO
 
