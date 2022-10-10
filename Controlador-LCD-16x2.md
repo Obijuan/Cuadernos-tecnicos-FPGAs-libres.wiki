@@ -1255,6 +1255,20 @@ Y esta es la captura cuando se envían **comando de configuración**. En total h
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-53.png)
 
+En el caso del último comando, el de **impresión** del caracter `A`, el cronograma es similar, pero ahora `rs` se pone a 1 en el ciclo de escritura
+ 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-54.png)
+
+Al conectar la placa, y tras realizar 8 pulsaciones del botón `SW1`, el LCD se verá así:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-55.png)
+
+Posteriores pulsaciones de `SW1` harán que aparezcan más caracteres `A`  (Uno por cada pulsación)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-56.png)
+
+## Ejemplo 42: Implementando el controlador (II): Inicialización e impresión de A (Automática)
+
 ## TODO
 
 
