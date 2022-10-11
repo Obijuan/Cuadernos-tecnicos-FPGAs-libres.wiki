@@ -1312,6 +1312,8 @@ Esta es la lectura en el analizador. Los 22 comandos se ejecutan en un total de 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-63.png)
 
+# Controladores de nivel 2
+
 ## TODO
 
 
