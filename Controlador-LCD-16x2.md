@@ -1333,7 +1333,6 @@ El resultado es que los controladores de nivel 2 son **más sencillos de utiliza
 
 ## 2022-Jul-28
 
-En el ejemplo 10 se envían comandos/caracteres usando registros/biestables  
 En el ejemplo 11 se escribe un mensaje, en las dos lineas, donde los comandos/datos están guardados en una tabla
 
 ## 2022-Jul-29
