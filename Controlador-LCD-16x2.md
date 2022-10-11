@@ -1315,6 +1315,10 @@ Esta es la lectura en el analizador. Los 22 comandos se ejecutan en un total de 
 
 # Controladores de nivel 2
 
+Los **controladores de nivel 2** resuelven el problema de la **inicialización**. Arrancan al alimentar el circuito y quedan listos para su uso. También, en el caso de los **controladores en bucle cerrado**, se incorpora en estos controladores el **control de la bidireccionalidad** del pin del **flag de busy**
+
+El resultado es que los controladores de nivel 2 son **más sencillos de utilizar**
+
 ## TODO
 
 
