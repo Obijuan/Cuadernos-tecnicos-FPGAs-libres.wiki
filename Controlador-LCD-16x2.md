@@ -1323,6 +1323,22 @@ En esta figura se muestra el aspecto de los **4 controladores de nivel 2**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-01.png)
 
+Los 4 controladores tienen la misma interfaz: los pines de entrada/salida son los mismos para todos excepto el pin `dout` que dependen del interfaz del LCD (4 ú 8 bits)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-02.png)
+
+* **Parámetros**:
+  * `Fsys`: Frecuencia del reloj del sistema (12_000_000 Hz por defecto)
+  * `C`: Establecer el estado del cursor en la inicialización del Display
+    * 0: No mostrar cursor
+    * 1: Cursor visible 
+  * `B`: Parpadeo del cursor (Blink)
+    * 0: Sin parpadeo
+    * 1: Cursor parpadea
+* **Entradas**:
+  * `rs`: Selección del registro del LCD a escribir
+    * 0: Registro de 
+
 ## TODO
 * Dibujo de los pines de un controlador
 
