@@ -1319,7 +1319,13 @@ Los **controladores de nivel 2** resuelven el problema de la **inicialización**
 
 El resultado es que los controladores de nivel 2 son **más sencillos de utilizar**
 
+En esta figura se muestra el aspecto de los 4 controladores de nivel 2:
+
+(Dibujo)  
+
 ## TODO
+* Dibujos SVG de cada controladores
+* Dibujo mostrando los 4 controladores y los pines en los que se diferencian
 
 
 # Research
