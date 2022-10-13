@@ -1353,9 +1353,14 @@ Los 4 controladores tienen la misma interfaz: los pines de entrada/salida son lo
 
 ## Controlador LCD-controller-open-8-bits
 
+### TODO
 
+* Descripción
+* Ejemplo de uso
+* Mediciones con el Analizador
+* Recursos usados
+* Implementación
 
-## TODO
 
 # Research
 
