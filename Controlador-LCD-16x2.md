@@ -1319,9 +1319,9 @@ Los **controladores de nivel 2** resuelven el problema de la **inicialización**
 
 El resultado es que los controladores de nivel 2 son **más sencillos de utilizar**
 
-En esta figura se muestra el aspecto de los 4 controladores de nivel 2:
+En esta figura se muestra el aspecto de los **4 controladores de nivel 2**:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-01.png)
 
 ## TODO
 * Dibujos SVG de cada controladores
