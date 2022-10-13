@@ -1350,6 +1350,10 @@ Los 4 controladores tienen la misma interfaz: los pines de entrada/salida son lo
   * `init_done`: Inicialización del LCD completada (tic)
   * `Done`: Escritura completada
 
+## Controlador LCD-controller-open-8-bits
+
+
+
 ## TODO
 
 # Research
