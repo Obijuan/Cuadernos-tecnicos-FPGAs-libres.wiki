@@ -1333,14 +1333,24 @@ Los 4 controladores tienen la misma interfaz: los pines de entrada/salida son lo
     * 0: No mostrar cursor
     * 1: Cursor visible 
   * `B`: Parpadeo del cursor (Blink)
-    * 0: Sin parpadeo
-    * 1: Cursor parpadea
+    * **0**: Sin parpadeo
+    * **1**: Cursor parpadea
 * **Entradas**:
   * `rs`: Selección del registro del LCD a escribir
-    * 0: Registro de 
+    * **0**: Registro de Instrucción
+    * **1**: Registro de datos  
+  * `din[7:0]`: Dato/comando a escribir en el LCD
+  * `write`: Tic de escritura del comando
+* **Salidas**:
+  * `busy`: Estado del LCD
+    * **0**: LCD listo para una nueva escritura
+    * **1**: LCD ocupado con la escritura en curso
+  * `ctrl[2:0]`: Bus de control del LCD. Formado por las señales `E`,`rs` y `rw` (De mayor a menor peso)
+  * `dout`: Bus de datos del LCD. El tamaño depende del tipo de interfaz: 4 u 8 bits
+  * `init_done`: Inicialización del LCD completada (tic)
+  * `Done`: Escritura completada
 
 ## TODO
-* Dibujo de los pines de un controlador
 
 # Research
 
