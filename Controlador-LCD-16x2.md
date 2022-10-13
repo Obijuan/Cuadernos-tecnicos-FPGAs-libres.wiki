@@ -1324,9 +1324,7 @@ En esta figura se muestra el aspecto de los **4 controladores de nivel 2**:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-01.png)
 
 ## TODO
-* Dibujos SVG de cada controladores
-* Dibujo mostrando los 4 controladores y los pines en los que se diferencian
-
+* Dibujo de los pines de un controlador
 
 # Research
 
