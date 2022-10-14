@@ -78,6 +78,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Bloque LCD-write-busy-4-bits](#bloque-lcd-write-busy-4-bits)  
   * [Ejemplo 43: Probando el bloque LCD-write-busy-4-bits](#ejemplo-43-probando-el-bloque-lcd-write-busy-4-bits)  
 * [Controladores de nivel 2](#controladores-de-nivel-2)  
+  * [Ejemplo 44: Inicialización del controlador](#ejemplo-44-inicializaci%C3%B3n-del-controlador)  
   * [Controlador LCD-controller-open-8-bits](#controlador-lcd-controller-open-8-bits)  
 * (En construcción...)  
 
