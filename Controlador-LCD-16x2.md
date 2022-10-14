@@ -1362,10 +1362,21 @@ De esta manera, el usuario se olvida de la inicialización y se centra en enviar
 
 Si no se indica lo contrario, usaremos por defecto el controlador **LCD-Controller-busy-4-bits**: El controlador en bucle cerrado con interfaz de 4 bits
 
-El **primer problema a resolver** es el de añadir un circuito para que se envién todos los **comandos de inicialización** y **configuración**. Esto ya lo hemos hecho antes en otros ejemplos. Pero ahora lo sistematizaremos
+El **primer problema a resolver** es el de añadir un circuito para que se envién todos los **comandos de inicialización**. Esto ya lo hemos hecho antes en otros ejemplos. Pero ahora lo sistematizaremos
 
-(TODO)
+Definimos **Comandos de inicialización** como aquellos que se tienen que enviar nada más encender el LCD para que se quede configurado con la interfaz de datos elegida (8 ó 4 bits). Tienen unas restricciones de tiempo diferentes al resto de comandos. Los diferenciamos con la señal `cmd` que tiene que estar a **0**
 
+En este circuito se envían los 4 comandos de inicialización para un display con interfaz de 4 bits. El envío se realiza cuando se aprieta el pulsador `SW1`. El display se pondrá en blanco (o si ya lo teníamos inicializado se quedará como está).
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-03.png)
+
+Al apretar el pulsador `SW1` se arranca la máquina de contar que direcciona la memoria de comandos. Empieza con el primer comando. Los 4 comandos se envían secuencialmente al controlador. Cada vez que se ejecuta uno, se aciva la señal `next` que hace que la máquina de contar se incremente para apuntar al siguiente comando
+
+Una vez que se han enviado los 4 comandos, la máquina de contar **finaliza** y emite un tic por `done`, que hace que **se encienda el LED0** para indicar al usuario que se ha termiando
+
+Los resultados se ven con el **analizador lógico**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-04.png)
 
 
 ## Controlador LCD-controller-open-8-bits
