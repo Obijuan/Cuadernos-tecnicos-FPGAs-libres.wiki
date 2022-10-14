@@ -1351,6 +1351,20 @@ Los 4 controladores tienen la misma interfaz: los pines de entrada/salida son lo
   * `init_done`: Inicialización del LCD completada (tic)
   * `Done`: Escritura completada
 
+## Ejemplo 44: Inicialización del controlador
+
+El **controlador final** se encarga de **inicializar el LCD**, enviando los comandos necesarios según el tipo de interfaz usada (Bus de 8 ó 4 bits). Una vez inicializado, se comporta igual que los controladores de nivel 1: se encarga de escribir datos/comandos en el LCD
+
+De esta manera, el usuario se olvida de la inicialización y se centra en enviar datos o comandos al LCD, de una forma sencilla. Este envío, además, es IGUAL para todos los controladores, con independencia del tipo
+
+Si no se indica lo contrario, usaremos por defecto el controlador **LCD-Controller-busy-4-bits**: El controlador en bucle cerrado con interfaz de 4 bits
+
+El primer problema a resolver es el de añadir un circuito para que se envién todos los **comandos de inicialización** y **configuración**. Esto ya lo hemos hecho antes en otros ejemplos. Pero ahora lo sistematizaremos
+
+(TODO)
+
+
+
 ## Controlador LCD-controller-open-8-bits
 
 ### TODO
