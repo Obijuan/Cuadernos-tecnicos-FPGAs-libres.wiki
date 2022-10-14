@@ -1378,6 +1378,13 @@ Los resultados se ven con el **analizador lógico**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-04.png)
 
+(TODO: Explicar resultado analizador)  
+(TODO: Explicar comandos de configuracion (cmd=1, rs=0). Añadir comandos comanfiguracion. Discriminacion con `cmd`)  
+(TODO: Añadir mapeo del comando DISP_CONTROL)  
+(TODO: Inicialización automática...)  
+(TODO: Multiplexación señales de entrada del controlador)  
+(TODO: Demultiplexación señales de salida del controlador)  
+(TODO: Bloque LCD-Controller-init)  
 
 ## Controlador LCD-controller-open-8-bits
 
