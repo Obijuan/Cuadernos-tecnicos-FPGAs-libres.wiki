@@ -1385,6 +1385,12 @@ Como son comandos de inicialización, el controlador emite 4 pulsos en `E`. La e
 
 El siguiente paso es enviar **comandos de configuración** al LCD para completar la inicialización. Son comandos normales (`cmd`=1) que se envían al registro de instrucciones (`rs`=0)
 
+Nuestros controladores de nivel 2 usarán 3 comandos de configuración:
+
+* **Configurar el display** para trabajar con **2 líneas**
+* Establecer el **estado inicial del cursor**: visible/no visible y parpadeo/no parpadeo
+* **Borrar el LCD**. El cursor se sitúan en la primera posición y se borra lo que hubiese previamente
+
 (TODO: Explicar comandos de configuracion (cmd=1, rs=0). Añadir comandos comanfiguracion. Discriminacion con `cmd`)  
 (TODO: Añadir mapeo del comando DISP_CONTROL)  
 (TODO: Inicialización automática...)  
