@@ -1391,7 +1391,16 @@ Nuestros controladores de nivel 2 usarán 3 comandos de configuración:
 * Establecer el **estado inicial del cursor**: visible/no visible y parpadeo/no parpadeo
 * **Borrar el LCD**. El cursor se sitúan en la primera posición y se borra lo que hubiese previamente
 
-(TODO: Explicar comandos de configuracion (cmd=1, rs=0). Añadir comandos comanfiguracion. Discriminacion con `cmd`)  
+En este circuito de ejemplo se hace la inicialización y la configuración. Para distinguir entre ambos tipos de comandos se utiliza un comparador: Los 4 primeros comandos de la memoria son de inicialización, y los 3 restantes de configuración. Ahora la señal `cmd` no es constante. Vale 0 inicialmente y luego se pone a 1
+
+(Dibujo)
+
+Ahora, al apretar el pulsador `sw1`, veremos en el LCD que aparece el cursor en la primera posición, parpadeando
+
+En esta imagen se muestran los resultados con el **Analizador**:
+
+(Dibujo)  
+
 (TODO: Añadir mapeo del comando DISP_CONTROL)  
 (TODO: Inicialización automática...)  
 (TODO: Multiplexación señales de entrada del controlador)  
