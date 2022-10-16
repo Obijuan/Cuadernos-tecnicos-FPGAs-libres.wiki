@@ -1378,6 +1378,10 @@ Los resultados se ven con el **analizador lógico**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-04.png)
 
+Como son comandos de inicialización, el controlador emite 4 pulsos en `E`. La espera entre ellos es la establecido: 5ms. En total ha tarda 20ms (aprox)
+
+## Ejemplo 45: Comandos de configuración
+
 (TODO: Explicar resultado analizador)  
 (TODO: Explicar comandos de configuracion (cmd=1, rs=0). Añadir comandos comanfiguracion. Discriminacion con `cmd`)  
 (TODO: Añadir mapeo del comando DISP_CONTROL)  
