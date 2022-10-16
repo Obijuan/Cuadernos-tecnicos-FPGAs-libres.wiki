@@ -1383,7 +1383,8 @@ Como son comandos de inicialización, el controlador emite 4 pulsos en `E`. La e
 
 ## Ejemplo 45: Comandos de configuración
 
-(TODO: Explicar resultado analizador)  
+El siguiente paso es enviar **comandos de configuración** al LCD para completar la inicialización. Son comandos normales (`cmd`=1) que se envían al registro de instrucciones (`rs`=0)
+
 (TODO: Explicar comandos de configuracion (cmd=1, rs=0). Añadir comandos comanfiguracion. Discriminacion con `cmd`)  
 (TODO: Añadir mapeo del comando DISP_CONTROL)  
 (TODO: Inicialización automática...)  
