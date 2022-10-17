@@ -1455,11 +1455,7 @@ Establecer el modo del cursor es ahora **extremadamente fácil**: Basta con esta
  
 Para realizar toda esta parte de la inicialización, **encapsulamos** la tabla con los comandos de inicialización y configuración, junto al resto de elementos de construcción del comando **display control** y su mapeo en el bloque **LCD-config**. Este bloque es **genérico** y nos sirve **inicializar los 4 controladores**, aunque será necesario establecer valores adecuados de todos sus parámetros
 
-TODO
-
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-11.png)
-
-TODO
 
 ## Ejemplo 47: Probando el bloque LCD-config
 
