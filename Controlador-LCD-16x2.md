@@ -1452,6 +1452,10 @@ Establecer el modo del cursor es ahora **extremadamente fácil**: Basta con esta
 **La temporización es la misma** que en el ejemplo anterior
 
 ## El bloque LCD-config
+ 
+Para realizar toda esta parte de la inicialización, **encapsulamos** la tabla con los comandos de inicialización y configuración, junto al resto de elementos de construcción del comando **display control** y su mapeo en el bloque **LCD-config**. Este bloque es **genérico** y nos sirve **inicializar los 4 controladores**, aunque será necesario establecer valores adecuados de todos sus parámetros
+
+(Dibujo controlador)
 
 TODO
 
