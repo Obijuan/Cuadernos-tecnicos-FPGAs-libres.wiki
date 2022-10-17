@@ -83,6 +83,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Ejemplo 46: Configurando el cursor mediante parámetros](#ejemplo-46-configurando-el-cursor-mediante-par%C3%A1metros)  
   * [El bloque LCD-config](#el-bloque-lcd-config)  
   * [Controlador LCD-controller-open-8-bits](#controlador-lcd-controller-open-8-bits)  
+  * [Ejemplo 47: Probando el bloque LCD-config](#ejemplo-47-probando-el-bloque-lcd-config)  
 * (En construcción...)  
 
 # Introducción
