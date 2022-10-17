@@ -1410,7 +1410,28 @@ Los comandos de configuración ha tardado **58.6µs** (Aunque este tiempo variar
 
 ## Ejemplo 46: Configurando el cursor mediante parámetros
 
-(TODO: Añadir mapeo del comando DISP_CONTROL)  
+El cursor se configura con el comando **Display control** que ya conocemos. Podemos hacer que sea **visible** o no, y en caso de ser visible, podemos establecer el modo normal o **parpadeo**
+
+Como los comandos de configuración están situados en una memoria, para configurarlos habría que editar el valor de este comando en la memoria. Sin embargo sería mucho más interesante incluir **dos parámetros binarios** que nos permitan establecer estos modos:
+
+* **Parámetro C** (Cursor): Establecer la visibilidad del cursor:
+  * **0**: No visible
+  * **1**: Visible
+* **Parámetro B** (Blink): Establecer el modo de parpadeo del cursor:
+  * **0**: Si parpadeo
+  * **1**: El cursor parpa
+Para lograr esto lo hacemos en dos fases. Primero construimos un valor de 8 bits a partir de los parámetros `C` y `B`. Para ello usamos el formato del comando **Display control**
+
+Después "mapeamos" este valor en la memoria, de forma que cuando se solicite la **dirección 5** (que es donde está situado el comando en esta configuración), se devuelva el valor creado a partir de los parámetros `C` y `B`. 
+
+Este mapeo se implementa fácilmente con un **comparador** y un **multiplexor**. El comparador detecta cuándo ha llegado la dirección 5, y el multiplexor, en ese caso, devuelve el valor calculado. En caso contrario (direcciones diferentes a la 5) se devuelve lo que hay en memoria
+
+Este es el circuito:
+
+(Dibujo)
+
+### TODO
+
 (TODO: Inicialización automática...)  
 (TODO: Multiplexación señales de entrada del controlador)  
 (TODO: Demultiplexación señales de salida del controlador)  
