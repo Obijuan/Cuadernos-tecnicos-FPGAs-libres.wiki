@@ -1401,6 +1401,14 @@ En esta imagen se muestran los resultados con el **Analizador**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-06.png)
 
+El tiempo total empleado es de **20.087ms**. Los 4 primeros comandos son **muy lentos**: Tardan 5ms cada uno. Pero los 3 de configuraciones son mucho más rápidos. Si hacemos zoom en esa parte lo podremos ver mejor. El tiempo que `cmd`es 1 es el usado para saber su duración
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-07.png)
+
+Los comandos de configuración ha tardado **58.6µs** (Aunque este tiempo variará ligeramente de una ejecución a otra)
+
+
+
 (TODO: Añadir mapeo del comando DISP_CONTROL)  
 (TODO: Inicialización automática...)  
 (TODO: Multiplexación señales de entrada del controlador)  
