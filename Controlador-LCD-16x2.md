@@ -1450,6 +1450,14 @@ Establecer el modo del cursor es ahora **extremadamente fácil**: Basta con esta
 
 **La temporización es la misma** que en el ejemplo anterior
 
+## El bloque LCD-config
+
+TODO
+
+## Ejemplo 47: Probando el bloque LCD-config
+
+TODO
+
 ### TODO
 
 (TODO: Inicialización automática...)  
