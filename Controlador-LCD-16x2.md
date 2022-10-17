@@ -1428,7 +1428,27 @@ Este mapeo se implementa fácilmente con un **comparador** y un **multiplexor**.
 
 Este es el circuito:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-08.png)
+
+El **contenido de la memoria** es el mismo que en el ejemplo anterior:
+
+```verilog
+30 //-- Init 0
+30 //-- Init 1
+30 //-- Init 2
+20 //-- Funct Set. 4 bits
+28 //-- Funct Set. 2 lines
+0F //-- Disp ctrl: Disp on. Curso on. Blink ON
+01 //-- CLS
+```
+
+En la **dirección 5** se encuentra el comando de **Display control**, que tiene un valor de **0xFF**: Cursor encendido y parpadeo activo. Sin embargo, ese NO es el valor que se usa, sino que se sustituye por el nuevo creado, y que está disponible en la etiqueta `Disp_ctrl`. En este ejemplo se ha activado el cursor para que sea visible, pero se ha eliminado el parpadeo. Por ello, al ejecutarlo esto es lo que aparecerá en la pantalla del LCD:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-09.png)  
+
+Establecer el modo del cursor es ahora **extremadamente fácil**: Basta con establecer los parámetros `C` y `B`
+
+**La temporización es la misma** que en el ejemplo anterior
 
 ### TODO
 
