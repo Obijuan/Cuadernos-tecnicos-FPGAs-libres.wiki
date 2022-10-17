@@ -1407,7 +1407,7 @@ El tiempo total empleado es de **20.087ms**. Los 4 primeros comandos son **muy l
 
 Los comandos de configuración ha tardado **58.6µs** (Aunque este tiempo variará ligeramente de una ejecución a otra)
 
-
+## Ejemplo 46: Estableciendo el modo del cursor mediante parámetros
 
 (TODO: Añadir mapeo del comando DISP_CONTROL)  
 (TODO: Inicialización automática...)  
