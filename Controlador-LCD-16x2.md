@@ -1468,7 +1468,6 @@ TODO
 (TODO: Inicialización automática...)  
 (TODO: Multiplexación señales de entrada del controlador)  
 (TODO: Demultiplexación señales de salida del controlador)  
-(TODO: Bloque LCD-Controller-init)  
 
 ## Controlador LCD-controller-open-8-bits
 
