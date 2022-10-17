@@ -1460,11 +1460,16 @@ Para realizar toda esta parte de la inicialización, **encapsulamos** la tabla c
 
 ## Ejemplo 47: Probando el bloque LCD-config
 
+En este ejemplo es similar al 46, pero usando el bloque `LCD-config`. El circuito queda mucho más compacto y fácil de entender
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-12.png)  
+
+### Ejemplo 48: Inicialización automática
+
 TODO
 
 ### TODO
 
-(TODO: Inicialización automática...)  
 (TODO: Multiplexación señales de entrada del controlador)  
 (TODO: Demultiplexación señales de salida del controlador)  
 
