@@ -1483,12 +1483,25 @@ El arranque del LCD tarda **15ms**, que es la espera que hemos añadido. Se inic
 
 ## Controlador LCD-controller-busy-4-bits
 
+Ya tenemos todos los elementos para crear nuestro primero controlador de nivel 2. Empezamos por el más complejo: el controlador en bucle cerrado con interfaz de 4 bits
 
+Los controladores de nivel 2 funcionan en **dos estados**. Al arrancar el circuito se comienza en el **estado de inicialización**, y se envían todos los **comandos de inicialización y configuración**. El cursor queda en el estado establecido por los parámetros `C` y `B`
+
+Una vez que se ha completado, se emite un tic por `init_done` y el controlador entra en el **segundo estado**, donde se envían los **comandos del usuario**
+
+### Implementación
+
+El estado del circuito se obtiene en la señal `busy_ini`. Según su valor, `cmd2`, `rs2`, `din2` y `write2` provienen bien del bloque de configuración o bien de las entradas del usario, a través de los **multiplexores**
+
+En esta **figura** se muestra su **implementación**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-15.png)
+
+Una vez completada la inicialización, `busy_ini` será siempre **0**, por lo que se estará en el modo usuario indefinidamente
 
 ### TODO
 
-(TODO: Multiplexación señales de entrada del controlador)  
-(TODO: Demultiplexación señales de salida del controlador)  
+
 
 ## Controlador LCD-controller-open-8-bits
 
