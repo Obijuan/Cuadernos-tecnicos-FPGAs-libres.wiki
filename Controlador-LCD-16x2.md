@@ -1511,6 +1511,8 @@ Al hacer reset (o encender el circuito) se inicializa el LCD. Tras ello se emite
 
 Este controlador, es **similar** al de escritura en el **puerto serie**. Ambos son controaldores de caracteres: envían el dato que llega por su entrada. En un caso por el puerto serie para que salga en la consola y en el otro para que se imprima en el LCD
 
+### Ejemplo 50: Midiendo el controlador LCD-controller-busy-4-bits  
+
 ### TODO
 
 
