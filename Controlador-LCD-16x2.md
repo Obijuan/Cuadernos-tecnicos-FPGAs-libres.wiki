@@ -87,6 +87,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Controlador LCD-controller-busy-4-bits](#controlador-lcd-controller-busy-4-bits)  
     * [Implementación](#implementaci%C3%B3n)  
     * [Ejemplo 49: Probando el controlador LCD-controller-busy-4-bits](#ejemplo-49-probando-el-controlador-lcd-controller-busy-4-bits)  
+    * [Ejemplo 50: Midiendo el controlador LCD-controller-busy-4-bits](#ejemplo-50-midiendo-el-controlador-lcd-controller-busy-4-bits)  
 * (En construcción...)  
 
 # Introducción
