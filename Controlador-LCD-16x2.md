@@ -1516,6 +1516,14 @@ Este controlador, es **similar** al de escritura en el **puerto serie**. Ambos s
 
 ### Ejemplo 50: Midiendo el controlador LCD-controller-busy-4-bits  
 
+Este ejemplo es igual que el 49, pero se han sacado las señales necesarias para realizar las mediciones con el **Analizador lógico**. Este será nuestro **Circuito de referencia** para comparar los **4 controladores**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-18.png)
+
+Esta es la medición con el **Analizador**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-19.png)
+
 ### TODO
 
 
