@@ -1524,6 +1524,17 @@ Esta es la medición con el **Analizador**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-19.png)
 
+El tiempo de inicialización es de 35.084ms. El tiempo en imprimir la A es más corto. Lo podemos ver haciendo zoom:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-20.png)
+
+Tarda 1.33ms. Este tiempo en realida incluye el tiempo de espera del comando CLS (que es bastante grande)
+
+Este es el resumen de los datos de este circuito:
+
+* **Tiempo total**: 36.42ms
+* **Recursos**: 142 LC
+
 ### TODO
 
 
