@@ -1466,7 +1466,23 @@ En este ejemplo es similar al 46, pero usando el bloque `LCD-config`. El circuit
 
 ### Ejemplo 48: Inicialización automática
 
-TODO
+El siguiente problema a resolver es el de la inicialización automática del controlador. Nada más arrancar el circuito, queremos que el controlador se inicialice, y quede listo para su uso. Según la información de la hoja de datos, hay que esperar **15ms** para que el LCD arranque y se pueda inicializar
+
+Por ello basta con introducir un **temporizador de 15ms**, activado por el componente **start** (tic inicial en el ciclo 0)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-13.png)
+
+Para medirlo con el **analizador lógico**, dado que ahora hay que hacer primero un reset, nos sincronizamos con el **flanco de bajada** de la señal `tic_ini`, que indica que la FPGA se ha inicializado
+
+Los resultados los vemos en esta figura:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-14.png)
+
+El arranque del LCD tarda **15ms**, que es la espera que hemos añadido. Se inicializa en 20.1ms. El tiempo total desde que se aprieta reset hasta que se puede usar es de 35.1ms aproximadamente
+
+## Controlador LCD-controller-busy-4-bits
+
+
 
 ### TODO
 
