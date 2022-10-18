@@ -1500,6 +1500,16 @@ En esta **figura** se muestra su **implementación**:
 
 Una vez completada la inicialización, `busy_ini` será siempre **0**, por lo que se estará en el modo usuario indefinidamente
 
+### Ejemplo 49: Probando el controlador LCD-controller-busy-4-bits  
+
+Es es **el circuito más sencillo** para probar el LCD: Tras la inicialización del LCD se imprime el carácter `A`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-16.png)
+
+Al hacer reset (o encender el circuito) se inicializa el LCD. Tras ello se emite un tic por `init_done`, que se introduce otra vez por `write`, lo que provoca que se imprima el carácter `A`
+
+Este controlador, es **similar** al de escritura en el **puerto serie**. Ambos son controaldores de caracteres: envían el dato que llega por su entrada. En un caso por el puerto serie para que salga en la consola y en el otro para que se imprima en el LCD
+
 ### TODO
 
 
