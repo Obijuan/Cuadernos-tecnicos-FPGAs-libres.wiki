@@ -84,6 +84,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [El bloque LCD-config](#el-bloque-lcd-config)  
   * [Ejemplo 47: Probando el bloque LCD-config](#ejemplo-47-probando-el-bloque-lcd-config)  
   * [Ejemplo 48: Inicialización automática](#ejemplo-48-inicializaci%C3%B3n-autom%C3%A1tica)  
+  * [Controlador LCD-controller-busy-4-bits](#controlador-lcd-controller-busy-4-bits)  
 * (En construcción...)  
 
 # Introducción
