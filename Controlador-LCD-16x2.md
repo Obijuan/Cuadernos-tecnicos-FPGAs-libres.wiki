@@ -1651,6 +1651,8 @@ La señal `cmd` proveniente del bloque **LCD-config** no se usa, ya que todos lo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-31.png)
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-32.png)  
+
 ### TODO
 * Comparación entre todos ellos
 * Ejemplos de uso de los controladores
