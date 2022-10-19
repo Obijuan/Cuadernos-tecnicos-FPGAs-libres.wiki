@@ -1579,6 +1579,10 @@ Esto es lo que se ve en la **LCD-shield**:
 
 ## Controlador LCD-controller-busy-8-bits
 
+Este controlador trabaja con una **interfaz de datos de 8 bits** y se usa en **bucle cerrado**. Es por tanto más complejo pero tarda menos tiempo
+
+### Implementación
+
 ### TODO
 * Controlador LCD-controller-open-8-bits  
 * Comparación entre todos ellos
