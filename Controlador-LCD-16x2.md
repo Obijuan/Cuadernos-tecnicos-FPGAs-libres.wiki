@@ -1550,6 +1550,13 @@ La implementación es similar a la del controlador LCD-controller-busy-4-bits, p
 
 ### Ejemplo 51: Probando y midiendo el controlador LCD-controller-open-4-bits
 
+Usamos el **mismo ejemplo de referencia** para probar el controlador, y medirlo: Un ejemplo `hola mundo` que inicializa el LCD e imprime el carácter `A`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-22.png)
+
+Esta es la medición con el **Analizador**:
+
+(Dibujo)  
 
 ### TODO
 * Controlador LCD-controller-busy-8-bits
