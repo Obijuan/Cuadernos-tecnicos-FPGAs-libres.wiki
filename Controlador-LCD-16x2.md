@@ -1621,25 +1621,13 @@ Este es el **resumen** de los datos de este circuito:
 * **Tiempo total**: 36.368ms
 * **Recursos**: 130 LC
 
-### TODO
-* Controlador LCD-controller-open-8-bits  
-* Comparación entre todos ellos
-* Ejemplos de uso de los controladores
-
-### TODO
-
-
-
 ## Controlador LCD-controller-open-8-bits
 
+Este controlador trabaja con una **interfaz de datos de 8 bits** y se usa en **bucle abierto**. Es por tanto más simple pero tarda más tiempo
+
 ### TODO
-
-* Descripción
-* Ejemplo de uso
-* Mediciones con el Analizador
-* Recursos usados
-* Implementación
-
+* Comparación entre todos ellos
+* Ejemplos de uso de los controladores
 
 # Research
 
