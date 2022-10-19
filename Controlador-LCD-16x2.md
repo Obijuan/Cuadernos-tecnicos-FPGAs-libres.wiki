@@ -1545,10 +1545,12 @@ Este controlador trabaja con una **interfaz de datos de 4 bits** y se usa en **b
 
 La implementación es similar a la del controlador LCD-controller-busy-4-bits, pero usando el bloque **LCD-write-open-4-bits** para escribir en el LCD. Como es en **bucle abierto**, NO se usa el bloque **LCD-io-4-bits**
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-21.png)
 
-* TODO: Ejemplo 51: Probando y midiendo el controlador LCD-controller-open-4-bits
+### Ejemplo 51: Probando y midiendo el controlador LCD-controller-open-4-bits
 
+
+### TODO
 * Controlador LCD-controller-busy-8-bits
 * Controlador LCD-controller-open-8-bits  
 * Comparación entre todos ellos
