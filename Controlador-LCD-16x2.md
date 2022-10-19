@@ -1610,7 +1610,16 @@ Este es el **circuito de referencia**
 
 Y esta es la medición con el **Analizador lógico**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-28.png)
 
+En esta imagen se ha hecho zoom para ver el tiempo de inicialización y el tiempo de impresión de la `A` 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-29.png)
+
+Este es el **resumen** de los datos de este circuito:
+
+* **Tiempo total**: 36.368ms
+* **Recursos**: 130 LC
 
 ### TODO
 * Controlador LCD-controller-open-8-bits  
