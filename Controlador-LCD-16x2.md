@@ -1574,7 +1574,7 @@ El controlador **LCD-controller-open-4-bits** es el que hay que usar con la **LC
 
 Esto es lo que se ve en la **LCD-shield**:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-25.png)
 
 ## Controlador LCD-controller-busy-8-bits
 
