@@ -1547,7 +1547,12 @@ La implementación es similar a la del controlador LCD-controller-busy-4-bits, p
 
 (Dibujo)  
 
-* TODO: Ejemplo 51: Probando y miendo el controlador LCD-controller-open-4-bits
+* TODO: Ejemplo 51: Probando y midiendo el controlador LCD-controller-open-4-bits
+
+* Controlador LCD-controller-busy-8-bits
+* Controlador LCD-controller-open-8-bits  
+* Comparación entre todos ellos
+* Ejemplos de uso de los controladores
 
 ### TODO
 
