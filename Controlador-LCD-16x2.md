@@ -1649,6 +1649,8 @@ La señal `cmd` proveniente del bloque **LCD-config** no se usa, ya que todos lo
 
 ### Ejemplo 54: Probando y midiendo el controlador LCD-controller-open-8-bits
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-31.png)
+
 ### TODO
 * Comparación entre todos ellos
 * Ejemplos de uso de los controladores
