@@ -1604,6 +1604,13 @@ La instrucción que **configura el cursor** está en la **dirección 4**, a dife
 
 ### Ejemplo 53: Probando y midiendo el controlador LCD-controller-busy-8-bits
 
+Este es el **circuito de referencia**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-27.png)
+
+Y esta es la medición con el **Analizador lógico**
+
+
 
 ### TODO
 * Controlador LCD-controller-open-8-bits  
