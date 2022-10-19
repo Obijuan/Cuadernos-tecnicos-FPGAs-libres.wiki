@@ -1543,7 +1543,11 @@ Este controlador trabaja con una **interfaz de datos de 4 bits** y se usa en **b
 
 ### Implementación
 
+La implementación es similar a la del controlador LCD-controller-busy-4-bits, pero usando el bloque **LCD-write-open-4-bits** para escribir en el LCD. Como es en **bucle abierto**, NO se usa el bloque **LCD-io-4-bits**
 
+(Dibujo)  
+
+* TODO: Ejemplo 51: Probando y miendo el controlador LCD-controller-open-4-bits
 
 ### TODO
 
