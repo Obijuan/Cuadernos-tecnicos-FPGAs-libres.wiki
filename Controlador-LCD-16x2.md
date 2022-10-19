@@ -1626,6 +1626,27 @@ Este es el **resumen** de los datos de este circuito:
 
 Este controlador trabaja con una **interfaz de datos de 8 bits** y se usa en **bucle abierto**. Es por tanto más simple pero tarda más tiempo
 
+### Implementación
+
+La implementación es similar a la del controlador LCD-controller-busy-8-bits, pero usando el bloque **LCD-write-open-8-bits** para escribir en el LCD
+
+La inicialización es la misma que el **LCD-controller-busy-8-bits**:
+
+```
+30 //-- Init 0
+30 //-- Init 1
+30 //-- Init 2
+38 //-- Cmd: Function set: 2-lineas, 8-bits
+0F //-- Disp ctrl: Disp on. Curso on. Blink ON
+01 //-- CLS
+```
+
+La señal `cmd` proveniente del bloque **LCD-config** no se usa, ya que todos los comandos (de inicialización y normales) se envían de la misma forma (y con el mismo retardo de 5ms)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-30.png)
+
+### Ejemplo 54: Probando y midiendo el controlador LCD-controller-open-8-bits
+
 ### TODO
 * Comparación entre todos ellos
 * Ejemplos de uso de los controladores
