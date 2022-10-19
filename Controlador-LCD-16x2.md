@@ -1538,6 +1538,12 @@ Este es el resumen de los datos de este circuito:
 
 ## Controlador LCD-controller-open-4-bits
 
+Este controlador trabaja con una **interfaz de datos de 4 bits** y se usa en **bucle abierto**. Como se muestra en los apartados siguientes, este controlador es **más sencillo**, y por tanto **ocupa menos recursos**. Pero por contra **tarda más tiempo**
+
+### Implementación
+
+
+
 ### TODO
 
 
