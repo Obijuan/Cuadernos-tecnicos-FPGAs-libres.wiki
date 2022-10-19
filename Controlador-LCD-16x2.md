@@ -1556,10 +1556,22 @@ Usamos el **mismo ejemplo de referencia** para probar el controlador, y medirlo:
 
 Esta es la medición con el **Analizador**:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-23.png)
+
+El tiempo de inicialiación es de 50.022ms (50ms aprox), y el tiempo en escribir el carácter `A` es de 5ms
+
+Este es el **resumen** de los datos de este circuito:
+
+* **Tiempo total**: 55.025ms
+* **Recursos**: 114 LC
+
+### Ejemplo 52: Pruebas con la LCD-shield
+
+
+
+## Controlador LCD-controller-busy-8-bits
 
 ### TODO
-* Controlador LCD-controller-busy-8-bits
 * Controlador LCD-controller-open-8-bits  
 * Comparación entre todos ellos
 * Ejemplos de uso de los controladores
