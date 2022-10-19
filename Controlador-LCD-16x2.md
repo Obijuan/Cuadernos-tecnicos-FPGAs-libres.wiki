@@ -1533,7 +1533,9 @@ Tarda 1.33ms. Este tiempo en realida incluye el tiempo de espera del comando CLS
 Este es el resumen de los datos de este circuito:
 
 * **Tiempo total**: 36.42ms
-* **Recursos**: 142 LC
+* **Recursos**: 145 LC
+
+## Controlador LCD-controller-open-4-bits
 
 ### TODO
 
