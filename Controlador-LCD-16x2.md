@@ -91,6 +91,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Controlador LCD-controller-open-4-bits](#controlador-lcd-controller-open-4-bits)  
     * [Implementación](#implementaci%C3%B3n-1)  
     * [Ejemplo 51: Probando y midiendo el controlador LCD-controller-open-4-bits](#ejemplo-51-probando-y-midiendo-el-controlador-lcd-controller-open-4-bits)  
+    * [Ejemplo 52: Pruebas con la LCD-shield](#ejemplo-52-pruebas-con-la-lcd-shield)  
 
 
 # Introducción
