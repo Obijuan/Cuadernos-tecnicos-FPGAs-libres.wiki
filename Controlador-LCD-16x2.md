@@ -1584,6 +1584,26 @@ Este controlador trabaja con una **interfaz de datos de 8 bits** y se usa en **b
 
 ### Implementación
 
+La implementación es similar a la del controlador LCD-controller-busy-4-bits, pero usando el bloque **LCD-write-busy-8-bits** para escribir en el LCD. También se usa el bloque **LCD-io-8-bits**
+
+La inicialización cambia. Estos son los **6 comandos de inicialización** que se usan en el bloque `LCD-config`:
+
+```
+30 //-- Init 0
+30 //-- Init 1
+30 //-- Init 2
+38 //-- Cmd: Function set: 2-lineas, 8-bits
+0F //-- Disp ctrl: Disp on. Curso on. Blink ON
+01 //-- CLS
+```
+
+La instrucción que **configura el cursor** está en la **dirección 4**, a diferencia del de 4 bits que está en la 5
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-26.png)
+
+### Ejemplo 53: Probando y midiendo el controlador LCD-controller-busy-8-bits
+
+
 ### TODO
 * Controlador LCD-controller-open-8-bits  
 * Comparación entre todos ellos
