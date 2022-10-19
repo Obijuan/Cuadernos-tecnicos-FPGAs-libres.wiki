@@ -1568,7 +1568,13 @@ Este es el **resumen** de los datos de este circuito:
 
 ### Ejemplo 52: Pruebas con la LCD-shield
 
+El controlador **LCD-controller-open-4-bits** es el que hay que usar con la **LCD-shield**. Este es el mismo programa de referencia pero adaptado para la LCD-shield. Sólo cambia el pinout. Se han eliminado todos los pines de las mediciones
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-24.png)
+
+Esto es lo que se ve en la **LCD-shield**:
+
+(Dibujo)
 
 ## Controlador LCD-controller-busy-8-bits
 
