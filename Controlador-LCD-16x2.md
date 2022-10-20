@@ -1684,6 +1684,12 @@ Ahora que ya tenemos todos los controladores listos, vamos a usarlos para hacer 
 
 ## Ejemplo 55: Impresión de una `A` con el pulsador  
 
+El LCD se inicializa y se sitúa el cursor en la parte superior izquierda (sin parpadeo). Cada vez que se aprieta el pulsador `SW1` se imprime una `A`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-01.png)
+
+Este es el resultado cuando se aprieta el pulsador 10 veces (Aparecen 10 `A`s)
+
 ### TODO
 
 # Research
