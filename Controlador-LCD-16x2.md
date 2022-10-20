@@ -1796,19 +1796,9 @@ En este ejemplo se muestran en el LCD el estado de ambos pulsadores `SW1` y `SW2
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-18.png)  
 
-Al arrancar se muestra el estado de ambos pulsadores: "0-0", ya que no están pulsados
+Al arrancar se muestra el estado de ambos pulsadores: "0-0", ya que no están pulsados. Pulsando cada uno de ellos, de forma independiente, se muestra el estado en el LCD. Por ejemplo, si se pulsa `SW2` se verá: "0-1". En esta figura se muestran los 4 estados
 
-(Dibujo)
-
-Pulsando cada uno de ellos, de forma independiente, se muestra el estado en el LCD. Por ejemplo, si se pulsa `SW2` se verá: "0-1"
-
-(Dibujo)
-
-Si se pulsan los dos aparece: "1-1"  
-
-(Dibujo)  
-
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-19.png)
 
 ### TODO
 
