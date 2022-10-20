@@ -1802,7 +1802,13 @@ Al arrancar se muestra el estado de ambos pulsadores: "0-0", ya que no están pu
 
 ## Ejemplo 62: Mostrando los pulsadores SW1 y SW2 en el LCD (LCD-shield)  
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-20.png)
+Mismo ejemplo pero para la **LCD-Shield**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-20.png)  
+
+Y esto es lo que se ve en el LCD:
+
+(Dibujo)  
 
 ### TODO
 
