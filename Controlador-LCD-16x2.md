@@ -1749,6 +1749,33 @@ La segunda línea comienza en la dirección 0x40, y llega hasta la 0x5F (Pero s�
 
 Usando uno de los comandos del LCD es posible desplazar el LCD para mostrar información del LCD virtual
 
+## Ejemplo 59: Mostrando el pulsador SW1 en el LCD
+
+En este ejemplo se muestra en el LCD **el estado del pulsador** `SW1` en binario: 
+* **0**: Si no está apretado
+* **1**: Si está apretado
+
+Esta información se está constantemente enviando al LCD, de manera que siempre se está mostrando el estado del pulsador en la posición superior izquierda (Fila 0, columna 0)  
+
+(Dibujo)  
+
+En cada actualización del LCD se envían **2 comandos**: Uno para **posicionar el cursor** en la primera posición (Locate 0,0), y el otro con **el estado del pulsador**: Dígito '0' ó '1'
+
+Cada vez que termina un refresco se resetean los registros, para volver al estado inicial, y se comienza un nuevo refresco
+
+Al arrancar, como el pulsador no está apretado, aparece un **0** en la primera posición:
+
+(Dibujo)  
+
+Al apretar el pulsador `SW1` aparecerá un **1**  
+
+(Dibujo)  
+
+Y al soltarlo otra vez se verá el **0**
+
+
+
+
 ### TODO
 
 
