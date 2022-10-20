@@ -1679,6 +1679,10 @@ Los **controladores de 8-bits** son ligeramente **más rápidos** que los de **4
 
 # Ejemplos básicos de uso del LCD
 
+Ahora que ya tenemos todos los controladores listos, vamos a usarlos para hacer unos circuitos mínimos de uso del LCD. Usaremos el **LCD-controller-busy-4-bits** que es el que menos pines necesita, y también el **LCD-controller-open-4-bits** que es el que necesitamos para usar la **LCD-shield**
+
+## Ejemplo 55: Impresión de una `A` con el pulsador  
+
 ### TODO
 
 # Research
