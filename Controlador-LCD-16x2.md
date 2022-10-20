@@ -100,6 +100,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
     * [Ejemplo 54: Probando y midiendo el controlador LCD-controller-open-8-bits](#ejemplo-54-probando-y-midiendo-el-controlador-lcd-controller-open-8-bits)  
   * [Tabla de comparación](#tabla-de-comparaci%C3%B3n)  
 * [Ejemplos básicos de uso del LCD](#ejemplos-b%C3%A1sicos-de-uso-del-lcd)  
+  * [Ejemplo 55: Impresión de una `A` con el pulsador](#ejemplo-55-impresi%C3%B3n-de-una-a-con-el-pulsador)  
 
 
 # Introducción
