@@ -1810,6 +1810,8 @@ Y esto es lo que se ve en el LCD:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-21.png)
 
+## Caracteres definidos por el usuario
+
 ### TODO
 
 # Research
