@@ -1789,6 +1789,25 @@ Al apretar el pulsador `SW1` aparece un **1**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-17.png)
 
+## Ejemplo 61: Mostrando los pulsadores SW1 y SW2 en el LCD
+
+En este ejemplo se muestran en el LCD el estado de ambos pulsadores `SW1` y `SW2`. En cada ciclo se hacen 4 escrituras en el LCD. Primero el comando `LOCATE`, luego el estado del pulsador `SW1`, el carácter separador `-` y por último el estado del pulsador `SW2`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-18.png)  
+
+Al arrancar se muestra el estado de ambos pulsadores: "0-0", ya que no están pulsados
+
+(Dibujo)
+
+Pulsando cada uno de ellos, de forma independiente, se muestra el estado en el LCD. Por ejemplo, si se pulsa `SW2` se verá: "0-1"
+
+(Dibujo)
+
+Si se pulsan los dos aparece: "1-1"  
+
+(Dibujo)  
+
+
 
 ### TODO
 
