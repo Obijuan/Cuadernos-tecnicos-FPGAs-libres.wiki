@@ -1808,7 +1808,7 @@ Mismo ejemplo pero para la **LCD-Shield**
 
 Y esto es lo que se ve en el LCD:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-21.png)
 
 ### TODO
 
