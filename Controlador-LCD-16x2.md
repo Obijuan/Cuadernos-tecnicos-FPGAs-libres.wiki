@@ -101,6 +101,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Tabla de comparación](#tabla-de-comparaci%C3%B3n)  
 * [Ejemplos básicos de uso del LCD](#ejemplos-b%C3%A1sicos-de-uso-del-lcd)  
   * [Ejemplo 55: Impresión de una `A` con el pulsador](#ejemplo-55-impresi%C3%B3n-de-una-a-con-el-pulsador)  
+  * [Ejemplo 56: Impresión de una `A` con el pulsador (LCD-shield)](#ejemplo-56-impresi%C3%B3n-de-una-a-con-el-pulsador-lcd-shield)  
 
 
 # Introducción
