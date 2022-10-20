@@ -1718,6 +1718,8 @@ Cuando la máquina de contar termina (n=3), se activa la señal `rst` que inicia
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-07.png)
 
+## Ejemplo 58: Impresión de "HOLA" con el pulsador (LCD-shield)
+
 ### TODO
 
 # Research
