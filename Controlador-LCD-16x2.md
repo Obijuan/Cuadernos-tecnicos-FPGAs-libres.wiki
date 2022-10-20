@@ -1692,9 +1692,17 @@ Este es el resultado cuando se aprieta el pulsador 10 veces (Aparecen 10 `A`s)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-02.png)
 
-### TODO
+## Ejemplo 56: Impresión de una `A` con el pulsador (LCD-shield)
+
+Este es el mismo ejemplo que el 55, pero para la **LCD-Shield**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-04.png)
+
+Esto es lo que se muestra en el LCD al apretar 10 veces el pulsador `SW1`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-03.png)
+
+### TODO
 
 # Research
 
