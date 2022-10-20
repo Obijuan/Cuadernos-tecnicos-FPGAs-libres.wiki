@@ -98,6 +98,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Controlador LCD-controller-open-8-bits](#controlador-lcd-controller-open-8-bits)  
     * [Implementación](#implementaci%C3%B3n-3)  
     * [Ejemplo 54: Probando y midiendo el controlador LCD-controller-open-8-bits](#ejemplo-54-probando-y-midiendo-el-controlador-lcd-controller-open-8-bits)  
+  * [Tabla de comparación](#tabla-de-comparaci%C3%B3n)  
 
 
 # Introducción
