@@ -1694,6 +1694,8 @@ Este es el resultado cuando se aprieta el pulsador 10 veces (Aparecen 10 `A`s)
 
 ### TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-03.png)
+
 # Research
 
 ```python
