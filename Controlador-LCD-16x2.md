@@ -1783,14 +1783,11 @@ Este es el mismo ejemplo pero para la LCD-Shield
 
 Al ejecutarlo se muestra un **0** en la posición superior izquierda
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-16.png)
 
 Al apretar el pulsador `SW1` aparece un **1**:
 
-(Dibujo)
-
-### TODO
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-17.png)
 
 
 ### TODO
