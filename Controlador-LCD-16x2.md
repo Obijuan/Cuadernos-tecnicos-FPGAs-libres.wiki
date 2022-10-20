@@ -1777,6 +1777,17 @@ Y al soltarlo otra vez se verá el **0**
 
 ## Ejemplo 60: Mostrando el pulsador SW1 en el LCD (LCD-Shield)
 
+Este es el mismo ejemplo pero para la LCD-Shield
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-15.png)
+
+Al ejecutarlo se muestra un **0** en la posición superior izquierda
+
+(Dibujo)  
+
+Al apretar el pulsador `SW1` aparece un **1**:
+
+(Dibujo)
 
 ### TODO
 
