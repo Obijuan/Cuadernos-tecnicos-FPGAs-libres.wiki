@@ -1732,6 +1732,22 @@ Y esto es lo que aparece en el LCD al apretar el pulsador `SW1`
 
 ## Comando LOCATE
 
+El LCD tiene un total de 32 caracteres, 16 en cada una de las dos líneas. Estos caracteres se encuentra en la memoria **DDRAM**. El comando `LOCATE` permite seleccionar la posición de esta memoria donde colocar el cursor
+
+Este es el **formato** del comando:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-10.png)
+
+La **memoria DDRAM** tiene un tamaño de **128 bytes** (Direcciones de 7 bits). Se divide en dos bloques de 64 bytes. Cada bloque se corresponde con una **Línea virtual** del LCD. Es decir, que virtualmente, el LCD podría tener 2 líneas de 64 caracteres.
+
+Sin embargo, en los LCDs 16x2, estas líneas virtuales son de 32 caracteres, de los que sólo 16 se ven en un momento determinado. Esta idea se muestra en este dibujo:
+
+(Dibujo)  
+
+### TODO
+
+
+
 ### TODO
 
 # Research
