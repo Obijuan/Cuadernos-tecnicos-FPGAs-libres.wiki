@@ -1703,6 +1703,20 @@ Esto es lo que se muestra en el LCD al apretar 10 veces el pulsador `SW1`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-03.png)
 
+## Ejemplo 57: Impresión de "HOLA" con el pulsador
+
+En este ejemplo se imprime la cadena "HOLA" en el LCD al apretar el pulsador. Para imprimir esta cadena hay que **activar 4 veces el controlador del LCD**, pasándole en cada vez el carácter correspondiente. Esto se hace con una **Máquina de contar de 2 bits**
+
+(Dibujo)
+
+Los caracteres de la cadena están almacenados en **4 registros de 8 bits**, conectados entre ellos. El registro de la derecha es el que contiene el siguiente carácter a imprimir. Cuando se ha terminado de imprimir el caraćter anterior, se activa la señal `next`, y los registros se actualizan con el siguiente carácter
+
+(Dibujo)  
+
+Cuando la máquina de contar termina (n=3), se activa la señal `rst` que inicializa de nuevo los registros. De esta forma si se vuelve a apretar el pulsador `SW1`, se imprime de nuevo la cadena "HOLA", a continuación de la anterior
+
+(Dibujo)
+
 ### TODO
 
 # Research
