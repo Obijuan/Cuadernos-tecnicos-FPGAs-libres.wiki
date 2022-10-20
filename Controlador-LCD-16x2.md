@@ -1742,7 +1742,12 @@ La **memoria DDRAM** tiene un tamaño de **128 bytes** (Direcciones de 7 bits). 
 
 Sin embargo, en los LCDs 16x2, estas líneas virtuales son de 32 caracteres, de los que sólo 16 se ven en un momento determinado. Esta idea se muestra en este dibujo:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-11.png)
+
+La primero línea (línea 0) comienza en la dirección 0x00 y llega hasta la 0x1F (Pero sólo son visibles en el LCD real desde la 0x00 hasta la 0x0F)  
+La segunda línea comienza en la dirección 0x40, y llega hasta la 0x5F (Pero sólo son visibles desde la 0x40 hasta la 0x4F)  
+
+Usando uno de los comandos del LCD es posible desplazar el LCD para mostrar información del LCD virtual
 
 ### TODO
 
