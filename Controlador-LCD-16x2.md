@@ -1729,6 +1729,8 @@ Y esto es lo que aparece en el LCD al apretar el pulsador `SW1`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-09.png)
 
+## Comando LOCATE
+
 ### TODO
 
 # Research
