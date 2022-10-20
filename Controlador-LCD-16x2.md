@@ -1649,13 +1649,32 @@ La señal `cmd` proveniente del bloque **LCD-config** no se usa, ya que todos lo
 
 ### Ejemplo 54: Probando y midiendo el controlador LCD-controller-open-8-bits
 
+Este es el **circuito de referencia**
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-31.png)
+
+Y esta es la medición con el **Analizador lógico**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-32.png)  
 
+Este es el **resumen** de los datos de este circuito:
+
+* **Tiempo total**: 50.014ms
+* **Recursos**: 105 LC
+
+## Tabla de comparación
+
+| Controlador | Interfaz | Tamaño (LC) | Tiempo total (ms) | Tiempo impresión (ms) | Comentarios |
+|-------------|----------|-------------|-------------------|-----------------------|-------------|
+| Open        | 8-Bits   | 105         | 50.014            | 5  (5.002)            | Más pequeño |
+| Open        | 4-Bits   | 114         | 55.025            | 5  (5.003)            | Más lento   |
+| Busy        | 8-Bits   | 130         | 36.368            | 1.334                 | Más rápido  |
+| Busy        | 4-Bits   | 145         | 36.42             | 1.334                 | Más grande  |
+
+
+# Ejemplos básicos de uso del LCD
+
 ### TODO
-* Comparación entre todos ellos
-* Ejemplos de uso de los controladores
 
 # Research
 
