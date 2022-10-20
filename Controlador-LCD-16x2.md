@@ -1814,6 +1814,10 @@ Y esto es lo que se ve en el LCD:
 
 ## Caracteres definidos por el usuario
 
+Los LCDs 16x2 nos permiten definir hasta **8 caracteres**, que se almacean en la memoria **CGRAM**. Cada caracter es una **matrix de 5x8 puntos**.  Para cada caracter se necesitan **8 bytes para su definición**: uno para cada línea
+
+Por tanto, la CGRAM tiene en total **64 bytes**. Las direcciones son de **6 bits**
+
 ### TODO
 
 # Research
