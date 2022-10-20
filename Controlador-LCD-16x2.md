@@ -1758,7 +1758,7 @@ En este ejemplo se muestra en el LCD **el estado del pulsador** `SW1` en binario
 
 Esta información se está constantemente enviando al LCD, de manera que siempre se está mostrando el estado del pulsador en la posición superior izquierda (Fila 0, columna 0)  
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-12.png)
 
 En cada actualización del LCD se envían **2 comandos**: Uno para **posicionar el cursor** en la primera posición (Locate 0,0), y el otro con **el estado del pulsador**: Dígito '0' ó '1'
 
