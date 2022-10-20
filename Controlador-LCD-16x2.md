@@ -1766,15 +1766,15 @@ Cada vez que termina un refresco se resetean los registros, para volver al estad
 
 Al arrancar, como el pulsador no está apretado, aparece un **0** en la primera posición:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-14.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-13.png)
 
 Al apretar el pulsador `SW1` aparecerá un **1**  
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-13.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-14.png)
 
 Y al soltarlo otra vez se verá el **0**
 
-
+## Ejemplo 60: Mostrando el pulsador SW1 en el LCD (LCD-Shiel)
 
 
 ### TODO
