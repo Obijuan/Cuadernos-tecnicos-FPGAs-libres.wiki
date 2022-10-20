@@ -1672,6 +1672,9 @@ Este es el **resumen** de los datos de este circuito:
 | Busy        | 8-Bits   | 130         | 36.368            | 1.334                 | Más rápido  |
 | Busy        | 4-Bits   | 145         | 36.42             | 1.334                 | Más grande  |
 
+Los controladores en **bucle cerrado** son **Más rápidos**, pero consumen más recursos que los de **bucle abierto**. Por contra, los de bucle abierto son **más pequeños** (menos recursos), pero son **más lentos**
+
+Los **controladores de 8-bits** son ligeramente **más rápidos** que los de **4-bits**, pero consumen **menos recursos**
 
 # Ejemplos básicos de uso del LCD
 
