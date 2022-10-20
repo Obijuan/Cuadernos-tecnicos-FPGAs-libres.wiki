@@ -105,6 +105,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Ejemplo 57: Impresión de "HOLA" con el pulsador](#ejemplo-57-impresi%C3%B3n-de-hola-con-el-pulsador)  
   * [Ejemplo 58: Impresión de "HOLA" con el pulsador (LCD-shield)](#ejemplo-58-impresi%C3%B3n-de-hola-con-el-pulsador-lcd-shield)  
   * [Comando LOCATE](#comando-locate)  
+  * [Ejemplo 59: Mostrando el pulsador SW1 en el LCD](#ejemplo-59-mostrando-el-pulsador-sw1-en-el-lcd)  
 
 
 # Introducción
