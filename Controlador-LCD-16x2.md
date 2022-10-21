@@ -1812,6 +1812,18 @@ Y esto es lo que se ve en el LCD:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-21.png)
 
+## Ejemplo 63: Enviando comandos desde memoria
+
+En este ejemplo se imprime la cadena "FPGAwars" en la línea superior y "Controlador LCD" en la inferior. Para ello hay que usar el comando locate dos veces. Para situarse al comienzo de la línea 1, y luego para hacerlo al comienzo de la línea 2
+
+Cuando se mezclan datos a imprimir junto a comandos, resulta útil utilizar una **memoria** con **palabras de 9-bits**. El bit de mayor peso se corresponde con `rs` y nos indica si se trata de un **Comando** (`rs`=0) o de un **dato** (`rs`=1)
+
+Utilizando una **Máquina de contar** se recorre esta memoria y se escriben los contenidos en el LCD
+
+(Dibujo)
+
+## Ejemmplo 64: Enviando comandos desde memoria (LCD-Shield)
+
 ## Caracteres definidos por el usuario
 
 Los LCDs 16x2 nos permiten definir hasta **8 caracteres**, que se almacean en la memoria **CGRAM**. Cada caracter es una **matrix de 5x8 puntos**.  Para cada caracter se necesitan **8 bytes para su definición**: uno para cada línea
