@@ -1822,7 +1822,41 @@ Cuando se mezclan datos a imprimir junto a comandos, resulta útil utilizar una 
 
 Utilizando una **Máquina de contar** se recorre esta memoria y se escriben los contenidos en el LCD
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-33.png)  
+
+Al arrancar el circuito se imprime automáticamente el mensaje:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-34.png)
+
+Este es el contenido de la memoria:
+
+```verilog
+0_80 //-- Locate (0,0)
+1_46 //-- Print "F"
+1_50 //-- Print "P"
+1_47 //-- Print "G"
+1_41 //-- Print "A"
+1_77 //-- Print "w"
+1_61 //-- Print "a"
+1_72 //-- Print "r"
+1_73 //-- Print "s"
+0_C0 //-- locate (0,1)
+1_43 //-- Print "C"
+1_6f //-- Print "o"
+1_6e //-- Print "n"
+1_74 //-- Print "t"
+1_72 //-- Print "r"
+1_6f //-- Print "o"
+1_6c //-- Print "l"
+1_61 //-- Print "a"
+1_64 //-- Print "d"
+1_6f //-- Print "o"
+1_72 //-- Print "r"
+1_20 //-- Print " "
+1_4c //-- Print "L"
+1_43 //-- Print "C"
+1_44 //-- Print "D"
+```
 
 ## Ejemmplo 64: Enviando comandos desde memoria (LCD-Shield)
 
