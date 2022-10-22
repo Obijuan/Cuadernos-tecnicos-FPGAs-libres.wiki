@@ -1869,6 +1869,10 @@ Y esto es lo que aparece en el LCD:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-36.png)
 
+## El script de python Text2Mem
+
+TODO
+
 ## Caracteres definidos por el usuario
 
 Los LCDs 16x2 nos permiten definir hasta **8 caracteres**, que se almacean en la memoria **CGRAM**. Cada caracter es una **matrix de 5x8 puntos**.  Para cada caracter se necesitan **8 bytes para su definición**: uno para cada línea
