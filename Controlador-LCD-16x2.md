@@ -1858,7 +1858,7 @@ Este es el contenido de la memoria:
 1_44 //-- Print "D"
 ```
 
-## Ejemmplo 64: Enviando comandos desde memoria (LCD-Shield)
+## Ejemplo 64: Enviando comandos desde memoria (LCD-Shield)
 
 ## Caracteres definidos por el usuario
 
