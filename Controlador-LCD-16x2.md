@@ -110,6 +110,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Ejemplo 61: Mostrando los pulsadores SW1 y SW2 en el LCD](#ejemplo-61-mostrando-los-pulsadores-sw1-y-sw2-en-el-lcd)  
   * [Ejemplo 62: Mostrando los pulsadores SW1 y SW2 en el LCD](#ejemplo-62-mostrando-los-pulsadores-sw1-y-sw2-en-el-lcd-lcd-shield)  
   * [Ejemplo 63: Enviando comandos desde memoria](#ejemplo-63-enviando-comandos-desde-memoria)  
+  * [Ejemplo 64: Enviando comandos desde memoria (LCD-shield)](#ejemplo-64-enviando-comandos-desde-memoria-lcd-shield)  
   * [Caracteres definidos por el usuario](#caracteres-definidos-por-el-usuario)  
 
 
