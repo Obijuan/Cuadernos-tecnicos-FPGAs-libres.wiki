@@ -1867,7 +1867,7 @@ Este es el circuito para la **LCD-Shield**
 
 Y esto es lo que aparece en el LCD:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-36.png)
 
 ## Caracteres definidos por el usuario
 
