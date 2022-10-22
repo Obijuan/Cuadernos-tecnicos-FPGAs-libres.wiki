@@ -1861,6 +1861,14 @@ Este es el contenido de la memoria:
 
 ## Ejemplo 64: Enviando comandos desde memoria (LCD-Shield)
 
+Este es el circuito para la **LCD-Shield**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-35.png)
+
+Y esto es lo que aparece en el LCD:
+
+(Dibujo)  
+
 ## Caracteres definidos por el usuario
 
 Los LCDs 16x2 nos permiten definir hasta **8 caracteres**, que se almacean en la memoria **CGRAM**. Cada caracter es una **matrix de 5x8 puntos**.  Para cada caracter se necesitan **8 bytes para su definición**: uno para cada línea
