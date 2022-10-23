@@ -1918,8 +1918,7 @@ Memory contents:
 1_49 //-- PRINT I
 ```
 
-
-TODO
+Luego sólo hay que hacer un "copy&paste" y meterlo en el bloque de memoria de Icestudio
 
 ## Caracteres definidos por el usuario
 
