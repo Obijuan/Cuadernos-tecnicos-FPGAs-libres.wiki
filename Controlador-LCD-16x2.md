@@ -114,6 +114,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [El script de Python Text2Mem](#el-script-de-python-text2mem)  
   * [Caracteres definidos por el usuario](#caracteres-definidos-por-el-usuario)  
   * [Ejemplo 65: Imprimiendo un carácter definido por el usuario](#ejemplo-65-imprimiendo-un-car%C3%A1cter-definido-por-el-usuario)  
+  * [Ejemplo 66: Imprmiendo un caraćter definido por el usuario (LCD-Shiel)](#ejemplo-66-imprimiendo-un-car%C3%A1cter-definido-por-el-usuario-lcd-shield)  
 
 
 
