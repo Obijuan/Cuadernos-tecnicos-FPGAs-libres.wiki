@@ -1938,30 +1938,38 @@ Primero se establece la dirección del carácter (De la primera fila) con el com
 
 Una vez enviados todos los datos a la CGRAM (correspondientes a los caracteres que se quieran definir), hay que enviar el comando **LOCATE** (Set DDRAM address). Las siguientes escrituras se muestran en el LCD
 
+## Ejemplo 65: Imprimiendo un carácter definido por el usuario
+
+En este ejemplo se define el **carácter 0** (el monigote de la figura del apartado anterior) y luego se imprimen un par de ellos, separados por un espacio
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-24.png)
+
+El circuito es el mismo que el del ejemplo 63: Se envían los comandos/datos almacenados en la memoria. Pero ahora el contenido de la memoria es diferente:
+
+```
+0_40 //-- Set CGRAM addr (Car 0)
+1_0E //--  ***  
+1_1F //-- *****
+1_0E //--  ***
+1_04 //--   *  
+1_1F //-- *****
+1_04 //--   *
+1_0A //--  * * 
+1_11 //-- *   * 
+0_80 //-- Set DDRAM addr (Locate (0,0))
+1_00 //-- PRINT carácter 0
+1_20 //-- PRINT espacio
+1_00 //-- PRINT caracter 0
+```
+
+Y esto es lo que se muestra en el LCD al cargarlo en la FPGA
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-25.png)
+
+Nos aparecen los dos monigotes 😎️
 
 ### TODO
 
-# Log
 
-## 2022-Jul-28
 
-En el ejemplo 11 se escribe un mensaje, en las dos lineas, donde los comandos/datos están guardados en una tabla
 
-## 2022-Jul-29
-
-Generación de caracteres: CGRAM. Se pueden definir hasta 8 caracteres de 5x8 píxeles. Los comandos para escribir en la CGRAM se envían por el registro de instrucción (rs=0)
-
-Los códigos de los caracteres definibles son: 0,1,2,...,7
-
-El comando para establecer la CGRAM es (en binario): 0 1 dir dir dir dir dir dir. Para establecer la dirección de la primera file del primer carácter el comando es: 0x40 (posiblemente sea el valor por defecto)
-
-La primera prueba que voy a hacer es esta:
-
-* Comando: 0x40 --> Establecer la dirección de la CGRAM (primera linea del caracter 0)
-* Dato: Poner la primera linea a 1: 0x1F
-* Comando: 0x00 --> Establecer la dirección de la DDRAM (0,0)
-* Dato: Escribir 0x00 --> Imprimir el caracter 0
-
-OK... Funciona! La CGRAM también se "autoincrementa" de forma que se comienza estableciendo la dirección 0, y luego simplemente se van enviando las líneas de los caracteres. Primero el del 0, luego el 1, luego el 2.... Cuando se han termiando de definir se establece la dirección de la DDRAM y ya se pueden escribir normalmente
-
-En el ejemplo `12_lcd_basic_8bits-print-CGRAM.ice` se han definido 3 caracteres simples y se imprimen
