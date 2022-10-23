@@ -1972,8 +1972,19 @@ Nos aparecen los dos monigotes 😎️
 
 ## Ejemplo 66: Imprimiendo un carácter definido por el usuario (LCD-Shield)  
 
+Este es el mismo ejemplo pero para la **LCD-Shield**:
+
+(Dibujo)  
+
+Y esto es lo que sale en el LCD  
+
+(Dibujo)
 
 ### TODO
+* Mismo ejemplo de la icecristal, pero con este controlador. Comparar los tamaños  (y los tiempos)  
+* Ejemplo: Swith on/off activado por pulsador SW1  
+
+
 
 
 
