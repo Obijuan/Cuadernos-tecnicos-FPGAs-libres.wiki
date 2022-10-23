@@ -1974,11 +1974,11 @@ Nos aparecen los dos monigotes 😎️
 
 Este es el mismo ejemplo pero para la **LCD-Shield**:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-27.png)
 
 Y esto es lo que sale en el LCD  
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-26.png)
 
 ### TODO
 * Mismo ejemplo de la icecristal, pero con este controlador. Comparar los tamaños  (y los tiempos)  
