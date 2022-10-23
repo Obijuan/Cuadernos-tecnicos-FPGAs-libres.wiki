@@ -1968,6 +1968,9 @@ Y esto es lo que se muestra en el LCD al cargarlo en la FPGA
 
 Nos aparecen los dos monigotes 😎️
 
+## Ejemplo 66: Imprimiendo un carácter definido por el usuario (LCD-Shield)  
+
+
 ### TODO
 
 
