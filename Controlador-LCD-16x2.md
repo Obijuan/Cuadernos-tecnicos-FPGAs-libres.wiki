@@ -1924,22 +1924,15 @@ Luego sólo hay que hacer un "copy&paste" y meterlo en el bloque de memoria de I
 
 Los LCDs 16x2 nos permiten definir hasta **8 caracteres**, que se almacean en la memoria **CGRAM**. Cada caracter es una **matrix de 5x8 puntos**.  Para cada caracter se necesitan **8 bytes para su definición**: uno para cada línea
 
+En esta figura se muestra un carácter definido por el usuario (un muñeco), y el valor de los bytes de las 8 líneas
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-22.png)
 
-La CGRAM tiene en total **64 bytes**. Las direcciones son de **6 bits**
+La CGRAM tiene en total **64 bytes**. Las direcciones de la CGRAM son de **6 bits**: Desde la 0x00 hasta la 0x3F
 
-00
-08
 
 
 ### TODO
-
-# Research
-
-```python
-[f'{ord(c):x}' for c in "Hola"]
-```
-
 
 # Log
 
