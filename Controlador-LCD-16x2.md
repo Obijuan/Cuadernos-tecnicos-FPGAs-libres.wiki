@@ -1930,6 +1930,13 @@ En esta figura se muestra un carácter definido por el usuario (un muñeco), y e
 
 La CGRAM tiene en total **64 bytes**. Las direcciones de la CGRAM son de **6 bits**: Desde la 0x00 hasta la 0x3F
 
+Para definir un carácter hay que escribir los valores de sus líneas en la dirección correspondiente de la CGRAM. Para ello hay que utilizar el comando `Set CGRAM Address`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-23.png)  
+
+Primero se establece la dirección del carácter (De la primera fila) con el comando *Set CGRAM*. Las direcciones correspondientes a los caracters 0 - 7 son: 0x40, 0x48,0x50, 0x58, 0x60, 0x68, 0x70 y 0x78.  Este comando hace que las sucesivas escrituras de datos se hagan en la CGRAM. Por cada escritura se incrementa la siguiente dirección
+
+Una vez enviados todos los datos a la CGRAM (correspondientes a los caracteres que se quieran definir), hay que enviar el comando **LOCATE** (Set DDRAM address). Las siguientes escrituras se muestran en el LCD
 
 
 ### TODO
