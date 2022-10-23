@@ -1872,6 +1872,53 @@ Y esto es lo que aparece en el LCD:
 
 ## El script de python Text2Mem
 
+Para generar fácilmente el contenido de la memoria, con las cadenas a imprimir en el LCD, podemos usar el script `Text2Mem.py`
+
+```python
+#!/usr/bin/python
+
+import sys
+
+if len(sys.argv) == 1:
+    #-- No arguments given. String to convert
+    str = "FPGAwars"
+else:
+    #-- Get the string from the argument
+    str = sys.argv[1]
+
+# Convert the string to a list of hexadecimal bytes
+list_ascii = [f'1_{ord(char):x} //-- PRINT {char}' for char in str]
+
+# Create the memory string: Join all the elements
+mem_content = "\n".join(list_ascii)
+
+print(f'Input string: {str}')
+print("Memory contents: ")
+
+print()
+print(mem_content)
+print()
+```
+
+Por ejemplo, si queremos que en el LCD se imprima la cadena "Artemis I", generamos el contenido de la memoria de esta forma:
+
+```bash
+$ python3 Test2Mem.py "Artemis I"
+Input string: Artemis I
+Memory contents: 
+
+1_41 //-- PRINT A
+1_72 //-- PRINT r
+1_74 //-- PRINT t
+1_65 //-- PRINT e
+1_6d //-- PRINT m
+1_69 //-- PRINT i
+1_73 //-- PRINT s
+1_20 //-- PRINT  
+1_49 //-- PRINT I
+```
+
+
 TODO
 
 ## Caracteres definidos por el usuario
