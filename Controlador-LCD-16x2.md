@@ -2152,4 +2152,4 @@ Mismo ejemplo que el 69, pero para la LCD-Shield:
 
 Esto es lo que aparece en el LCD:
 
-(Foto)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-35.png)  
