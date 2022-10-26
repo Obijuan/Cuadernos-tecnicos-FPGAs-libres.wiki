@@ -116,6 +116,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Ejemplo 65: Imprimiendo un carácter definido por el usuario](#ejemplo-65-imprimiendo-un-car%C3%A1cter-definido-por-el-usuario)  
   * [Ejemplo 66: Imprimiendo un caraćter definido por el usuario (LCD-Shield)](#ejemplo-66-imprimiendo-un-car%C3%A1cter-definido-por-el-usuario-lcd-shield)  
   * [Ejemplo 67: Mostrar el estado del pulsador](#ejemplo-67-mostrar-estado-del-pulsador)  
+  * [Ejemplo 68: Mostrar el estado del pulsador (LCD-Shield)](#ejemplo-68-mostrar-estado-del-pulsador-lcd-shield)  
 
 
 
