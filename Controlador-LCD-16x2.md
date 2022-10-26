@@ -1996,6 +1996,29 @@ En esta figura se muestra lo que aparece en el LCD:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-29.png)
 
+Este es el contenido de la memoria, en el que se definen los dos caracteres (0 y 1):
+
+```
+0_40 //-- Car 0. Linea 0
+1_0E //--  ###
+1_11 //-- #   #
+1_11 //-- #   #
+1_0E //--  ###
+1_0E //--  ###
+1_0E //--  ###
+1_0E //--  ###
+1_0E //--  ###
+1_0E //--  ### --- Car 1
+1_0E //--  ###
+1_0E //--  ###
+1_0E //--  ###
+1_0E //--  ###
+1_11 //-- #   #
+1_11 //-- #   #
+1_0E //--  ###
+0_80
+```
+
 ## Ejemplo 68: Mostrar estado del pulsador (LCD-Shield)
 
 Mismo ejemplo, pero para la **LCD-Shield**:
