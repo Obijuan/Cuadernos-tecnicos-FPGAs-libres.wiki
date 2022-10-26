@@ -1980,6 +1980,22 @@ Y esto es lo que sale en el LCD
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-26.png)
 
+## Ejemplo 67: Mostrar estado del pulsador
+
+Este ejemplo es similar al del ejemplo 59: Mostrar el estado del pulsador `SW1` en la primera posición del LCD. PERO ahora usan **dos caracteres definidos por el usuario**, para representar **una barra deslizante de dos posiciones**
+
+Por ello, es necesario **combinar 2 circuitos**: uno que **defina** los nuevos caracteres, y otro que haga constantemente **el pintado** en el LCD del estado del pulsador. En el circuito está dividido en **2 fases**: La fase de definición (fase 1) y la fase de pintado (fase 2)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-28.png)  
+
+Para cada fase se usa una **Máquina de contar** conectada al controlador del LCD. Esta conexión está controlada por unos multiplexores, de forma que durante la fase 1, se conecta la máquina 1. Y durante la fase 2, la máquina 2. Se utiliza la señal `busy1` de la máquina uno para indicar en qué fase estamos
+
+En esta figura se muestra lo que se muestra en el LCD:
+
+(Dibujo)  
+
+
+
 ### TODO
 * Mismo ejemplo de la icecristal, pero con este controlador. Comparar los tamaños  (y los tiempos)  
 * Ejemplo: Swith on/off activado por pulsador SW1  
