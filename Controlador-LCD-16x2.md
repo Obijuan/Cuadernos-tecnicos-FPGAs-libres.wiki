@@ -1991,15 +1991,15 @@ Por ello, es necesario **combinar 2 circuitos**: uno que **defina** los nuevos c
 
 Para cada fase se usa una **Máquina de contar** conectada al controlador del LCD. Esta conexión está controlada por unos multiplexores, de forma que durante la fase 1, se conecta la máquina 1. Y durante la fase 2, la máquina 2. Se utiliza la señal `busy1` de la máquina uno para indicar en qué fase estamos
 
-En esta figura se muestra lo que se muestra en el LCD:
+En esta figura se muestra lo que se aparece en el LCD:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-29.png)
 
-
+## Ejemplo 68: Mostrar estado del pulsador (LCD-Shield)
 
 ### TODO
 * Mismo ejemplo de la icecristal, pero con este controlador. Comparar los tamaños  (y los tiempos)  
-* Ejemplo: Swith on/off activado por pulsador SW1  
+
 
 
 
