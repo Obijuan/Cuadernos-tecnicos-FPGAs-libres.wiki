@@ -2146,3 +2146,10 @@ Este es el contenido de la memoria:
 
 ## Ejemplo 70: Ejemplo 1 de la colección iceCrystal (LCD-Shield)  
 
+Mismo ejemplo que el 69, pero para la LCD-Shield:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-34.png)
+
+Esto es lo que aparece en el LCD:
+
+(Foto)  
