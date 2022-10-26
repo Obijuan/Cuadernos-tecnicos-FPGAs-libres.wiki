@@ -1998,6 +1998,14 @@ En esta figura se muestra lo que aparece en el LCD:
 
 ## Ejemplo 68: Mostrar estado del pulsador (LCD-Shield)
 
+Mismo ejemplo, pero para la **LCD-Shield**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-30.png)
+
+Esto es lo que aparece en el LCD:
+
+(Dibujo)
+
 ### TODO
 * Mismo ejemplo de la icecristal, pero con este controlador. Comparar los tamaños  (y los tiempos)  
 
