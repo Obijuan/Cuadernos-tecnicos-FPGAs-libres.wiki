@@ -2027,12 +2027,9 @@ Mismo ejemplo, pero para la **LCD-Shield**:
 
 Esto es lo que aparece en el LCD:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-31.png)
 
-### TODO
-* Mismo ejemplo de la icecristal, pero con este controlador. Comparar los tamaños  (y los tiempos)  
-
-
+## Ejemplo 69: Ejemplo 1 de la colección iceCrystal
 
 
 
