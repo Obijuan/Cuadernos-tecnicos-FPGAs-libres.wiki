@@ -2031,7 +2031,9 @@ Esto es lo que aparece en el LCD:
 
 ## Ejemplo 69: Ejemplo 1 de la colección iceCrystal
 
+Es el ejemplo 1 de la [colección iceCrystal](https://github.com/cavearr/icecrystal), pero migrado al nuevo controlador. Se imprimen las palabras `FPGA-WARS#` junto a un logo formado por 8 caracteres creados por el usuario
 
+(Dibujo)   
 
 
 
