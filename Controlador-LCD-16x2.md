@@ -2033,7 +2033,115 @@ Esto es lo que aparece en el LCD:
 
 Es el ejemplo 1 de la [colección iceCrystal](https://github.com/cavearr/icecrystal), pero migrado al nuevo controlador. Se imprimen las palabras `FPGA-WARS#` junto a un logo formado por 8 caracteres creados por el usuario
 
-(Dibujo)   
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-32.png)  
 
+Esto es lo que se muestra en el LCD:  
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-33.png)
+
+Este es el contenido de la memoria:
+
+```
+0_40 //-- Car 0. Linea 0
+1_00 //--        
+1_01 //--     *
+1_03 //--    **
+1_01 //--     *
+1_01 //--     *
+1_0F //--  ****
+1_18 //-- **   
+1_1B //-- ** **
+1_00 //--        Car 1. Linea 0
+1_11 //-- *   *
+1_1B //-- ** **
+1_11 //-- *   *
+1_11 //-- *   *
+1_1F //-- *****
+1_11 //-- *   *
+1_15 //-- * * *
+1_00 //--        Car 2. Linea 0
+1_11 //-- *   *
+1_1B //-- ** **
+1_11 //-- *   *
+1_11 //-- *   * 
+1_1F //-- *****
+1_01 //--     *
+1_0F //--  ****
+1_00 //--        Car 3
+1_10 //-- *      
+1_18 //-- **   
+1_10 //-- *    
+1_10 //-- *    
+1_1E //-- ****
+1_03 //--    **
+1_0B //--  * **
+1_19 //-- **  *  Car 4 
+1_1B //-- ** **
+1_1B //-- ** **
+1_0F //--  ****
+1_01 //--     *
+1_03 //--    **
+1_01 //--     *
+1_00 //--
+1_11 //-- *   *  Car 5
+1_17 //-- * ***
+1_17 //-- * ***
+1_1F //-- *****
+1_11 //-- *   *
+1_1B //-- ** **
+1_11 //-- *   *
+1_00 //--
+1_09 //--  *  *  Car 6
+1_0D //--  ** *
+1_01 //--     *
+1_1F //-- *****
+1_11 //-- *   *
+1_1B //-- ** **
+1_11 //-- *   *
+1_00 //--
+1_0B //--  * **  Car 7
+1_03 //--    **
+1_0B //--  * **
+1_1E //--  ****
+1_10 //--  *
+1_18 //--  **   
+1_10 //--  *
+1_00 //--
+0_80 //-- LOCATE 0,0
+1_7E //-- PRINT ->
+1_46 //-- PRINT F
+1_50 //-- PRINT P
+1_47 //-- PRINT G
+1_41 //-- PRINT A
+1_B0 //-- PRINT -
+1_57 //-- PRINT W
+1_41 //-- PRINT A
+1_52 //-- PRINT R
+1_53 //-- PRINT S
+1_23 //-- PRINT #
+1_20
+1_00 //-- PRINT 0
+1_01 //-- PRINT 1
+1_02 //-- PRINT 2
+1_03 //-- PRINT 3
+0_C0 //-- LOCATE 0,1
+1_FC //-- PRINT (marcianito)
+1_46 //-- PRINT F
+1_50 //-- PRINT P
+1_47 //-- PRINT G
+1_41 //-- PRINT A
+1_B0 //-- PRINT -
+1_57 //-- PRINT W
+1_41 //-- PRINT A
+1_52 //-- PRINT R
+1_53 //-- PRINT S
+1_23 //-- PRINT #
+1_20 //-- PRINT " "
+1_04 //-- PRINT 4
+1_05 //-- PRINT 5
+1_06 //-- PRINT 6
+1_07 //-- PRINT 7
+```
+
+## Ejemplo 70: Ejemplo 1 de la colección iceCrystal (LCD-Shield)  
 
