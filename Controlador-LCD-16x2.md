@@ -118,6 +118,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Ejemplo 67: Mostrar el estado del pulsador](#ejemplo-67-mostrar-estado-del-pulsador)  
   * [Ejemplo 68: Mostrar el estado del pulsador (LCD-Shield)](#ejemplo-68-mostrar-estado-del-pulsador-lcd-shield)  
   * [Ejemplo 69: Ejemplo 1 de la colección iceCrystal](#ejemplo-69-ejemplo-1-de-la-colecci%C3%B3n-icecrystal)  
+  * [Ejemplo 70: Ejemplo 1 de la colección iceCrystal (LCD-Shield)](#ejemplo-70-ejemplo-1-de-la-colecci%C3%B3n-icecrystal-lcd-shield)  
 
 
 # Introducción
