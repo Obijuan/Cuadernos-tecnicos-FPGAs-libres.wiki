@@ -183,11 +183,11 @@ Tomaremos como referencia el **Cronograma** de los **ciclos de escritura**, que 
 
 Observamos que hay muchísima información, que tenemos que procesar. La mayoría de las veces los cronogramas **NO ESTÁN A ESCALA**. Esto significa que a priori no podemos deducir si un tiempo es muy grande o pequeño en comparación con otro. Debemos mirar su valor. En la **página 49** se encuentra la **tabla** con los valores temporales del cronograma
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-02.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-02.png)
 
 En esta figura se muestra el cronograma re-hecho, añadiendo los valores de las temporizaciones (en ns). Las transiciones de las señales se han hecho "cuadradas", suponiendo que tanto los flancos de subida como de bajada son de 0ns. Su tiempo es de 20ns, según la tabla. Este tiempo se ha añadido al resto de tiempos
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-03.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-03.png)
 
 La clave para entender el cronograma es recordar la definición de dos conceptos: El **tiempo de setup** y el **tiempo de hold**. Antes de escribir cualquier valor en un registro, es necesario que **permanezca estable** durante un tiempo (el tiempo de setup) y luego, tras el flanco corespondiente a su escritura, el dato debe permanecer estable durante el tiempo de hold
 
@@ -209,7 +209,7 @@ Sería posible hacer un circuito que cumpla **exactamente** con lo anterior, sin
 
 Este **cronograma** cumple con las especificaciones (los tiempos mínimos se garantizan), pero es **más sencilla de implementar**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-04.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-04.png)
 
 Basta con generar un **ciclo de E desfasado 90 grados**, donde el pulso de **500ns** ocupa la parte central. En el comienzo hay **250ns** y en la parte final otros **250ns**. De esta forma **se cumplen todos los tiempos de setup y hold**. La escritura se simplifica: basta con escribir los valores de `Rs`,`RW` y el dato, y generar un **periodo** de una **señal de 1Mhz**, pero desfasada 90 grados
 
@@ -219,21 +219,21 @@ Además de enviar información desde la FPGA al LCD (escritura) también es posi
 
 Como referencia partimos del **cronograma de lectura**, disponible en la **página 58** de la hoja de datos
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-05.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-05.png)
 
 Es muy parecido al de escritura, con algunas diferencias que comentaremos a continuación. Tampoco está a escala, por lo que no queda reflejado qué tiempos son más largos que otro. Los valores los vemos en la **tabla de la página 49**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-06.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-06.png)
 
 El cronograma re-hecho con los valores de los tiempos es el siguiente:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-07.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-07.png)
 
 Observamos que el dato enviado por el LCD **NO ESTÁ LISTO** hasta que no ha pasado un tiempo de **385ns** desde el flanco de subida de E. Este es un **tiempo máximo**: está garantizado que el dato estará listo, aunque podría estarlo antes. El dato deja de estar disponible **5ns** tras el flanco de bajada
 
 Este es el cronograma que implementaremos, en el que la **señal E** está desfasada 90 grados. Se cumplen con las especificaciones del cronograma anterior:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-08.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-08.png)
 
 ## Bloque LCD-cycle
 
@@ -249,13 +249,13 @@ Dado que estamos haciendo una implementación para la placa **Alhambra-II**, sab
 
 En este ejemplo se genera la señal `E` y se saca por un pin para medirlo con el analizador lógico. Además, se han añadido las señales de `busy` y `done`
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-10.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-10.png)
 
 La señal `busy` nos indica que actualmente se está realizando un ciclo (de lectura o escritura) y que por tanto no se puede comenzar otro hasta que no finalice el actual. La señal `done` emite un tic cuando este ciclo ha finalizado. La señal de `start` la genera el usuario al apretar el pulsador `SW1`. La medimos también con el analizador lógico ya que es la señal que nos indica el **comienzo del ciclo**
 
 Esta es la medición obtenida con el **Pulse View**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-09.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-09.png)
 
 Comprobamos que efectivamente el cronograma es el esperado. La señal `E` está activa durante **500ns** (6 ciclos), y está a **0** durante los primeros **250ns** (3 ciclos) y los **250ns** últimos. La señal de `busy` dura exactamente **1µs** (el tiempo de un ciclo de lectura o escritura)
 
@@ -271,13 +271,13 @@ Otra implementación similar es utilizar **4 bloques de retraso de 250ns**, que 
 
 El valor del cable `n` indica el **número de slot**. Según el valor de `n`, generamos la salida correspondiente. Así, queremos que en los **slots 1** y **2** la señal `E` esté a 1, y en los **slots 0** y **3** (inicial y final) esté a 0
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-12.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-12.png)
 
 Además, al final del Slot 2 se genera un tic en la señal `dwn` (down) para indicar que viene el **flanco de bajada** del pulso `E`. Este tic lo usaremos en los **ciclos de lectura**
 
 Este es el cronograma del ejemplo. Es el mismo que el del ejemplo 2, pero se ha incluido la señal `dwn`
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-11.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-11.png)
 
 |   | Recursos consumidos  |
 |---|---|
