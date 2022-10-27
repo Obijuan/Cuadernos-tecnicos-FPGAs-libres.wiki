@@ -293,19 +293,19 @@ En este ejemplo partimos del valor del periodo en ciclos y lo **dividimos entre 
 
 La división entre 4 es en realidad un desplazamiento de 2 bits hacia la derecha. Se implementa utilizando el bloque `div4-uint4` de la colección iceArith
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-13.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-13.png)
 
 Y el **cronograma** obtenido es el esperado. Obtenemos un ciclo de 1µs
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-14.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-14.png)
 
 Sin embargo, ahora si ponemos por ejemplo un valor del **periodo de 8 ciclos**, nos aparece un nuevo cronograma en el que **los slots son ahora de 2 ciclos**. Este cronograma **No cumple especificaciones** (en el caso de la Alhambra II), pero se pone aquí como ejemplo de que nuestro circuito paramétrico funciona bien
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-14.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-14.png)
 
 Y este sería el cronograma correspondiente a un **periodo de 4 ciclos**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-15.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-15.png)
 
 Este circuito **está dimensionado para placas de 12Mhz**. Si se quiere utilizar para otras placas hay que usar bloques `sys-delay` de más bits, así como cambiar también el tamaño de la constante. Luego hay que asegurarse que la temporización se cumple (ciclos de E de 1µs)
 
@@ -315,7 +315,7 @@ El bloque **LCD-write** es el encargado de **generar la señal E** para relizar 
 
 En esta figura se muestran todas sus entradas y salidas:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-01.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-01.png)
 
 Para que sirva para FPGAs con cualquier frecuencia de reloj del sistema, por la entrada `T_cyc` hay que introducir el número de ciclos del sistema necesarios para conseguir un ciclo de 1000ns (1µs). Para el caso de la tarjeta **Alhambra-II**, como tiene un reloj de **12Mhz** se necesitan 12 ciclos
 
@@ -331,7 +331,7 @@ La **implementación** es la mostrada en el **ejemplo 3**
 
 En este ejemplo se prueba el bloque `LCD-cycle` con el analizador lógico, para una tarjeta Alhambra-II, que necesita 12 ciclos de reloj del sistema para generar 1µs
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-02.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-02.png)
 
 El cronograma generado es el mismo mostrado en los ejemplos anteriores
 
@@ -345,7 +345,7 @@ Este cálculo se realiza **durante la síntesis**. Es decir, que este cálculo N
 
 Este ejemplo es el mismo que el 4, pero usando el bloque `ns` y pasando como parámetros la **frecuencia del reloj** y el **periodo para E**. Como es para la tarjeta **Alhambra-II**, utilizamos un valor de **12_000_000 Hz** para la frecuencia del sistema
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-03.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-03.png)
 
 El parámetro del periodo para E es **el valor objetivo**. El valor real obtenido puede ser diferente. En el caso de un valor de 1000ns para la frecuencia de 12Mhz, las cuentas salen exactas (12 ciclos) y se obtiene el mismo valor que el objetivo. Pero por ejemplo si se especifica una frecuencia de 800ns, se obtendrá una frecuencia real de 666ns (Los ciclos necesarios son 9.6, que se redondean a 10. Y luego se dividen entre 4 para obtener los cilos del slot: 2.5. Pero la división es entera por lo que el valor final del periodo del slot es 2, lo que da un periodo final de 2*4 = 8 ciclos, que equivale a un periodo de 666.6ns)
 
@@ -357,7 +357,7 @@ El bloque `LCD-cycle-ns` es muy parecido al `LCD-cycle` pero tiene **2 parámetr
 * **Fsys**: Frecuencia del reloj del sistema, en Hz. El valor por defecto es de 12_000_000Hz (12Mhz)
 * **TEns**: Valor objetivo para el periodo de la señal E, en **nanosegundos** (ns). El valor por defecto es de 1000ns
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-05.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-05.png)
 
 El parámetro `TEns` típicamente no se modificará, salvo que se esté usando un LCD que tenga unas características diferentes (un valor de 1000ns debería funcionar para la mayoría)
 
@@ -367,7 +367,7 @@ El parámetro `Fsys` sólo se establece si la placa usada tiene una frecuencia d
 
 En este ejemplo se usa el bloque `LCD-cycle-ns` directamente, y se miden sus salidas con un analizador lógico. Como se está probando en la placa Alhambra-II, no hay que introducir ningún parámetro porque se usan los valores por defecto (Periodo de E de 1000ns, y frecuencia del reloj de 12Mhz)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-04.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-04.png)
 
 El cronograma es el mismo que en los ejemplos anteriores
 
@@ -417,11 +417,11 @@ Primero hay que enviar los 3 primeros comandos que tiene el valor 0x3 en los  4 
 
 Tras ellos hay que enviar el **comando de configuración** del LCD para una **interfaz de 8 bits** y dos líneas: `0x38`. Es el **comando Function set**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-01.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-01.png)
 
 Por defecto, si partimos de un LCD apagado, lo encendemos y lo configuramos enviando los comandos anteriores, sólo veremos una pantalla en blanco. Para comprobar que funciona vamos a usar el comando **display control**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-02.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-02.png)
 
 ### Ejemplo 7: Inicialización manual a 8 bits
 
@@ -429,11 +429,11 @@ Como primer ejemplo, haremos un circuito para inicializar el LCD a 8 bits manual
 
 Para enviar esos 5 comandos debemos poner `rs` a 0. La manera más sencilla de enviarlos secuencialmente es conectando 5 registros en cascada, cada uno inicializado con un comando. Las entradas de `load` de estos registros están conectadas a la señal `done` del bloque LCD-cycle-ns de manera que al terminar un ciclo de escritura se actualizan los registros con el siguiente comando
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-03.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-03.png)
 
 La secuencia que se ve en el LCD es la mostrada en esta figura
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-04.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-04.png)
 
 Inicialmente el LCD está apagado (sin alimentación). Esto se consigue quitando el cable USB de la Alhambra II. Al alimentar el LCD (conectar la Alhambra por el USB) se enciende y se muestra la primera línea con 16 caracteres negros
 
@@ -445,13 +445,13 @@ Ahora volvemos a apretar el pulsador SW1 para enviar el comando 0x38. El LCD se 
 
 Por último volvemos a pulsar el botón SW1 para enviar el **comando 0x0F**. Se mostrará el cursor parpadeante en la primera posición de la pantalla (Esquina superior izquierda). En esta animación se muestra el cursor parpadeando
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-05.gif)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-05.gif)
 
 **¡El LCD está inicializado y listo para funcionar!**
 
 Esta secuencia es siempre la misma si se parte del LCD apagado. Si una vez inicializado se hace un **reset de la FPGA** y se vuelve a **inicializar el LCD**, la secuencia cambia:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-06.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-06.png)
 
 Al hacer reset de la FPGA los pines pasan a Alta impedancia y se producen pulsos espúreos en el LCD (la señal E cambia) por lo que el LCD lo interpreta como una escritura, y avanza el cursor. La FPGA se ha inicializado, pero NO el LCD (porque no se le ha quitado la alimentación). En estas condiciones, al apretar el pulsador SW1 una vez, el LCD recibe el comando 0x30 y la línea superior se pone en negro (aunque se puede seguir viendo cómo parpadea el cursor)
 
@@ -469,15 +469,15 @@ En este nuevo circuito, la señal `rs` está a 0 durante los primeros **5 comand
 
 El **circuito** es el siguiente:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-07.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-07.png)
 
 Ahora, una vez que el cursor está parpadeando, si apretamos el pulsador (la sexta vez desde el encendido del LCD), aparecerá la letra 'A' en la primera posición. Cada vez que se vuelva a apretar el pulsador SW1, aparecerá una nueva 'A' justo a continuación de la otra
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-08.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-08.png)
 
 Si en este estado inicializamos la FPGA (botón de reset de la Alhambra II), la secuencia del LCD se muestra en esta figura:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-09.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-09.png)
 
 Al apretar el botón de reset el cursor avanza dos posiciones. Al apretar el pulsador SW1 la primera línea se pone oscura. Al apretar dos veces SW1 vuelve a aparecer lo que había antes. Al enviar los comandos 0x38 y 0x0F se queda igual. Y finalmente al apretarlo la sexta vez se imprime una nueva letra 'A'
 
@@ -487,15 +487,15 @@ En este circuito se realiza la **inicialización completa**, de forma manual. Ha
 
 El primer comando es **Entry mode set**, para establecer el modo de funcionamiento del LCD al escribir un carácter: Mover el cursor a la derecha/izquierda, o bien desplazar la pantalla a derecha/izquierda
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-10.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-10.png)
 
 El otro comando a añadir es **CLS**, para **borrar la pantalla** y situar el cursor en su posición original
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-11.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-11.png)
 
 El nuevo circuito es el mostrado en esta figura. Es el mismo que el del ejemplo 8, pero añadiendo los comandos **0x06** y **0x01**. 
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-12.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-12.png)
 
 Al apretar 7 veces el pulsador SW1 se completa la inicialización del LCD, con el cursor parpadeando en la primera posición. Las sucesivas presiones de SW1 imprimen una 'A'
 
@@ -507,7 +507,7 @@ El circuito se puede simplificar si los comandos/datos los almacenamos en **una 
 
 Usamos un contador para referenciar la instrucción actual. Cada vez que se aprieta el pulsador se escribe el comando actual y se incrementa el contador
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-13.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-13.png)
 
 En la memoria situamos todos los comandos de inicialización, así como los datos a imprimir en el LCD. En este ejemplo se imprimen los caracteres: "ABC". Como el proceso es **manual**, hay que apretar el pulsador `SW1` 10 veces
 
@@ -515,7 +515,7 @@ Cuando la siguiente instrucción sea la número 10, el pulsador se bloquea, y la
 
 Tras apretar 10 veces el pulsador, en el LCD obtendremos esto:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-14.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-14.png)
 
 Si apretamos más veces, no ocurrirá nada
 
@@ -544,15 +544,15 @@ La **interfaz de 4 bits** nos permite utilizar el LCD usando **7 pines de la FPG
 
 Para las pruebas usaremos **dos montajes**. Uno es el mismo que para 8 bits: **LCD amarillo**, conectado a 8 bits, pero SOLO utilizaremos 4 bits de datos. Este montaje nos permite probar tanto los ejemplos para 8 bits como los de 4 bits sin cambiar cables:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-15-montaje-1.jpg)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-15-montaje-1.jpg)
 
 El otro es la **LCD Shield** conectada a la Alhambra II, que es de color azul (Así se distinguen fácilmente)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-16-LCD-shield.jpg)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-16-LCD-shield.jpg)
 
 En esta figura se muestran los pines usados en uno y otro montaje. Los circuitos de ejemplo serán los mismos para ambos montajes, sólo cambiando la asignación de los pines:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-17-ejemplo-11.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-17-ejemplo-11.png)
 
 ### Ejemplo 12: Inicialización manual a 4 bits
 
@@ -560,11 +560,11 @@ La inicialización a 4 bits comienza de la misma manera que con 8: Se envía tre
 
 A partir de este momento el resto de comandos hay que enviarlos en grupos de **dos nibbles**, mandando primero el nibble de mayor peso. El primer comando es el de configurar el LCD a 2 líneas: `0x28`. Luego se envía el que enciende la pantalla, activa el cursor y activa el parpadeo: `0x0F`
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-18-ejemplo-12.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-18-ejemplo-12.png)
 
 Tras pulsar el botón SW1 8 veces se puede ver el cursor parpadeando. Esto funciona para los **dos montajes**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-19-ejemplo-12-resultado.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-19-ejemplo-12-resultado.png)
 
 ### Ejemplo 13: Inicialización manual e impresión del carácter 'D'
 
@@ -572,17 +572,17 @@ Para comprobar si la inicialización es correcta, y que el LCD está funcionando
 
 Por ello hay que **encadenar 8 biestables D**, que producen un 0 en `rs` en las 8 primeras pulsaciones, y a partir de ahí llegarán los 1s
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-20-ejemplo-13.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-20-ejemplo-13.png)
 
 Tras pulsar 8 veces `SW1`, el cursor estará parpadeando en la primera posición. A partir de ahí, cada vez que se pulse dos veces `SW1` se imprimirá el carácter 'D'
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-21-ejemplo-13.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-21-ejemplo-13.png)
 
 ### Ejemplo 14: Inicialización manual y completa, e impresión del carácter 'D'
 
 Para que la **inicialización sea completa** y el LCD siempre parta del mismo estado, bien desde el encendido o bien desde la inicialización de la FPGA, sólo hay que añadir dos comandos adicionales: *entry mode set* (0x06) y *cls* (0x01). Como la interfaz es de 4 bits, hay que añadir **4 registros** de 4-bits y **4 biestables DFF**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-22-ejemplo-14.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-22-ejemplo-14.png)
 
 Ahora hay que apretar 12 veces el pulsador para inicializar, y otras dos veces para imprmiir el carácter 'D'
 
@@ -592,7 +592,7 @@ El circuito se puede simplificar si los nibbles los almacenamos en **una memoria
 
 Usamos un contador para referenciar el nibble actual. Cada vez que se aprieta el pulsador se escribe el nibble actual y se incrementa el contador
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-23-ejemplo-15.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-23-ejemplo-15.png)
 
 En la memoria situamos todos los nibbles de los comandos de inicialización, así como los nibbles de los datos a imprimir en el LCD. En este ejemplo se imprimen los caracteres: "ABC". Como el proceso es **manual**, hay que apretar el pulsador `SW1` 18 veces
 
@@ -600,7 +600,7 @@ Cuando el siguiente nibble sea el número 18, el pulsador se bloquea, y las suce
 
 Tras apretar **18 veces** el pulsador, en el LCD obtendremos esto:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/init-24-ejemplo-15-resultado.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-24-ejemplo-15-resultado.png)
 
 Si apretamos más veces, no ocurrirá nada
 
@@ -641,15 +641,15 @@ Esto se consigue generando una pausa de 5ms tras el bloque **LCD-write-ns**, y l
 
 Partimos del **ejemplo 10**, en el que se inicializaba manualmente el LCD usando una memoria. Añadimos el **bloque de temporización** para **esperar 5ms** tras la ejecución de cada comando. También cambiamos el contenido de la memoria para que se imprima el mensaje "HOLA" al apretar el pulsador
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-1.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-1.png)  
 
 En esta figura se muestra el resultado: Cada vez que se aprieta el pulsador SW1, aparece el mensaje `HOLA` en la primera posición de la primera línea, y el cursor se queda parpadeando en la posición siguiente a la 'A'
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-02.jpg)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-02.jpg)
 
 Y aquí se puede ver la **animación**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-03.gif)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-03.gif)
 
 Este es el **contenido de la memoria**, con los **11 comandos** que se envían:
 
@@ -670,7 +670,7 @@ Este es el **contenido de la memoria**, con los **11 comandos** que se envían:
 
 En el ejemplo anterior vemos la pinta que tiene el controlador en bucle abierto de 8 bits: Es básicamente un bloque `LCD-cycle-ns` seguido de una **temporización de 5ms**. Esto lo agrupamos en el nuevo bloque `LCD-write-open-8bits`:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-4.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-4.png)
 
 Este controlador tiene **2 parámetros**:
 * **Fsys**: Frecuencia del sistema (en Hz). Por defecto: 12_000_000
@@ -693,7 +693,7 @@ Las **salidas** son:
 
 La **implementación** del bloque se muestra en esta figura:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-5.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-5.png)
 
 Cuando se recibe el tic de `write` se registra el dato de `din[]` y la entrada `rs`. De esta forma, esos valores permanecen estables durante todo el ciclo de escritura. A su vez, el tic de `write` genera un ciclo en la señal `E`. Cuando termina, se ejecuta el temporizador para esperar 5m. Una vez finalizado, se emite un tic de `done`. La señal de `busy` se calcula como la unión entre la señal de busy del bloque LCD-cycle-ns y la del temporizador
 
@@ -701,11 +701,11 @@ Cuando se recibe el tic de `write` se registra el dato de `din[]` y la entrada `
 
 En este ejemplo usamos el controlador `LCD-write-open-8bits` para imprimir el mensaje `FPGAwars` en el LCD al apretar el pulsador `SW1`. Primero se realiza la inicialización y luego se imprime el mensaje
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-6.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-6.png)
 
 Además se ha sustituido el comando `0x0F` por `0x0C` para que el cursor ni parpadee ni sea visible. Este es el resultado en el LCD:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-7.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-7.png)
 
 En la memoria hay en total **15 comandos**. Los 7 primeros son para realizar la inicialización y los 8 siguientes para imprimir el mensaje en pantalla:
 
@@ -743,11 +743,11 @@ Iremos haciendo el controlador **incrementalmente**. Dado que tenemos **dos tipo
 
 Sin embargo, dado que no se envían los 4 comandos de inicialización, este ejemplo **SOLO FUNCIONA SI PREVIAMENTE HEMOS DEJADO EL LCD INICIALIZADO** (Por ejemplo cargando el ejemplo 15)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-8.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-8.png)
 
 Una vez ejecutado, esto es lo que vemos en el LCD (para ambos montajes):
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-9.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-9.png)
 
 En la memoria hay 9 comandos (de 8 bits). La máquina de contar los direcciona, para acceder a ellos. Cada comando se separa en su dos nibbles y mediante un multiplexor se decide qué nibble es el que hay que enviar al LCD  
 
@@ -761,7 +761,7 @@ Nos falta completar la parte de la inicialización. Para los cuatro primeros com
 
 Esto lo logramos añadiendo un **demultiplexor** en la señal  `done` del bloque que envía el nibble más significativo (este siempre hay que enviarlo). Según el estado de su señal de selección, envía el tic de `done` al siguiente bloque `LCD-cycle-ns` (para enviar el nibble 2) o bien directamente al temporizador
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-10.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-10.png)
 
 La salida del **comparador mayor que** se conecta al demultiplexor. Utilizamos la condición de que los compandos cuya dirección sea mayor o igual a 4 para separar entre los comandos de inicialización y el resto
 
@@ -769,7 +769,7 @@ De esta forma, para los primeros 4 comandos NO se envía el nibble de menor peso
 
 El resultado se muestra en esta figura:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-11.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-11.png)
 
 ## Ejemplo 20: Inicialización e impresión de caracteres de forma automática. Implementación II
 
@@ -777,7 +777,7 @@ En el ejemplo anterior hemos usado dos bloques `LCD-cycle-ns`, por su sencillez,
 
 Utilizando una **máquina de contar de 1 bit**, podemos activar dos veces consecutivas un único bloque `LCD-cycle-ns`. Además, tenemos que añadir la condición de que la segunda activación (la del nibble 2) sea opcional: para unos comandos sí queremos que se ejecute, y para otros comandos no
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-12.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-12.png)
 
 La lógica para determinar si el segundo nibble (de menor peso) se envía al LCD o no se resume en esta tabla de verdad. Aquí están todos los casos, donde `n1` es el nibble (n1=0: mayor peso, n1=1: menor peso) y `cmd` indica si es un comando normal (cmd=1) o por el contrario es uno de inicialización especial (cmd=0)
 
@@ -800,13 +800,13 @@ Hay una máquina de contar de 4 bits que indica la instrucción actual (n). Cuan
 
 El resultado se muestra en esta figura:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-13.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-13.png)
 
 ## Bloque LCD-write-open-4-bits
 
 Esta es la pinta que tiene el bloque `LCD-write-open-4bits`, que es el controlador en bucle abierto de un LCD con interfaz de 4 bits: 
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-14.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-14.png)
 
 Es muy parecido al bloque `LCD-write-open-8bits`, con la misma interfaz de entrada salvo que tiene una entrada adicional:
 
@@ -816,17 +816,17 @@ Los pines del bus de datos son de 4 bits, que se conectan a los 4 bits más sign
 
 La implementación es similar a la del ejemplo 20, pero registrando las entradas `rs`, `cmd`, `din[]`, para que tengan valores estables durante toda la ejecución del controlador
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-15.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-15.png)
 
 ## Ejemplo 21: Probando el controlador LCD-write-open-4-bits
 
 Este es un ejemplo de uso del controlador' LCD-write-open-4-bits'. Al apretar el pulsador `SW1` se inicializa el LCD y se imprime la cadena `Artemis I`. Mediante un **comparador Mayor o igual que** indicamos al controlador que los 4 primeros comandos son especiales (sólo se envía el nibble de mayor peso), y que el resto son **comandos normales**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-16.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-16.png)
 
 Esto es lo que aparece en el LCD:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-open-17.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-17.png)
 
 Este es el contenido de la memoria
 
@@ -880,13 +880,13 @@ Como el funcionamiento es manual, cuando se apriete `SW1` para hacer la lectura,
 
 El **pin DB7** se configura como **E/S** utilizando el bloque **InOut_right** de la [Colección iceIO](https://github.com/FPGAwars/iceIO/wiki). Se configura como **ENTRADA** cada vez que se emite un ciclo que sea de lectura (rw=1). El resto del tiempo estará configurado como **SALIDA**. El valor que sacamos cuendo no está en salida es **1**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-1.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-1.png)
 
 El valor que llega por la etiqueta `Pin_DB7` se envía al analizador lógico (para observarlo) y es el valor que se captura en el biestable para mostrarlo en el `LED7`. Esta captura se realiza en el **flanco de bajada** de la señal `dwn`
 
 En esta figura se muestra el resultado en el **analizador lógico**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-2.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-2.png)
 
 Se ve como tras el flanco de subida de `E`, la señal `DB7` se pone a 0. Es decir, que efectivamente `BF` es 0
 
@@ -898,11 +898,11 @@ Estos dos ciclos se generan fácilmente encadenando dos bloques `LCD-cycle-ns`. 
 
 El valor a escribir da igual. Usamos por ejemplo el valor `01` que se corresponde con el comando **cls**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-3.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-3.png)
 
 En el **cronograma** vemos lo que ha sucedido
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-4.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-4.png)
 
 Si observamos el flanco de bajada de la señal E, que es donde se hace la captura, el valor de BF es 1. Efectivmente el LCD está **ocupado** procesando el comando anterior (cls). Hasta que no se ponga nuevamente a 0 no se puede enviar el siguiente comando.
 
@@ -910,7 +910,7 @@ Este valor también se captura en un biestable y se muestra en el `LED7`. Vemos 
 
 Sin embargo, si ahora volvemos a apretar el pulsador se generan **dos ciclos de lectura** porque la señal `rw` se ha quedado a **1**. El nuevo valor de `BF` es 0 porque ya se ha procesado el comando anterior. Esto también lo pdemos ver en el cronograma
 
-![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/LCD_16x2/LCD-write-controller-busy-5.png)
+![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-5.png)
 
 ## Bloque LCD-cycle-rw
 
@@ -920,7 +920,7 @@ Para ayudarnos en su diseño, usaremos el bloque `LCD-cycle-rw` que amplía las 
 
 Este es el aspecto del bloque `LCD-cycle-rw`:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-6.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-6.png)
 
 Estas son las **señales de entrada**:
 
@@ -952,7 +952,7 @@ Estas son las **señales de salida**:
 
 Esta es la **implementación** del controlador:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-7.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-7.png)
 
 Está formado por el bloque `LCD-cycle-ns` al que se le ha añadido toda la **lógica combinacional** necesaria para generar las señales de salida en función las entradas (y las prioridades asignadas). En el caso de realizarse una lectura, se captura el flag de busy en el momento preciso, y se deja almacenado en un biestable
 
@@ -960,11 +960,11 @@ Está formado por el bloque `LCD-cycle-ns` al que se le ha añadido toda la **l�
 
 En este circuito de ejemplo se emiten **dos ciclos** de trabajo en el LCD, al apretar el pulsador `SW1`. El primero es de **escritura** y el segundo de **lectura**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-9.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-9.png)
 
 Como son dos ciclos consecutivos, en el segundo el bit de busy está a 1. Los resultados los comprobamos con el **analizador lógico**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-8.png) 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-8.png) 
 
 Se comprueba cómo en el segundo ciclo se obtiene el valor del flag de busy. También se puede ver que aunque la señal `rs` la tenemos a **1** en el circuito, al realizarse la lectura se pone a 0. También comprobamos cómo la dirección del pin DB7 cambia (señal `oen`) según se trate de un ciclo de lectura o de escritura
 
@@ -972,7 +972,7 @@ Se comprueba cómo en el segundo ciclo se obtiene el valor del flag de busy. Tam
 
 El **bloque LCD-io-8-bits** encapsula la lógica necesaria para la configuración del pin D7 (Por donde viene el flag de busy) como entrada/salida, haciendo que los circuitos se simplifiquen
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-10.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-10.png)
 
 Hay dos **señales de entrada**:
 * `dout[7:0]`: Valor a enviar a los pines del LCD  
@@ -984,13 +984,13 @@ Estas son las dos señales de salida del bloque:
 
 La **implementación** se muestra en esta figura:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-11.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-11.png)
 
 ## Ejemplo 25: Probando el bloque LCD-io-8-bits
 
 Este ejemplo hace **exactamente lo mismo que el 24**, pero se usa el **bloque LCD-io-8-bits**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-12.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-12.png)
 
 ## Ejemplo 26: Circuito de repetición condicional de una acción
 
@@ -1000,7 +1000,7 @@ Esto lo implementamos mediante un **bucle espacial**: Hay un tic que recorre una
 
 Este principio lo entendemos mejor en el siguiente **circuito de ejemplo**, que se puede probar con pulsadores y LEDs (sin LCD y sin analizador lógico)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-13.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-13.png)
 
 Se utiliza como máquina de ejemplo un **Delay** de dos ciclos. Esta máquina se arranca al apretar el pulsador `SW1`. También se pone a 1 el Flag de Busy (Biestable RS). Un **demultiplexor** es el encargado de seleccionar lo que se debe hacer en función del estado del **Flag de busy**: Si este flag está a 1, el tic de `done` de la máquina se vuelve a meter por `start`, haciendo un **bucle espacial**
 
@@ -1012,11 +1012,11 @@ En este ejemplo emitimos **dos ciclos** en el LCD. El primero es de **escritura*
 
 Una vez que el **flag de busy** se pone a 0, que nos indica que el LCD ha terminado la operación anterior y ya está listo, se enciende el LED0 durante un segundo
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-14.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-14.png)
 
 En este **cronograma** se muestra el funcionamiento a en los primeros instantes
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-15.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-15.png)
 
 1. Primero se emite un **ciclo de escritura**. Este ciclo finaliza cuando llega un tic por `done`
 2. Ahora se emite un **ciclo de lectura**
@@ -1026,7 +1026,7 @@ En este **cronograma** se muestra el funcionamiento a en los primeros instantes
 
 Este proceso se repite hasta que el flag de busy se pone a 0. La parte final la vemos en este **cronograma**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-16.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-16.png)
 
 1. Hay un tic en `LOOP` por lo que se ejecuta un nuevo ciclo de lectura (el último)
 2. Último ciclo de lectura
@@ -1038,7 +1038,7 @@ Como estamos leyendo el flag de busy, podemos determine el **tiempo exacto** que
 
 Si ahora probamos con otro comando, como por ejemplo el escribir una 'A' (Hay que cambiar rs a 1), vemos que el tiempo que nos sale es de **29.2 µs**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-17.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-17.png)
 
 En la tabla 6 (página 24 de la hoja de datos) se muestran los tiempos máximos de cada instrucción. El tiempo del CLS no está indicado, pero sí el del home (que es de 1.52ms), similar al que hemos obtenido con el CLS
 
@@ -1052,11 +1052,11 @@ Este bloque es similar al **LCD-cycle-rw**: generar los ciclos de acceso al LCD 
 * **Comando normal** (cmd=1) de escritura (rw=0): Se genera un **ciclo de escritura** y se añade un **retraso de 8 ciclos**
 * **Lectura** (cmd=1, rw=1): Se genera un **ciclo de lectura** y se **ESPERA** hasta que el flag de **busy se ponga a 0**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-18.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-18.png)
 
 La **implementación** se muestra en esta figura
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-19.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-19.png)
 
 Todo gira en torno al **bloque LCD-cycle-rw**. Si se trata de una lectura y el flag de busy está a uno, se entra en el bucle. Este bucle genera ciclos de lectura hasta que el LCD esté disponible
 
@@ -1070,11 +1070,11 @@ En este circuito realizamos un ciclo de escritura y uno de lectura consecutivos,
 
 El comando que se usa es el de impresión: Se imprime el carácter 'A' en el LCD, que sólo se verá si previamente hemos dejado el LCD inicializado (ya que este ejemplo todavía no realiza esta inicialización)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-20.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-20.png)
 
 Con el **analizador lógico** vemos el cronograma y comprobamos que funciona correctamente:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-21.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-21.png)
 
 Esto es lo que **sucede** en los puntos marcados en amarillo:
 
@@ -1095,7 +1095,7 @@ Ahora tenemos que implementar los **comandos de inicialización especiales**. En
 
 En este circuito se añade la **lógica adicional** para la implementación de los comandos de inicialización. Cuando `cmd` es 0, la lectura NO se realiza (Se salta el bloque *LCD-wait-8-bits*)  
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-22.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-22.png)  
 
 El circuito se pruede probar **sin analizador lógico**. Tras apretar 6 veces el pulsador `SW1`, el LCD se inicializa y el cursor se queda parpadeando en la posición (0,0). Observamos, que la inicialización funciona. Efectivamente sólo se realiza un ciclo de escritura con cada pulsación del botón
 
@@ -1103,7 +1103,7 @@ El circuito se pruede probar **sin analizador lógico**. Tras apretar 6 veces el
 
 El siguiente paso es que todos estos comando de inicialización se envíen de golpe, para comprobar que la temporización funciona bien. Por ello colocamos una **máquina de contar** de 3 bits, y hacemos que se ejecute **6 veces**. En cada **ejecución** se envía un **comando de inicialización**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-23.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-23.png)  
 
 Ahora con sólo apretar el pulsador `SW1` una vez se realiza la inicialización completa y el cursor se pone a parpadear en la posición inicial
 
@@ -1115,11 +1115,11 @@ También hay que poner la señal `rs_in` a 0 durante los 6 comandos de inicializ
 
 Este es el circuito:  
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-24.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-24.png)
 
 Ahora al apretar el pulsador (tras un reset) se inicializa, se borra la pantalla y se imprime una `A`. Si se aprieta una segunda vez se imprimen 7 `A` seguidas (porque las señales `cmd` y `rs_in` están a 1, y el dato está con `A`)  
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-25.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-25.png)
 
 **¡Nuestro controlador funciona!** Tanto con comandos de inicialización como con comandos normales
 
@@ -1127,39 +1127,39 @@ Ahora al apretar el pulsador (tras un reset) se inicializa, se borra la pantalla
 
 En esta figura se muestran todos los pines del bloque `LCD-write-busy-8bits`
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-26.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-26.png)
 
 La señal de salida `dout` no se conecta directamente a los pines del LCD, sino que tiene que pasar primero por el bloque `LCD-io` para que el pin DB7 se configure como entrada o salida
 
 ESta es la implementación del bloque:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-27.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-27.png)
 
 ## Ejemplo 32: Probando el bloque LCD-write-busy-8-bits
 
 En este ejemplo se inicializa el LCD y se imprime el mensaje `LCD-write-busy8` al apretar el pulsador SW1. Los 4 primeros comandos son de inicialización, por lo que `cmd` se pone a 0. El resto de comandos son normales, y `cmd` se pone a 1
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-28.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-28.png)
 
 Esto es lo que aparece en el LCD al apretar el pulsador `sw1`
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-30.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-30.png)
 
 ## Ejemplo 33: Midiendo el controlador LCD-write-busy-8-bits
 
 Partimos del ejemplo 32 y sacamos por los pines DD0-DD5 las señales que queremos medir con el **analizador lógico**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-29.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-29.png)
 
 Esto es lo que obtenemos con el **PulseView**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-31.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-31.png)
 
 El tiempo total que tarda en imprimirse el mensaje es de **21.8ms**. Se ven los 4 comandos iniciales: Son 4 pulsos en E que están separados una distancia de **5ms**. Así, la inicialización tarda 20ms
 
 Ahora ampliamos la zona con los comandos normales, que no son de inicialización:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-32.png)**
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-32.png)**
 
 El tiempo que tardan es de **1.8ms**. Un tiempo muchísimo más rápido que si hubiésemos utilizado el controlador en bucle abierto, que tardaría 5ms por comando: Un total de 105ms (2 órdenes de magnitud más rápido!!!!)
 
@@ -1173,15 +1173,15 @@ El primer problema a resolver es el de **emitir dos ciclos** seguidos para un **
 
 En este ejemplo se generan uno o dos ciclos en `E` según el tipo de comando. Si es un comando normal (`cmd`=1), se generan dos ciclos (y se multiplexa el dato). Si es un comando de inicialización (`cmd`=0) sólo se emite uno (y sólo se envía el byte de mayor peso del dato)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-33.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-33.png)
 
 Esto es lo que sucede cuando se emite un comando normal: Aparecen los dos pulsos en `E`
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-34.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-34.png)
 
 Y cuando se emite un comando de inicialización sólo aparece un pulso en `E`
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-35.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-35.png)
 
 ## El bloque LCD-cycle-4-bits
 
@@ -1189,17 +1189,17 @@ Este bloque genera 1 ó 2 ciclos de la señal `E` en función de si la señal de
 
 Estas son las **E/S** del bloque:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-36.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-36.png)
 
 La **implementación** se muestra en esta figura:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-37.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-37.png)
 
 ## Ejemplo 35: Probando el bloque LCD-cycle-4-bits
 
 Este ejemplo es el mismo que el 34, pero usando el bloque `LCD-cycle-4-bits`. Los resultados son los mismos
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-38.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-38.png)
 
 ## Ejemplo 36: Leyendo el flag de Busy
 
@@ -1207,21 +1207,21 @@ El siguiente problema a resolver es el de realizar **la escritura de un dato en 
 
 En este circuito se realizan dos ciclos. El primero es de escritura (del carácter "A") y el segundo de lectura. El flag de busy se lee y se muestran por el LED7
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-39.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-39.png)
 
 Esto es lo que se ve en el **analizador lógico**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-40.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-40.png)
 
 Si ahora se vuelve a apretar `SW1`, se realizan dos ciclos de lectura. Ahora el flag de busy está a 0
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-41.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-41.png)
 
 ## El bloque LCD-io-4-bits
 
 El bloque **LCD-io-4-bits** es el que configura el pin DB7 como Entrada o salida
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-42.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-42.png)
 
 (Implementación)
 
@@ -1229,7 +1229,7 @@ El bloque **LCD-io-4-bits** es el que configura el pin DB7 como Entrada o salida
 
 Es el mismo ejemplo 36, pero usando el bloque LCD-io-4-bits
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-43.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-43.png)  
 
 Los resultados son los mismos que el ejempo 36
 
@@ -1237,7 +1237,7 @@ Los resultados son los mismos que el ejempo 36
 
 El bloque **LCD-cycle-rw-4-bits** nos permite emitir ciclos de escritura o bien ciclos de lectura. En el caso de la lectura se lee el **flag de busy**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-44.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-44.png)
 
 La salida `n` indica el nibble a enviar en cada momento: Bien el de mayor peso o bien el de menor
 
@@ -1247,7 +1247,7 @@ La salida `n` indica el nibble a enviar en cada momento: Bien el de mayor peso o
 
 Este es el mismo ejemplo que el 36 y 37, pero usando el bloque **LCD-cycle-rw-4-bits**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-45.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-45.png)  
 
 Los resultados son los mismos
 
@@ -1262,11 +1262,11 @@ El siguiente paso es realizar las esperas necesarias según el tipo de comando:
 
 En este circuito de ejemplo se imprime una "A" en el LCD (Si es que previamente estaba incializado), y se espera a que BF sea 0: La inicialización se puede realizar previamente cargando el ejemplo 19
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-46.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-46.png)
 
 Este es el resultado visto con el **analizador lógico**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-47.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-47.png)
 
 Se comprueba cómo tras efectuarse la escritura, comienza la lectura y el flag de busy se pone a 1. Se continúa leyendo el flag de busy hasta que se pone a 0
 
@@ -1274,7 +1274,7 @@ Se comprueba cómo tras efectuarse la escritura, comienza la lectura y el flag d
 
 El bloque **LCD-wait-4-bits** es similar al de 8 bits: Se encarga de las temporizaciones. Tiene las mismas señales de entrada y salida que el de 8 bits, pero el de 4 bits tiene la salida `n` que indica el nibble actual: 0 (de mayor peso) y 1 (de menor peso)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-48.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-48.png)
 
 (Implementación)
 
@@ -1282,7 +1282,7 @@ El bloque **LCD-wait-4-bits** es similar al de 8 bits: Se encarga de las tempori
 
 Este es el mismo ejemplo que los anteriores, pero usando el bloque **LCD-wait-4-bits**. Se escribe una "A" en el LCD (pero es necesario que se haya inicializado anteriormente el LCD) y luego se espera a que la señal de busy se ponga a 0
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-49.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-49.png)
 
 ## Ejemplo 41: Implementando el controlador (I): Inicialización e impresión de A (Manual)
 
@@ -1290,31 +1290,31 @@ En este ejemplo se **inicializa el controlador**, y se imprime el carácter `A` 
 
 En total se envían **8 comandos**. Los 4 primeros son de **inicialización** (La señal `cmd` está a 0). Los 4 siguientes son de **configuración** (`cmd` está a 1 pero `rs` es 0). Y el último es un **comando de impresión** (`cmd`=1, `rs`=1)
  
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-50.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-50.png)  
 
 Esto es lo que se ve en el analizador lógico cuando se envían los **comandos de inicialización** (los 4 primeros):
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-51.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-51.png)
 
 Se emite un ciclo de escritura, y luego se esperan 5ms (En los comandos de inicialización hay que esperar 5ms). En esta otra figura se muestra la segunda parte del cronograma, donde se ve que la señal `E` no se vuelve a activar
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-52.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-52.png)
 
 Y esta es la captura cuando se envían **comando de configuración**. En total hay 4 pulsos en `E`. Los dos primeros se corresponden con los dos *nibbles* del **ciclo de Lectura** (donde se lee el flag de busy). Los dos últimos son los dos nibbles del **ciclo de escritura**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-53.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-53.png)
 
 En el caso del último comando, el de **impresión** del caracter `A`, el cronograma es similar, pero ahora `rs` se pone a 1 en el ciclo de escritura
  
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-54.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-54.png)
 
 Al conectar la placa, y tras realizar 8 pulsaciones del botón `SW1`, el LCD se verá así:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-55.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-55.png)
 
 Posteriores pulsaciones de `SW1` harán que aparezcan más caracteres `A`  (Uno por cada pulsación)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-56.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-56.png)
 
 ## Ejemplo 42: Implementando el controlador (II): Inicialización e impresión de A (Automática)
 
@@ -1322,23 +1322,23 @@ El siguiente paso es hacer que se envían automáticamente todos los comandos, d
 
 Basta con ampliar el ejemplo 41 añadiendo una máquina de contar de 8
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-57.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-57.png)
 
 Ahora podemos ver todo lo que pasa en esta captura. Primero se ven los **4 comandos de inicialización** (que duran 5ms). Luego el resto de comandos. El tiempo total que tarda es de **21.408ms**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-58.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-58.png)
 
 En esta captura se ve la parte final. Los **ciclos de lectura del flag de busy** hasta que se pone a 0 y se pasa al último ciclo de escritura, donde se imprime la 'A' (Con `rs`=1 y `rw`=0)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-59.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-59.png)
 
 La primera vez que se aprieta el pulsador `SW1` se inicializa el LCD y se imprime una única `A`:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-55.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-55.png)
 
 Si se aprieta una vez más, sin haber apretado el reset previamente, aparecerán 8 caracteres `A`:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-60.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-60.png)
 
 Sucesivas pulsación de `SW1` añaden grupos de 8 `A`s
 
@@ -1346,17 +1346,17 @@ Sucesivas pulsación de `SW1` añaden grupos de 8 `A`s
 
 El bloque `LCD-write-busy-4-bits` es igual al de 8-bits. Las señales son las mismas excepto `dout` que ahora es de 4-bits en vez de 8 
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-61.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-61.png)
 
 ## Ejemplo 43: Probando el bloque LCD-write-busy-4-bits
 
 En este ejemplo se inicializa el LCD y se imprime la cadena `LCD-write-busy4`
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-62.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-62.png)  
 
 Esta es la lectura en el analizador. Los 22 comandos se ejecutan en un total de **21.870ms**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-write-controller-busy-63.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-63.png)
 
 # Controladores de nivel 2
 
@@ -1366,11 +1366,11 @@ El resultado es que los controladores de nivel 2 son **más sencillos de utiliza
 
 En esta figura se muestra el aspecto de los **4 controladores de nivel 2**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-01.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-01.png)
 
 Los 4 controladores tienen la misma interfaz: los pines de entrada/salida son los mismos para todos excepto el pin `dout` que dependen del interfaz del LCD (4 ú 8 bits)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-02.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-02.png)
 
 * **Parámetros**:
   * `Fsys`: Frecuencia del reloj del sistema (12_000_000 Hz por defecto)
@@ -1411,7 +1411,7 @@ Definimos **Comandos de inicialización** como aquellos que se tienen que enviar
 
 En este circuito se envían los 4 comandos de inicialización para un display con interfaz de 4 bits. El envío se realiza cuando se aprieta el pulsador `SW1`. El display se pondrá en blanco (o si ya lo teníamos inicializado se quedará como está).
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-03.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-03.png)
 
 Al apretar el pulsador `SW1` se arranca la máquina de contar que direcciona la memoria de comandos. Empieza con el primer comando. Los 4 comandos se envían secuencialmente al controlador. Cada vez que se ejecuta uno, se aciva la señal `next` que hace que la máquina de contar se incremente para apuntar al siguiente comando
 
@@ -1419,7 +1419,7 @@ Una vez que se han enviado los 4 comandos, la máquina de contar **finaliza** y 
 
 Los resultados se ven con el **analizador lógico**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-04.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-04.png)
 
 Como son comandos de inicialización, el controlador emite 4 pulsos en `E`. La espera entre ellos es la establecido: 5ms. En total ha tarda 20ms (aprox)
 
@@ -1435,17 +1435,17 @@ Nuestros controladores de nivel 2 usarán 3 comandos de configuración:
 
 En este circuito de ejemplo se hace la inicialización y la configuración. Para distinguir entre ambos tipos de comandos se utiliza un comparador: Los 4 primeros comandos de la memoria son de inicialización, y los 3 restantes de configuración. Ahora la señal `cmd` no es constante. Vale 0 inicialmente y luego se pone a 1
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-05.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-05.png)
 
 Ahora, al apretar el pulsador `sw1`, veremos en el LCD que aparece el cursor en la primera posición, parpadeando
 
 En esta imagen se muestran los resultados con el **Analizador**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-06.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-06.png)
 
 El tiempo total empleado es de **20.087ms**. Los 4 primeros comandos son **muy lentos**: Tardan 5ms cada uno. Pero los 3 de configuraciones son mucho más rápidos. Si hacemos zoom en esa parte lo podremos ver mejor. El tiempo que `cmd`es 1 es el usado para saber su duración
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-07.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-07.png)
 
 Los comandos de configuración ha tardado **58.6µs** (Aunque este tiempo variará ligeramente de una ejecución a otra)
 
@@ -1469,7 +1469,7 @@ Este mapeo se implementa fácilmente con un **comparador** y un **multiplexor**.
 
 Este es el circuito:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-08.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-08.png)
 
 El **contenido de la memoria** es el mismo que en el ejemplo anterior:
 
@@ -1485,7 +1485,7 @@ El **contenido de la memoria** es el mismo que en el ejemplo anterior:
 
 En la **dirección 5** se encuentra el comando de **Display control**, que tiene un valor de **0xFF**: Cursor encendido y parpadeo activo. Sin embargo, ese NO es el valor que se usa, sino que se sustituye por el nuevo creado, y que está disponible en la etiqueta `Disp_ctrl`. En este ejemplo se ha activado el cursor para que sea visible, pero se ha eliminado el parpadeo. Por ello, al ejecutarlo esto es lo que aparecerá en la pantalla del LCD:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-09.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-09.png)  
 
 Establecer el modo del cursor es ahora **extremadamente fácil**: Basta con establecer los parámetros `C` y `B`
 
@@ -1495,13 +1495,13 @@ Establecer el modo del cursor es ahora **extremadamente fácil**: Basta con esta
  
 Para realizar toda esta parte de la inicialización, **encapsulamos** la tabla con los comandos de inicialización y configuración, junto al resto de elementos de construcción del comando **display control** y su mapeo en el bloque **LCD-config**. Este bloque es **genérico** y nos sirve **inicializar los 4 controladores**, aunque será necesario establecer valores adecuados de todos sus parámetros
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-11.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-11.png)
 
 ## Ejemplo 47: Probando el bloque LCD-config
 
 En este ejemplo es similar al 46, pero usando el bloque `LCD-config`. El circuito queda mucho más compacto y fácil de entender
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-12.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-12.png)  
 
 ### Ejemplo 48: Inicialización automática
 
@@ -1509,13 +1509,13 @@ El siguiente problema a resolver es el de la inicialización automática del con
 
 Por ello basta con introducir un **temporizador de 15ms**, activado por el componente **start** (tic inicial en el ciclo 0)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-13.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-13.png)
 
 Para medirlo con el **analizador lógico**, dado que ahora hay que hacer primero un reset, nos sincronizamos con el **flanco de bajada** de la señal `tic_ini`, que indica que la FPGA se ha inicializado
 
 Los resultados los vemos en esta figura:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-14.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-14.png)
 
 El arranque del LCD tarda **15ms**, que es la espera que hemos añadido. Se inicializa en 20.1ms. El tiempo total desde que se aprieta reset hasta que se puede usar es de 35.1ms aproximadamente
 
@@ -1533,7 +1533,7 @@ El estado del circuito se obtiene en la señal `busy_ini`. Según su valor, `cmd
 
 En esta **figura** se muestra su **implementación**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-15.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-15.png)
 
 Una vez completada la inicialización, `busy_ini` será siempre **0**, por lo que se estará en el modo usuario indefinidamente
 
@@ -1541,11 +1541,11 @@ Una vez completada la inicialización, `busy_ini` será siempre **0**, por lo qu
 
 Es es **el circuito más sencillo** para probar el LCD: Tras la inicialización del LCD se imprime el carácter `A`
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-16.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-16.png)
 
 Al hacer reset (o encender el circuito) se inicializa el LCD. Tras ello se emite un tic por `init_done`, que se introduce otra vez por `write`, lo que provoca que se imprima el carácter `A` (Y a su derecha estará el cursor parpadeando)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-17.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-17.png)
 
 Este controlador, es **similar** al de escritura en el **puerto serie**. Ambos son controaldores de caracteres: envían el dato que llega por su entrada. En un caso por el puerto serie para que salga en la consola y en el otro para que se imprima en el LCD
 
@@ -1553,15 +1553,15 @@ Este controlador, es **similar** al de escritura en el **puerto serie**. Ambos s
 
 Este ejemplo es igual que el 49, pero se han sacado las señales necesarias para realizar las mediciones con el **Analizador lógico**. Este será nuestro **Circuito de referencia** para comparar los **4 controladores**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-18.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-18.png)
 
 Esta es la medición con el **Analizador**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-19.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-19.png)
 
 El tiempo de inicialización es de 35.084ms. El tiempo en imprimir la A es más corto. Lo podemos ver haciendo zoom:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-20.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-20.png)
 
 Tarda 1.33ms. Este tiempo en realida incluye el tiempo de espera del comando CLS (que es bastante grande)
 
@@ -1578,17 +1578,17 @@ Este controlador trabaja con una **interfaz de datos de 4 bits** y se usa en **b
 
 La implementación es similar a la del controlador LCD-controller-busy-4-bits, pero usando el bloque **LCD-write-open-4-bits** para escribir en el LCD. Como es en **bucle abierto**, NO se usa el bloque **LCD-io-4-bits**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-21.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-21.png)
 
 ### Ejemplo 51: Probando y midiendo el controlador LCD-controller-open-4-bits
 
 Usamos el **mismo ejemplo de referencia** para probar el controlador, y medirlo: Un ejemplo `hola mundo` que inicializa el LCD e imprime el carácter `A`
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-22.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-22.png)
 
 Esta es la medición con el **Analizador**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-23.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-23.png)
 
 El tiempo de inicialiación es de 50.022ms (50ms aprox), y el tiempo en escribir el carácter `A` es de 5ms
 
@@ -1601,11 +1601,11 @@ Este es el **resumen** de los datos de este circuito:
 
 El controlador **LCD-controller-open-4-bits** es el que hay que usar con la **LCD-shield**. Este es el mismo programa de referencia pero adaptado para la LCD-shield. Sólo cambia el pinout. Se han eliminado todos los pines de las mediciones
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-24.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-24.png)
 
 Esto es lo que se ve en la **LCD-shield**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-25.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-25.png)
 
 ## Controlador LCD-controller-busy-8-bits
 
@@ -1628,21 +1628,21 @@ La inicialización cambia. Estos son los **6 comandos de inicialización** que s
 
 La instrucción que **configura el cursor** está en la **dirección 4**, a diferencia del de 4 bits que está en la 5
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-26.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-26.png)
 
 ### Ejemplo 53: Probando y midiendo el controlador LCD-controller-busy-8-bits
 
 Este es el **circuito de referencia**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-27.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-27.png)
 
 Y esta es la medición con el **Analizador lógico**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-28.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-28.png)
 
 En esta imagen se ha hecho zoom para ver el tiempo de inicialización y el tiempo de impresión de la `A` 
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-29.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-29.png)
 
 Este es el **resumen** de los datos de este circuito:
 
@@ -1670,17 +1670,17 @@ La inicialización es la misma que el **LCD-controller-busy-8-bits**:
 
 La señal `cmd` proveniente del bloque **LCD-config** no se usa, ya que todos los comandos (de inicialización y normales) se envían de la misma forma (y con el mismo retardo de 5ms)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-30.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-30.png)
 
 ### Ejemplo 54: Probando y midiendo el controlador LCD-controller-open-8-bits
 
 Este es el **circuito de referencia**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-31.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-31.png)
 
 Y esta es la medición con el **Analizador lógico**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-32.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-32.png)  
 
 Este es el **resumen** de los datos de este circuito:
 
@@ -1708,45 +1708,45 @@ Ahora que ya tenemos todos los controladores listos, vamos a usarlos para hacer 
 
 El LCD se inicializa y se sitúa el cursor en la parte superior izquierda (sin parpadeo). Cada vez que se aprieta el pulsador `SW1` se imprime una `A`
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-01.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-01.png)
 
 Este es el resultado cuando se aprieta el pulsador 10 veces (Aparecen 10 `A`s)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-02.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-02.png)
 
 ## Ejemplo 56: Impresión de una `A` con el pulsador (LCD-shield)
 
 Este es el mismo ejemplo que el 55, pero para la **LCD-Shield**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-04.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-04.png)
 
 Esto es lo que se muestra en el LCD al apretar 10 veces el pulsador `SW1`
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-03.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-03.png)
 
 ## Ejemplo 57: Impresión de "HOLA" con el pulsador
 
 En este ejemplo se imprime la cadena "HOLA" en el LCD al apretar el pulsador. Para imprimir esta cadena hay que **activar 4 veces el controlador del LCD**, pasándole en cada vez el carácter correspondiente. Esto se hace con una **Máquina de contar de 2 bits**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-05.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-05.png)
 
 Los caracteres de la cadena están almacenados en **4 registros de 8 bits**, conectados entre ellos. El registro de la derecha es el que contiene el siguiente carácter a imprimir. Cuando se ha terminado de imprimir el caraćter anterior, se activa la señal `next`, y los registros se actualizan con el siguiente carácter
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-06.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-06.png)
 
 Cuando la máquina de contar termina (n=3), se activa la señal `rst` que inicializa de nuevo los registros. De esta forma si se vuelve a apretar el pulsador `SW1`, se imprime de nuevo la cadena "HOLA", a continuación de la anterior
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-07.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-07.png)
 
 ## Ejemplo 58: Impresión de "HOLA" con el pulsador (LCD-shield)
 
 Este es el mismo ejemplo anterior, pero para la **LCD-shield**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-08.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-08.png)  
 
 Y esto es lo que aparece en el LCD al apretar el pulsador `SW1`
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-09.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-09.png)
 
 ## Comando LOCATE
 
@@ -1754,13 +1754,13 @@ El LCD tiene un total de 32 caracteres, 16 en cada una de las dos líneas. Estos
 
 Este es el **formato** del comando:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-10.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-10.png)
 
 La **memoria DDRAM** tiene un tamaño de **128 bytes** (Direcciones de 7 bits). Se divide en dos bloques de 64 bytes. Cada bloque se corresponde con una **Línea virtual** del LCD. Es decir, que virtualmente, el LCD podría tener 2 líneas de 64 caracteres.
 
 Sin embargo, en los LCDs 16x2, estas líneas virtuales son de 32 caracteres, de los que sólo 16 se ven en un momento determinado. Esta idea se muestra en este dibujo:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-11.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-11.png)
 
 La primero línea (línea 0) comienza en la dirección 0x00 y llega hasta la 0x1F (Pero sólo son visibles en el LCD real desde la 0x00 hasta la 0x0F)  
 La segunda línea comienza en la dirección 0x40, y llega hasta la 0x5F (Pero sólo son visibles desde la 0x40 hasta la 0x4F)  
@@ -1775,7 +1775,7 @@ En este ejemplo se muestra en el LCD **el estado del pulsador** `SW1` en binario
 
 Esta información se está constantemente enviando al LCD, de manera que siempre se está mostrando el estado del pulsador en la posición superior izquierda (Fila 0, columna 0)  
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-12.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-12.png)
 
 En cada actualización del LCD se envían **2 comandos**: Uno para **posicionar el cursor** en la primera posición (Locate 0,0), y el otro con **el estado del pulsador**: Dígito '0' ó '1'
 
@@ -1783,11 +1783,11 @@ Cada vez que termina un refresco se resetean los registros, para volver al estad
 
 Al arrancar, como el pulsador no está apretado, aparece un **0** en la primera posición:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-13.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-13.png)
 
 Al apretar el pulsador `SW1` aparecerá un **1**  
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-14.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-14.png)
 
 Y al soltarlo otra vez se verá el **0**
 
@@ -1795,35 +1795,35 @@ Y al soltarlo otra vez se verá el **0**
 
 Este es el mismo ejemplo pero para la LCD-Shield
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-15.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-15.png)
 
 Al ejecutarlo se muestra un **0** en la posición superior izquierda
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-16.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-16.png)
 
 Al apretar el pulsador `SW1` aparece un **1**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-17.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-17.png)
 
 ## Ejemplo 61: Mostrando los pulsadores SW1 y SW2 en el LCD
 
 En este ejemplo se muestran en el LCD el estado de ambos pulsadores `SW1` y `SW2`. En cada ciclo se hacen 4 escrituras en el LCD. Primero el comando `LOCATE`, luego el estado del pulsador `SW1`, el carácter separador `-` y por último el estado del pulsador `SW2`
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-18.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-18.png)  
 
 Al arrancar se muestra el estado de ambos pulsadores: "0-0", ya que no están pulsados. Pulsando cada uno de ellos, de forma independiente, se muestra el estado en el LCD. Por ejemplo, si se pulsa `SW2` se verá: "0-1". En esta figura se muestran los 4 estados
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-19.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-19.png)
 
 ## Ejemplo 62: Mostrando los pulsadores SW1 y SW2 en el LCD (LCD-shield)  
 
 Mismo ejemplo pero para la **LCD-Shield**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-20.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-20.png)  
 
 Y esto es lo que se ve en el LCD:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-21.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-21.png)
 
 ## Ejemplo 63: Enviando comandos desde memoria
 
@@ -1833,11 +1833,11 @@ Cuando se mezclan datos a imprimir junto a comandos, resulta útil utilizar una 
 
 Utilizando una **Máquina de contar** se recorre esta memoria y se escriben los contenidos en el LCD
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-33.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-33.png)  
 
 Al arrancar el circuito se imprime automáticamente el mensaje:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-34.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-34.png)
 
 Este es el contenido de la memoria:
 
@@ -1873,11 +1873,11 @@ Este es el contenido de la memoria:
 
 Este es el circuito para la **LCD-Shield**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-35.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-35.png)
 
 Y esto es lo que aparece en el LCD:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-controller-36.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-36.png)
 
 ## El script de python Text2Mem
 
@@ -1935,13 +1935,13 @@ Los LCDs 16x2 nos permiten definir hasta **8 caracteres**, que se almacean en la
 
 En esta figura se muestra un carácter definido por el usuario (un muñeco), y el valor de los bytes de las 8 líneas
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-22.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-22.png)
 
 La CGRAM tiene en total **64 bytes**. Las direcciones de la CGRAM son de **6 bits**: Desde la 0x00 hasta la 0x3F
 
 Para definir un carácter hay que escribir los valores de sus líneas en la dirección correspondiente de la CGRAM. Para ello hay que utilizar el comando `Set CGRAM Address`
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-23.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-23.png)  
 
 Primero se establece la dirección del carácter (De la primera fila) con el comando *Set CGRAM*. Las direcciones correspondientes a los caracters 0 - 7 son: 0x40, 0x48,0x50, 0x58, 0x60, 0x68, 0x70 y 0x78.  Este comando hace que las sucesivas escrituras de datos se hagan en la CGRAM. Por cada escritura se incrementa la siguiente dirección
 
@@ -1951,7 +1951,7 @@ Una vez enviados todos los datos a la CGRAM (correspondientes a los caracteres q
 
 En este ejemplo se define el **carácter 0** (el monigote de la figura del apartado anterior) y luego se imprimen un par de ellos, separados por un espacio
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-24.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-24.png)
 
 El circuito es el mismo que el del ejemplo 63: Se envían los comandos/datos almacenados en la memoria. Pero ahora el contenido de la memoria es diferente:
 
@@ -1973,7 +1973,7 @@ El circuito es el mismo que el del ejemplo 63: Se envían los comandos/datos alm
 
 Y esto es lo que se muestra en el LCD al cargarlo en la FPGA
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-25.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-25.png)
 
 Nos aparecen los dos monigotes 😎️
 
@@ -1981,11 +1981,11 @@ Nos aparecen los dos monigotes 😎️
 
 Este es el mismo ejemplo pero para la **LCD-Shield**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-27.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-27.png)
 
 Y esto es lo que sale en el LCD  
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-26.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-26.png)
 
 ## Ejemplo 67: Mostrar estado del pulsador
 
@@ -1993,13 +1993,13 @@ Este ejemplo es similar al del ejemplo 59: Mostrar el estado del pulsador `SW1` 
 
 Por ello, es necesario **combinar 2 circuitos**: uno que **defina** los nuevos caracteres, y otro que haga constantemente **el pintado** en el LCD del estado del pulsador. En el circuito está dividido en **2 fases**: La fase de definición (fase 1) y la fase de pintado (fase 2)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-28.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-28.png)  
 
 Para cada fase se usa una **Máquina de contar** conectada al controlador del LCD. Esta conexión está controlada por unos multiplexores, de forma que durante la fase 1, se conecta la máquina 1. Y durante la fase 2, la máquina 2. Se utiliza la señal `busy1` de la máquina uno para indicar en qué fase estamos
 
 En esta figura se muestra lo que aparece en el LCD:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-29.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-29.png)
 
 Este es el contenido de la memoria, en el que se definen los dos caracteres (0 y 1):
 
@@ -2028,21 +2028,21 @@ Este es el contenido de la memoria, en el que se definen los dos caracteres (0 y
 
 Mismo ejemplo, pero para la **LCD-Shield**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-30.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-30.png)
 
 Esto es lo que aparece en el LCD:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-31.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-31.png)
 
 ## Ejemplo 69: Ejemplo 1 de la colección iceCrystal
 
 Es el ejemplo 1 de la [colección iceCrystal](https://github.com/cavearr/icecrystal), pero migrado al nuevo controlador. Se imprimen las palabras `FPGA-WARS#` junto a un logo formado por 8 caracteres creados por el usuario
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-32.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-32.png)  
 
 Esto es lo que se muestra en el LCD:  
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-33.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-33.png)
 
 Este es el contenido de la memoria:
 
@@ -2152,11 +2152,11 @@ Este es el contenido de la memoria:
 
 Mismo ejemplo que el 69, pero para la LCD-Shield:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-34.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-34.png)
 
 Esto es lo que aparece en el LCD:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-35.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-35.png)  
 
 ## Conclusiones
 
