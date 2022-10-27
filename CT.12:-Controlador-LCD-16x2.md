@@ -125,8 +125,6 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
 * [Enlaces](#enlaces)
 
-
-
 # Introducción
 
 Los **Displays de Cristal líquido** (LCDs) consumen muy poco y se han utilizado durante muchas décadas para mostrar información en los dispositivos electrónicos. Aunque actualmente han sido reemplazados por las pantallas OLED, que permiten mostrar gráficos en color, los LCDs todavía se usan bastante, por su sencillez, bajo consumo y bajo precio
@@ -142,7 +140,7 @@ El LCD tiene un total de **11 pines de interfaz** con la FPGA, divididos en dos 
 * **Bus de Control**: 3 bits con las señales de control: `E`, `RS` y `RW`
 * **Bus de Datos**: 8 bits con las señales de datos: `D0` - `D7`
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/conexion-01.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/conexion-01.png)
 
 Además dispone de las señales de alimentación (`VCC`, `VSS`), la señal para el contraste (`VO`) y opcionalmente dos pines más (`A`, `K`) para activar o no la retroiluminación 
 
@@ -181,7 +179,7 @@ Si violamos alguna de estas **especificaciones**, el funcionamiento no está gar
 
 Tomaremos como referencia el **Cronograma** de los **ciclos de escritura**, que son los más habituales. Se encuentra en la **página 58**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/cronograma-01.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-01.png)
 
 Observamos que hay muchísima información, que tenemos que procesar. La mayoría de las veces los cronogramas **NO ESTÁN A ESCALA**. Esto significa que a priori no podemos deducir si un tiempo es muy grande o pequeño en comparación con otro. Debemos mirar su valor. En la **página 49** se encuentra la **tabla** con los valores temporales del cronograma
 
