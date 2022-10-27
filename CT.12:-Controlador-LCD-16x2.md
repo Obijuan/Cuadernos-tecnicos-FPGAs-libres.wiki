@@ -133,7 +133,7 @@ Los **Displays de Cristal líquido** (LCDs) consumen muy poco y se han utilizado
 
 En este cuaderno técnicos **crearemos un controlador básico desde cero**, partiendo de la **hoja de datos**. La mayoría de los LCDs vienen con el **chip HD4478OU** o compatible. Nuestro primer paso será bajarnos esta hoja de datos
 
-* **Hoja de datos del LCD HD4478OU**: [HD44780U.pdf](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/Doc/HD44780U.pdf)
+* **Hoja de datos del LCD HD4478OU**: [HD44780U.pdf](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Doc/HD44780U.pdf)
 
 # Conexión física entre el LCD y la FPGA
 
