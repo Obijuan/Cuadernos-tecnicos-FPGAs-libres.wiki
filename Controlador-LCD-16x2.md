@@ -2162,7 +2162,9 @@ Esto es lo que aparece en el LCD:
 
 ## Conclusiones
 
-TODO
+Ya disponemos de un **controlador de caracteres** para el LCD (con sus 4 variables). A este nivel, podemos imprimir **caracteres individuales** en el LCD, así como enviar comandos. Es similar a otros controladores de caracteres, como el del **puerto serie**
+
+Sigue siendo todavía un **controlador de bajo nivel**. Para imprimir cadenas o mostrar información más compleja es necesario añadir más circuitería. Por eso, todavía **necesitamos crear controladores de mayor nivel**, que nos faciliten el acceso y que nos permitan hacer aplicaciones más avanzadas fácilmente. Una de las cosas que necesitamos es poder crear componentes que se conecten mediante un **Bus** al controlador del LCD. Y así poder combinar comportamientos. Poco a poco, iremos subiendo de nivel. Seguimos avanzando. ¡Vamos!
 
 # Autor
 
