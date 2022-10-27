@@ -28,7 +28,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 
 | Numero  |  Título |
 |---|-----------------------------------------------|
-|   | [Controlador LCD 16x2](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Controlador-LCD-16x2)  |
+| 12 | [Controlador LCD 16x2](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.12:-Controlador-LCD-16x2)  |
 |   | [Señales de sincronismo y temporización](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CTx:-Se%C3%B1ales-de-sincronismos-y-temporizaci%C3%B3n)        |
 |   | [Transmisión serie](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Transmisi%C3%B3n-serie-(TX)) |  
 |   | [Tarjeta ColorLight 5A-75B V8.0](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Tarjeta-ColorLight-5A-75B-V8.0) |
