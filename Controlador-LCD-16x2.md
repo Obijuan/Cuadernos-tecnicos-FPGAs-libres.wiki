@@ -119,6 +119,12 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
   * [Ejemplo 68: Mostrar el estado del pulsador (LCD-Shield)](#ejemplo-68-mostrar-estado-del-pulsador-lcd-shield)  
   * [Ejemplo 69: Ejemplo 1 de la colección iceCrystal](#ejemplo-69-ejemplo-1-de-la-colecci%C3%B3n-icecrystal)  
   * [Ejemplo 70: Ejemplo 1 de la colección iceCrystal (LCD-Shield)](#ejemplo-70-ejemplo-1-de-la-colecci%C3%B3n-icecrystal-lcd-shield)  
+* [Conclusiones](#conclusiones)
+* [Autor](#autor)
+* [Licencia](#licencia)
+* [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
+* [Enlaces](#enlaces)
+
 
 
 # Introducción
@@ -2154,6 +2160,25 @@ Esto es lo que aparece en el LCD:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/LCD_16x2/LCD-example-35.png)  
 
-## TODO
+## Conclusiones
 
-* Tomar mediciones del ejemplo 69
+TODO
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/logos-urjc-gsyc-peloto.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Créditos y agradecimientos
+
+* [Carlos Venegas](https://github.com/cavearr). Es el autor de la colección [iceCrystal](https://github.com/cavearr/icecrystal) con el controlador original (y ejemplos) para manejo de LCDs con interfaz de 4 y 8 b8ts. ¡Muchísimas gracias! :smile: 
+
+# Enlaces
+
+* [Icestudio, Nigthly builds](https://icestudio.io/)
+
