@@ -223,7 +223,7 @@ Ahora ya podemos **describir verbalmente** lo que debe ocurrir para poder realiz
 
 Sería posible hacer un circuito que cumpla **exactamente** con lo anterior, sin embargo, lo podemos diseñar de forma **más simplificada**  si usamos una temporización aproximada más simétrica
 
-Este **cronograma** cumple con las especificaciones (los tiempos mínimos se garantizan), pero es **más sencilla de implementar**:
+Este **cronograma** cumple con las especificaciones (los tiempos mínimos se garantizan), pero es **más sencilla de implementar**, por su simetría:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-04.png)
 
