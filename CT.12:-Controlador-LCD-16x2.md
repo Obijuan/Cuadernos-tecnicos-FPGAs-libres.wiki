@@ -7,11 +7,12 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
-* [Conexión física entre el LCD y la FPGA](#conexi%C3%B3n-f%C3%ADsica-entre-el-lcd-y-la-fpga)  
-* [Protocolo de comunicación entre la FPGA y el LCD](#protocolo-de-comunicaci%C3%B3n-entre-la-fpga-y-lcd)   
-  * [Cronograma y temporización](#cronograma-y-temporizaci%C3%B3n)  
-    * [Escritura en LCD](#escritura-en-lcd)  
-    * [Lectura del LCD](#lectura-del-lcd)
+* [Nivel 0: Bloques de temporización](#nivel-0-bloques-de-temporizaci%C3%B3n)  
+  * [Conexión física entre el LCD y la FPGA](#conexi%C3%B3n-f%C3%ADsica-entre-el-lcd-y-la-fpga)  
+  * [Protocolo de comunicación entre la FPGA y el LCD](#protocolo-de-comunicaci%C3%B3n-entre-la-fpga-y-lcd)   
+    * [Cronograma y temporización](#cronograma-y-temporizaci%C3%B3n)  
+      * [Escritura en LCD](#escritura-en-lcd)  
+      * [Lectura del LCD](#lectura-del-lcd)
   * [Bloque LCD-Cycle](#bloque-lcd-cycle)  
     * [Ejemplo 1: Primera implementación](#ejemplo-1-primera-implementaci%C3%B3n)  
     * [Ejemplo 2: Cuatro Slots de 250ns](#ejemplo-2-cuatro-slots-de-250ns)  
@@ -166,7 +167,7 @@ Los datos transmitidos entre la FPGA y el LCD son de **8 bits**, a través de lo
 
 El tipo de conexión a utilizar (8 ó 4 bits) se establece en la **fase de configuración de LCD**. En este cuaderno técnico desarrollaremos controladores para trabajar con interfaces de 4 y 8 bits
 
-# Protocolo de Comunicación entre la FPGA y LCD
+## Protocolo de Comunicación entre la FPGA y LCD
 
 Una vez realizadas las **conexiónes físicias**, con todos los cables tirados, lo siguiente es **estudiar** cómo es el **protocolo de comunicación** para el envío de datos desde la FPGA al LCD (escritura), y del LCD a la FPGA (lectura)
 
@@ -184,13 +185,13 @@ La **selección del registro** a usar se hace mediante la **señal RS**:
 
 Por último, la **señal E** sirva para indicar el momento exacto en el que realizar la lectura/escritura del registro seleccionado. Se trata de un **pulso activo en flanco de bajada**. Esto significa que tanto la escritura como la lectura se hacen cuando llega un **flanco de bajada** en `E`
 
-## Cronograma y Temporización
+### Cronograma y Temporización
 
 Lo primero que hacemos es buscar el **cronograma** de las operaciones de escritura y lectura, en la **hoja de datos**. Es necesario dedicar bastante tiempo a su estudio, hasta que lo entendamos perfectamente. El cronograma contiene la información sobre **los tiempos** de las señales, que debemos respectar para lograr una implementación correcta
 
 Si violamos alguna de estas **especificaciones**, el funcionamiento no está garantizado. Puede que en nuestro controlador funcione con un LCD concreto, pero que luego no lo haga con otros. O puede que unas veces sí, y otras no. O simplemente puede que no funcione nada. La información del cronograma **son especificaciones** del fabricante, y es nuestra **obligación** como diseñadores **respetarlas**
 
-### Escritura en LCD
+#### Escritura en LCD
 
 Tomaremos como referencia el **Cronograma** de los **ciclos de escritura**, que son los más habituales. Se encuentra en la **página 58**:
 
@@ -228,7 +229,7 @@ Este **cronograma** cumple con las especificaciones (los tiempos mínimos se gar
 
 Basta con generar un **ciclo de E desfasado 90 grados**, donde el pulso de **500ns** ocupa la parte central. En el comienzo hay **250ns** y en la parte final otros **250ns**. De esta forma **se cumplen todos los tiempos de setup y hold**. La escritura se simplifica: basta con escribir los valores de `Rs`,`RW` y el dato, y generar un **periodo** de una **señal de 1Mhz**, pero desfasada 90 grados
 
-### Lectura del LCD
+#### Lectura del LCD
 
 Además de enviar información desde la FPGA al LCD (escritura) también es posible lo contrario: leer desde el LCD. Con ello podemos leer el contenido de la memoria del LCD, que previamente hemos escrito. Sin embargo la principal utilidad de la lectura es **leer el flag de ocupado** (BF, Busy Flag) que nos indica cuándo está el **LCD listo** para realizar la siguiente escritura
 
