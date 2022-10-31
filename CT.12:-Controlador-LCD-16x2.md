@@ -146,6 +146,8 @@ El problema lo descomponemos en **3 Niveles**. En cada uno se resuelve un proble
 
 # Nivel 0: Bloques de temporización
 
+Empezamos por el **nivel físico**: los pines de conexión entre la FPGA y el LCD, así como las señales de control y la temporización a aplicar para comunicarse con el LCD
+
 ## Conexión física entre el LCD y la FPGA
 
 El LCD tiene un total de **11 pines de interfaz** con la FPGA, divididos en dos bloques
