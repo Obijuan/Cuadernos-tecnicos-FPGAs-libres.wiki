@@ -1,3 +1,5 @@
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Portada/CT12-portada.png)
+
 # Descripción
 
 Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de dos filas de 16 caracteres. Creación del controlador de bajo nivel desde cero
