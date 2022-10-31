@@ -169,7 +169,7 @@ El tipo de conexión a utilizar (8 ó 4 bits) se establece en la **fase de confi
 
 ## Protocolo de Comunicación entre la FPGA y LCD
 
-Una vez realizadas las **conexiónes físicias**, con todos los cables tirados, lo siguiente es **estudiar** cómo es el **protocolo de comunicación** para el envío de datos desde la FPGA al LCD (escritura), y del LCD a la FPGA (lectura)
+Una vez realizadas las **conexiones físicas**, con todos los cables tirados, lo siguiente es **estudiar** cómo es el **protocolo de comunicación** para el envío de datos desde la FPGA al LCD (escritura), y del LCD a la FPGA (lectura)
 
 En total tenemos 3 señales de control: `E`, `RS` y `RW`
 
