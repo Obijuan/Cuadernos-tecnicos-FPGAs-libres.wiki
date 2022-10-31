@@ -135,6 +135,13 @@ En este cuaderno técnicos **crearemos un controlador básico desde cero**, part
 
 * **Hoja de datos del LCD HD4478OU**: [HD44780U.pdf](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Doc/HD44780U.pdf)
 
+El problema lo descomponemos en **3 Niveles**. En cada uno se resuelve un problema y se implementan una serie de bloques de Icestudio:
+
+* **Nivel 0**: Acceso al medio. Primero hay que estudiar la **temporización** y la **conexión física** entre el LCD y la FPGA
+* **Nivel 1**: Controlador de escritura. Hacer un bloque capaz de enviar un comando/dato al LCD (suponiendo que el LCD ya está inicializado)  
+* **Nivel 2**: Controlador de escritura con inicialización. Es el controlador final. Primero se inicializa el LCD y luego queda listo para en envío de datos/comandos
+  
+
 # Conexión física entre el LCD y la FPGA
 
 El LCD tiene un total de **11 pines de interfaz** con la FPGA, divididos en dos bloques
