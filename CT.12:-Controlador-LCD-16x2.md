@@ -1120,7 +1120,7 @@ En el caso de un ciclo de escritura o que el flag de busy esté a cero, se añad
 
 En la fase 2 se añade el **retardo de 5ms** en caso de tratarse de un **comando especial de inicialización**
 
-## Ejemplo 28: Probando el bloque LCD-wait-8-bits
+### Ejemplo 28: Probando el bloque LCD-wait-8-bits
 
 En este circuito realizamos un ciclo de escritura y uno de lectura consecutivos, usando el bloque **LCD-wait-8-bits**. El LCD se queda listo para recibir el siguiente comando, ya que este bloque realiza las esperas necesarias (comprobando que el flag de busy esté a 0)
 
