@@ -949,6 +949,7 @@ Estos dos ciclos se generan fácilmente encadenando dos bloques `LCD-cycle-ns`. 
 
 El valor a escribir da igual. Usamos por ejemplo el valor `01` que se corresponde con el comando **cls**
 
+([23_controler-8bit-busy-02.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/23_controler-8bit-busy-02.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-3.png)
 
 En el **cronograma** vemos lo que ha sucedido
