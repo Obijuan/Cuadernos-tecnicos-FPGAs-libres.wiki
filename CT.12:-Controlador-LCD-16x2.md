@@ -265,7 +265,7 @@ Dado que estamos haciendo una implementación para la placa **Alhambra-II**, sab
 
 En este ejemplo se genera la señal `E` y se saca por un pin para medirlo con el analizador lógico. Además, se han añadido las señales de `busy` y `done`
 
-([01_lcd_cycle-1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/level-0/01_lcd_cycle-1.ice))
+([01_lcd_cycle-1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/0-level-0/01_lcd_cycle-1.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-10.png)
 
 La señal `busy` nos indica que actualmente se está realizando un ciclo (de lectura o escritura) y que por tanto no se puede comenzar otro hasta que no finalice el actual. La señal `done` emite un tic cuando este ciclo ha finalizado. La señal de `start` la genera el usuario al apretar el pulsador `SW1`. La medimos también con el analizador lógico ya que es la señal que nos indica el **comienzo del ciclo**
@@ -288,7 +288,7 @@ Otra implementación similar es utilizar **4 bloques de retraso de 250ns**, que 
 
 El valor del cable `n` indica el **número de slot**. Según el valor de `n`, generamos la salida correspondiente. Así, queremos que en los **slots 1** y **2** la señal `E` esté a 1, y en los **slots 0** y **3** (inicial y final) esté a 0
 
-([02_lcd_cycle-2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/level-0/02_lcd_cycle-2.ice))  
+([02_lcd_cycle-2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/0-level-0/02_lcd_cycle-2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-12.png)
 
 Además, al final del Slot 2 se genera un tic en la señal `dwn` (down) para indicar que viene el **flanco de bajada** del pulso `E`. Este tic lo usaremos en los **ciclos de lectura**
@@ -311,6 +311,7 @@ En este ejemplo partimos del valor del periodo en ciclos y lo **dividimos entre 
 
 La división entre 4 es en realidad un desplazamiento de 2 bits hacia la derecha. Se implementa utilizando el bloque `div4-uint4` de la colección iceArith
 
+([03_lcd_cycle-3.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/0-level-0/03_lcd_cycle-3.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-13.png)
 
 Y el **cronograma** obtenido es el esperado. Obtenemos un ciclo de 1µs
