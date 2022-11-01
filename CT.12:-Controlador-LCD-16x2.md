@@ -707,7 +707,7 @@ Este es el **contenido de la memoria**, con los **11 comandos** que se envían:
 1_4C //-- Print L
 1_41 //-- Print A
 ```
-## Bloque LCD-write-open-8-bits
+### Bloque LCD-write-open-8-bits
 
 En el ejemplo anterior vemos la pinta que tiene el controlador en bucle abierto de 8 bits: Es básicamente un bloque `LCD-cycle-ns` seguido de una **temporización de 5ms**. Esto lo agrupamos en el nuevo bloque `LCD-write-open-8bits`:
 
@@ -738,7 +738,7 @@ La **implementación** del bloque se muestra en esta figura:
 
 Cuando se recibe el tic de `write` se registra el dato de `din[]` y la entrada `rs`. De esta forma, esos valores permanecen estables durante todo el ciclo de escritura. A su vez, el tic de `write` genera un ciclo en la señal `E`. Cuando termina, se ejecuta el temporizador para esperar 5m. Una vez finalizado, se emite un tic de `done`. La señal de `busy` se calcula como la unión entre la señal de busy del bloque LCD-cycle-ns y la del temporizador
 
-## Ejemplo 17: Probando el controlador LCD-write-open-8bits
+### Ejemplo 17: Probando el controlador LCD-write-open-8bits
 
 En este ejemplo usamos el controlador `LCD-write-open-8bits` para imprimir el mensaje `FPGAwars` en el LCD al apretar el pulsador `SW1`. Primero se realiza la inicialización y luego se imprime el mensaje
 
@@ -771,7 +771,7 @@ En la memoria hay en total **15 comandos**. Los 7 primeros son para realizar la 
 
 Al apretar el pulsador la máquina de contar arranca y se envía al LCD el comando situado en la dirección 0. Cuando termina se pasa al siguiente... y así hasta ejecutar los 15
 
-# Controlador en Bucle abierto de 4 bits
+## Controlador en Bucle abierto de 4 bits
 
 El controlador en Bucle abierto de 4 bits es similar al de 8 bits: Hay que **enviar el dato** y luego **esperar un tiempo** para que se ejecute. Sin embargo, este dato hay que **trocearlo en dos partes de 4-bits** (nibbles) y **enviar estas dos partes por separado**. Y luego hay que **realizar la pausa**
 
@@ -779,7 +779,7 @@ Cada vez que se envía un nibble hay que **generar un ciclo en la señal** `E`. 
 
 El **problema** está en que ahora **hay que distinguir** entre los **4 primeros comandos de inicialización**, y el resto. Los primeros son de sólo 4 bits: hay que enviar cada nibble y esperar 5 ms. En el resto de comandos hay que enviar sus dos nibbles uno a continuación del otro y luego esperar los 5ms
 
-## Ejemplo 18: Impresión de caracteres de forma automática
+### Ejemplo 18: Impresión de caracteres de forma automática
 
 Iremos haciendo el controlador **incrementalmente**. Dado que tenemos **dos tipos de comandos**, los de inicialización de 4bits y los de 8bits (que deben ser troceados), comenzaremos primero haciendo un ejemplo en el que sólo se envían estos últimos. Es un ejemplo que imprime en el LCD la cadena `"Test1"`
 
