@@ -1157,7 +1157,7 @@ En este circuito se añade la **lógica adicional** para la implementación de l
 
 El circuito se pruede probar **sin analizador lógico**. Tras apretar 6 veces el pulsador `SW1`, el LCD se inicializa y el cursor se queda parpadeando en la posición (0,0). Observamos, que la inicialización funciona. Efectivamente sólo se realiza un ciclo de escritura con cada pulsación del botón
 
-## Ejemplo 30: Implementando el controlador (II): comandos de inicialización
+### Ejemplo 30: Implementando el controlador (II): comandos de inicialización
 
 El siguiente paso es que todos estos comando de inicialización se envíen de golpe, para comprobar que la temporización funciona bien. Por ello colocamos una **máquina de contar** de 3 bits, y hacemos que se ejecute **6 veces**. En cada **ejecución** se envía un **comando de inicialización**
 
@@ -1166,7 +1166,7 @@ El siguiente paso es que todos estos comando de inicialización se envíen de go
 
 Ahora con sólo apretar el pulsador `SW1` una vez se realiza la inicialización completa y el cursor se pone a parpadear en la posición inicial
 
-## Ejemplo 31: Implementando el controlador (III): comandos normales y de inicialización
+### Ejemplo 31: Implementando el controlador (III): comandos normales y de inicialización
 
 El siguiente paso es hacer una prueba de inicialización seguida de la impresión del carácter 'A'. Ahora la señal `cmd` se mantiene a 0 durante los primeros 6 comandos y luego se pone a 1 para indicar que el séptimo dato es un comando normal
 
