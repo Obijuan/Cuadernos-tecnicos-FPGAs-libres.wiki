@@ -1126,6 +1126,7 @@ En este circuito realizamos un ciclo de escritura y uno de lectura consecutivos,
 
 El comando que se usa es el de impresión: Se imprime el carácter 'A' en el LCD, que sólo se verá si previamente hemos dejado el LCD inicializado (ya que este ejemplo todavía no realiza esta inicialización)
 
+([28_controler-8bit-busy-06.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/28_controler-8bit-busy-06.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-20.png)
 
 Con el **analizador lógico** vemos el cronograma y comprobamos que funciona correctamente:
