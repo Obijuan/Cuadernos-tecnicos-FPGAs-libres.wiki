@@ -511,6 +511,7 @@ En este circuito se realiza la **inicialización completa**, de forma manual. Ha
 
 El primer comando es **Entry mode set**, para establecer el modo de funcionamiento del LCD al escribir un carácter: Mover el cursor a la derecha/izquierda, o bien desplazar la pantalla a derecha/izquierda
 
+([09_init-8bits-3.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/1-init/09_init-8bits-3.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-10.png)
 
 El otro comando a añadir es **CLS**, para **borrar la pantalla** y situar el cursor en su posición original
