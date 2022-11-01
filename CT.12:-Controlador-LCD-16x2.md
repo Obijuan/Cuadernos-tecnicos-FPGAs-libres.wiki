@@ -922,7 +922,7 @@ Y luego emitir el pulso `E` (que ya conocemos)
 
 Es necesario utilizar un **pin de entrada/salida** de la FPGA, que debe ser **configurado como entrada** previamente a la lectura de BF
 
-## Ejemplo 22: Lectura y medición del Busy Flag
+### Ejemplo 22: Lectura y medición del Busy Flag
 
 En este primer ejemplo se realiza un ciclo de lectura en el LCD, y se muestra en el **analizador** el resultado. El **Flag de Busy** llega por el pin DB7 del LCD, y se captura en un biestable D conectado al `LED7` para verlo
 
@@ -941,7 +941,7 @@ En esta figura se muestra el resultado en el **analizador lógico**:
 
 Se ve como tras el flanco de subida de `E`, la señal `DB7` se pone a 0. Es decir, que efectivamente `BF` es 0
 
-## Ejemplo 23: Ciclo de escritura y de lectura consecutivos
+### Ejemplo 23: Ciclo de escritura y de lectura consecutivos
 
 En este experimento generamos **dos ciclos de acceso consecutivos al LCD**. El primero es de **escritura** y el segundo de **lectura**. Esto nos permitirá observar que tras escribir el comando, `BF` se pone 1 para indicar que está ocupado
 
@@ -964,7 +964,7 @@ Sin embargo, si ahora volvemos a apretar el pulsador se generan **dos ciclos de 
 
 ![](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-5.png)
 
-## Bloque LCD-cycle-rw
+### Bloque LCD-cycle-rw
 
 Nuestro **controlador en bucle cerrado** tiene que realizar **ciclos de escritura**, igual que el resto de controladores, pero también **ciclos de lectura** para obtener el valor del **flag de busy** (BF)
 
@@ -1008,7 +1008,7 @@ Esta es la **implementación** del controlador:
 
 Está formado por el bloque `LCD-cycle-ns` al que se le ha añadido toda la **lógica combinacional** necesaria para generar las señales de salida en función las entradas (y las prioridades asignadas). En el caso de realizarse una lectura, se captura el flag de busy en el momento preciso, y se deja almacenado en un biestable
 
-## Ejemplo 24: Probando el bloque LCD-cycle-rw
+### Ejemplo 24: Probando el bloque LCD-cycle-rw
 
 En este circuito de ejemplo se emiten **dos ciclos** de trabajo en el LCD, al apretar el pulsador `SW1`. El primero es de **escritura** y el segundo de **lectura**
 
@@ -1021,7 +1021,7 @@ Como son dos ciclos consecutivos, en el segundo el bit de busy está a 1. Los re
 
 Se comprueba cómo en el segundo ciclo se obtiene el valor del flag de busy. También se puede ver que aunque la señal `rs` la tenemos a **1** en el circuito, al realizarse la lectura se pone a 0. También comprobamos cómo la dirección del pin DB7 cambia (señal `oen`) según se trate de un ciclo de lectura o de escritura
 
-## Bloque LCD-io-8-bits
+### Bloque LCD-io-8-bits
 
 El **bloque LCD-io-8-bits** encapsula la lógica necesaria para la configuración del pin D7 (Por donde viene el flag de busy) como entrada/salida, haciendo que los circuitos se simplifiquen
 
@@ -1039,10 +1039,11 @@ La **implementación** se muestra en esta figura:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-11.png)
 
-## Ejemplo 25: Probando el bloque LCD-io-8-bits
+### Ejemplo 25: Probando el bloque LCD-io-8-bits
 
 Este ejemplo hace **exactamente lo mismo que el 24**, pero se usa el **bloque LCD-io-8-bits**
 
+([25_controler-8bit-busy-04.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/25_controler-8bit-busy-04.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-12.png)
 
 ## Ejemplo 26: Circuito de repetición condicional de una acción
