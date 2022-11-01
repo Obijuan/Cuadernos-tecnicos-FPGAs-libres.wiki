@@ -330,7 +330,7 @@ Este circuito **está dimensionado para placas de 12Mhz**. Si se quiere utilizar
 
 ### Descripción del bloque
 
-El bloque **LCD-write** es el encargado de **generar la señal E** para relizar tanto ciclos de lectura como escritura en el LCD. Este bloque es la base para la implementación de los bloques de niveles superiores, y sirve tanto para los LCDs con **interfaces de 4-bits** como **de 8-bits**
+El bloque **LCD-write** es el encargado de **generar la señal E** para realizar tanto ciclos de lectura como escritura en el LCD. Este bloque es la base para la implementación de los bloques de niveles superiores, y sirve tanto para los LCDs con **interfaces de 4-bits** como **de 8-bits**
 
 En esta figura se muestran todas sus entradas y salidas:
 
