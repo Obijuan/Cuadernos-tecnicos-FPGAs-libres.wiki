@@ -930,6 +930,7 @@ Como el funcionamiento es manual, cuando se apriete `SW1` para hacer la lectura,
 
 El **pin DB7** se configura como **E/S** utilizando el bloque **InOut_right** de la [Colección iceIO](https://github.com/FPGAwars/iceIO/wiki). Se configura como **ENTRADA** cada vez que se emite un ciclo que sea de lectura (rw=1). El resto del tiempo estará configurado como **SALIDA**. El valor que sacamos cuando no está en salida es **1**
 
+([22_controler-8bit-busy-01.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/22_controler-8bit-busy-01.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-1.png)
 
 El valor que llega por la etiqueta `Pin_DB7` se envía al analizador lógico (para observarlo) y es el valor que se captura en el biestable para mostrarlo en el `LED7`. Esta captura se realiza en el **flanco de bajada** de la señal `dwn`
