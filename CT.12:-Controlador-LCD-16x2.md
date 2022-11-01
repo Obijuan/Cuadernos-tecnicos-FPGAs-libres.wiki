@@ -956,7 +956,7 @@ En el **cronograma** vemos lo que ha sucedido
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-4.png)
 
-Si observamos el flanco de bajada de la señal E, que es donde se hace la captura, el valor de BF es 1. Efectivmente el LCD está **ocupado** procesando el comando anterior (cls). Hasta que no se ponga nuevamente a 0 no se puede enviar el siguiente comando.
+Si observamos el flanco de bajada de la señal E, que es donde se hace la captura, el valor de BF es 1. Efectivamente el LCD está **ocupado** procesando el comando anterior (cls). Hasta que no se ponga nuevamente a 0 no se puede enviar el siguiente comando.
 
 Este valor también se captura en un biestable y se muestra en el `LED7`. Vemos cómo está también encendido
 
