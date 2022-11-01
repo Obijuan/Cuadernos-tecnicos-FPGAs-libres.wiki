@@ -664,7 +664,11 @@ La ventaja de usar una memoria es que ahora podemos colocar más comandos/datos 
 
 Este circuito nos sirve de base para **probar nuevos comandos**, o escribir mensajes diferentes. La limitación es que sólo podemos poner **32 nibbles**. Para poner más, hay que utilizar una memoria más grande
 
-# Controlador en Bucle abierto de 8 bits
+# Controladores de nivel 1
+
+En este apartado construiremos los 4 controladores de 1, partiendo de los bloques del nivel 0. La construicción se irá haciendo progresivamente, resolviendo los problemas uno a uno
+
+## Controlador en Bucle abierto de 8 bits
 
 Ahora que ya sabemos **cómo inicializar el LCD manualmente**, e imprimir caracteres, vamos a seguir construyendo el controlador.  Este proceso lo haremos iterativamente, añadiendo nuevos componentes cada vez
 
@@ -672,7 +676,7 @@ El siguiente paso es hacer que la **inicialización** se haga **automáticamente
 
 Esto se consigue generando una pausa de 5ms tras el bloque **LCD-write-ns**, y luego enviando el siguiente comando
 
-## Ejemplo 16: Inicialización e impresión de caracteres de forma automática
+### Ejemplo 16: Inicialización e impresión de caracteres de forma automática
 
 Partimos del **ejemplo 10**, en el que se inicializaba manualmente el LCD usando una memoria. Añadimos el **bloque de temporización** para **esperar 5ms** tras la ejecución de cada comando. También cambiamos el contenido de la memoria para que se imprima el mensaje "HOLA" al apretar el pulsador
 
