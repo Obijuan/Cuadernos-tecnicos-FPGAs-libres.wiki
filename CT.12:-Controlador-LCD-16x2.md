@@ -578,6 +578,7 @@ El otro es la **LCD Shield** conectada a la Alhambra II, que es de color azul (A
 
 En esta figura se muestran los pines usados en uno y otro montaje. Los circuitos de ejemplo serán los mismos para ambos montajes, sólo cambiando la asignación de los pines:
 
+([11_init-4bits-montajes.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/1-init/11_init-4bits-montajes.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-17-ejemplo-11.png)
 
 ### Ejemplo 12: Inicialización manual a 4 bits
