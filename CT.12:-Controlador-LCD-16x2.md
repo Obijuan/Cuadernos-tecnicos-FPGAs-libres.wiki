@@ -601,6 +601,8 @@ Para comprobar si la inicialización es correcta, y que el LCD está funcionando
 
 Por ello hay que **encadenar 8 biestables D**, que producen un 0 en `rs` en las 8 primeras pulsaciones, y a partir de ahí llegarán los 1s
 
+([13_init-4bits-2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/1-init/13_init-4bits-2.ice))  
+([13_init-4bits-2-LCD-shield.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/1-init/13_init-4bits-2-LCD-shield.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-20-ejemplo-13.png)
 
 Tras pulsar 8 veces `SW1`, el cursor estará parpadeando en la primera posición. A partir de ahí, cada vez que se pulse dos veces `SW1` se imprimirá el carácter 'D'
