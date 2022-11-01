@@ -435,7 +435,7 @@ En este apartado iremos poco a poco construyendo ejemplos para inicializar y uti
 
 ## LCD con interfaz de 8 bits
 
-Primero hay que enviar los 3 primeros comandos que tiene el valor 0x3 en los  4 bits de mayor peso, y cualquier otro (es indiferente) en los 4 de menor. Por ello los pondremos a 0 y usaremos el comando `0x30`
+Primero hay que enviar los 3 primeros comandos que tienen el **valor 0x3** en los  4 bits de mayor peso, y cualquier otro (es indiferente) en los 4 de menor. Por ello los pondremos a 0 y usaremos el comando `0x30`
 
 Tras ellos hay que enviar el **comando de configuración** del LCD para una **interfaz de 8 bits** y dos líneas: `0x38`. Es el **comando Function set**:
 
