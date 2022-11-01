@@ -1067,9 +1067,10 @@ En este ejemplo emitimos **dos ciclos** en el LCD. El primero es de **escritura*
 
 Una vez que el **flag de busy** se pone a 0, que nos indica que el LCD ha terminado la operación anterior y ya está listo, se enciende el LED0 durante un segundo
 
+([27_controler-8bit-busy-05.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/27_controler-8bit-busy-05.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-14.png)
 
-En este **cronograma** se muestra el funcionamiento a en los primeros instantes
+En este **cronograma** se muestra el funcionamiento en los primeros instantes
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-15.png)
 
