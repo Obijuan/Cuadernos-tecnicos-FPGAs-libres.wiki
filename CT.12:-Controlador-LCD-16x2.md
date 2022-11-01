@@ -1199,6 +1199,7 @@ ESta es la implementación del bloque:
 
 En este ejemplo se inicializa el LCD y se imprime el mensaje `LCD-write-busy8` al apretar el pulsador SW1. Los 4 primeros comandos son de inicialización, por lo que `cmd` se pone a 0. El resto de comandos son normales, y `cmd` se pone a 1
 
+([32_controler-8bit-busy-10.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/32_controler-8bit-busy-10.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-28.png)
 
 Esto es lo que aparece en el LCD al apretar el pulsador `sw1`
