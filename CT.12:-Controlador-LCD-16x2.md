@@ -625,6 +625,8 @@ El circuito se puede simplificar si los nibbles los almacenamos en **una memoria
 
 Usamos un contador para referenciar el nibble actual. Cada vez que se aprieta el pulsador se escribe el nibble actual y se incrementa el contador
 
+([15_init-4bits-1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/1-init/15_init-4bits-1.ice))  
+([15_init-4bits-1-LCD-shield.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/1-init/15_init-4bits-1-LCD-shield.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-23-ejemplo-15.png)
 
 En la memoria situamos todos los nibbles de los comandos de inicialización, así como los nibbles de los datos a imprimir en el LCD. En este ejemplo se imprimen los caracteres: "ABC". Como el proceso es **manual**, hay que apretar el pulsador `SW1` 18 veces
