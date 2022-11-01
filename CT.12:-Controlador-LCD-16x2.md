@@ -1152,6 +1152,7 @@ Ahora tenemos que implementar los **comandos de inicialización especiales**. En
 
 En este circuito se añade la **lógica adicional** para la implementación de los comandos de inicialización. Cuando `cmd` es 0, la lectura NO se realiza (Se salta el bloque *LCD-wait-8-bits*)  
 
+([29_controler-8bit-busy-07.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/29_controler-8bit-busy-07.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-22.png)  
 
 El circuito se pruede probar **sin analizador lógico**. Tras apretar 6 veces el pulsador `SW1`, el LCD se inicializa y el cursor se queda parpadeando en la posición (0,0). Observamos, que la inicialización funciona. Efectivamente sólo se realiza un ciclo de escritura con cada pulsación del botón
