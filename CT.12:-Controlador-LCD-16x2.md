@@ -805,6 +805,8 @@ Nos falta completar la parte de la inicialización. Para los cuatro primeros com
 
 Esto lo logramos añadiendo un **demultiplexor** en la señal  `done` del bloque que envía el nibble más significativo (este siempre hay que enviarlo). Según el estado de su señal de selección, envía el tic de `done` al siguiente bloque `LCD-cycle-ns` (para enviar el nibble 2) o bien directamente al temporizador
 
+([19-controler-4bits-msg-2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/19-controler-4bits-msg-2.ice))  
+([19-controler-4bits-msg-2-LCD-shield.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/19-controler-4bits-msg-2-LCD-shield.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-10.png)
 
 La salida del **comparador mayor que** se conecta al demultiplexor. Utilizamos la condición de que los compandos cuya dirección sea mayor o igual a 4 para separar entre los comandos de inicialización y el resto
