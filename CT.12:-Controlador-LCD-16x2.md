@@ -799,7 +799,7 @@ En esta primera implementación usamos dos bloques `LCD-cycle-ns` conectados en 
 
 Una vez enviado el nibble de menor peso (el segundo), se procede a activar el temporizador para esperar los 5ms de rigor para que el comando se ejecute
 
-## Ejemplo 19: Inicialización e impresión de caracteres de forma automática
+### Ejemplo 19: Inicialización e impresión de caracteres de forma automática
 
 Nos falta completar la parte de la inicialización. Para los cuatro primeros comandos NO hay que enviar el nibble de menos peso, sólo el de mayor. Es decir, que tenemos que hacer que el segundo bloque `LCD-cycle-ns` sea OPCIONAL
 
@@ -817,7 +817,7 @@ El resultado se muestra en esta figura:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-11.png)
 
-## Ejemplo 20: Inicialización e impresión de caracteres de forma automática. Implementación II
+### Ejemplo 20: Inicialización e impresión de caracteres de forma automática. Implementación II
 
 En el ejemplo anterior hemos usado dos bloques `LCD-cycle-ns`, por su sencillez, pero esto no es óptimo. Podemos ahorrar más recursos implementando la misma idea pero de otra forma
 
@@ -850,7 +850,7 @@ El resultado se muestra en esta figura:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-13.png)
 
-## Bloque LCD-write-open-4-bits
+### Bloque LCD-write-open-4-bits
 
 Esta es la pinta que tiene el bloque `LCD-write-open-4bits`, que es el controlador en bucle abierto de un LCD con interfaz de 4 bits: 
 
@@ -866,7 +866,7 @@ La implementación es similar a la del ejemplo 20, pero registrando las entradas
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-15.png)
 
-## Ejemplo 21: Probando el controlador LCD-write-open-4-bits
+### Ejemplo 21: Probando el controlador LCD-write-open-4-bits
 
 Este es un ejemplo de uso del controlador' LCD-write-open-4-bits'. Al apretar el pulsador `SW1` se inicializa el LCD y se imprime la cadena `Artemis I`. Mediante un **comparador Mayor o igual que** indicamos al controlador que los 4 primeros comandos son especiales (sólo se envía el nibble de mayor peso), y que el resto son **comandos normales**
 
