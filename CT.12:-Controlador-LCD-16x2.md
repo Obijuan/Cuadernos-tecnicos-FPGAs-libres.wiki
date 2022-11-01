@@ -1100,7 +1100,7 @@ En la tabla 6 (página 24 de la hoja de datos) se muestran los tiempos máximos 
 
 El tiempo de escritura de los caracteres en el LCD es de 37µs, similar al que hemos obtenido nosotros
 
-## El bloque LCD-wait-8-bits
+### El bloque LCD-wait-8-bits
 
 Este bloque es similar al **LCD-cycle-rw**: generar los ciclos de acceso al LCD (en lectura y escritura). Su interfaz, además, es la misma. La misión de este bloque es generar los **retrasos** adecuados a la operación a realizar. Se resumen a continuación:
 
