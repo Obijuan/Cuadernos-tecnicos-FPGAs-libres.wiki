@@ -617,7 +617,7 @@ Para que la **inicialización sea completa** y el LCD siempre parta del mismo es
 ([14_init-4bits-1-LCD-shield.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/1-init/14_init-4bits-1-LCD-shield.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-22-ejemplo-14.png)
 
-Ahora hay que apretar 12 veces el pulsador para inicializar, y otras dos veces para imprmiir el carácter 'D'
+Ahora hay que apretar 12 veces el pulsador para inicializar, y otras dos veces para imprimir el carácter 'D'
 
 ### Ejemplo 15: Inicialización manual e impresión desde memoria
 
