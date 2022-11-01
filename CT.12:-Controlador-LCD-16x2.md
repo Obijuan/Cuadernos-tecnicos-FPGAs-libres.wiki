@@ -419,8 +419,6 @@ Las **salidas** son:
 * `busy`: Indica que el controlador del LCD está ocupado escribiendo el DATO. Mientras busy esté a 1 NO se puede realizar ninguna otra escritura
 * `done`: Escritura en el LCD completada
 
-(TODO: Dibujo del controlador genérico)
-
 Todos estos controladores los denominamos **de nivel 1**, ya que se apoyan en el del nivel 0 (LCD-cycle). El de nivel 0 se encarga de la temporización de los ciclos de lectura/escritura. El de nivel 1 de la temporización a nivel de comandos/datos, y con él ya podemos manejar el LCD
 
 El **controlador más sencillo** de nivel 1 es el de **bucle abierto** e **interfaz de 8 bits**
