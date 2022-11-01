@@ -1140,7 +1140,7 @@ Esto es lo que **sucede** en los puntos marcados en amarillo:
 3. El valor del flag de busy es 1 (Ocupado), por lo que se repite la lectura hasta que sea 0
 4. El flag ya es 0: El controlador termina y se activa el tic de `done`
 
-## Ejemplo 29: Implementando el controlador (I): comandos de inicialización
+### Ejemplo 29: Implementando el controlador (I): comandos de inicialización
 
 A partir del bloque **LCD-wait-8-bits** ya se puede construir el controlador. Lo iremos construyendo paso a paso, resolviendo los problemas uno a uno. Primero implementaremos el controlador para **comandos normales**
 
