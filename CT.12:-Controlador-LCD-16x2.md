@@ -906,7 +906,7 @@ Este controlador es **más complejo**. Ahora, en vez de escribir directamente en
 
 Si `BF` es **0**, significa que el LCD está disponible, y se le puede enviar el siguiente comando. Por el contrario, si es **1** hay que seguir esperando
 
-La **ventaja** de los controladores en bucle cerrado es que **son más rápidos**, ya que no se pierde tiempo esperando: Sólo se espera lo justo y necesario. Este tipo de controladores más rápidos nos pueen interesar en aplicaciones en las que nececitemos una ** frecuencia de refresco**, como por ejemplo en **animaciones**
+La **ventaja** de los controladores en bucle cerrado es que **son más rápidos**, ya que no se pierde tiempo esperando: Sólo se espera lo justo y necesario. Este tipo de controladores más rápidos nos pueen interesar en aplicaciones en las que nececitemos una **frecuencia de refresco** mayor, como por ejemplo en **animaciones**
 
 Por contra, estos controladores son **más complejos**
 
