@@ -823,6 +823,8 @@ En el ejemplo anterior hemos usado dos bloques `LCD-cycle-ns`, por su sencillez,
 
 Utilizando una **máquina de contar de 1 bit**, podemos activar dos veces consecutivas un único bloque `LCD-cycle-ns`. Además, tenemos que añadir la condición de que la segunda activación (la del nibble 2) sea opcional: para unos comandos sí queremos que se ejecute, y para otros comandos no
 
+[20-controler-4bits-msg-3.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/20-controler-4bits-msg-3.ice)  
+[20-controler-4bits-msg-3-LCD-shield.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/20-controler-4bits-msg-3-LCD-shield.ice)  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-12.png)
 
 La lógica para determinar si el segundo nibble (de menor peso) se envía al LCD o no se resume en esta tabla de verdad. Aquí están todos los casos, donde `n1` es el nibble (n1=0: mayor peso, n1=1: menor peso) y `cmd` indica si es un comando normal (cmd=1) o por el contrario es uno de inicialización especial (cmd=0)
