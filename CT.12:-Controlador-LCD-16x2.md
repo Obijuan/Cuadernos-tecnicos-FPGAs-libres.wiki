@@ -742,6 +742,7 @@ Cuando se recibe el tic de `write` se registra el dato de `din[]` y la entrada `
 
 En este ejemplo usamos el controlador `LCD-write-open-8bits` para imprimir el mensaje `FPGAwars` en el LCD al apretar el pulsador `SW1`. Primero se realiza la inicialización y luego se imprime el mensaje
 
+([17-controler-8bits-msg-2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/17-controler-8bits-msg-2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-6.png)
 
 Además se ha sustituido el comando `0x0F` por `0x0C` para que el cursor ni parpadee ni sea visible. Este es el resultado en el LCD:
