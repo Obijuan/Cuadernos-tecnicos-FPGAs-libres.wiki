@@ -786,6 +786,7 @@ Iremos haciendo el controlador **incrementalmente**. Dado que tenemos **dos tipo
 Sin embargo, dado que no se envían los 4 comandos de inicialización, este ejemplo **SOLO FUNCIONA SI PREVIAMENTE HEMOS DEJADO EL LCD INICIALIZADO** (Por ejemplo cargando el ejemplo 15)
 
 ([18-controler-4bits-msg-1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/18-controler-4bits-msg-1.ice))  
+([18-controler-4bits-msg-1-LCD-shield.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/18-controler-4bits-msg-1-LCD-shield.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-open-8.png)
 
 Una vez ejecutado, esto es lo que vemos en el LCD (para ambos montajes):
