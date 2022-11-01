@@ -511,7 +511,6 @@ En este circuito se realiza la **inicialización completa**, de forma manual. Ha
 
 El primer comando es **Entry mode set**, para establecer el modo de funcionamiento del LCD al escribir un carácter: Mover el cursor a la derecha/izquierda, o bien desplazar la pantalla a derecha/izquierda
 
-([09_init-8bits-3.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/1-init/09_init-8bits-3.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-10.png)
 
 El otro comando a añadir es **CLS**, para **borrar la pantalla** y situar el cursor en su posición original
@@ -520,6 +519,7 @@ El otro comando a añadir es **CLS**, para **borrar la pantalla** y situar el cu
 
 El nuevo circuito es el mostrado en esta figura. Es el mismo que el del ejemplo 8, pero añadiendo los comandos **0x06** y **0x01**. 
 
+([09_init-8bits-3.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/1-init/09_init-8bits-3.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-12.png)
 
 Al apretar 7 veces el pulsador SW1 se completa la inicialización del LCD, con el cursor parpadeando en la primera posición. Las sucesivas presiones de SW1 imprimen una 'A'
