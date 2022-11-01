@@ -928,7 +928,7 @@ En este primer ejemplo se realiza un ciclo de lectura en el LCD, y se muestra en
 
 Como el funcionamiento es manual, cuando se apriete `SW1` para hacer la lectura, **BF estará a 0** (ya que habrán pasado más de 5ms desde la anterior escritura)
 
-El **pin DB7** se configura como **E/S** utilizando el bloque **InOut_right** de la [Colección iceIO](https://github.com/FPGAwars/iceIO/wiki). Se configura como **ENTRADA** cada vez que se emite un ciclo que sea de lectura (rw=1). El resto del tiempo estará configurado como **SALIDA**. El valor que sacamos cuendo no está en salida es **1**
+El **pin DB7** se configura como **E/S** utilizando el bloque **InOut_right** de la [Colección iceIO](https://github.com/FPGAwars/iceIO/wiki). Se configura como **ENTRADA** cada vez que se emite un ciclo que sea de lectura (rw=1). El resto del tiempo estará configurado como **SALIDA**. El valor que sacamos cuando no está en salida es **1**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-1.png)
 
