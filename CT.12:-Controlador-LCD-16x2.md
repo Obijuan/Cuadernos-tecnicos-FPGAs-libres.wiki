@@ -1012,6 +1012,7 @@ Está formado por el bloque `LCD-cycle-ns` al que se le ha añadido toda la **l�
 
 En este circuito de ejemplo se emiten **dos ciclos** de trabajo en el LCD, al apretar el pulsador `SW1`. El primero es de **escritura** y el segundo de **lectura**
 
+([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/24_controler-8bit-busy-03.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-9.png)
 
 Como son dos ciclos consecutivos, en el segundo el bit de busy está a 1. Los resultados los comprobamos con el **analizador lógico**:
