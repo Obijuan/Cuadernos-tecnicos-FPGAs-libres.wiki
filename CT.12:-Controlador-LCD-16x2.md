@@ -350,6 +350,7 @@ La **implementación** es la mostrada en el **ejemplo 3**
 
 En este ejemplo se prueba el bloque `LCD-cycle` con el analizador lógico, para una tarjeta Alhambra-II, que necesita 12 ciclos de reloj del sistema para generar 1µs
 
+([04_lcd_cycle-4.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/0-level-0/04_lcd_cycle-4.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-02.png)
 
 El cronograma generado es el mismo mostrado en los ejemplos anteriores
