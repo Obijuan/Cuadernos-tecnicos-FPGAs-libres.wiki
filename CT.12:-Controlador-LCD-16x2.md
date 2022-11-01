@@ -1061,7 +1061,7 @@ Se utiliza como máquina de ejemplo un **Delay** de dos ciclos. Esta máquina se
 
 Este bucle se mantiene hasta que se aprieta el pulsador `SW2` y el flag de busy se pone a 0. Entonces ahora el demultiplexor selecciona el otro camino y envía el tic hacia la **etiqueta DONE**, lo que provoca que se encienda el LED0 durante 1 segundo.  Ahora la máquina ya no se está ejecutando en bucle
 
-## Ejemplo 27: Esperando que el busy flag sea 0
+### Ejemplo 27: Esperando que el busy flag sea 0
 
 En este ejemplo emitimos **dos ciclos** en el LCD. El primero es de **escritura**. Se envía el comando `CLS`. Y a continuación se hace un **ciclo de lectura**. Mientras que el flag de busy sea 1, es decir, mientras el LCD esté ocupado ejecutando el comando CLS, se siguen realizando ciclos de lectura
 
