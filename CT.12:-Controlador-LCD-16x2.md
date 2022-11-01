@@ -265,6 +265,7 @@ Dado que estamos haciendo una implementación para la placa **Alhambra-II**, sab
 
 En este ejemplo se genera la señal `E` y se saca por un pin para medirlo con el analizador lógico. Además, se han añadido las señales de `busy` y `done`
 
+([01_lcd_cycle-1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/level-0/01_lcd_cycle-1.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-10.png)
 
 La señal `busy` nos indica que actualmente se está realizando un ciclo (de lectura o escritura) y que por tanto no se puede comenzar otro hasta que no finalice el actual. La señal `done` emite un tic cuando este ciclo ha finalizado. La señal de `start` la genera el usuario al apretar el pulsador `SW1`. La medimos también con el analizador lógico ya que es la señal que nos indica el **comienzo del ciclo**
