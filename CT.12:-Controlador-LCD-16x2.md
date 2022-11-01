@@ -1210,6 +1210,7 @@ Esto es lo que aparece en el LCD al apretar el pulsador `sw1`
 
 Partimos del ejemplo 32 y sacamos por los pines DD0-DD5 las señales que queremos medir con el **analizador lógico**
 
+([33_controler-8bit-busy-11.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/33_controler-8bit-busy-11.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-29.png)
 
 Esto es lo que obtenemos con el **PulseView**:
