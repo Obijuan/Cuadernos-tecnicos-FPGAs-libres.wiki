@@ -1046,7 +1046,7 @@ Este ejemplo hace **exactamente lo mismo que el 24**, pero se usa el **bloque LC
 ([25_controler-8bit-busy-04.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/25_controler-8bit-busy-04.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-12.png)
 
-## Ejemplo 26: Circuito de repetición condicional de una acción
+### Ejemplo 26: Circuito de repetición condicional de una acción
 
 El siguiente **comportamiento** a implementar en nuestro controlador es el de **leer el flag de busy** del LCD y **esperar hasta que se ponga a 0**, es decir, **esperar hasta que el LCD termine de ejecutar la acción anterior**
 
@@ -1054,6 +1054,7 @@ Esto lo implementamos mediante un **bucle espacial**: Hay un tic que recorre una
 
 Este principio lo entendemos mejor en el siguiente **circuito de ejemplo**, que se puede probar con pulsadores y LEDs (sin LCD y sin analizador lógico)
 
+([26_loop_example.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/26_loop_example.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-13.png)
 
 Se utiliza como máquina de ejemplo un **Delay** de dos ciclos. Esta máquina se arranca al apretar el pulsador `SW1`. También se pone a 1 el Flag de Busy (Biestable RS). Un **demultiplexor** es el encargado de seleccionar lo que se debe hacer en función del estado del **Flag de busy**: Si este flag está a 1, el tic de `done` de la máquina se vuelve a meter por `start`, haciendo un **bucle espacial**
