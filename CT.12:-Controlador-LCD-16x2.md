@@ -288,6 +288,7 @@ Otra implementación similar es utilizar **4 bloques de retraso de 250ns**, que 
 
 El valor del cable `n` indica el **número de slot**. Según el valor de `n`, generamos la salida correspondiente. Así, queremos que en los **slots 1** y **2** la señal `E` esté a 1, y en los **slots 0** y **3** (inicial y final) esté a 0
 
+([02_lcd_cycle-2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/level-0/02_lcd_cycle-2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-12.png)
 
 Además, al final del Slot 2 se genera un tic en la señal `dwn` (down) para indicar que viene el **flanco de bajada** del pulso `E`. Este tic lo usaremos en los **ciclos de lectura**
