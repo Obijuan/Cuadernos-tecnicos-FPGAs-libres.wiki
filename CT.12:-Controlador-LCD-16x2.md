@@ -1183,7 +1183,7 @@ Ahora al apretar el pulsador (tras un reset) se inicializa, se borra la pantalla
 
 **¡Nuestro controlador funciona!** Tanto con comandos de inicialización como con comandos normales
 
-## Bloque LCD-write-busy-8-bits  
+### Bloque LCD-write-busy-8-bits  
 
 En esta figura se muestran todos los pines del bloque `LCD-write-busy-8bits`
 
@@ -1195,7 +1195,7 @@ ESta es la implementación del bloque:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-27.png)
 
-## Ejemplo 32: Probando el bloque LCD-write-busy-8-bits
+### Ejemplo 32: Probando el bloque LCD-write-busy-8-bits
 
 En este ejemplo se inicializa el LCD y se imprime el mensaje `LCD-write-busy8` al apretar el pulsador SW1. Los 4 primeros comandos son de inicialización, por lo que `cmd` se pone a 0. El resto de comandos son normales, y `cmd` se pone a 1
 
@@ -1206,7 +1206,7 @@ Esto es lo que aparece en el LCD al apretar el pulsador `sw1`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-30.png)
 
-## Ejemplo 33: Midiendo el controlador LCD-write-busy-8-bits
+### Ejemplo 33: Midiendo el controlador LCD-write-busy-8-bits
 
 Partimos del ejemplo 32 y sacamos por los pines DD0-DD5 las señales que queremos medir con el **analizador lógico**
 
