@@ -425,6 +425,8 @@ El **controlador más sencillo** de nivel 1 es el de **bucle abierto** e **inter
 
 # Inicialización del LCD
 
+La Inicialización del LCD se hace en los **controladores de nivel 2**, sin embargo, en esta sección vamos a aprender a inicializarlo para probar los controladores de nivel 1
+
 El LCD, una vez alimentado, hay que inicializarlo para poder usarlo. Esto se hace enviando una serie de **comandos**. Dado que inicialmente el LCD puede funcionar con una interfaz de 8 ó 4 bits, los 3 primeros comandos son especiales: Hay que escribir el **valor 0x3** en los 4 bits de mayor peso del LCD
 
 Los detalles se encuentran en las **figuras 23** y **24** de la hoja de datos, en las **páginas 45** y **46**
