@@ -587,6 +587,8 @@ La inicialización a 4 bits comienza de la misma manera que con 8: Se envía tre
 
 A partir de este momento el resto de comandos hay que enviarlos en grupos de **dos nibbles**, mandando primero el nibble de mayor peso. El primer comando es el de configurar el LCD a 2 líneas: `0x28`. Luego se envía el que enciende la pantalla, activa el cursor y activa el parpadeo: `0x0F`
 
+([12_init-4bits-LCD-shield.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/1-init/12_init-4bits-LCD-shield.ice))  
+([12_init-4bits-1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/1-init/12_init-4bits-1.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/init-18-ejemplo-12.png)
 
 Tras pulsar el botón SW1 8 veces se puede ver el cursor parpadeando. Esto funciona para los **dos montajes**:
