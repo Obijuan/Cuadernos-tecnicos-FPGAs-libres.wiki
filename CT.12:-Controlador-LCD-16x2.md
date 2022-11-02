@@ -1327,6 +1327,7 @@ El siguiente paso es realizar las esperas necesarias según el tipo de comando:
 
 En este circuito de ejemplo se imprime una "A" en el LCD (Si es que previamente estaba incializado), y se espera a que BF sea 0: La inicialización se puede realizar previamente cargando el ejemplo 19
 
+([39_controler-4bit-busy-06.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/39_controler-4bit-busy-06.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-46.png)
 
 Este es el resultado visto con el **analizador lógico**
