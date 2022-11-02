@@ -1297,7 +1297,7 @@ Es el mismo ejemplo 36, pero usando el bloque LCD-io-4-bits
 
 Los resultados son los mismos que el ejempo 36
 
-## El bloque LCD-cycle-rw-4-bits
+### El bloque LCD-cycle-rw-4-bits
 
 El bloque **LCD-cycle-rw-4-bits** nos permite emitir ciclos de escritura o bien ciclos de lectura. En el caso de la lectura se lee el **flag de busy**
 
@@ -1307,7 +1307,7 @@ La salida `n` indica el nibble a enviar en cada momento: Bien el de mayor peso o
 
 (Implementación)
 
-## Ejemplo 38: Probando el bloque LCD-cycle-rw-4-bits
+### Ejemplo 38: Probando el bloque LCD-cycle-rw-4-bits
 
 Este es el mismo ejemplo que el 36 y 37, pero usando el bloque **LCD-cycle-rw-4-bits**
 
@@ -1315,7 +1315,7 @@ Este es el mismo ejemplo que el 36 y 37, pero usando el bloque **LCD-cycle-rw-4-
 
 Los resultados son los mismos
 
-## Ejemplo 39: Añadiendo retardos y esperas
+### Ejemplo 39: Añadiendo retardos y esperas
 
 El siguiente paso es realizar las esperas necesarias según el tipo de comando:
 
@@ -1334,7 +1334,7 @@ Este es el resultado visto con el **analizador lógico**
 
 Se comprueba cómo tras efectuarse la escritura, comienza la lectura y el flag de busy se pone a 1. Se continúa leyendo el flag de busy hasta que se pone a 0
 
-## El bloque LCD-wait-4-bits
+### El bloque LCD-wait-4-bits
 
 El bloque **LCD-wait-4-bits** es similar al de 8 bits: Se encarga de las temporizaciones. Tiene las mismas señales de entrada y salida que el de 8 bits, pero el de 4 bits tiene la salida `n` que indica el nibble actual: 0 (de mayor peso) y 1 (de menor peso)
 
@@ -1342,13 +1342,13 @@ El bloque **LCD-wait-4-bits** es similar al de 8 bits: Se encarga de las tempori
 
 (Implementación)
 
-## Ejemplo 40: Probando el bloque LCD-wait-4-bits
+### Ejemplo 40: Probando el bloque LCD-wait-4-bits
 
 Este es el mismo ejemplo que los anteriores, pero usando el bloque **LCD-wait-4-bits**. Se escribe una "A" en el LCD (pero es necesario que se haya inicializado anteriormente el LCD) y luego se espera a que la señal de busy se ponga a 0
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-49.png)
 
-## Ejemplo 41: Implementando el controlador (I): Inicialización e impresión de A (Manual)
+### Ejemplo 41: Implementando el controlador (I): Inicialización e impresión de A (Manual)
 
 En este ejemplo se **inicializa el controlador**, y se imprime el carácter `A` con cada pulsación del botón `SW1`. En los **comandos normales**, primero se hace una lectura hasta que el bit de busy es 0, y luego la escritura del comando/dato. En los **comandos de inicialización** sólo se hace la escritura
 
@@ -1380,7 +1380,7 @@ Posteriores pulsaciones de `SW1` harán que aparezcan más caracteres `A`  (Uno 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-56.png)
 
-## Ejemplo 42: Implementando el controlador (II): Inicialización e impresión de A (Automática)
+### Ejemplo 42: Implementando el controlador (II): Inicialización e impresión de A (Automática)
 
 El siguiente paso es hacer que se envían automáticamente todos los comandos, de inicialización, configuración e impresión, uno detrás de otro para comprobar que funciona bien a la máxima velocidad
 
@@ -1406,13 +1406,13 @@ Si se aprieta una vez más, sin haber apretado el reset previamente, aparecerán
 
 Sucesivas pulsación de `SW1` añaden grupos de 8 `A`s
 
-## Bloque LCD-write-busy-4-bits
+### Bloque LCD-write-busy-4-bits
 
 El bloque `LCD-write-busy-4-bits` es igual al de 8-bits. Las señales son las mismas excepto `dout` que ahora es de 4-bits en vez de 8 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-61.png)
 
-## Ejemplo 43: Probando el bloque LCD-write-busy-4-bits
+### Ejemplo 43: Probando el bloque LCD-write-busy-4-bits
 
 En este ejemplo se inicializa el LCD y se imprime la cadena `LCD-write-busy4`
 
