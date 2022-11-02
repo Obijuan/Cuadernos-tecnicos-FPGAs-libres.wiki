@@ -1346,6 +1346,7 @@ El bloque **LCD-wait-4-bits** es similar al de 8 bits: Se encarga de las tempori
 
 Este es el mismo ejemplo que los anteriores, pero usando el bloque **LCD-wait-4-bits**. Se escribe una "A" en el LCD (pero es necesario que se haya inicializado anteriormente el LCD) y luego se espera a que la señal de busy se ponga a 0
 
+([40_controler-4bit-busy-07.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/40_controler-4bit-busy-07.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-49.png)
 
 ### Ejemplo 41: Implementando el controlador (I): Inicialización e impresión de A (Manual)
