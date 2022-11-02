@@ -1235,6 +1235,7 @@ El primer problema a resolver es el de **emitir dos ciclos** seguidos para un **
 
 En este ejemplo se generan uno o dos ciclos en `E` según el tipo de comando. Si es un comando normal (`cmd`=1), se generan dos ciclos (y se multiplexa el dato). Si es un comando de inicialización (`cmd`=0) sólo se emite uno (y sólo se envía el byte de mayor peso del dato)
 
+([34_controler-4bit-busy-01.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/34_controler-4bit-busy-01.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-33.png)
 
 Esto es lo que sucede cuando se emite un comando normal: Aparecen los dos pulsos en `E`
