@@ -1419,6 +1419,7 @@ El bloque `LCD-write-busy-4-bits` es igual al de 8-bits. Las señales son las mi
 
 En este ejemplo se inicializa el LCD y se imprime la cadena `LCD-write-busy4`
 
+([43_controler-4bit-busy-10.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/43_controler-4bit-busy-10.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-62.png)  
 
 Esta es la lectura en el analizador. Los 22 comandos se ejecutan en un total de **21.870ms**
