@@ -1355,6 +1355,7 @@ En este ejemplo se **inicializa el controlador**, y se imprime el carácter `A` 
 
 En total se envían **8 comandos**. Los 4 primeros son de **inicialización** (La señal `cmd` está a 0). Los 4 siguientes son de **configuración** (`cmd` está a 1 pero `rs` es 0). Y el último es un **comando de impresión** (`cmd`=1, `rs`=1)
  
+([41_controler-4bit-busy-08.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/41_controler-4bit-busy-08.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-50.png)  
 
 Esto es lo que se ve en el analizador lógico cuando se envían los **comandos de inicialización** (los 4 primeros):
