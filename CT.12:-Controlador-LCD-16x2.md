@@ -1292,6 +1292,7 @@ El bloque **LCD-io-4-bits** es el que configura el pin DB7 como Entrada o salida
 
 Es el mismo ejemplo 36, pero usando el bloque LCD-io-4-bits
 
+([37_controler-4bit-busy-04.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/37_controler-4bit-busy-04.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-43.png)  
 
 Los resultados son los mismos que el ejempo 36
