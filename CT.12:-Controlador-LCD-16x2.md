@@ -1388,6 +1388,7 @@ El siguiente paso es hacer que se envían automáticamente todos los comandos, d
 
 Basta con ampliar el ejemplo 41 añadiendo una máquina de contar de 8
 
+([42_controler-4bit-busy-09.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/42_controler-4bit-busy-09.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-57.png)
 
 Ahora podemos ver todo lo que pasa en esta captura. Primero se ven los **4 comandos de inicialización** (que duran 5ms). Luego el resto de comandos. El tiempo total que tarda es de **21.408ms**
