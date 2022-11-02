@@ -1271,6 +1271,7 @@ El siguiente problema a resolver es el de realizar **la escritura de un dato en 
 
 En este circuito se realizan dos ciclos. El primero es de escritura (del carácter "A") y el segundo de lectura. El flag de busy se lee y se muestran por el LED7
 
+([36_controler-4bit-busy-03.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/2-level-1/36_controler-4bit-busy-03.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-39.png)
 
 Esto es lo que se ve en el **analizador lógico**:
@@ -1281,7 +1282,7 @@ Si ahora se vuelve a apretar `SW1`, se realizan dos ciclos de lectura. Ahora el 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-write-controller-busy-41.png)
 
-## El bloque LCD-io-4-bits
+### El bloque LCD-io-4-bits
 
 El bloque **LCD-io-4-bits** es el que configura el pin DB7 como Entrada o salida
 
