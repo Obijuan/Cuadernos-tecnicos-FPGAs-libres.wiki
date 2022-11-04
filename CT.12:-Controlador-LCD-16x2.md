@@ -1920,6 +1920,7 @@ Cuando se mezclan datos a imprimir junto a comandos, resulta útil utilizar una 
 
 Utilizando una **Máquina de contar** se recorre esta memoria y se escriben los contenidos en el LCD
 
+([63_example-05-memory-string.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/4-Examples/63_example-05-memory-string.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-33.png)  
 
 Al arrancar el circuito se imprime automáticamente el mensaje:
