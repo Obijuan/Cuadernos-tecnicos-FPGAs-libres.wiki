@@ -2246,6 +2246,7 @@ Este es el contenido de la memoria:
 
 Mismo ejemplo que el 69, pero para la LCD-Shield:
 
+([70_example-07-user-chars-LCD-Shield.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/4-Examples/70_example-07-user-chars-LCD-Shield.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-34.png)
 
 Esto es lo que aparece en el LCD:
