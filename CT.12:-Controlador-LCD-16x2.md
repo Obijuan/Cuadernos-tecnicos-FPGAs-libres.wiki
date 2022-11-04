@@ -2120,6 +2120,7 @@ Este es el contenido de la memoria, en el que se definen los dos caracteres (0 y
 
 Mismo ejemplo, pero para la **LCD-Shield**:
 
+([68_example-06-switch-on-off-LCD-Shield.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/4-Examples/68_example-06-switch-on-off-LCD-Shield.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-30.png)
 
 Esto es lo que aparece en el LCD:
