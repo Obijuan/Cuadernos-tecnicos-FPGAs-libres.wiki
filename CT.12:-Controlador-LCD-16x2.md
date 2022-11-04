@@ -1822,9 +1822,9 @@ Cuando la máquina de contar termina (n=3), se activa la señal `rst` que inicia
 
 ## Ejemplo 58: Impresión de "HOLA" con el pulsador (LCD-shield)
 
-Este es el mismo ejemplo anterior, pero para la **LCD-shield**
-([58_example-02-print-HOLA-button-LCD-shield.ice)](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/4-Examples/58_example-02-print-HOLA-button-LCD-shield.ice))  
+Este es el mismo ejemplo anterior, pero para la **LCD-shield**  
 
+([58_example-02-print-HOLA-button-LCD-shield.ice)](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/4-Examples/58_example-02-print-HOLA-button-LCD-shield.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-08.png)  
 
 Y esto es lo que aparece en el LCD al apretar el pulsador `SW1`
