@@ -1479,6 +1479,7 @@ Definimos **Comandos de inicialización** como aquellos que se tienen que enviar
 
 En este circuito se envían los 4 comandos de inicialización para un display con interfaz de 4 bits. El envío se realiza cuando se aprieta el pulsador `SW1`. El display se pondrá en blanco (o si ya lo teníamos inicializado se quedará como está).
 
+([44_controller-4bit-busy-01-init.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/3-level-2/44_controller-4bit-busy-01-init.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-03.png)
 
 Al apretar el pulsador `SW1` se arranca la máquina de contar que direcciona la memoria de comandos. Empieza con el primer comando. Los 4 comandos se envían secuencialmente al controlador. Cada vez que se ejecuta uno, se aciva la señal `next` que hace que la máquina de contar se incremente para apuntar al siguiente comando
