@@ -29,6 +29,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 
 | Numero  |  Título |
 |---|-----------------------------------------------|
+|   | Buses                                         |
 |   | [Señales de sincronismo y temporización](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CTx:-Se%C3%B1ales-de-sincronismos-y-temporizaci%C3%B3n)        |
 |   | [Transmisión serie](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Transmisi%C3%B3n-serie-(TX)) |  
 |   | [Tarjeta ColorLight 5A-75B V8.0](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Tarjeta-ColorLight-5A-75B-V8.0) |
