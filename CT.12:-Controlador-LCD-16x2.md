@@ -1961,6 +1961,7 @@ Este es el contenido de la memoria:
 
 Este es el circuito para la **LCD-Shield**
 
+([64_example-05-memory-string-LCD-Shield.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/4-Examples/64_example-05-memory-string-LCD-Shield.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-35.png)
 
 Y esto es lo que aparece en el LCD:
