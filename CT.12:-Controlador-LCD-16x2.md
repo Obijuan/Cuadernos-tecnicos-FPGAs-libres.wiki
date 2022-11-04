@@ -1572,6 +1572,7 @@ Para realizar toda esta parte de la inicialización, **encapsulamos** la tabla c
 
 En este ejemplo es similar al 46, pero usando el bloque `LCD-config`. El circuito queda mucho más compacto y fácil de entender
 
+([47_controller-4bit-busy-04-config.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/3-level-2/47_controller-4bit-busy-04-config.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-12.png)  
 
 ### Ejemplo 48: Inicialización automática
