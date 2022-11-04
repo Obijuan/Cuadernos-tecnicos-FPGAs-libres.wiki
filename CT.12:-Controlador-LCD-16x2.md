@@ -1754,6 +1754,7 @@ La señal `cmd` proveniente del bloque **LCD-config** no se usa, ya que todos lo
 
 Este es el **circuito de referencia**
 
+([54_controller-8bit-open-01-measure.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/3-level-2/54_controller-8bit-open-01-measure.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-31.png)
 
 Y esta es la medición con el **Analizador lógico**
