@@ -1905,6 +1905,7 @@ Al arrancar se muestra el estado de ambos pulsadores: "0-0", ya que no están pu
 
 Mismo ejemplo pero para la **LCD-Shield**
 
+([62_example-04-Display-2xBIT-LCD-Shield.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/4-Examples/62_example-04-Display-2xBIT-LCD-Shield.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-20.png)  
 
 Y esto es lo que se ve en el LCD:
