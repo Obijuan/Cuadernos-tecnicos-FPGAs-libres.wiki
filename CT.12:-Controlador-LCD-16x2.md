@@ -2040,6 +2040,7 @@ Una vez enviados todos los datos a la CGRAM (correspondientes a los caracteres q
 
 En este ejemplo se define el **carácter 0** (el monigote de la figura del apartado anterior) y luego se imprimen un par de ellos, separados por un espacio
 
+([4-Examples/65_example-05-user-chars.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/4-Examples/65_example-05-user-chars.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-24.png)
 
 El circuito es el mismo que el del ejemplo 63: Se envían los comandos/datos almacenados en la memoria. Pero ahora el contenido de la memoria es diferente:
