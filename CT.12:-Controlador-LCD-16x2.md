@@ -1581,6 +1581,7 @@ El siguiente problema a resolver es el de la inicialización automática del con
 
 Por ello basta con introducir un **temporizador de 15ms**, activado por el componente **start** (tic inicial en el ciclo 0)
 
+([48_controller-4bit-busy-05-init-auto.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/3-level-2/48_controller-4bit-busy-05-init-auto.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-13.png)
 
 Para medirlo con el **analizador lógico**, dado que ahora hay que hacer primero un reset, nos sincronizamos con el **flanco de bajada** de la señal `tic_ini`, que indica que la FPGA se ha inicializado
