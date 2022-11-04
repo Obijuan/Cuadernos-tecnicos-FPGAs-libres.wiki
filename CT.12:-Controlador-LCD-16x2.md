@@ -1798,6 +1798,7 @@ Este es el resultado cuando se aprieta el pulsador 10 veces (Aparecen 10 `A`s)
 
 Este es el mismo ejemplo que el 55, pero para la **LCD-Shield**
 
+([56_example-01-print-A-button-LCD-shield.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/4-Examples/56_example-01-print-A-button-LCD-shield.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-04.png)
 
 Esto es lo que se muestra en el LCD al apretar 10 veces el pulsador `SW1`
