@@ -1473,7 +1473,7 @@ De esta manera, el usuario se olvida de la inicialización y se centra en enviar
 
 Si no se indica lo contrario, usaremos por defecto el controlador **LCD-Controller-busy-4-bits**: El controlador en bucle cerrado con interfaz de 4 bits
 
-El **primer problema a resolver** es el de añadir un circuito para que se envién todos los **comandos de inicialización**. Esto ya lo hemos hecho antes en otros ejemplos. Pero ahora lo sistematizaremos
+El **primer problema a resolver** es el de añadir un circuito para que se envíen todos los **comandos de inicialización**. Esto ya lo hemos hecho antes en otros ejemplos. Pero ahora lo sistematizaremos
 
 Definimos **Comandos de inicialización** como aquellos que se tienen que enviar nada más encender el LCD para que se quede configurado con la interfaz de datos elegida (8 ó 4 bits). Tienen unas restricciones de tiempo diferentes al resto de comandos. Los diferenciamos con la señal `cmd` que tiene que estar a **0**
 
