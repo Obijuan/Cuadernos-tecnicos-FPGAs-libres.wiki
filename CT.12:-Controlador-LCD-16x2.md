@@ -1614,6 +1614,7 @@ Una vez completada la inicialización, `busy_ini` será siempre **0**, por lo qu
 
 Es es **el circuito más sencillo** para probar el LCD: Tras la inicialización del LCD se imprime el carácter `A`
 
+([49_controller-4bit-busy-06-test.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/3-level-2/49_controller-4bit-busy-06-test.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-16.png)
 
 Al hacer reset (o encender el circuito) se inicializa el LCD. Tras ello se emite un tic por `init_done`, que se introduce otra vez por `write`, lo que provoca que se imprima el carácter `A` (Y a su derecha estará el cursor parpadeando)
