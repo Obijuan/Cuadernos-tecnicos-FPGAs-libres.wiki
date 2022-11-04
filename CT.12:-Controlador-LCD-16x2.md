@@ -1436,7 +1436,7 @@ En esta figura se muestra el aspecto de los **4 controladores de nivel 2**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-01.png)
 
-Los 4 controladores **tienen la misma interfaz**: los pines de entrada/salida son los mismos para todos excepto el pin `dout` que dependen del interfaz del LCD (4 ú 8 bits)
+Los 4 controladores **tienen la misma interfaz**: los pines de entrada/salida son los mismos para todos excepto el pin `dout` que dependen del interfaz del LCD (4 u 8 bits)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-02.png)
 
