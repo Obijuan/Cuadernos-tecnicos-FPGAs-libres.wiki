@@ -1711,6 +1711,7 @@ La instrucción que **configura el cursor** está en la **dirección 4**, a dife
 
 Este es el **circuito de referencia**
 
+([53_controller-8bit-busy-01-measure.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/3-level-2/53_controller-8bit-busy-01-measure.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-27.png)
 
 Y esta es la medición con el **Analizador lógico**
