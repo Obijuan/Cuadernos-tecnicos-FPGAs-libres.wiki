@@ -1894,6 +1894,7 @@ Al apretar el pulsador `SW1` aparece un **1**:
 
 En este ejemplo se muestran en el LCD el estado de ambos pulsadores `SW1` y `SW2`. En cada ciclo se hacen 4 escrituras en el LCD. Primero el comando `LOCATE`, luego el estado del pulsador `SW1`, el carácter separador `-` y por último el estado del pulsador `SW2`
 
+([61_example-04-Display-2xBIT.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/4-Examples/61_example-04-Display-2xBIT.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-18.png)  
 
 Al arrancar se muestra el estado de ambos pulsadores: "0-0", ya que no están pulsados. Pulsando cada uno de ellos, de forma independiente, se muestra el estado en el LCD. Por ejemplo, si se pulsa `SW2` se verá: "0-1". En esta figura se muestran los 4 estados
