@@ -1504,6 +1504,7 @@ Nuestros controladores de nivel 2 usarán 3 comandos de configuración:
 
 En este circuito de ejemplo se hace la inicialización y la configuración. Para distinguir entre ambos tipos de comandos se utiliza un comparador: Los 4 primeros comandos de la memoria son de inicialización, y los 3 restantes de configuración. Ahora la señal `cmd` no es constante. Vale 0 inicialmente y luego se pone a 1
 
+([45_controller-4bit-busy-02-init.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/3-level-2/45_controller-4bit-busy-02-init.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-05.png)
 
 Ahora, al apretar el pulsador `sw1`, veremos en el LCD que aparece el cursor en la primera posición, parpadeando
