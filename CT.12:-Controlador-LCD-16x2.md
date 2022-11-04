@@ -1879,6 +1879,7 @@ Y al soltarlo otra vez se verá el **0**
 
 Este es el mismo ejemplo pero para la LCD-Shield
 
+([60_example-03-Display-BIT-LCD-shield.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/4-Examples/60_example-03-Display-BIT-LCD-shield.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-15.png)
 
 Al ejecutarlo se muestra un **0** en la posición superior izquierda
