@@ -2071,6 +2071,7 @@ Nos aparecen los dos monigotes 😎️
 
 Este es el mismo ejemplo pero para la **LCD-Shield**:
 
+([66_example-05-user-chars-LCD-Shield.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/4-Examples/66_example-05-user-chars-LCD-Shield.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-27.png)
 
 Y esto es lo que sale en el LCD  
