@@ -1659,6 +1659,7 @@ La implementación es similar a la del controlador LCD-controller-busy-4-bits, p
 
 Usamos el **mismo ejemplo de referencia** para probar el controlador, y medirlo: Un ejemplo `hola mundo` que inicializa el LCD e imprime el carácter `A`
 
+([51_controller-4bit-open-01-measure.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/3-level-2/51_controller-4bit-open-01-measure.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-22.png)
 
 Esta es la medición con el **Analizador**:
