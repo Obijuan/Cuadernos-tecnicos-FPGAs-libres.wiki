@@ -1539,6 +1539,7 @@ Este mapeo se implementa fácilmente con un **comparador** y un **multiplexor**.
 
 Este es el circuito:
 
+([46_controller-4bit-busy-03-init.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/3-level-2/46_controller-4bit-busy-03-init.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-controller-08.png)
 
 El **contenido de la memoria** es el mismo que en el ejemplo anterior:
