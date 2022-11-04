@@ -1787,6 +1787,7 @@ Ahora que ya tenemos todos los controladores listos, vamos a usarlos para hacer 
 
 El LCD se inicializa y se sitúa el cursor en la parte superior izquierda (sin parpadeo). Cada vez que se aprieta el pulsador `SW1` se imprime una `A`
 
+([55_example-01-print-A-button.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/4-Examples/55_example-01-print-A-button.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-01.png)
 
 Este es el resultado cuando se aprieta el pulsador 10 veces (Aparecen 10 `A`s)
