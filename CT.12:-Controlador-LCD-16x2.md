@@ -2084,6 +2084,7 @@ Este ejemplo es similar al del ejemplo 59: Mostrar el estado del pulsador `SW1` 
 
 Por ello, es necesario **combinar 2 circuitos**: uno que **defina** los nuevos caracteres, y otro que haga constantemente **el pintado** en el LCD del estado del pulsador. En el circuito está dividido en **2 fases**: La fase de definición (fase 1) y la fase de pintado (fase 2)
 
+([67_example-06-switch-on-off.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/4-Examples/67_example-06-switch-on-off.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-28.png)  
 
 Para cada fase se usa una **Máquina de contar** conectada al controlador del LCD. Esta conexión está controlada por unos multiplexores, de forma que durante la fase 1, se conecta la máquina 1. Y durante la fase 2, la máquina 2. Se utiliza la señal `busy1` de la máquina uno para indicar en qué fase estamos
