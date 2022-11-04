@@ -2131,6 +2131,7 @@ Esto es lo que aparece en el LCD:
 
 Es el ejemplo 1 de la [colección iceCrystal](https://github.com/cavearr/icecrystal), pero migrado al nuevo controlador. Se imprimen las palabras `FPGA-WARS#` junto a un logo formado por 8 caracteres creados por el usuario
 
+([69_example-07-user-chars.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/4-Examples/69_example-07-user-chars.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/LCD-example-32.png)  
 
 Esto es lo que se muestra en el LCD:  
