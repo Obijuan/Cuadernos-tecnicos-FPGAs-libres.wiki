@@ -4,11 +4,6 @@
 
 Estudiaremos los **fundamentos de las señales del sistema**: las que funcionan con el reloj del sistema y que son muy rápidas. Aprenderemos a  **generarlas**, **retrasarlas**, **combinarlas** mediante las operaciones básicas y a **visualizarlas** en los LEDs con el **LEDOscopio**. Los conceptos mostrados serán de gran ayuda para comprender los cuadernos técnicos más avanzados
 
-# Vídeos
-
-### Vídeo 1: TODO
-TODO
-
 # Icestudio
 
 Todos los ejemplos se han probado con **Icestudio 0.9.2w202205241105**. Usa esta versión o superior
