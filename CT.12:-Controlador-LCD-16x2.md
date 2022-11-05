@@ -4,6 +4,19 @@
 
 Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de dos filas de 16 caracteres. Creación del controlador de bajo nivel desde cero
 
+# Icestudio
+
+Todos los ejemplos se han probado con **Icestudio 0.9.2w202208260408**. Usa esta versión o superior
+
+# Colecciones
+
+* [iceLCD](https://github.com/FPGAwars/iceLCD): Colección para este cuaderno técnico, con todos los bloques controladores del LCD y sus sub-bloques. Descargar e instalar. Usa esta versión o superior
+* [iceSignals](https://github.com/FPGAwars/iceSignals): Bloques de temporización usados para la construcción de los controladores del LCD
+
+# Ejemplos 
+
+Todos los **ejemplos** de este cuaderno técnico están accesibles en [su repositorio en github](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT12-LCD_16x2/Examples) 
+
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
