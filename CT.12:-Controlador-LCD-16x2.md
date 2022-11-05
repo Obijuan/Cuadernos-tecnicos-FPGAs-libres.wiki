@@ -1970,7 +1970,7 @@ Y esto es lo que aparece en el LCD:
 
 ## El script de python Text2Mem
 
-Para generar fácilmente el contenido de la memoria, con las cadenas a imprimir en el LCD, podemos usar el script `Text2Mem.py`
+Para generar fácilmente el contenido de la memoria, con las cadenas a imprimir en el LCD, podemos usar el script [Test2Mem.py](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Examples/4-Examples/Test2Mem.py)
 
 ```python
 #!/usr/bin/python
