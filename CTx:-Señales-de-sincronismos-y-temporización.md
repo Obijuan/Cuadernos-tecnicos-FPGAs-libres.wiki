@@ -48,6 +48,10 @@ Para **caracterizar** estas señales necesitamos conocer el **periodo** (T), la 
 
 (Dibujo de todos los parḿetros)
 
+# Log
+
+## Lunes, Nov-7-2022  
+
 TODO
 
 
