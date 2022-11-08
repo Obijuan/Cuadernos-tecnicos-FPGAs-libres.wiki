@@ -52,7 +52,11 @@ Para **caracterizar** estas señales necesitamos conocer el **periodo** (T), la 
 
 ## Lunes, Nov-7-2022  
 
-TODO
+Ficheros 01-Periodica-T2-01.ice - 04. Pruebas preliminares
+
+## Martes, Nov-8-2022
+
+
 
 
   
