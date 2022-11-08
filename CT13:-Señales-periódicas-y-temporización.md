@@ -56,7 +56,21 @@ Ficheros 01-Periodica-T2-01.ice - 04. Pruebas preliminares
 
 ## Martes, Nov-8-2022
 
+Para generar un retardo de 1seg exacto necesitamos generar una señal de periodo 12_000_000 ciclos
 
+Los cálculos en python serían:
 
+```python
+import math
+math.ceil(math.log2(12_000_000))
+```
+Necesitamos 24 bits
+
+Hay que hacer un bloque de temporización de **24 bits** (al menos):  Sys-delay-xN-24-bits
+
+Pero para ello hay que crear los siguientes componentes:
+* Reg-rst-24: Registro de 24 bits, con reset
+* Comp2-24: Comparador de 24 bits
+* Inc1-24: Incrementador de 24 bits
 
   
