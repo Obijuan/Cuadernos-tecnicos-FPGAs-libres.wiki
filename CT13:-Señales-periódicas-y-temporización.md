@@ -77,4 +77,5 @@ Pero para ello hay que crear los siguientes componentes:
 
 En vez de un bloque de temporización de 24 bits, voy a implementar uno de 32 bits: Sys-Delay-xN-32-bits. Iré creando todos los sub-componentes necesarios
 
-  
+ * **Display-reg-32-LEDS.ice**: Mostrar un valor de 32 bits en los LEDs, para depurar
+
