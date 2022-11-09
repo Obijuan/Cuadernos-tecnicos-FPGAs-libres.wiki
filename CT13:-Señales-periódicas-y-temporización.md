@@ -80,17 +80,17 @@ En vez de un bloque de temporización de 24 bits, voy a implementar uno de 32 bi
  * **Display-reg-32-LEDS.ice**: Mostrar un valor de 32 bits en los LEDs, para depurar
 
 Lo primero a implementar es el registro del sistema de 32 bits: OK!
--[x] Sys-reg-32bits 
+- [x] Sys-reg-32bits 
 
 El siguiente es el Sys-reg-rst-32
 
--[x] Sys-reg-rst-32-bits
+- [x] Sys-reg-rst-32-bits
 
 Ahora toca el Reg-rst-32-bits. Estos son todos los bloques que hay que implementar
 
--[ ] Reg-rst-32-bits
--[ ] Counter-M-rst-32-bits
--[ ] Sys-Delay-xN-32-bits
+- [ ] Reg-rst-32-bits  
+- [ ] Counter-M-rst-32-bits  
+- [ ] Sys-Delay-xN-32-bits  
 
 
 
