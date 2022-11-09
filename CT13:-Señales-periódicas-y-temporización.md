@@ -89,7 +89,7 @@ El siguiente es el Sys-reg-rst-32
 Ahora toca el Reg-rst-32-bits. Estos son todos los bloques que hay que implementar
 
 - [x] Reg-32-bits
-- [ ] Reg-rst-32-bits  
+- [x] Reg-rst-32-bits  
 - [ ] Counter-M-rst-32-bits  
 - [ ] Sys-Delay-xN-32-bits  
 
