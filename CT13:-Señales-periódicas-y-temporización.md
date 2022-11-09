@@ -90,9 +90,7 @@ Ahora toca el Reg-rst-32-bits. Estos son todos los bloques que hay que implement
 
 - [x] Reg-32-bits
 - [x] Reg-rst-32-bits  
-- [ ] Comparador de 2 operandos de 32-bits
-- [ ] Incrementar en 1 un numero de 32-bits
-- [ ] Counter-M-rst-32-bits  
+- [x] Counter-M-rst-32-bits  
 - [ ] Sys-Delay-xN-32-bits  
 
 
