@@ -79,3 +79,6 @@ En vez de un bloque de temporización de 24 bits, voy a implementar uno de 32 bi
 
  * **Display-reg-32-LEDS.ice**: Mostrar un valor de 32 bits en los LEDs, para depurar
 
+Lo primero a implementar es el registro del sistema de 32 bits: OK!
+-[x] Sys-reg-32bits 
+
