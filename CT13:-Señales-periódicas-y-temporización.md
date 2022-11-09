@@ -73,4 +73,8 @@ Pero para ello hay que crear los siguientes componentes:
 * Comp2-24: Comparador de 24 bits
 * Inc1-24: Incrementador de 24 bits
 
+## Miércoles, 9-Nov-2022
+
+En vez de un bloque de temporización de 24 bits, voy a implementar uno de 32 bits: Sys-Delay-xN-32-bits. Iré creando todos los sub-componentes necesarios
+
   
