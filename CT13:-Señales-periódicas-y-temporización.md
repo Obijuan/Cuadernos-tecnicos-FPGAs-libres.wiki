@@ -82,3 +82,8 @@ En vez de un bloque de temporización de 24 bits, voy a implementar uno de 32 bi
 Lo primero a implementar es el registro del sistema de 32 bits: OK!
 -[x] Sys-reg-32bits 
 
+El siguiente es el Sys-reg-rst-32. Para ello necesito un multiplexor 2-1 de 32-bits  
+
+-[ ] Mux 2-1 32-bits
+-[ ] Sys-reg-rst-32-bits
+
