@@ -63,14 +63,14 @@ Antes de seguir avanzando, vamos a hacer un **experimento** en el que veremos c�
 
 TODO
 
+* Ejemplo 2: Movimiento de un bit por los LEDs  
+* Ejemplo 3: Repetición mediante un bucle espacial  
+* Ejemplo 4: Generación de la señal de sincronización periódica con T=2  
+
 # Borrador
 (Borrador)(Ideas previas)
 
 * Partiendo desde la base, iremoss generando los componentes y señales necesarios para usarlos en otros circuitos: Divisores, señales de temporización de diferentes frecuencias, etc...
-
-El pulso más pequeño con el que podemos trabajar tiene una anchura de 1 ciclo de reloj del sistema. Es lo que llamamos un tic
-
-Estos pulsos son nuestras señales mínimas que usamos para realizar temporizaciones. Una forma fácil de obtener un "tic" para realizar experimentos es mediante el bloque button-tic, que genera un tic con cada pulsación de un botón
 
 * Primera idea: Efecto de los biestables: retrasar.  Retraso de un tic mediante un biestable D
 
