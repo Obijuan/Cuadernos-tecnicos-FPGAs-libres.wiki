@@ -6,6 +6,7 @@ TODO
 
 * [Introducción](#introducci%C3%B3n)  
 * [Señales periódicas para temporización](#se%C3%B1ales-peri%C3%B3dicas-para-temporizaci%C3%B3n)  
+* [Generando señales de temporización](#generando-se%C3%B1ales-de-temporizaci%C3%B3n)  
 
 TODO
 
