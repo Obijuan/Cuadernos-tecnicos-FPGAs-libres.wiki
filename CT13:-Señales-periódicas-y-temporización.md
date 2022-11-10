@@ -8,11 +8,19 @@ TODO
 
 # Introducción
 
-Las **señales periódicas** están formadas por **patrones de bits** que se repiten cíclicamente. Todos los ciclos tienen la misma duración, que denominamos periodo, y que representamos mediante la letra T
+Las **señales periódicas** son muy importantes. Nos permite hacer cosas como: generar **tonos de sonido**, crear **señales de temporización** para implementar cronómetros, relojes, alarmas, sistemas de vídeo y control de periféricos, **controlar la potencia** que enviamos a un actuador, posicionar servos...
 
-Son señales muy imporantes, que nos permiten hacer cosas como: Generar tonos de sonido, señales de temporización para cronómetros, relojes,  alarmas, sistemas de vídeo..., controlar la cantidad de potencia que enviamos a un actuador, posicionar servos...
+Las **señales periódicas** están formadas por **patrones de bits** que se repiten cíclicamente. Todos los ciclos tienen la misma duración, que denominamos **periodo**, y que representamos mediante la letra `T`
 
-# Señales periódicas para temporización
+## Señales periódicas para temporización
+
+En las aplicaciones de temporización necesitamos **medir el tiempo**. Para ello usamos circuitos que generan **eventos** periódicos. Es decir, circuitos que generan `tics` transcurrido cierto tiempo
+
+Las **señales de temporización** están formadas por un `tic` que ocurre al cabo de `N` ciclos. Inicialmente la señal está a 0, y en el último ciclo (N-1) se pone a `1`. Este comportamiento se repite periódicamente
+
+(Dibujo de una señal de temporización)  
+
+
 
 
 
