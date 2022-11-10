@@ -50,8 +50,17 @@ Como es una señal muy rápida, la veremos a través del **LEDOscopio**. Este es
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-03.png) 
 
+Y en esta figura se muestra el resultado obtenido
 
+(Dibujo)  
 
+Hemos generado el primer periodo, usando lo que ya conocíamos
+
+#### Observando el desplazamiento de los bits
+
+Antes de seguir avanzando, vamos a hacer un **experimento** en el que veremos cómo un bit a 1 se desplaza. Los bits en los circuitos digitales se mueven físicamente,como si fuesen fichas que se mueven por un tablero de juego. Por eso resulta muy útil aprender el **pensamiento espacial**
+
+TODO
 
 # Borrador
 (Borrador)(Ideas previas)
