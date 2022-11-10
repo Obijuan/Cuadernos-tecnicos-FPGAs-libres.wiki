@@ -9,6 +9,7 @@ TODO
   * [Generando señales de temporización](#generando-se%C3%B1ales-de-temporizaci%C3%B3n)  
     * [Señal de periodo 2](#se%C3%B1al-de-periodo-2)  
       * [Ejemplo 1: Generando un único periodo de 2 ciclos](#ejemplo-1-generando-un-%C3%BAnico-periodo-de-2-ciclos)  
+      * [Observando el desplazamiento de los bits](#observando-el-desplazamiento-de-los-bits)  
 
 TODO
 
