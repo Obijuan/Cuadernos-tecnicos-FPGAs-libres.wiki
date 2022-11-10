@@ -35,7 +35,8 @@ Las señales de temporización tiene un comienzo. Bien puede ser un `tic` de sta
 
 Vamos a comenzar por la señal más básica: la que tiene periodo 2 (T=2). En esta figura está dibujada:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-02.png)  
+
 
 
 
