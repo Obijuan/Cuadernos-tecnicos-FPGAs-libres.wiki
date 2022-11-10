@@ -44,9 +44,9 @@ Lo primero que necesitamos es generar un retraso de 2 ciclos. Esto ya lo sabemos
 
 #### Ejemplo 1: Generando un único periodo de 2 ciclos
 
+El patrón a generar es sólo el primer periodo, es decir: `01`. En el **ciclo 0** la señal debe valer 0. En el **ciclo 1** pasa a 1 y en el resto de ciclos permanecerá a 0
 
-
-
+Como es una señal muy rápida, la veremos a través del **Analizador lógico** así como con el **LEDOscopio**  
 
 
 
