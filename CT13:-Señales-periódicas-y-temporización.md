@@ -37,6 +37,12 @@ Vamos a comenzar por la señal más básica: la que tiene periodo 2 (T=2). En es
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-02.png)  
 
+Vamos a irla generando progresivamente, a partir de ejemplos sencillos que nos sirven para comprender mejor las ideas
+
+Lo primero que necesitamos es generar un retraso de 2 ciclos. Esto ya lo sabemos hacer, basta con colocar dos biestables de tipo D en cascada. Uno de estos biestables estará inicializado `1` y el otro a 0. Con esto **generamos el primer periodo**
+
+#### Ejemplo 1: Generando un único periodo de 2 ciclos
+
 
 
 
