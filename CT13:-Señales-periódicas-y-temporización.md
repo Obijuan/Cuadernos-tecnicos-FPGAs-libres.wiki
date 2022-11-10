@@ -52,7 +52,7 @@ Como es una señal muy rápida, la veremos a través del **LEDOscopio**. Este es
 
 Y en esta figura se muestra el resultado obtenido
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-04.png)
 
 Hemos generado el primer periodo, usando lo que ya conocíamos. El siguiente paso es **generar una repetición**
 
