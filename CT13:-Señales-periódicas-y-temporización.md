@@ -54,7 +54,7 @@ Y en esta figura se muestra el resultado obtenido
 
 (Dibujo)  
 
-Hemos generado el primer periodo, usando lo que ya conocíamos
+Hemos generado el primer periodo, usando lo que ya conocíamos. El siguiente paso es **generar una repetición**
 
 #### Observando el desplazamiento de los bits
 
