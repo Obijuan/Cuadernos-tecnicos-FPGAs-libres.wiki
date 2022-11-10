@@ -12,13 +12,27 @@ Las **señales periódicas** son muy importantes. Nos permite hacer cosas como: 
 
 Las **señales periódicas** están formadas por **patrones de bits** que se repiten cíclicamente. Todos los ciclos tienen la misma duración, que denominamos **periodo**, y que representamos mediante la letra `T`
 
-## Señales periódicas para temporización
+# Señales periódicas para temporización
 
 En las aplicaciones de temporización necesitamos **medir el tiempo**. Para ello usamos circuitos que generan **eventos** periódicos. Es decir, circuitos que generan `tics` transcurrido cierto tiempo
 
 Las **señales de temporización** están formadas por un `tic` que ocurre al cabo de `N` ciclos. Inicialmente la señal está a 0, y en el último ciclo (N-1) se pone a `1`. Este comportamiento se repite periódicamente
 
-(Dibujo de una señal de temporización)  
+En esta figura se muestra una señal de temporización de periodo T=3 ciclos. La señal comienza en el ciclo 0. Cada 3 ciclos vemos que el patrón se repite: `001`, `001`, ...
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-01.png)
+
+## Generando señales de temporización
+
+Las señales de temporización tiene un comienzo. Bien puede ser un `tic` de start que venga de otro circuito (un pulsador, la señal done de otro circuito...). A partir del comienzo hay **dos etapas**. La primera es la **generación de un retraso**, que debe ser igual al periodo T. Al final del retraso es cuando se produce el `tic`. Con esto obtenemos **un periodo** de la señal. La segunda etapa consiste en **repetir** este perido. La repetición puede ser **indefinida** o bien que sólo se generen un **cierto número de periodos** (señal periódica finita)  
+
+### Señal de periodo 2
+
+Vamos a comenzar por la señal más básica: la que tiene periodo 2 (T=2). En esta figura está dibujada:
+
+(Dibujo)
+
+
 
 
 
