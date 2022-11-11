@@ -69,7 +69,7 @@ En este ejemplo tenemos una vía formada por **5 tramos** (Del tramo 0 al tramo 
 
 En esta figura se muestra su recorrido desde que parte del tramo 0 hasta que finaliza saliendo por el tramo 4
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-06.png)
 
 Colocamos una serie de **biestables D** en cadena, que representan las casillas del tablero, o que también podemos ver como, si fuesen segmentos de una vía del tren. Todos estos biestables estarán a 0: Esto significa que no hay ninguna ficha o tren encima de ellos
 
