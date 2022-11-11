@@ -71,22 +71,15 @@ En esta figura se muestra su recorrido desde que parte del tramo 0 hasta que fin
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-06.png)
 
-Colocamos una serie de **biestables D** en cadena, que representan las casillas del tablero, o que también podemos ver como, si fuesen segmentos de una vía del tren. Todos estos biestables estarán a 0: Esto significa que no hay ninguna ficha o tren encima de ellos
+Este juego implementamos directamente en hardware de la siguiente manera. La vía la forman una serie de **Biestables D** en cada. Cada biestable representa un tramo de la vía. Si ponemos 5 biestables, tendremos por tanto una vía de 5 tramos. Cada biestable se conecta a un LED para conocer su estado: 0 si está vacío (no tiene tren encima), 1 si el tren está en ese tramo
 
-Todos estos biestables los conectamos a sus respectivos **LED** para ver su estado: tren (ficha) en esa posición o no
+Utilizaremos un **botón** para incrementar el tiempo. Cada vez que lo apretemos, el tren se mueve al siguiente tramo. O lo que es lo mismo, el bit a 1 de la izquierda se desplazará al biestable de la derecha
 
-Situamos en uno de los biestables nuestro tren-ficha (inicialización a 1). Típicamente lo haremos en el de la posición izquierda. 
-
-(Dibujo del "juego")
-
-
-Con cada pulsación del botón, este tren avanza a la siguiente casilla, hasta que sale por el final
-
-
+#### Ejemplo 2: Movimiento de un bit por los LEDs  
 
 TODO
 
-* Ejemplo 2: Movimiento de un bit por los LEDs  
+* 
 * Ejemplo 3: Repetición mediante un bucle espacial  
 * Ejemplo 4: Generación de la señal de sincronización periódica con T=2  
 
