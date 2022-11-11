@@ -75,6 +75,8 @@ Este juego implementamos directamente en hardware de la siguiente manera. La ví
 
 Utilizaremos un **botón** para incrementar el tiempo. Cada vez que lo apretemos, el tren se mueve al siguiente tramo. O lo que es lo mismo, el bit a 1 de la izquierda se desplazará al biestable de la derecha
 
+En este figura se muestra un esquema del circuito hardware que implementa el tablero anterior. El tren está situado en el **tramo inicial**, por eso el Biestable de la izquierda está inicializado a 1, y todos los demás a 0
+
 (Dibujo del hardware a implementar)  
 
 #### Ejemplo 2: Movimiento de un bit por los LEDs  
