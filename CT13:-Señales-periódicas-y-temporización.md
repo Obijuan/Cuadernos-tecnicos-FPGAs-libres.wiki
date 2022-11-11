@@ -61,6 +61,19 @@ Hemos generado el primer periodo, usando lo que ya conocíamos. El siguiente pas
 
 Antes de seguir avanzando, vamos a hacer un **experimento** en el que veremos cómo un bit a 1 se desplaza. Los bits en los circuitos digitales se mueven físicamente,como si fuesen fichas que se mueven por un tablero de juego. Por eso resulta muy útil aprender el **pensamiento espacial**
 
+Colocamos una serie de **biestables D** en cadena, que representan las casillas del tablero, o que también podemos ver como, si fuesen segmentos de una vía del tren. Todos estos biestables estarán a 0: Esto significa que no hay ninguna ficha o tren encima de ellos
+
+Todos estos biestables los conectamos a sus respectivos **LED** para ver su estado: tren (ficha) en esa posición o no
+
+Situamos en uno de los biestables nuestro tren-ficha (inicialización a 1). Típicamente lo haremos en el de la posición izquierda. 
+
+(Dibujo del "juego")
+
+
+Con cada pulsación del botón, este tren avanza a la siguiente casilla, hasta que sale por el final
+
+
+
 TODO
 
 * Ejemplo 2: Movimiento de un bit por los LEDs  
