@@ -59,7 +59,17 @@ Hemos generado el primer periodo, usando lo que ya conocíamos. El siguiente pas
 
 #### Observando el desplazamiento de los bits
 
-Antes de seguir avanzando, vamos a hacer un **experimento** en el que veremos cómo un bit a 1 se desplaza. Los bits en los circuitos digitales se mueven físicamente,como si fuesen fichas que se mueven por un tablero de juego. Por eso resulta muy útil aprender el **pensamiento espacial**
+Antes de seguir avanzando, vamos a hacer un **experimento** en el que veremos cómo un bit a 1 se desplaza. Los bits en los circuitos digitales se mueven físicamente,como si fuesen fichas que se mueven por un tablero de juego, o un tren que se desplaza por los diferentes tramos de una vía del tren. Por eso resulta muy útil aprender el **pensamiento espacial**
+
+Este es un esquema de nuestra **tablero de juego**. Supondremos que hay un tren (círculo rojo) que está situado sobre un tramo de una vía
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-05.png)
+
+En este ejemplo tenemos una vía formada por **5 tramos** (Del tramo 0 al tramo 4). El tren se desplaza hacia la derecha. Sólo hay un tren. Y supondremos que el movimiento es discreto: el tren pasa de un tramo a otro (no puede estar en 2 tramos a la vez)
+
+En esta figura se muestra su recorrido desde que parte del tramo 0 hasta que finaliza saliendo por el tramo 4
+
+(Dibujo)
 
 Colocamos una serie de **biestables D** en cadena, que representan las casillas del tablero, o que también podemos ver como, si fuesen segmentos de una vía del tren. Todos estos biestables estarán a 0: Esto significa que no hay ninguna ficha o tren encima de ellos
 
