@@ -75,6 +75,8 @@ Este juego implementamos directamente en hardware de la siguiente manera. La ví
 
 Utilizaremos un **botón** para incrementar el tiempo. Cada vez que lo apretemos, el tren se mueve al siguiente tramo. O lo que es lo mismo, el bit a 1 de la izquierda se desplazará al biestable de la derecha
 
+(Dibujo del hardware a implementar)  
+
 #### Ejemplo 2: Movimiento de un bit por los LEDs  
 
 TODO
