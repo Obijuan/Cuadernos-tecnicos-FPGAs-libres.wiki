@@ -11,6 +11,7 @@ TODO
       * [Ejemplo 1: Generando un único periodo de 2 ciclos](#ejemplo-1-generando-un-%C3%BAnico-periodo-de-2-ciclos)  
       * [Observando el desplazamiento de los bits](#observando-el-desplazamiento-de-los-bits)  
       * [Ejemplo 2: Movimiento de un bit por los LEDs](#ejemplo-2-movimiento-de-un-bit-por-los-leds)  
+      * [Bucles espaciales](#bucles-espaciales)  
 
 TODO
 
