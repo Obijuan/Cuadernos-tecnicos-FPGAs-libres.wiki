@@ -88,6 +88,11 @@ En este circuito se implementa el **movimiento de un bit** a lo largo de **8 bie
 
 En esta **animación** se muestra el funcionamiento  
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-09.gif)
+
+#### Bucles espaciales  
+
+
 TODO
 
 * Ejemplo 3: Repetición mediante un bucle espacial  
