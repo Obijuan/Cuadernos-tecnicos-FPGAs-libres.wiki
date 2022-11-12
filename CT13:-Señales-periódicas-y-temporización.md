@@ -109,13 +109,12 @@ Y así es como tenemos el tren en un **bucle** espacial, volviendo a su posició
 
 Esta idea de **bucle espacial** la aplicamos exactamente igual a los **biestables**. Si unimos el último biestable (el de la derecha) con el primero (el de la izquierda), establecemos un bucle espacial, en el que el bit a 1 se queda atrapado dando vueltas en los biestables
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-12.png)
 
-
-
+#### Ejemplo 3: Bucle espacial: Moviendo LEDs
+  
 TODO
 
-* Ejemplo 3: Repetición mediante un bucle espacial  
 * Ejemplo 4: Generación de la señal de sincronización periódica con T=2  
 
 # Borrador
