@@ -84,7 +84,9 @@ En este figura se muestra un **esquema del circuito** que implementa el tablero 
 
 En este circuito se implementa el **movimiento de un bit** a lo largo de **8 biestables**. Cada biestable está conectado a un LED para poder ver su estado
 
-(Dibujo circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-08.png)  
+
+En esta **animación** se muestra el funcionamiento  
 
 TODO
 
