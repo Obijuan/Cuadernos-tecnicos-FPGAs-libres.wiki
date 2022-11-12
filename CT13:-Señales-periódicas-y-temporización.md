@@ -93,6 +93,19 @@ En esta **animación** se muestra el funcionamiento
 
 #### Bucles espaciales  
 
+Supongamos ahora que queremos que un tren se ponga **a dar vueltas continuamente**, pasando todo el rato por los mismos tramos. Esto lo podemos hacer creando una **vía de tren cerrada sobre sí misma**, de forma que el extremo final coincida con el inicial
+
+En esta figura se muestra una **vía circular**, compuesta por **4 tramos**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-10.png)
+
+El tren comienza por el tramo 0, y luego sigue por los tramos 1, 2 y 3. Del tramo 3 otra vez vuelve al comienzo, repitiendo la secuencia en un bucle: 0,1,2,3,0,1,2,3,0,1,2,3...
+
+Esta idea de repetición la podemos representar también mediante una vía recta, pero poniendo flechas del tramo final al inicial, para indicar que ambos tramos están en realidad unidos
+
+(Dibujo)  
+
+
 
 TODO
 
