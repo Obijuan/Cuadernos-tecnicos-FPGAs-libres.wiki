@@ -101,7 +101,13 @@ En esta figura se muestra una **vía circular**, compuesta por **4 tramos**
 
 El tren comienza por el tramo 0, y luego sigue por los tramos 1, 2 y 3. Del tramo 3 otra vez vuelve al comienzo, repitiendo la secuencia en un bucle: 0,1,2,3,0,1,2,3,0,1,2,3...
 
-Esta idea de repetición la podemos representar también mediante una vía recta, pero poniendo flechas del tramo final al inicial, para indicar que ambos tramos están en realidad unidos
+Esta idea de repetición la podemos representar también mediante una vía recta, pero poniendo flechas del tramo final al inicial, para indicar que ambos tramos están en realidad unidos. Así, cuando el tren abandona el tramo 3, vuelve al tramo 0
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-11.png)
+
+Y así es como tenemos el tren en un **bucle** espacial, volviendo a su posición inicial al llegar al final
+
+Esta idea de **bucle espacial** la aplicamos exactamente igual a los **biestables**. Si unimos el último biestable (el de la derecha) con el primero (el de la izquierda), establecemos un bucle espacial, en el que el bit a 1 se queda atrapado dando vueltas en los biestables
 
 (Dibujo)  
 
