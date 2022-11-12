@@ -12,6 +12,7 @@ TODO
       * [Observando el desplazamiento de los bits](#observando-el-desplazamiento-de-los-bits)  
       * [Ejemplo 2: Movimiento de un bit por los LEDs](#ejemplo-2-movimiento-de-un-bit-por-los-leds)  
       * [Bucles espaciales](#bucles-espaciales)  
+      * [Ejemplo 3: Bucle espacial: Moviendo LEDs](#ejemplo-3-bucle-espacial-moviendo-leds)  
 
 TODO
 
