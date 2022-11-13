@@ -134,7 +134,15 @@ Lo que ocurre es que ahora el bit se mueve automáticamente, a la velocidad del 
 
 Este es el resultado obtenido en el **LEDOscopio**:
 
-(Dibujo LEDOscopio)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-16.png)  
+
+Observamos **4 periodos de la señal**, en los 8 LEDs, aunque la señal es indefinida
+
+Este es el resultado en el **analizador lógico**
+
+(Dibujo)  
+
+**¡Hemos generado nuestra primera señal periódica!**
 
 TODO
 
