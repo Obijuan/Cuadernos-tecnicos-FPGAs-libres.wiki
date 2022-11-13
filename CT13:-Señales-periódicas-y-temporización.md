@@ -123,10 +123,14 @@ Los Biestables están conectados a **4 LEDs**, por lo que podemos ver la posici�
 En esta **animación** se muestra el funcionamiento. El LED se está moviendo en un bucle
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-14.gif)  
-  
-TODO
 
-* Ejemplo 4: Generación de la señal de sincronización periódica con T=2  
+#### Ejemplo 4: Generación de la señal de sincronización periódica con T=2
+  
+Ya tenemos todos los conocomientos necesarios para generar una **señal peródica de sincronización** con **periodo de 2 ciclos**. Primero hay que **generar un único ciclo**, como hicimos en el ejemplo 1, y luego hay que **repetirlo** usando un bucle espacial: Tiramos un cable que une el segundo biestable con el primero
+
+(Dibujo circuito)
+
+TODO
 
 # Borrador
 (Borrador)(Ideas previas)
