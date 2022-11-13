@@ -141,7 +141,7 @@ Observamos **4 periodos de la señal**, en los 8 LEDs, aunque la señal es indef
 
 Este es el resultado en el **analizador lógico**
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-17.png)
 
 **¡Hemos generado nuestra primera señal periódica!**
 
