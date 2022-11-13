@@ -113,6 +113,12 @@ Esta idea de **bucle espacial** la aplicamos exactamente igual a los **biestable
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-12.png)
 
 #### Ejemplo 3: Bucle espacial: Moviendo LEDs
+
+Este circuito implementa el **movimiento de un bit a 1** a lo largo de 4 biestables, conectados en **bucle espacial** de forma que al llegar al último vuelve a comenzar por el primero
+
+Los Biestables están conectados a **4 LEDs**, por lo que podemos ver la posición del Bit. Usando **un pulsador** el bit pasa a la siguiente posición
+
+(Dibujo del circuito)
   
 TODO
 
