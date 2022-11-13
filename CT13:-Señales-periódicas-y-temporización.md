@@ -143,6 +143,8 @@ Este es el resultado en el **analizador lógico**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-17.png)
 
+En las mediciones el analizador nos indica la duración de cada periodo: **2 ciclos**
+
 **¡Hemos generado nuestra primera señal periódica!**
 
 TODO
