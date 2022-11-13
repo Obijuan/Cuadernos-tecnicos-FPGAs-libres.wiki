@@ -122,7 +122,7 @@ Los Biestables están conectados a **4 LEDs**, por lo que podemos ver la posici�
 
 En esta **animación** se muestra el funcionamiento. El LED se está moviendo en un bucle
 
-(Animación)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-14.gif)  
   
 TODO
 
