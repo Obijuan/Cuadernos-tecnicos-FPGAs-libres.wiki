@@ -147,7 +147,11 @@ En las mediciones el analizador nos indica la duración de cada periodo: **2 cic
 
 **¡Hemos generado nuestra primera señal periódica!**
 
+### Señal de periodo 3
+
 TODO
+
+* Señal de periodo N ciclos
 
 # Borrador
 (Borrador)(Ideas previas)
