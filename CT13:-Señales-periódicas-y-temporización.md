@@ -128,7 +128,13 @@ En esta **animación** se muestra el funcionamiento. El LED se está moviendo en
   
 Ya tenemos todos los conocomientos necesarios para generar una **señal peródica de sincronización** con **periodo de 2 ciclos**. Primero hay que **generar un único ciclo**, como hicimos en el ejemplo 1, y luego hay que **repetirlo** usando un bucle espacial: Tiramos un cable que une el segundo biestable con el primero
 
-(Dibujo circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-15.png)
+
+Lo que ocurre es que ahora el bit se mueve automáticamente, a la velocidad del reloj del sistema. Esta velocidad es MUY ALTA: 12 millones de bits por segundo. Por eso ya no lo podemos ver con los ojos. Hay que utilizar instrumentos de medida: el LEDOscopio o el Analizador lógico
+
+Este es el resultado obtenido en el **LEDOscopio**:
+
+(Dibujo LEDOscopio)  
 
 TODO
 
