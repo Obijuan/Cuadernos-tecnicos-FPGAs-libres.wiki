@@ -159,6 +159,12 @@ Aplicando las ideas anteriores ya sabemos cómo generar una señal de periodo 3:
 TODO
 * Ejemplo 5: Generación de la señal de sincronización periódica con T=3
 * Señal de periodo N ciclos
+* Tipos de generadores
+  * Inifinitos (arrancan en ciclo 0 y duran hasta el final)  
+  * Inifinitos con arranque (arrancan en un instante, y durante hasta siempre)  
+  * Finitos con arranque (Arrancan en un instante, emiten N periodos y terminan)  
+* El caso general es el de los finitos. MEdiante un bucle espacial se convierten en infinitos
+* Definir estos generadores... (Corazones...)
 
 # Borrador
 (Borrador)(Ideas previas)
