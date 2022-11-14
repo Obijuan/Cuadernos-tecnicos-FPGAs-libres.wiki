@@ -17,6 +17,7 @@ TODO
     * [Señal de periodo 3](#se%C3%B1al-de-periodo-3)  
       * [Ejemplo 5: Generación de la señal de sincronización periódica con T=3](#ejemplo-5-generaci%C3%B3n-de-la-se%C3%B1al-de-sincronizaci%C3%B3n-peri%C3%B3dica-con-t3)  
 
+
 TODO
 
 # Introducción
@@ -165,9 +166,13 @@ Este es el circuito que genera una **señal periódica** de **periodo** igual a 
 
 Al cargarlo en la placa esto es lo que se observa en el **LEDOscopio**
 
-(Dibujo LEDoscopio)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-19.png)
 
-(Dibujo Analizador)  
+Y esta es la señal medida con el **Analizador lógico**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-20.png)  
+
+Vemos que efectivamente es una señal de 3 ciclos de periodo
 
 
 TODO
