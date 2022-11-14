@@ -24,6 +24,10 @@ Las **señales periódicas** son muy importantes. Nos permite hacer cosas como: 
 
 Las **señales periódicas** están formadas por **patrones de bits** que se repiten cíclicamente. Todos los ciclos tienen la misma duración, que denominamos **periodo**, y que representamos mediante la letra `T`
 
+## TODO
+* Señales periódicas básicas: pulso que se repite. El pulso tiene una anchura que sirve para transmitir la potencia
+* Señales periódicas normalizadas: Pulso de anchura 1-tic. Se usan para llevar la información de temporización (nos centramos sólo en el periodo, y no en la potencia o energía)  
+
 # Señales periódicas para temporización
 
 En las aplicaciones de temporización necesitamos **medir el tiempo**. Para ello usamos circuitos que generan **eventos** periódicos. Es decir, circuitos que generan `tics` transcurrido cierto tiempo
