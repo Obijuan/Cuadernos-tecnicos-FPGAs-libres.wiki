@@ -159,6 +159,13 @@ Aplicando las ideas anteriores ya sabemos cómo generar una señal de periodo 3:
 
 #### Ejemplo 5: Generación de la señal de sincronización periódica con T=3
 
+Este es el circuito que genera una **señal periódica** de **periodo** igual a **3 ciclos**:
+
+(Dibujo circuito)  
+
+(Dibujo LEDoscopio)  
+
+(Dibujo Analizador)  
 
 
 TODO
