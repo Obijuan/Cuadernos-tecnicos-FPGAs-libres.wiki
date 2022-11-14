@@ -156,8 +156,11 @@ En las mediciones el analizador nos indica la duración de cada periodo: **2 cic
 
 Aplicando las ideas anteriores ya sabemos cómo generar una señal de periodo 3: utilizamos **3 biestables D en cadena** para generar un **retraso de 3 ciclo** y luego usamos un **bucle espacial** para repetir ese retraso y obtener la señal periódica
 
+#### Ejemplo 5: Generación de la señal de sincronización periódica con T=3
+
+
+
 TODO
-* Ejemplo 5: Generación de la señal de sincronización periódica con T=3
 * Señal de periodo N ciclos
 * Tipos de generadores
   * Inifinitos (arrancan en ciclo 0 y duran hasta el final)  
