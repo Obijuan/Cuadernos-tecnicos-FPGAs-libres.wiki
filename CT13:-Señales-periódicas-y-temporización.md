@@ -15,6 +15,7 @@ TODO
       * [Ejemplo 3: Bucle espacial: Moviendo LEDs](#ejemplo-3-bucle-espacial-moviendo-leds)  
       * [Ejemplo 4: Generación de la señal de sincronización periódica con T=2](#ejemplo-4-generaci%C3%B3n-de-la-se%C3%B1al-de-sincronizaci%C3%B3n-peri%C3%B3dica-con-t2)  
     * [Señal de periodo 3](#se%C3%B1al-de-periodo-3)  
+      * [Ejemplo 5: Generación de la señal de sincronización periódica con T=3](#ejemplo-5-generaci%C3%B3n-de-la-se%C3%B1al-de-sincronizaci%C3%B3n-peri%C3%B3dica-con-t3)  
 
 TODO
 
