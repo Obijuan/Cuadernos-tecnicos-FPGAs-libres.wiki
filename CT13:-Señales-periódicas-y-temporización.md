@@ -161,7 +161,9 @@ Aplicando las ideas anteriores ya sabemos cómo generar una señal de periodo 3:
 
 Este es el circuito que genera una **señal periódica** de **periodo** igual a **3 ciclos**:
 
-(Dibujo circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-18.png)  
+
+Al cargarlo en la placa esto es lo que se observa en el **LEDOscopio**
 
 (Dibujo LEDoscopio)  
 
