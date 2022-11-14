@@ -182,6 +182,14 @@ Para generar una señal periódica de **N ciclos de periodo**, podríamos encade
 
 #### Ejemplo 6: Generando una señal de periodo 12
 
+Este es el circuito. En el instante inicial se introduce un tic que activa el temporizador, con un retraso de 12 ciclos. Transcurrido ese tiempo el temporizador se vuelve a activar a través del bucle espacial. Así es como se genera la señal periódica
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-21.png)
+
+Ahora ya no podemos ver la señal con el **LEDOscopio**, hay que usar el **Analizador lógico**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-22.png)  
+
 TODO
 * Tipos de generadores
   * Inifinitos (arrancan en ciclo 0 y duran hasta el final)  
