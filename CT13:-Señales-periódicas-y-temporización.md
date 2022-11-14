@@ -174,9 +174,11 @@ Y esta es la señal medida con el **Analizador lógico**
 
 Vemos que efectivamente es una señal de 3 ciclos de periodo
 
+### Señal de periodo N
+
+
 
 TODO
-* Señal de periodo N ciclos
 * Tipos de generadores
   * Inifinitos (arrancan en ciclo 0 y duran hasta el final)  
   * Inifinitos con arranque (arrancan en un instante, y durante hasta siempre)  
