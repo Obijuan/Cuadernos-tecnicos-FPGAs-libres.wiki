@@ -177,7 +177,9 @@ Vemos que efectivamente es una señal de 3 ciclos de periodo
 
 ### Señal de periodo N
 
+Para generar una señal periódica de **N ciclos de periodo**, podríamos encadenar **N Biestables**. Sin embargo, para hacerlo más óptimo, utilizaremos el bloque **Sys-Delay-xN**, y conectamos su salida `done` con la entrada, para realizar el **bucle espacial**
 
+#### Ejemplo 6: Generando una señal de periodo 12
 
 TODO
 * Tipos de generadores
