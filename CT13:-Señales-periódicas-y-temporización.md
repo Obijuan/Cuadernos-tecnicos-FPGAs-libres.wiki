@@ -17,6 +17,7 @@ TODO
     * [Señal de periodo 3](#se%C3%B1al-de-periodo-3)  
       * [Ejemplo 5: Generación de la señal de sincronización periódica con T=3](#ejemplo-5-generaci%C3%B3n-de-la-se%C3%B1al-de-sincronizaci%C3%B3n-peri%C3%B3dica-con-t3)  
     * [Señal de periodo N](#se%C3%B1al-de-periodo-n)  
+      * [Ejemplo 6: Generando una señal de periodo 12](#ejemplo-6-generando-una-se%C3%B1al-de-periodo-12)  
 
 
 TODO
