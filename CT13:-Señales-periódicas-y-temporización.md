@@ -206,7 +206,9 @@ TODO
 
 # Generadores infinitos con arranque en ciclo 0
 
+
 ## TODO
+* Ejemplo: Generando señal infinita de T=4
 * Heart-sys-zero: Periodo en ciclos, pasado por constante. Arranca en ciclo 0. Nunca termina. Pensar si busy sí o no
 * Heart-sys-zero-rst: Idem, pero con señal de reset. Tiene señal de busy. Nunca termina (salvo reset, que reinicia)
   * El rst ya permite que las señales estén desfasadas
