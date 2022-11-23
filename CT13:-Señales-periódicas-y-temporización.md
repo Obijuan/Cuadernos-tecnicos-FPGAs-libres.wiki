@@ -19,7 +19,7 @@ TODO
     * [Señal de periodo N](#se%C3%B1al-de-periodo-n)  
       * [Ejemplo 6: Generando una señal de periodo 12](#ejemplo-6-generando-una-se%C3%B1al-de-periodo-12)  
   * [Tipos de generadores](#tipos-de-generadores)  
-* [Tipos de generadores](#generadores-infinitos-con-arranque-en-ciclo-0)  
+* [Generadores infinitos con arranque en Ciclo 0](#generadores-infinitos-con-arranque-en-ciclo-0)  
 
 TODO
 
