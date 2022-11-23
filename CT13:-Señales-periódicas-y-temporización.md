@@ -193,6 +193,8 @@ Ahora ya no podemos ver la señal con el **LEDOscopio**, hay que usar el **Anali
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-22.png)  
 
+TODO: Mostrar cronograma en el que se vea el Tiempo real. Con la Alhambra, 12 ciclos = 1µs
+
 ## Tipos de generadores
 
 TODO
@@ -201,6 +203,14 @@ TODO
 * Finitos con arranque (Arrancan en un instante, emiten N periodos y terminan)  
 * El caso general es el de los finitos. MEdiante un bucle espacial se convierten en infinitos
 * Definir estos generadores... (Corazones...)
+
+# Generadores infinitos con arranque en ciclo 0
+
+## TODO
+* Heart-sys-zero: Periodo en ciclos, pasado por constante. Arranca en ciclo 0. Nunca termina. Pensar si busy sí o no
+* Heart-sys-zero-rst: Idem, pero con señal de reset. Tiene señal de busy. Nunca termina (salvo reset, que reinicia)
+  * El rst ya permite que las señales estén desfasadas
+* Heart-sys-zero-rst-T: Idem, pero se pasa entrada T. Cada vez que hay reset se recalcula. Esto permite que los corazones se reinicien con valores nuevos de T (y poder así cambiar de periodo a lo largo del tiempo) 
 
 # Borrador
 (Borrador)(Ideas previas)
