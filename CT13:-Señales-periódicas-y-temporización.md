@@ -249,6 +249,7 @@ En este dibujo se muestran las medidas con el **Analizador lógico**
 * Ejemplo: Cambio entre señales de periodo 2 y 3, alternativamente y automáticamente. Un periodo de cada una
 * Ejemplo: Cambio entre señales de 2 y 4, con el pulsador. Se debe ser cómo cambia la intensidad
 * Ejemplo: Circuito sincronizador, para evitar los transitorios
+* Bloque: Heart-sys-zero-K: Igual pero con una Constante donde se pasa el periodo en Ciclos (T)
 * Heart-sys-zero-rst: Idem, pero con señal de reset. Tiene señal de busy. Nunca termina (salvo reset, que reinicia)
   * El rst ya permite que las señales estén desfasadas
 * Heart-sys-zero-rst-T: Idem, pero se pasa entrada T. Cada vez que hay reset se recalcula. Esto permite que los corazones se reinicien con valores nuevos de T (y poder así cambiar de periodo a lo largo del tiempo) 
