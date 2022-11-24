@@ -218,6 +218,10 @@ Sin embargo, al cambiar el periodo se produce un **transitorio** que según la a
 
 La señal periódica normalizada sale por la salida `out`: Se produce un tic al final del periodo. Además, por la `salida n` se saca el número de ciclo actual, que va desde 0 (Comienzo del periodo) hasta `T-1` (Final del periodo). Y por último tenemos la señal de `busy` que indica que el generar está funcionando. En realidad, como se trata de un **generador infinito** está señal está siempre a '1' salvo en el ciclo 0, que es cuando se recibe el tic de arranque, y el geenrador no arranca hasta el ciclo 1. Pero esta señal se deja para que sea compatible con el resto de generadores (inifinitos o no)
 
+En los ejemplos utilizaremos un **Corazón de 32 bits**,que nos permite representar un rango muy amplio de periodos. Si se quiere **optimizar el tamaño del diseño**, basta con **usar un corazón con menos bits**. Este número viene determiando por el periodo máximo (T) que se quiere generar
+
+## Ejemplo 7: Señal periódica de T=4
+
 ## TODO
 * Ejemplo: Señal periódica de 4 ciclos
 
