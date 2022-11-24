@@ -231,7 +231,7 @@ Vemos como NO arranca en el ciclo 0, sino en el 1 (Ya que en el 0 es donde se ge
 
 En este ejemplo se usa el bloque `Heart-sys-zero` para generar una señal periódica de T=4 ciclos. Las señales se miden con el **analizador lógico** y con el **LEDOscopio**
 
-(Dibujo circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-03.png)
 
 (Dibujo medidas con LEDOscopio)  
 
