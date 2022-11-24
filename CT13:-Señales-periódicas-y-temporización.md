@@ -216,8 +216,9 @@ Por su **entrada T** se introduce **el periodo** (en ciclos) de la señal a gene
 
 Sin embargo, al cambiar el periodo se produce un **transitorio** que según la aplicación puede no ser deseable. Para que el cambio de periodo se efectúe correctamente, **sólo se debe hacer** cuando la señal **out** esté a **1** (es decir, cuando se ha completado un periodo)
 
+La señal periódica normalizada sale por la salida `out`: Se produce un tic al final del periodo. Además, por la `salida n` se saca el número de ciclo actual, que va desde 0 (Comienzo del periodo) hasta `T-1` (Final del periodo). Y por último tenemos la señal de `busy` que indica que el generar está funcionando. En realidad, como se trata de un **generador infinito** está señal está siempre a '1' salvo en el ciclo 0, que es cuando se recibe el tic de arranque, y el geenrador no arranca hasta el ciclo 1. Pero esta señal se deja para que sea compatible con el resto de generadores (inifinitos o no)
+
 ## TODO
-* Hacer el dibujo svg explicando el generador
 * Ejemplo: Señal periódica de 4 ciclos
 
 ## TODO
