@@ -206,9 +206,9 @@ TODO
 
 # Generadores infinitos con arranque en ciclo 0
 
-El generador más básico es el que **arranca automáticamente** al alimentar el circuito (arranca en el ciclo 0) y **nunca para**: Está todo el tiempo emitiendo una **señal de periodo T**
+El generador más básico es el que **arranca automáticamente** al alimentar el circuito (arranca en el ciclo 0) y **nunca para**: Está todo el tiempo emitiendo una **señal de periodo T**. El periodo está dado en **Ciclos** del reloj del sistema
 
-Es el componente **Heart-sys-zero** que se encuentra en la colección iceHearts:
+Es el componente **Heart-sys-zero** que se encuentra en la [colección iceHearts](https://github.com/FPGAwars/iceHeart):
 
 (Dibujo)
 
