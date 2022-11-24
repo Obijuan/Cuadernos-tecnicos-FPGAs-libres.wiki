@@ -210,7 +210,7 @@ El generador más básico es el que **arranca automáticamente** al alimentar el
 
 Es el componente **Heart-sys-zero** que se encuentra en la [colección iceHearts](https://github.com/FPGAwars/iceHeart).  Como icono se utiliza un **Corazón**, para indicar que es un componente que **Bombea tics** (un tic cada periodo)
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-01.png)
 
 Por su **entrada T** se introduce **el periodo** (en ciclos) de la señal a generar. Al ser una entrada, podemos modificar su periodo. Esto nos permite emitir señales periódicas infinitas, con diferentes periodos. 
 
