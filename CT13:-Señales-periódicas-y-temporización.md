@@ -223,13 +223,21 @@ En los ejemplos utilizaremos un **Corazón de 32 bits**,que nos permite represen
 
 En esta **figura** se muestra el **cronograma** de un **generador infinito** de periodo **4 ciclos** (T=4)
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-02.png)
+
+Vemos como NO arranca en el ciclo 0, sino en el 1 (Ya que en el 0 es donde se genera el pulso inicial de arranque). La señal de `busy` se pone a 1 en el ciclo 1. La salida `n` toma los valores 0,1,2 y 3 para cada periodo
 
 ## Ejemplo 7: Señal periódica de T=4
 
+En este ejemplo se usa el bloque `Heart-sys-zero` para generar una señal periódica de T=4 ciclos. Las señales se miden con el **analizador lógico** y con el **LEDOscopio**
+
+(Dibujo circuito)  
+
+(Dibujo medidas con LEDOscopio)  
+
+(Dibujo medidas con analizador lógico)  
+
 ## TODO
-* Ejemplo: Generando señal infinita de T=4
-* Heart-sys-zero: Periodo en ciclos, pasado por constante. Arranca en ciclo 0. Nunca termina. Pensar si busy sí o no
 * Heart-sys-zero-rst: Idem, pero con señal de reset. Tiene señal de busy. Nunca termina (salvo reset, que reinicia)
   * El rst ya permite que las señales estén desfasadas
 * Heart-sys-zero-rst-T: Idem, pero se pasa entrada T. Cada vez que hay reset se recalcula. Esto permite que los corazones se reinicien con valores nuevos de T (y poder así cambiar de periodo a lo largo del tiempo) 
