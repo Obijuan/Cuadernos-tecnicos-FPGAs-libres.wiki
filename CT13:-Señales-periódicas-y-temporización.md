@@ -233,7 +233,11 @@ En este ejemplo se usa el bloque `Heart-sys-zero` para generar una señal perió
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-03.png)
 
-(Dibujo medidas con LEDOscopio)  
+Estas son las medidas realizadas con el **Osciloscopio de 16 bits**, de las señales `busy` y `out`. Como es un LEDoscopio de 16 bits, los resultados se muestran en 8 leds en dos páginas. Mediante el pulsador `SW1` se cambia de una página a la siguiente
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-04.png)
+
+En este dibujo se muestran las medidas con el **Analizador lógico**
 
 (Dibujo medidas con analizador lógico)  
 
