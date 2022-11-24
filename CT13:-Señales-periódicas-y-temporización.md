@@ -246,7 +246,7 @@ En este dibujo se muestran las medidas con el **Analizador lógico**
 
 En muchos circuitos necesitaremos **generar una señal de frecuencia fija**. En esos casos usamos una constante que introducimos por la entrada T del generador, como hemos visto en el **Ejemplo 7**. Esta operación es segura, porque es un número que nunca cambia
 
-En otros circuitos nos puede interesar que se generen diferentes frecuencias. Esto lo logramos cambiando el valor T de la entrada del generar, pero **NO SE PUEDE HACER** en cualquier momento, o de lo contrario obtendremos transitorios y efectos no deseados
+En otros circuitos nos puede interesar que se generen diferentes frecuencias. Esto lo logramos cambiando el valor T de la entrada del generar, pero **NO SE PUEDE HACER en cualquier momento**, o de lo contrario obtendremos transitorios y efectos no deseados
 
 
 
