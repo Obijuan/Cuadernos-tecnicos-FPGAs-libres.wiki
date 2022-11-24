@@ -206,6 +206,21 @@ TODO
 
 # Generadores infinitos con arranque en ciclo 0
 
+El generador más básico es el que **arranca automáticamente** al alimentar el circuito (arranca en el ciclo 0) y **nunca para**: Está todo el tiempo emitiendo una **señal de periodo T**
+
+Es el componente **Heart-sys-zero** que se encuentra en la colección iceHearts:
+
+(Dibujo)
+
+Por su **entrada T** se introduce **el periodo** (en ciclos) de la señal a generar. Al ser una entrada, podemos modificar su periodo. Esto nos permite emitir señales periódicas infinitas, con diferentes periodos. 
+
+Sin embargo, al cambiar el periodo se produce un **transitorio** que según la aplicación puede no ser deseable. Para que el cambio de periodo se efectúe correctamente, **sólo se debe hacer** cuando la señal **out** esté a **1** (es decir, cuando se ha completado un periodo)
+
+## TODO
+* Hacer bloque heart-sys-zero
+* Hacer dibujo del bloque (SVG)
+* Hacer le dibujo svg explicando el generador
+* Ejemplo: Señal periódica de 4 ciclos
 
 ## TODO
 * Ejemplo: Generando señal infinita de T=4
