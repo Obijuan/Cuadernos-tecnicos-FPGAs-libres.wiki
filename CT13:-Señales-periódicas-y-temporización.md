@@ -217,7 +217,6 @@ Por su **entrada T** se introduce **el periodo** (en ciclos) de la señal a gene
 Sin embargo, al cambiar el periodo se produce un **transitorio** que según la aplicación puede no ser deseable. Para que el cambio de periodo se efectúe correctamente, **sólo se debe hacer** cuando la señal **out** esté a **1** (es decir, cuando se ha completado un periodo)
 
 ## TODO
-* Dibujo svg del bloque Heart-sys-zero
 * Hacer el dibujo svg explicando el generador
 * Ejemplo: Señal periódica de 4 ciclos
 
