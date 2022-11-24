@@ -20,6 +20,7 @@ TODO
       * [Ejemplo 6: Generando una señal de periodo 12](#ejemplo-6-generando-una-se%C3%B1al-de-periodo-12)  
   * [Tipos de generadores](#tipos-de-generadores)  
 * [Generadores infinitos con arranque en Ciclo 0](#generadores-infinitos-con-arranque-en-ciclo-0)  
+  * [Ejemplo 7: Señal periódica de T=4](#ejemplo-7-se%C3%B1al-peri%C3%B3dica-de-t4)  
 
 TODO
 
