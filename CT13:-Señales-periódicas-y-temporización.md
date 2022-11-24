@@ -239,7 +239,7 @@ Estas son las medidas realizadas con el **Osciloscopio de 16 bits**, de las señ
 
 En este dibujo se muestran las medidas con el **Analizador lógico**
 
-(Dibujo medidas con analizador lógico)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-05.png)
 
 ## TODO
 * Heart-sys-zero-rst: Idem, pero con señal de reset. Tiene señal de busy. Nunca termina (salvo reset, que reinicia)
