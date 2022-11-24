@@ -221,10 +221,11 @@ La señal periódica normalizada sale por la salida `out`: Se produce un tic al 
 
 En los ejemplos utilizaremos un **Corazón de 32 bits**,que nos permite representar un rango muy amplio de periodos. Si se quiere **optimizar el tamaño del diseño**, basta con **usar un corazón con menos bits**. Este número viene determiando por el periodo máximo (T) que se quiere generar
 
-## Ejemplo 7: Señal periódica de T=4
+En esta **figura** se muestra el cronograma de cuándo el periodo es de **4 ciclos** (T=4
 
-## TODO
-* Ejemplo: Señal periódica de 4 ciclos
+(Dibujo)
+
+## Ejemplo 7: Señal periódica de T=4
 
 ## TODO
 * Ejemplo: Generando señal infinita de T=4
