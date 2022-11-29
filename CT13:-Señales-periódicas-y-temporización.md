@@ -22,6 +22,7 @@ TODO
 * [Generadores infinitos con arranque en Ciclo 0](#generadores-infinitos-con-arranque-en-ciclo-0)  
   * [Ejemplo 7: Señal periódica de T=4](#ejemplo-7-se%C3%B1al-peri%C3%B3dica-de-t4)  
   * [Cambiando el periodo](#cambiando-el-periodo)  
+  * [Ejemplo 8: LED a dos intensidades](#ejemplo-8-led-a-dos-intensidades)  
 
 TODO
 
