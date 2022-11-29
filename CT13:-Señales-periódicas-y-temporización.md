@@ -24,6 +24,7 @@ TODO
   * [Cambiando el periodo](#cambiando-el-periodo)  
   * [Ejemplo 8: LED a dos intensidades](#ejemplo-8-led-a-dos-intensidades)  
   * [Ejemplo 9: Señal con dos periodos T=2 y 4](#ejemplo-9-se%C3%B1al-con-periodos-t2-y-4)  
+  * [Ejemplo 10: Cambio entre dos periodos sin transitorio (T=2, T=4)](#ejemplo-10-dos-periodos-sin-transitorio-t4-t2)
 
 TODO
 
@@ -274,7 +275,7 @@ En el **cronograma** sólo deberíamos ver dos periodos: inicialmente de 4 y lue
 
 Según la aplicación, el transitorio puede molestar o no. Si queremos que la **transisión sea limpia**, sin transitorios, **sólo se puede cambiar el periodo de la señal cuando haya finalizado el periodo actual**: es decir, cuando la señal `out` del generador esté a **1**
 
-## Ejemplo 10: Dos periodos sin transitorio (T=4, T=2)
+## Ejemplo 10: Cambio entre dos periodos sin transitorio (T=4, T=2)
 
 
 ## TODO
