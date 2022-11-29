@@ -251,6 +251,20 @@ En otros circuitos nos puede interesar que se generen diferentes frecuencias. Es
 
 ## Ejemplo 8: LED a dos intensidades
 
+Vamos a generar una **señal periódica** en la que haya **dos periodos diferentes**: uno de `T=2`, y otro de `T=4`. Para comprobar su funcioanndo **conectamos la señal de salida al LED0**. Cuando la señal es de **periodo 2** ciclos, su **ciclo de trabajo es del 50%**: Es decir, durante la mitad del tiempo el LED está encendido y durante la otra mitad apagado. El resultado es que lo vemos lucir con la mitad de intensidad
+
+Cuando se envía la **señal T=4**, ahora el **ciclo de trabajo es del 25%**. El led está encendido durante 1 ciclo, pero está apagado durante 3. Por ello la intesidad que se aprecia es menor
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-06.png)
+
+Al apretar y soltar el pulsador vemos cómo la intesidad del LED cambia. En esta **animación** se muestra su funcionamiento
+
+Como el ejemplo funciona a "velocidad humana", efectivamente vemos que hay 2 intensidades diferentes, pero no sabemos si hay transitorios. La transición de una señal a otro no sabemos cómo se ha realizado, y si entre medias han aparecido señales de otros periodos diferents a 2 y 4
+
+## Ejemplo 9: Señal con periodos T=2 y 4
+
+
+
 TODO
 
 ## TODO
