@@ -248,7 +248,9 @@ En muchos circuitos necesitaremos **generar una señal de frecuencia fija**. En 
 
 En otros circuitos nos puede interesar que se generen diferentes frecuencias. Esto lo logramos cambiando el valor T de la entrada del generar, pero **NO SE PUEDE HACER en cualquier momento**, o de lo contrario obtendremos transitorios y efectos no deseados
 
+## Ejemplo 8: LED a dos intensidades
 
+TODO
 
 ## TODO
 * Ejemplo: Cambio de periodo: Buscar un circuito en el que haya problemas de transitorio
