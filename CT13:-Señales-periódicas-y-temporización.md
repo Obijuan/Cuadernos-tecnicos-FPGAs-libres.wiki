@@ -269,14 +269,16 @@ En este ejemplo vamos a ver lo que ourre al realizar la **transición** de `T=4`
 
 En el **cronograma** sólo deberíamos ver dos periodos: inicialmente de 4 y luego a 2. Sin embargo vemos que hay un transitorio: aparece un periodo de 3
 
-(Dibujo analizador)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-08.png)
 
-TODO
+Según la aplicación, el transitorio puede molestar o no. Si queremos que la **transisión sea limpia**, sin transitorios, **sólo se puede cambiar el periodo de la señal cuando haya finalizado el periodo actual**: es decir, cuando la señal `out` del generador esté a **1**
+
+## Ejemplo 10: Dos periodos sin transitorio (T=4, T=2)
+
 
 ## TODO
-* Ejemplo: Cambio de periodo: Buscar un circuito en el que haya problemas de transitorio
+
 * Ejemplo: Cambio entre señales de periodo 2 y 3, alternativamente y automáticamente. Un periodo de cada una
-* Ejemplo: Cambio entre señales de 2 y 4, con el pulsador. Se debe ser cómo cambia la intensidad
 * Ejemplo: Circuito sincronizador, para evitar los transitorios
 * Bloque: Heart-sys-zero-K: Igual pero con una Constante donde se pasa el periodo en Ciclos (T)
 * Heart-sys-zero-rst: Idem, pero con señal de reset. Tiene señal de busy. Nunca termina (salvo reset, que reinicia)
