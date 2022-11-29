@@ -23,6 +23,7 @@ TODO
   * [Ejemplo 7: Señal periódica de T=4](#ejemplo-7-se%C3%B1al-peri%C3%B3dica-de-t4)  
   * [Cambiando el periodo](#cambiando-el-periodo)  
   * [Ejemplo 8: LED a dos intensidades](#ejemplo-8-led-a-dos-intensidades)  
+  * [Ejemplo 9: Señal con dos periodos T=2 y 4](#ejemplo-9-se%C3%B1al-con-periodos-t2-y-4)  
 
 TODO
 
