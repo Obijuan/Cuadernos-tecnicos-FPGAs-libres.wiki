@@ -263,7 +263,13 @@ Como el ejemplo funciona a "velocidad humana", efectivamente vemos que hay 2 int
 
 ## Ejemplo 9: Señal con periodos T=2 y 4
 
+En este ejemplo vamos a ver lo que ourre al realizar la **transición** de `T=4` a `T=2`. Primero se emite un periodo con T=4. Dos ciclos después de haber terminado, cambiamos a T=2. 
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-07.png)
+
+En el **cronograma** sólo deberíamos ver dos periodos: inicialmente de 4 y luego a 2. Sin embargo vemos que hay un transitorio: aparece un periodo de 3
+
+(Dibujo analizador)  
 
 TODO
 
