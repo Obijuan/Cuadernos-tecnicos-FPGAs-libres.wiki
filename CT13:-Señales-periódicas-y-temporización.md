@@ -24,7 +24,7 @@ TODO
   * [Cambiando el periodo](#cambiando-el-periodo)  
   * [Ejemplo 8: LED a dos intensidades](#ejemplo-8-led-a-dos-intensidades)  
   * [Ejemplo 9: Señal con dos periodos T=2 y 4](#ejemplo-9-se%C3%B1al-con-periodos-t2-y-4)  
-  * [Ejemplo 10: Cambio entre dos periodos sin transitorio (T=2, T=4)](#ejemplo-10-dos-periodos-sin-transitorio-t4-t2)
+  * [Ejemplo 10: Cambio entre dos periodos sin transitorio (T=2, T=4)](#ejemplo-10-cambio-entre-dos-periodos-sin-transitorio-t4-t2)  
 
 TODO
 
