@@ -285,9 +285,12 @@ Debido a ello, la transición de la señal con T=4 a la señal T=2 se hace limpi
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-10.png)
 
+## Ejemplo 11: Generar alternativamente señales de periodo T=2 y T=5
+
+* Ejemplo: Cambio entre señales de periodo 2 y 5, alternativamente y automáticamente. Un periodo de cada una
+
 ## TODO
 
-* Ejemplo: Cambio entre señales de periodo 2 y 3, alternativamente y automáticamente. Un periodo de cada una
 * Bloque: Heart-sys-zero-K: Igual pero con una Constante donde se pasa el periodo en Ciclos (T)
 * Heart-sys-zero-rst: Idem, pero con señal de reset. Tiene señal de busy. Nunca termina (salvo reset, que reinicia)
   * El rst ya permite que las señales estén desfasadas
