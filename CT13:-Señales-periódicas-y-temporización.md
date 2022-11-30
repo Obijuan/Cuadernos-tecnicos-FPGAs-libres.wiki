@@ -315,6 +315,9 @@ Este es el resultado observado en el **analizador lógico**:
 
 Efectivamente se ve como cada periodo tiene los valores 2, 3, 4... hasta llegar a 10, y se vuelve a comenzar. La transición es limpia, y no hay transitorios
 
+# Generadores infinitos con reset
+
+TODO
 
 ## TODO
 
