@@ -300,6 +300,8 @@ Este es el resultado mostrado en el **Analizador lógico**:
 
 Se comprueba cómo efectivamente se obtienen señales con periodos de 2 y 5 ciclos, alternativamente, y sin transitorios. El primer ciclo es de periodo 2, aunque el analizador no lo detecta (al ser el primero no tiene referencia para calcularlo). Pero vemos que tarda 2 ciclos desde que aparece la señal de arranque (start)
 
+## Ejemplo 12: Señal con periodo T creciente
+
 ## TODO
 
 * Bloque: Heart-sys-zero-K: Igual pero con una Constante donde se pasa el periodo en Ciclos (T)
