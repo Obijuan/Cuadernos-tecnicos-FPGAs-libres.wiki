@@ -303,6 +303,19 @@ Se comprueba cómo efectivamente se obtienen señales con periodos de 2 y 5 cicl
 
 ## Ejemplo 12: Señal con periodo T creciente
 
+En este ejemplo se genera una señal que empieza con periodo `T=2` ciclos, luego cambia a `T=3`, luego `T=4`, etc... Cada nuevo periodo tiene **un ciclo más de duración que el anterior**, hasta llegar a `T=10`, donde vuelve a comenzar
+
+Se utiliza un **contador** que empieza en 2 y tiene un **valor máximo** de **10**. La clave está en que este contador, que determina el periodo, **sólo se puede incrementar cuándo haya terminado el periodo en curso**. Es decir, se incrementa cuando llega un tic por la señal `out`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-13.png)
+
+Este es el resultado observado en el **analizador lógico**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-14.png)
+
+Efectivamente se ve como cada periodo tiene los valores 2, 3, 4... hasta llegar a 10, y se vuelve a comenzar. La transición es limpia, y no hay transitorios
+
+
 ## TODO
 
 * Bloque: Heart-sys-zero-K: Igual pero con una Constante donde se pasa el periodo en Ciclos (T)
