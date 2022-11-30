@@ -26,6 +26,7 @@ TODO
   * [Ejemplo 9: Señal con dos periodos T=2 y 4](#ejemplo-9-se%C3%B1al-con-periodos-t2-y-4)  
   * [Ejemplo 10: Cambio entre dos periodos sin transitorio (T=2, T=4)](#ejemplo-10-cambio-entre-dos-periodos-sin-transitorio-t4-t2)  
   * [Ejemplo 11: Generar alternativamente señales de periodo T=2 y T=5](#ejemplo-11-generar-alternativamente-se%C3%B1ales-de-periodo-t2-y-t5)  
+  * [Ejemplo 12: Señal con periodo T creciente](#ejemplo-12-se%C3%B1al-con-periodo-t-creciente)  
 
 TODO
 
