@@ -288,7 +288,17 @@ Debido a ello, la transición de la señal con T=4 a la señal T=2 se hace limpi
 
 ## Ejemplo 11: Generar alternativamente señales de periodo T=2 y T=5
 
-* Ejemplo: Cambio entre señales de periodo 2 y 5, alternativamente y automáticamente. Un periodo de cada una
+En este ejemplo se generan dos señales alternativametne, de periodos T=2 y T=5. Sólo se saca un periodo de cada señal: Primero un periodo de 2 ciclos, luego de 5, luego otra vez de 2, luego de 5...
+
+La clave para cambiar de un periodo a otro es usar la señal **out** del generador que indica que el periodo actual ha concluido. En ese momento es cuando **se puede conmutar** al siguiente periodo. Se utiliza un **biestable T** que conmuta entre los periodos de 2 y 5
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-11.png)
+
+Este es el resultado mostrado en el **Analizador lógico**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-12.png)
+
+Se comprueba cómo efectivamente se obtienen señales con periodos de 2 y 5 ciclos, alternativamente, y sin transitorios. El primer ciclo es de periodo 2, aunque el analizador no lo detecta (al ser el primero no tiene referencia para calcularlo). Pero vemos que tarda 2 ciclos desde que aparece la señal de arranque (start)
 
 ## TODO
 
