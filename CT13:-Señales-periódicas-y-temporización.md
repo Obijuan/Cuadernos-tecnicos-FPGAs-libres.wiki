@@ -324,15 +324,24 @@ Gracias a esto, podemos **resincronizar** los generadores en cualquier momento, 
 
 En importante recordar que la señal de reset provoca un cambio **brusco**: El generador abandona su estado actual y pasa de manera abrupta a su estado inicial. Por ello, en la salida out puede haber transitorios. Sin embargo, la idea de usar el reset es justo esa: **Hacer un borrón y cuenta nueva**. Da igual lo que haya pasado antes del reset. A todos los efectos será como si el circuito arrancase desde el principio
 
+El bloque es **Heart-sys-zero-rst**. Es igual que el generador infinito, pero ahora incluye la entrada `rst`
+
+(Dibujo del bloque)
 
 
 TODO
 
+* Usar el bloque delay para implementar uno con reset manual, y medirlo con el analizador. Observar la señal de busy...
+* Hacer un ejemplo
+* Convertirlo en bloque
+* MIsmo ejemplo pero con el nuevo bloque
+* Dibujo del bloque....
+* Ejemplo de generación de dos señales en oposicion de fase (T=2)
+* Ejemplo de generación de 4 señales desfasadas 90 grados (T=4)
+
 ## TODO
 
 * Bloque: Heart-sys-zero-K: Igual pero con una Constante donde se pasa el periodo en Ciclos (T)
-* Heart-sys-zero-rst: Idem, pero con señal de reset. Tiene señal de busy. Nunca termina (salvo reset, que reinicia)
-  * El rst ya permite que las señales estén desfasadas
 * Heart-sys-zero-rst-T: Idem, pero se pasa entrada T. Cada vez que hay reset se recalcula. Esto permite que los corazones se reinicien con valores nuevos de T (y poder así cambiar de periodo a lo largo del tiempo) 
 
 # Borrador
