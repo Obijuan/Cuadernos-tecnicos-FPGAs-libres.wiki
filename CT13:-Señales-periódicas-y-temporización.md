@@ -372,10 +372,13 @@ Un tic por la **señal de reset** hace que el generador se reinicie. Pero si se 
 
 Esto es lo que se captura con el **analizador lógico**:
 
-(analizador lógico)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-21.png)  
+
+## Ejemplo 16: Señales desfasadas 90 grados
+
+
 
 TODO
-* Ejemplo de generación de dos señales en oposicion de fase (T=2)
 * Ejemplo de generación de 4 señales desfasadas 90 grados (T=4)
 
 ## TODO
