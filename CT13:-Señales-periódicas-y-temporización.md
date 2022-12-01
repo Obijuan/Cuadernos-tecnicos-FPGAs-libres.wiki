@@ -330,7 +330,7 @@ Implementamos el generador a partir de un **contador con reset**. Como es un gen
 
 En este ejemplo se genera una señal periódico de `T=5`. Al apretar el pulsador `SW1` se reinicia el generador, con lo cual comienza de nuevo con el periodo 0
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-15.png)
 
 (Imagen del analizador)  
 
