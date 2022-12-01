@@ -390,19 +390,6 @@ TODO
 # Borrador
 (Borrador)(Ideas previas)
 
-* Obtenemos una señal periódico cuyo periodo es 2 * Tclk. Es decir, que su frecuencia es la mitad que la del reloj del sistema: Tenemos un elemento que genera una señal divisor entre 2
-
-* test-01.ice: Medición de un tic generado manualmente. Se ve cómo viaje a través de 2 biestables. Se ve perfectamente cómo los biestables retrasan
-
-### Circuito sysclk/2 con dos biestables D en serie
-
-* sysclk-div2.ice: Comprobado! Se genera señal de 6Mhz. Ocupa 4 LC (Sin el medidor)
-* sysclk-div2.ice: Comprobado! La misma señal de 6Mhz, pero ocupa 3 LC (sin el medidor)
-
-El siguiente elemento a crear es el biestable T del sistema. A partir de él conseguimos una señal de reloj del sistema con la frecuencia mitad (sysclk/2)
-
-Biestable T listo!
-
 ## Puerto serie
 
 Tanto el gtkterm como el scriptcommunicator funcionan con una velocidad serie de 12Mbps. Esto nos permite probar un transmisor seria de 12Mbaudios en la FPGA
