@@ -363,15 +363,14 @@ Esto es lo que se captura en el **analizador lógico**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-19.png)  
 
+## Ejemplo 15: Generador pausado durante 4 ciclos
+
 ### TODO
 
 (Dibujo del bloque)
 
 
 TODO
-* Convertirlo en bloque
-* MIsmo ejemplo pero con el nuevo bloque
-* Dibujo del bloque....
 * Ejemplo de generación de dos señales en oposicion de fase (T=2)
 * Ejemplo de generación de 4 señales desfasadas 90 grados (T=4)
 
