@@ -357,7 +357,11 @@ Mientras la **señal de reset** esté a **1**, el generador permanece (encendido
 
 Es un ejemplo similar al 13. Se genera una señal de periodo `T=7`. Al apretar el pulsador `SW1` se reinicia el generador
 
-(Dibujo circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-18.png)
+
+Esto es lo que se captura en el **analizador lógico**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-19.png)  
 
 ### TODO
 
