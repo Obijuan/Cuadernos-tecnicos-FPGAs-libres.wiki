@@ -404,18 +404,6 @@ El elemento básico de partida es el contador de 1 bit (antiguo biestable T). Es
 
 Otro elmento básico es el width, que genera un pulso de N tics de anchura. Vamos a comenzar por el más basico: width-x2: Generar un tic de 2 bits de anchura. Se implementa con la or del tic actual y un tic retrasado: **width-x2**
 
-# Generando señales periódicas
-
-Las **señales periódicas** se caracterizan porque sólo necesitamos conocer un trozo de la señal, cuya duración denominamos **periodo** (T). Este trozo de señal se repite, generando la señal completa
-
-Como las señales que usamos son digitales, estas señales periódicas están formadas por pulsos que se repiten
-
-(Dibujo señal periódica)
-
-Para **caracterizar** estas señales necesitamos conocer el **periodo** (T), la **anchura del pulso** (W), y la **fase inicial** (𝜙0) (que indica el punto donde comienza nuestra señal). El tiempo lo medimos en ciclos, por lo que T nos indica el número de ciclos que deben transcurrir hasta que la señal se repita. La fase inicial es el ciclo en el que comienza la señal, entre 0 y T-1
-
-(Dibujo de todos los parḿetros)
-
 # Log
 
 ## Lunes, Nov-7-2022  
