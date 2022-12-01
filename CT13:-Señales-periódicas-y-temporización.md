@@ -366,10 +366,11 @@ Esto es lo que se captura en el **analizador lógico**
 
 ## Ejemplo 15: Generador pausado durante 5 ciclos
 
-### TODO
+Un tic por la **señal de reset** hace que el generador se reinicie. Pero si se introduce un **pulso de N ciclos**, el generador estará **pausado** durante N ciclos, y luego continua. En este ejemplo hay un generador de `T=2`. Cuando se aprieta el pulsador `SW1` se genera un pulso de reset de 5 ciclos, que hace que el generador esté parado durante eso cilos, para comenzar con el periodo 0
 
-(Dibujo del bloque)
+(Dibujo circuito)  
 
+(analizador lógico)  
 
 TODO
 * Ejemplo de generación de dos señales en oposicion de fase (T=2)
