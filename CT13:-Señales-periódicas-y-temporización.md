@@ -29,6 +29,7 @@ TODO
   * [Ejemplo 12: Señal con periodo T creciente](#ejemplo-12-se%C3%B1al-con-periodo-t-creciente)  
 * [Generadores infinitos con reset](#generadores-infinitos-con-reset)  
   * [Ejemplo 13: Implementación del generador infinito con reset](#ejemplo-13-implementacion-del-generador-infinito-con-reset)  
+  * [El bloque Heart-sys-zero-rst](#el-bloque-heart-sys-zero-rst)  
 
 TODO
 
