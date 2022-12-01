@@ -30,6 +30,7 @@ TODO
 * [Generadores infinitos con reset](#generadores-infinitos-con-reset)  
   * [Ejemplo 13: Implementación del generador infinito con reset](#ejemplo-13-implementacion-del-generador-infinito-con-reset)  
   * [El bloque Heart-sys-zero-rst](#el-bloque-heart-sys-zero-rst)  
+  * [Ejemplo 14: Probando el bloque Heart-Sys-zero-rst](#ejemplo-14-probando-el-bloque-heart-sys-zero-rst)  
 
 TODO
 
