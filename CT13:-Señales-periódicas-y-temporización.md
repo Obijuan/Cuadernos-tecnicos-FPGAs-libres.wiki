@@ -351,9 +351,6 @@ El bloque es **Heart-sys-zero-rst**. Es igual que el generador infinito, pero ah
 
 
 TODO
-
-* Usar el bloque delay para implementar uno con reset manual, y medirlo con el analizador. Observar la señal de busy...
-* Hacer un ejemplo
 * Convertirlo en bloque
 * MIsmo ejemplo pero con el nuevo bloque
 * Dibujo del bloque....
