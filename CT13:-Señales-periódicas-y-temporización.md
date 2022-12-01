@@ -335,9 +335,13 @@ En este ejemplo se genera una señal periódico de `T=5`. Al apretar el pulsador
 
 El contador es módulo 5. Cuando su cuenta llega a 4, se activa la señal `max` para indicar que ha alcanzado su valor máximo, y esta señal es la que reinicia el contador.  El estado del contador es pone a `ON` en el ciclo inicial, y **nunca** se apaga
 
-Cuando se activa la señal de `rst` el contador se inicializa, y se vuelve a generar el periodo 0. En esta figura se muestra el resultado en el **analizador lógico**
+Cuando se activa la señal de `rst` el contador se inicializa, y se vuelve a generar el **periodo 0**. En esta figura se muestra el resultado en el **analizador lógico**
 
-(Imagen del analizador)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-16.png)
+
+Antes del reset el generador funcionaba, emitiendo periodos de 5 ciclos. Al recibir el reset el generador se reinicia, y comienza a generar el periodo 0. Sin embargo, como el reset se ha hecho antes de concluir el periodo, el resultado es que aparece un transitorio, que tiene  un periodo de 9 ciclos
+
+Esto NO es un problema, ya que es justo lo que se quiere. Nos olvidamos de la señal anterior al reset, y comenzamos de nuevo al recibir el reset
 
 ### TODO
 
