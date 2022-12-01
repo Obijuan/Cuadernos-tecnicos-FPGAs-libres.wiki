@@ -324,6 +324,18 @@ Gracias a esto, podemos **resincronizar** los generadores en cualquier momento, 
 
 En importante recordar que la señal de reset provoca un cambio **brusco**: El generador abandona su estado actual y pasa de manera abrupta a su estado inicial. Por ello, en la salida out puede haber transitorios. Sin embargo, la idea de usar el reset es justo esa: **Hacer un borrón y cuenta nueva**. Da igual lo que haya pasado antes del reset. A todos los efectos será como si el circuito arrancase desde el principio
 
+## Ejemplo 13: Implementacion del generador infinito con reset
+
+Implementamos el generador a partir de un **contador con reset**. Como es un generador infinito, **arranca en el ciclo 0** y su estado es **siempre encendido**. La **señal de reset** lo lleva a su estado inicial, pero **NO LO APAGA**. Un generador infinito, por definición, siempre está funcionando 
+
+En este ejemplo se genera una señal periódico de `T=5`. Al apretar el pulsador `SW1` se reinicia el generador, con lo cual comienza de nuevo con el periodo 0
+
+(Dibujo circuito)  
+
+(Imagen del analizador)  
+
+### TODO
+
 El bloque es **Heart-sys-zero-rst**. Es igual que el generador infinito, pero ahora incluye la entrada `rst`
 
 (Dibujo del bloque)
