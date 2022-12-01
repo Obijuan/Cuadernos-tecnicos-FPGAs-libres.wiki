@@ -346,13 +346,17 @@ Esto NO es un problema, ya que es justo lo que se quiere. Nos olvidamos de la se
 
 ## El bloque Heart-sys-zero-rst
 
-El bloque **Heart-sys-zero-rst** es similar al **Heart-sys-zero** pero con la entrada de `rst`
+El bloque **Heart-sys-zero-rst** es similar al **Heart-sys-zero** pero con la entrada de `rst`. Es un generador infinito con reset
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-17.png)
 
 Mientras la **señal de reset** esté a **1**, el generador permanece (encendido) en el **estado inicial**. Su salida será 0. Cuando `rst` vuelve a 0, el generedor continúa su incremento de ciclos
 
 ## Ejemplo 14: Probando el bloque Heart-sys-zero-rst
+
+Es un ejemplo similar al 13. Se genera una señal de periodo T=7. Al apretar el pulsador `SW1` se reinicia el generador
+
+(Dibujo circuito)  
 
 ### TODO
 
