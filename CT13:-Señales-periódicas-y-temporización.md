@@ -31,7 +31,7 @@ TODO
   * [Ejemplo 13: Implementación del generador infinito con reset](#ejemplo-13-implementacion-del-generador-infinito-con-reset)  
   * [El bloque Heart-sys-zero-rst](#el-bloque-heart-sys-zero-rst)  
   * [Ejemplo 14: Probando el bloque Heart-Sys-zero-rst](#ejemplo-14-probando-el-bloque-heart-sys-zero-rst)  
-  * [Ejemplo 15: Generador pausado durante 4 ciclos](#ejemplo-15-generador-pausado-durante-4-ciclos)  
+  * [Ejemplo 15: Generador pausado durante 5 ciclos](#ejemplo-15-generador-pausado-durante-5-ciclos)  
 
 TODO
 
@@ -364,7 +364,7 @@ Esto es lo que se captura en el **analizador lógico**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-19.png)  
 
-## Ejemplo 15: Generador pausado durante 4 ciclos
+## Ejemplo 15: Generador pausado durante 5 ciclos
 
 ### TODO
 
