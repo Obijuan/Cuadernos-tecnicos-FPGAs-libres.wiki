@@ -355,7 +355,7 @@ Mientras la **señal de reset** esté a **1**, el generador permanece (encendido
 
 ## Ejemplo 14: Probando el bloque Heart-sys-zero-rst
 
-Es un ejemplo similar al 13. Se genera una señal de periodo T=7. Al apretar el pulsador `SW1` se reinicia el generador
+Es un ejemplo similar al 13. Se genera una señal de periodo `T=7`. Al apretar el pulsador `SW1` se reinicia el generador
 
 (Dibujo circuito)  
 
