@@ -343,9 +343,9 @@ Antes del reset el generador funcionaba, emitiendo periodos de 5 ciclos. Al reci
 
 Esto NO es un problema, ya que es justo lo que se quiere. Nos olvidamos de la señal anterior al reset, y comenzamos de nuevo al recibir el reset
 
-### TODO
+## El bloque Heart-sys-zero-rst
 
-El bloque es **Heart-sys-zero-rst**. Es igual que el generador infinito, pero ahora incluye la entrada `rst`
+### TODO
 
 (Dibujo del bloque)
 
