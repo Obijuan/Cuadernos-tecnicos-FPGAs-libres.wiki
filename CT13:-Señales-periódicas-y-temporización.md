@@ -32,7 +32,7 @@ TODO
   * [El bloque Heart-sys-zero-rst](#el-bloque-heart-sys-zero-rst)  
   * [Ejemplo 14: Probando el bloque Heart-Sys-zero-rst](#ejemplo-14-probando-el-bloque-heart-sys-zero-rst)  
   * [Ejemplo 15: Generador pausado durante 5 ciclos](#ejemplo-15-generador-pausado-durante-5-ciclos)  
-  * [Ejemplo 16: Señales desfadas 90 grados](#ejemplo-16-se%C3%B1ales-desfasadas-90-grados)  
+  * [Señales periódicas y FASE](#se%C3%B1ales-peri%C3%B3dicas-y-fase)  
 
 TODO
 
