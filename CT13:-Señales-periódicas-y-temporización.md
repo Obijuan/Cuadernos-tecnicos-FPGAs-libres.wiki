@@ -375,7 +375,9 @@ Esto es lo que se captura con el **analizador lógico**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-21.png)  
 
-## Ejemplo 16: Señales desfasadas 90 grados
+## Señales periódicas y FASE
+
+
 
 
 
