@@ -377,9 +377,36 @@ Esto es lo que se captura con el **analizador lógico**:
 
 ## Señales periódicas y FASE
 
+Antes de seguir con la **construcción** de nuestros **generadores de señales periódicas**, tenemos que entender este **concepto fundamental**: LA **FASE** de una señal periódica
 
+La **Fase** es un concepto **espacial**, por ello vamos a volver a nuestro ejemplo de las **vías del tren**. Como estamos trabajando con señales periódicas, sabes que esto se corresponde con **vías circulares**, en la que el **tramo final** está conectado con el **tramo inicial**, formando un **bucle espacial**
 
+Supongamos que nuestro **circuito ferrovial** está formado por **8 tramos iguales**, denominados desde el Tramo 0 hasta el Tramo 7, dispuestos según una trayectoria circular en sentido antihorario
 
+(Dibujo)
+
+En un instante determinado, el tren sólo puede estar en uno (y sólo uno) de los tramos (no puede estar entre dos tramos, ni en dos tramos diferentes)
+
+### TODO
+* La fase es el tramo en el que se encuentra el tren. Así en nuestro ejemplo tenemos 8 fases diferentes, que se corresopnden con los 8 tramos: desde el 0 hasta el 7
+* La fase NO es tiempo. Es el tramo físico (espacio) en el que se encuentra
+* Como es una vía circular, la fase se puede expresar como un **angulo**. Así, el tramo 0, es la fase de 0 grados. El tramo 1 es la fase de 45 grados.....
+* El expresarlo omo un ańgulo nos permite fácilmente trabajar con el concepto de algo cíclico: Al dar una vuelta completa vuelve al comienzo. Ese concepto se entiede más fácilmente usando grados que no número lineales
+* usamos una representación simplificada: Circunferencia con los puntos en los extremos de radios (y entre medias no hay nada)....
+* Ejemplo: mapear el tramo férreo en los 8 LEDs, y usar el pulsador para CAMBIAR DE FASE. Es un ejemplo YA hecho, pero ahora lo describimos con la terminología correcta
+* El evento pulsador hace que el tren avance de fase (pasa al tramo sigiente). La velocidad es externo a la fase... podemmos tardar más tiempo, o menos en hacer la transición....
+* Ejemplo: Usar un corazón periódico para las transiciones de fase
+* Esto nos representa la naturaleza cíclica de las cosas periódicas...
+* Función periódica normalizada: A uno de los tramos (y sólo a 1), le damos una función especial: haremos que cuando el tren llegue a ese tramo, se emita un pitido: un beep corto. Este beep puede estar en cualquier fase (tramo), pero nosotros usaremos el tramo 7 (el último). De esta manera, cuando el tren llega al último tramo (justo antes de repetir, o de comenzar la siguiente vuelta), se emite este beep.
+* Si el tren se mueve a velocidad constante, escucharemos un pitido periódico: 0,1,2,...,7(beep), 0,1,2...7,(beep)....
+* Sin embargo, aunque la velocida no sea constante, el echo de que sea una vía circular hace que tenga un comportamiento cíclico y de repetición: Al final el tren pasa una y otra vez por las mismas fases
+* En vez del beep, lo que nuestros generadores sacan es un "tic" (y sólo uno): es nuestra señal periódica mínima (normalizada)
+* Mostrar con un dibujo
+* Concepto: Diferencia de fase: Dos trenes en vías distintas. Diremos que están en fase, si en en todo momento la diferencia de sus fases es 0. La idea intuitiva de estar en fase es: Se mueven exactamente igual (siempre en las mismas fases)
+* Ejemplo con 4 tramos (porque podemos usar 4 + 4 leds para su repreentación)
+* Ejemplo de emitir 2 beeps (uno cada uno, pero de diferentes tonos): Al estar en fase los dos tonos se emiten a la vez
+* Ejemplo de diferencia de fase de 180 grados y 90 grados....
+* Ejemplos sistemáticos desde T=2.. viendo lo que va sucediendo.....
 
 TODO
 * Ejemplo de generación de 4 señales desfasadas 90 grados (T=4)
