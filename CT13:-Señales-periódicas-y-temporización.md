@@ -407,7 +407,8 @@ En un instante determinado, el tren sólo puede estar en uno (y sólo uno) de lo
 * Ejemplo de emitir 2 beeps (uno cada uno, pero de diferentes tonos): Al estar en fase los dos tonos se emiten a la vez
 * Ejemplo de diferencia de fase de 180 grados y 90 grados....
 * Ejemplos sistemáticos desde T=2.. viendo lo que va sucediendo.....
-* En los generadores infinitos, el reset lleva al generador a su fase 0 (pero siguen en movimiento)
+* En los generadores infinitos, el reset lleva al generador a su fase 0 (pero siguen en movimiento).
+* La idea de busy es si hay tren o no. Si hay tren pero está todo el rato en fase 0, la vía está ocupada (no puedes meter otro tren). Por tanto busy es 1
 
 TODO
 * Ejemplo de generación de 4 señales desfasadas 90 grados (T=4)
