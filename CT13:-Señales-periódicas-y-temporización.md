@@ -393,9 +393,17 @@ La vía circular la podemos expresar como una **circunferencia** que está divid
 
 El tren está en la **fase 0** (0 grados), y se mueve hacia las fases de 45 grados, 90 grados, 135 grados... 315 grados que se corresponden con los tramos 0, 1, 2, 3.... hasta el 7
 
-La **fase se expresa en grados**, y en ella está implícita la idea de algo circular, que gira volviendo siempre al mismo punto de comienzo
+La **fase se expresa en grados**, y en ella está implícita la idea de algo circular, que gira volviendo siempre al mismo punto de comienzo. La fase en grados se calcula con la siguiente fórmula:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-03.png)
 
 Ahora bien, este concepto es más profundo. La fase implica algo cíclico, que gira, pero no tiene necesariamente que ser algo periódico. El "tren" puede comenzar en la fase 0 (tramo 0) y permanecer ahí todo el tiempo necesario. **La transición al resto de fases** está determinado por **eventos genéricos**, que pueden ser no periódicos
+
+En los siguientes apartados veremos algunos ejemplos
+
+## Ejemplo 16: Movimiento cíclico y manual de un LED a lo largo de 8 posiciones
+
+TODO
 
 ### TODO
 * Ejemplo: mapear el tramo férreo en los 8 LEDs, y usar el pulsador para CAMBIAR DE FASE. Es un ejemplo YA hecho, pero ahora lo describimos con la terminología correcta
