@@ -408,12 +408,15 @@ En los siguientes apartados veremos algunos ejemplos
 
 Este es el **mismo ejemplo 3** en el que un LED se desplaza cíclicamente cada vez que se aprieta el pulsador `SW1`. Ahora utilizamos 8 LEDs. Y en realidad lo que está ocurriendo es que el pulsador es el **evento** que provoca **el cambio de fase**. Es un **cambio de fase manual**, y por tanto, no tiene por qué se periódico (no tiene por que tardar el mismo tiempo en dar las vueltas). Pero sí **es cíclico** (hay un bucle espacial)
 
-(Dibujo circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-04.png)
 
-TODO
+La velocidad a la que se mueve el LED es externo a la fase. Depende del evento de transición, que en este ejemplo es el pulsador
+
+## Ejemplo 17: Movimiento cíclo y automático de un LED
+
+
 
 ### TODO
-* El evento pulsador hace que el tren avance de fase (pasa al tramo sigiente). La velocidad es externo a la fase... podemmos tardar más tiempo, o menos en hacer la transición....
 * Ejemplo: Usar un corazón periódico para las transiciones de fase
 * Esto nos representa la naturaleza cíclica de las cosas periódicas...
 * Función periódica normalizada: A uno de los tramos (y sólo a 1), le damos una función especial: haremos que cuando el tren llegue a ese tramo, se emita un pitido: un beep corto. Este beep puede estar en cualquier fase (tramo), pero nosotros usaremos el tramo 7 (el último). De esta manera, cuando el tren llega al último tramo (justo antes de repetir, o de comenzar la siguiente vuelta), se emite este beep.
