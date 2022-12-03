@@ -36,6 +36,7 @@ TODO
   * [Ejemplo 16: Movimiento cíclico y manual de un LED a lo largo de 8 posiciones](#ejemplo-16-movimiento-c%C3%ADclico-y-manual-de-un-led-a-lo-largo-de-8-posiciones)  
   * [Ejemplo 17: Movimiento cíclico y automático de un LED](#ejemplo-17-movimiento-c%C3%ADclico-y-autom%C3%A1tico-de-un-led)  
   * [Función de fase](#funci%C3%B3n-de-fase)  
+  * [Ejemplo 18: Función de fase: pitidos periódicos](#ejemplo-18-funci%C3%B3n-de-fase-pitidos-peri%C3%B3dicos)  
 
 TODO
 
