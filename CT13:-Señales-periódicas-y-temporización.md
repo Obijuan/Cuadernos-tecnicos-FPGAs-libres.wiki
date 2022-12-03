@@ -34,7 +34,7 @@ TODO
   * [Ejemplo 15: Generador pausado durante 5 ciclos](#ejemplo-15-generador-pausado-durante-5-ciclos)  
   * [Señales periódicas y FASE](#se%C3%B1ales-peri%C3%B3dicas-y-fase)  
   * [Ejemplo 16: Movimiento cíclico y manual de un LED a lo largo de 8 posiciones](#ejemplo-16-movimiento-c%C3%ADclico-y-manual-de-un-led-a-lo-largo-de-8-posiciones)  
-  * [Ejemplo 17: Movimiento cíclico y automático de un LED](#ejemplo-17-movimiento-c%C3%ADclo-y-autom%C3%A1tico-de-un-led)  
+  * [Ejemplo 17: Movimiento cíclico y automático de un LED](#ejemplo-17-movimiento-c%C3%ADclico-y-autom%C3%A1tico-de-un-led)  
 
 TODO
 
