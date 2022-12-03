@@ -427,11 +427,11 @@ Sobre este espacio de la fase, definimos una función que vale 1 para una fase d
 
 ## Ejemplo 18: Función de fase: Pitidos periódicos
 
+Este es un circuito ejemplo en el que se reproducen pitidos periódicos. El LED se mueve cíclicamente por las 8 posiciones. Al llegar a la posición 7, se emite un pitido
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-06.png)  
 
 ### TODO
-* Si el tren se mueve a velocidad constante, escucharemos un pitido periódico: 0,1,2,...,7(beep), 0,1,2...7,(beep)....
-* Sin embargo, aunque la velocida no sea constante, el echo de que sea una vía circular hace que tenga un comportamiento cíclico y de repetición: Al final el tren pasa una y otra vez por las mismas fases
 * En vez del beep, lo que nuestros generadores sacan es un "tic" (y sólo uno): es nuestra señal periódica mínima (normalizada)
 * Mostrar con un dibujo
 * Concepto: Diferencia de fase: Dos trenes en vías distintas. Diremos que están en fase, si en en todo momento la diferencia de sus fases es 0. La idea intuitiva de estar en fase es: Se mueven exactamente igual (siempre en las mismas fases)
