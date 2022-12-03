@@ -413,7 +413,7 @@ Este es el **mismo ejemplo 3** en el que un LED se desplaza cíclicamente cada v
 
 La velocidad a la que se mueve el LED es externo a la fase. Depende del evento de transición, que en este ejemplo es el pulsador
 
-## Ejemplo 17: Movimiento cíclo y automático de un LED
+## Ejemplo 17: Movimiento cíclico y automático de un LED
 
 
 
