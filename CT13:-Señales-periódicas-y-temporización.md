@@ -393,10 +393,11 @@ La vía circular la podemos expresar como una **circunferencia** que está divid
 
 El tren está en la **fase 0** (0 grados), y se mueve hacia las fases de 45 grados, 90 grados, 135 grados... 315 grados que se corresponden con los tramos 0, 1, 2, 3.... hasta el 7
 
+La **fase se expresa en grados**, y en ella está implícita la idea de algo circular, que gira volviendo siempre al mismo punto de comienzo
+
+Ahora bien, este concepto es más profundo. La fase implica algo cíclico, que gira, pero no tiene necesariamente que ser algo periódico. El "tren" puede comenzar en la fase 0 (tramo 0) y permanecer ahí todo el tiempo necesario. **La transición al resto de fases** está determinado por **eventos genéricos**, que pueden ser no periódicos
+
 ### TODO
-* Como es una vía circular, la fase se puede expresar como un **angulo**. Así, el tramo 0, es la fase de 0 grados. El tramo 1 es la fase de 45 grados.....
-* El expresarlo omo un ańgulo nos permite fácilmente trabajar con el concepto de algo cíclico: Al dar una vuelta completa vuelve al comienzo. Ese concepto se entiede más fácilmente usando grados que no número lineales
-* usamos una representación simplificada: Circunferencia con los puntos en los extremos de radios (y entre medias no hay nada)....
 * Ejemplo: mapear el tramo férreo en los 8 LEDs, y usar el pulsador para CAMBIAR DE FASE. Es un ejemplo YA hecho, pero ahora lo describimos con la terminología correcta
 * El evento pulsador hace que el tren avance de fase (pasa al tramo sigiente). La velocidad es externo a la fase... podemmos tardar más tiempo, o menos en hacer la transición....
 * Ejemplo: Usar un corazón periódico para las transiciones de fase
