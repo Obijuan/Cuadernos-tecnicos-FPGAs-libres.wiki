@@ -398,11 +398,15 @@ La **fase se expresa en grados**, y en ella está implícita la idea de algo cir
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-03.png)
 
-Ahora bien, este concepto es más profundo. La fase implica algo cíclico, que gira, pero no tiene necesariamente que ser algo periódico. El "tren" puede comenzar en la fase 0 (tramo 0) y permanecer ahí todo el tiempo necesario. **La transición al resto de fases** está determinado por **eventos genéricos**, que pueden ser no periódicos
+Aunque en muchas ocasiones, cuando estemos expresando ideas, utilizaremos como la fase el número que describe su posición (Ej. tramo). Así, a veces hablaremos de la fase 0, fase 1, fase 2... refiriéndolos a los distintos estados en los que puede estar mi sistema
+
+Ahora bien, este concepto de fase es más profundo. **La fase implica algo cíclico**, que gira, pero no tiene necesariamente que ser algo periódico. El "tren" puede comenzar en la fase 0 (tramo 0) y permanecer ahí todo el tiempo necesario. **La transición al resto de fases** está determinado por **eventos genéricos**, que pueden ser no periódicos
 
 En los siguientes apartados veremos algunos ejemplos
 
 ## Ejemplo 16: Movimiento cíclico y manual de un LED a lo largo de 8 posiciones
+
+Este es el mismo ejemplo 
 
 TODO
 
