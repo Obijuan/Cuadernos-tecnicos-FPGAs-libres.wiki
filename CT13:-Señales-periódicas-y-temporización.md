@@ -406,12 +406,13 @@ En los siguientes apartados veremos algunos ejemplos
 
 ## Ejemplo 16: Movimiento cíclico y manual de un LED a lo largo de 8 posiciones
 
-Este es el mismo ejemplo 
+Este es el **mismo ejemplo 3** en el que un LED se desplaza cíclicamente cada vez que se aprieta el pulsador `SW1`. Ahora utilizamos 8 LEDs. Y en realidad lo que está ocurriendo es que el pulsador es el **evento** que provoca **el cambio de fase**. Es un **cambio de fase manual**, y por tanto, no tiene por qué se periódico (no tiene por que tardar el mismo tiempo en dar las vueltas). Pero sí **es cíclico** (hay un bucle espacial)
+
+(Dibujo circuito)
 
 TODO
 
 ### TODO
-* Ejemplo: mapear el tramo férreo en los 8 LEDs, y usar el pulsador para CAMBIAR DE FASE. Es un ejemplo YA hecho, pero ahora lo describimos con la terminología correcta
 * El evento pulsador hace que el tren avance de fase (pasa al tramo sigiente). La velocidad es externo a la fase... podemmos tardar más tiempo, o menos en hacer la transición....
 * Ejemplo: Usar un corazón periódico para las transiciones de fase
 * Esto nos representa la naturaleza cíclica de las cosas periódicas...
