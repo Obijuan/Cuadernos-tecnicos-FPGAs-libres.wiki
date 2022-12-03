@@ -420,8 +420,6 @@ En este ejemplo usamos un **corazón** para generar el **evento de transición d
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-05.png)
 
 ### TODO
-* Ejemplo: Usar un corazón periódico para las transiciones de fase
-* Esto nos representa la naturaleza cíclica de las cosas periódicas...
 * Función periódica normalizada: A uno de los tramos (y sólo a 1), le damos una función especial: haremos que cuando el tren llegue a ese tramo, se emita un pitido: un beep corto. Este beep puede estar en cualquier fase (tramo), pero nosotros usaremos el tramo 7 (el último). De esta manera, cuando el tren llega al último tramo (justo antes de repetir, o de comenzar la siguiente vuelta), se emite este beep.
 * Si el tren se mueve a velocidad constante, escucharemos un pitido periódico: 0,1,2,...,7(beep), 0,1,2...7,(beep)....
 * Sin embargo, aunque la velocida no sea constante, el echo de que sea una vía circular hace que tenga un comportamiento cíclico y de repetición: Al final el tren pasa una y otra vez por las mismas fases
