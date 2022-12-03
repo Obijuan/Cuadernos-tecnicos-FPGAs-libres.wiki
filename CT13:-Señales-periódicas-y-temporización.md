@@ -381,9 +381,9 @@ Antes de seguir con la **construcción** de nuestros **generadores de señales p
 
 La **Fase** es un concepto **espacial**, por ello vamos a volver a nuestro ejemplo de las **vías del tren**. Como estamos trabajando con señales periódicas, sabemos que esto se corresponde con **vías circulares**, en las que el **tramo final** está conectado con el **tramo inicial**, formando un **bucle espacial**
 
-Supongamos que nuestro **circuito ferrovial** está formado por **8 tramos iguales**, denominados desde el **Tramo 0** hasta el **Tramo 7**, dispuestos según una trayectoria circular en sentido antihorario
+Supongamos que nuestro **circuito ferrovial** está formado por **8 tramos iguales**, denominados desde el **Tramo 0** hasta el **Tramo 7**, dispuestos según una trayectoria circular en **sentido antihorario**
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-01.png)
 
 En un instante determinado, el tren sólo puede estar en uno (y sólo uno) de los tramos (no puede estar entre dos tramos, ni en dos tramos diferentes)
 
