@@ -33,6 +33,7 @@ TODO
   * [Ejemplo 14: Probando el bloque Heart-Sys-zero-rst](#ejemplo-14-probando-el-bloque-heart-sys-zero-rst)  
   * [Ejemplo 15: Generador pausado durante 5 ciclos](#ejemplo-15-generador-pausado-durante-5-ciclos)  
   * [Señales periódicas y FASE](#se%C3%B1ales-peri%C3%B3dicas-y-fase)  
+  * [Ejemplo 16: Movimiento cíclico y manual de un LED a lo largo de 8 posiciones](#ejemplo-16-movimiento-c%C3%ADclico-y-manual-de-un-led-a-lo-largo-de-8-posiciones)  
 
 TODO
 
