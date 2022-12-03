@@ -385,11 +385,15 @@ Supongamos que nuestro **circuito ferrovial** está formado por **8 tramos igual
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-01.png)
 
-En un instante determinado, el tren sólo puede estar en uno (y sólo uno) de los tramos (no puede estar entre dos tramos, ni en dos tramos diferentes)
+En un instante determinado, el tren sólo puede estar en uno (y sólo uno) de los tramos (no puede estar entre dos tramos, ni en dos tramos diferentes). Es **la fase** (o tramo). En este ejemplo el tren sólo puede estar en 8 fases diferentes (o tramos), numeradas desde la **fase 0** hasta la **fase 8**
+
+La vía circular la podemos expresar como una **circunferencia** que está dividida en 8 sectores. Por ello **la fase la expresamos en grados**. Cada tramo ahora se corresponde con un ángulo (su fase)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-02.png)
+
+El tren está en la **fase 0** (0 grados), y se mueve hacia las fases de 45 grados, 90 grados, 135 grados... 315 grados que se corresponden con los tramos 0, 1, 2, 3.... hasta el 7
 
 ### TODO
-* La fase es el tramo en el que se encuentra el tren. Así en nuestro ejemplo tenemos 8 fases diferentes, que se corresopnden con los 8 tramos: desde el 0 hasta el 7
-* La fase NO es tiempo. Es el tramo físico (espacio) en el que se encuentra
 * Como es una vía circular, la fase se puede expresar como un **angulo**. Así, el tramo 0, es la fase de 0 grados. El tramo 1 es la fase de 45 grados.....
 * El expresarlo omo un ańgulo nos permite fácilmente trabajar con el concepto de algo cíclico: Al dar una vuelta completa vuelve al comienzo. Ese concepto se entiede más fácilmente usando grados que no número lineales
 * usamos una representación simplificada: Circunferencia con los puntos en los extremos de radios (y entre medias no hay nada)....
