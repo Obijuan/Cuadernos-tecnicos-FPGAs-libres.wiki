@@ -446,15 +446,15 @@ Uno de los trenes puede ir **adelantado** con respecto a otro, aunque se siguen 
 
 Cuando un tren está en el tramo 1, el otro está en el 0. Cuando el primero avanza al 2, el otro lo hace al 1... Siempre uno va un tramo más adelantado que otro
 
-
 En esta **animación** se muestra un ejemplo de **oposición de fase**: que se produce cuando la **diferencia de fase es de 180 grados**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-09-desfase-180.gif)
 
 Un tren  puede estar también **retrasado** con resto a otro. En esta **animación** el primero tiene una **diferencia de fase de 270 grados** (que es lo mismo que de **-90 grados**) 
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-10-desfase-270.gif)
 
-(Animación de diferencia de fase de -90 grados (270 grados)  
+## Ejemplo 19: Dos LEDs moviéndose en fase
 
 
 
