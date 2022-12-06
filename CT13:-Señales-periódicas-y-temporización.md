@@ -437,7 +437,18 @@ Cuando tenemos dos funciones de fase diferentes, como por ejemplo dos trenes en 
 
 Supongamos que tenemos dos vías circulares de 4 tramos (T=4). Ambos trenes comienzan en el mismo tramo (0) y sus transiciones de fase se realizan a la vez. Entonces, ambos trenes se mueven igual. Diremos que **están en fase**. Esta idea se muestra en esta **animación**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-07-en-fase.gif)  
 
+Uno de los trenes puede ir **adelantado** con respecto a otro, aunque se siguen moviendo a la misma velocidad. La **cantidad de tramos de vía** que los separa es la diferencia de fase. En esta animación vemos que el primer tren tiene una **diferencia de fase de 90 grados**. Está adelantado 90 grados con respecto al segundo tren
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-07-en-fase.gif)
+
+Cuando un tren está en el tramo 1, el otro está en el 0. Cuando el primero avanza al 2, el otro lo hace al 1... Siempre uno va un tramo más adelantado que otro
+
+En esta **animación** se muestra un ejemplo de **oposición de fase**: que se produce cuando la **diferencia de fase es de 180 grados**
+
+(Animación de diferencia de faase de 180 grados)  
+(Animación de diferencia de fase de -90 grados (270 grados)  
 
 
 
