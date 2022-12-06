@@ -431,9 +431,17 @@ Este es un circuito ejemplo en el que se reproducen pitidos periódicos. El LED 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-06.png)  
 
+## Diferencia de fase
+
+Cuando tenemos dos funciones de fase diferentes, como por ejemplo dos trenes en dos vías independientes, usamos el concepto de **diferencia de fase** para expresar el **movimiento relativo** entre ambos. Con la diferencia de fase sabemos si los dos trenes se mueven exactamente por los mismos tramos (en fase) o si uno de ellos está **adelantado** o **atrasado** con respecto al otro
+
+Supongamos que tenemos dos vías circulares de 4 tramos (T=4). Ambos trenes comienzan en el mismo tramo (0) y sus transiciones de fase se realizan a la vez. Entonces, ambos trenes se mueven igual. Diremos que **están en fase**. Esta idea se muestra en esta **animación**:
+
+
+
+
+
 ### TODO
-* En vez del beep, lo que nuestros generadores sacan es un "tic" (y sólo uno): es nuestra señal periódica mínima (normalizada)
-* Mostrar con un dibujo
 * Concepto: Diferencia de fase: Dos trenes en vías distintas. Diremos que están en fase, si en en todo momento la diferencia de sus fases es 0. La idea intuitiva de estar en fase es: Se mueven exactamente igual (siempre en las mismas fases)
 * Ejemplo con 4 tramos (porque podemos usar 4 + 4 leds para su repreentación)
 * Ejemplo de emitir 2 beeps (uno cada uno, pero de diferentes tonos): Al estar en fase los dos tonos se emiten a la vez
