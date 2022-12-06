@@ -38,6 +38,7 @@ TODO
   * [Función de fase](#funci%C3%B3n-de-fase)  
   * [Ejemplo 18: Función de fase: pitidos periódicos](#ejemplo-18-funci%C3%B3n-de-fase-pitidos-peri%C3%B3dicos)  
   * [Diferencia de fase](#diferencia-de-fase)  
+  * [Ejemplo 19: Dos LEDs moviendose en fase](#ejemplo-19-dos-leds-movi%C3%A9ndose-en-fase)  
 
 TODO
 
