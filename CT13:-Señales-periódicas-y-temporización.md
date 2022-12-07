@@ -481,8 +481,11 @@ En este **dibujo** se muestran **las posiciones de ambos LEDs con el tiempo**, p
 
 Ambas llegan a la vez al último tramo, que es donde emiten sus pitidos correspondientes, de 1Khz (pooo) y 2Khz (piii) respectivamente
 
+## Ejemplo 20: Dos LEDs con diferencia de fase de 90 grados
+
+
+
 ### TODO
-* Ejemplo de diferencia de fase de 90
 * Ejemplo de diferencia de fase de 180 grados
 * Ejemplo de diferencia de fase de 270 (-90) grados
 * Ejemplos sistemáticos desde T=2.. viendo lo que va sucediendo.....
