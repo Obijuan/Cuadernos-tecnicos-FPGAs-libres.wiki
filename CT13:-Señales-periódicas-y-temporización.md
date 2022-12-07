@@ -515,6 +515,19 @@ Ahora el primero en alcanzar el tramo 3 es el superior, y se emite un pitido gra
 
 ## Ejemplo 21: Dos LEDs con diferencia de fase de 180 grados
 
+En este ejemplo hacemos que la **diferencia de fase** de las dos señales sea de **180 grados** (lo que llamamos oposición de fase). Como `T=4`, el desfase de 180 grados se obtiene en dos unidades de tiempo. Por ello, para desfasar 180 grados hay que retrasar la señal de reset 2 unidades de tiempo
+
+El circuito es similar al anterior, pero añadiendo otro **Biestable D** en cascada con el anterior, logrando así que la señal `rst2` se retrase las dos unidades necesarias
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-15.png)  
+
+En este **Vídeo de Youtube** se muestra su funcionamiento
+
+(Vídeo)  
+
+(Dibujo)  
+
+
 
 ### TODO
 * Ejemplo 22:  diferencia de fase de 270 (-90) grados
