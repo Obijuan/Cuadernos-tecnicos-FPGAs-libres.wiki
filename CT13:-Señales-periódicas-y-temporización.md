@@ -542,11 +542,10 @@ A continuación se vuelve al mismo patrón que había en `t=2` y se repite el ei
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-18.png)  
 
-(Video youtube)  
 
 [![Click to see the youtube video](http://img.youtube.com/vi/tZoyAijV-l8/0.jpg)](https://www.youtube.com/watch?v=tZoyAijV-l8)
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-19.png)  
 
 ### TODO
 * Ejempl 23: Diferencia de fase variable (0,1,2 y 3). Cambiar tiempo a 1/4 segundo (250ms)
