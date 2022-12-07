@@ -463,9 +463,15 @@ Cuando el tren (LED encendido) llegue al tramo 3 (LED3 de la vía y LED7 de la v
 
 En este primer ejemplo, **ambas señales están en fase**. Es decir, que su **diferencia de fase** es 0. Esto significa que los dos LEDs se mueven en las mismas posiciones y **ambos pitidos sonarán a la vez**
 
-(Circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-11.png)
+
+(Explicación)  
+
+El resultado se pueder ver y escuchar en este **vídeo corto de Youtube**:
 
 (Vídeo resultado)  
+
+
 
 ### TODO
 * Ejemplo con 4 tramos (porque podemos usar 4 + 4 leds para su repreentación)
