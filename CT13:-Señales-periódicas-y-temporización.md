@@ -529,7 +529,11 @@ Este es el dibujo que muestra el movimiento de los LEDs
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-17.png)
 
-(Explicación)  
+Al hacerse el reset se comienza en el mismo estado que el ejemplo anterior: los dos LEDs-trenes están en el tramo 0. A partir de ahí el primer LED comienza a desplazarse hacia la derecha, una posición por unidad de tiempo. Sin embargo, el segundo LED permanece en el tramo 0 (porque su señal de reset está a 1)
+
+En el instante (t=2) el LED 1 ha avanzado dos posiciones, pero el LED 1 está todavía en el tramo 0. En el siguiente instante (t=3) los dos LEDs avanzan una posición (la señal de reset 2 está a 0). El primer LED ha llegado a la derecha, por lo que se emite un pitido grave (pooo). En el siguiente instante los LEDs siguen avanzando. Después el LED 2 llega a la derecha y se emite el otro pitido (piiii)
+
+A continuación se vuelve al mismo patrón que había en `t=2` y se repite el eiclo. El patrón es *pooo*, silencio, *piii*, silencio...
 
 ## Ejemplo 22: Dos LEDs con diferencia de fase de 270 grados
 
