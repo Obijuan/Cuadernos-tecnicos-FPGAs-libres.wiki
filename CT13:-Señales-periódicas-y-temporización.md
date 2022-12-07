@@ -477,7 +477,9 @@ El resultado se pueder ver y escuchar en este **vídeo corto de Youtube**:
 
 En este **dibujo** se muestran **las posiciones de ambos LEDs con el tiempo**, para las dos vías. En la Alhamra II se ven ambos recorridos uno a continuación del otro, pero en este dibuja se muestran uno encima del otro para apreciar mejor su movimiento relativo
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-12.png)
+
+Ambas llegan a la vez al último tramo, que es donde emiten sus pitidos correspondientes, de 1Khz (pooo) y 2Khz (piii) respectivamente
 
 ### TODO
 * Ejemplo de diferencia de fase de 180 grados y 90 grados....
