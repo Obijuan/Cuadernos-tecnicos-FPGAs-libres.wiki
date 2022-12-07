@@ -518,29 +518,6 @@ TODO
 * Heart-sys-zero-rst-T: Idem, pero se pasa entrada T. Cada vez que hay reset se recalcula. Esto permite que los corazones se reinicien con valores nuevos de T (y poder así cambiar de periodo a lo largo del tiempo) 
 
 # Borrador
-(Borrador)(Ideas previas)
-
-## Puerto serie
-
-Tanto el gtkterm como el scriptcommunicator funcionan con una velocidad serie de 12Mbps. Esto nos permite probar un transmisor seria de 12Mbaudios en la FPGA
-
-El transmisor más básico es uno formado por dos biestables D en serie. El primero es el biestable de Línea, que contiene inicialmente un 1. El segundo contiene el bit de start (0). Por el bit de start llegan una constante "1". Si usamos biestables D del sistema al arrancar la FPGA se realiza el envío
-
-El transmisor serie final está disponible en la colección iceSerial: sys-serial-tx
-
-## Icerok a 12Mbps
-
-El elemento básico de partida es el contador de 1 bit (antiguo biestable T). Es un elemento que cambia su bit cuando por su entrada se recibe un tic: **counter-x1**.  Se construye a partir de un **registro de 1 bit** y una **puerta Not**
-
-Otro elmento básico es el width, que genera un pulso de N tics de anchura. Vamos a comenzar por el más basico: width-x2: Generar un tic de 2 bits de anchura. Se implementa con la or del tic actual y un tic retrasado: **width-x2**
-
-# Log
-
-## Lunes, Nov-7-2022  
-
-Ficheros 01-Periodica-T2-01.ice - 04. Pruebas preliminares
-
-## Martes, Nov-8-2022
 
 Para generar un retardo de 1seg exacto necesitamos generar una señal de periodo 12_000_000 ciclos
 
@@ -550,34 +527,8 @@ Los cálculos en python serían:
 import math
 math.ceil(math.log2(12_000_000))
 ```
-Necesitamos 24 bits
 
-Hay que hacer un bloque de temporización de **24 bits** (al menos):  Sys-delay-xN-24-bits
 
-Pero para ello hay que crear los siguientes componentes:
-* Reg-rst-24: Registro de 24 bits, con reset
-* Comp2-24: Comparador de 24 bits
-* Inc1-24: Incrementador de 24 bits
-
-## Miércoles, 9-Nov-2022
-
-En vez de un bloque de temporización de 24 bits, voy a implementar uno de 32 bits: Sys-Delay-xN-32-bits. Iré creando todos los sub-componentes necesarios
-
- * **Display-reg-32-LEDS.ice**: Mostrar un valor de 32 bits en los LEDs, para depurar
-
-Lo primero a implementar es el registro del sistema de 32 bits: OK!
-- [x] Sys-reg-32bits 
-
-El siguiente es el Sys-reg-rst-32
-
-- [x] Sys-reg-rst-32-bits
-
-Ahora toca el Reg-rst-32-bits. Estos son todos los bloques que hay que implementar
-
-- [x] Reg-32-bits
-- [x] Reg-rst-32-bits  
-- [x] Counter-M-rst-32-bits  
-- [ ] Sys-Delay-xN-32-bits  
 
 
 
