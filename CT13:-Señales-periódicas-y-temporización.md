@@ -504,13 +504,18 @@ En este **vídeo de Youtube** se muestra el funcionamiento
 
 Y en este dibujo se muestran las **posiciones de los LEDs** tras una **inicialización**
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-14.png)  
 
+Al apretar el pulsador `SW1` ambos LEDs-trenes se llevan al tramo 0. Este es un estado temporal, que se produce sólo en la inicialización, y que luego no forma parte de los estados que se repiten cíclicamente
 
+En el siguiente instante (t=1), el LED de la vía 1 avanza una posición, PERO el LED de la vía 2 sigue todavía en estado de reset, por lo que permanece en el tramo 1. A partir de ahí, ya los dos LEDs avanzan a la misma velocidad
+
+Ahora el primero en alcanzar el tramo 3 es el superior, y se emite un pitido grave (pooo). En el siguiente instante es el segundo LED el que llega a la derecha, emitiendo ahora un pitido agudo (piii)
+
+## Ejemplo 21: Dos LEDs con diferencia de fase de 180 grados
 
 
 ### TODO
-* Ejemplo 21:  diferencia de fase de 180 grados
 * Ejemplo 22:  diferencia de fase de 270 (-90) grados
 * Ejempl 23: Diferencia de fase variable (0,1,2 y 3). Cambiar tiempo a 1/4 segundo (250ms)
 * Ejemplos sistemáticos desde T=2.. viendo lo que va sucediendo.....
