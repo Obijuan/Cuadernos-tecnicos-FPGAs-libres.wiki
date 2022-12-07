@@ -457,7 +457,15 @@ Un tren  puede estar también **retrasado** con resto a otro. En esta **animaci�
 
 ## Ejemplo 19: Dos LEDs moviéndose en fase
 
+La **diferencia de fase** se entiende muy bien haciendo ejemplo con **sonidos** y **visualizando la fase en los LEDs**. Utilizaremos **dos vías** de tren rectas, conectadas en bucle, con **4 tramos**. Es decir, `T=4`. La primera vía la conectamos a los LEDs 0,1,2 y 3. Y la segunda a LED4, LED5, LED6 y LED7
 
+Cuando el tren (LED encendido) llegue al tramo 3 (LED3 de la vía y LED7 de la vía 2), se emitirá un **pitido corto**. Para distinguir las dos vías, usremos las **frecuencias** de **1Khz** y **2Khz**. Necesitaremos, por tanto, conectar **2 zumbadores en paralelo**
+
+En este primer ejemplo, **ambas señales están en fase**. Es decir, que su **diferencia de fase** es 0. Esto significa que los dos LEDs se mueven en las mismas posiciones y **ambos pitidos sonarán a la vez**
+
+(Circuito)  
+
+(Vídeo resultado)  
 
 ### TODO
 * Ejemplo con 4 tramos (porque podemos usar 4 + 4 leds para su repreentación)
