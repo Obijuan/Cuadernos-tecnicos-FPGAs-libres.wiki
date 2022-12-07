@@ -529,10 +529,11 @@ Este es el dibujo que muestra el movimiento de los LEDs
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-17.png)
 
+(Explicación)  
 
+## Ejemplo 22: Dos LEDs con diferencia de fase de 270 grados
 
 ### TODO
-* Ejemplo 22:  diferencia de fase de 270 (-90) grados
 * Ejempl 23: Diferencia de fase variable (0,1,2 y 3). Cambiar tiempo a 1/4 segundo (250ms)
 * Ejemplos sistemáticos desde T=2.. viendo lo que va sucediendo.....
 
