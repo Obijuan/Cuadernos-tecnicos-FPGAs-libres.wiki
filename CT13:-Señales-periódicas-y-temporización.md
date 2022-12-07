@@ -523,7 +523,8 @@ El circuito es similar al anterior, pero añadiendo otro **Biestable D** en casc
 
 En este **Vídeo de Youtube** se muestra su funcionamiento
 
-(Vídeo)  
+[![Click to see the youtube video](http://img.youtube.com/vi/Tp1KI0jrVeg/0.jpg)](https://www.youtube.com/watch?v=Tp1KI0jrVeg)
+
 
 (Dibujo)  
 
