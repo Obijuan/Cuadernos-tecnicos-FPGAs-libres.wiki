@@ -484,7 +484,7 @@ Ambas llegan a la vez al último tramo, que es donde emiten sus pitidos correspo
 
 ## Ejemplo 20: Dos LEDs con diferencia de fase de 90 grados
 
-En este ejemplo partimos del circuito anterior, en el que los dos LEDs estaban en fase, y aplicamos un **retraso** para que **el segundo tren vaya una unidad de tiempo** por detrás. Como `T=4`, cada unidad se corresponde con 90 grados de fase
+En este ejemplo partimos del circuito anterior, en el que los dos LEDs estaban en fase, y aplicamos un **retraso** para que **el segundo tren vaya una unidad de tiempo** por detrás. Como `T=4`, cada **unidad se corresponde con 90 grados de fase**
 
 Al arrancar (o al apretar el pulsador `SW1` para hacer reset), se inicializan ambos trenes, llevándose al primer tramo. Pero la señal de reset del segundo tren se mantiene a 1 hasta que llegue el siguiente evento de cambio de fase `ev`. Durante este tiempo el segundo tren-LED permanece en el tramo 0
 
