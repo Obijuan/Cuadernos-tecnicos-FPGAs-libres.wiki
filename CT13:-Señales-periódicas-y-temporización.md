@@ -504,8 +504,9 @@ En resumen: Ahora los trenes-leds no arrancan en el mismo instante, sino que uno
 
 
 ### TODO
-* Ejemplo de diferencia de fase de 180 grados
-* Ejemplo de diferencia de fase de 270 (-90) grados
+* Ejemplo 21:  diferencia de fase de 180 grados
+* Ejemplo 22:  diferencia de fase de 270 (-90) grados
+* Ejempl 23: Diferencia de fase variable (0,1,2 y 3). Cambiar tiempo a 1/4 segundo (250ms)
 * Ejemplos sistemáticos desde T=2.. viendo lo que va sucediendo.....
 
 TODO
