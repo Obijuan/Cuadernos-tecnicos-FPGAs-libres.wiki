@@ -465,19 +465,21 @@ En este primer ejemplo, **ambas señales están en fase**. Es decir, que su **di
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-11.png)
 
-(Explicación)  
+Se utilizan **4 biestables D con reset** para cada trayecto del tren-LED, conectados en cascada. El último está conectado mediante un bucle espacial al primero. Cuando se pone a 1 este último tramo, es cuando se emite el pitido correspondiente
+
+Los trenes-LEDs se mueven cuando se produce un evento de cambio de fase, que en este caso se corresponde con un tiempo de medio segundo. Al utilizar la placa Alhambra II, sabemos que 12 millones de ciclos son iguales a 1 segundos, por tanto, su mitad (12000000/2) se corresponde con medio segundo
+
+Al apretar el botón de `SW1` ambas trenes-leds se llevan a su estado inicial (tramo 0)
 
 El resultado se pueder ver y escuchar en este **vídeo corto de Youtube**:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/1Y0QhjJrdkw/0.jpg)](https://www.youtube.com/watch?v=1Y0QhjJrdkw)
 
-(Vídeo resultado)  
-https://www.youtube.com/watch?v=1Y0QhjJrdkw
+En este **dibujo** se muestran **las posiciones de ambos LEDs con el tiempo**, para las dos vías. En la Alhamra II se ven ambos recorridos uno a continuación del otro, pero en este dibuja se muestran uno encima del otro para apreciar mejor su movimiento relativo
 
+(Dibujo)
 
 ### TODO
-* Ejemplo con 4 tramos (porque podemos usar 4 + 4 leds para su repreentación)
-* Ejemplo de emitir 2 beeps (uno cada uno, pero de diferentes tonos): Al estar en fase los dos tonos se emiten a la vez
 * Ejemplo de diferencia de fase de 180 grados y 90 grados....
 * Ejemplos sistemáticos desde T=2.. viendo lo que va sucediendo.....
 * En los generadores infinitos, el reset lleva al generador a su fase 0 (pero siguen en movimiento).
