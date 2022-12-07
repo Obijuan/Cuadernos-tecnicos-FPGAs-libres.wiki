@@ -525,8 +525,9 @@ En este **Vídeo de Youtube** se muestra su funcionamiento
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Tp1KI0jrVeg/0.jpg)](https://www.youtube.com/watch?v=Tp1KI0jrVeg)
 
+Este es el dibujo que muestra el movimiento de los LEDs
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-17.png)
 
 
 
