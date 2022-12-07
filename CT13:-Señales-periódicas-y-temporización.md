@@ -482,10 +482,10 @@ En este **dibujo** se muestran **las posiciones de ambos LEDs con el tiempo**, p
 Ambas llegan a la vez al último tramo, que es donde emiten sus pitidos correspondientes, de 1Khz (pooo) y 2Khz (piii) respectivamente
 
 ### TODO
-* Ejemplo de diferencia de fase de 180 grados y 90 grados....
+* Ejemplo de diferencia de fase de 90
+* Ejemplo de diferencia de fase de 180 grados
+* Ejemplo de diferencia de fase de 270 (-90) grados
 * Ejemplos sistemáticos desde T=2.. viendo lo que va sucediendo.....
-* En los generadores infinitos, el reset lleva al generador a su fase 0 (pero siguen en movimiento).
-* La idea de busy es si hay tren o no. Si hay tren pero está todo el rato en fase 0, la vía está ocupada (no puedes meter otro tren). Por tanto busy es 1
 
 TODO
 * Ejemplo de generación de 4 señales desfasadas 90 grados (T=4)
