@@ -469,8 +469,10 @@ En este primer ejemplo, **ambas señales están en fase**. Es decir, que su **di
 
 El resultado se pueder ver y escuchar en este **vídeo corto de Youtube**:
 
-(Vídeo resultado)  
+[![Click to see the youtube video](http://img.youtube.com/vi/1Y0QhjJrdkw/0.jpg)](https://www.youtube.com/watch?v=1Y0QhjJrdkw)
 
+(Vídeo resultado)  
+https://www.youtube.com/watch?v=1Y0QhjJrdkw
 
 
 ### TODO
