@@ -544,6 +544,8 @@ A continuación se vuelve al mismo patrón que había en `t=2` y se repite el ei
 
 (Video youtube)  
 
+[![Click to see the youtube video](http://img.youtube.com/vi/tZoyAijV-l8/0.jpg)](https://www.youtube.com/watch?v=tZoyAijV-l8)
+
 (Dibujo)  
 
 ### TODO
