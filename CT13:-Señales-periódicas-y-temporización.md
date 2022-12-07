@@ -500,7 +500,7 @@ De esta forma, al realizarse la inicialización (donde también se incluye el ar
 
 En este **vídeo de Youtube** se muestra el funcionamiento
 
-![](https://www.youtube.com/watch?v=Wtmrh0gWOP8)
+[![Click to see the youtube video](http://img.youtube.com/vi/Wtmrh0gWOP8/0.jpg)](https://www.youtube.com/watch?v=Wtmrh0gWOP8)
 
 Y en este dibujo se muestran las **posiciones de los LEDs** tras una **inicialización**
 
