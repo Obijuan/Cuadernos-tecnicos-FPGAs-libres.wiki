@@ -609,7 +609,15 @@ En este caso particular, el desfase de 180 grados equivale a la **señal negada*
 
 ## Ejemplo 25: Cuatro señales desfasadas, con T=4
 
+Las señales de 4 ciclos de periodo, que en la Alhambra II tiene una frecuencia de 3Mhz, pueden estar en 4 fases diferentes: 0, 90, 180 y -90 grados. En este circuito se generan todas ellas, usándose el bloque **Delay** para determinar este desfase (Salvo en el caso de 90 grados, que se usa simplemente un biestable D del sistema)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-25.png)  
+
+Este es el resultado en el **Analizador lógico**
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-24.png)
+
+
 
 ## TODO
 
