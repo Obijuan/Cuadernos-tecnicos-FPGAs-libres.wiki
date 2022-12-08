@@ -628,6 +628,8 @@ Esto es lo que se observa con el **analizador lógico**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-27.png)
 
+# Generadores finitos
+
 ## TODO
 
 * Bloque: Heart-sys-zero-K: Igual pero con una Constante donde se pasa el periodo en Ciclos (T)
