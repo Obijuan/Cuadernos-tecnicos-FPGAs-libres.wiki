@@ -538,17 +538,47 @@ A continuación se vuelve al mismo patrón que había en `t=2` y se repite el ei
 
 ## Ejemplo 22: Dos LEDs con diferencia de fase de 270 grados
 
-(explicación)
+Cuando la diferencia de fase es mayor de 180, el tren 2 va por delante del tren 1: Decimos que está adelantando. Una vez alcanzado el régimen permanente, primero se escuchará el pitido agudo (piii) y a continuación el pitido grave (poooo)
+
+Estas diferencias de fase se suelen expresar como un número negativo. Así, el desfase de 270 grados es en realidad de -90 grados: El tren 2 va una unidad de tiempo por delante del primero, o el tren 1 está retrasado 90 grados con respecto al 2
+
+Para crear este desfase podríamos añadir otro biestable D en cascada, sin embargo vamos a resolverlo en un caso más general: añadiendo un **contador 2 bits**. Esta solución engloba a las anteriores. Ahora basta con indicar el desfase en unidades de tiempo: 0, 1, 2 ó 3
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-18.png)  
 
+Cuando se realiza el reset, el contador se inicializa a zero, y empieza a contar unidades tiempo. Además, se activa el **Biestable RS** para indicar que el tren 2 debe estar en reset. Ahora se cuentan el número de unidades de tiempo requeridas para establecer la diferencia de fase. En este ejemplo necesitamos 3 para generar el desfase de 270 grados (-90 grados)
+
+Una vez que el contador alcanza el valor máximo, se poner a 0 el biestable RS y la etapa de reset termina: el tren 2 empieza a moverse
+
+En este **Vídeo de youtube** se muestra el funcionamiento
 
 [![Click to see the youtube video](http://img.youtube.com/vi/tZoyAijV-l8/0.jpg)](https://www.youtube.com/watch?v=tZoyAijV-l8)
 
+En esta figura vemos lo que ocurre en los LEDs. En la primera etapa, el tren 1 se desplaza 3 posiciones a la derecha, mientras que el tren 2 permanece en el tramo 0. En `t=3` el tren 1 alcanza al extremo derecho y emite un pitido grave: poooo. En el siguiente instante apreciamos que ahora el tren 1 está en el tramo 0, pero el tren 2 está en el siguiente: tramo 1. Hemos alcanzado el régimen permanente y el tren 2 va una unidad de tiempo adelantada
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-19.png)  
 
+Cuando el tren 2 llega al extremo derecho, se emite un pitido agudo: piii. Y en el siguiente instante, se emite el grave: pooo
+
+## Ejemplo 23: Dos LEDs con diferencia de fase variable
+
+Como último ejemplo de esta parte, vamos a unificar todos los ejemplos anteriore para hacer un circuito que mueva los LEDs con una **difernecia de fase configurable** mediante el pulsador `SW2`
+
+Ahora la fase NO se establece con una constante, sino con un **contador de 2 bits**. Al apretar el pulsador `SW2` se incrementa este contador, que indica la fase actual, y se realiza un reset para que el sistema comience con esta nueva fase
+
+Con el pulsador `SW1` se realiza un reset, manteniendo la diferencia de fase actual
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-20.png)  
+
+Además se ha disminuido el tiempo entre posiciones (los trenes se mueven más rápidos). En vez de medio segundo ahora es de 250ms (un cuarto de segundo). Así se puede apreciar mejor con el oido la diferencia de fase actual
+
+En este **Vídeo de Youtube** se muestra el funcionamiento. Con el pulsador `SW2` se va iterando por todas las fases
+
+(Vídeo)  
+
+
+
 ### TODO
-* Ejempl 23: Diferencia de fase variable (0,1,2 y 3). Cambiar tiempo a 1/4 segundo (250ms)
 * Generador infinito y diferencias de fase
 * Ejemplos sistemáticos desde T=2.. viendo lo que va sucediendo.....
 
