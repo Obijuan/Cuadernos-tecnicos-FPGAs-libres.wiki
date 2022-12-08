@@ -46,6 +46,7 @@ TODO
   * [Generador infinito con reset y diferencias de fase](#generador-infinito-con-reset-y-diferencias-de-fase)  
   * [Ejemplo 24: Dos señales en oposición de fase (180 grados) con T=2](#ejemplo-24-dos-se%C3%B1ales-en-oposici%C3%B3n-de-fase-180-grados-con-t2)  
   * [Ejemplo 25: Cuatro señales desfasadas, con T=4](#ejemplo-25-cuatro-se%C3%B1ales-desfasadas-con-t4)  
+  * [Ejemplo 26: Dos señales desfasadas 90 grados, con T=8](#ejemplo-26-dos-se%C3%B1ales-desfasadas-90-grados-con-t8)  
 
 
 TODO
