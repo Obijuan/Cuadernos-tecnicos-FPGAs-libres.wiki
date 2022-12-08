@@ -617,6 +617,8 @@ Este es el resultado en el **Analizador lógico**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-24.png)
 
+## Ejemplo 26: Dos señales desfasadas 90 grados, con T=8
+
 
 
 ## TODO
