@@ -593,6 +593,14 @@ En los siguientes apartados veremos ejemplos, y comprobaremos las direrencias de
 
 ## Ejemplo 24: Dos señales en oposición de fase (180 grados) con T=2
 
+Comenzamos con la señal periódica más rápida: la que tiene periodo igual a 2 ciclos. En la Alhambra II esta señal es de 6 Mhz. Como el periodo es de 2 ciclos, las dos señales sólo pueden estar en dos estados: Bien en fase, o bien desfasadas 180 grados. El desfase de 180 grados equivale a 1 ciclo
+
+En este circuito se generan las dos señales: la original y la desfasada 180 grados. La captura se realiza al apretar el pulsador `SW1`que provoca el reinicio de los generadores
+
+(Circuito)  
+
+(Dibujo analizador)  
+
 ### TODO
 * Ejemplos sistemáticos desde T=2.. viendo lo que va sucediendo.....
 
