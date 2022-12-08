@@ -620,11 +620,16 @@ Este es el resultado en el **Analizador lógico**
 
 ## Ejemplo 26: Dos señales desfasadas 90 grados, con T=8
 
+En este ejemplo se generan dos señales de **periodo 8 ciclos**, **desfasadas 90 grados**. Ese desfase se corresponde con 2 ciclos, por lo que hay que aplicar un retraso de 2. Este es el circuito:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-26.png)  
+
+Esto es lo que se observa con el **analizador lógico**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-27.png)
 
 ## TODO
 
-* Ejemplo 26: Señal T=8, desfase de 90 grados
 * Bloque: Heart-sys-zero-K: Igual pero con una Constante donde se pasa el periodo en Ciclos (T)
 * Heart-sys-zero-rst-T: Idem, pero se pasa entrada T. Cada vez que hay reset se recalcula. Esto permite que los corazones se reinicien con valores nuevos de T (y poder así cambiar de periodo a lo largo del tiempo) 
 
