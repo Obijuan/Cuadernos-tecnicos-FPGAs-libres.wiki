@@ -580,6 +580,16 @@ En este **Vídeo de Youtube** se muestra el funcionamiento. Con el pulsador `SW2
 
 ## Generador infinito con reset y diferencias de fase
 
+Ahora que ya entendemos el concepto de diferencia de fase, es el momento de aplicarlo con los generadores infinitos con reset. La idea es sencilla: hay que inicializarlos en instantes diferentes. Por eso necesitamos la entrada de reset
+
+Si ambos generadores se reinician en el mismo instante, estarán en fase. Si primero inicializamos uno y transcurrido un tiempo inicializamos el siguiente, estableceremos una diferencia de fase entre ellos
+
+El esquema, por tanto, es sencillo: usamos **generadores inifitos con entrada de reset**, y **circuitos de retraso** en sus señales de reset
+
+En los siguientes apartados veremos ejemplos, y comprobaremos las direrencias de fase con el **analizador lógico**
+
+## Ejemplo 24: Dos señales en oposición de fase (180 grados) con T=2
+
 ### TODO
 * Ejemplos sistemáticos desde T=2.. viendo lo que va sucediendo.....
 
