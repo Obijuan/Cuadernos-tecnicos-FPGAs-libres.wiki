@@ -575,12 +575,11 @@ Además se ha disminuido el tiempo entre posiciones (los trenes se mueven más r
 
 En este **Vídeo de Youtube** se muestra el funcionamiento. Con el pulsador `SW2` se va iterando por todas las fases
 
-(Vídeo)  
+[![Click to see the youtube video](http://img.youtube.com/vi/e4zDvjPt32U/0.jpg)](https://www.youtube.com/watch?v=e4zDvjPt32U)
 
-
+## Generador infinito con reset y diferencias de fase
 
 ### TODO
-* Generador infinito y diferencias de fase
 * Ejemplos sistemáticos desde T=2.. viendo lo que va sucediendo.....
 
 TODO
