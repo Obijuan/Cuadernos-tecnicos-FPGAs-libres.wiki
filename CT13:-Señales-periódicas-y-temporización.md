@@ -46,6 +46,7 @@ TODO
   * [Generador infinito con reset y diferencias de fase](#generador-infinito-con-reset-y-diferencias-de-fase)  
   * [Ejemplo 24: Dos señales en oposición de fase (180 grados) con T=2](#ejemplo-24-dos-se%C3%B1ales-en-oposici%C3%B3n-de-fase-180-grados-con-t2)  
 
+
 TODO
 
 # Introducción
@@ -605,10 +606,9 @@ En este caso particular, el desfase de 180 grados equivale a la **señal negada*
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-23.png)
 
-### TODO
+## Ejemplo 25: Cuatro señales desfasadas, con T=4
 
-TODO
-* Ejemplo de generación de 4 señales desfasadas 90 grados (T=4)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-24.png)
 
 ## TODO
 
