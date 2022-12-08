@@ -42,6 +42,7 @@ TODO
   * [Ejemplo 20: Dos LEDs con diferencia de fase de 90 grados](#ejemplo-20-dos-leds-con-diferencia-de-fase-de-90-grados)  
   * [Ejemplo 21: Dos LEDs con diferencia de fase de 180 grados](#ejemplo-21-dos-leds-con-diferencia-de-fase-de-180-grados)  
   * [Ejemplo 22: Dos LEDs con diferencia de fase de 270 grados](#ejemplo-22-dos-leds-con-diferencia-de-fase-de-270-grados)  
+  * [Ejemplo 23: Dos LEDs con diferencia de fase variable](#ejemplo-23-dos-leds-con-diferencia-de-fase-variable)  
 
 TODO
 
