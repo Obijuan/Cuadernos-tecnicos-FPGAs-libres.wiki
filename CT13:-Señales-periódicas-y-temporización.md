@@ -586,7 +586,7 @@ Si ambos generadores se reinician en el mismo instante, estarán en fase. Si pri
 
 El esquema, por tanto, es sencillo: usamos **generadores inifitos con entrada de reset**, y **circuitos de retraso** en sus señales de reset
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-21.png)
 
 En los siguientes apartados veremos ejemplos, y comprobaremos las direrencias de fase con el **analizador lógico**
 
