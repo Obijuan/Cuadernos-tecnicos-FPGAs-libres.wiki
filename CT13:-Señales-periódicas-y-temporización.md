@@ -586,6 +586,8 @@ Si ambos generadores se reinician en el mismo instante, estarán en fase. Si pri
 
 El esquema, por tanto, es sencillo: usamos **generadores inifitos con entrada de reset**, y **circuitos de retraso** en sus señales de reset
 
+(Dibujo)
+
 En los siguientes apartados veremos ejemplos, y comprobaremos las direrencias de fase con el **analizador lógico**
 
 ## Ejemplo 24: Dos señales en oposición de fase (180 grados) con T=2
