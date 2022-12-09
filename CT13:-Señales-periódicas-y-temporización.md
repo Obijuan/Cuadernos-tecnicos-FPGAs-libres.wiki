@@ -723,7 +723,7 @@ Las señales de salida son las siguientes:
 * `done`: Emite un tic cuando se apaga
 * `out`: Salida de la señal periódica
 * `n`: Número de ciclo dentro del perido actual: 0 - T-1 
-* `N`: Número de periodo actual: 0 - N-1
+* `N`: Número de periodo actual: 1 - N
 
 ### Ejemplo 30: Implementación de un generador de N periodos
 
@@ -733,7 +733,11 @@ Antes de usar el generador de N periodos como un bloque, vamos a ver cómo se im
 
 Este es el resultado, mostrado en el **analizador lógico**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-N-01.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-N-01.png)  
+
+Un periodo T de 12 ciclos se corresponde, en la tarjeta Alhambra II, con un periodo de **1µs** (1Mhz). Como se emiten en total 8 periodos, la duración total es de **8µs**
+
+También se muestra el contador de periodos, que va desde 1 hasta N
 
 ## TODO
 
