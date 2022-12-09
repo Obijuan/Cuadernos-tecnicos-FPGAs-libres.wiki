@@ -669,8 +669,10 @@ Cuando se recibe la señal de end, se recuerda mediante la notificación de **pe
 
 Esta es la medición con el **analizador lógico**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-finito-02.png)
 
-(Dibujo)  
+En total se emiten 4 periodos (desde el periodo 0 hasta el periodo 3). La señal de `end` se emite en el ciclo 25, que pilla durante el periodo 3. Así que se espera hasta que este periodo termine, y se apaga el generador
+
 
 ## TODO
 
