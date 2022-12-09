@@ -49,6 +49,7 @@ TODO
   * [Ejemplo 26: Dos señales desfasadas 90 grados, con T=8](#ejemplo-26-dos-se%C3%B1ales-desfasadas-90-grados-con-t8)  
 * [Generadores finitos](#generadores-finitos)  
   * [Generadores start-stop](#generadores-start-stop)  
+  * [Ejemplo 27: Implementación de un generador start-stop](#ejemplo-27-implementaci%C3%B3n-de-un-generador-start-stop)  
 
 
 TODO
