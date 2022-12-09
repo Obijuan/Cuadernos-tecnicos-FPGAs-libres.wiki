@@ -739,9 +739,9 @@ Un periodo T de 12 ciclos se corresponde, en la tarjeta Alhambra II, con un peri
 
 También se muestra el contador de periodos, que va desde 1 hasta N
 
-## TODO
+### Ejemplo 31: Probando el bloque Heart-sys-N
 
-* Ejemplo 31: Probando el bloque Heart-sys-N  
+## TODO
 
 # Borrador
 
