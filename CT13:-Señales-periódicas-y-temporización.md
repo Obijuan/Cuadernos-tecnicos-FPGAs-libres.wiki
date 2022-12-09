@@ -678,7 +678,6 @@ En total se emiten 4 periodos (desde el periodo 0 hasta el periodo 3). La señal
 
 ## TODO
 
-* Bloque SVG heart-sys-start-stop
 * Dibujo para el cuadernos sobre el bloque heart-sys-start-stop
 * Ejemplo 28: Probando bloque start-stop
 * Research: Emitir un tono al apretar el pulsador (con evento de press y release)
