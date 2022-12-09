@@ -731,13 +731,12 @@ Antes de usar el generador de N periodos como un bloque, vamos a ver cómo se im
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-N-02.png)
 
-(Resultado)  
-
-## TODO
+Este es el resultado, mostrado en el **analizador lógico**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-N-01.png)
 
-* Ejemplo 30: Implementación de un genrador de N periodos  
+## TODO
+
 * Ejemplo 31: Probando el bloque Heart-sys-N  
 
 # Borrador
