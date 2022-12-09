@@ -710,6 +710,22 @@ En esta imagen se muestra la parte final. Primero vemos que efectivamente el per
 
 ## Generadores de N periodos
 
+Estos generadores son *máquinas* que arrancan con la señal de `start`, generan **N periodos** de **T ciclos** y terminan. Son especialmente útiles para generar las señales de reloj de las transmisiones síncronas, como por ejemplo en los buses **SPI**, **I2C... y también para la temporización de las comunicaciones asíncronas
+
+Este es el **aspecto del generador**:
+
+(Dibujo)
+
+Las señales de salida son las siguientes:
+
+* `busy`: Estado del generador: Funcionando o apagado
+* `done`: Emite un tic cuando se apaga
+* `out`: Salida de la señal periódica
+* `n`: Número de ciclo dentro del perido actual: 0 - T-1 
+* `N`: Número de periodo actual: 0 - N-1
+
+### Ejemplo 30: Implementación de un generador de N periodos
+
 ## TODO
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-N-01.png)
