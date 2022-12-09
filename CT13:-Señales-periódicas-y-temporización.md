@@ -645,9 +645,9 @@ Hay **dos tipos de generadores finitos**, según la forma en la que vuelven al *
 
 Estos generadores son *máquinas* que arrancan con la señal de `start`, y comienzan a producir una señal periódica normalizada. Cuando se activa la señal de `stop`, el generador para, pero lo hace de una **forma controla**. Se espera hasta que se termine de emitir el periodo actual (en el que se ha recibido la señal de stop)
 
-Este es el aspecto del generador:
+Este es el **aspecto del generador**:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-finito-03.png)
 
 Las señales de salida son las siguientes:
 
