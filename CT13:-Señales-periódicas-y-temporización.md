@@ -711,7 +711,7 @@ En esta imagen se muestra la parte final. Primero vemos que efectivamente el per
 
 ## Generadores de N periodos
 
-Estos generadores son *máquinas* que arrancan con la señal de `start`, generan **N periodos** de **T ciclos** y terminan. Son especialmente útiles para generar las señales de reloj de las transmisiones síncronas, como por ejemplo en los buses **SPI**, **I2C... y también para la temporización de las comunicaciones asíncronas
+Estos generadores son *máquinas* que arrancan con la señal de `start`, generan **N periodos** de **T ciclos** y terminan. Son especialmente útiles para generar las señales de reloj de las transmisiones síncronas, como por ejemplo en los buses **SPI**, **I2C**... y también para la temporización de las comunicaciones asíncronas
 
 Este es el **aspecto del generador**:
 
