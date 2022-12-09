@@ -678,8 +678,11 @@ En total se emiten 4 periodos (desde el periodo 0 hasta el periodo 3). La señal
 
 ## TODO
 
-* Bloque: Heart-sys-zero-K: Igual pero con una Constante donde se pasa el periodo en Ciclos (T)
-* Heart-sys-zero-rst-T: Idem, pero se pasa entrada T. Cada vez que hay reset se recalcula. Esto permite que los corazones se reinicien con valores nuevos de T (y poder así cambiar de periodo a lo largo del tiempo) 
+* Bloque SVG heart-sys-start-stop
+* Dibujo para el cuadernos sobre el bloque heart-sys-start-stop
+* Ejemplo 28: Probando bloque start-stop
+* Research: Emitir un tono al apretar el pulsador (con evento de press y release)
+* Generador de N periodos
 
 # Borrador
 
