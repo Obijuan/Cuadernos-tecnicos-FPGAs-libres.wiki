@@ -631,6 +631,32 @@ Esto es lo que se observa con el **analizador lógico**:
 
 # Generadores finitos
 
+Estos generadores pueden estar en dos estados: **Encendidos** o **apagados**. Inicialmente, están apagados, sin producir ninguna señal de salida. Por medio de la señal `start` arrancan y empiezan a producir la señal periódica
+
+Hay **dos tipos de generadores finitos**, según la forma en la que vuelven al **estado de apagado**:
+
+* **Generadores start-stop**: Tienen una señal de `stop` que al activarse hace que el generador se detenga
+* **Generadores de N periodos**: Emiten N periodos y luego se apagan
+
+## Generadores start-stop
+
+Estos generadores son *máquinas* que arrancan con la señal de `start`, y comienzan a producir una señal periódica normalizada. Cuando se activa la señal de `stop`, el generador para, pero lo hace de una **forma controla**. Se espera hasta que se termine de emitir el periodo actual (en el que se ha recibido la señal de stop)
+
+Este es el aspecto del generador:
+
+(Dibujo)
+
+Las señales de salida son las siguientes:
+
+* `busy`: Estado del generador: Funcionando o apagado
+* `done`: Emite un tic cuando se apaga
+* `out`: Salida de la señal periódica
+* `n`: Número de ciclo dentro del perido actual: 0 - T-1 
+
+### Ejemplo 27: Implementación de un generador start-stop
+
+
+
 ## TODO
 
 * Bloque: Heart-sys-zero-K: Igual pero con una Constante donde se pasa el periodo en Ciclos (T)
