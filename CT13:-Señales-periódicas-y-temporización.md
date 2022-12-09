@@ -686,6 +686,18 @@ Este es el resultado medido en el **analizador lógico**:
 
 La señal de `stop` se genera en el ciclo 35, pero como en ese instante hay un periodo que está a la mitad, el generador NO termina, sino que se espera a generar el último periodo 
 
+### Ejemplo 29: Probando el generador start-stop manualmente
+
+Este ejemplo es similar a los anteriores, pero las señales de arranque y paradas se generan **manualmente** con la **pulsación** y **liberación** de un pulsador
+
+Este circuito genera una **señal periódica de 1Khz** (1200 ciclos del sistema en la Alhambra II) al apretar el pulsador, y termina al soltar el botón
+
+(Dibujo circuito)  
+
+(Resultados)  
+
+
+
 ## TODO
 
 * Research: Emitir un tono al apretar el pulsador (con evento de press y release)
