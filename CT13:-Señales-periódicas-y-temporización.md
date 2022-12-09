@@ -50,7 +50,7 @@ TODO
 * [Generadores finitos](#generadores-finitos)  
   * [Generadores start-stop](#generadores-start-stop)  
   * [Ejemplo 27: Implementación de un generador start-stop](#ejemplo-27-implementaci%C3%B3n-de-un-generador-start-stop)  
-  * [Ejemplo 28: Probando el bloque start-stop](#ejemplo-28-probando-el-bloque-start-stop)  
+  * [Ejemplo 28: Probando el bloque start-stop](#ejemplo-28-probando-el-bloque-heart-sys-start-stop)  
 
 
 TODO
