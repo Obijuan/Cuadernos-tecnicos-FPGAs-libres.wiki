@@ -676,10 +676,18 @@ En total se emiten 4 periodos (desde el periodo 0 hasta el periodo 3). La señal
 
 ### Ejemplo 28: Probando el bloque Heart-sys-start-stop
 
+Este ejemplo es similar al 27, pero usando el bloque `Heart-sys-start-stop`. Ahora se genera una señal de periodo `T=10`, y se quiere que el generador se apague al cabo de 35 ciclos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-finito-04.png)
+
+Este es el resultado medido en el **analizador lógico**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-finito-05.png)
+
+La señal de `stop` se genera en el ciclo 35, pero como en ese instante hay un periodo que está a la mitad, el generador NO termina, sino que se espera a generar el último periodo 
+
 ## TODO
 
-* Dibujo para el cuadernos sobre el bloque heart-sys-start-stop
-* Ejemplo 28: Probando bloque start-stop
 * Research: Emitir un tono al apretar el pulsador (con evento de press y release)
 * Generador de N periodos
 
