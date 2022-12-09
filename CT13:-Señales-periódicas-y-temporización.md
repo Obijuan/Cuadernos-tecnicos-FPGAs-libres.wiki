@@ -54,6 +54,7 @@ TODO
     * [Ejemplo 29: Probando el generador start-stop manualmente](#ejemplo-29-probando-el-generador-start-stop-manualmente)  
   * [Generadores de N periodos](#generadores-de-n-periodos)  
     * [Ejemplo 30: Implementación de un generador de N periodos](#ejemplo-30-implementaci%C3%B3n-de-un-generador-de-n-periodos)  
+    * [Ejemplo 31: Probando el bloque Heart-Sys-N](#ejemplo-31-probando-el-bloque-heart-sys-n)  
 
 
 TODO
