@@ -727,7 +727,11 @@ Las señales de salida son las siguientes:
 
 ### Ejemplo 30: Implementación de un generador de N periodos
 
+Antes de usar el generador de N periodos como un bloque, vamos a ver cómo se implementa usando los bloques `delay`. Al apretar el pulsador `SW1` se arranca el generador, que produce `N=8` periodos de una señal con `T=12` (Señal de frecuencia 1Khz, o periodo 1 ms)
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-N-02.png)
+
+(Resultado)  
 
 ## TODO
 
