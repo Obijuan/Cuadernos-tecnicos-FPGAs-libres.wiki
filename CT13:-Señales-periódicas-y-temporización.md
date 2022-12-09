@@ -674,7 +674,7 @@ Esta es la medición con el **analizador lógico**:
 
 En total se emiten 4 periodos (desde el periodo 0 hasta el periodo 3). La señal de `end` se emite en el ciclo 25, que pilla durante el periodo 3. Así que se espera hasta que este periodo termine, y se apaga el generador
 
-### Ejemplo 28: Probando el bloque start-stop
+### Ejemplo 28: Probando el bloque Heart-sys-start-stop
 
 ## TODO
 
