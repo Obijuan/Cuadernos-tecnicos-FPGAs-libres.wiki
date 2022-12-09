@@ -695,14 +695,21 @@ Este circuito genera una **señal periódica de 1Khz** (1200 ciclos del sistema 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-finito-06.png)  
 
-(Resultados)  
+Este es el resultado. En este ejemplo se ha mantenido apretado el pulsador durante **128 ms**. La señal periódica comienza y vemos cómo transcurrido este tipo la señal se apaga 
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-finito-07.png)
 
+Si nos fijamos en los instantes inciales vemos cómo se recibe el tic de `start` y un ciclo depués la señal de `busy` se pone a 1: El generador empieza a funcionar
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-finito-08.png)
+
+En esta imagen se muestra la parte final. Primero vemos que efectivamente el periodo de la señal es de **1 ms** (1Khz). La señal de `stop` (end) llega en el último periodo, y unos ciclos después el generador termina (activando `done`). 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-finito-09.png)
+
+## Generadores de N periodos
 
 ## TODO
-
-* Research: Emitir un tono al apretar el pulsador (con evento de press y release)
-* Generador de N periodos
 
 # Borrador
 
