@@ -727,6 +727,8 @@ Las señales de salida son las siguientes:
 
 ### Ejemplo 30: Implementación de un generador de N periodos
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-N-02.png)
+
 ## TODO
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-N-01.png)
