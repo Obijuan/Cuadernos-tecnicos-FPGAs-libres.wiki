@@ -712,6 +712,8 @@ En esta imagen se muestra la parte final. Primero vemos que efectivamente el per
 
 ## TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-N-01.png)
+
 * Ejemplo 30: Implementación de un genrador de N periodos  
 * Ejemplo 31: Probando el bloque Heart-sys-N  
 
