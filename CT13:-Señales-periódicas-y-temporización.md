@@ -48,6 +48,7 @@ TODO
   * [Ejemplo 25: Cuatro señales desfasadas, con T=4](#ejemplo-25-cuatro-se%C3%B1ales-desfasadas-con-t4)  
   * [Ejemplo 26: Dos señales desfasadas 90 grados, con T=8](#ejemplo-26-dos-se%C3%B1ales-desfasadas-90-grados-con-t8)  
 * [Generadores finitos](#generadores-finitos)  
+  * [Generadores start-stop](#generadores-start-stop)  
 
 
 TODO
