@@ -712,6 +712,9 @@ En esta imagen se muestra la parte final. Primero vemos que efectivamente el per
 
 ## TODO
 
+* Ejemplo 30: Implementación de un genrador de N periodos  
+* Ejemplo 31: Probando el bloque Heart-sys-N  
+
 # Borrador
 
 Para generar un retardo de 1seg exacto necesitamos generar una señal de periodo 12_000_000 ciclos
