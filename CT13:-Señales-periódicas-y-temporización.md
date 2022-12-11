@@ -742,6 +742,10 @@ También se muestra el contador de periodos, que va desde 1 hasta N
 
 ### Ejemplo 31: Probando el bloque Heart-sys-N
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-N-04.png)  
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-N-05.png)
+
 ## TODO
 
 # Borrador
