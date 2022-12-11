@@ -716,7 +716,7 @@ Estos generadores son *máquinas* que arrancan con la señal de `start`, generan
 
 Este es el **aspecto del generador**:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-N-03.png)
 
 Las señales de salida son las siguientes:
 
