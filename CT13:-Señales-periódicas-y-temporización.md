@@ -762,6 +762,18 @@ Esta es la misión de los **bloques de tiempo**: Calcular los ciclos a partir de
 (Dibujo de los bloques)....  ns, µs, ms, s  
 (bloques de frecuencia)... hz, khz, Mhz
 
+## Ecuaciones para el cálculo de los ciclos
+
+* Ciclos = Tiempo (seg) * Fsys (Hz)  
+* Ciclos = Fsys / Freq  
+
+## Ejemplo 32: Señal de 1Mhz, en ciclos
+
+* Alhambra II: Fsys = 12_000_000
+  * Ciclos = 1000ns * Fsys = 1000 * 10^-9 * 12_000_000 = 10^-9 * 12 * 10^9 = 12
+  * Ciclos = 12_000_000 / 10^6 = 12
+
+
 
 ## TODO
 
