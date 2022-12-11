@@ -765,6 +765,11 @@ Esta es la misión de los **bloques de tiempo**: Calcular los ciclos a partir de
 
 ## TODO
 
+* Ejemplo 32: Señal de 1Mhz, en ciclos
+* Ejemplo 33: Señal de 1Mhz. Periodo en ns
+
+
+
 # Borrador
 
 Para generar un retardo de 1seg exacto necesitamos generar una señal de periodo 12_000_000 ciclos
