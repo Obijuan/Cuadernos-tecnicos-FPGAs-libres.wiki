@@ -767,6 +767,22 @@ Esta es la misión de los **bloques de tiempo**: Calcular los ciclos a partir de
 * Ciclos = Tiempo (seg) * Fsys (Hz)  
 * Ciclos = Fsys / Freq  
 
+## Placas usadas para las pruebas
+
+
+TODO
+
+| Placa       | Frecuencia reloj del sistema |
+|-------------|------------------------------|
+| Alhambra-II | 12 Mhz     |
+| IceBreaker  | 12 Mhz     |
+| IceSugar    | 12 Mhz     |
+| IceFun      | 12 Mhz     |
+| TinyFPGA Bx | 16 Mhz     |
+| Radiona ULX3S-12f | 25 Mhz |
+| Go-Board          | 25 Mhz |
+| BlackIce          | 100 Mhz |
+
 ## Ejemplo 32: Señal de 1Mhz, en ciclos
 
 * Alhambra II: Fsys = 12_000_000
