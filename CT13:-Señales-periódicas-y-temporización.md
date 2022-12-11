@@ -742,9 +742,14 @@ También se muestra el contador de periodos, que va desde 1 hasta N
 
 ### Ejemplo 31: Probando el bloque Heart-sys-N
 
+Este ejemplo es similar al 30, pero usando el bloque `Heart-sys-N`. Ahora se generan `N=8` periodos de una señal de periodo `T=12`
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-N-04.png)  
 
+Este es el resultado medido en el **analizador lógico**:
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-N-05.png)
+
 
 ## TODO
 
