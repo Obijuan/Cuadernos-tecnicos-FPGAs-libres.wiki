@@ -753,6 +753,15 @@ Este es el resultado medido en el **analizador lógico**:
 
 # Bloques de tiempo
 
+Todos los generadores que hemos visto tienen una entrada `T` para indicar **el periodo en ciclos de reloj del sistema**. Sin embargo, la mayoría de las veces queremos trabajar directamente con **tiempo** o **frecuencia**. En esos casos es necesario hacer un **cálculo manual**: Pasar de tiempo a ciclos
+
+Para realizar este cálculo hay que conocer la **frecuencia del sistema** de la placa que estamos usando. Es nuestro parámetro `Fsys`
+
+Esta es la misión de los **bloques de tiempo**: Calcular los ciclos a partir del tiempo y de la frecuencia de reloj del sistema:
+
+(Dibujo de los bloques)....  ns, µs, ms, s  
+(bloques de frecuencia)... hz, khz, Mhz
+
 
 ## TODO
 
