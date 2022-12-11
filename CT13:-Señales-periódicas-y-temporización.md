@@ -750,6 +750,8 @@ Este es el resultado medido en el **analizador lógico**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-N-05.png)
 
+# Bloques de tiempo
+
 
 ## TODO
 
