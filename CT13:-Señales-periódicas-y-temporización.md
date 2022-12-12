@@ -772,16 +772,16 @@ Esta es la misión de los **bloques de tiempo**: Calcular los ciclos a partir de
 
 TODO
 
-| Placa       | Frecuencia reloj del sistema |
-|-------------|------------------------------|
-| Alhambra-II | 12 Mhz     |
-| IceBreaker  | 12 Mhz     |
-| IceSugar    | 12 Mhz     |
-| IceFun      | 12 Mhz     |
-| TinyFPGA Bx | 16 Mhz     |
-| Radiona ULX3S-12f | 25 Mhz |
-| Go-Board          | 25 Mhz |
-| BlackIce          | 100 Mhz |
+| Placa       | Frecuencia reloj del sistema | Fsys (Hz) |
+|-------------|------------------------------|-----------|
+| Alhambra-II | 12 Mhz     | 12_000_000      |
+| IceBreaker  | 12 Mhz     | 12_000_000      |
+| IceSugar    | 12 Mhz     | 12_000_000      |
+| IceFun      | 12 Mhz     | 12_000_000      |
+| TinyFPGA Bx | 16 Mhz     | 12_000_000      |
+| Radiona ULX3S-12f | 25 Mhz | 25_000_000    |
+| Go-Board          | 25 Mhz | 25_000_000    |
+| BlackIce          | 100 Mhz | 100_000_000  |
 
 ## Ejemplo 32: Señal de 1Mhz, en ciclos
 
@@ -793,6 +793,7 @@ TODO
 
 ## TODO
 
+* Dibujo: los 4 bloques de tiempo (sec, ms, µs, ns) y los 3 de frecuencias (Hz, Khz, Mhz)
 * Ejemplo 32: Señal de 1Mhz, en ciclos
 * Ejemplo 33: Señal de 1Mhz. Periodo en ns
 
