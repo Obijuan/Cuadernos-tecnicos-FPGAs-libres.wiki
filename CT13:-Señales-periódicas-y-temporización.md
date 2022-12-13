@@ -793,7 +793,7 @@ Para generar tiempos exactos **necesitamos conocer** la **frecuencia del sistema
 
 ## Frecuencias del reloj del sistema de las placas de prueba
 
-Para comprobar nuestros circuitos utilizaremos diferentes placas de referencia, que tienen las frecuencias del sistema indicadas en esta tabla
+Para comprobar nuestros circuitos utilizaremos **diferentes placas de referencia**, que tienen las **frecuencias del sistema** (Fsys) indicadas en esta **tabla**
 
 
 | Placa       | Frecuencia reloj del sistema | Fsys (Hz) |
