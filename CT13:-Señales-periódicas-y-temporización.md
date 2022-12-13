@@ -765,6 +765,8 @@ Hay 4 bloques para cálculos de tiempo, en las unidades de segundos (sec), mili-
 
 Todos ellos tienen el parámetro de entrada F por donde se introduce la **frecuencia del reloj del sistema en Hz**. Si no se introduce esta freucencia, se toma por defecto el valor de la placa Alhambra-II, que es de `12_000_000`
 
+Estos bloques **NO GENERAN electrónica adicional**, sino que funcionan como CONSTANTES. El sintentizador realiza los cálculos y genera una constante con el valor obtenido, en ciclos
+
 ## Ecuaciones para el cálculo de los ciclos
 
 * Ciclos = Tiempo (seg) * Fsys (Hz)  
