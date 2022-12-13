@@ -58,6 +58,7 @@ TODO
 * [Bloques de tiempo](#bloques-de-tiempo)  
   * [Ecuaciones para el cálculo de los ciclos](#ecuaciones-para-el-c%C3%A1lculo-de-los-ciclos)  
   * [Frecuencias del reloj del sistema de las placas de prueba](#frecuencias-del-reloj-del-sistema-de-las-placas-de-prueba)  
+  * [Ejemplo 32: Circuito de referencia: Señal de 1Mhz, en ciclos](#ejemplo-32-circuito-de-referencia-se%C3%B1al-de-1mhz-en-ciclos)  
 
 
 TODO
