@@ -818,7 +818,9 @@ Para el caso de la **Alhambra II** (Y cualquier otra placa con frecuencia del si
 
 El **circuito de referencia** es el siguiente:
 
-(Dibujo circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-03.png)  
+
+(Dibujo escenario)  
 
 (Dibujo medición)  
 
