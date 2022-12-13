@@ -820,9 +820,15 @@ El **circuito de referencia** es el siguiente:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-03.png)  
 
-(Dibujo escenario)  
+Este es el **escenario** usados para realizar las mediciones con el **analizador lógico**. La señal se saca por el `pin D0` y se mide a través del canal 0 (CH0) del analizador
 
-(Dibujo medición)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-04.png)
+
+Estos son los resultados de la medición. Efectivamente obtenemos una señal de 1Mhz (que tien eun periodo de 1µs)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-04.png)
+
+### Placa icebreaker
 
 
 
