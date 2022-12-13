@@ -56,6 +56,7 @@ TODO
     * [Ejemplo 30: Implementación de un generador de N periodos](#ejemplo-30-implementaci%C3%B3n-de-un-generador-de-n-periodos)  
     * [Ejemplo 31: Probando el bloque Heart-Sys-N](#ejemplo-31-probando-el-bloque-heart-sys-n)  
 * [Bloques de tiempo](#bloques-de-tiempo)  
+  * [Ecuaciones para el cálculo de los ciclos](#ecuaciones-para-el-c%C3%A1lculo-de-los-ciclos)  
 
 
 TODO
