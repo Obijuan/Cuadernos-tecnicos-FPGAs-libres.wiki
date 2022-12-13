@@ -790,6 +790,10 @@ Ciclos = 12_000_000 (hz) / 1Mhz = 12 Mhz / 1 Mhz = 12
 
 Para generar tiempos exactos **necesitamos conocer** la **frecuencia del sistema** de la placa que estamos utilizando
 
+## Ejemplo 32: Circuito de referencia: Señal de 1Mhz, en ciclos
+
+
+
 ## Placas usadas para las pruebas
 
 
@@ -816,7 +820,6 @@ TODO
 
 ## TODO
 
-* Dibujo: los 4 bloques de tiempo (sec, ms, µs, ns) y los 3 de frecuencias (Hz, Khz, Mhz)
 * Ejemplo 32: Señal de 1Mhz, en ciclos
 * Ejemplo 33: Señal de 1Mhz. Periodo en ns
 
