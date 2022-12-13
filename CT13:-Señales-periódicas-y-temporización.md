@@ -826,7 +826,7 @@ Este es el **escenario** usados para realizar las mediciones con el **analizador
 
 Estos son los resultados de la medición. Efectivamente obtenemos una señal de 1Mhz (que tien eun periodo de 1µs)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-04.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-05.png)
 
 ### Placa icebreaker
 
