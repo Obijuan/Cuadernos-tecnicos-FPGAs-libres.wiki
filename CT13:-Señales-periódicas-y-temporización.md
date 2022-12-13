@@ -774,12 +774,21 @@ Cuando necesitamos generar una señal periódica de un cierto tiempo medido en u
 
 El cálculo se realiza con estas **ecuaciones**:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-02.png)
 
-* Ciclos = Tiempo (seg) * Fsys (Hz)  
-* Ciclos = Fsys / Freq  
+Por ejemplo, si necesitamos generar un retardo de 1µs (o una señal periódica de periodo T=1µs), si estamos usando la placa Alhambra II que tiene un valor de `Fsys=12_000_000`, entonces el número de ciclos a usar es de 12:
 
-(Ejemplo)  
+```
+Ciclos = 1 µs * 12_000_000 = 10 ^ -6 (seg) * 12 * 10^6 (Hz) = 12
+```
+
+Si lo que queremos es generar una señal periódica de frecuencia 1Mhz, el número de ciclos también es de 12, y se calcula así:
+
+```
+Ciclos = 12_000_000 (hz) / 1Mhz = 12 Mhz / 1 Mhz = 12
+```
+
+Para generar tiempos exactos **necesitamos conocer** la **frecuencia del sistema** de la placa que estamos utilizando
 
 ## Placas usadas para las pruebas
 
