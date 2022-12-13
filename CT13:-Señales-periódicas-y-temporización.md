@@ -790,14 +790,10 @@ Ciclos = 12_000_000 (hz) / 1Mhz = 12 Mhz / 1 Mhz = 12
 
 Para generar tiempos exactos **necesitamos conocer** la **frecuencia del sistema** de la placa que estamos utilizando
 
-## Ejemplo 32: Circuito de referencia: Señal de 1Mhz, en ciclos
+## Frecuencias del reloj del sistema de las placas de prueba
 
+Para comprobar nuestros circuitos utilizaremos diferentes placas de referencia, que tienen las frecuencias del sistema indicadas en esta tabla
 
-
-## Placas usadas para las pruebas
-
-
-TODO
 
 | Placa       | Frecuencia reloj del sistema | Fsys (Hz) |
 |-------------|------------------------------|-----------|
@@ -809,6 +805,19 @@ TODO
 | Radiona ULX3S-12f | 25 Mhz | 25_000_000    |
 | Go-Board          | 25 Mhz | 25_000_000    |
 | BlackIce          | 100 Mhz | 100_000_000  |
+
+Estos serán los valores que se deberán configurar en nuestros circuitos para obtener **tiempos exactos** según las placas que estemos usando
+
+## Ejemplo 32: Circuito de referencia: Señal de 1Mhz, en ciclos
+
+
+
+## Placas usadas para las pruebas
+
+
+TODO
+
+
 
 ## Ejemplo 32: Señal de 1Mhz, en ciclos
 
