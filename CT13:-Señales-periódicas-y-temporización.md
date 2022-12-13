@@ -757,10 +757,13 @@ Todos los generadores que hemos visto tienen una entrada `T` para indicar **el p
 
 Para realizar este cálculo hay que conocer la **frecuencia del sistema** de la placa que estamos usando. Es nuestro parámetro `Fsys`
 
-Esta es la misión de los **bloques de tiempo**: Calcular los ciclos a partir del tiempo y de la frecuencia de reloj del sistema:
+Esta es la misión de los **bloques de tiempo**: Calcular los **ciclos** a partir del **tiempo** y de la **frecuencia de reloj del sistema**:
 
-(Dibujo de los bloques)....  ns, µs, ms, s  
-(bloques de frecuencia)... hz, khz, Mhz
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-01.png)
+
+Hay 4 bloques para cálculos de tiempo, en las unidades de segundos (sec), mili-segundos (ms), micro-segundos (µs) y nano-segundos (ns). También hay 4 para expresar frecuencias: Hercios (hz), Kilo-hercios (Khz) y Mega-hercios (Mhz)
+
+Todos ellos tienen el parámetro de entrada F por donde se introduce la **frecuencia del reloj del sistema en Hz**. Si no se introduce esta freucencia, se toma por defecto el valor de la placa Alhambra-II, que es de `12_000_000`
 
 ## Ecuaciones para el cálculo de los ciclos
 
