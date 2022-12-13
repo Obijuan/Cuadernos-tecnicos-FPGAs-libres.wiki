@@ -814,7 +814,7 @@ Estos serán los valores que se deberán configurar en nuestros circuitos para o
 
 Antes de trabajar con los bloques de tiempo, vamos a utilizar este **circuito de referencia**, en ciclos, para generar una **señal periódica** y **normalizada** de **1Mhz** (Periodo T de 1µs), para las diferentes placas
 
-Para el caso de la **Alhambra II** (Y cualquier otra placa con frecuencia del sistema de 12Mhz), la señal de 12Mhz, aplicando las ecuaciones anteriores, se genera usando **12 ciclos**
+Para el caso de la **Alhambra II** (Y cualquier otra placa con frecuencia del sistema de 12Mhz), la señal de 1Mhz se genera, aplicando las ecuaciones anteriores, con un valor de **12 ciclos**
 
 El **circuito de referencia** es el siguiente:
 
