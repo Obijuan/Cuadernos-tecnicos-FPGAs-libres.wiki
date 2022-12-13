@@ -57,6 +57,7 @@ TODO
     * [Ejemplo 31: Probando el bloque Heart-Sys-N](#ejemplo-31-probando-el-bloque-heart-sys-n)  
 * [Bloques de tiempo](#bloques-de-tiempo)  
   * [Ecuaciones para el cálculo de los ciclos](#ecuaciones-para-el-c%C3%A1lculo-de-los-ciclos)  
+  * [Frecuencias del reloj del sistema de las placas de prueba](#frecuencias-del-reloj-del-sistema-de-las-placas-de-prueba)  
 
 
 TODO
