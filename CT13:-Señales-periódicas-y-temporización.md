@@ -812,26 +812,23 @@ Estos serán los valores que se deberán configurar en nuestros circuitos para o
 
 ## Ejemplo 32: Circuito de referencia: Señal de 1Mhz, en ciclos
 
+Antes de trabajar con los bloques de tiempo, vamos a utilizar este **circuito de referencia**, en ciclos, para generar una **señal periódica** y **normalizada** de **1Mhz** (Periodo T de 1µs), para las diferentes placas
 
+Para el caso de la **Alhambra II** (Y cualquier otra placa con frecuencia del sistema de 12Mhz), la señal de 12Mhz, aplicando las ecuaciones anteriores, se genera usando **12 ciclos**
 
-## Placas usadas para las pruebas
+El **circuito de referencia** es el siguiente:
 
+(Dibujo circuito)  
 
-TODO
-
-
-
-## Ejemplo 32: Señal de 1Mhz, en ciclos
-
-* Alhambra II: Fsys = 12_000_000
-  * Ciclos = 1000ns * Fsys = 1000 * 10^-9 * 12_000_000 = 10^-9 * 12 * 10^9 = 12
-  * Ciclos = 12_000_000 / 10^6 = 12
+(Dibujo medición)  
 
 
 
 ## TODO
 
-* Ejemplo 32: Señal de 1Mhz, en ciclos
+* Circuitos de referencia para el resto de placas
+* Foto de la medición
+* Imagen del resultado?? (con el analizador)  
 * Ejemplo 33: Señal de 1Mhz. Periodo en ns
 
 
