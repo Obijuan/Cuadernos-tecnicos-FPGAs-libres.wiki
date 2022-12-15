@@ -61,6 +61,7 @@ TODO
   * [Ejemplo 32: Circuito de referencia: Señal de 1Mhz, en ciclos](#ejemplo-32-circuito-de-referencia-se%C3%B1al-de-1mhz-en-ciclos)  
     * [Placa Icebreaker](#placa-icebreaker)  
     * [IceSugar](#icesugar)  
+    * [IceFun](#icefun)  
 
 TODO
 
