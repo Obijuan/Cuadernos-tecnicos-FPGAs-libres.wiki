@@ -857,7 +857,7 @@ Se obtiene una señal de 1Mhz, igual que en los ejemplos anteriores. Este es el 
 
 Y aquí se pueden ver más detalles de la conexión del **analizador lógico**:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-11.png)
 
 ### IceFun
 
