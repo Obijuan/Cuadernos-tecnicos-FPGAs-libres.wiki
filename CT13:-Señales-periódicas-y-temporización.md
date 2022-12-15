@@ -841,6 +841,10 @@ Este es el **escenario** usado para las mediciones:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-07.png)
 
+En esta figura se muestran los detalles de los pines donde está conectado el analizador lógico:
+
+(Dibujo)  
+
 ### IceSugar
 
 
