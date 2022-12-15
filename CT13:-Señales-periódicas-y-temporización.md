@@ -838,7 +838,26 @@ Los resultados son exactamente los mismos que con la Alhambra II: Se genera una 
 
 Este es el **escenario** usado para las mediciones:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-07.png)
+
+### IceSugar
+
+
+### IceFun
+
+
+### TinyFPGA-BX
+
+
+### Radiona ULX3S-12F
+
+
+### Go-board
+
+
+### BlackIce
+
+
 
 ## TODO
 
