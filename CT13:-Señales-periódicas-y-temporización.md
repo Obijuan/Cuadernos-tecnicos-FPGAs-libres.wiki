@@ -853,7 +853,7 @@ La frecuencia es la misma que la Alhambra II: 12Mhz. El pin utilizado es el `P10
 
 Se obtiene una señal de 1Mhz, igual que en los ejemplos anteriores. Este es el **escenario** usado para las mediciones:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-10.png)
 
 Y aquí se pueden ver más detalles de la conexión del **analizador lógico**:
 
