@@ -62,6 +62,7 @@ TODO
     * [Placa Icebreaker](#placa-icebreaker)  
     * [IceSugar](#icesugar)  
     * [IceFun](#icefun)  
+    * [TinyFPGA-BX](#tinyfpga-bx)  
 
 TODO
 
