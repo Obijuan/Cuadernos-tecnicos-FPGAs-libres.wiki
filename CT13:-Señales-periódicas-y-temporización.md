@@ -887,12 +887,9 @@ Este es el escenario de las pruebas, para medir con el **analizador lógico**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-16.png)
 
-En esta imagen se pueden ver más detalles:
+En esta imagen se pueden ver **más detalles**:
 
-(Dibujo detalles)  
-
-
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-17.png)
 
 ### Radiona ULX3S-12F
 
