@@ -881,7 +881,9 @@ El circuito de referencia es ahora ligeramente diferente. Dado que la frecuencia
 
 Al realizar la **captura con el analizador**, se pueden ver bien los pulsos de 2 ciclos o de 1. Pero la frecuencia es de 1Mhz (y el periodo de 1µs)
 
-(Dibujo captura)   
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-15.png)
+
+Este es el escenario de las pruebas, para medir con el **analizador lógico**
 
 (Dibujo escenario)  
 
