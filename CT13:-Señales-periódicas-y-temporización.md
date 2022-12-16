@@ -894,6 +894,9 @@ En esta imagen se pueden ver **más detalles**:
 
 ### Radiona ULX3S-12F
 
+TODO
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-18.png)
 
 ### Go-board
 
