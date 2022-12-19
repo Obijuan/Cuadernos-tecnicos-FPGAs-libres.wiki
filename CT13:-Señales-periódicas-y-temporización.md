@@ -921,7 +921,17 @@ El circuito de referencia es también diferente ahora. Los tics son más estrech
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-22.png)
 
-TODO
+Al realizar la **captura con el analizador**, se pueden ver bien los pulsos de 2 ciclos o de 1. Pero la frecuencia es de 1Mhz (y el periodo de 1µs)
+
+(Dibujo)  
+
+Este es el **escenario** de las pruebas, para medir con el **analizador lógico**
+
+(Dibujo)  
+
+En esta imagen se pueden ver **más detalles**:
+
+(Dibujo)  
 
 ### BlackIce
 
