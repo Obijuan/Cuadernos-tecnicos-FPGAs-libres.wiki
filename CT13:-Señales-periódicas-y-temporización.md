@@ -936,9 +936,11 @@ En esta imagen se pueden ver **más detalles**:
 
 ### BlackIce
 
+TODO
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-26.png)  
 
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-27.png)
 
 
 ## TODO
