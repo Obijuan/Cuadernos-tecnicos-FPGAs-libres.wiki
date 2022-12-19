@@ -911,7 +911,7 @@ Este es el **escenario** de las pruebas, para medir con el **analizador lógico*
 
 En esta imagen se pueden ver **más detalles**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-20.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-21.png)
 
 ### Go-board
 
