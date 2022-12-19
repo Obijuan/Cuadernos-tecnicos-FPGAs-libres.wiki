@@ -65,6 +65,7 @@ TODO
     * [TinyFPGA-BX](#tinyfpga-bx)  
     * [Radiona ULX3S-12F](#radiona-ulx3s-12f)  
     * [Nandland Go-board](#nandland-go-board)  
+    * [Blackice](#blackice)  
 
 TODO
 
