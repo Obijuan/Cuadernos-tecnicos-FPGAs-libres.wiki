@@ -940,9 +940,6 @@ En esta imagen se pueden ver **más detalles**:
 
 ## TODO
 
-* Circuitos de referencia para el resto de placas
-* Foto de la medición
-* Imagen del resultado?? (con el analizador)  
 * Ejemplo 33: Señal de 1Mhz. Periodo en ns
 
 
