@@ -936,12 +936,23 @@ En esta imagen se pueden ver **más detalles**:
 
 ### BlackIce
 
-TODO
+La placa BlackIce tiene una frecuencia de **100Mhz**. Para generar una señal de 1Mhz se necesitan 100 ciclos de reloj. El pin utilizado para sacar la señal es el `P140`
+
+El circuito de referencia es también diferente ahora. Los tics son más estrechos que los de 12Mhz. Como el analizador lógico funciona a 12Mhz, los hacemos más anchos añadiendo un **bloque delay** de **12 ciclos**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-26.png)  
 
+Al realizar la **captura con el analizador**, se pueden ver bien los pulsos de 2 ciclos o de 1. Pero la frecuencia es de 1Mhz (y el periodo de 1µs)
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-27.png)
 
+Este es el **escenario** de las pruebas, para medir con el **analizador lógico**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-28.png)
+
+En esta imagen se pueden ver **más detalles**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-29.png)
 
 ## TODO
 
