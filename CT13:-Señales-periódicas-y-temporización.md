@@ -68,7 +68,7 @@ TODO
     * [Blackice](#blackice)  
   * [Ejemplo 33: Señal de 1Mhz: Usando bloques ns, µs y MHZ](#ejemplo-33-se%C3%B1al-de-1mhz-usando-bloques-ns-%C2%B5s-y-mhz)  
   * [Ejemplo 34: Señal de 1Khz usando bloques ms y KHZ](#ejemplo-34-se%C3%B1al-de-1khz-usando-bloques-ms-y-khz)  
-  * [Ejeplo 35: Señal de 1Hz usando bloques Hz y Sec](#ejemplo-35-se%C3%B1al-de-hz-usando-bloques-hz-y-sec)  
+  * [Ejemplo 35: Señal de 1Hz usando bloques Hz y Sec](#ejemplo-35-se%C3%B1al-de-hz-usando-bloques-hz-y-sec)  
 
 TODO
 
