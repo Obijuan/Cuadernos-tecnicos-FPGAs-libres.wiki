@@ -967,6 +967,14 @@ Esta es la medición con el **analizador lógico**:
 
 ## Ejemplo 34: Señal de 1Khz, usando bloques ms y Khz  
 
+En este ejemplo se usan los bloques `ms` y `KHZ` para generar dos señales de 1Khz. Las dos señales son iguales, pero se han generado usando unidades diferentes
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-32.png)
+
+Esta es la medición con el **analizador lógico**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-33.png)
+
 ## Ejemplo 35: Señal de Hz, usando bloques Hz y Sec
 
 
