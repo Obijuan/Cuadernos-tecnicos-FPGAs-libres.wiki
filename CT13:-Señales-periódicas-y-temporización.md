@@ -954,9 +954,13 @@ En esta imagen se pueden ver **más detalles**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-29.png)
 
+## Ejemplo 33: Señal de 1Mhz, usando bloques ns, µs y MHz
+
+
+
 ## TODO
 
-* Ejemplo 33: Señal de 1Mhz. Periodo en ns
+
 
 
 
