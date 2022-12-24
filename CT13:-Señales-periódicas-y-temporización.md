@@ -979,6 +979,13 @@ Esta es la medición con el **analizador lógico**:
 
 ## Ejemplo 35: Señal de Hz, usando bloques Hz y Sec
 
+En este ejemplo se usan los bloques `sec` y `HZ` para generar dos señales de 1Hz. Las dos señales son iguales, pero se han generado usando unidades diferentes
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-34.png)
+
+Esta es la medición con el **analizador lógico**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-35.png)
 
 ## TODOS
 * Ejemplo 33-Tiny  
