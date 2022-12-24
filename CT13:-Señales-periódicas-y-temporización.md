@@ -957,10 +957,34 @@ En esta imagen se pueden ver **más detalles**:
 
 ## Ejemplo 33: Señal de 1Mhz, usando bloques ns, µs y MHz
 
+En este ejemplo se usan los bloques `ns`, `µs` y `MHZ` para generar tres señales de 1Mhz. Las tres señales son iguales, pero se han generado usando unidades diferentes
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-30.png)  
+
+Esta es la medición con el **analizador lógico**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-31.png)
+
+## Ejemplo 34: Señal de 1Khz, usando bloques ms y Khz  
+
+## Ejemplo 35: Señal de Hz, usando bloques Hz y Sec
 
 
-## TODO
-
+## TODOS
+* Ejemplo 33-Tiny  
+* Ejemplo 33-go-board  
+* Ejemplo 33-BlackIce    
+* Ejemplo 34-Tiny
+* Ejemplo 34-Go-board
+* Ejemplo 34-BlackIce
+* Ejemplo 35-Tiny
+* Ejemplo 35-Go-board
+* Ejemplo 35-BlackIce   
+* Transmitiendo energía  
+* Ejemplo 35: Segundero binario  
+* Ejemplo 36: Señal de 1Hz en los leds  
+* Ejemplo 37: Led pulsando a 1Hz  
+* Generadores simplificados  
 
 
 
