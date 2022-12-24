@@ -997,9 +997,9 @@ Esta es la medición con el **analizador lógico**:
 * Ejemplo 34-BlackIce
 * Ejemplo 35-BlackIce   
 * Transmitiendo energía  
-* Ejemplo 35: Segundero binario  
-* Ejemplo 36: Señal de 1Hz en los leds  
-* Ejemplo 37: Led pulsando a 1Hz  
+* Ejemplo 36: Segundero binario  
+* Ejemplo 37: Señal de 1Hz en los leds  
+* Ejemplo 38: Led pulsando a 1Hz  
 * Generadores simplificados  
 
 
