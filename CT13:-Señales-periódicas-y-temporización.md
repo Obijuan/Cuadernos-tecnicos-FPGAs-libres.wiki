@@ -66,6 +66,7 @@ TODO
     * [Radiona ULX3S-12F](#radiona-ulx3s-12f)  
     * [Nandland Go-board](#nandland-go-board)  
     * [Blackice](#blackice)  
+  * [Ejemplo 33: Señal de 1Mhz: Usando bloques ns, µs y MHZ](#ejemplo-33-se%C3%B1al-de-1mhz-usando-bloques-ns-%C2%B5s-y-mhz)  
 
 TODO
 
