@@ -988,7 +988,6 @@ Esta es la medición con el **analizador lógico**:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-35.png)
 
 ## TODOS
-* Ejemplo 34-Tiny
 * Ejemplo 35-Tiny
 * Ejemplo 33-go-board  
 * Ejemplo 34-Go-board
