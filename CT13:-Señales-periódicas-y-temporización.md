@@ -997,7 +997,7 @@ El **periodo** es el que transmite la información sobre el tiempo, y es el que 
 
 El **ciclo de trabajo** nos indica la cantidad de **energía** por periodo (potencia) que la señal contiene. Con una señal periódica normalizada no podríamos encender un led, ya que apenas transmitimos energía (veremos un ejemplo). Para que se pueda ver el LED la señal tiene que estar más tiempo encendido y no sólo un tic
 
-Para transmitir más energía hay que incrementar la anchura del pulso: el tiempo que la señal periódica está a 1 durante cada periodo
+Para transmitir **más energía** hay que **incrementar la anchura del pulso**: el tiempo que la señal periódica está a 1 durante cada periodo
 
 Como siempre, veremos ejemplos diferentes ejemplos para entender estos conceptos
 
