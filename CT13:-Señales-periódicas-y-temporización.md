@@ -1060,6 +1060,8 @@ Este ejemplo es el mismo que el 38, pero la implementación es diferente. Se sig
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Energy-06.png)
 
+La división entre 2 se logra mediante un despalzamiento de un bit a la derecha
+
 Vemos que los recursos ocupados son los mismos, por lo que es mejor usar este segundo ejemplo, ya que es más cómodo: si ponemos 1 como parámetro, obtenemos la señal de 1Hz y 50% de ciclo de trabajo. Esta es, por tanto, la implementación que usareos en los **generadores simplificados**
 
 ## TODOS    
