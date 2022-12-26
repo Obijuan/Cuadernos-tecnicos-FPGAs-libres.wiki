@@ -1030,6 +1030,10 @@ En este **Vídeo de youtube** se muestra el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/uJ1VLZV3G4Q/0.jpg)](https://www.youtube.com/watch?v=uJ1VLZV3G4Q)  
 
+## Ciclo de trabajo del 50%
+
+
+
 ## TODOS    
 * Ejemplo 38: Señal de 1Hz en los leds  
  
