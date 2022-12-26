@@ -1077,12 +1077,13 @@ El tenerlos como bloques de Icestudio permite que se puedan emitar, modificar y 
 
 ## Ejemplo 40: Cronómetro binario
 
-En este ejemplo se rehace el circuito 
+En este ejemplo se rehace el **circuito 36** pero usando el generador simplificado de Hz
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/simplified-01.png)
 
+## Ejemplo 41: LED parpadeante
+
 ## TODO 
-* Ejemplo 40: Cronómetro binario 
 * Corazon de Hz (50%)
 * Corazon de ms (50%)
 * Corazon de sec (50%)
