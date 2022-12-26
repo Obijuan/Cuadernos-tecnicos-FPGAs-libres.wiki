@@ -1075,7 +1075,7 @@ Se usan mucho en las aplicaciones de docencia, para enseñar electrónica digita
 
 El tenerlos como bloques de Icestudio permite que se puedan emitar, modificar y entender fácilmente sin necesidad de conocer Verilog
 
-(Dibujo de los corazones simplificados)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/simplified-00.png)  
 
 ## Ejemplo 40: Cronómetro binario
 
