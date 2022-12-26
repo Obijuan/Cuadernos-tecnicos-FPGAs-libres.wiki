@@ -1022,6 +1022,14 @@ En el siguiente circuito se muestra un ejemplo de uso de esta técnica
 
 ## Ejemplo 37: LED pulsante a 1Hz
 
+En este ejemplo el LED0 parpadea a la frecuencia de 1 Hz. La anchura del pulso es de 100ms. La señal `out` del corazón se lleva al bloque `delay`. Por su salida `busy` se obtiene el pulso de 100ms que se muestra por el LED
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Energy-03.png)
+
+En este **Vídeo de youtube** se muestra el funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()  
+
 ## TODOS    
 * Ejemplo 38: Señal de 1Hz en los leds  
  
