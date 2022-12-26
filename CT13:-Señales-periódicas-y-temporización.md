@@ -73,6 +73,7 @@ TODO
   * [Ejemplo 36: Segundero binario en los LEDs](#ejemplo-36-segundero-binario-en-los-leds)  
   * [Establecer la anchura del pulso](#establecer-la-anchura-del-pulso)  
   * [Ejemplo 37: LED pulsante a 1Hz](#ejemplo-37-led-pulsante-a-1hz)  
+  * [Ciclo de trabajo del 50%](#ciclo-de-trabajo-del-50)  
   
 
 TODO
