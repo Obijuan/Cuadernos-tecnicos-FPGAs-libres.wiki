@@ -1070,7 +1070,7 @@ Vemos que los recursos ocupados son los mismos, por lo que es mejor usar este se
 
 En muchas aplicaciones sólo nos interesa **generar una señal periódica**, de unas unidades determinadas, pero no necesitamos usar el resto de entradas y salidas que tienen los generadores. En estos casos usamos los **generadores simplificados**. Funcionan igual que los que hemos visto hasta ahora, pero con menos pines y especificando las unidades a través de un parámetro
 
-Se usan mucho en las aplicaciones de docencia, para enseñar electrónica digital. En realidad, estos generadores ya los hemos utilizado en el [Tutorial de Electrónica Digital para makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki). La diferencia es que ahora estos bloques están creados a partir de otros bloques de icestudio (los originales estaba directamente en Verilog)
+Se usan mucho en las aplicaciones de docencia, para enseñar electrónica digital. En realidad, estos generadores ya los hemos utilizado en el [Tutorial de Electrónica Digital para makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki). La diferencia es que ahora estos bloques están creados a partir de otros bloques de icestudio (los originales estaba directamente en Verilog), y sirven para placas de otras frecuencias (y no sólo para la Alhambra II)
 
 El tenerlos como bloques de Icestudio permite que se puedan emitar, modificar y entender fácilmente sin necesidad de conocer Verilog
 
@@ -1083,6 +1083,10 @@ En este ejemplo se rehace el **circuito 36** pero usando el generador simplifica
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/simplified-01.png)
 
 ## Ejemplo 41: LED parpadeante
+
+En este ejemplo se hace parpadear el LED a la frecuencia de 1Hz, utilizando un corazón simplificado
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/simplified-02.png)
 
 ## TODO 
 - [ ] Ejemplos de sonidos  
