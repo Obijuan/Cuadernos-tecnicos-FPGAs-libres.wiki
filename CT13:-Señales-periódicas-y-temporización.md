@@ -1007,7 +1007,9 @@ En este ejemplo utilizamos una **señal periódica normalizada**, de 1 Hz (perio
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Energy-01.png)  
 
-(Animación de los LEDs)  
+En esta **animación** se muestra la evolución de los LEDs
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Energy-02.gif)
 
 ## Ejemplo 37: LED pulsante a 1Hz
 
