@@ -74,6 +74,7 @@ TODO
   * [Establecer la anchura del pulso](#establecer-la-anchura-del-pulso)  
   * [Ejemplo 37: LED pulsante a 1Hz](#ejemplo-37-led-pulsante-a-1hz)  
   * [Ciclo de trabajo del 50%](#ciclo-de-trabajo-del-50)  
+  * [Ejemplo 38: LED parpadeante a 1Hz](#ejemplo-38-led-parpadeante-a-1hz)  
   
 
 TODO
