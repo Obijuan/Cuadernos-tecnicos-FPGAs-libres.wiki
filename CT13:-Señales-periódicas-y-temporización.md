@@ -71,6 +71,7 @@ TODO
   * [Ejemplo 35: Señal de 1Hz usando bloques Hz y Sec](#ejemplo-35-se%C3%B1al-de-hz-usando-bloques-hz-y-sec)  
 * [Transmitiendo energía](#transmitiendo-energ%C3%ADa)  
   * [Ejemplo 36: Segundero binario en los LEDs](#ejemplo-36-segundero-binario-en-los-leds)  
+  * [Ejemplo 37: LED pulsante a 1Hz](#ejemplo-37-led-pulsante-a-1hz)  
 
 TODO
 
