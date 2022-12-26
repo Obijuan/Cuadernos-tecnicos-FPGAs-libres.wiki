@@ -1085,9 +1085,9 @@ El tenerlos como bloques de Icestudio permite que se puedan emitar, modificar y 
 * Corazon de ms (50%)
 * Corazon de sec (50%)
 
--[ ] Ejemplos de sonidos
--[ ] Ejemplos de parpadeo de LEDs
--[ ] Ejemplos de cronómetros...
+- [ ] Ejemplos de sonidos  
+- [ ] Ejemplos de parpadeo de LEDs  
+- [ ] Ejemplos de cronómetros...  
 
 
 
