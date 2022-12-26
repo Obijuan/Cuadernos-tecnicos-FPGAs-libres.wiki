@@ -1003,11 +1003,17 @@ Como siempre, veremos ejemplos diferentes ejemplos para entender estos conceptos
 
 ## Ejemplo 36: Segundero binario en los LEDs
 
+En este ejemplo utilizamos una **señal periódica normalizada**, de 1 Hz (periodo de 1 segundo) para incrementar el contador binario. En este caso no hace falta modificar la anchura del pulso de la señal de temporización. Es el contador el que permite que se vea la cuenta binaria en los LEDs
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Energy-01.png)  
+
+(Animación de los LEDs)  
+
+## Ejemplo 37: LED pulsante a 1Hz
 
 ## TODOS    
-* Ejemplo 37: Señal de 1Hz en los leds  
-* Ejemplo 38: Led pulsando a 1Hz  
+* Ejemplo 38: Señal de 1Hz en los leds  
+ 
 * Generadores simplificados  
 
 
