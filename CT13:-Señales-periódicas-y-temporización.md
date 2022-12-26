@@ -79,6 +79,7 @@ TODO
 * [Generadores simplificados](#generadores-simplificados)  
   * [Ejemplo 40: Cronómetro binario](#ejemplo-40-cron%C3%B3metro-binario)  
   * [Ejemplo 41: LED parpadeante](#ejemplo-41-led-parpadeante)  
+  * [Ejemplo 42: Tocando un tono de 1 Khz](#ejemplo-42-tocando-un-tono-de-1khz)  
 
 TODO
 
