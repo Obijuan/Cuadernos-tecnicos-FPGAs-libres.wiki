@@ -987,8 +987,11 @@ Esta es la medición con el **analizador lógico**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-35.png)
 
+# Transmitiendo energía
+
+
+
 ## TODOS    
-* Transmitiendo energía  
 * Ejemplo 36: Segundero binario  
 * Ejemplo 37: Señal de 1Hz en los leds  
 * Ejemplo 38: Led pulsando a 1Hz  
