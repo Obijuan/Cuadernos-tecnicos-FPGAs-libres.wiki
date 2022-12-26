@@ -1033,11 +1033,23 @@ En este **Vídeo de youtube** se muestra el funcionamiento:
 
 ## Ciclo de trabajo del 50%
 
+En muchas aplicaciones no nos interesa la anchura del pulso, sino simplemente aportar la suficiente energía. Típicamente usamos el 50%: de manera que la mitad del tiempo esté la señal activa y la mitad del tiempo apagada
 
+Esto se consigue de una manera sencilla utilizando un **biestable T** conectado a la salida de un corazón. Sin embargo, los Biestables T actúan como divisores de frecuencia, por lo que a su salida obtenemos una señal de frecuencia f/2, siendo f la frecuencia del corazón
+
+Para lograr una **señal de frecuencia f con el ciclo de trabajo del 50%** hacemos lo siguiente:
+* Usarmos un **corazón de frecuencia 2*f** (el doble)
+* Conectamos su salida out a un **biestable T**
+* Obtenemos la señal final en la salida del biestable T
+
+## Ejemplo 38: LED parpadeante a 1Hz
+
+En este ejemplo hacemos parpadear un LED a la **frecuencia de 1Hz**, con un ciclo de trabajo del 50%. En este ejemplo se usa la técnica del **biestable T**, por lo que usamos un **corazón de 2Hz**
+
+(Dibujo)  
 
 ## TODOS    
-* Ejemplo 38: Señal de 1Hz en los leds  
- 
+
 * Generadores simplificados  
 
 
