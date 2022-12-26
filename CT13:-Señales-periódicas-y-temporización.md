@@ -1067,8 +1067,18 @@ Vemos que los recursos ocupados son los mismos, por lo que es mejor usar este se
 # Generadores simplificados
 
 
-## TODO   
+## TODO 
+* Corazon de Hz
+* Corazon de ms
+* Corazon de sec
+* Ejemplo 40: Cronómetro binario 
+* Corazon de Hz (50%)
+* Corazon de ms (50%)
+* Corazon de sec (50%)
 
+-[ ] Ejemplos de sonidos
+-[ ] Ejemplos de parpadeo de LEDs
+-[ ] Ejemplos de cronómetros...
 
 
 
