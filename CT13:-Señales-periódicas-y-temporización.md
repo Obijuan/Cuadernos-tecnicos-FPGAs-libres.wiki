@@ -77,6 +77,7 @@ TODO
   * [Ejemplo 38: LED parpadeante a 1Hz](#ejemplo-38-led-parpadeante-a-1hz)  
   * [Ejemplo 39: LED parpadeante a 1Hz. Implementación II](#ejemplo-39-led-parpadeante-a-1hz-implementaci%C3%B3n-ii)  
 * [Generadores simplificados](#generadores-simplificados)  
+  * [Ejemplo 40: Cronómetro binario](#ejemplo-40-cron%C3%B3metro-binario)  
 
 TODO
 
