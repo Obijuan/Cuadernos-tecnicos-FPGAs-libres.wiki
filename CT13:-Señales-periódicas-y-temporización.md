@@ -80,8 +80,11 @@ TODO
   * [Ejemplo 40: Cronómetro binario](#ejemplo-40-cron%C3%B3metro-binario)  
   * [Ejemplo 41: LED parpadeante](#ejemplo-41-led-parpadeante)  
   * [Ejemplo 42: Tocando un tono de 1 Khz](#ejemplo-42-tocando-un-tono-de-1khz)  
-
-TODO
+* [Conclusiones](#conclusiones)
+* [Autor](#autor)
+* [Licencia](#licencia)
+* [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
+* [Enlaces](#enlaces)
 
 # Introducción
 
@@ -1094,3 +1097,24 @@ En este ejemplo se hace parpadear el LED a la frecuencia de 1Hz, utilizando un c
 Este es el clásico ejemplo del **timbre**, que hace sonar un tono de 1KHZ al apretar el pulsador `SW1`. Se usa un corazón simplificado de 1Khz
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/simplified-03.png)
+
+## Conclusiones
+
+TODO
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/logos-urjc-gsyc-peloto.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Créditos y agradecimientos
+
+# Enlaces
+
+* [Icestudio, Nigthly builds](https://icestudio.io/)
+
