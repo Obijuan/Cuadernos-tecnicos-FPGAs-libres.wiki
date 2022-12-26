@@ -70,6 +70,7 @@ TODO
   * [Ejemplo 34: Señal de 1Khz usando bloques ms y KHZ](#ejemplo-34-se%C3%B1al-de-1khz-usando-bloques-ms-y-khz)  
   * [Ejemplo 35: Señal de 1Hz usando bloques Hz y Sec](#ejemplo-35-se%C3%B1al-de-hz-usando-bloques-hz-y-sec)  
 * [Transmitiendo energía](#transmitiendo-energ%C3%ADa)  
+  * [Ejemplo 36: Segundero binario en los LEDs](#ejemplo-36-segundero-binario-en-los-leds)  
 
 TODO
 
