@@ -1091,4 +1091,6 @@ En este ejemplo se hace parpadear el LED a la frecuencia de 1Hz, utilizando un c
 
 ## Ejemplo 42: Tocando un tono de 1Khz
 
+Este es el clásico ejemplo del **timbre**, que hace sonar un tono de 1KHZ al apretar el pulsador `SW1`. Se usa un corazón simplificado de 1Khz
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/simplified-03.png)
