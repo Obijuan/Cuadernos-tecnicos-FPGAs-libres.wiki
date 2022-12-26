@@ -1085,8 +1085,6 @@ En este ejemplo se rehace el **circuito 36** pero usando el generador simplifica
 ## Ejemplo 41: LED parpadeante
 
 ## TODO 
-* Corazon de sec (50%)
-
 - [ ] Ejemplos de sonidos  
 - [ ] Ejemplos de parpadeo de LEDs  
 - [ ] Ejemplos de cronómetros...  
