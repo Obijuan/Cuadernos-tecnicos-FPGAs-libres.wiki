@@ -1068,9 +1068,6 @@ Vemos que los recursos ocupados son los mismos, por lo que es mejor usar este se
 
 
 ## TODO 
-* Corazon de Hz
-* Corazon de ms
-* Corazon de sec
 * Ejemplo 40: Cronómetro binario 
 * Corazon de Hz (50%)
 * Corazon de ms (50%)
