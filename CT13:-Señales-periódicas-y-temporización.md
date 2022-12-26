@@ -1088,14 +1088,6 @@ En este ejemplo se hace parpadear el LED a la frecuencia de 1Hz, utilizando un c
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/simplified-02.png)
 
-## TODO 
-- [ ] Ejemplos de sonidos  
-- [ ] Ejemplos de parpadeo de LEDs  
-- [ ] Ejemplos de cronómetros...  
-
-
-
-
-
+## Ejemplo 42: Tocando un tono de 1Khz
 
 
