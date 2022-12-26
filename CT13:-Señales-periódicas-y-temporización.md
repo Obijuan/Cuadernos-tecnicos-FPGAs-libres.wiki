@@ -1077,7 +1077,9 @@ El tenerlos como bloques de Icestudio permite que se puedan emitar, modificar y 
 
 ## Ejemplo 40: Cronómetro binario
 
+En este ejemplo se rehace el circuito 
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/simplified-01.png)
 
 ## TODO 
 * Ejemplo 40: Cronómetro binario 
