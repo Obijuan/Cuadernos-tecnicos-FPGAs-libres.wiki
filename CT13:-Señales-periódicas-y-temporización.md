@@ -1086,7 +1086,6 @@ En este ejemplo se rehace el **circuito 36** pero usando el generador simplifica
 
 ## TODO 
 * Corazon de Hz (50%)
-* Corazon de ms (50%)
 * Corazon de sec (50%)
 
 - [ ] Ejemplos de sonidos  
