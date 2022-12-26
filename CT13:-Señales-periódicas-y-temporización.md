@@ -990,10 +990,21 @@ Esta es la medición con el **analizador lógico**:
 
 # Transmitiendo energía
 
+En las señales periódicas nos centramos en dos aspectos: Su **periodo** y el **ciclo de trabajo**
+
+El **periodo** es el que transmite la información sobre el tiempo, y es el que nos permite temporizar. Las señales periódicas normalizadas emiten **tics** para indicarnos cuándo estos periodos terminan y cuando empieza el siguiente ciclo. Con esta información podemos **calcular el tiempo transcurrido**
+
+El **ciclo de trabajo** nos indica la cantidad de **energía** por periodo (potencia) que la señal contiene. Con una señal periódica normalizada no podríamos encender un led, ya que apenas transmitimos energía (veremos un ejemplo). Para que se pueda ver el LED la señal tiene que estar más tiempo encendido y no sólo un tic
+
+Para transmitir más energía hay que incrementar la anchura del pulso: el tiempo que la señal periódica está a 1 durante cada periodo
+
+Como siempre, veremos ejemplos diferentes ejemplos para entender estos conceptos
+
+## Ejemplo 36: Segundero binario en los LEDs
+
 
 
 ## TODOS    
-* Ejemplo 36: Segundero binario  
 * Ejemplo 37: Señal de 1Hz en los leds  
 * Ejemplo 38: Led pulsando a 1Hz  
 * Generadores simplificados  
