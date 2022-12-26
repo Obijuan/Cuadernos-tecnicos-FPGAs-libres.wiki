@@ -1012,6 +1012,12 @@ En esta **animación** se muestra la evolución de los LEDs
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Energy-02.gif)
 
+## Establecer la anchura del pulso
+
+La forma de dar más energía es **incrementando el ancho del pulso** de la señal de temporización usando el **bloque Delay** (Esto lo hemos hecho en ya en varios ejemplos). La señal final hay que tomarla de la salida `busy`. **¡¡CUIDADO!!**: si por error se toma sa salida de `done` se obtendrá un tic (anchura de 1 ciclo) y por tanto no se añadirá energía
+
+En el siguiente circuito se muestra un ejemplo de uso de esta técnica
+
 ## Ejemplo 37: LED pulsante a 1Hz
 
 ## TODOS    
