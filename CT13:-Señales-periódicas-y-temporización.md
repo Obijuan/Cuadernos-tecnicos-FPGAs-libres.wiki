@@ -1064,23 +1064,11 @@ La división entre 2 se logra mediante un despalzamiento de un bit a la derecha
 
 Vemos que los recursos ocupados son los mismos, por lo que es mejor usar este segundo ejemplo, ya que es más cómodo: si ponemos 1 como parámetro, obtenemos la señal de 1Hz y 50% de ciclo de trabajo. Esta es, por tanto, la implementación que usareos en los **generadores simplificados**
 
-## TODOS    
-
-* Generadores simplificados  
+# Generadores simplificados
 
 
+## TODO   
 
-
-# Borrador
-
-Para generar un retardo de 1seg exacto necesitamos generar una señal de periodo 12_000_000 ciclos
-
-Los cálculos en python serían:
-
-```python
-import math
-math.ceil(math.log2(12_000_000))
-```
 
 
 
