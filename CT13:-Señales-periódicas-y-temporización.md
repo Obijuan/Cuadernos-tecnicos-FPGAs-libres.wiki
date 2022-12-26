@@ -1051,7 +1051,9 @@ En este ejemplo hacemos parpadear un LED a la **frecuencia de 1Hz**, con un cicl
 
 Comprobamos con el **analizador lógico** que el tiempo es exacto
 
-(Dibujo analizador)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Energy-05.png)
+
+### Ejemplo 39: LED parpadeante a 1Hz. Implementación II  
 
 ## TODOS    
 
