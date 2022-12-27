@@ -125,7 +125,7 @@ El periodo lo medimos entre dos flancos de subida consecutivos
 
 En las aplicaciones de temporización necesitamos **medir el tiempo**. Para ello usamos circuitos que generan **eventos** periódicos. Es decir, circuitos que generan `tics` transcurrido cierto tiempo
 
-Las **señales de temporización** están formadas por un `tic` que ocurre al cabo de `N` ciclos. Inicialmente la señal está a 0, y en el último ciclo (N-1) se pone a `1`. Este comportamiento se repite periódicamente
+Las **señales de temporización** están formadas por un `tic` que ocurre al cabo de `N` ciclos. Inicialmente la señal está a 0, y en el último ciclo (N-1) se pone a `1`. Este comportamiento se repite periódicamente: Son señales periódicas básicas **Normalizadas**
 
 En esta figura se muestra una señal de temporización de periodo T=3 ciclos. La señal comienza en el ciclo 0. Cada 3 ciclos vemos que el patrón se repite: `001`, `001`, ...
 
