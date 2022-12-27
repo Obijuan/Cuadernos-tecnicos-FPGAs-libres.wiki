@@ -14,3 +14,4 @@
 10. [Entradas y pulsadores](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores)  
 11. [Señales del sistema. Medición con el LEDOscopio](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.11:-Se%C3%B1ales-del-sistema.-Medici%C3%B3n-con-el-LEDOscopio)  
 12. [Controlador LCD 16x2](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.12:-Controlador-LCD-16x2)  
+13. [Señales periódicas y temporización](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT13:-Se%C3%B1ales-peri%C3%B3dicas-y-temporizaci%C3%B3n)  
