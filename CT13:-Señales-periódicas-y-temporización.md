@@ -287,8 +287,6 @@ Ahora ya no podemos ver la señal con el **LEDOscopio**, hay que usar el **Anali
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-22.png)  
 
-TODO: Mostrar cronograma en el que se vea el Tiempo real. Con la Alhambra, 12 ciclos = 1µs
-
 ## Tipos de generadores
 
 TODO
