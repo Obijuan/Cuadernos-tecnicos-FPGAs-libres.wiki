@@ -2,7 +2,7 @@
 
 # Descripción
 
-TODO
+Estudio de las señales periódicas, clasificación y generación desde los componentes de más bajo nivel. Las señales periodicas son esenciales para la generación de temporizaciones
 
 # Contenido
 
