@@ -107,6 +107,10 @@ Las **señales periódicas** son muy importantes. Nos permite hacer cosas como g
 
 Las **señales periódicas** están formadas por **patrones de bits** que se repiten cíclicamente. Todos los ciclos tienen la misma duración, que denominamos **periodo**, y que representamos mediante la letra `T`
 
+Las **señales periódicas básicas** están formadas por **un único pulso** que se repite. Estas señales tiene sólo dos parámetros: El **periodo** de la señal (T) y la **anchura** del pulso (W)
+
+(Dibujo señal periódica básica)  
+
 ## TODO
 * Señales periódicas básicas: pulso que se repite. El pulso tiene una anchura que sirve para transmitir la potencia
 * Señales periódicas normalizadas: Pulso de anchura 1-tic. Se usan para llevar la información de temporización (nos centramos sólo en el periodo, y no en la potencia o energía)  
