@@ -151,6 +151,7 @@ El patrón a generar es sólo el primer periodo, es decir: `01`. En el **ciclo 0
 
 Como es una señal muy rápida, la veremos a través del **LEDOscopio**. Este es el circuito:
 
+([01-senal-T2-un-periodo.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/01-senal-T2-un-periodo.ice))   
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-03.png) 
 
 Y en esta figura se muestra el resultado obtenido
