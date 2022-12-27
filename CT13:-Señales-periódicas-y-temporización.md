@@ -233,7 +233,7 @@ Ya tenemos todos los conocomientos necesarios para generar una **señal peródic
 ([04-senal-periodica-T2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/04-senal-periodica-T2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-15.png)
 
-Lo que ocurre es que ahora el bit se mueve automáticamente, a la velocidad del reloj del sistema. Esta velocidad es MUY ALTA: 12 millones de bits por segundo. Por eso ya no lo podemos ver con los ojos. Hay que utilizar instrumentos de medida: el LEDOscopio o el Analizador lógico
+Lo que ocurre es que ahora el bit se mueve automáticamente, a la velocidad del reloj del sistema. Esta velocidad es **MUY ALTA**: 12 millones de bits por segundo. Por eso ya no lo podemos ver con los ojos. Hay que utilizar instrumentos de medida: el **LEDOscopio** o el **Analizador lógico**
 
 Este es el resultado obtenido en el **LEDOscopio**:
 
