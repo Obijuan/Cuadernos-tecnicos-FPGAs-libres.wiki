@@ -1,3 +1,5 @@
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Portada/CT13-portada.png)
+
 # Descripción
 
 TODO
