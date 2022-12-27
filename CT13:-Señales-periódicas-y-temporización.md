@@ -1100,7 +1100,9 @@ Este es el clásico ejemplo del **timbre**, que hace sonar un tono de 1KHZ al ap
 
 ## Conclusiones
 
-TODO
+Hemos estudiado los **principios** de las señales periódicas, su naturaleza y las distintas formas de generarlas. Hemos construidos bloques para su generación. Con estos bloques ya podemos producir **señales de sincronización de cualquier frecuencia**. También hemos visto cómo modificar la anchura de los pulsos para que aumentar su ciclo de trabajo y transmitir más energía
+
+Estas señales nos serán muy útiles para la implementación de sistemas de comunicaciones, sonidos y consolas en los próximos cuadernos técnicos, para **placas de FPGAs de cualquier frecuencia de reloj**
 
 # Autor
 
