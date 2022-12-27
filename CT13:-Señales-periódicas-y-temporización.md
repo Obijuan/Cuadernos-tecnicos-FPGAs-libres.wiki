@@ -219,6 +219,7 @@ Este circuito implementa el **movimiento de un bit a 1** a lo largo de 4 biestab
 
 Los Biestables están conectados a **4 LEDs**, por lo que podemos ver la posición del Bit. Usando **un pulsador** el bit pasa a la siguiente posición
 
+([03-moviendo-bit-LEDs-loop.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/03-moviendo-bit-LEDs-loop.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-13.png)
 
 En esta **animación** se muestra el funcionamiento. El LED se está moviendo en un bucle
