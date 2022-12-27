@@ -162,7 +162,7 @@ Hemos generado el primer periodo, usando lo que ya conocíamos. El siguiente pas
 
 #### Observando el desplazamiento de los bits
 
-Antes de seguir avanzando, vamos a hacer un **experimento** en el que veremos cómo un bit a 1 se desplaza. Los bits en los circuitos digitales se mueven físicamente,como si fuesen fichas que se mueven por un tablero de juego, o un tren que se desplaza por los diferentes tramos de una vía del tren. Por eso resulta muy útil aprender el **pensamiento espacial**
+Antes de seguir avanzando, vamos a hacer un **experimento** en el que veremos cómo un bit a 1 se desplaza. Los bits en los circuitos digitales se mueven físicamente,como si fuesen fichas que avanzan por las casillas de** un tablero de juego**, o un tren que se desplaza por los diferentes tramos de una vía del tren. En todos estos casos usamos un **pensamiento espacial**
 
 Este es un esquema de nuestra **tablero de juego**. Supondremos que hay un tren (círculo rojo) que está situado sobre un tramo de una vía
 
