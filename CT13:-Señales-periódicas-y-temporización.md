@@ -109,11 +109,17 @@ Las **señales periódicas** están formadas por **patrones de bits** que se rep
 
 Las **señales periódicas básicas** están formadas por **un único pulso** que se repite. Estas señales tiene sólo dos parámetros: El **periodo** de la señal (T) y la **anchura** del pulso (W)
 
-(Dibujo señal periódica básica)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Intro-01.png)
 
-## TODO
-* Señales periódicas básicas: pulso que se repite. El pulso tiene una anchura que sirve para transmitir la potencia
-* Señales periódicas normalizadas: Pulso de anchura 1-tic. Se usan para llevar la información de temporización (nos centramos sólo en el periodo, y no en la potencia o energía)  
+El **periodo** es el que lleva la **información de la temporización**. La **Anchura** es el que permite controlar la cantidad de **energía a transmitir**
+
+Hablamos se **señales periódicas normalizadas** cuando la anchura (W) es de **1 ciclo** del reloj del sistema. En estos casos, la señal está formada por `tics` que se repiten. Estas son las señales que usaremos para la **temporización**
+
+En este figura se muestran dos señales periódicas con el mismo periodo T, pero la inferior está normalizada (W=1)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Intro-02.png)
+
+El periodo lo medimos entre dos flancos de subida consecutivos
 
 # Señales periódicas para temporización
 
