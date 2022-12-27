@@ -289,12 +289,13 @@ Ahora ya no podemos ver la señal con el **LEDOscopio**, hay que usar el **Anali
 
 ## Tipos de generadores
 
-TODO
-* Inifinitos (arrancan en ciclo 0 y duran hasta el final)  
-* Inifinitos con arranque (arrancan en un instante, y durante hasta siempre)  
-* Finitos con arranque (Arrancan en un instante, emiten N periodos y terminan)  
-* El caso general es el de los finitos. MEdiante un bucle espacial se convierten en infinitos
-* Definir estos generadores... (Corazones...)
+Los generadores son los circuitos que producen las señales periódicas básicas normalizadas. Hay de diferentes tipos:
+
+* **Infinitos**: Arrancan en el ciclo 0 y duran hasta el final
+* **Infinitos con arranque**: Tienen una entrada de `start` para arrancarlos. Una vez que lo hacen ya no paran nunca
+* **finitos**: Inicialment están parados. Se pueden arrancar y parar
+
+En las próximas secciones los estudiaremos en detalle
 
 # Generadores infinitos con arranque en ciclo 0
 
