@@ -103,7 +103,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en [su reposi
 
 # Introducción
 
-Las **señales periódicas** son muy importantes. Nos permite hacer cosas como: generar **tonos de sonido**, crear **señales de temporización** para implementar cronómetros, relojes, alarmas, sistemas de vídeo y control de periféricos, **controlar la potencia** que enviamos a un actuador, posicionar servos...
+Las **señales periódicas** son muy importantes. Nos permite hacer cosas como generar **tonos de sonido**, crear **señales de temporización** para implementar cronómetros, relojes, alarmas, sistemas de vídeo y control de periféricos, **controlar la potencia** que enviamos a un actuador, posicionar servos...
 
 Las **señales periódicas** están formadas por **patrones de bits** que se repiten cíclicamente. Todos los ciclos tienen la misma duración, que denominamos **periodo**, y que representamos mediante la letra `T`
 
