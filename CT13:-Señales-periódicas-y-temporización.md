@@ -370,6 +370,7 @@ Según la aplicación, el transitorio puede molestar o no. Si queremos que la **
 
 En este circuito se ha solucionado el problema anterior del transitorio. Al terminar el periodo con T=4, se captura el siguiente periodo
 
+([10-senal-cambio-T4-T2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/10-senal-cambio-T4-T2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-09.png)
 
 Debido a ello, la transición de la señal con T=4 a la señal T=2 se hace limpiamente, sin transitorios. Sólo hay señales de periodos T=4 y T=2
