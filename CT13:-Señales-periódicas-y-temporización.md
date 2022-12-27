@@ -239,7 +239,7 @@ Este es el resultado obtenido en el **LEDOscopio**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-16.png)  
 
-Observamos **4 periodos de la señal**, en los 8 LEDs, aunque la señal es indefinida
+Sólo observamos **4 periodos de la señal**, en los 8 LEDs, pero la señal es indefinida
 
 Este es el resultado en el **analizador lógico**
 
