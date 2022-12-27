@@ -207,7 +207,7 @@ Esta idea de repetición la podemos representar también mediante una vía recta
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-11.png)
 
-Y así es como tenemos el tren en un **bucle** espacial, volviendo a su posición inicial al llegar al final
+Y así es como tenemos el tren en un **bucle espacial**, volviendo a su posición inicial al llegar al final
 
 Esta idea de **bucle espacial** la aplicamos exactamente igual a los **biestables**. Si unimos el último biestable (el de la derecha) con el primero (el de la izquierda), establecemos un bucle espacial, en el que el bit a 1 se queda atrapado dando vueltas en los biestables
 
