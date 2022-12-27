@@ -174,7 +174,7 @@ En esta figura se muestra su recorrido desde que parte del tramo 0 hasta que fin
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/temporizacion-06.png)
 
-Este juego implementamos directamente en hardware de la siguiente manera. La vía la forman una serie de **Biestables D** en cada. Cada biestable representa un tramo de la vía. Si ponemos 5 biestables, tendremos por tanto una vía de 5 tramos. Cada biestable se conecta a un LED para conocer su estado: 0 si está vacío (no tiene tren encima), 1 si el tren está en ese tramo
+Este juego lo **implementamos directamente en hardware** de la siguiente manera. La vía la forman una serie de **Biestables D** en cada. Cada biestable representa un tramo de la vía. Si ponemos 5 biestables, tendremos por tanto una vía de 5 tramos. Cada biestable se conecta a un LED para conocer su estado: 0 si está vacío (no tiene tren encima), 1 si el tren está en ese tramo
 
 Utilizaremos un **botón** para incrementar el tiempo. Cada vez que lo apretemos, el tren se mueve al siguiente tramo. O lo que es lo mismo, el bit a 1 de la izquierda se desplazará al biestable de la derecha
 
