@@ -361,6 +361,7 @@ En este ejemplo vamos a ver lo que ourre al realizar la **transición** de `T=4`
 
 En el **cronograma** sólo deberíamos ver dos periodos: inicialmente de 4 y luego a 2. Sin embargo vemos que hay un transitorio: aparece un periodo de 3
 
+([09-senal-transitorio-T4-T2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/09-senal-transitorio-T4-T2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-08.png)
 
 Según la aplicación, el transitorio puede molestar o no. Si queremos que la **transisión sea limpia**, sin transitorios, **sólo se puede cambiar el periodo de la señal cuando haya finalizado el periodo actual**: es decir, cuando la señal `out` del generador esté a **1**
