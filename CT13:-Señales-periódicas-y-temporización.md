@@ -4,6 +4,19 @@
 
 Estudio de las señales periódicas, clasificación y generación desde los componentes de más bajo nivel. Las señales periodicas son esenciales para la generación de temporizaciones
 
+# Icestudio
+
+Todos los ejemplos se han probado con **Icestudio 0.10-rc1**. Usa esta versión o superior
+
+# Colecciones
+
+* [iceHearts](https://github.com/FPGAwars/iceHeart): Generadores de señales periódicas, construidos en este cuaderno técnico
+* [iceSignals](https://github.com/FPGAwars/iceSignals): Bloques de temporización usados para la construcción de los generadores periódicos (corazones)  
+
+# Ejemplos 
+
+Todos los **ejemplos** de este cuaderno técnico están accesibles en [su repositorio en github](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT13-Senales-periodicas/Examples) 
+
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
