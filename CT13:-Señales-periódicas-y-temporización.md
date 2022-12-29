@@ -421,6 +421,7 @@ Implementamos el generador a partir de un **contador con reset**. Como es un gen
 
 En este ejemplo se genera una señal periódico de `T=5`. Al apretar el pulsador `SW1` se reinicia el generador, con lo cual comienza de nuevo con el periodo 0
 
+([13-Implementacion-generador-inf-rst.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/13-Implementacion-generador-inf-rst.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-15.png)
 
 El contador es módulo 5. Cuando su cuenta llega a 4, se activa la señal `max` para indicar que ha alcanzado su valor máximo, y esta señal es la que reinicia el contador.  El estado del contador es pone a `ON` en el ciclo inicial, y **nunca** se apaga
