@@ -379,7 +379,7 @@ Debido a ello, la transición de la señal con T=4 a la señal T=2 se hace limpi
 
 ## Ejemplo 11: Generar alternativamente señales de periodo T=2 y T=5
 
-En este ejemplo se generan dos señales alternativametne, de periodos T=2 y T=5. Sólo se saca un periodo de cada señal: Primero un periodo de 2 ciclos, luego de 5, luego otra vez de 2, luego de 5...
+En este ejemplo se generan dos señales alternativamente, de periodos T=2 y T=5. Sólo se saca un periodo de cada señal: Primero un periodo de 2 ciclos, luego de 5, luego otra vez de 2, luego de 5...
 
 La clave para cambiar de un periodo a otro es usar la señal **out** del generador que indica que el periodo actual ha concluido. En ese momento es cuando **se puede conmutar** al siguiente periodo. Se utiliza un **biestable T** que conmuta entre los periodos de 2 y 5
 
