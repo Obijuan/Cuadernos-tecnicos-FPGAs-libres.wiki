@@ -383,6 +383,7 @@ En este ejemplo se generan dos señales alternativamente, de periodos T=2 y T=5.
 
 La clave para cambiar de un periodo a otro es usar la señal **out** del generador que indica que el periodo actual ha concluido. En ese momento es cuando **se puede conmutar** al siguiente periodo. Se utiliza un **biestable T** que conmuta entre los periodos de 2 y 5
 
+([11-senal-cambio-alternante-T2-T5.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/11-senal-cambio-alternante-T2-T5.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-11.png)
 
 Este es el resultado mostrado en el **Analizador lógico**:
