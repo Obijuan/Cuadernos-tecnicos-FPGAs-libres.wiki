@@ -409,7 +409,7 @@ Efectivamente se ve como cada periodo tiene los valores 2, 3, 4... hasta llegar 
 
 # Generadores infinitos con reset
 
-Los generadores infinitos arrancan en el ciclo 0. Si tenemos varios, siempre estarán **en fase**. La señal de **reset** nos permite inicializarlos, de manera que vuelven a su estado original y comienzan como si fuese el ciclo 0
+Los generadores infinitos arrancan en el **ciclo 0**. Si tenemos varios, siempre estarán **en fase**. La señal de **reset** nos permite inicializarlos, de manera que vuelven a su estado original y comienzan como si fuese el ciclo 0
 
 Gracias a esto, podemos **resincronizar** los generadores en cualquier momento, y **establecer diferencias de fase** entre ellos
 
