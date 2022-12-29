@@ -398,6 +398,7 @@ En este ejemplo se genera una señal que empieza con periodo `T=2` ciclos, luego
 
 Se utiliza un **contador** que empieza en 2 y tiene un **valor máximo** de **10**. La clave está en que este contador, que determina el periodo, **sólo se puede incrementar cuándo haya terminado el periodo en curso**. Es decir, se incrementa cuando llega un tic por la señal `out`
 
+([12-senal-periodo-incremental.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/12-senal-periodo-incremental.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-13.png)
 
 Este es el resultado observado en el **analizador lógico**:
