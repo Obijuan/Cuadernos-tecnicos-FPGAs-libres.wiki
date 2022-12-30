@@ -682,6 +682,7 @@ Comenzamos con la señal periódica más rápida: la que tiene **periodo** igual
 
 En este circuito se generan las dos señales: la original y la desfasada 180 grados. La captura se realiza al apretar el pulsador `SW1`que provoca el reinicio de los generadores
 
+([24-senales-T%3D2-desfase-180.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/24-senales-T%3D2-desfase-180.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-22.png)
 
 Este es el resultado en el **Analizador**
