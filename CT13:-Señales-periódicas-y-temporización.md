@@ -457,6 +457,7 @@ Esto es lo que se captura en el **analizador lógico**
 
 Un tic por la **señal de reset** hace que el generador se reinicie. Pero si se introduce un **pulso de N ciclos**, el generador estará **pausado** durante N ciclos, y luego continua. En este ejemplo hay un generador de `T=2`. Cuando se aprieta el pulsador `SW1` se genera un pulso de reset de 5 ciclos, que hace que el generador esté parado durante eso ciclos, para comenzar con el periodo 0
 
+([15-Generador-pausado-durante-5-ciclos.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/15-Generador-pausado-durante-5-ciclos.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/generador-20.png)
 
 Esto es lo que se captura con el **analizador lógico**:
