@@ -578,6 +578,7 @@ Cuando llega el primer evento (t=1), el primer tren pasa al siguiente tramo, per
 
 En resumen: Ahora los trenes-leds no arrancan en el mismo instante, sino que uno está **retrasado** una unidad de tiempo. En tren 2 Arranca una unidad de tiempo más tarde que el primero
 
+([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/20-Dif-fase-90-sonidos-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-13.png)  
 
 El circuito es similar al anterior, pero ahora no se usa la misma señal de reset para iniciar las dos vías, sino que el `rst2` está retrasado una unidad de tiempo. Eso se consigue conectando un **Biestable D** con entrada de Load, inicializado a 1. La salida de este biestable se conecta al reset de las vías del tren 2
