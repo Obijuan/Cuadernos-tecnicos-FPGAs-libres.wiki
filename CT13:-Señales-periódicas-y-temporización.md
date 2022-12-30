@@ -760,6 +760,7 @@ En total se emiten 4 periodos (desde el periodo 0 hasta el periodo 3). La señal
 
 Este ejemplo es similar al 27, pero usando el bloque `Heart-sys-start-stop`. Ahora se genera una señal de periodo `T=10`, y se quiere que el generador se apague al cabo de 35 ciclos
 
+([28-probando-generador-start-stop.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/28-probando-generador-start-stop.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-finito-04.png)
 
 Este es el resultado medido en el **analizador lógico**:
