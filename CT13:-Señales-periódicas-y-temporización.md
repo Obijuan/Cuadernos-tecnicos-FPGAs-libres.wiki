@@ -687,9 +687,9 @@ En este circuito se generan las dos señales: la original y la desfasada 180 gra
 
 Este es el resultado en el **Analizador**
 
-En este caso particular, el desfase de 180 grados equivale a la **señal negada**
-
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-23.png)
+
+En este caso particular, el desfase de 180 grados equivale a la **señal negada**
 
 ## Ejemplo 25: Cuatro señales desfasadas, con T=4
 
