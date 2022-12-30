@@ -503,7 +503,7 @@ La velocidad a la que se mueve el LED es externo a la fase. Depende del evento d
 
 ## Ejemplo 17: Movimiento cíclico y automático de un LED
 
-En este ejemplo usamos un **corazón** para generar el **evento de transición de la fase**, lo que provoca que el **LED** se mueva a la velocidad de LED cada medio segundo. El LED ahora sí que produce un **movimiento periódico**. Pasa por el mismo LED cada 1/2 s * 8 = 4 segundos
+En este ejemplo usamos un **corazón** para generar el **evento de transición de la fase**, lo que provoca que el **LED** se mueva a la velocidad de un bit cada medio segundo. El LED ahora sí que produce un **movimiento periódico**. Pasa por el mismo LED cada 1/2 s * 8 = 4 segundos
 
 ([17-movimiento-ciclico-automatico-8-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/17-movimiento-ciclico-automatico-8-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-05.png)
