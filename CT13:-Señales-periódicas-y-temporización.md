@@ -605,6 +605,7 @@ En este ejemplo hacemos que la **diferencia de fase** de las dos señales sea de
 
 El circuito es similar al anterior, pero añadiendo otro **Biestable D** en cascada con el anterior, logrando así que la señal `rst2` se retrase las dos unidades necesarias
 
+([21-Dif-fase-180-sonidos-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/21-Dif-fase-180-sonidos-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-15.png)  
 
 En este **Vídeo de Youtube** se muestra su funcionamiento
