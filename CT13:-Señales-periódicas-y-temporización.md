@@ -748,7 +748,7 @@ Es decir, queremos que sólo esté activo durante 25 ciclos de reloj
 
 Cada uno de los periodos se genera con el **bloque delay**. Cuando acaba un periodo, su señal de done (a través de la etiqueta `loop`) se realimenta hacia su entrada `start` para comenzar un nuevo periodo, pero SÓLO si la señal de `stop` NO está activa
 
-Cuando se recibe la señal de end, se recuerda mediante la notificación de **petición de stop**. Es decir, que la señal de `end` NO DETIENE inmediatamente el generador, sino que activa la petición de stop. Cuando se termina el periodo actual, se comprueba la notificación de stop y si está activa, se finaliza
+Cuando se recibe la señal de `end`, se recuerda mediante la notificación de **petición de stop**. Es decir, que la señal de `end` NO DETIENE inmediatamente el generador, sino que activa la petición de stop. Cuando se termina el periodo actual, se comprueba la notificación de stop y si está activa, se finaliza
 
 Esta es la medición con el **analizador lógico**:
 
