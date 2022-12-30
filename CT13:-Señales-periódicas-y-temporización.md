@@ -628,7 +628,7 @@ Cuando la diferencia de fase es mayor de 180, el tren 2 va por delante del tren 
 
 Estas diferencias de fase se suelen expresar como un número negativo. Así, el desfase de 270 grados es en realidad de -90 grados: El tren 2 va una unidad de tiempo por delante del primero, o el tren 1 está retrasado 90 grados con respecto al 2
 
-Para crear este desfase podríamos añadir otro biestable D en cascada, sin embargo vamos a resolverlo en un caso más general: añadiendo un **contador 2 bits**. Esta solución engloba a las anteriores. Ahora basta con indicar el desfase en unidades de tiempo: 0, 1, 2 ó 3
+Para crear este desfase podríamos añadir otro biestable D en cascada, sin embargo vamos a resolverlo en un caso más general: añadiendo un **contador de 2 bits**. Esta solución engloba a las anteriores. Ahora basta con indicar el desfase en unidades de tiempo: 0, 1, 2 ó 3
 
 ([22-Dif-fase-270-sonidos-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/22-Dif-fase-270-sonidos-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-18.png)  
