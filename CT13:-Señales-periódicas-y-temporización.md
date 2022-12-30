@@ -562,7 +562,7 @@ El resultado se pueder ver y escuchar en este **vídeo corto de Youtube**:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/1Y0QhjJrdkw/0.jpg)](https://www.youtube.com/watch?v=1Y0QhjJrdkw)
 
-En este **dibujo** se muestran **las posiciones de ambos LEDs con el tiempo**, para las dos vías. En la Alhamra II se ven ambos recorridos uno a continuación del otro, pero en este dibuja se muestran uno encima del otro para apreciar mejor su movimiento relativo
+En este **dibujo** se muestran **las posiciones de ambos LEDs con el tiempo**, para las dos vías. En la Alhamra II se ven ambos recorridos uno a continuación del otro, pero en este dibujo se muestran uno encima del otro para apreciar mejor su movimiento relativo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-12.png)
 
