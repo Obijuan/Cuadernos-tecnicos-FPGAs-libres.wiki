@@ -850,7 +850,7 @@ Estos bloques **NO GENERAN electrónica adicional**, sino que funcionan como CON
 
 ## Ecuaciones para el cálculo de los ciclos
 
-Cuando necesitamos generar una señal periódica de un cierto tiempo medido en unidades distintas de ciclos: segundos, mili-segungos, etc... o bien generar un retraso de ese timpo, necesitamos primero realizar la conversión de **tiempo** a **ciclos**. También nos interesa calcular el **periodo en ciclos** a partir de una frecuencia
+Cuando necesitamos generar una señal periódica de un cierto tiempo medido en unidades distintas de ciclos: segundos, mili-segungos, etc... o bien generar un retraso de ese tiempo, necesitamos primero realizar la conversión de **tiempo** a **ciclos**. También nos interesa calcular el **periodo en ciclos** a partir de una frecuencia
 
 El cálculo se realiza con estas **ecuaciones**:
 
