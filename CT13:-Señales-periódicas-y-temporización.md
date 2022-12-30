@@ -775,6 +775,7 @@ Este ejemplo es similar a los anteriores, pero las señales de arranque y parada
 
 Este circuito genera una **señal periódica de 1Khz** (1200 ciclos del sistema en la Alhambra II) al apretar el pulsador, y termina al soltar el botón
 
+([29-generador-start-stop-manual.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/29-generador-start-stop-manual.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-finito-06.png)  
 
 Este es el resultado. En este ejemplo se ha mantenido apretado el pulsador durante **128 ms**. La señal periódica comienza y vemos cómo transcurrido este tipo la señal se apaga 
