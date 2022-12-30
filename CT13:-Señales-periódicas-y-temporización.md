@@ -633,7 +633,7 @@ Para crear este desfase podríamos añadir otro biestable D en cascada, sin emba
 ([22-Dif-fase-270-sonidos-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/22-Dif-fase-270-sonidos-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-18.png)  
 
-Cuando se realiza el reset, el contador se inicializa a zero, y empieza a contar unidades tiempo. Además, se activa el **Biestable RS** para indicar que el tren 2 debe estar en reset. Ahora se cuentan el número de unidades de tiempo requeridas para establecer la diferencia de fase. En este ejemplo necesitamos 3 para generar el desfase de 270 grados (-90 grados)
+Cuando se realiza el reset, el contador se inicializa a cero, y empieza a contar unidades tiempo. Además, se activa el **Biestable RS** para indicar que el tren 2 debe estar en reset. Ahora se cuentan el número de unidades de tiempo requeridas para establecer la diferencia de fase. En este ejemplo necesitamos 3 para generar el desfase de 270 grados (-90 grados)
 
 Una vez que el contador alcanza el valor máximo, se poner a 0 el biestable RS y la etapa de reset termina: el tren 2 empieza a moverse
 
