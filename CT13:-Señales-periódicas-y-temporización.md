@@ -899,7 +899,7 @@ El **circuito de referencia** es el siguiente:
 ([32-senal-1Mhz-Alhambra-II.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/32-senal-1Mhz-Alhambra-II.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-03.png)  
 
-Este es el **escenario** usados para realizar las mediciones con el **analizador lógico**. La señal se saca por el `pin D0` y se mide a través del canal 0 (CH0) del analizador
+Este es el **escenario** usado para realizar las mediciones con el **analizador lógico**. La señal se saca por el `pin D0` y se mide a través del canal 0 (CH0) del analizador
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-04.png)
 
