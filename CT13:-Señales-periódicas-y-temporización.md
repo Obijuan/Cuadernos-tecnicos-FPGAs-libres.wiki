@@ -706,6 +706,7 @@ Este es el resultado en el **Analizador lógico**
 
 En este ejemplo se generan dos señales de **periodo 8 ciclos**, **desfasadas 90 grados**. Ese desfase se corresponde con 2 ciclos, por lo que hay que aplicar un retraso de 2. Este es el circuito:
 
+([26-senales-T=8-desfase-90.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/26-senales-T%3D8-desfase-90.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-26.png)  
 
 Esto es lo que se observa con el **analizador lógico**:
