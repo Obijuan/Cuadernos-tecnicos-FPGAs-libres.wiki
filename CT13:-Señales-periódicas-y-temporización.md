@@ -743,6 +743,7 @@ Antes de usar el generador start-stop como un bloque, vamos a ver cómo se imple
 
 Es decir, queremos que sólo esté activo durante 25 ciclos de reloj
 
+([27-implementacion-generador-start-stop.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/27-implementacion-generador-start-stop.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/gen-finito-01.png)  
 
 Cada uno de los periodos se genera con el **bloque delay**. Cuando acaba un periodo, su señal de done (a través de la etiqueta `loop`) se realimenta hacia su entrada `start` para comenzar un nuevo periodo, pero SÓLO si la señal de `stop` NO está activa
