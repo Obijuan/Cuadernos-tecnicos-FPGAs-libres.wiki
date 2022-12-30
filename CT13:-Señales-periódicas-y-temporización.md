@@ -583,7 +583,7 @@ En resumen: Ahora los trenes-leds no arrancan en el mismo instante, sino que uno
 
 El circuito es similar al anterior, pero ahora no se usa la misma señal de reset para iniciar las dos vías, sino que el `rst2` está retrasado una unidad de tiempo. Eso se consigue conectando un **Biestable D** con entrada de Load, inicializado a 1. La salida de este biestable se conecta al reset de las vías del tren 2
 
-De esta forma, al realizarse la inicialización (donde también se incluye el arranque del circuito), el cable `rst1` arranca la vía 1, y una unidad de tiempo más tarde arranca se arranca la vía 2
+De esta forma, al realizarse la inicialización (donde también se incluye el arranque del circuito), el cable `rst1` arranca la vía 1, y una unidad de tiempo más tarde se arranca la vía 2
 
 En este **vídeo de Youtube** se muestra el funcionamiento
 
