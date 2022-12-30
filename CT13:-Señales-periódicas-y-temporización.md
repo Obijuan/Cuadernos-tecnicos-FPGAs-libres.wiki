@@ -630,7 +630,7 @@ Estas diferencias de fase se suelen expresar como un número negativo. Así, el 
 
 Para crear este desfase podríamos añadir otro biestable D en cascada, sin embargo vamos a resolverlo en un caso más general: añadiendo un **contador 2 bits**. Esta solución engloba a las anteriores. Ahora basta con indicar el desfase en unidades de tiempo: 0, 1, 2 ó 3
 
-([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/22-Dif-fase-270-sonidos-LEDs.ice))  
+([22-Dif-fase-270-sonidos-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/22-Dif-fase-270-sonidos-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-18.png)  
 
 Cuando se realiza el reset, el contador se inicializa a zero, y empieza a contar unidades tiempo. Además, se activa el **Biestable RS** para indicar que el tren 2 debe estar en reset. Ahora se cuentan el número de unidades de tiempo requeridas para establecer la diferencia de fase. En este ejemplo necesitamos 3 para generar el desfase de 270 grados (-90 grados)
