@@ -655,6 +655,7 @@ Ahora la fase NO se establece con una constante, sino con un **contador de 2 bit
 
 Con el pulsador `SW1` se realiza un reset, manteniendo la diferencia de fase actual
 
+([23-Dif-fase-variable-sonidos-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/23-Dif-fase-variable-sonidos-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-20.png)  
 
 Además se ha disminuido el tiempo entre posiciones (los trenes se mueven más rápidos). En vez de medio segundo ahora es de 250ms (un cuarto de segundo). Así se puede apreciar mejor con el oido la diferencia de fase actual
