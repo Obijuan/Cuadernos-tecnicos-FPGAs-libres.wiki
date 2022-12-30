@@ -549,6 +549,7 @@ Cuando el tren (LED encendido) llegue al tramo 3 (LED3 de la vía y LED7 de la v
 
 En este primer ejemplo, **ambas señales están en fase**. Es decir, que su **diferencia de fase** es 0. Esto significa que los dos LEDs se mueven en las mismas posiciones y **ambos pitidos sonarán a la vez**
 
+([19-Dif-fase-0-sonidos-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/19-Dif-fase-0-sonidos-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-11.png)
 
 Se utilizan **4 biestables D con reset** para cada trayecto del tren-LED, conectados en cascada. El último está conectado mediante un bucle espacial al primero. Cuando se pone a 1 este último tramo, es cuando se emite el pitido correspondiente
