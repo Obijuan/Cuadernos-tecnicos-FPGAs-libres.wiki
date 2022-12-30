@@ -496,6 +496,7 @@ En los siguientes apartados veremos algunos ejemplos
 
 Este es el **mismo ejemplo 3** en el que un LED se desplaza cíclicamente cada vez que se aprieta el pulsador `SW1`. Ahora utilizamos 8 LEDs. Y en realidad lo que está ocurriendo es que el pulsador es el **evento** que provoca **el cambio de fase**. Es un **cambio de fase manual**, y por tanto, no tiene por qué se periódico (no tiene por que tardar el mismo tiempo en dar las vueltas). Pero sí **es cíclico** (hay un bucle espacial)
 
+([16-movimiento-ciclico-8-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/16-movimiento-ciclico-8-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-04.png)
 
 La velocidad a la que se mueve el LED es externo a la fase. Depende del evento de transición, que en este ejemplo es el pulsador
