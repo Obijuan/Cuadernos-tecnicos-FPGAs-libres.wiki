@@ -911,6 +911,7 @@ Estos son los resultados de la medición. Efectivamente obtenemos una señal de 
 
 El circuito de referencia es el mismo. Sólo cambia el pin utilizado para generar la señal: `P1-A1`. Los ciclos son también 12, porque tiene una frecuencia de 12Mhz, igual que la Alhambra II
 
+([32-senal-1Mhz-ciclos-icebreaker.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/32-senal-1Mhz-ciclos-icebreaker.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-06.png)
 
 Los resultados son exactamente los mismos que con la Alhambra II: Se genera una señal de 1Mhz
