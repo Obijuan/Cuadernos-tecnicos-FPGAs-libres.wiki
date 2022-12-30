@@ -649,7 +649,7 @@ Cuando el tren 2 llega al extremo derecho, se emite un pitido agudo: piii. Y en 
 
 ## Ejemplo 23: Dos LEDs con diferencia de fase variable
 
-Como último ejemplo de esta parte, vamos a unificar todos los ejemplos anteriore para hacer un circuito que mueva los LEDs con una **difernecia de fase configurable** mediante el pulsador `SW2`
+Como último ejemplo de esta parte, vamos a unificar todos los ejemplos anteriores para hacer un circuito que mueva los LEDs con una **difernecia de fase configurable** mediante el pulsador `SW2`
 
 Ahora la fase NO se establece con una constante, sino con un **contador de 2 bits**. Al apretar el pulsador `SW2` se incrementa este contador, que indica la fase actual, y se realiza un reset para que el sistema comience con esta nueva fase
 
