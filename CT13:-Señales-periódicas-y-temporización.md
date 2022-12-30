@@ -724,7 +724,7 @@ Hay **dos tipos de generadores finitos**, según la forma en la que vuelven al *
 
 ## Generadores start-stop
 
-Estos generadores son *máquinas* que arrancan con la señal de `start`, y comienzan a producir una señal periódica normalizada. Cuando se activa la señal de `stop`, el generador para, pero lo hace de una **forma controla**. Se espera hasta que se termine de emitir el periodo actual (en el que se ha recibido la señal de stop)
+Estos generadores son *máquinas* que arrancan con la señal de `start`, y comienzan a producir una señal periódica normalizada. Cuando se activa la señal de `stop`, el generador para, pero lo hace de una **forma controlada**. Se espera hasta que se termine de emitir el periodo actual (en el que se ha recibido la señal de stop)
 
 Este es el **aspecto del generador**:
 
