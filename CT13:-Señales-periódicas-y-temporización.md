@@ -516,6 +516,7 @@ Sobre este espacio de la fase, definimos una función que vale 1 para una fase d
 
 Este es un circuito ejemplo en el que se reproducen pitidos periódicos. El LED se mueve cíclicamente por las 8 posiciones. Al llegar a la posición 7, se emite un pitido
 
+([18-Funcion-fase-pitido-8-posiciones.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/18-Funcion-fase-pitido-8-posiciones.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/fase-06.png)  
 
 ## Diferencia de fase
