@@ -1100,6 +1100,7 @@ En el siguiente circuito se muestra un ejemplo de uso de esta técnica
 
 En este ejemplo el LED0 parpadea a la frecuencia de 1 Hz. La anchura del pulso es de 100ms. La señal `out` del corazón se lleva al bloque `delay`. Por su salida `busy` se obtiene el pulso de 100ms que se muestra por el LED
 
+([37-LED-pulsante-1Hz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/37-LED-pulsante-1Hz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Energy-03.png)
 
 En este **Vídeo de youtube** se muestra el funcionamiento:
