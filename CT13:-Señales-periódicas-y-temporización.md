@@ -943,6 +943,7 @@ Y aquí se pueden ver más detalles de la conexión del **analizador lógico**:
 
 La frecuencia es la misma que la Alhambra II: 12Mhz. El pin utilizado es el `P58` (Es el pin B14 en la serigrafía)
 
+([32-senal-1Mhz-ciclos-icefun.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/32-senal-1Mhz-ciclos-icefun.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-12.png)
 
 Se obtiene una señal de 1Mhz, igual que en los ejemplos anteriores. Este es el **escenario** usado para las mediciones:
