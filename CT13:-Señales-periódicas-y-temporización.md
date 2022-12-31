@@ -1060,6 +1060,7 @@ Esta es la medición con el **analizador lógico**:
 
 En este ejemplo se usan los bloques `sec` y `HZ` para generar dos señales de 1Hz. Las dos señales son iguales, pero se han generado usando unidades diferentes
 
+([35-senal-1Hz-hz-sec-Alhambra-II.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/35-senal-1Hz-hz-sec-Alhambra-II.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-34.png)
 
 Esta es la medición con el **analizador lógico**:
