@@ -954,7 +954,7 @@ Se obtiene una señal de 1Mhz, igual que en los ejemplos anteriores. Este es el 
 
 Como la TinyFPGA-BX tiene una frecuencia de 16Mhz, para generar una señal de 1Mhz se necesitan 16 ciclos de reloj. El pin utilizado para sacar la señal es el `Pin 1`
 
-El circuito de referencia es ahora ligeramente diferente. Dado que la frecuencia de la TinyFPGA es de 16Mhz, los tics ahora son más estrechos que los de las placas anteriores (de 12Mhz). Como el analizador lógico tiene una frecuencia de muestreo de 12Mhz, para poder capturar estos tics hay que hacerlos más anchus. Por ello se añade un **bloque delay** para que estos tics sean de una **anchura de 2 ciclos**
+El circuito de referencia es ahora ligeramente diferente. Dado que la frecuencia de la TinyFPGA es de 16Mhz, los tics ahora son más estrechos que los de las placas anteriores (de 12Mhz). Como el analizador lógico tiene una frecuencia de muestreo de 12Mhz, para poder capturar estos tics hay que hacerlos más anchos. Por ello se añade un **bloque delay** para que estos tics sean de una **anchura de 2 ciclos**
 
 ([33-senal-1Mhz-ns-us-mhz-TinyFPGA.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/33-senal-1Mhz-ns-us-mhz-TinyFPGA.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-14.png)
