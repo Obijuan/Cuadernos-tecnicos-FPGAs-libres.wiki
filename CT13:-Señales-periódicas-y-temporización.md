@@ -1146,7 +1146,7 @@ En muchas aplicaciones sólo nos interesa **generar una señal periódica**, de 
 
 Se usan mucho en las aplicaciones de docencia, para enseñar electrónica digital. En realidad, estos generadores ya los hemos utilizado en el [Tutorial de Electrónica Digital para makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki). La diferencia es que ahora estos bloques están creados a partir de otros bloques de icestudio (los originales estaba directamente en Verilog), y sirven para placas de otras frecuencias (y no sólo para la Alhambra II)
 
-El tenerlos como bloques de Icestudio permite que se puedan emitar, modificar y entender fácilmente sin necesidad de conocer Verilog
+El tenerlos como bloques de Icestudio permite que se puedan ver, modificar y entender fácilmente sin necesidad de conocer Verilog
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/simplified-00.png)  
 
