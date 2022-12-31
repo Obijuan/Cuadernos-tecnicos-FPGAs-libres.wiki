@@ -1077,7 +1077,7 @@ El **ciclo de trabajo** nos indica la cantidad de **energía** por periodo (pote
 
 Para transmitir **más energía** hay que **incrementar la anchura del pulso**: el tiempo que la señal periódica está a 1 durante cada periodo
 
-Como siempre, veremos ejemplos diferentes ejemplos para entender estos conceptos
+Como siempre, veremos diferentes ejemplos para entender estos conceptos
 
 ## Ejemplo 36: Segundero binario en los LEDs
 
