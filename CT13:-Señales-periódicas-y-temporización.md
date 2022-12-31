@@ -1161,6 +1161,7 @@ En este ejemplo se rehace el **circuito 36** pero usando el generador simplifica
 
 En este ejemplo se hace parpadear el LED a la frecuencia de 1Hz, utilizando un corazón simplificado
 
+([41-LED-parpadeante.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/41-LED-parpadeante.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/simplified-02.png)
 
 ## Ejemplo 42: Tocando un tono de 1Khz
