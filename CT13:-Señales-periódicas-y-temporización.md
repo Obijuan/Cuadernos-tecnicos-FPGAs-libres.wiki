@@ -1049,6 +1049,7 @@ Esta es la medición con el **analizador lógico**:
 
 En este ejemplo se usan los bloques `ms` y `KHZ` para generar dos señales de 1Khz. Las dos señales son iguales, pero se han generado usando unidades diferentes
 
+([34-senal-1Khz-khz-ms-Alhambra-II.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/34-senal-1Khz-khz-ms-Alhambra-II.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-32.png)
 
 Esta es la medición con el **analizador lógico**:
