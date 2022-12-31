@@ -1019,6 +1019,7 @@ La placa BlackIce tiene una frecuencia de **100Mhz**. Para generar una señal de
 
 El circuito de referencia es también diferente ahora. Los tics son más estrechos que los de 12Mhz. Como el analizador lógico funciona a 12Mhz, los hacemos más anchos añadiendo un **bloque delay** de **12 ciclos**
 
+([32-senal-1Mhz-ciclos-blackice.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/32-senal-1Mhz-ciclos-blackice.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-26.png)  
 
 Al realizar la **captura con el analizador**, se pueden ver bien los pulsos de 2 ciclos o de 1. Pero la frecuencia es de 1Mhz (y el periodo de 1µs)
