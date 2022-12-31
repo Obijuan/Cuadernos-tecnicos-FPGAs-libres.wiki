@@ -1133,6 +1133,7 @@ Comprobamos con el **analizador lógico** que el tiempo es exacto
 
 Este ejemplo es el mismo que el 38, pero la implementación es diferente. Se sigue usando un corazón de 2 Hz que al pasarlo por un biestable T genera una frecuencia de 1 Hz. Pero ahora se indica explícitamente una frecuencia de 1 Hz en el parámetro. Lo que se hace es dividir el periodo obtenido, en ciclos, entre 2, para multiplicar la frecuencia por 2
 
+([39-LED-parpadeante-1Hz-impl2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/39-LED-parpadeante-1Hz-impl2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Energy-06.png)
 
 La división entre 2 se logra mediante un despalzamiento de un bit a la derecha
