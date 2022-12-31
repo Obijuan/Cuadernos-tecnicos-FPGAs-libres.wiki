@@ -1154,6 +1154,7 @@ El tenerlos como bloques de Icestudio permite que se puedan ver, modificar y ent
 
 En este ejemplo se rehace el **circuito 36** pero usando el generador simplificado de Hz
 
+([40-cronometro-binario.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/40-cronometro-binario.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/simplified-01.png)
 
 ## Ejemplo 41: LED parpadeante
