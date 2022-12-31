@@ -1122,6 +1122,7 @@ Para lograr una **señal de frecuencia f con el ciclo de trabajo del 50%** hacem
 
 En este ejemplo hacemos parpadear un LED a la **frecuencia de 1Hz**, con un ciclo de trabajo del 50%. Usamos la técnica del **biestable T**, por lo que empleamos un **corazón de 2Hz**
 
+([38-LED-parpadeante-1Hz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/38-LED-parpadeante-1Hz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Energy-04.png)
 
 Comprobamos con el **analizador lógico** que el tiempo es exacto
