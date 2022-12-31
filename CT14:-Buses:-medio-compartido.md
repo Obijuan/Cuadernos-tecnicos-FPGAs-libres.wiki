@@ -9,6 +9,13 @@ TODO
 # Introducción
 
 # TODO
+* Clasificación de los buses
+  * Bus unidireccional
+  * Bus unidireccional con Feedback
+  * Bus unidireccional con control: Señal especial para capturar el bus
+  * Bus bidireccional
+    * Con y sin control
+
 
 
 
