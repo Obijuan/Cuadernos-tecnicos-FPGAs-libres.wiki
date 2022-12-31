@@ -1038,6 +1038,7 @@ En esta imagen se pueden ver **más detalles**:
 
 En este ejemplo se usan los bloques `ns`, `µs` y `MHZ` para generar tres señales de 1Mhz. Las tres señales son iguales, pero se han generado usando unidades diferentes
 
+([33-senal-1Mhz-ns-us-mhz-Alhambra-II.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/33-senal-1Mhz-ns-us-mhz-Alhambra-II.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-30.png)  
 
 Esta es la medición con el **analizador lógico**:
