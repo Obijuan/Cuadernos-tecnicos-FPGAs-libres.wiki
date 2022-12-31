@@ -977,6 +977,7 @@ La placa Radiona ULX3S-12F tiene una frecuencia de 25Mhz. Para generar una seña
 
 El circuito de referencia es también diferente ahora. Los tics son más estrechos que los de 12Mhz. Como el analizador lógico funciona a 12Mhz, los hacemos más anchos añadiendo un **bloque delay** de **4 ciclos**
 
+([32-senal-1Mhz-ciclos-radiona-ULX32-12F.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/32-senal-1Mhz-ciclos-radiona-ULX32-12F.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/time-unit-18.png)
 
 Al realizar la **captura con el analizador**, se pueden ver bien los pulsos de 2 ciclos o de 1. Pero la frecuencia es de 1Mhz (y el periodo de 1µs)
