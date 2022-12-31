@@ -1083,6 +1083,7 @@ Como siempre, veremos diferentes ejemplos para entender estos conceptos
 
 En este ejemplo utilizamos una **señal periódica normalizada**, de 1 Hz (periodo de 1 segundo) para incrementar el contador binario. En este caso no hace falta modificar la anchura del pulso de la señal de temporización. Es el contador el que permite que se vea la cuenta binaria en los LEDs
 
+([36-contador-binario-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Examples/36-contador-binario-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT13-Senales-periodicas/Energy-01.png)  
 
 En esta **animación** se muestra la evolución de los LEDs
