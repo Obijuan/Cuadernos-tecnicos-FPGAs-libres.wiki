@@ -26,9 +26,13 @@ En general, cada unidad de los circuitos genera una **información de salida** y
 En un circuito siempre habrá uno o varios consumidores (es indifierentes). Sin embargo, el número de productores nos permite establecer la siguiente **clasificación**:
 
 * Circuitos con **un único productor**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Intro-02.png)
+
 * Circuitos con **múltiples productores**
 
-En el circuito mostrado en la figura anterior hay varios productores y varios consumidores
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Intro-03.png)
+
 
 TODO
 
