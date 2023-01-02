@@ -12,7 +12,7 @@ En general, los circuitos están formados por **unidades funcionales** (bloques)
 
 Un ejemplo es un **computador básico**, formado por los siguientes tres elementos: la **unidad central de proceso** (CPU), la **memoria principal** y el **controlador de entrada/salida**. En este diagrama se muestra su **modelo estructural**:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Intro-01.png)
 
 
 
