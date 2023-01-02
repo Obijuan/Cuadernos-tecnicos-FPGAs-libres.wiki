@@ -38,13 +38,27 @@ En un circuito siempre habrá uno o varios consumidores (es indifierentes). Sin 
 
 Un caso muy frecuente es cuando tenemos **varios productores** y **un único consumidor**. Por ejemplo cuando el consumidor es una unidad de salida, como por ejemplo un puerto serie, un LCD, o simplemente unos LEDs. Los productores envían sus datos a la salida (consumidor), a través del bus,  para mostrársela al usuario
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Intro-04.png)
+
 Como el recurso es único y compartido, ambos productores **NO PUEDEN USARLO A LA VEZ**. Tiene que existor otro elemento (que llamamos unidad de control, o controlador) que sea el que decida en cada momento qué productor envía los datos al consumir
 
 Además, en electrónica digital **NO SE PUEDEN CONECTAR DOS SALIDAS al mismo cable**, o de lo contrario se produce un **cortocircuito**. Es necesario añadir un elemento para **acceder al bus**
 
-Para entender estos conceptos de una manera empírica, vamos a definir un **sistema mínimo**, en el que usaremos el bus más pequeño posible: un bus de un bit. **Nuestro consumidor será un simple LED**. Y los productores serán circuitos que generan una secuencia en el LED
+Para entender estos conceptos de una manera empírica, vamos a definir un **sistema mínimo**, en el que usaremos **el bus más pequeño posible**: un bus de un bit. **Nuestro consumidor será un simple LED**. Y los productores serán circuitos que generan una secuencia en el LED
+
+## Ejemplo 1: Un LED parpadeante
 
 TODO
+
+## Acceso al bus
+
+TODO
+
+## Ejemplo 2: LED apagado y parpadeante
+
+TODO
+
+## Ejemplo 3: LED en tres estados
 
 # TODO
 * Clasificación de los buses
