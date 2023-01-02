@@ -8,10 +8,16 @@ TODO
 
 # Introducción
 
+En general, los circuitos están formados por **unidades funcionales** (bloques) interconectados entre sí mediante **grupos de cables** llamados **buses**
+
+Un ejemplo es un **computador básico**, formado por los siguientes tres elementos: la **unidad central de proceso** (CPU), la **memoria principal** y el **controlador de entrada/salida**. En este diagrama se muestra su **modelo estructural**:
+
+(Dibujo)  
+
+
 
 -----
-**NOTA**: Hola... probando....
-
+**NOTA**: 
 
 -----
 
