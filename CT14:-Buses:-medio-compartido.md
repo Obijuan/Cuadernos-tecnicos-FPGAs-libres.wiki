@@ -33,6 +33,7 @@ En un circuito siempre habrá uno o varios consumidores (es indifierentes). Sin 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Intro-03.png)
 
+# Compartiendo recursos
 
 TODO
 
