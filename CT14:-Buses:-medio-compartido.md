@@ -17,7 +17,7 @@ Un ejemplo es un **computador básico**, formado por los siguientes tres element
 
 
 -----
-**NOTA**: 
+**NOTA**: Este dibujo está tomado de la lección 1 ...
 
 -----
 
