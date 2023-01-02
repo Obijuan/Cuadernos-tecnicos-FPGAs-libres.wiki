@@ -5,6 +5,7 @@ TODO
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
+* [Compartiendo recursos](#compartiendo-recursos)  
 
 # Introducción
 
