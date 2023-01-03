@@ -94,18 +94,22 @@ Ahora el controlador, que sigue siendo manual, genera **2 microórdenes**: `blin
 
 Observamos que los **multiplexores están conectados en cascada**. El bus lo forma el cable que entra por las entradas 0 de los multiplexores. Los productores se conectan por las entradas 1, y vuelcan su información al bus cuando se activa la microórden correspondiente
 
-Esta forma de acceso al bus tiene una ventaja: tiene prioridad. En caso de activarse las dos microórdenes a la vez, el LED parpadea a 1Hz. El multiplexor más cercano al recurso es el que define la prioridad. Cuando más cerca está el productor del recurso, más prioridad tiene. El bit a 0 es el de menor prioridad: sólo tiene el bus si no hay microórdenes activadas
+Esta forma de acceso al bus tiene una ventaja: **tiene prioridad**. En caso de activarse las dos microórdenes a la vez, el LED parpadea a 1Hz. El multiplexor **más cercano al recurso** es el que define **la prioridad**. Cuando más cerca está el productor del recurso, más prioridad tiene. El bit a 0 es el de menor prioridad: sólo tiene el bus si no hay microórdenes activadas
 
-Esta estructura tiene otra ventaja: es escalable. Si ahora quisiéramos añadir más productores, basta con conectarlos a través de su multiplexor de acceso corresopndiente
+Esta estructura tiene **otra ventaja**: es **escalable**. Si ahora quisiéramos añadir más productores, basta con conectarlos a través de su multiplexor de acceso corresopndiente
 
-# TODO
-* Clasificación de los buses
-  * Bus unidireccional
-  * Bus unidireccional con Feedback
-  * Bus unidireccional con control: Señal especial para capturar el bus
-  * Bus bidireccional
-    * Con y sin control
+# Clasificación de los buses
 
+TODO
 
+Los buses que vamos a ver en este cuaderno técnicos los clasificamos de la siguiente forma:
+
+* **Bus unidireccional**
+* **Bus unidireccional con Feedback**
+* **Bus unidireccional con control**: Señal especial para capturar el bus
+* **Bus bidireccional**
+  * Con y sin control
+
+# Bus unidireccional
 
 
