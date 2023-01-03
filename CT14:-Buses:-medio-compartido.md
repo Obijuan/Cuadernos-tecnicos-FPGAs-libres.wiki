@@ -114,4 +114,17 @@ Los buses que vamos a ver en este cuaderno técnicos los clasificamos de la sigu
 
 # Bus unidireccional
 
+Es el bus más simple, y uno de los que más usaremos. Está formado por un único recurso (consumidor) compartido por varios productores. El caso más sencillo es el del uso de los LEDs para mostrar información de salida. Todos los circuitos que precisen mostrar información en los LEDs, lo harán a través de un **BUS Unidireccional** 
 
+
+(Dibujo)   
+
+El sentido de la información es en una única dirección: de los productores al consuidor. El consumidor se sitúa en la izquierda, y los consumidores a la derecha
+
+Este bus tiene **prioridad**: El productor situado **más a la derecha** tiene una **prioridad más alta**
+
+En este dibujo se muestra un bus unidireccional
+
+(Dibujo)  
+
+En este bus NO HAY ARBITRAJE. El controlador que genera las microórdenes de acceso es el que decide qué productor accede al BUS y qué otros productores no. Este bus está pensado para aplicaciones de **control en bucle abierto**
