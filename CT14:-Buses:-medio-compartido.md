@@ -9,6 +9,7 @@ TODO
   * [Ejemplo 1: Un LED parpadeante](#ejemplo-1-un-led-parpadeante)  
   * [Compartiendo el Bus](#compartiendo-el-bus)  
   * [Ejemplo 2: LED apagado y parpadeante](#ejemplo-2-led-apagado-y-parpadeante)  
+  * [Ejemplo 3: LED en tres estados](#ejemplo-3-led-en-tres-estados)  
 
 # Introducción
 
