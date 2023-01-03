@@ -12,6 +12,7 @@ TODO
   * [Ejemplo 3: LED en tres estados](#ejemplo-3-led-en-tres-estados)  
 * [Clasificación de los buses](#clasificaci%C3%B3n-de-los-buses)   
 * [Bus Unidireccional](#bus-unidireccional)  
+  * [Ejemplo 4: UNIBUS: parpadeo del LED a diferentes velocidades](#ejemplo-4-unibus-parpadeo-del-led-a-diferentes-velocidades)  
 
 # Introducción
 
