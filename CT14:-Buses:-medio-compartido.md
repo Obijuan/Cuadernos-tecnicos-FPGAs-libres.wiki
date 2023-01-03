@@ -72,6 +72,15 @@ Esta entrada de selección la maneja el controlador, que es el circuito que deci
 
 ## Ejemplo 2: LED apagado y parpadeante
 
+En este circuito de ejemplo ampliamos el ejemplo para permitir que el LED esté en **dos estados diferentes**: Bien parpadeando, cuando el corazón (productor) tiene el BUS, o apagado, cuando el bit 0 está en el bus
+
+El **bit a 0** es el **productor por defecto**: Tiene el bus cuando ningún otro productor está accediendo
+
+(Dibujo)  
+
+El controlador es manual: un pulsador. Cuando No está apretado, el LED está apagado. Cuando se aprieta, el LED parpadea: el corazón accede al BUS y toma el control del LED
+
+
 TODO
 
 ## Ejemplo 3: LED en tres estados
