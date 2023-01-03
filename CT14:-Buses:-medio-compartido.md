@@ -86,7 +86,17 @@ Al apretar el botón se genera la microórden `blink`, que es la que hace parpad
 
 ## Ejemplo 3: LED en tres estados
 
+Ampliamos el ejemplo anterior para hacer que el LED parpadee a dos velocidades. Al apretar el pulsador `SW1` el LED parpadea a 1 Hz, al apretar el pulsador `SW2` lo hace a 4 Hz y si no se aprieta ninguna el LED permanece apagado  
+
+Ahora el controlador, que sigue siendo manual, genera **2 microórdenes**: `blink1` y `blink4`. Cada una de estas señales da acceso al bus al productor corresponiente: al corazón de 1Hz y de 2Hz
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/resource-04.png)  
+
+Observamos que los **multiplexores están conectados en cascada**. El bus lo forma el cable que entra por las entradas 0 de los multiplexores. Los productores se conectan por las entradas 1, y vuelcan su información al bus cuando se activa la microórden correspondiente
+
+Esta forma de acceso al bus tiene una ventaja: tiene prioridad. En caso de activarse las dos microórdenes a la vez, el LED parpadea a 1Hz. El multiplexor más cercano al recurso es el que define la prioridad. Cuando más cerca está el productor del recurso, más prioridad tiene. El bit a 0 es el de menor prioridad: sólo tiene el bus si no hay microórdenes activadas
+
+Esta estructura tiene otra ventaja: es escalable. Si ahora quisiéramos añadir más productores, basta con conectarlos a través de su multiplexor de acceso corresopndiente
 
 # TODO
 * Clasificación de los buses
