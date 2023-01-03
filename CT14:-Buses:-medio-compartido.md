@@ -86,6 +86,8 @@ Al apretar el botón se genera la microórden `blink`, que es la que hace parpad
 
 ## Ejemplo 3: LED en tres estados
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/resource-04.png)  
+
 # TODO
 * Clasificación de los buses
   * Bus unidireccional
