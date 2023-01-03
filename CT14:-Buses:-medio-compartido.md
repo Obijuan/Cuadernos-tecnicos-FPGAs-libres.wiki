@@ -61,7 +61,13 @@ El LED parpadea a la frecuencia de 1 Hz indefinidamente
 
 ## Compartiendo el bus
 
-TODO
+Si ahora queremos **compartir el LED** con otro **circuito productor** hay que añadir un **elemento nuevo** que nos permite **acceder al bus**. Este elemento es un **multiplexor 2 a 1**
+
+Cuando la señal `sel` del multiplexor está a 0 (en reposo), es la entrada 0 la que llega al LED. El productor conectado a la entrada 0 es el que tiene acceso al recurso. Cuando `sel` se pone a 1, es el otro productor, el conectado a la entrada 1, el que tiene acceso al recurso
+
+(Dibujo)
+
+Esta entrada de selección la maneja el controlador, que es el circuito que decide qué productor tiene acceso al LED a través del bus en cada momento
 
 ## Ejemplo 2: LED apagado y parpadeante
 
