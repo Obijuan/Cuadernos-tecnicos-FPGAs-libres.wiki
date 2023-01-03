@@ -57,7 +57,7 @@ El **LED** es el **recurso** a usar, que es un *consumidor*: El bit recibido se 
 
 Es un circuito con **un productor** y con **un consumidor**
 
-El LED parpadea a la frecuencia de un Hz indefinidamente
+El LED parpadea a la frecuencia de 1 Hz indefinidamente
 
 ## Compartiendo el bus
 
