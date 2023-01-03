@@ -10,6 +10,7 @@ TODO
   * [Compartiendo el Bus](#compartiendo-el-bus)  
   * [Ejemplo 2: LED apagado y parpadeante](#ejemplo-2-led-apagado-y-parpadeante)  
   * [Ejemplo 3: LED en tres estados](#ejemplo-3-led-en-tres-estados)  
+* [Clasificación de los buses](#clasificaci%C3%B3n-de-los-buses)   
 
 # Introducción
 
