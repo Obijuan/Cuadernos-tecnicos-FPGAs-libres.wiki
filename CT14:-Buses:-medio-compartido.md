@@ -77,12 +77,11 @@ En este circuito de ejemplo ampliamos el ejemplo para permitir que el LED esté 
 
 El **bit a 0** es el **productor por defecto**: Tiene el bus cuando ningún otro productor está accediendo
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/resource-03.png)  
 
 El controlador es manual: un pulsador. Cuando No está apretado, el LED está apagado. Cuando se aprieta, el LED parpadea: el corazón accede al BUS y toma el control del LED
 
-
-TODO
+Al apretar el botón se genera la microórden `blink`, que es la que hace parpadear el LED (inyectando la salida del corazón en el bus)
 
 ## Ejemplo 3: LED en tres estados
 
