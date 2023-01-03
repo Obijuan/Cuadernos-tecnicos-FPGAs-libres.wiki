@@ -114,17 +114,22 @@ Los buses que vamos a ver en este cuaderno técnicos los clasificamos de la sigu
 
 # Bus unidireccional
 
-Es el bus más simple, y uno de los que más usaremos. Está formado por un único recurso (consumidor) compartido por varios productores. El caso más sencillo es el del uso de los LEDs para mostrar información de salida. Todos los circuitos que precisen mostrar información en los LEDs, lo harán a través de un **BUS Unidireccional** 
+Es el bus más simple, y uno de los que más usaremos. Está formado por **un único recurso** (consumidor) compartido por **varios productores**. El caso de uso más sencillo es el emplear LEDs para mostrar información de salida. Todos los circuitos que precisen mostrar información en los LEDs, lo harán a través de un **BUS Unidireccional** 
 
+En esta figura se muestra un ejemplo de un **bus unidireccional de N bits** en el que hay **dos circuitos productores** y un **consumidor**. Además está el **productor por defecto** que define el valor que tiene el bus cuando no hay otro circuito accediendo a él
 
-(Dibujo)   
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-01.png)  
 
-El sentido de la información es en una única dirección: de los productores al consuidor. El consumidor se sitúa en la izquierda, y los consumidores a la derecha
+El sentido de la información es en una única dirección: de los productores al consuidor. El consumidor se sitúa en el extremo derecho, y los productores en la izquierda
+
+El bus es el cable azul, que une el productor por defecto con el consumidor. Este cable atraviesa los elementos de acceso al bus, que normalmente son "transparentes"
+
+Cuando un productor necesita enviar algo al consumidor, **activa su señal de acceso al bus** `oe` y su dato (de N bits) entra en el bus y llega al consumidor
 
 Este bus tiene **prioridad**: El productor situado **más a la derecha** tiene una **prioridad más alta**
 
-En este dibujo se muestra un bus unidireccional
-
-(Dibujo)  
-
 En este bus NO HAY ARBITRAJE. El controlador que genera las microórdenes de acceso es el que decide qué productor accede al BUS y qué otros productores no. Este bus está pensado para aplicaciones de **control en bucle abierto**
+
+Para familiarizarnos con este bus, veremos diferentes ejemplos, comenzando por el más sencillo de todos: un bus de 1 bit
+
+
