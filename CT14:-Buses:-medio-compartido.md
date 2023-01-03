@@ -8,6 +8,7 @@ TODO
 * [Compartiendo recursos](#compartiendo-recursos)  
   * [Ejemplo 1: Un LED parpadeante](#ejemplo-1-un-led-parpadeante)  
   * [Compartiendo el Bus](#compartiendo-el-bus)  
+  * [Ejemplo 2: LED apagado y parpadeante](#ejemplo-2-led-apagado-y-parpadeante)  
 
 # Introducción
 
