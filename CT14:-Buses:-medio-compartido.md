@@ -65,7 +65,7 @@ Si ahora queremos **compartir el LED** con otro **circuito productor** hay que a
 
 Cuando la señal `sel` del multiplexor está a 0 (en reposo), es la entrada 0 la que llega al LED. El productor conectado a la entrada 0 es el que tiene acceso al recurso. Cuando `sel` se pone a 1, es el otro productor, el conectado a la entrada 1, el que tiene acceso al recurso
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/resource-02.png)
 
 Esta entrada de selección la maneja el controlador, que es el circuito que decide qué productor tiene acceso al LED a través del bus en cada momento
 
