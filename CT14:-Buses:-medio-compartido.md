@@ -180,5 +180,7 @@ En este ejemplo se muestran 3 números distintos en 8 LEDs. Para ello se utiliza
 
 En los LEDs se muestra la secuencia `0x00`, `0x55`, `0xAA` y `0xFF`
 
+# Bus unidireccional con Feedback  
+
 ## TODO
 
