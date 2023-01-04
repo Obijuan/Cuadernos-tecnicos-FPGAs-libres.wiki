@@ -134,11 +134,17 @@ En este bus **NO HAY ARBITRAJE**. El controlador que genera las microórdenes de
 
 ## Bloque de acceso al bus
 
-TODO
+Para acceder al bus se utiliza el bloque **Unibus-access**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-02.png)  
 
+El bus de N bits se introduce por la izquierda y sale por la derecha para conectarlo con el resto de elementos. Por defecto, el bus atraviesa el componente (es un componente transparente)
+
+Por la entrada `dat` el productor introduce el dato de N bits a inyectar en el bus. La señal de control `oe` se usa para inyectar el dato. Cuando `oe` es 0, el componente funciona en modo transparente. Cuando `oe` es 1, el dato de N bits que está en la entrada `dat` se inyecta en el bus
+
 ## Ejemplo 4: UNIBUS: Parpadeo del LED a diferentes velocidades
 
-Para familiarizarnos con este bus, veremos diferentes ejemplos, comenzando por el más sencillo de todos: un bus de 1 bit
+Para familiarizarnos con este bus, veremos diferentes ejemplos, comenzando por el más sencillo de todos: un bus de 1 bit. En este ejemplo se crea un bus de 1-bit con el valor por defecto 0. Hay dos **productores** que inyectan en el bus señales de 2Hz y 10Hz al apretar los botones `sw1`y `sw2` respectivamente
+
+(Dibujo)  
 
