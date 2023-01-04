@@ -45,9 +45,11 @@ El dato temporal se muestra en el LED0. El resultado final, al apretar el ENTER,
 
 La consola arranca en el ciclo 0, y se pone a 1 el biestable de encendido, por lo que busy es 1. Mientras busy es 1, los tics de los botones pasan al interior. Cuando la consola está apaga (busy=0), las entradas de los botones siempre estarán a 0
 
-## Bloque consola
+## Ejemplo 2: Bloque consola
 
+Ahora que ya tenemos la consola mínima funcionando, la encapsulamos en su bloque correspondiente y repetimos el ejemplo anterior
 
+(Dibujo)  
 
 
 
