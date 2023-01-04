@@ -136,6 +136,8 @@ En este bus **NO HAY ARBITRAJE**. El controlador que genera las microórdenes de
 
 TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-02.png)  
+
 ## Ejemplo 4: UNIBUS: Parpadeo del LED a diferentes velocidades
 
 Para familiarizarnos con este bus, veremos diferentes ejemplos, comenzando por el más sencillo de todos: un bus de 1 bit
