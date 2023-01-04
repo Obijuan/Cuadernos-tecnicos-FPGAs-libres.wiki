@@ -17,4 +17,9 @@ Así vamos a distinguir entre dos tipos de consola: consolas básicas y consolas
 
 Pero todavía se podría reducir más la consola, si usamos el sistema UNARIO. En este caso sólo usamos el dígito `1`. Por tanto, sólo con dos teclas `1` y `ENTER` podemos introducir números. Claro que en unario los números a introducir son pequeños, pero para hacer pruebas de circuitos básicos nos vale
 
+## Consola mínima de entrada de números
+
+La consola mínima, para introducir números no muy garndes estaría formada por 2 teclas: `1` y `ENTER`. Habría que añadir una más para tener una consola con edición: `DEL`
+
+
 
