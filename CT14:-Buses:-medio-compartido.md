@@ -154,3 +154,12 @@ Para familiarizarnos con este bus, veremos diferentes ejemplos, comenzando por e
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-04.png)  
 
+El valor por defecto está en la izquierda. Mediante dos bloques de acceso los productores 1 y 2 inyectan sus valores en el bus cuando se activan las microórdenes `blink1` y `blink2` respectivamente
+
+La prioridad la tiene el productor 1 (Corazón de 2Hz). Si se activan a la vez las dos microórdenes, el productor 1 será el que tenga el LED
+
+En este ejemplo vemos cómo ahora podemos **definir buses para compartir recursos** (en este ejemplo el LED) y cómo los circuitos que los usan (productores) están desacoplados. Añadir nuevos productores es sencillo, así como modificar los existen. Al estar desacoplados los podemos modificar sin influir en el resto de los circuitos conectados al bus
+
+## Ejemplo 5: UNIBUS: tocando dos tonos
+
+
