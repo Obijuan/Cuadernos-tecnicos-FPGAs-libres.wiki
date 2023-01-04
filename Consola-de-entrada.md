@@ -25,7 +25,17 @@ El siguiente parámetro es determinar la cantidad de dígitos que se permiten. E
 
 Es especto de esta consola sería la siguiente:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Consola-entrada/consola-min-01.png)  
+
+A nivel de circuito, la consola debe tener como entradas las dos señales provenientes de los dos botones: dig y ret, correspondiente al dígito y a la recla enter (return). Como salida debe tener el dato (de 1 bit) y la señal de validación `done`
+
+Sin embargo, necesitamos señales extra para generalizar su uso. La consola NO está funcionando todo el rato, sino que sólo se hará caso a las teclas cuando tenga "el foco". Es decir, cuando esté "encendida". Por ella la consola se comporta como una máquina. Y deberá tener una señal de `start`, y su correspondiente señal de `busy`
+
+Cuando la consola NO está encendida, permanece inerte... aunque se aprieten plsadores no hará nada. Una vez que esté activa, la consola se queda esperando a que se apriete `enter`. En ese caso se emite el número introducido por el usuario por su salida de `dat` y se envía un tic por `done`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Consola-entrada/consola-min-02.png)  
+
+
 
 
 
