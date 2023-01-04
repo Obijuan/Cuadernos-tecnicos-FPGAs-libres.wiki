@@ -134,13 +134,19 @@ En este bus **NO HAY ARBITRAJE**. El controlador que genera las microórdenes de
 
 ## Bloque de acceso al bus
 
-Para acceder al bus se utiliza el bloque **Unibus-access**
+Para acceder al bus se utiliza el bloque **Unibus-access**, que se encuentra en la colección [iceBus](https://github.com/FPGAwars/iceBus)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-02.png)  
 
-El bus de N bits se introduce por la izquierda y sale por la derecha para conectarlo con el resto de elementos. Por defecto, el bus atraviesa el componente (es un componente transparente)
+El **bus de N bits** se introduce por la izquierda y sale por la derecha para conectarlo con el resto de elementos. Por defecto, el bus atraviesa el componente (es un componente transparente)
 
 Por la entrada `dat` el productor introduce el dato de N bits a inyectar en el bus. La señal de control `oe` se usa para inyectar el dato. Cuando `oe` es 0, el componente funciona en modo transparente. Cuando `oe` es 1, el dato de N bits que está en la entrada `dat` se inyecta en el bus
+
+Este **bloque de acceso** se implementa mediante un **multiplexor**, como hemos visto en las secciones anteriores. En esta figura se muestra la implementación de un bloque de acceso a un bus de 2-bits:
+
+(Dibujo)  
+
+Se utiliza un bloque nuevo, en vez de directamente el multiplexor, para **aportar información semántica**: Este bloque es para inyectar datos en el bus. Da igual cómo esté implementando. De esta forma, los diseños quedan más claros, y los buses creados son más legibles
 
 ## Ejemplo 4: UNIBUS: Parpadeo del LED a diferentes velocidades
 
