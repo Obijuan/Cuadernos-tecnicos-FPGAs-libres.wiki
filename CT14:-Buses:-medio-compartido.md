@@ -15,6 +15,7 @@ TODO
   * [Bloque de acceso al BUS](#bloque-de-acceso-al-bus)  
   * [Ejemplo 4: UNIBUS: parpadeo del LED a diferentes velocidades](#ejemplo-4-unibus-parpadeo-del-led-a-diferentes-velocidades)  
   * [Ejemplo 5: UNIBUS: Tocando dos tonos](#ejemplo-5-unibus-tocando-dos-tonos)  
+  * [Ejemplo 6: UNIBUS: Mostrando números en los LEDs](#ejemplo-6-unibus-mostrando-n%C3%BAmeros-en-los-leds)  
 
 # Introducción
 
