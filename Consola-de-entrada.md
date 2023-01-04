@@ -35,6 +35,8 @@ Cuando la consola NO está encendida, permanece inerte... aunque se aprieten pls
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Consola-entrada/consola-min-02.png)  
 
+## Ejemplo 1: Implementación de la consola mínima
+
 
 
 
