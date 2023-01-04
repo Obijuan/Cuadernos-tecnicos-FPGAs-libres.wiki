@@ -173,7 +173,6 @@ El controlador usado es un **anillo de 3 biestables D**, en los que hay un bit a
 
 ## TODO
 
-* Acceso de bus de 16 bits
 * Acceso de bus de 8 bits
 * Acceso de bus de 4 bits
 
