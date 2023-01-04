@@ -163,4 +163,12 @@ En este ejemplo vemos cómo ahora podemos **definir buses para compartir recurso
 
 ## Ejemplo 5: UNIBUS: tocando dos tonos
 
+En este ejemplo el recurso a compartir es un **zumbador**. Hay dos circuitos productores que emiten tonos de 1Khz y 2Khz respectivamente. El valor por defecto del bus es 0 (Silencio)
+
+Se emiten secuencialmente un tono de 1Khz, luego de 2Khz, luego un silencion y se vuelve a repetir cíclicamente, a la velocidad de 10 Hz
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-05.png)  
+
+El controlador usado es un **anillo de 3 biestables D**, en los que hay un bit a 1 que se mueve cíclicamente. Al pasar por dos de los biestables se generan las microórdenes `tone1` y `tone2`
+
 
