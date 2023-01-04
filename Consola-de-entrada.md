@@ -1,2 +1,20 @@
 # Introducción
 
+La consola se divide en la parte de entrada y salida. Típicamente la consola de entrada es el teclado, y la consola de salida la pantalla  
+Sin embargo se pueden crear consolas de entradas más pequeñas para usos específicos. Por ejemplo, para probar circuitos digitales aritméticos necesitamos introducir números. Sería muy interesante tener un consola de entrada para números
+
+Otro problema a estudiar es el de lograr tener la consola mínima. Esto depende mucho de la aplicación
+
+## Consola de entrada de números
+
+Para introducir números necesitaríamos, en principio, 10 teclas o pulsadores: una para cada dígito: `0`, `1`, `2` ... `9`. Además necesitamos una tecla `ENTER` para indicar que se ha finalizado de introducir el número. Por tanto, el número mínimo sería de 11 teclas
+
+Si además precisamos de una entrada con edición, para corregir datos, necesitaríamos otra tecla más: `DEL` para borrar el último dígito introducido. En este caso necesitaríamos 12 teclas
+
+Así vamos a distinguir entre dos tipos de consola: consolas básicas y consolas con edición. De momento nos centraremos en consolas básicas, que no permiten editar el número
+
+¿Cómo podríamos reducir la consola? Una posibilidad es cmbiar la base. En vez de utilizar un sistema decimal, con 10 dígitos, podríamos usar el sistema binario, en base 2. En este caso, en la consola necesitaríamos sólo 3 teclas: `0`, `1` y `ENTER`
+
+Pero todavía se podría reducir más la consola, si usamos el sistema UNARIO. En este caso sólo usamos el dígito `1`. Por tanto, sólo con dos teclas `1` y `ENTER` podemos introducir números. Claro que en unario los números a introducir son pequeños, pero para hacer pruebas de circuitos básicos nos vale
+
+
