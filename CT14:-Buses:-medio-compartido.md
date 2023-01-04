@@ -144,9 +144,9 @@ Por la entrada `dat` el productor introduce el dato de N bits a inyectar en el b
 
 Este **bloque de acceso** se implementa mediante un **multiplexor**, como hemos visto en las secciones anteriores. En esta figura se muestra la implementación de un bloque de acceso a un bus de 2-bits:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-03.png)
 
-Se utiliza un bloque nuevo, en vez de directamente el multiplexor, para **aportar información semántica**: Este bloque es para inyectar datos en el bus. Da igual cómo esté implementando. De esta forma, los diseños quedan más claros, y los buses creados son más legibles
+Se utiliza un bloque nuevo, en vez de directamente el multiplexor, para **aportar información semántica**: Este bloque es para inyectar datos en el bus. Da igual cómo esté implementando. De esta forma, los diseños quedan más claros, y los buses creados son **más legibles**
 
 ## Ejemplo 4: UNIBUS: Parpadeo del LED a diferentes velocidades
 
