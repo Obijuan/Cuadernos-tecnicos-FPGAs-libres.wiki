@@ -21,5 +21,12 @@ Pero todavía se podría reducir más la consola, si usamos el sistema UNARIO. E
 
 La consola mínima, para introducir números no muy garndes estaría formada por 2 teclas: `1` y `ENTER`. Habría que añadir una más para tener una consola con edición: `DEL`
 
+El siguiente parámetro es determinar la cantidad de dígitos que se permiten. En el caso de la consola mínima utilizamos **sólo un dígito**. Por tanto, esta consola mínima sólo puede representar los números 0 y 1. Cuando sólo hay 1 dígito, la consola Unaria y binaria son muy parecidas. Ambas producen un bit como salida
+
+Es especto de esta consola sería la siguiente:
+
+(Dibujo)  
+
+
 
 
