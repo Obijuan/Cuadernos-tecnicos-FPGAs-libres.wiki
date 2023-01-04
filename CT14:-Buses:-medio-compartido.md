@@ -131,9 +131,11 @@ Este bus tiene **prioridad**: El productor situado **más a la derecha** tiene u
 
 En este bus **NO HAY ARBITRAJE**. El controlador que genera las microórdenes de acceso es el que decide qué productor accede al BUS y qué otros productores no. Este bus está pensado para aplicaciones de **control en bucle abierto**
 
-Para familiarizarnos con este bus, veremos diferentes ejemplos, comenzando por el más sencillo de todos: un bus de 1 bit
+## Bloque de acceso al bus
+
+TODO
 
 ## Ejemplo 4: UNIBUS: Parpadeo del LED a diferentes velocidades
 
-
+Para familiarizarnos con este bus, veremos diferentes ejemplos, comenzando por el más sencillo de todos: un bus de 1 bit
 
