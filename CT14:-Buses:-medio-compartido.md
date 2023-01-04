@@ -171,4 +171,12 @@ Se emiten secuencialmente un tono de 1Khz, luego de 2Khz, luego un silencion y s
 
 El controlador usado es un **anillo de 3 biestables D**, en los que hay un bit a 1 que se mueve cíclicamente. Al pasar por dos de los biestables se generan las microórdenes `tone1` y `tone2`
 
+## TODO
 
+* Acceso de bus de 32 bits
+* Acceso de bus de 16 bits
+* Acceso de bus de 8 bits
+* Acceso de bus de 4 bits
+
+
+* Bus de 8 bits: Secuencia de 3 números (+ el reposo) en el bus
