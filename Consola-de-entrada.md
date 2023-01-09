@@ -68,3 +68,8 @@ El circuito está en 3 estados diferentes:
 Secuencialmete se pasa del uno al siguiente. Así, primero la calcula se queda esperando a que se introduzca el operando 1. Al apretar enter se espera el operando 2. Al apretar de nuevo enter se visualiza el resultado de la suma del operando 1 más el operando 2 (El resultado es de sólo 1 bit). Por último, si apretamos enter de nuevo se vuelve al estado inicial
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Consola-entrada/consola-min-05.png)  
+
+El controlador se ha llevado a un bloque aparte para que sea más claro el circuito. En este contolador hay 3 biestables conectados en anillo. A partir de las dos entradas: `dat_ok` y `key_ret` se generan las transiciones y se saca los valores de los nuevos estados
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Consola-entrada/consola-min-06.png)  
+
