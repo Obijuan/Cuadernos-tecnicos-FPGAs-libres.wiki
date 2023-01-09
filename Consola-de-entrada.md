@@ -41,7 +41,7 @@ Ejemplo de implementación de la consola. Como es una consola de un dígito, pod
 
 El dato temporal se muestra en el LED0. El resultado final, al apretar el ENTER, se muestra en el LED1
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Consola-entrada/consola-min-02.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Consola-entrada/consola-min-03.png)
 
 La consola arranca en el ciclo 0, y se pone a 1 el biestable de encendido, por lo que busy es 1. Mientras busy es 1, los tics de los botones pasan al interior. Cuando la consola está apaga (busy=0), las entradas de los botones siempre estarán a 0
 
