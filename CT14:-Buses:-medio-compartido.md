@@ -184,4 +184,6 @@ En los LEDs se muestra la secuencia `0x00`, `0x55`, `0xAA` y `0xFF`
 # Bus unidireccional con Feedback  
 
 ## TODO
-
+* Crear periférico ficticio que tarde 500ms en cada escritura en los LEDs  
+* Probar el periférico enviando una secuencia de 2 valores (0x55 y 0xAA)  
+* Ejemplo : Bus de 4 bits: busy, done, write y un bit de dato. . Un pulsador para escribir 1 y el otro 0
