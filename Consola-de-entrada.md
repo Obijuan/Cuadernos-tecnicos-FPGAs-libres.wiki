@@ -35,7 +35,7 @@ Cuando la consola NO está encendida, permanece inerte... aunque se aprieten pls
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Consola-entrada/consola-min-02.png)  
 
-## Ejemplo 1: Implementación de la consola mínima
+### Ejemplo 1: Implementación de la consola mínima
 
 Ejemplo de implementación de la consola. Como es una consola de un dígito, podemos utilizar el propio botón del dígito para activarlo/desactivarlo. Sería una especie de edición, pero sin añadir el botón de `del`  
 
@@ -47,7 +47,7 @@ La consola arranca en el ciclo 0, y se pone a 1 el biestable de encendido, por l
 
 Al apretar el botón de `enter` se muestra el dato leido en el LED1 y se termina. Para volver a probarlo hay que hacer un reset
 
-## Ejemplo 2: Bloque consola
+### Ejemplo 2: Bloque consola
 
 Ahora que ya tenemos la consola mínima funcionando, la encapsulamos en su bloque correspondiente y repetimos el ejemplo anterior
 
@@ -55,7 +55,7 @@ Ahora que ya tenemos la consola mínima funcionando, la encapsulamos en su bloqu
 
 Ahora se entiende mejor. Una vez que arranca, la consola se queda esperando a que el usuario introduzca el dígito. Cuando se aprienta la tecla enter, este número se guarda en un biestable y se muestra en el LED1
 
-## Ejemplo 3: Calculadora unaria de dos operandos de 1-bit  
+### Ejemplo 3: Calculadora unaria de dos operandos de 1-bit  
 
 En este ejemplo se implementa la calculadora más sencilla posible: Una que sólo tiene la operación de suma de dos números unarios de 1-bit.  Se utiliza la consola mínima para introducir cada número
 
@@ -73,3 +73,6 @@ El controlador se ha llevado a un bloque aparte para que sea más claro el circu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Consola-entrada/consola-min-06.png)  
 
+# Consola Unaria
+
+TODO  
