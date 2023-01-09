@@ -55,3 +55,16 @@ Ahora que ya tenemos la consola mínima funcionando, la encapsulamos en su bloqu
 
 Ahora se entiende mejor. Una vez que arranca, la consola se queda esperando a que el usuario introduzca el dígito. Cuando se aprienta la tecla enter, este número se guarda en un biestable y se muestra en el LED1
 
+## Ejemplo 3: Calculadora unaria de dos operandos de 1-bit  
+
+En este ejemplo se implementa la calculadora más sencilla posible: Una que sólo tiene la operación de suma de dos números unarios de 1-bit.  Se utiliza la consola mínima para introducir cada número
+
+El circuito está en 3 estados diferentes:
+
+* `S_OP1`: Introducción del operando 1
+* `S_OP2`: Introducción del operando 2
+* `S_RES`: Visualización del resultado
+
+Secuencialmete se pasa del uno al siguiente. Así, primero la calcula se queda esperando a que se introduzca el operando 1. Al apretar enter se espera el operando 2. Al apretar de nuevo enter se visualiza el resultado de la suma del operando 1 más el operando 2 (El resultado es de sólo 1 bit). Por último, si apretamos enter de nuevo se vuelve al estado inicial
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Consola-entrada/consola-min-05.png)  
