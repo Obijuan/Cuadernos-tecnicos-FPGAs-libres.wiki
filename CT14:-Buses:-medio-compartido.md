@@ -184,7 +184,7 @@ En los LEDs se muestra la secuencia `0x00`, `0x55`, `0xAA` y `0xFF`
 # Bus unidireccional con Feedback  
 
 ## TODO
-* La mayoría de las veces usamos controladores en bucle cerrado: hay que leer sus señles de busy/done
+* La mayoría de las veces usamos controladores en bucle cerrado: hay que leer sus señles de busy/done. Hacer dibujo
 * Crearmos un controlador falso: fake-controller que simula un controlador que hace un procesado y luego muestra dato en los leds
 * Ejemplo: Crear fake-controller de 4-bits de datos más la señal de control (write)  
 * Ejemplo: Crear un par de productores de ejemplo: Uno que envíe un dato constante. Otro que sea un contador. Mostrar una cuenta automática secuenciada por la señal done del fake-controller
