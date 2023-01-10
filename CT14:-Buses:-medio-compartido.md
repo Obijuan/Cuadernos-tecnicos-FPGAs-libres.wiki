@@ -184,6 +184,15 @@ En los LEDs se muestra la secuencia `0x00`, `0x55`, `0xAA` y `0xFF`
 # Bus unidireccional con Feedback  
 
 ## TODO
-* Crear periférico ficticio que tarde 500ms en cada escritura en los LEDs  
-* Probar el periférico enviando una secuencia de 2 valores (0x55 y 0xAA)  
-* Ejemplo : Bus de 4 bits: busy, done, write y un bit de dato. . Un pulsador para escribir 1 y el otro 0
+* La mayoría de las veces usamos controladores en bucle cerrado: hay que leer sus señles de busy/done
+* Crearmos un controlador falso: fake-controller que simula un controlador que hace un procesado y luego muestra dato en los leds
+* Ejemplo: Crear fake-controller de 4-bits de datos más la señal de control (write)  
+* Ejemplo: Crear un par de productores de ejemplo: Uno que envíe un dato constante. Otro que sea un contador. Mostrar una cuenta automática secuenciada por la señal done del fake-controller
+* ¿Cómo hacemos para que dos productores compartan este controlador?. Vamos haciéndolo paso a paso
+* Implementación I: Usar dos buses: buse de datos (D), de 4 bits y bus de control (C), de  bit. Para busy y done no hace falta bus
+* Implementación II: Unificar ambos buses en uno de 5 bits y repetir el ejemplo
+* Implementación III: Unificar el bus de 5 bits con las señales busy y done: bus de 7 bits: Datos de 4 bits + control de 3 bits  
+* Ultimo ejemplo: Los productores se rehacen para acceder a este bus. Todo debe quedar muy limpio
+* Añadir algún ejemplo más, añadiendo más productores
+
+
