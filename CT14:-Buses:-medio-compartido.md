@@ -190,7 +190,7 @@ El productor que quiere acceder al controlador deberá escribir los datos en el 
 
 En la siguiente **figura** se muestra esta idea, usando dos productores y un consumidor 
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-07.png)  
 
 TODO: Aplicar ejemplo a un registro concreto, con entrada de datos y una única señal de control: load
 
