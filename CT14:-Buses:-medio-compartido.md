@@ -188,10 +188,11 @@ Los **controladores** tienen una entrada para los **datos** y una o varias para 
 
 El productor que quiere acceder al controlador deberá escribir los datos en el **bus de datos** y activar las señales necesarias del **bus de control**
 
-En esta **figura** se muesrta esta idea, usando dos productores y un consumidor 
+En la siguiente **figura** se muestra esta idea, usando dos productores y un consumidor 
 
 (Dibujo)
 
+TODO: Aplicar ejemplo a un registro concreto, con entrada de datos y una única señal de control: load
 
 ### TODO 
 
