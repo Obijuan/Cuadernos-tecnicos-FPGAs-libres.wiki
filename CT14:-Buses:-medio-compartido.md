@@ -181,9 +181,14 @@ En este ejemplo se muestran 3 números distintos en 8 LEDs. Para ello se utiliza
 
 En los LEDs se muestra la secuencia `0x00`, `0x55`, `0xAA` y `0xFF`
 
+### TODO 
+
+* Bus con campos. Ejemplo de un bus de 6 bits con dos campos de 4 y 2 bits
+
 # Bus unidireccional con Feedback  
 
 ## TODO
+
 * La mayoría de las veces usamos controladores en bucle cerrado: hay que leer sus señles de busy/done. Hacer dibujo
 * Crearmos un controlador falso: fake-controller que simula un controlador que hace un procesado y luego muestra dato en los leds
 * Ejemplo: Crear fake-controller de 4-bits de datos más la señal de control (write)  
