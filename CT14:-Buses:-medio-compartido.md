@@ -181,9 +181,11 @@ En este ejemplo se muestran 3 números distintos en 8 LEDs. Para ello se utiliza
 
 En los LEDs se muestra la secuencia `0x00`, `0x55`, `0xAA` y `0xFF`
 
+## Bus de datos y bus de control
+
 ### TODO 
 
-* Bus con campos. Ejemplo de un bus de 6 bits con dos campos de 4 y 2 bits
+* Bus con campos. Ejemplo de un bus de 6 bits con dos campos de 5 y 1 bits, para controlar enviar información a un registro
 
 # Bus unidireccional con Feedback  
 
