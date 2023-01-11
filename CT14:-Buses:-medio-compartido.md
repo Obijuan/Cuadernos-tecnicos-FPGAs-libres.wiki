@@ -192,6 +192,8 @@ En la siguiente **figura** se muestra esta idea, usando dos productores y un con
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-07.png)  
 
+## Ejemplo 7: UNIBUS: Compartiendo un registro
+
 TODO: Aplicar ejemplo a un registro concreto, con entrada de datos y una única señal de control: load
 
 ### TODO 
