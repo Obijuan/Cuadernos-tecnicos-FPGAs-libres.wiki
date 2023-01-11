@@ -184,6 +184,15 @@ En los LEDs se muestra la secuencia `0x00`, `0x55`, `0xAA` y `0xFF`
 
 ## Bus de datos y bus de control
 
+Los **controladores** tienen una entrada para los **datos** y una o varias para las **señales de control**. Para poder compartir estos controladores, lo que hacemos es que **creamos dos buses**, una para **llevar los datos** y otro para **las señales de control**. Y reciben los nombres de **bus de datos** y **bus de control**  
+
+El productor que quiere acceder al controlador deberá escribir los datos en el **bus de datos** y activar las señales necesarias del **bus de control**
+
+En esta **figura** se muesrta esta idea, usando dos productores y un consumidor 
+
+(Dibujo)
+
+
 ### TODO 
 
 * Bus con campos. Ejemplo de un bus de 6 bits con dos campos de 5 y 1 bits, para controlar enviar información a un registro
