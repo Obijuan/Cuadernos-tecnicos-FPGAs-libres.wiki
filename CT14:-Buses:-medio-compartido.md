@@ -206,7 +206,7 @@ Utilizamos un **bus de datos de 5 bits** para llevar los valores, y un **bus de 
 
 ## Bus con campos
 
-
+Por un bus podemos llevar **información estructurada**, o divida en sub-partes. Por ejemplo, para acceder a un controlador, o al registro del ejemplo anterior, podemos llevar por un mismo bus tanto los datos como el control
 
 ### TODO 
 
