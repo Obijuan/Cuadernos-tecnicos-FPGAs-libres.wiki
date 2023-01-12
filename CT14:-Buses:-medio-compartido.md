@@ -215,6 +215,12 @@ Para agrupar los campos en un bus usamos **bloques Join**, y para separarlos **b
 
 ## Ejemplo 8: UNIBUS: Compartiendo un registro. Implementación 2
 
+Este ejemplo es similar al 7, pero usando un **único BUS de 6 bits** con **dos campos**, uno de **datos de 5 bits** y un bit adicional para la señal `load`
+
+Los dos productores agrupan el dato y la señal de `load`, usando un bloque **join 5-1** para introducirlo en el bus. Al final del bus, en la derecha, se usa un bloque **Split 5-1** para separarlos y conectarlos al registro
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-10.png)  
+
 ### TODO 
 
 # Bus unidireccional con Feedback  
