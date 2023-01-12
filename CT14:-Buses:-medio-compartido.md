@@ -210,9 +210,9 @@ Por un bus podemos llevar **información estructurada**, o divida en sub-partes.
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-09.png)  
 
-### TODO 
+## Ejemplo 8: UNIBUS: Compartiendo un registro. Implementación 2
 
-* Bus con campos. Ejemplo de un bus de 6 bits con dos campos de 5 y 1 bits, para controlar enviar información a un registro
+### TODO 
 
 # Bus unidireccional con Feedback  
 
