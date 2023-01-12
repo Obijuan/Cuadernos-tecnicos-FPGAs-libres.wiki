@@ -201,7 +201,10 @@ La salida del registro está conectada a **5 LEDs** para poder ver el valor alma
 
 Utilizamos un **bus de datos de 5 bits** para llevar los valores, y un **bus de control de 1 bit** para la señal de `load` del registro 
 
-(Circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-08.png)  
+
+## Bus con campos
+
 
 
 ### TODO 
