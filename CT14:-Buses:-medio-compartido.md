@@ -195,7 +195,14 @@ En la siguiente **figura** se muestra esta idea, usando dos productores y un con
 
 ## Ejemplo 7: UNIBUS: Compartiendo un registro
 
-TODO: Aplicar ejemplo a un registro concreto, con entrada de datos y una única señal de control: load
+Para entender cómo acceder a los controladores, utilizaremos como ejemplo un **registro de 5 bits**. Hay dos circuitos productores que escriben en el registro los valores `0x3` y `0xF` al apretar los pulsadores `SW1` y `SW2` respectivamente. 
+
+La salida del registro está conectada a **5 LEDs** para poder ver el valor almacenado. 
+
+Utilizamos un **bus de datos de 5 bits** para llevar los valores, y un **bus de control de 1 bit** para la señal de `load` del registro 
+
+(Circuito)  
+
 
 ### TODO 
 
