@@ -310,11 +310,13 @@ En este vídeo de youtube se muestra su funcionamiento
 
 Este es un ejemplo de utilización de la señal `done` del controlador falso para generar una secuencia de dos estados. Al apretar el pulsador `SW1` se escriben los valores `0x3` y `0xC` en el controlador (mostrándose en los LEDs)  
 
-En este circuito sólo hay 1 productor, por lo que no es necesario ningún bus
+En este circuito sólo hay **1 productor**, por lo que **no es necesario ningún bus**
 
-(dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-05.png)  
 
-(Vídeo en Youtube)  
+En este vídeo de Youtube se muestra el funcionamiento del circuito
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ## TODO
 
