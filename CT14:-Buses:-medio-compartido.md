@@ -224,6 +224,12 @@ Los dos productores agrupan el dato y la señal de `load`, usando un bloque **jo
 
 ## Ejemplo 9: UNIBUS: Compartiendo un registro. Implementación 3
 
+Para **simplificar nuestros diseños**, una vez que los productores están **perfectamente definidos** y funcionando, los podemos agrupar en sus respectivos bloques. Este ejemplo es exactamente el mismo que los dos anteriores, pero con los productores encapsulados
+
+(Dibujo)  
+
+Ahora se aprecia mucho mejor la estructura del circuito y el flujo de información
+
 # Bus unidireccional con Feedback  
 
 ## TODO
