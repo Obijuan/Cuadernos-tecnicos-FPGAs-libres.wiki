@@ -284,7 +284,8 @@ En este **ejemplo** se ha construido el controlador y se prueba con un circuito 
 
 El **tiempo del controlador** se ha establecido en **10 ciclos**, muy rápido, para medirlo con el **analizador lógico** y entender mejor su temporización
 
-(Medida con el analizador lógico)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-02.png)  
+
 
 ## TODO
 
