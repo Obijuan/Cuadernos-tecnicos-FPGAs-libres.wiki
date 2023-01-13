@@ -239,9 +239,11 @@ El bloque **productor 2** es similar, pero cambiando el valor que se produce al 
 
 ## Ejemplo 10: UNIBUS: Compartiendo un registro. Implementación 4
 
-Para terminar esta sección, refinaremos nuestro ejemplo anterior un poco más: Crearemos bloques que incluyan el acceso al bus. De esta forma todo queda aún más compacto, y de un único vistazo sabemos lo que está ocurriendo: dos productores conectados en un bus que acceden a un registro
+Para terminar esta sección, **refinaremos** nuestro ejemplo anterior un poco más: Crearemos **bloques que incluyan el acceso al bus**. De esta forma todo queda aún más compacto, y de un único vistazo sabemos lo que está ocurriendo: dos productores conectados en un bus que acceden a un registro
 
 (Dibujo)  
+
+Esto se hace típicamente en la **última fase**, cuando ya tenemos un diseño **muy estable** y que no requiera grandes cambios. En las etapas iniciales, cuando estamos **diseñando**, conviene no encapsular demasiado, porque todo está sometido a muchos cambios (tamaño del bus, salidas del productor, etc...)
 
 (Mostrar interior de los nuevos bloques)  
 
