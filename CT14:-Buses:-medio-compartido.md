@@ -293,11 +293,20 @@ Este es el escenario de pruebas, con la tarjeta Alhammbra-II conectada al **anal
 
 ## Ejemplo 12: Controlador falso. Implementacion II  
 
+Este ejemplo es similar al anterior, pero ahora hemos **encapsulado** el controlador false en el bloque **fake controller**, y hemos cambiado **el tiempo de espera** a **1 segundo**. Ahora no necesitamos el analizador lógico
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-04.png)  
+
+Al apretar `SW1` veremos cómo el LED7 se enciende durante 1 segundo, indicando que el controlador está ocupado en sus cálculos internos. Transcurrido ese tiempo escribe el valor `0xF` en los LEDs, se apaga el LED7 y termina
+
+Si apretamos nuevamente `SW1` veremos cómo el LED7 se enciende nuevamente y se escribe otra vez el valor en los LEDs (pero como es el mismo que antes no notaremos ningún cambio)
+
+En este vídeo de youtube se muestra su funcionamiento  
+
+(Vídeo youtube)  
 
 ## TODO
 
-* Crearmos un controlador falso: fake-controller que simula un controlador que hace un procesado y luego muestra dato en los leds
-* Ejemplo: Crear fake-controller de 4-bits de datos más la señal de control (write)  
 * Ejemplo: Crear un par de productores de ejemplo: Uno que envíe un dato constante. Otro que sea un contador. Mostrar una cuenta automática secuenciada por la señal done del fake-controller
 * ¿Cómo hacemos para que dos productores compartan este controlador?. Vamos haciéndolo paso a paso
 * Implementación I: Usar dos buses: buse de datos (D), de 4 bits y bus de control (C), de  bit. Para busy y done no hace falta bus
