@@ -359,7 +359,7 @@ Para leer las señales de Feedback del bus, utilizamos un **bloque Split**, que 
 
 Para fijas las ideas, vamos a trabajar con el ejemplo 15, en el que tenemos **4 bits de datos**, **1-bit de control** y **2 bits de feedback**. En total necesitamos un **bus de 7-bits** 
 
-
+## Generación del BUSF
 
 ## TODO
 
