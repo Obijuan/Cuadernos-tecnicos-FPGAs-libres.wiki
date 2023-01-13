@@ -221,7 +221,7 @@ Los dos productores agrupan el dato y la señal de `load`, usando un bloque **jo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-10.png)  
 
-### TODO 
+## Ejemplo 9: UNIBUS: Compartiendo un registro. Implementación 3
 
 # Bus unidireccional con Feedback  
 
