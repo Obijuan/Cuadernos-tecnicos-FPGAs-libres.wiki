@@ -342,6 +342,8 @@ En otra parte del circuito, cuando se necesitan usar estas señales, se sacan di
 
 Este ejemplo es un paso intermedio hacia el **bus con feecback** final
 
+## Unificación en un BUS
+
 ## TODO
 
 * Implementación III: Unificar el bus de 5 bits con las señales busy y done: bus de 7 bits: Datos de 4 bits + control de 3 bits  
