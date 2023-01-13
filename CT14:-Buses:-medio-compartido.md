@@ -321,6 +321,12 @@ En este vídeo de Youtube se muestra el funcionamiento del circuito
 
 ## Ejemplo 14: Dos Secuencias en los LEDs
 
+Si ahora queremos generar **dos secuencias diferentes en los LEDs**, activadas por los botones `SW1` y `SW2`, usamos un **bus** de 5 bits (4 bits de datos + 1 bit de write). La realimentación de la señal `done` la hacemos a través de la etiqueta correspondiente
+
+(Dibujo circuito)  
+
+(Vídeo youtube)  
+
 ## TODO
 
 * ¿Cómo hacemos para que dos productores compartan este controlador?. Vamos haciéndolo paso a paso
