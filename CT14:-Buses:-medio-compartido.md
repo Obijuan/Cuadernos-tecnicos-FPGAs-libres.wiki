@@ -230,6 +230,8 @@ Para **simplificar nuestros diseños**, una vez que los productores están **per
 
 Ahora se aprecia mucho mejor la estructura del circuito y el flujo de información
 
+## Ejemplo 10: UNIBUS: Compartiendo un registro. Implementación 4
+
 # Bus unidireccional con Feedback  
 
 ## TODO
