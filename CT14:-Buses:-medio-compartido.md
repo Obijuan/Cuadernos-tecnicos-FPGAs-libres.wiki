@@ -326,11 +326,21 @@ Si ahora queremos generar **dos secuencias diferentes en los LEDs**, activadas p
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-06.png)  
 
+Las secuencias están controaldas por una **máquina de contador** en cada productor. Su señal busy es la utilizada para el acceso al bus. Mientras la máquina 1 está activada, sus datos se inyectan en el bus
+
 En este **vídeo de Youtube** se muestra el funcionamiento
 
 [![Click to see the youtube video](http://img.youtube.com/vi/oElsDVqvz4o/0.jpg)](https://youtu.be/oElsDVqvz4o)
 
 ## Ejemplo 15: Dos secuencias en los LEDs. Implementación 2
+
+Este ejemplo es exactamente el mismo que el ejemplo 14 (y ocupa los mismos recursos), pero se ha **reestructurado**. Los productores 1 y 2 se han metido en sus bloques correspondientes y **las señales de feedbad** (busy y done) se han agrupado en un bus de 2 bits, que sale del controlador
+
+En otra parte del circuito, cuando se necesitan usar estas señales, se sacan directamente del bus de feedback
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-07.png)  
+
+Este ejemplo es un paso intermedio hacia el **bus con feecback** final
 
 ## TODO
 
