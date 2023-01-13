@@ -28,6 +28,7 @@ TODO
   * [Ejemplo 13: Secuencia en los LEDs](#ejemplo-13-secuencia-en-los-leds)  
   * [Ejemplo 14: Dos secuencias en los LEDs](#ejemplo-14-dos-secuencias-en-los-leds)  
   * [Ejemplo 15: Dos secuencias en los LEDs. Implementación 2](#ejemplo-15-dos-secuencias-en-los-leds-implementaci%C3%B3n-2)  
+  * [Unificación en un BUS](#unificaci%C3%B3n-en-un-bus)  
 
 # Introducción
 
