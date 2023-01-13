@@ -308,9 +308,16 @@ En este vídeo de youtube se muestra su funcionamiento
 
 ## Ejemplo 13: Secuencia en los LEDs
 
+Este es un ejemplo de utilización de la señal `done` del controlador falso para generar una secuencia de dos estados. Al apretar el pulsador `SW1` se escriben los valores `0x3` y `0xC` en el controlador (mostrándose en los LEDs)  
+
+En este circuito sólo hay 1 productor, por lo que no es necesario ningún bus
+
+(dibujo)  
+
+(Vídeo en Youtube)  
+
 ## TODO
 
-* Ejemplo: Crear un par de productores de ejemplo: Uno que envíe un dato constante. Otro que sea un contador. Mostrar una cuenta automática secuenciada por la señal done del fake-controller
 * ¿Cómo hacemos para que dos productores compartan este controlador?. Vamos haciéndolo paso a paso
 * Implementación I: Usar dos buses: buse de datos (D), de 4 bits y bus de control (C), de  bit. Para busy y done no hace falta bus
 * Implementación II: Unificar ambos buses en uno de 5 bits y repetir el ejemplo
