@@ -231,7 +231,17 @@ Para **simplificar nuestros diseños**, una vez que los productores están **per
 
 Ahora se aprecia mucho mejor la estructura del circuito y el flujo de información
 
+Esto es lo que se ha metido en el bloque **productor 1**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-12.png)  
+
 ## Ejemplo 10: UNIBUS: Compartiendo un registro. Implementación 4
+
+Para terminar esta sección, refinaremos nuestro ejemplo anterior un poco más: Crearemos bloques que incluyan el acceso al bus. De esta forma todo queda aún más compacto, y de un único vistazo sabemos lo que está ocurriendo: dos productores conectados en un bus que acceden a un registro
+
+(Dibujo)  
+
+(Mostrar interior de los nuevos bloques)  
 
 # Bus unidireccional con Feedback  
 
