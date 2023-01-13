@@ -241,11 +241,13 @@ El bloque **productor 2** es similar, pero cambiando el valor que se produce al 
 
 Para terminar esta sección, **refinaremos** nuestro ejemplo anterior un poco más: Crearemos **bloques que incluyan el acceso al bus**. De esta forma todo queda aún más compacto, y de un único vistazo sabemos lo que está ocurriendo: dos productores conectados en un bus que acceden a un registro
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-13.png)  
 
 Esto se hace típicamente en la **última fase**, cuando ya tenemos un diseño **muy estable** y que no requiera grandes cambios. En las etapas iniciales, cuando estamos **diseñando**, conviene no encapsular demasiado, porque todo está sometido a muchos cambios (tamaño del bus, salidas del productor, etc...)
 
-(Mostrar interior de los nuevos bloques)  
+Los nuevos bloques creados contienen el circuito del productor (que en este caso está encapuslado en el bloque productorx) y el bloque de **acceso al bus**. En esta figura vemos el productor 1:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-14.png)  
 
 # Bus unidireccional con Feedback  
 
