@@ -316,7 +316,7 @@ En este circuito sólo hay **1 productor**, por lo que **no es necesario ningún
 
 En este vídeo de Youtube se muestra el funcionamiento del circuito
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/ZgYiTlPU8W8/0.jpg)](https://www.youtube.com/watch?v=ZgYiTlPU8W8)
 
 ## TODO
 
