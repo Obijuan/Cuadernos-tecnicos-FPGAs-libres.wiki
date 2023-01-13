@@ -332,9 +332,6 @@ En este **vídeo de Youtube** se muestra el funcionamiento
 
 ## TODO
 
-* ¿Cómo hacemos para que dos productores compartan este controlador?. Vamos haciéndolo paso a paso
-* Implementación I: Usar dos buses: buse de datos (D), de 4 bits y bus de control (C), de  bit. Para busy y done no hace falta bus
-* Implementación II: Unificar ambos buses en uno de 5 bits y repetir el ejemplo
 * Implementación III: Unificar el bus de 5 bits con las señales busy y done: bus de 7 bits: Datos de 4 bits + control de 3 bits  
 * Ultimo ejemplo: Los productores se rehacen para acceder a este bus. Todo debe quedar muy limpio
 * Añadir algún ejemplo más, añadiendo más productores
