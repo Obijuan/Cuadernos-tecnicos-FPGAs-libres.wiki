@@ -271,6 +271,14 @@ Este bus de Feedback lo recolocamos al lado del otro. La figura es igual, pero a
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-17.png)  
 
+## Ejemplo 11: Controlador falso (Fake controller)
+
+Para hacer ejemplos en los siguientes apartados, primero vamos a construirnos un **controlador falso**, que simula a un periférico de escritura en los LEDs. La **interfaz de este controlador** es una entrada de datos de 4 bits (`data`) y una señal de escritura (`write`). Como salida tiene `busy`, `done` y el dato a mostrar en los LEDs
+
+El productor que lo quiere usar debe introducir por su entrada el **dato a escribir** y enviar un tic por `write`. El controlador espera **1 segundo** (simulando los cálculos internos y operaciones que debe realizar) y finalmente **muestra el valor en los LEDs** 
+
+En este ejemplo se ha construido el controlador y se prueba...
+
 
 ## TODO
 
