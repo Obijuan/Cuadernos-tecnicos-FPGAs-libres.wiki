@@ -323,7 +323,9 @@ En este vídeo de Youtube se muestra el funcionamiento del circuito
 
 Si ahora queremos generar **dos secuencias diferentes en los LEDs**, activadas por los botones `SW1` y `SW2`, usamos un **bus** de 5 bits (4 bits de datos + 1 bit de write). La realimentación de la señal `done` la hacemos a través de la etiqueta correspondiente
 
-(Dibujo circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-06.png)  
+
+En este **vídeo de Youtube** se muestra el funcionamiento
 
 (Vídeo youtube)  
 
