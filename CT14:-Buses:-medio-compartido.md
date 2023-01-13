@@ -286,8 +286,9 @@ El **tiempo del controlador** se ha establecido en **10 ciclos**, muy rápido, p
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-02.png)  
 
-(Escenario de pruebas)  
-(Describir cómo se prueba)  
+Este es el escenario de pruebas, con la tarjeta Alhammbra-II conectada al **analizador lógico**. Al apretar el pulsador `SW1` los LEDs 0 - 3 se encienden, y se hace la captura en el analizador
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-03.png) 
 
 ## TODO
 
