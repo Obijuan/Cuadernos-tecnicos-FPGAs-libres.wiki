@@ -290,6 +290,9 @@ Este es el escenario de pruebas, con la tarjeta Alhammbra-II conectada al **anal
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-03.png) 
 
+## Ejemplo 12: Controlador falso. Implementacion II  
+
+
 ## TODO
 
 * Crearmos un controlador falso: fake-controller que simula un controlador que hace un procesado y luego muestra dato en los leds
