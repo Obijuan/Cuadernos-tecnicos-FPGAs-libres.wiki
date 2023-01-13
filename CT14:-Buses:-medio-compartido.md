@@ -24,6 +24,7 @@ TODO
   * [Ejemplo 10: UNIBUS. Compartiendo un registro. Implementación 4](#ejemplo-10-unibus-compartiendo-un-registro-implementaci%C3%B3n-4)  
 * [Bus Unidireccional con Feedback](#bus-unidireccional-con-feedback)  
   * [Ejemplo 11: Controlador falso (Fake controller)](#ejemplo-11-controlador-falso-fake-controller)  
+  * [Ejemplo 12: Controlador falso. Implementación II](#ejemplo-12-controlador-falso-implementacion-ii)  
 
 # Introducción
 
