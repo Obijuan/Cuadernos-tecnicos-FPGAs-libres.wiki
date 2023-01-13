@@ -318,6 +318,8 @@ En este vídeo de Youtube se muestra el funcionamiento del circuito
 
 [![Click to see the youtube video](http://img.youtube.com/vi/ZgYiTlPU8W8/0.jpg)](https://www.youtube.com/watch?v=ZgYiTlPU8W8)
 
+## Ejemplo 14: Dos Secuencias en los LEDs
+
 ## TODO
 
 * ¿Cómo hacemos para que dos productores compartan este controlador?. Vamos haciéndolo paso a paso
