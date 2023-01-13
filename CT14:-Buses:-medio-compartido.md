@@ -19,7 +19,8 @@ TODO
   * [Bus de datos y bus de control](#bus-de-datos-y-bus-de-control)  
   * [Ejemplo 7: UNIBUS: Compartiendo un registro](#ejemplo-7-unibus-compartiendo-un-registro)  
   * [Bus con campos](#bus-con-campos)  
-  * [Ejemplo 8: UNIBUS: Compartiendo un registro. Implementación II](#ejemplo-8-unibus-compartiendo-un-registro-implementaci%C3%B3n-2)    
+  * [Ejemplo 8: UNIBUS: Compartiendo un registro. Implementación II](#ejemplo-8-unibus-compartiendo-un-registro-implementaci%C3%B3n-2)   
+  * [Ejemplo 9: UNIBUS. Copartiendo un registro. Implementación III](#ejemplo-9-unibus-compartiendo-un-registro-implementaci%C3%B3n-3)   
 * [Bus Unidireccional con Feedback](#bus-unidireccional-con-feedback)  
 
 # Introducción
