@@ -251,6 +251,27 @@ Los nuevos bloques creados contienen el circuito del productor (que en este caso
 
 # Bus unidireccional con Feedback  
 
+Los controladores tienen **señales de Feedback**, que típicamente son:
+* **Busy**: Indica el estado del controlador: Libre (ocioso) o Ocupando (en funcionamiento)  
+* **Done**: Tic que indica que ha finalizado la última operación
+
+Estas señales las necesitamos si queremos acceder al controlador en **bucle cerrado**. Por ejemplo, antes de enviar un dato, podemos comprobar la señal de `busy` para enviar el dato si ya está libre o esperar en caso de que esté ocupado. También podemos usar la señal de `done` para transferir un grupo de datos a la máxima velocidad que permite el controlador
+
+Las señales de Feedback se transmite por un bus en sentido contrario, que llamaremos **Bus de Feedback**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-15.png)  
+
+En realidad **es un bus muy simple** porque es de **sólo lectura**. Los productores NO escriben información en este bus, por lo que NO hay que tener elementos de acceso al bus
+
+Como **en Icestudio la información va de izquierda a derecha** (siempre), este bus lo describiremos utilizando un **par de etiquetas**: una para crear el bus y otra para generarlo en la parte izquierda:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-16.png)  
+
+Este bus de Feedback lo recolocamos al lado del otro. La figura es igual, pero ahora ambos buses están juntos:
+
+(Dibujo)
+
+
 ## TODO
 
 * La mayoría de las veces usamos controladores en bucle cerrado: hay que leer sus señles de busy/done. Hacer dibujo
