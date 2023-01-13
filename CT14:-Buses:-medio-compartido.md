@@ -277,12 +277,11 @@ Para hacer ejemplos en los siguientes apartados, primero vamos a construirnos un
 
 El productor que lo quiere usar debe introducir por su entrada el **dato a escribir** y enviar un tic por `write`. El controlador espera **1 segundo** (simulando los cálculos internos y operaciones que debe realizar) y finalmente **muestra el valor en los LEDs** 
 
-En este ejemplo se ha construido el controlador y se prueba...
+En este **ejemplo** se ha construido el controlador y se prueba con un circuito que escribe el valor `0xF` al apretar el pulsador `SW1`. La señal de `busy` se muestra por el **LED7**, y el controlador muestra el valor recibido en los **LEDs 0 - 3**
 
 
 ## TODO
 
-* La mayoría de las veces usamos controladores en bucle cerrado: hay que leer sus señles de busy/done. Hacer dibujo
 * Crearmos un controlador falso: fake-controller que simula un controlador que hace un procesado y luego muestra dato en los leds
 * Ejemplo: Crear fake-controller de 4-bits de datos más la señal de control (write)  
 * Ejemplo: Crear un par de productores de ejemplo: Uno que envíe un dato constante. Otro que sea un contador. Mostrar una cuenta automática secuenciada por la señal done del fake-controller
