@@ -27,6 +27,7 @@ TODO
   * [Ejemplo 12: Controlador falso. Implementación II](#ejemplo-12-controlador-falso-implementacion-ii)  
   * [Ejemplo 13: Secuencia en los LEDs](#ejemplo-13-secuencia-en-los-leds)  
   * [Ejemplo 14: Dos secuencias en los LEDs](#ejemplo-14-dos-secuencias-en-los-leds)  
+  * [Ejemplo 15: Dos secuencias en los LEDs. Implementación 2](#ejemplo-15-dos-secuencias-en-los-leds-implementaci%C3%B3n-2)  
 
 # Introducción
 
