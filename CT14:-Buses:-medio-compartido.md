@@ -276,10 +276,15 @@ Este bus de Feedback lo recolocamos al lado del otro. La figura es igual, pero a
 
 Para hacer ejemplos en los siguientes apartados, primero vamos a construirnos un **controlador falso**, que simula a un periférico de escritura en los LEDs. La **interfaz de este controlador** es una entrada de datos de 4 bits (`data`) y una señal de escritura (`write`). Como salida tiene `busy`, `done` y el dato a mostrar en los LEDs
 
-El productor que lo quiere usar debe introducir por su entrada el **dato a escribir** y enviar un tic por `write`. El controlador espera **1 segundo** (simulando los cálculos internos y operaciones que debe realizar) y finalmente **muestra el valor en los LEDs** 
+El productor que lo quiere usar debe introducir por su entrada el **dato a escribir** y enviar un tic por `write`. El controlador **espera un tiempo fijo** (simulando los cálculos internos y operaciones que debe realizar) y finalmente **muestra el valor en los LEDs** 
 
 En este **ejemplo** se ha construido el controlador y se prueba con un circuito que escribe el valor `0xF` al apretar el pulsador `SW1`. La señal de `busy` se muestra por el **LED7**, y el controlador muestra el valor recibido en los **LEDs 0 - 3**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-01.png)
+
+El **tiempo del controlador** se ha establecido en **10 ciclos**, muy rápido, para medirlo con el **analizador lógico** y entender mejor su temporización
+
+(Medida con el analizador lógico)  
 
 ## TODO
 
