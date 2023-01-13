@@ -345,9 +345,21 @@ Este ejemplo es un paso intermedio hacia el **bus con feecback** final
 
 ## Unificación en un BUS
 
-* Dibujo genérico  
-* Lectura del bus: Split  
-* Nuevo elemento de acceso al bus: introduce datos + control en parte superior, feedback en inferior
+El bus con los datos y el control **se puede unificar** con el bus de feedback para simplificar los bloques de los productores y la arquitectura en general
+
+**NOTA**: Se puede unificar, pero no es obligatorio. En algunos circuitos puede interesar dejarlos por separado. Esto es decisión del diseñador
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-08.png)  
+
+En caso de realizarse la unificación, situaremos las **lineas de feedback** en **los bits de menor peso del Bus**. A este bus unificado lo denominamos **BUSF** (Bus con Feedback)
+
+El **componente de acceso al bus** ahora es ligeramente diferente porque los productores sólo acceden en escritura a los bits de dato y control, pero NO a los de Feedback (que sólo los escribe el controlador).
+
+Para leer las señales de Feedback del bus, utilizamos un **bloque Split**, que obtiene el bus de datos + control por un lado, y los las líneas de feedback por el otro 
+
+Para fijas las ideas, vamos a trabajar con el ejemplo 15, en el que tenemos **4 bits de datos**, **1-bit de control** y **2 bits de feedback**. En total necesitamos un **bus de 7-bits** 
+
+
 
 ## TODO
 
