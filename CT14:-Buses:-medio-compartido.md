@@ -345,6 +345,10 @@ Este ejemplo es un paso intermedio hacia el **bus con feecback** final
 
 ## Unificación en un BUS
 
+* Dibujo genérico  
+* Lectura del bus: Split  
+* Nuevo elemento de acceso al bus: introduce datos + control en parte superior, feedback en inferior
+
 ## TODO
 
 * Implementación III: Unificar el bus de 5 bits con las señales busy y done: bus de 7 bits: Datos de 4 bits + control de 3 bits  
