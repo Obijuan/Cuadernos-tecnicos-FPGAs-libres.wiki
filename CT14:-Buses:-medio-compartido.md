@@ -327,7 +327,8 @@ Si ahora queremos generar **dos secuencias diferentes en los LEDs**, activadas p
 
 En este **vídeo de Youtube** se muestra el funcionamiento
 
-(Vídeo youtube)  
+[![Click to see the youtube video](http://img.youtube.com/vi/oElsDVqvz4o/0.jpg)](https://youtu.be/oElsDVqvz4o)
+
 
 ## TODO
 
