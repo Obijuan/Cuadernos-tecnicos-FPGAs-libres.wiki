@@ -269,7 +269,7 @@ Como **en Icestudio la información va de izquierda a derecha** (siempre), este 
 
 Este bus de Feedback lo recolocamos al lado del otro. La figura es igual, pero ahora ambos buses están juntos:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-17.png)  
 
 
 ## TODO
