@@ -226,7 +226,7 @@ Los dos productores agrupan el dato y la señal de `load`, usando un bloque **jo
 
 Para **simplificar nuestros diseños**, una vez que los productores están **perfectamente definidos** y funcionando, los podemos agrupar en sus respectivos bloques. Este ejemplo es exactamente el mismo que los dos anteriores, pero con los productores encapsulados
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-11.png)  
 
 Ahora se aprecia mucho mejor la estructura del circuito y el flujo de información
 
