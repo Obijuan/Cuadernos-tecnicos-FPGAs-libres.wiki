@@ -377,6 +377,18 @@ Para **leer los campos del BUSF** se utilizan bloques **Split** en cascada. En l
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-10.png)  
 
+## Acceso al BUSF
+
+Los productores escriben en el BUSF pero SÓLO en el bus de campos, y deben dejar intactas las señales de Feedback. Por ello, el circito de acceso primero debe obtener el bus de campos (mediante un bloque Split), inyectar el valor en ese bus (dato + control) y volver a reconstruir el bus con las señales de feedback originales
+
+Para el ejemplo que estamos construyendo, así es cómo se realiza:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-11.png)  
+
+Como esto hay que hacerlo para todos los productores que accedan al bus, conviene agruparlo en **un nuevo bloque de acceso**, que llamaremos **BUSF-access**. El bloque de este ejemplo es **BUSF-access-7-5**: Acceso a un BUSF de tamaño 7 bits, de los cuales 5bits se corresponden con el bus de campos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-12.png)  
+
 ## TODO
 
 * Implementación III: Unificar el bus de 5 bits con las señales busy y done: bus de 7 bits: Datos de 4 bits + control de 3 bits  
