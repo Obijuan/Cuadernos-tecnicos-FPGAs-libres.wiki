@@ -362,13 +362,19 @@ Para fijas las ideas, vamos a trabajar con el ejemplo 15, en el que tenemos **4 
 
 ## Generación del BUSF
 
-En los buses unidireccionales normales, el bus se crea en la izquierda, con un valor por defecto. En el caso del **BUSF** el bus lo crea el controlador. Se pone el **valor por defecto** en el **bus de datos** y de **control**, y se agrupan las señales de feedback. Todo ello se agrupa para formar el bus comple
+En los buses unidireccionales normales, el bus se crea en la izquierda, con un valor por defecto. En el caso del **BUSF** el bus lo crea el controlador. Se pone el **valor por defecto** en el **bus de datos** y de **control**, y se agrupan las señales de feedback. Todo ello se agrupa para formar el bus completo. Las agrpaciones se hacen usando bloques **Join**
 
 En esta figura se muestra un ejemplo de construcción del BUSF de 7-bits
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-09.png) 
 
-Esta construcción se hace en el **controlador ampliado**, que incluye el controlador normarl junto con los elementos necesarios para la creación del BUSF 
+Esta construcción se hace en el **controlador ampliado**, que incluye el controlador normal junto con los elementos necesarios para la creación del BUSF 
+
+## Lectura de los campos del BUSF
+
+Para **leer los campos del BUSF** se utilizan bloques **Split** en cascada. En la primera etapa se extraen los **sub-buses** de feedback y de campos. En una segunda etapa se extraen los **campos individuales**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-10.png)  
 
 ## TODO
 
