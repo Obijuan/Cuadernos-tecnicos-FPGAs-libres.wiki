@@ -366,7 +366,9 @@ En los buses unidireccionales normales, el bus se crea en la izquierda, con un v
 
 En esta figura se muestra un ejemplo de construcción del BUSF de 7-bits
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-09.png) 
+
+Esta construcción se hace en el **controlador ampliado**, que incluye el controlador normarl junto con los elementos necesarios para la creación del BUSF 
 
 ## TODO
 
