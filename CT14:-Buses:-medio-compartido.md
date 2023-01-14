@@ -33,6 +33,7 @@ TODO
     * [Lectura de los campos del BUSF](#lectura-de-los-campos-del-busf)  
     * [Acceso al BUSF](#acceso-al-busf)  
     * [Controlador ampliado](#controlador-ampliado)  
+  * [Ejemplo 16: Dos secuencias en los LEDs. Implementación 3](#ejemplo-16-dos-secuencias-en-los-leds-implementaci%C3%B3n-3)  
 
 # Introducción
 
