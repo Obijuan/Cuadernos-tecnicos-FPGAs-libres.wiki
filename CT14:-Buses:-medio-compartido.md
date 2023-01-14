@@ -393,6 +393,16 @@ Como esto hay que hacerlo para todos los productores que accedan al bus, convien
 
 ## Controlador Ampliado
 
+Por último, el controlador hay que envolverlo con el cableado necesario para **extraer** las señales de datos y control, y por **agrupar** sus salidas para crear el BUSF (como hemos visto en apartados anteriores)
+
+Para el ejemplo que estamos trabajando, la **implementación del controlador ampliado** es la mostrada en esta figura:
+
+(Dibujo)  
+
+Y así es como queda el nuevo bloque:  
+
+(Dibujo)  
+
 ## TODO
 
 * Implementación III: Unificar el bus de 5 bits con las señales busy y done: bus de 7 bits: Datos de 4 bits + control de 3 bits  
