@@ -417,10 +417,14 @@ La ventaja de este bus unificado es que ahora los productores los podemos amplia
 
 ## Ejemplo 17: Dos secuencias en los LEDs. Implementación 4
 
+Este es el ejemplo final, en el que se usa un BUS Único de 7-bits para conectar los dos productores al Controlador, y que ambos productores puedan leer las señales de Feedback del controlador a través del mismo bus
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-16.png)  
+
+# Bus Bidireccional
+
 ## TODO
 
 
-* Ultimo ejemplo: Los productores se rehacen para acceder a este bus. Todo debe quedar muy limpio
-* Añadir algún ejemplo más, añadiendo más productores
 
 
