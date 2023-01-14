@@ -34,6 +34,7 @@ TODO
     * [Acceso al BUSF](#acceso-al-busf)  
     * [Controlador ampliado](#controlador-ampliado)  
   * [Ejemplo 16: Dos secuencias en los LEDs. Implementación 3](#ejemplo-16-dos-secuencias-en-los-leds-implementaci%C3%B3n-3)  
+  * [Ejemplo 17: Dos secuencias en los LEDs. Implementación 4](#ejemplo-17-dos-secuencias-en-los-leds-implementaci%C3%B3n-4)  
 
 # Introducción
 
