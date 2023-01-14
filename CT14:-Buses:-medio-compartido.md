@@ -408,6 +408,14 @@ Ahora ya resulta muy sencillo **utilizardo con el BUSF**, y conectar diferentes 
 
 ## Ejemplo 16: Dos secuencias en los LEDs. Implementación 3
 
+Así es como queda el ejemplo de las dos secuencias cuando usamos un BUSF unificado, con un controlador ampliado
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-15.png)
+
+La ventaja de este bus unificado es que ahora los productores los podemos ampliar para que se conecten directamente, simplificando todavía más los diseños, como vemos en el siguiente ejemplo
+
+## Ejemplo 17: Dos secuencias en los LEDs. Implementación 4
+
 ## TODO
 
 
