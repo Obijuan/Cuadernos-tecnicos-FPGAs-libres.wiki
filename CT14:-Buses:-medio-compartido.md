@@ -397,15 +397,19 @@ Por último, el controlador hay que envolverlo con el cableado necesario para **
 
 Para el ejemplo que estamos trabajando, la **implementación del controlador ampliado** es la mostrada en esta figura:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-13.png)  
 
 Y así es como queda el nuevo bloque:  
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-14.png)  
+
+Ahora ya resulta muy sencillo utilizando con el BUSF, y conectar diferentes productores, como veremos en le siguiente ejemplo
+
+## Ejemplo 16: Dos secuencias en los LEDs. Implementación 3
 
 ## TODO
 
-* Implementación III: Unificar el bus de 5 bits con las señales busy y done: bus de 7 bits: Datos de 4 bits + control de 3 bits  
+
 * Ultimo ejemplo: Los productores se rehacen para acceder a este bus. Todo debe quedar muy limpio
 * Añadir algún ejemplo más, añadiendo más productores
 
