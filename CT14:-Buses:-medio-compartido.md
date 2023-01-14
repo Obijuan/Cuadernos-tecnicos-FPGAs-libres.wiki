@@ -404,7 +404,7 @@ Y así es como queda el nuevo bloque:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-14.png)  
 
-Ahora ya resulta muy sencillo utilizando con el BUSF, y conectar diferentes productores, como veremos en le siguiente ejemplo
+Ahora ya resulta muy sencillo **utilizardo con el BUSF**, y conectar diferentes productores, como veremos en le siguiente ejemplo
 
 ## Ejemplo 16: Dos secuencias en los LEDs. Implementación 3
 
