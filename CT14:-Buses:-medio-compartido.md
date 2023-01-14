@@ -390,6 +390,8 @@ Como esto hay que hacerlo para todos los productores que accedan al bus, convien
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-12.png)  
 
+## Controlador Ampliado
+
 ## TODO
 
 * Implementación III: Unificar el bus de 5 bits con las señales busy y done: bus de 7 bits: Datos de 4 bits + control de 3 bits  
