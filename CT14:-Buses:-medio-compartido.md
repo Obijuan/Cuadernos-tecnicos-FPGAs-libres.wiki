@@ -466,7 +466,7 @@ Lo que tenemos ahora es en realidad un **Bus unidireccional** como los que hemos
 
 ## TODO
 
-* Ejemplo con 2 registros de 2 bits
+* Ejemplo 18: Transferencia entre 2 registros de 2 bits en un bus bidireccional
 
 
 
