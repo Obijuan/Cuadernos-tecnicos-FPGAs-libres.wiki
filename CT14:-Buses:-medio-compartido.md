@@ -37,6 +37,7 @@ TODO
   * [Ejemplo 17: Dos secuencias en los LEDs. Implementación 4](#ejemplo-17-dos-secuencias-en-los-leds-implementaci%C3%B3n-4) 
 * [Bus bidireccional](#bus-bidireccional)  
   * [Bus unidireccional equivalente](#bus-unidireccional-equivalente)  
+  * []()  
 
 # Introducción
 
@@ -477,7 +478,7 @@ Para entender bien los detalles, vamos a partir de un **circuito** en el que hay
 
 El **esquema general** sería el siguiente:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-09.png)  
 
 ## TODO
 
