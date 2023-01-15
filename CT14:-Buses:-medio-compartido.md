@@ -452,7 +452,9 @@ Observamos que en el bus hay **dos segmentos diferenciados**. El **segmento supe
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-06.png)  
 
+Seguimos refinando el modelo. Ahora añadimos el **valor por defecto del Bus**, que típicamente es de **0**, y además **separamos los dos segmentos** mediante **una etiqueta**, de manera que ahora ambos apuntan hacia la derecha (pero sigue siendo el mismo bus)  
 
+(Dibujo)  
 
 ## TODO
 
