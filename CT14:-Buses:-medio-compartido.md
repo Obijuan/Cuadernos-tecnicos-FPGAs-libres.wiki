@@ -39,6 +39,7 @@ TODO
   * [Bus unidireccional equivalente](#bus-unidireccional-equivalente)  
   * [Caso de estudio: Dos registros conectados en Bus](#caso-de-estudio-dos-registros-conectados-en-bus)   
   * [Ejemplo 18: Transferencias entre 2 registros](#ejemplo-18-transferencias-entre-2-registros)  
+  * [Bus bidireccional unificado](#bus-bidireccional-unificado)  
 
 # Introducción
 
