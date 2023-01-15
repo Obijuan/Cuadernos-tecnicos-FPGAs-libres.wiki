@@ -430,9 +430,9 @@ En esta figura mostramos el **esquema general**, usando tres unidades de ejemplo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-01.png)  
 
-Así, por ejemplo, la unidad 1 podría enviar información a la unidad 3 (U1->U3)  
+Así, por ejemplo, la unidad 1 podría enviar información a la unidad 3 (U1->U3), o a la inversa (U3->U1), o bien la Unidad 2 enviar datos a la Unidad 1 (U2->U1), o la unidad 3 a la unidad 2 (U3->U2), etc...  
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-02.png)  
 
 ## TODO
 
