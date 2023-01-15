@@ -438,6 +438,16 @@ Vamos a ir **refinando el modelo**, incorporando detalles. Las unidades son circ
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-03.png)  
 
+En este tipo de buses, las señales eléctricas se propagan en ambas direcciones. Así, si la unidad 2 escribe en el bus, la señal se propaga hacia la derecha y hacia la izquierda, inundando el bus
+
+Sin embargo, en las **FPGAs** y en el **interior de los chips**, los **cables** llevan la **información sólo en una dirección**. El dibujo anterior lo podemos reorganizar para que la información sólo fluja en una dirección. Basta con alargar el bus y curvarlo para pasar por la zona inferior de las unidades. Y desde ahí tirar los **cables de lectura**
+
+(dibujo)  
+
+Este esquema es totalmente equivalente al anterior, pero con cables que llevan la información en una dirección. Cada unidad puede transferir datos a cualquiera de las otras, con independencia de su situación en el bus, como se muestra en este ejemplo
+
+
+
 ## TODO
 
 
