@@ -501,7 +501,11 @@ La generación de las **microórdenes** la realiza un controlador especializado 
 
 ## Ejemplo 18: Transferencias entre 2 registros
 
+En este ejemplo materializamos las ideas presentadas en el apartado anterior. Conectamos ambos registros a través de un **BUS BIDIRECCIONAL**. Los registros R1 y R2 están inicializados con lso valores 1 y 2 respectivamente. Su salidas, además, están conectadas a los LEDs para poder comprobar sus valores
 
+Al apretar el pulsador `SW1` se realiza la transferencia **R2->R1** y al apretar `SW2` la transferencia `R1->R2`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-11.png)  
 
 ## TODO
 
