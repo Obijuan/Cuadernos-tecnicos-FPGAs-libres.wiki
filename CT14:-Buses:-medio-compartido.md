@@ -434,9 +434,9 @@ Así, por ejemplo, la unidad 1 podría enviar información a la unidad 3 (U1->U3
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-02.png)  
 
-Vamos a ir **refinando el modelo**, incorporando detalles. Las unidades son circuitos normales, que tienen patas diferentes para las entradas y las salidas. Así, por ejemplo, un registro de 2 bits tiene 2 bits de salida (salida q), y dos bits de entrada de datos (entrada d). En nuestro modelo esto lo representamos mediante flechas separadas. Todos los cables tienen una anchura de **D bits**, siendo D el tamaño del bus  
+Vamos a ir **refinando el modelo**, incorporando detalles. Las unidades son circuitos normales, que tienen patas diferentes para las entradas y las salidas. Así, por ejemplo, un registro de 2 bits tiene 2 bits de salida (salida q), y dos bits de entrada de datos (entrada d). En nuestro modelo esto lo representamos mediante flechas separadas. Todos los cables tienen una anchura de **D bits**, siendo D el **tamaño del bus**  
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-03.png)  
 
 ## TODO
 
