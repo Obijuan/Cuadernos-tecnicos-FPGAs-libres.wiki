@@ -480,10 +480,21 @@ El **esquema general** sería el siguiente:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-09.png)  
 
-Ahora lo convertimos en el bus unidireccional equivalente, y añadimos los detalles de todas las señales
+Ahora lo convertimos en el **bus unidireccional equivalente**, y añadimos los detalles de todas las señales
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-10.png)  
 
+Tenemos **4 señales de control** o **microórdenes**:
+
+* `ld1` : Cargar el registro R1 con el valor disponible en el Bus (lectura)
+* `ld2` : Cargar el registro R2 con el valor disponible en el Bus (lectura)
+* `oe1` : Volcar el registro R1 al Bus (escritura)  
+* `oe2` : volcar el registro R2 al Bus (escritura)  
+
+Activando correctamente estas **microórdenes** se realizan las **transferencia de información** del registro R1 al R2 (R1->R2) o bien del R2 al R1 (R2->R1)
+
+* **Transferencia R1->R2**: Hay que activar `oe1` y `l2`. El resto de señales deben estar a cero (oe2=0, l1=0)  
+* **Transferencia R2->R1**: Hay que activar `oe2` y `l1`. El resto de señales deben estar a cero (oe1=0, l2=0)
 
 ## TODO
 
