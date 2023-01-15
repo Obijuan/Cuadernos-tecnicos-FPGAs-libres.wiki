@@ -442,11 +442,11 @@ En este tipo de buses, las señales eléctricas se propagan en ambas direcciones
 
 Sin embargo, en las **FPGAs** y en el **interior de los chips**, los **cables** llevan la **información sólo en una dirección**. El dibujo anterior lo podemos reorganizar para que la información sólo fluja en una dirección. Basta con alargar el bus y curvarlo para pasar por la zona inferior de las unidades. Y desde ahí tirar los **cables de lectura**
 
-(dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-04.png)  
 
-Este esquema es totalmente equivalente al anterior, pero con cables que llevan la información en una dirección. Cada unidad puede transferir datos a cualquiera de las otras, con independencia de su situación en el bus, como se muestra en este ejemplo
+Este esquema es **totalmente equivalente** al anterior, pero con **cables que llevan la información en una dirección**. Cada unidad puede transferir datos a cualquiera de las otras, con independencia de su situación en el bus, como se muestra en este ejemplo
 
-
+(Dibujo)  
 
 ## TODO
 
