@@ -471,6 +471,14 @@ El segmento del bus de lectura lo podemos sustituir por la etiqueta, en vez de d
 
 Lo que tenemos ahora es en realidad un **Bus unidireccional** como los que hemos utilizado hasta ahora. El recurso compartido es la etiqueta **BUS**, que hace que la información llege a todos los consumidores (que son los propios productores). Pero a todos los efecto es bus general es similar al unidireccional. Los bloques de acceso al bus que usamos **son los mismos** que para los buses bidireccionales
 
+## Caso de estudio: Dos registros conectados en bus  
+
+Para entender bien los detalles, vamos a partir de un **circuito** en el que hay **dos registros de 2 bits** conectados mediante un bus general (unidireccional). El ejemplo se podría hacer con más registros, pero utilizaremos sólo 2 para simplicar la explicación. Llamaremos a cada unidad con el registro **R1** y **R2** respectivamente
+
+El **esquema general** sería el siguiente:
+
+(Dibujo)  
+
 ## TODO
 
 * Ejemplo 18: Transferencia entre 2 registros de 2 bits en un bus bidireccional
