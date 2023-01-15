@@ -424,11 +424,15 @@ Este es el ejemplo final, en el que se usa un BUS Único de 7-bits para conectar
 
 # Bus Bidireccional
 
-El **caso más general** de bus es cuando hay **varias unidades** que pueden **intercambiar datos entre ellas**. Todas ellas hacen de productores y de consumidores, pudiendo escribir en el bus y leer de el
+El **caso más general** de bus es cuando hay **varias unidades** que pueden **intercambiar datos entre ellas**. Todas ellas hacen de productores y de consumidores, pudiendo escribir en el bus y leer de él
 
 En esta figura mostramos el **esquema general**, usando tres unidades de ejemplo, pero podría haber muchas más  
 
-(Dibujo)   
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-01.png)  
+
+Así, por ejemplo, la unidad 1 podría enviar información a la unidad 3 (U1->U3)  
+
+(Dibujo)  
 
 ## TODO
 
