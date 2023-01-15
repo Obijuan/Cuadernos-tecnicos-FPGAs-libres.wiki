@@ -496,9 +496,14 @@ Activando correctamente estas **microórdenes** se realizan las **transferencia 
 * **Transferencia R1->R2**: Hay que activar `oe1` y `l2`. El resto de señales deben estar a cero (oe2=0, l1=0)  
 * **Transferencia R2->R1**: Hay que activar `oe2` y `l1`. El resto de señales deben estar a cero (oe1=0, l2=0)
 
+La generación de las **microórdenes** la realiza un controlador especializado (lo que en las CPUs se conoce como Unidad de Control). Nosotros las generaremos manualmente, utilizando pulsadores
+
+## Ejemplo 18: Transferencias entre 2 registros
+
+
+
 ## TODO
 
-* Ejemplo 18: Transferencia entre 2 registros de 2 bits en un bus bidireccional
 
 
 
