@@ -448,7 +448,9 @@ Este esquema es **totalmente equivalente** al anterior, pero con **cables que ll
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-05.png)
 
+Observamos que en el bus hay **dos segmentos diferenciados**. El **segmento superior** es donde se realizan las **escrituras**. Los cables de salida de las unidades se conectan en la parte superior. El **segmento inferior** es donde se conecta los cables de lectura del bus
 
+(Dibujo)  
 
 ## TODO
 
