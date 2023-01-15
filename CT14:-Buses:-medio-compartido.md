@@ -458,8 +458,15 @@ Seguimos refinando el modelo. Ahora añadimos el **valor por defecto del Bus**, 
 
 Este circuito sigue siendo **totalmente equivalente** a los anteriores: Todas las unidades se pueden comunicar con todas
 
+El segmento del bus de lectura lo podemos sustituir por la etiqueta, en vez de dibujarlo como un bus. En los cables de escritura utilizamos un bloque de acceso al medio para la escritura de la información. Obtenemos el siguiente esquema **equivalente**, que incluye más detalles
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-08.png)  
+
+Lo que tenemos ahora es en realidad un **Bus unidireccional** como los que hemos utilizado hasta ahora. El recurso compartido es la etiqueta **BUS**, que hace que la información llege a todos los consumidores (que son los propios productores). Pero a todos los efecto es bus general es similar al unidireccional. Los bloques de acceso al bus que usamos **son los mismos** que para los buses bidireccionales
+
 ## TODO
 
+* Ejemplo con 2 registros de 2 bits
 
 
 
