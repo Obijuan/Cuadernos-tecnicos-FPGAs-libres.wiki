@@ -37,7 +37,7 @@ TODO
   * [Ejemplo 17: Dos secuencias en los LEDs. Implementación 4](#ejemplo-17-dos-secuencias-en-los-leds-implementaci%C3%B3n-4) 
 * [Bus bidireccional](#bus-bidireccional)  
   * [Bus unidireccional equivalente](#bus-unidireccional-equivalente)  
-  * []()  
+  * [Caso de estudio: Dos registros conectados en Bus](#caso-de-estudio-dos-registros-conectados-en-bus)   
 
 # Introducción
 
