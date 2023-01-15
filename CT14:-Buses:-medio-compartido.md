@@ -446,7 +446,9 @@ Sin embargo, en las **FPGAs** y en el **interior de los chips**, los **cables** 
 
 Este esquema es **totalmente equivalente** al anterior, pero con **cables que llevan la información en una dirección**. Cada unidad puede transferir datos a cualquiera de las otras, con independencia de su situación en el bus, como se muestra en este ejemplo
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-05.png)
+
+
 
 ## TODO
 
