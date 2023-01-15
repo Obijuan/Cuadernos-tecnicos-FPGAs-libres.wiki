@@ -507,6 +507,16 @@ Al apretar el pulsador `SW1` se realiza la transferencia **R2->R1** y al apretar
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-11.png)  
 
+## Bus bidireccional UNIFICADO
+
+El bus bidireccional en realidad está formado por **dos partes**: el **segmento de escritura**, que funciona igual que un bus unidireccional, y el **segmento de lectura**, para el que utilizamos la **etiqueta del BUS**.
+
+(Dibujo)  
+
+Esto es suficiente para utilzar este bus en nuestro diseños. PERO en ocasiones, cuando la complejidad de los diseños es alta y queremos hacerlo más modular y legible, es posible crear un **BUS UNIFICADO** que incluya en paralelo tanto el segmento de escritura como el de lectura. Esto tiene la ventaja de que podemos crear módulos que se conectan directamente al BUS (sin tener que introducirles la etiqueta del bus como entrada)
+
+Si nuestro bus es de **D** bits, cada segmento tiene **D** bits. Construimos un nuevo bus agrupando los dos segmentos, por lo que tendrá un tamaño de **2*D bits** 
+
 ## TODO
 
 
