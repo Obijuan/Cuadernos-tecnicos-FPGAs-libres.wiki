@@ -480,6 +480,11 @@ El **esquema general** sería el siguiente:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-09.png)  
 
+Ahora lo convertimos en el bus unidireccional equivalente, y añadimos los detalles de todas las señales
+
+(Dibujo)  
+
+
 ## TODO
 
 * Ejemplo 18: Transferencia entre 2 registros de 2 bits en un bus bidireccional
