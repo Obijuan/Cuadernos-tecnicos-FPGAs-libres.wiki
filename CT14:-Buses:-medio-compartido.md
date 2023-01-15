@@ -434,7 +434,13 @@ Así, por ejemplo, la unidad 1 podría enviar información a la unidad 3 (U1->U3
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-02.png)  
 
-Vamos a ir **refinando el modelo**, incorporando detalles. Las unidades son circuitos normales, que tienen patas diferentes para las entradas y las salidas. Así, por ejemplo, un registro de 2 bits tiene 2 bits de salida (salida q), y dos bits de entrada de datos (entrada d). En nuestro modelo esto lo representamos mediante flechas separadas. Todos los cables tienen una anchura de **D bits**, siendo D el **tamaño del bus**  
+## Bus UNIDIRECCIONAL equivalente
+
+El **bus bidireccional es equivalente a uno UNIDIRECCIONAL**, como el primero que vimos, pero con información adicional de lectura (por medio de una etiqueta). La clave está en **dividir el bus en dos segmentos**: uno donde las unidades hacen la **escritura** y otro donde hacen la **lectura**
+
+Vamos a ir **refinando el modelo** general, incorporando detalles progresivamente, hasta llegar a obtener un bus equivalente Unidimensional
+
+Las **unidades** son **circuitos normales**, que tienen patas diferentes para las entradas y las salidas. Así, por ejemplo, un registro de 2 bits tiene 2 bits de salida (salida q), y dos bits de entrada de datos (entrada d). En nuestro modelo esto lo representamos mediante flechas separadas. Todos los cables tienen una anchura de **D bits**, siendo D el **tamaño del bus**  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-03.png)  
 
