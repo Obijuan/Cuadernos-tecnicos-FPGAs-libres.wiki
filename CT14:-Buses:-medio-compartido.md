@@ -510,7 +510,9 @@ Al apretar el pulsador `SW1` se realiza la transferencia **R2->R1** y al apretar
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-11.png)  
 
-TODO: Video en youtube...
+En este **vídeo de Youtube** se muestra su funcionamiento
+
+[![Click to see the youtube video](http://img.youtube.com/vi/8UKQFpfuXJM)/0.jpg)](https://www.youtube.com/watch?v=8UKQFpfuXJM)
 
 ## Bus bidireccional UNIFICADO
 
