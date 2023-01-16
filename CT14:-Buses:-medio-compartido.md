@@ -509,6 +509,8 @@ Al apretar el pulsador `SW1` se realiza la transferencia **R2->R1** y al apretar
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-11.png)  
 
+TODO: Video en youtube...
+
 ## Bus bidireccional UNIFICADO
 
 El bus bidireccional en realidad está formado por **dos partes**: el **segmento de escritura**, que funciona igual que un bus unidireccional, y el **segmento de lectura**, para el que utilizamos la **etiqueta del BUS**.
@@ -533,10 +535,15 @@ Este es el esquema del nuevo bloque de acceso al bus bidireccional. Recibe un bu
 
 ## Ejemplo 19: Transferencia entre dos registros. Implementación 2  
 
+Este es el mismo ejemplo que el 18: pero utilizando un bus unificado. Con este bus los registros ya se pueden encapsular en sus bloques correspondientes: `R1` y `R2`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-16.png)  
 
 
 ## TODO
-
+* Mostrar implementación bloque NEW
+* Mostrar implementación bloque de acceso  
+* Mostrar implementación registro R1  
 
 
 
