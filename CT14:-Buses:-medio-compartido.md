@@ -40,6 +40,7 @@ TODO
   * [Caso de estudio: Dos registros conectados en Bus](#caso-de-estudio-dos-registros-conectados-en-bus)   
   * [Ejemplo 18: Transferencias entre 2 registros](#ejemplo-18-transferencias-entre-2-registros)  
   * [Bus bidireccional unificado](#bus-bidireccional-unificado)  
+  * [Ejemplo 19: Transferencia entre dos registros. Implementación II](#ejemplo-19-transferencia-entre-dos-registros-implementaci%C3%B3n-2)  
 
 # Introducción
 
