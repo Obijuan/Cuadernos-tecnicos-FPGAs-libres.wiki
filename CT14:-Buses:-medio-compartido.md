@@ -520,6 +520,8 @@ Si nuestro bus es de **D** bits, cada segmento tiene **D** bits. Construimos un 
 
 Para realizar este conexionado, además del valor por defecto, necesitamos incluir un bloque especial para **Crear el bus unificado**. Los **bloques de acceso** también son especiales, ya que sólo escriben en el segmento de escritura (D bits). Este es el esquema:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-13.png)  
+
 
 
 ## TODO
