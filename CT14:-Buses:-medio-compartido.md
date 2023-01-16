@@ -530,6 +530,10 @@ Este es el esquema del nuevo bloque de acceso al bus bidireccional. Recibe un bu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-15.png)  
 
+## Ejemplo 19: Transferencia entre dos registros. Implementación 2  
+
+
+
 ## TODO
 
 
