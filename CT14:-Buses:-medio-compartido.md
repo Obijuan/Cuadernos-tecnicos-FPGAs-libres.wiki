@@ -522,7 +522,9 @@ Para realizar este conexionado, además del valor por defecto, necesitamos inclu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-13.png)  
 
+En esta figura se muestran los detalles del **bloque de creación del bus**. El **segmento de escritura** va por los **bits de mayor peso**, y el **de lectura** por los **bits de menor peso**.  El bloque primero separa los dos segmentos recibidos por la etiqueta. El que llega de escritura se conecta con el de lectura y se envía por el Bus. El de escritura se crea con el valor por defecto de **0**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-14.png)  
 
 ## TODO
 
