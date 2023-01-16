@@ -539,11 +539,19 @@ Este es el mismo ejemplo que el 18: pero utilizando un bus unificado. Con este b
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-16.png)  
 
+Esta es la implementación del bloque **New Bus**:  
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-17.png)  
+
+Y esta es la implementación del bloque `R1`:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-18.png)  
+
+
 
 ## TODO
-* Mostrar implementación bloque NEW
 * Mostrar implementación bloque de acceso  
-* Mostrar implementación registro R1  
+
 
 
 
