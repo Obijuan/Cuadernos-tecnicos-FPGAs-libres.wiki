@@ -547,10 +547,13 @@ Y esta es la implementación del bloque `R1`:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-18.png)  
 
+Y por último, esta es la implementación del bloque de **acceso al bus bidireccional**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-19.png)  
+
+# Conclusiones
 
 
-## TODO
-* Mostrar implementación bloque de acceso  
 
 
 
