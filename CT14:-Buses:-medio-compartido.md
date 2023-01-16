@@ -512,7 +512,7 @@ Al apretar el pulsador `SW1` se realiza la transferencia **R2->R1** y al apretar
 
 En este **vídeo de Youtube** se muestra su funcionamiento
 
-[![Click to see the youtube video](http://img.youtube.com/vi/8UKQFpfuXJM)/0.jpg)](https://www.youtube.com/watch?v=8UKQFpfuXJM)
+[![Click to see the youtube video](http://img.youtube.com/vi/8UKQFpfuXJM/0.jpg)](https://www.youtube.com/watch?v=8UKQFpfuXJM)
 
 ## Bus bidireccional UNIFICADO
 
