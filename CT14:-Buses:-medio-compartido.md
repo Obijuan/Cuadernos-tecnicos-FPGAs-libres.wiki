@@ -132,15 +132,11 @@ Esta estructura tiene **otra ventaja**: es **escalable**. Si ahora quisiéramos 
 
 # Clasificación de los buses
 
-TODO
-
 Los buses que vamos a ver en este cuaderno técnicos los clasificamos de la siguiente forma:
 
 * **Bus unidireccional**
 * **Bus unidireccional con Feedback**
-* **Bus unidireccional con control**: Señal especial para capturar el bus
 * **Bus bidireccional**
-  * Con y sin control
 
 # Bus unidireccional
 
