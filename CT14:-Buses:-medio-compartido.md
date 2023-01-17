@@ -48,6 +48,11 @@ Todos los ejemplos se han probado con **Icestudio 0.10-rc1**. Usa esta versión 
   * [Bus bidireccional unificado](#bus-bidireccional-unificado)  
   * [Ejemplo 19: Transferencia entre dos registros. Implementación II](#ejemplo-19-transferencia-entre-dos-registros-implementaci%C3%B3n-2)  
 * [Conclusiones](#conclusiones)  
+* [Autor](#autor)
+* [Licencia](#licencia)
+* [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
+* [Enlaces](#enlaces)
+
 
 # Introducción
 
