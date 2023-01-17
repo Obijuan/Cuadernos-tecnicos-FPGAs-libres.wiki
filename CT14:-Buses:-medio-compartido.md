@@ -566,6 +566,7 @@ Este es el esquema del **nuevo bloque de acceso al bus bidireccional**. Recibe u
 
 Este es el mismo ejemplo que el 18: pero utilizando un bus unificado. Con este bus los registros ya se pueden encapsular en sus bloques correspondientes: `R1` y `R2`
 
+([19-BIDIR-Dos-regs-test-2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Examples/19-BIDIR-Dos-regs-test-2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-16.png)  
 
 Esta es la implementación del bloque **New Bus**:  
