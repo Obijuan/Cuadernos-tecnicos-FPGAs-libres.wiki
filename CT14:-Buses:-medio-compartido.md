@@ -136,6 +136,7 @@ Ampliamos el ejemplo anterior para hacer que el LED parpadee a dos velocidades. 
 
 Ahora el controlador, que sigue siendo manual, genera **2 microórdenes**: `blink1` y `blink4`. Cada una de estas señales da acceso al bus al productor corresponiente: al corazón de 1Hz y de 2Hz
 
+([03-LED-tres-estados.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Examples/03-LED-tres-estados.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/resource-04.png)  
 
 Observamos que los **multiplexores están conectados en cascada**. El bus lo forma el cable que entra por las entradas 0 de los multiplexores. Los productores se conectan por las entradas 1, y vuelcan su información al bus cuando se activa la microórden correspondiente
