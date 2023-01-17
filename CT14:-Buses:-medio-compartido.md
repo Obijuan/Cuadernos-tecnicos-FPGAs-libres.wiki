@@ -282,7 +282,7 @@ Para terminar esta sección, **refinaremos** nuestro ejemplo anterior un poco m�
 
 Esto se hace típicamente en la **última fase**, cuando ya tenemos un diseño **muy estable** y que no requiera grandes cambios. En las etapas iniciales, cuando estamos **diseñando**, conviene no encapsular demasiado, porque todo está sometido a muchos cambios (tamaño del bus, salidas del productor, etc...)
 
-Los nuevos bloques creados contienen el circuito del productor (que en este caso está encapuslado en el bloque productorx) y el bloque de **acceso al bus**. En esta figura vemos el productor 1:
+Los nuevos bloques creados contienen el circuito del productor (que en este caso está encapuslado en el bloque productor1) y el bloque de **acceso al bus**. En esta figura vemos el productor 1:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-14.png)  
 
