@@ -213,7 +213,7 @@ El controlador usado es un **anillo de 3 biestables D**, en los que hay un bit a
 
 ## Ejemplo 6: UNIBUS: Mostrando números en los LEDs
 
-En este ejemplo se muestran 3 números distintos en 8 LEDs. Para ello se utiliza un **bus de 8 bits**. El controlador es manual, construido a partir de 4 biestables D en anillo. Cada vez que se aprieta el pulsador `SW1` se desplaza el bit y se genera la siguiente microorden
+En este ejemplo se muestran 3 números distintos en 8 LEDs. Para ello se utiliza un **bus de 8 bits**. El controlador es manual, construido a partir de **4 biestables D en anillo**. Cada vez que se aprieta el pulsador `SW1` se desplaza el bit y se genera la siguiente microorden
 
 ([06-UNIBUS-mostrando-numeros-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Examples/06-UNIBUS-mostrando-numeros-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-06.png)  
