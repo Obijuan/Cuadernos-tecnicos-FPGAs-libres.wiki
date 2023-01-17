@@ -126,9 +126,9 @@ El **bit a 0** es el **productor por defecto**: Tiene el bus cuando ningún otro
 ([02-LED-apagado-parpadeante.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Examples/02-LED-apagado-parpadeante.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/resource-03.png)  
 
-El controlador es manual: un pulsador. Cuando No está apretado, el LED está apagado. Cuando se aprieta, el LED parpadea: el corazón accede al BUS y toma el control del LED
+El **controlador** es **manual**: un pulsador. Cuando No está apretado, el LED está apagado. Cuando se aprieta, el LED parpadea: el corazón accede al BUS y toma el control del LED
 
-Al apretar el botón se genera la microórden `blink`, que es la que hace parpadear el LED (inyectando la salida del corazón en el bus)
+Al apretar el botón se genera la microorden `blink`, que es la que hace parpadear el LED (inyectando la salida del corazón en el bus)
 
 ## Ejemplo 3: LED en tres estados
 
