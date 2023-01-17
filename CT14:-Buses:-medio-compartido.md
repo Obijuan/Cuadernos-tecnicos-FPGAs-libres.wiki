@@ -88,7 +88,7 @@ Un caso muy frecuente es cuando tenemos **varios productores** y **un único con
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Intro-04.png)
 
-Como el recurso es único y compartido, ambos productores **NO PUEDEN USARLO A LA VEZ**. Tiene que existor otro elemento (que llamamos unidad de control, o controlador central) que sea el que decida en cada momento qué productor envía los datos al consumidor
+Como el recurso es único y compartido, ambos productores **NO PUEDEN USARLO A LA VEZ**. Tiene que existor otro elemento (que llamamos unidad de control, o controlador central) que sea el que **decida** en cada momento **qué productor** envía los datos al consumidor
 
 Además, en electrónica digital **NO SE PUEDEN CONECTAR DOS SALIDAS al mismo cable**, o de lo contrario se produce un **cortocircuito**. Es necesario añadir un elemento para **acceder al bus**
 
