@@ -550,7 +550,7 @@ Esto es suficiente para utilizar este bus en nuestro diseños. PERO en ocasiones
 
 Si nuestro bus es de **D** bits, cada segmento tiene **D** bits. Construimos un nuevo bus **agrupando los dos segmentos**, por lo que tendrá un tamaño de **2*D bits**. Además, el segmento de escritura se une al de lectura tras llegar a la parte derecha (donde la etiqueta), ya que en ese punto se garantiza que todos las unidades han tenido la oportunidad de volcar su datos
 
-Para realizar este conexionado, además del valor por defecto, necesitamos incluir un bloque especial para **Crear el bus unificado**. Los **bloques de acceso** también son especiales, ya que sólo escriben en el segmento de escritura (D bits). Este es el esquema:
+Para realizar este conexionado, además del valor por defecto, necesitamos incluir un **bloque especial** para **Crear el bus unificado**. Los **bloques de acceso** también son especiales, ya que sólo escriben en el segmento de escritura (D bits). Este es el esquema:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-13.png)  
 
