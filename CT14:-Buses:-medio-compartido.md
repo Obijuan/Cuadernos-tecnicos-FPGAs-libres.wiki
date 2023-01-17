@@ -558,7 +558,7 @@ En esta figura se muestran los detalles del **bloque de creación del bus**. El 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-14.png)  
 
-Este es el esquema del nuevo bloque de acceso al bus bidireccional. Recibe un bus de 2*D Bits, e inyecta el dato de **D** bits sólo en el segmento de escritura
+Este es el esquema del **nuevo bloque de acceso al bus bidireccional**. Recibe un bus de 2*D Bits, e inyecta el dato de **D** bits sólo en el segmento de escritura
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-15.png)  
 
