@@ -515,8 +515,8 @@ Ahora lo convertimos en el **bus unidireccional equivalente**, y añadimos los d
 
 Tenemos **4 señales de control** o **microórdenes**:
 
-* `ld1` : Cargar el registro R1 con el valor disponible en el Bus (lectura)
-* `ld2` : Cargar el registro R2 con el valor disponible en el Bus (lectura)
+* `l1` : Cargar el registro R1 con el valor disponible en el Bus (lectura)
+* `l2` : Cargar el registro R2 con el valor disponible en el Bus (lectura)
 * `oe1` : Volcar el registro R1 al Bus (escritura)  
 * `oe2` : volcar el registro R2 al Bus (escritura)  
 
