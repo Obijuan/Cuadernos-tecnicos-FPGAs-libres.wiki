@@ -389,7 +389,7 @@ El bus con los datos y el control **se puede unificar** con el bus de feedback p
 
 En caso de realizarse la unificación, situaremos las **lineas de feedback** en **los bits de menor peso del Bus**. A este bus unificado lo denominamos **BUSF** (Bus con Feedback)
 
-El **componente de acceso al bus** ahora es ligeramente diferente porque los productores sólo acceden en escritura a los bits de dato y control, pero NO a los de Feedback (que sólo los escribe el controlador).
+El **componente de acceso al bus** ahora es ligeramente diferente porque los productores sólo acceden en escritura a los bits de datos y control, pero NO a los de Feedback (que sólo los escribe el controlador).
 
 Para leer las señales de Feedback del bus, utilizamos un **bloque Split**, que obtiene el bus de datos + control por un lado, y los las líneas de feedback por el otro 
 
