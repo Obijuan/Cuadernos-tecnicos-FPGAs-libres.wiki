@@ -14,7 +14,7 @@ Todos los ejemplos se han probado con **Icestudio 0.10-rc1**. Usa esta versión 
 
 # Ejemplos 
 
-Todos los **ejemplos** de este cuaderno técnico están accesibles en [su repositorio en github](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT13-Senales-periodicas/Examples) 
+Todos los **ejemplos** de este cuaderno técnico están accesibles en [su repositorio en github](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT14-Buses-medio-compartido/Examples) 
 
 
 # Contenido
