@@ -329,7 +329,7 @@ Este es el escenario de pruebas, con la tarjeta Alhammbra-II conectada al **anal
 
 ## Ejemplo 12: Controlador falso. Implementacion II  
 
-Este ejemplo es similar al anterior, pero ahora hemos **encapsulado** el controlador false en el bloque **fake controller**, y hemos cambiado **el tiempo de espera** a **1 segundo**. Ahora no necesitamos el analizador lógico
+Este ejemplo es similar al anterior, pero ahora hemos **encapsulado** el controlador false en el bloque **fake controller**, y hemos cambiado **el tiempo de espera** a **1 segundo**. Ya no necesitamos el analizador lógico
 
 ([12-fake-controller-test-2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Examples/12-fake-controller-test-2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-04.png)  
