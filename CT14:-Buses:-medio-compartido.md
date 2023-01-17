@@ -391,7 +391,7 @@ En caso de realizarse la unificación, situaremos las **lineas de feedback** en 
 
 El **componente de acceso al bus** ahora es ligeramente diferente porque los productores sólo acceden en escritura a los bits de datos y control, pero NO a los de Feedback (que sólo los escribe el controlador).
 
-Para leer las señales de Feedback del bus, utilizamos un **bloque Split**, que obtiene el bus de datos + control por un lado, y los las líneas de feedback por el otro 
+Para leer las señales de Feedback del bus, utilizamos un **bloque Split**, que obtiene el bus de datos + control por un lado, y las líneas de feedback por el otro 
 
 Para fijas las ideas, vamos a trabajar con el ejemplo 15, en el que tenemos **4 bits de datos**, **1-bit de control** y **2 bits de feedback**. En total necesitamos un **bus de 7-bits** 
 
