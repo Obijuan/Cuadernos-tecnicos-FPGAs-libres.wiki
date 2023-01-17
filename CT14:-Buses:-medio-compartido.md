@@ -255,6 +255,7 @@ Este ejemplo es similar al 7, pero usando un **único BUS de 6 bits** con **dos 
 
 Los dos productores agrupan el dato y la señal de `load`, usando un bloque **join 5-1** para introducirlo en el bus. Al final del bus, en la derecha, se usa un bloque **Split 5-1** para separarlos y conectarlos al registro
 
+([08-UNIBUS-compartiendo-registro-II.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Examples/08-UNIBUS-compartiendo-registro-II.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-10.png)  
 
 ## Ejemplo 9: UNIBUS: Compartiendo un registro. Implementación 3
