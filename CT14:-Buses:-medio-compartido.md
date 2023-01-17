@@ -1,3 +1,5 @@
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Portada/CT14-portada.png)  
+
 # Descripción
 
 TODO
