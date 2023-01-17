@@ -348,6 +348,7 @@ Este es un ejemplo de utilización de la señal `done` del controlador falso par
 
 En este circuito sólo hay **1 productor**, por lo que **no es necesario ningún bus**
 
+([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Examples/13-BUSF-secuencia-LEDs-test-1.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-05.png)  
 
 En este vídeo de Youtube se muestra el funcionamiento del circuito
