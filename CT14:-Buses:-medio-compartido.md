@@ -316,6 +316,7 @@ El productor que lo quiere usar debe introducir por su entrada el **dato a escri
 
 En este **ejemplo** se ha construido el controlador y se prueba con un circuito que escribe el valor `0xF` al apretar el pulsador `SW1`. La señal de `busy` se muestra por el **LED7**, y el controlador muestra el valor recibido en los **LEDs 0 - 3**
 
+([11-fake-controller-test-1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Examples/11-fake-controller-test-1.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-01.png)
 
 El **tiempo del controlador** se ha establecido en **10 ciclos**, muy rápido, para medirlo con el **analizador lógico** y entender mejor su temporización
