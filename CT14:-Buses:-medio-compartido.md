@@ -546,7 +546,7 @@ El bus bidireccional en realidad está formado por **dos partes**: el **segmento
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-12.png)  
 
-Esto es suficiente para utilzar este bus en nuestro diseños. PERO en ocasiones, cuando la complejidad de los diseños es alta y queremos hacerlo más modular y legible, es posible crear un **BUS UNIFICADO** que incluya en paralelo tanto el segmento de escritura como el de lectura. Esto tiene la ventaja de que podemos crear módulos que se conectan directamente al BUS (sin tener que introducirles la etiqueta del bus como entrada)
+Esto es suficiente para utilizar este bus en nuestro diseños. PERO en ocasiones, cuando la complejidad de los diseños es alta y queremos hacerlo **más modular** y **legible**, es posible crear un **BUS UNIFICADO** que incluya en paralelo tanto el segmento de escritura como el de lectura. Esto tiene la ventaja de que podemos crear módulos que se conectan directamente al BUS (sin tener que introducirles la etiqueta del bus como entrada)
 
 Si nuestro bus es de **D** bits, cada segmento tiene **D** bits. Construimos un nuevo bus agrupando los dos segmentos, por lo que tendrá un tamaño de **2*D bits**. Además, el segmento de escritura se une al de lectura tras llegar a la parte derecha (donde la etiqueta), ya que en ese punto se garantiza que todos las unidades han tenido la oportunidad de volcar su datos
 
