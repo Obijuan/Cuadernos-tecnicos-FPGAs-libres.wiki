@@ -191,6 +191,7 @@ Se utiliza un bloque nuevo, en vez de directamente el multiplexor, para **aporta
 
 Para familiarizarnos con este bus, veremos diferentes ejemplos, comenzando por el más sencillo de todos: un bus de 1 bit. En este ejemplo se crea un bus de 1-bit con el valor por defecto 0. Hay dos **productores** que inyectan en el bus señales de 2Hz y 10Hz al apretar los botones `sw1`y `sw2` respectivamente
 
+([04-UNIBUS-LED-tres-estados.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Examples/04-UNIBUS-LED-tres-estados.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-04.png)  
 
 El valor por defecto está en la izquierda. Mediante dos bloques de acceso los productores 1 y 2 inyectan sus valores en el bus cuando se activan las microórdenes `blink1` y `blink2` respectivamente
