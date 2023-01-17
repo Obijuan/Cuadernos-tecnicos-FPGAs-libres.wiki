@@ -8,6 +8,15 @@ Ejemplos y bloques para la organización de circuitos que **comparten** informac
 
 Todos los ejemplos se han probado con **Icestudio 0.10-rc1**. Usa esta versión o superior
 
+# Colecciones
+
+* [iceBus](https://github.com/FPGAwars/iceBus): Elementos para la creación y el acceso a Buses
+
+# Ejemplos 
+
+Todos los **ejemplos** de este cuaderno técnico están accesibles en [su repositorio en github](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT13-Senales-periodicas/Examples) 
+
+
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
