@@ -397,7 +397,7 @@ Para fijar las ideas, vamos a trabajar con el ejemplo 15, en el que tenemos **4 
 
 ## Generación del BUSF
 
-En los buses unidireccionales normales, el bus se crea en la izquierda, con un valor por defecto. En el caso del **BUSF** el bus lo crea el controlador. Se pone el **valor por defecto** en el **bus de datos** y de **control**, y se agrupan las señales de feedback. Todo ello se agrupa para formar el bus completo. Las agrpaciones se hacen usando bloques **Join**
+En los buses unidireccionales normales, el bus se crea en la izquierda, con un valor por defecto. En el caso del **BUSF** el bus lo crea el controlador. Se pone el **valor por defecto** en el **bus de datos** y de **control**, y se agrupan las señales de feedback. Todo ello se agrupa para formar el bus completo. Las agrupaciones se hacen usando bloques **Join**
 
 En esta figura se muestra un ejemplo de construcción del BUSF de 7-bits
 
