@@ -4,6 +4,10 @@
 
 Ejemplos y bloques para la organización de circuitos que **comparten** información a través de un **BUS**. Creación de buses UNIDIRECCIONALES y BIDIRECCIONALES
 
+# Icestudio
+
+Todos los ejemplos se han probado con **Icestudio 0.10-rc1**. Usa esta versión o superior
+
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
@@ -558,7 +562,21 @@ Los buses nos permiten **organizar** y **simplificar** los diseños, para que se
 
 Con estos buses ahora podemos implementar **controladores de mayor nivel**, haciendo circuitos que accedan a ellos a través del Bus. Esto nos será muy útil en los siguientes cuadernos técnicos para implementar **controladores del LCD**, del **puerto serie**, de **acceso a memorias**, etc...
 
+# Autor
 
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/logos-urjc-gsyc-peloto.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Créditos y agradecimientos
+
+# Enlaces
+
+* [Icestudio, Nigthly builds](https://icestudio.io/)
 
 
 
