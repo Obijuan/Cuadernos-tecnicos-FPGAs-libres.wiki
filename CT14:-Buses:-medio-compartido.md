@@ -198,7 +198,7 @@ El valor por defecto está en la izquierda. Mediante dos bloques de acceso los p
 
 La prioridad la tiene el productor 1 (Corazón de 2Hz). Si se activan a la vez las dos microórdenes, el productor 1 será el que tenga el LED
 
-En este ejemplo vemos cómo ahora podemos **definir buses para compartir recursos** (en este ejemplo el LED) y cómo los circuitos que los usan (productores) están desacoplados. Añadir nuevos productores es sencillo, así como modificar los existen. Al estar desacoplados los podemos modificar sin influir en el resto de los circuitos conectados al bus
+En este ejemplo vemos cómo ahora podemos **definir buses para compartir recursos** (en este ejemplo el LED) y cómo los circuitos que los usan (productores) están desacoplados. Añadir nuevos productores es sencillo, así como modificar los existentes. Al estar desacoplados los podemos modificar sin influir en el resto de los circuitos conectados al bus
 
 ## Ejemplo 5: UNIBUS: tocando dos tonos
 
