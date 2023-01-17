@@ -247,7 +247,7 @@ Por un bus podemos llevar **información estructurada**, o divida en sub-partes.
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-09.png)  
 
-Para agrupar los campos en un bus usamos **bloques Join**, y para separarlos **bloques Spin**  
+Para agrupar los campos en un bus usamos **bloques Join**, y para separarlos **bloques Split**  
 
 ## Ejemplo 8: UNIBUS: Compartiendo un registro. Implementación 2
 
