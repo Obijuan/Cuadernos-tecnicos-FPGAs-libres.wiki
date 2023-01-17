@@ -520,7 +520,7 @@ Tenemos **4 señales de control** o **microórdenes**:
 * `oe1` : Volcar el registro R1 al Bus (escritura)  
 * `oe2` : volcar el registro R2 al Bus (escritura)  
 
-Activando correctamente estas **microórdenes** se realizan las **transferencia de información** del registro R1 al R2 (R1->R2) o bien del R2 al R1 (R2->R1)
+Activando correctamente estas **microórdenes** se realizan las **transferencia de información** del registro **R1 al R2** (R1->R2) o bien del **R2 al R1** (R2->R1)
 
 * **Transferencia R1->R2**: Hay que activar `oe1` y `l2`. El resto de señales deben estar a cero (oe2=0, l1=0)  
 * **Transferencia R2->R1**: Hay que activar `oe2` y `l1`. El resto de señales deben estar a cero (oe1=0, l2=0)
