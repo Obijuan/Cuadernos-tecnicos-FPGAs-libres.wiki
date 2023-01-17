@@ -533,6 +533,7 @@ En este ejemplo materializamos las ideas presentadas en el apartado anterior. Co
 
 Al apretar el pulsador `SW1` se realiza la transferencia **R2->R1** y al apretar `SW2` la transferencia `R1->R2`
 
+([18-BIDIR-Dos-regs-test-1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Examples/18-BIDIR-Dos-regs-test-1.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-11.png)  
 
 En este **vídeo de Youtube** se muestra su funcionamiento
