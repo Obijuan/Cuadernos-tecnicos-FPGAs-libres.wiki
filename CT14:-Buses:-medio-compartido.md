@@ -2,7 +2,7 @@
 
 # Descripción
 
-TODO
+Ejemplos y bloques para la organización de circuitos que **comparten** información a través de un **BUS**. Creación de buses UNIDIRECCIONALES y BIDIRECCIONALES
 
 # Contenido
 
