@@ -331,6 +331,7 @@ Este es el escenario de pruebas, con la tarjeta Alhammbra-II conectada al **anal
 
 Este ejemplo es similar al anterior, pero ahora hemos **encapsulado** el controlador false en el bloque **fake controller**, y hemos cambiado **el tiempo de espera** a **1 segundo**. Ahora no necesitamos el analizador lógico
 
+([12-fake-controller-test-2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Examples/12-fake-controller-test-2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-04.png)  
 
 Al apretar `SW1` veremos cómo el LED7 se enciende durante 1 segundo, indicando que el controlador está ocupado en sus cálculos internos. Transcurrido ese tiempo escribe el valor `0xF` en los LEDs, se apaga el LED7 y termina
