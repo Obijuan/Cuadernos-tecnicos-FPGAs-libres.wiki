@@ -425,7 +425,7 @@ Como esto hay que hacerlo para todos los productores que accedan al bus, convien
 
 ## Controlador Ampliado
 
-Por último, el controlador hay que envolverlo con el cableado necesario para **extraer** las señales de datos y control, y por **agrupar** sus salidas para crear el BUSF (como hemos visto en apartados anteriores)
+Por último, el controlador hay que envolverlo con el cableado necesario para **extraer** las señales de datos y control, y **agrupar** sus salidas para crear el **BUSF** (como hemos visto en apartados anteriores)
 
 Para el ejemplo que estamos trabajando, la **implementación del controlador ampliado** es la mostrada en esta figura:
 
