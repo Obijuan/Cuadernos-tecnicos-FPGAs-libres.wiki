@@ -298,7 +298,7 @@ Las señales de Feedback se transmite por un bus en sentido contrario, que llama
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/unibus-15.png)  
 
-En realidad **es un bus muy simple** porque es de **sólo lectura**. Los productores NO escriben información en este bus, por lo que NO hay que tener elementos de acceso al bus
+En realidad **es un bus muy simple** porque es de **sólo lectura**. Los productores NO escriben información en este bus, por lo que **NO hay que tener elementos de acceso al bus**
 
 Como **en Icestudio la información va de izquierda a derecha** (siempre), este bus lo describiremos utilizando un **par de etiquetas**: una para crear el bus y otra para generarlo en la parte izquierda:
 
