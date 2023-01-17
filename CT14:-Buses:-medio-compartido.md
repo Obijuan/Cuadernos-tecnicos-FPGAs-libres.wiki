@@ -499,7 +499,7 @@ El segmento del bus de lectura lo podemos sustituir por la etiqueta, en vez de d
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/bidir-08.png)  
 
-Lo que tenemos ahora es en realidad un **Bus unidireccional** como los que hemos utilizado hasta ahora. El recurso compartido es la etiqueta **BUS**, que hace que la información llege a todos los consumidores (que son los propios productores). Pero a todos los efecto es bus general es similar al unidireccional. Los bloques de acceso al bus que usamos **son los mismos** que para los buses bidireccionales
+Lo que tenemos ahora es en realidad un **Bus unidireccional** como los que hemos utilizado hasta ahora. El recurso compartido es la etiqueta **BUS**, que hace que la información llege a todos los consumidores (que son los propios productores). Pero a todos los efecto este bus general es **similar al unidireccional**. Los bloques de acceso al bus que usamos **son los mismos** que para los buses bidireccionales
 
 ## Caso de estudio: Dos registros conectados en bus  
 
