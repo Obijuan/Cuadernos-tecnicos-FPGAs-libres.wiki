@@ -64,7 +64,7 @@ Un ejemplo es un **computador básico**, formado por los siguientes tres element
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Intro-01.png)
 
 -----
-**NOTA**: Este dibujo está tomado de la lección 1 (Símplez) del libro "Conceptos básicos de arquitectura y sistemas operativos" por Gregorio Fernández. En él se describe el modelo estructural de un computador simplificado, denominado *Símplez*. Este libro me marcó mucho cuando estudié por primera vez la asinagura de *Fundamentos de los computadores* en la Universidad.  Y además, tube el enorme privilegio de tener como profesor a su autor 🙂️
+**NOTA**: Este dibujo está tomado de la lección 1 (Símplez) del libro "Conceptos básicos de arquitectura y sistemas operativos" por Gregorio Fernández. En él se describe el modelo estructural de un computador simplificado, denominado *Símplez*. Este libro me marcó mucho cuando estudié por primera vez la asinagura de *Fundamentos de los computadores* en la Universidad.  Y además, tuve el enorme privilegio de tener como profesor a su autor 🙂️
 
 -----
 
