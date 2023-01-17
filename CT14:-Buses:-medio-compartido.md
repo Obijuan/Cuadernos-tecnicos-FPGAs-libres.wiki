@@ -552,6 +552,9 @@ Y por último, esta es la implementación del bloque de **acceso al bus bidirecc
 
 # Conclusiones
 
+Los buses nos permiten **organizar** y **simplificar** los diseños, para que sean más fáciles de entender. También nos permiten implementar **diseños retros**, que se basaban principalmente en tener **un bus al que se conectan otros componentes** (aunque las arquitecturas modernas no son "orientadas a buses")  
+
+Con estos buses ahora podemos implementar **controladores de mayor nivel**, haciendo circuitos que accedan a ellos a través del Bus. Esto nos será muy útil en los siguientes cuadernos técnicos para implementar **controladores del LCD**, del **puerto serie**, de **acceso a memorias**, etc...
 
 
 
