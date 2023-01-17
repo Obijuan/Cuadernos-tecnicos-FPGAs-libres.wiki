@@ -98,7 +98,7 @@ Para entender estos conceptos de una manera empírica, vamos a definir un **sist
 
 Comenzamos por un ejemplo cuyo funcionamiento ya conocemos,y hemos usado muchas veces: un circuito que hace parpadear un LED. Pero ahora lo vamos a analizar desde otra perspectiva
 
-El **LED** es el **recurso** a usar, que es un *consumidor*: El bit recibido se muestra por el LED. Hay una unidad *productora*, que es la que genera el parpadeo, que se transmite por el bus de 1 bit al LED
+El **LED** es el **recurso** a usar, que es un *consumidor*: El bit recibido se muestra por el LED. Hay una unidad *productora*, que es la que genera el parpadeo, que se transmite por el **bus de 1 bit** al LED
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/resource-01.png)
 
