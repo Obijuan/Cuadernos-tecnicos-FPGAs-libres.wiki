@@ -132,7 +132,7 @@ Al apretar el botón se genera la **microorden** `blink`, que es la que hace par
 
 ## Ejemplo 3: LED en tres estados
 
-Ampliamos el ejemplo anterior para hacer que el LED parpadee a dos velocidades. Al apretar el pulsador `SW1` el LED parpadea a 1 Hz, al apretar el pulsador `SW2` lo hace a 4 Hz y si no se aprieta ninguna el LED permanece apagado  
+Ampliamos el ejemplo anterior para hacer que el LED parpadee **a dos velocidades**. Al apretar el pulsador `SW1` el LED parpadea a 1 Hz, al apretar el pulsador `SW2` lo hace a 4 Hz y si no se aprieta ninguna el LED permanece apagado  
 
 Ahora el controlador, que sigue siendo manual, genera **2 microórdenes**: `blink1` y `blink4`. Cada una de estas señales da acceso al bus al productor corresponiente: al corazón de 1Hz y de 2Hz
 
