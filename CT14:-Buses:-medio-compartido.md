@@ -374,6 +374,7 @@ Este ejemplo es exactamente el mismo que el ejemplo 14 (y ocupa los mismos recur
 
 En otra parte del circuito, cuando se necesitan usar estas señales, se sacan directamente del bus de feedback
 
+([15-BUSF-secuencia-LEDs-test-3.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/Examples/15-BUSF-secuencia-LEDs-test-3.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT14-Buses-medio-compartido/busf-07.png)  
 
 Este ejemplo es un paso intermedio hacia el **bus con feecback** final
