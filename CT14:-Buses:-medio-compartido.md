@@ -289,7 +289,7 @@ Los nuevos bloques creados contienen el circuito del productor (que en este caso
 # Bus unidireccional con Feedback  
 
 Los controladores tienen **señales de Feedback**, que típicamente son:
-* **Busy**: Indica el estado del controlador: Libre (ocioso) o Ocupando (en funcionamiento)  
+* **Busy**: Indica el estado del controlador: Libre (ocioso) u Ocupando (en funcionamiento)  
 * **Done**: Tic que indica que ha finalizado la última operación
 
 Estas señales las necesitamos si queremos acceder al controlador en **bucle cerrado**. Por ejemplo, antes de enviar un dato, podemos comprobar la señal de `busy` para enviar el dato si ya está libre o esperar en caso de que esté ocupado. También podemos usar la señal de `done` para transferir un grupo de datos a la máxima velocidad que permite el controlador
