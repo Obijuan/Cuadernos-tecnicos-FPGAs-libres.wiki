@@ -393,7 +393,7 @@ El **componente de acceso al bus** ahora es ligeramente diferente porque los pro
 
 Para leer las señales de Feedback del bus, utilizamos un **bloque Split**, que obtiene el bus de datos + control por un lado, y las líneas de feedback por el otro 
 
-Para fijas las ideas, vamos a trabajar con el ejemplo 15, en el que tenemos **4 bits de datos**, **1-bit de control** y **2 bits de feedback**. En total necesitamos un **bus de 7-bits** 
+Para fijar las ideas, vamos a trabajar con el ejemplo 15, en el que tenemos **4 bits de datos**, **1-bit de control** y **2 bits de feedback**. En total necesitamos un **bus de 7-bits** 
 
 ## Generación del BUSF
 
