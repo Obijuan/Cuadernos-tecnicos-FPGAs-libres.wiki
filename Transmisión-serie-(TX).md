@@ -94,8 +94,10 @@ El LED0 representa el ciclo 0. El LED7 el ciclo 7
 
 TODO
 
-# TODO
+# LOG
+## 2023-03-10
 
+Vamos a seguir las prueas del puerto serie. Partimos del ejemplo 
 
 
 
