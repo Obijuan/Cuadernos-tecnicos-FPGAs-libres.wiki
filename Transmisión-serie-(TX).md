@@ -18,6 +18,8 @@ En las transmisiones serie asíncronas (puerto serie), la línea de transmisión
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Serial-TX/tx-01.png)
 
+**TODO**: Actualizar pantallazo (nuevos biestables DFF)
+
 * **Recursos gastados**
 
 | Elemento | Cantidad |
@@ -33,6 +35,7 @@ Este circuito pone la línea en reposo en el ciclo 0 (instante inicial). Luego, 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/Serial-TX/tx-02.png)
 
+**TODO**: Actualizar pantallazo
 
 El efecto que causa en el receptor (en neustro caso es el ordenador), es que al recibir el bit de start empieza la captura de datos a la velocidad de **12Mbps**. Los bits que recibe están todos  a uno, por lo que **el dato recibido es siempre 0xFF**
 
