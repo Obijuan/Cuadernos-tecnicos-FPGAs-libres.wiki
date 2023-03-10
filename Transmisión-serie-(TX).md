@@ -48,6 +48,10 @@ Cada vez que apretemos el botón de **RESET**, se envía el **número 0xFF** a l
 | Celdas lógicas |  5 |
 | Celdas IO      |  2 |
 
+## Probando el circuito con Icestudio
+
+TODO
+
 ## Comprobando el circuito con el Script Communicator
 
 Para probar su funcionamiento necesitamos utilizar un programa de comunicaciones serie que tenga la opción de **recibir datos crudos** (directamente en binario) así como la posibilidad de **configurarlo** a la velocidad de **12Mbps**. El script communicator cumple estos requitos.
