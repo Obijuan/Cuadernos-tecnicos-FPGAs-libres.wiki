@@ -80,4 +80,20 @@ Pinchamos en `OK`. Nos aparecen los 8 canales
 
 Vemos cómo efectivamente hay 2 muestras. Todas están a 0 salvo el canal 0 que está a 0 (muestrea 0x00) y luego se pone a 1 (0x01)
 
+Repetimos el proceso, pero ahora generando 10 muestras, con los valores 0x01, 0x02, 0x04, 0x08, 0x10, 0x20, 0x40, 0x80, 0x00 y 0x00:
+
+```bash
+obijuan@Hoth:~
+$ echo -ne "x01\x02\x04\x08\x10\x20\x40\x80\x00\x00" > test-10.raw
+```
+
+Lo guardamos en el fichero `test-10.raw`. Y ahora lo importamos en el PulseView:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT-senales-visualizacion/2023-03-14-img05-pulseview.png)  
+
+Para poder ver los valores de las muestras, usamos el decodificador de protocolo `Numbers and State`. Lo configuramos para ver el número en hexadecimal:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT-senales-visualizacion/2023-03-14-img06-pulseview.png)  
+
+
 
