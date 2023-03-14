@@ -31,12 +31,10 @@ echo -ne "\x00\x01\x03" > archivo.bin
 ```
 
 >Este comando utiliza la secuencia de escape \x para representar los bytes en hexadecimal.
-
+>
 >Luego, el operador > redirige la salida del comando echo al archivo "archivo.bin". Si el archivo ya existe, el comando sobrescribirá su contenido; de lo contrario, lo creará.
-
+>
 >Puedes verificar el contenido del archivo recién creado utilizando el comando hexdump de la siguiente manera:
-
-python
 
 ```
 hexdump -C archivo.bin
@@ -49,5 +47,3 @@ hexdump -C archivo.bin
 00000003
 ```
 
-
-TODO
