@@ -106,3 +106,21 @@ Basta con apretar el botón de `reload` y veremos la nueva señal
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT-senales-visualizacion/2023-03-14-img07-pulseview.png)
 
+Hacemos un circuito para transmitir 2 bytes por el puerto serie, a la velocidad del sistema (12_000_000 baudios). Este es el circuito:  
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT-senales-visualizacion/2023-03-14-img08-ej01.png)  
+
+Nada más arrancar el circuito se envían los byets `0x00` y `0x01`. Este envío se repite cada vez que se haga un reset de la placa. Abrimos el terminal de Icestudio y lo configuramos para una velocidad **custom** de 12000000
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT-senales-visualizacion/2023-03-14-img09-ej01-2-terminal.png)
+
+Limpiamos el terminal, activamos la opción `Hexadecimal view` y le damos al Reset en la placa. Esto es lo que nos aparecerá:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT-senales-visualizacion/2023-03-14-img10-ej01-3-terminal.png)
+
+Si apretamos el botón de reset sucesivas veces aparecerán más pares de bytes 0x00 y 0x01:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT-senales-visualizacion/2023-03-14-img11-ej01-4-terminal.png)
+
+  
+  
