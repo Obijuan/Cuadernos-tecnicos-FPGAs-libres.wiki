@@ -64,6 +64,20 @@ $ hd test-2.raw
 
 También lo podmeos ver con la extensión `hex editor` del Visual Code:
 
-(Imagen)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT-senales-visualizacion/2023-03-14-img01-hex-editor.png) 
+
+Ahora lanzamos el `PulseView`  y nos vamos a la opción **Open/Import Raw Binary logic data**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT-senales-visualizacion/2023-03-14-img02-pulseview.png)  
+
+Seleccionamos el archivo `test-2.raw`. Nos aparece una nueva ventana donde opcionalmente podemos indicar la frecuencia de muestreo. Ponemos `12000000` (12Mhz), que es la frecuencia del reloj del sistema de la Alhambra II:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT-senales-visualizacion/2023-03-14-img03-pulseview.png)  
+
+Pinchamos en `OK`. Nos aparecen los 8 canales
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT-senales-visualizacion/2023-03-14-img04-pulseview.png)
+
+Vemos cómo efectivamente hay 2 muestras. Todas están a 0 salvo el canal 0 que está a 0 (muestrea 0x00) y luego se pone a 1 (0x01)
 
 
