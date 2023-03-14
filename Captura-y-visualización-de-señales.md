@@ -95,5 +95,14 @@ Para poder ver los valores de las muestras, usamos el decodificador de protocolo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT-senales-visualizacion/2023-03-14-img06-pulseview.png)  
 
+Si ahora modificamos el archivo `test-10.raw`, por ejemplo cambiando algunas meustras:
 
+```bash
+obijuan@Hoth:~
+$ echo -ne "\xAA\x55\xFF\x00\x0F\xF0\xCC\x33\x80\x00" > test-10.raw
+```
+
+Basta con apretar el botón de `reload` y veremos la nueva señal
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT-senales-visualizacion/2023-03-14-img07-pulseview.png)
 
