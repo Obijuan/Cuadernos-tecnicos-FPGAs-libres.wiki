@@ -150,4 +150,5 @@ y lo abrimos con el `PulseView`:
 
 Esta es una forma rápida para transferir información desde nuestros circuitos a la aplicación PulseView
 
- 
+Lo siguiente es crear scripts en python para leer los bytes por el puerto serie y dibujarlos en ASCII en la consola (así como también guardarlos en ficheros .raw)  
+
