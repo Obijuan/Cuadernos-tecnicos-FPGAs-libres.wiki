@@ -26,7 +26,7 @@ Y esta es su respuesta:
 >
 > El siguiente comando te permitirá crear un archivo llamado "archivo.bin" que contenga los bytes 0x00, 0x01 y 0x03 en secuencia:
 
-```
+```bash
 echo -ne "\x00\x01\x03" > archivo.bin
 ```
 
@@ -36,7 +36,7 @@ echo -ne "\x00\x01\x03" > archivo.bin
 >
 >Puedes verificar el contenido del archivo recién creado utilizando el comando hexdump de la siguiente manera:
 
-```
+```bash
 hexdump -C archivo.bin
 ``` 
 
@@ -56,7 +56,7 @@ $ echo -ne "\x00\x01" > test-2.raw
 
 Comprobamos que efectivamente el fichero `test-2.raw` contiene lo que hemos indicado:
 
-```
+```bash
 $ hd test-2.raw 
 00000000  00 01                                             |..|
 00000002
