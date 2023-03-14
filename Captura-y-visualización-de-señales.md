@@ -47,3 +47,23 @@ hexdump -C archivo.bin
 00000003
 ```
 
+Vamos a probarlo. Este es el comando que ejecuto:
+
+```bash
+obijuan@Hoth:~
+$ echo -ne "\x00\x01" > test-2.raw
+```
+
+Comprobamos que efectivamente el fichero `test-2.raw` contiene lo que hemos indicado:
+
+```
+$ hd test-2.raw 
+00000000  00 01                                             |..|
+00000002
+```
+
+También lo podmeos ver con la extensión `hex editor` del Visual Code:
+
+(Imagen)
+
+
