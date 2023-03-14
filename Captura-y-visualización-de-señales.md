@@ -38,7 +38,7 @@ echo -ne "\x00\x01\x03" > archivo.bin
 
 ```
 hexdump -C archivo.bin
-`` 
+``` 
 
 > Este comando muestra el contenido del archivo en formato hexadecimal. La salida debería ser similar a la siguiente:
 
