@@ -122,5 +122,32 @@ Si apretamos el botón de reset sucesivas veces aparecerán más pares de bytes 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT-senales-visualizacion/2023-03-14-img11-ej01-4-terminal.png)
 
+Directamente desde el terminal podemos guardar estas dos muestras en el fichero `test-2.raw` y abrirlo con el Pulseview. Primero desconectamos el terminal del icestudio, pinchando en "Disconnect". Luego ejecutamos este comando:
+
+```bash
+obijuan@Hoth:~
+$ cat /dev/ttyUSB1 > test-2.raw
+```
   
-  
+Pulsamos el `Reset` en la Alhambra II, pulsamos `Ctrl-C` para terminar el cat. Comprobamos que el fichero test-2.raw efectivamente contiene los bytes 0x00 y 0x01, recién capturados:
+
+```bash
+obijuan@Hoth:~
+$ cat /dev/ttyUSB1 > test-2.raw 
+^C
+obijuan@Hoth:~
+$ hd test-2.raw 
+00000000  00 01                                             |..|
+00000002
+obijuan@Hoth:~
+$ 
+```
+
+y lo abrimos con el `PulseView`:
+
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT-senales-visualizacion/2023-03-14-img12-ej01-pulseview.png) 
+
+Esta es una forma rápida para transferir información desde nuestros circuitos a la aplicación PulseView
+
+ 
