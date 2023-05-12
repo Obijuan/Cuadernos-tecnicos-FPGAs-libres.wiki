@@ -36,6 +36,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 |   | [Tarjeta ColorLight 5A-75B V8.0](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Tarjeta-ColorLight-5A-75B-V8.0) |
 |   | [Panel de 32x32 LEDs RGB](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Panel-de-32x32-LEDs-RGB)  |
 |   | [Consola de entrada](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Consola-de-entrada) |
+|   | [Flix-V](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Flix-V:-FPGA,-Linux-y-Risc-V)  
 |   | Lectura de teclados (Escaneo)
 |   | I2C Esclavo |
 |   | I2C maestro |
