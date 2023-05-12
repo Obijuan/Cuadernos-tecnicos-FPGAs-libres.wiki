@@ -5,8 +5,8 @@ Este cuaderno técnico es muy ambicioso. Se quiere estudiar todo lo necesario pa
 # Componentes
 
 * CPU: Procesador KianV: Un RV32IMA con modo privilegiado
-* Memoria flash (¿Cuanto?)
-* Memoria RAM (¿Cuanto?)
+* Memoria flash (16MB)
+* Memoria RAM (32MB)
 * Registro de lectura de frecuencia (Opcional)
 * Controlador local de interrupciones y temporizador
 * UART a 3000000 Baudios (3Mbaudios)
@@ -27,9 +27,9 @@ Esta es la memoria a la que tenemos acceso desde el PC para grabar el bitstream,
 
 | Direccion local     | Bloque (1MB) | Mapa memoria | Contenido           |
 |---------------------|--------------|--------------|---------------------|
-| 0x000000 - 0x0FFFFF |   0          | 0x20000000   | Bitstream para FPGA |
-| 0x100000 - 0x1FFFFF |   1          | 0x20100000   | Bootloader          |
-| 0x200000 - 0x2FFFFF |   2          | 0x20200000   | Kernel              |
-| 0x700000 - 0x7FFFFF |   7          | 0x20700000   | DTB                 |
-
+| 0x0000000 - 0x00FFFFF |   0          | 0x20000000   | Bitstream para FPGA |
+| 0x0100000 - 0x01FFFFF |   1          | 0x20100000   | Bootloader          |
+| 0x0200000 - 0x02FFFFF |   2          | 0x20200000   | Kernel              |
+| 0x0700000 - 0x07FFFFF |   7          | 0x20700000   | DTB                 |
+| 0x0800000 - 0x0FFFFFF |  8-15        | 0x20800000   | 8MB of free space   |
 
