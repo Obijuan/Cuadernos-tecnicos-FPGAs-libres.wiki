@@ -17,7 +17,7 @@ Este cuaderno técnico es muy ambicioso. Se quiere estudiar todo lo necesario pa
 | Dir        | Componente | Descripción |
 |------------|------------|-------------|
 | 0x10000000 | UART       | TX y RX     |
-| 0x11000000 | CLINT      | Controlador local de interrupciones |
+| 0x11000000 | CLINT      | Controlador local de interrupciones y temporizador |
 | 0x20000000 | FLASH      | Memoria flash                       |
 | 0x80000000 | RAM        |             |
 
