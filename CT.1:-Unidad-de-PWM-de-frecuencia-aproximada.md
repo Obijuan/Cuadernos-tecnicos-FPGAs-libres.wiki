@@ -4,6 +4,10 @@
 
 Las **señales PWM** nos permite tener **salidas analógicos** a partir de pines digitales, y se usan en aplicaciones como el **control de motores** de corriente continúa o modulación de la **intesidad de brillo de los LEDs**, entre otras cosas. En este cuaderno técnico aprenderemos cómo hacer nuestros propias **unidades de PWM** y cómo usarlas en nuestras aplicaciones
 
+# VERSION EN PDF
+
+* Descarga la versión en PDF: [C1-PWM-FPGA-PLIEGOS-V2-opt-1.pdf](https://raw.githubusercontent.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/master/wiki/CT1-PWM-LED/C1-PWM-FPGA-PLIEGOS-V2-opt-1.pdf)
+
 # Colección
 
 [Colection-Jedi-v1.1.0.zip](https://github.com/FPGAwars/Collection-Jedi/archive/v1.1.0.zip): Colección para este cuaderno técnico. Descargar e instalar 
