@@ -21,6 +21,11 @@ Las señales se muestran en la página 10 del Datasheet 1:
 * **MISO**: Datos de entrada en la FPGA (de la memoria a la FPGA)  
 * **MOSI**: Datos de salida de la FPGA (De la FPGA a la memoria)  
 
+La señal de datos de lectura (MISO) debe estar por defecto a nivel alto. Esto es lo primero que vamos a comprobar. Si dejamos el SS del SPI a 1 (desacivado), MOSI a 1 y conectamos el reloj al reloj del sistema.... qué valores se leen en MISO?
+
+Para ello vamos a conectar el **analizador lógico**
+
+
 
 
 
