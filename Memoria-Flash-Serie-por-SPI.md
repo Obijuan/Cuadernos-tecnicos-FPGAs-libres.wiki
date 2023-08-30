@@ -37,7 +37,7 @@ En el siguiente experimento vamos a medir el SPI completo entre la FPGA y la Mem
 
 Leemos un '1' por MISO siempre... esto es lo esperado....
 
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-08-30-exp2-2.png)  
 
 
 
