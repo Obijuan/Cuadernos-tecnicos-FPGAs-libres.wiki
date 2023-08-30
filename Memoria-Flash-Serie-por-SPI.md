@@ -31,7 +31,11 @@ Este es el resultado. Los pulsos se corresponden con pulsación del botón 1 de 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-08-30-exp1-2.png)  
 
-En el siguiente experimento vamos a medir el SPI completo entre la FPGA y la Memoria: MISO, MOSI, SS y SCK
+En el siguiente experimento vamos a medir el SPI completo entre la FPGA y la Memoria: MISO, MOSI, SS y SCK. Metemos un '1' por SS y otro '1' por MOSI
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-08-30-exp2.png)  
+
+Leemos un '1' por MISO siempre... esto es lo esperado....
 
 
 
