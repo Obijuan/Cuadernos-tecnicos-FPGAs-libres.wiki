@@ -27,11 +27,11 @@ Para ello vamos a conectar el **analizador lógico**. Antes de usarlo vamos a as
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-08-30-exp1.png)  
 
-Este es el resultado:
+Este es el resultado. Los pulsos se corresponden con pulsación del botón 1 de la Alhambra II
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-08-30-exp1-2.png)  
 
-
+En el siguiente experimento vamos a medir el SPI completo entre la FPGA y la Memoria: MISO, MOSI, SS y SCK
 
 
 
