@@ -23,6 +23,8 @@ Las señales se muestran en la página 10 del Datasheet 1:
 
 La señal de datos de lectura (MISO) debe estar por defecto a nivel alto. Esto es lo primero que vamos a comprobar. Si dejamos el SS del SPI a 1 (desacivado), MOSI a 1 y conectamos el reloj al reloj del sistema.... qué valores se leen en MISO?
 
+### Experimento 1
+
 Para ello vamos a conectar el **analizador lógico**. Antes de usarlo vamos a asegurarnos que el software está bien instalado y que podemos leer correctamente. La versión del pulseView que estoy usando es: 0.5.0-git-153225b. Conecto el pulsador SW1 al pin D0 y lo medimos con el analizador a una frecencia de 20Hz... vemos cómo efectivamente se ven los pulsos... está funcionando!
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-08-30-exp1.png)  
@@ -30,6 +32,8 @@ Para ello vamos a conectar el **analizador lógico**. Antes de usarlo vamos a as
 Este es el resultado. Los pulsos se corresponden con pulsación del botón 1 de la Alhambra II
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-08-30-exp1-2.png)  
+
+### Experimento 2
 
 En el siguiente experimento vamos a medir el SPI completo entre la FPGA y la Memoria: MISO, MOSI, SS y SCK. Metemos un '1' por SS y otro '1' por MOSI
 
