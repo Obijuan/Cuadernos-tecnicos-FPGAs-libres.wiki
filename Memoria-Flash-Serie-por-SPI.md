@@ -2,7 +2,9 @@
 
 La tarjeta Alhambra-II incluye el chip de memoria flash N25Q032A de 4MBytes (32Mbits), accesible a través del SPI. Esta memoria ya se utilizón en [Cuaderno ténico CT6: SPI Maestro](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro#memoria-flash-spi) 
 
-El objeto ahora es realizar un **controlador específico** para esta memoria **desde 0**. Para ello partiremos de la información disponible en su [Hoja de datos](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/N25Q032A13ESE40F.PDF?raw=true)
+El objeto ahora es realizar un **controlador específico** para esta memoria **desde 0**. Para ello partiremos de la información disponible en su [Hoja de datos 1](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/N25Q032A13ESE40F.PDF?raw=true)
+
+Esta otra [Hoja de datos 2](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-Flash-memory-SPI/datasheet/S25FL064L_64-Mbit_8-Mbyte_3.0_V_FL-L_SPI_Flash_Memory.pdf) es para una memoria compatible, y que parece que tiene más información. Usaremos una u otra según lo vayamos necesitando
 
 # LOG
 
