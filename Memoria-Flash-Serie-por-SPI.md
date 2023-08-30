@@ -14,7 +14,7 @@ Comenzamos leyendo la hoja de datos para obtener información general sobre la m
 
 * Frecuencia máxima de funcionamiento 108Mhz. Esto significa que se puede utilizar directamente con el reloj de 12Mhz de la Alhambra, sin ningún tipo de preescalado (spi de 12Mhz)
 
-Las señales se muestran en la página 10 del Datasheet:
+Las señales se muestran en la página 10 del Datasheet 1:
 
 * **Señal de reloj** (C):  Los datos de entrada (direcciones, comandos, datos...) se capturan en el **Flanco de subida**. Los datos de salida están disponibles en el Flanco de bajada
 * **Chip Select** (S#): Activa a nivel bajo. Mientras esté a 1, la salida de la memoria (MISO) está en alta impedancia
