@@ -1,6 +1,6 @@
 # Introducción
 
-
+La tarjeta Alhambra-II incluye el chip de memoria flash xxx
 
 # LOG
 
