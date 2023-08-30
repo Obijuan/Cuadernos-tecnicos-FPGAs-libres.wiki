@@ -8,3 +8,17 @@ El objeto ahora es realizar un **controlador específico** para esta memoria **d
 
 ## 2023-08-30
 
+Comenzamos leyendo la hoja de datos para obtener información general sobre la memoria. Esta información luego la resumiremos en el apartado **Memoria Flash N25Q032A**
+
+* Frecuencia máxima de funcionamiento 108Mhz. Esto significa que se puede utilizar directamente con el reloj de 12Mhz de la Alhambra, sin ningún tipo de preescalado (spi de 12Mhz)
+
+Las señales se muestr en la página 10 del Datasheet:
+
+* Señal de reloj (C):  Los datos de entrada (direcciones, comandos, datos...) se capturan en el **Flanco de subida**. Los datos de salida están disponibles en el Flanco de bajada
+* Chip Select (S#): Activa a nivel bajo. Mientras esté a 1, la salida de la memoria (MISO) está en alta impedancia
+* MISO: Datos de entrada en la FPGA (de la memoria a la FPGA)  
+* MOSI: Datos de salida de la FPGA (De la FPGA a la memoria)  
+
+
+
+
