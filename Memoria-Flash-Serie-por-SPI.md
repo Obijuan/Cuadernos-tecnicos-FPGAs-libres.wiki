@@ -53,7 +53,25 @@ Vemos que se está enviando el comando 0xFF (pero con ss desactivado) y por eso 
 
 Ahora vamos a hacer un circuito para enviar el byte `0x9F` que se corresponde con el Identificador de la Flash. En principio se debería leer 0xFFFFFFFF ya que la memoria está apagada, en modo de bajo consumo. Pero vamos a hacer pruebas...
 
+Al apretar el pulsador se envía un pulso por la señal `start` (que se envía también al analizador por el canal 4):
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-08-30-exp3-1.png)  
 
+Este pulso hace que la señal `ss` se active (se pone a 0) y se deja de resetear el registro de desplazamiento, comenzando el envío del comando `0x9F`
 
+La señal de reloj está a 0 y se activa cuando ha comenzado la transmisión
+
+Esto es lo que se lee en el analizador lógico:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-08-30-exp3-2.png)  
+
+Efectivamente el valor leido (miso) es siempre '1', como esperábamos. El protocolo del pulseview detecta que se trata del comando de la lectura del identificador... 
+
+### Experimento 4
+
+LO que vamos a hacer ahora es enviar primero el comando `0xAB` para despertar a la memoria (wake-up) y que salga del modo de bajo consumo y después enviamos el comando READID otra vez...
+
+Como no sabemos todavía qué temporización necesitamos tras el comando de wake up, lo vamos a hacer manualmente. Al apretar el pulsador SW2 se envía el comando AB, con lo que la memoria se quedaría lista... si ahora apretamos SW1 y enviamos READID se debería leer algo...
+
+ 
 
