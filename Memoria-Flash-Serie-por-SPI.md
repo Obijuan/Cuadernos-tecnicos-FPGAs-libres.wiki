@@ -49,6 +49,11 @@ Activamos el protocolo SPI en el PulseView, y sobre él el protocolo de la memor
 
 Vemos que se está enviando el comando 0xFF (pero con ss desactivado) y por eso el protocolo de la memoria dice que no se conoce
 
+### Experimento 3
+
+Ahora vamos a hacer un circuito para enviar el byte `0x9F` que se corresponde con el Identificador de la Flash. En principio se debería leer 0xFFFFFFFF ya que la memoria está apagada, en modo de bajo consumo. Pero vamos a hacer pruebas...
+
+
 
 
 
