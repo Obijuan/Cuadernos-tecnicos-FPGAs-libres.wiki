@@ -23,7 +23,9 @@ Las señales se muestran en la página 10 del Datasheet 1:
 
 La señal de datos de lectura (MISO) debe estar por defecto a nivel alto. Esto es lo primero que vamos a comprobar. Si dejamos el SS del SPI a 1 (desacivado), MOSI a 1 y conectamos el reloj al reloj del sistema.... qué valores se leen en MISO?
 
-Para ello vamos a conectar el **analizador lógico**
+Para ello vamos a conectar el **analizador lógico**. Antes de usarlo vamos a asegurarnos que el software está bien instalado y que podemos leer correctamente. 
+
+
 
 
 
