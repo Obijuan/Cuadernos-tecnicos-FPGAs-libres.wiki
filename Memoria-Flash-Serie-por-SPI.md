@@ -39,6 +39,12 @@ Leemos un '1' por MISO siempre... esto es lo esperado....
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-08-30-exp2-2.png)  
 
+Activamos el protocolo SPI en el PulseView, y sobre él el protocolo de la memoria flash
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-08-30-exp2-3.png)  
+
+Vemos que se está enviando el comando 0xFF (pero con ss desactivado) y por eso el protocolo de la memoria dice que no se conoce
+
 
 
 
