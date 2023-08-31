@@ -67,11 +67,15 @@ Esto es lo que se lee en el analizador lógico:
 
 Efectivamente el valor leido (miso) es siempre '1', como esperábamos. El protocolo del pulseview detecta que se trata del comando de la lectura del identificador... 
 
+## 2023-08-31
+
 ### Experimento 4
 
 LO que vamos a hacer ahora es enviar primero el comando `0xAB` para despertar a la memoria (wake-up) y que salga del modo de bajo consumo y después enviamos el comando READID otra vez...
 
 Como no sabemos todavía qué temporización necesitamos tras el comando de wake up, lo vamos a hacer manualmente. Al apretar el pulsador SW2 se envía el comando AB, con lo que la memoria se quedaría lista... si ahora apretamos SW1 y enviamos READID se debería leer algo...
+
+Pero empecemos primero con un circuito para enviar el comando wake-up...
 
  
 
