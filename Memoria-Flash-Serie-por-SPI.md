@@ -77,5 +77,9 @@ Como no sabemos todavía qué temporización necesitamos tras el comando de wake
 
 Pero empecemos primero con un circuito para enviar el comando wake-up...
 
+Estoy teniendo problemas para generar la correcta temporización, de una manera sencilla... así que voy a dividir el experimento en partes más pequeñas... Lo primero que voy a hacer es un circuito para generar 4 ciclos de la señal del sistema
+
+
+
  
 
