@@ -89,6 +89,8 @@ El resultado se muestra en el analizador lógico:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-08-31-exp4-2.png)  
 
+Apreciamos que la señal de reloj sólo tiene **4 ciclos**
+
 
 
   
