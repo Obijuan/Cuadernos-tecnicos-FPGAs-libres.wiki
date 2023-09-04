@@ -92,7 +92,11 @@ El resultado se muestra en el analizador lógico:
 Apreciamos que la señal de reloj sólo tiene **4 ciclos**
 
 
+## 2023-09-04
 
+### Experimento 5
+
+Ahora que tenemos esta generación controlada, vamos a enviar el comando wake-up (0xAB)
   
 
  
