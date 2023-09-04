@@ -79,7 +79,19 @@ Pero empecemos primero con un circuito para enviar el comando wake-up...
 
 Estoy teniendo problemas para generar la correcta temporización, de una manera sencilla... así que voy a dividir el experimento en partes más pequeñas... Lo primero que voy a hacer es un circuito para generar 4 ciclos de la señal del sistema
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-08-31-exp4-1.png)
 
+Para aislar los 4 pulsos de reloj se utiliza un pulso de 4 ciclos de anchura y se hace una **and** entre esta señal (`busy`) y la señal de reloj `clk`.
+
+La señal de `busy` se obtiene a partir de un registro de desplazamiento que tiene un único bit a 1 al comenzar la señal de busy. Con una puerta `or` se obtiene esta señal de `busy`
+
+El resultado se muestra en el analizador lógico:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-08-31-exp4-2.png)  
+
+
+
+  
 
  
 
