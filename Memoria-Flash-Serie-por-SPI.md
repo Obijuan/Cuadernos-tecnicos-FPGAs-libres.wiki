@@ -118,8 +118,18 @@ Este es el resultado al medir con el analizador lógico:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp5-2.png)  
 
+Con el protocolo de la SPI eeprom vemos que el comando se ha enviado correctamente (en principio) y que lo ha detectado como *Release from Deep Powerdown* (**RDP**)
 
+No hace falta resetear el circuito. Cada vez que se apriete el pulsador SW1 se envía un nuevo comando. Esto permite realizar varias lecturas con el analizador y comprobar que se envía el comando correctamente
+
+Otra cosa es si la flash lo está recibiendo bien... Al menos el analizador comprueba que el protocolo SPI está funcionando...
+
+### Experimento 6
+
+Ahora vamos a crear, por fin, el circuito que envía el comando `0xAB` (WAKEUP) con el pulsador SW1 y el comando `0x9F` (READID) con el pulsador SW2. Para hacer una prueba rápida clonamos el circuito anterior, pero sustituimos un comando por otro, y cambiamos el nombre de las etiquetas. Las señales finales de `mosi` y `ss` las obtenemos como la combinación de las anteriores. Si fuesen de lógica positiva las combinamos con una puerta OR. Pero como su estado desactivado es `1` las tenemos que combinar con una AND
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp6-1.png)  
   
-
+Si con este circuito primero medimos el comando READID, como hicimos en el experimento x...
  
 
