@@ -162,9 +162,12 @@ En este ejemplo se envía el valor `0xAA` y se lee con el analizador
 
 La señal de `busy` tiene la lógica típica de las máquinas: 0 significa que el transmisor está en reposo, y 1 que está transmitiendo. Por ello en el protocolo del analizador hay que poner la polaridad de ss en lógica positiva (su estado normal es negativa)  
 
-Esta es la salida del analizador:
+Esta es la **salida del analizador**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp7-2.png)  
 
+Esta es la implementación del transmisor SPI:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp7-3.png)  
 
 
