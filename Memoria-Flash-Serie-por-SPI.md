@@ -138,5 +138,8 @@ Si lo que apretamos es SW1, con el analizador medimos efectivamente el comando W
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp6-3.png) 
  
+La clave viene ahora. Primero resetemos la placa (con el circuito del experimento 6 cargado). Apretamos SW1 para despertar a la flash (sin medir nada todavía con el analizador), y ahora medimos el comando READID:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp6-4.png)  
 
 
