@@ -130,6 +130,13 @@ Ahora vamos a crear, por fin, el circuito que envía el comando `0xAB` (WAKEUP) 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp6-1.png)  
   
-Si con este circuito primero medimos el comando READID, como hicimos en el experimento x...
+Si con este circuito primero medimos el comando READID, como hicimos en el experimento 3, obtenemos idénticos resultado: el analizador detecta que se ha enviado el comando 0x9F... pero por MISO siempre leemos '1' (es decir, que la flash no envía nada)... como era de esperar
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp6-2.png)  
+
+Si lo que apretamos es SW1, con el analizador medimos efectivamente el comando WAKEup se envía (como en el experimetno 5). Es para comprobar que no se ha roto nada al relizar la combinación de ambos comandos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp6-3.png) 
  
+
 
