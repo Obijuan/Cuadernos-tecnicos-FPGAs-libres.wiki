@@ -155,3 +155,16 @@ Esto es un hito importantísimo para a partir de aquí ir construyendo el contro
 ### Experimento 7: Transmisor SPI del sistema
 
 Vamos a refactorizar los circuitos de transmisión del SPI y encapsularlos. Creamos un que tenga la entrada `start` y una de datos: es el transmisor. Como salida tiene un busy, un done y un mosi....
+
+En este ejemplo se envía el valor `0xAA` y se lee con el analizador
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp7-1.png)  
+
+La señal de `busy` tiene la lógica típica de las máquinas: 0 significa que el transmisor está en reposo, y 1 que está transmitiendo. Por ello en el protocolo del analizador hay que poner la polaridad de ss en lógica positiva (su estado normal es negativa)  
+
+Esta es la salida del analizador:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp7-2.png)  
+
+
+
