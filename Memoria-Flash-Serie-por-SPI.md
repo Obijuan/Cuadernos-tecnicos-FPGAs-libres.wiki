@@ -152,4 +152,6 @@ Es la misma identificación!!!!! ¡Vaaaamos!!!!!!  ¡¡Ya tenemos operativos los
 
 Esto es un hito importantísimo para a partir de aquí ir construyendo el controldor de manera modular y poco a poco...
 
+### Experimento 7: Transmisor SPI del sistema
 
+Vamos a refactorizar los circuitos de transmisión del SPI y encapsularlos. Creamos un que tenga la entrada `start` y una de datos: es el transmisor. Como salida tiene un busy, un done y un mosi....
