@@ -92,7 +92,7 @@ El resultado se muestra en el analizador lógico:
 Apreciamos que la señal de reloj sólo tiene **4 ciclos**
 
 
-## 2023-09-04
+## 2023-09-05
 
 ### Experimento 5
 
