@@ -142,4 +142,14 @@ La clave viene ahora. Primero resetemos la placa (con el circuito del experiment
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp6-4.png)  
 
+SIIIIIIII!!!!!! Hemos leido algo por el miso!!! La flash nos ha enviado algo!!!!! Los bytes recibidos son: **EF 40 16 00**... Es importante establecer los paramétros del SPI como Clock polarity 1 y Clock phase 0
+
+Desde Icestudio comprobamos el identificador de la flash, que aparece en la ventana **View/Command Output**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp6-5.png)  
+
+Es la misma identificación!!!!! ¡Vaaaamos!!!!!!  ¡¡Ya tenemos operativos los dos primeros comandos 0xAB y 0x9F!!!
+
+Esto es un hito importantísimo para a partir de aquí ir construyendo el controldor de manera modular y poco a poco...
+
 
