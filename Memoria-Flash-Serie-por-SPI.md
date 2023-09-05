@@ -174,4 +174,12 @@ Esta es la implementación del transmisor SPI:
 
 Esta es la reimplementación del ejemplo 6, pero usando el nuevo transmisor
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp8-1.png)  
+
+Este es el resultado en el **analizador lógico**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp8-2.png)  
+
+### Experimento 9: Envío de dos bytes
+
+Voy a seguir frikeando con este transmisor spi... vamos a estudiar las diferentes formas de hacerlo...
