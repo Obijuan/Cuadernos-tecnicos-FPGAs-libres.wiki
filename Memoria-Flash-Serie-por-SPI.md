@@ -102,7 +102,21 @@ El circuito simplificado es este:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp5-1.png)  
 
+Tenemos los siguientes sub-circuitos:
 
+* Uno para generar la señal `ss`. Se pone a `0` al comenzar y se lleva a `1` al terminar
+* Otro para la transmisión del comando: Es un registro de desplazamiento de 8 bits (con el valor idle 0xFF). Se carga al comenzar, y en los siguientes ciclos realiza el desplazamiento
+* **Controlador**: Indica las fases por las que se pasa
+
+El controlador está formado por biestables conectados en cascada. Inicialmente están todos a 0. Cuando se aprieta el pulsador se general el tic en `start`. Este tic se mete en el primer biestable, indicando que estamos en la fase 1. En esta fase es donde se ha activado `ss` y se ha cargado el comando `0xAB` en el registro de desplazamiento
+
+A continuación pasa al siguiente registro (de 8 bits) que tiene un 1 por cada transmisión. Así este registro tieen los estados 1000_0000, 0100_000, ..., 0000_0001
+
+Cuando se activa el último bit significa que ya se ha transmitido el último bit, y que se puede terminar. Es nuestra señal `done`. Esta es la que se usa para volver a poner `ss`  a 1
+
+Este es el resultado al medir con el analizador lógico:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp5-2.png)  
 
 
   
