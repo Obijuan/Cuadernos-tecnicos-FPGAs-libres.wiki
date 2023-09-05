@@ -96,7 +96,15 @@ Apreciamos que la señal de reloj sólo tiene **4 ciclos**
 
 ### Experimento 5
 
-Ahora que tenemos esta generación controlada, vamos a enviar el comando wake-up (0xAB)
+Ahora que tenemos esta generación controlada, vamos a enviar el comando wake-up (0xAB). Para simplificar no voy a emitir 8 pulsos de reloj, sino que vamos a dejar el reloj emitiendo continuamente y lo que cambiamos es la señal de ss. Al fin y al cabo, cuando ss está desactivado (`1`) el periférico en cuestión ignora lo que llega por su entrada de reloj... Esto simplifica las cosas... aunque todavía está por probar si esto funciona o no...
+
+El circuito simplificado es este:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp5-1.png)  
+
+
+
+
   
 
  
