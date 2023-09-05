@@ -170,4 +170,8 @@ Esta es la implementación del transmisor SPI:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp7-3.png)  
 
+### Experimento 8: Lectura de la identificación
 
+Esta es la reimplementación del ejemplo 6, pero usando el nuevo transmisor
+
+TODO
