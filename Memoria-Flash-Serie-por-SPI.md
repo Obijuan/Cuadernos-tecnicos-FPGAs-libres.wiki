@@ -225,5 +225,11 @@ La transición t2 se produce cuando estamos en E1 y llega Done. La señal de act
 
 El resultado en el analizador es el mismo que en el experimento 9
 
+### Experimento 11: Envío de un byte y una espera de 4 ciclos
+
+Modificamos la máquina de estados para que tras la transmisión del dato se entre en un estado de espera (de 4 ciclos). Al cabo de este tiempo se vuelve al estado inicial
+
+TODO
+
 
 
