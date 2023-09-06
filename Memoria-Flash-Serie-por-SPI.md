@@ -229,6 +229,10 @@ El resultado en el analizador es el mismo que en el experimento 9
 
 Modificamos la máquina de estados para que tras la transmisión del dato se entre en un estado de espera (de 4 ciclos). Al cabo de este tiempo se vuelve al estado inicial
 
+Este es el nuevo autómata. En total hay 3 transiciones. Una al apretar el pulsador, otra cuando se termina la transmisión y otra cuando se termina la temporización de los 4 ciclos (o el tiempo que sea...)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-6-Exp11-states-1.png)  
+
 TODO
 
 
