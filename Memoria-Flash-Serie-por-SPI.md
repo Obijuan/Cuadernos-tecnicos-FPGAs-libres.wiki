@@ -180,6 +180,12 @@ Este es el resultado en el **analizador lógico**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-05-exp8-2.png)  
 
-### Experimento 9: Envío de dos bytes
+## 2023-09-06
+
+### Experimento 9: Envío de un byte
 
 Voy a seguir frikeando con este transmisor spi... vamos a estudiar las diferentes formas de hacerlo...
+
+Comenzamos con el envío de un byte al apretar un pulsador, pero usando una máquina de estados, que iremos ampliando poco a poco para incluir más cosas
+
+
