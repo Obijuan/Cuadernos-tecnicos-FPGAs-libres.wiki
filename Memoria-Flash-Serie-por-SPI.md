@@ -186,6 +186,44 @@ Este es el resultado en el **analizador lógico**:
 
 Voy a seguir frikeando con este transmisor spi... vamos a estudiar las diferentes formas de hacerlo...
 
-Comenzamos con el envío de un byte al apretar un pulsador, pero usando una máquina de estados, que iremos ampliando poco a poco para incluir más cosas
+Comenzamos con el envío de un byte al apretar un pulsador, pero usando una máquina de estados, que iremos ampliando poco a poco para incluir más cosas. En esta primera versión sólo hay una transmisión al apretar el botón SW1. Sucesivas pulsaciones de SW1 no tendrán efecto. El diagrama de estados es el siguiente:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-6-Exp9-states-1.png)  
+
+Donde:
+
+* **E0**: Es el estado inicial: IDLE. El circuito está en reposo hasta que se aprieta el botón SW1 (transición)
+* **E1**: Es el estado final: Transmisión del dato. Al entrar en ese estado se genera la salida o1, asociada a la acción de envío del byte (señal `start` del transisor SPI)
+* **t1**: Transición 1: Es la señal del pulsador la que causa esta transición desde el estado `E0`
+* **o1**: Salida 1, asociada a la acción de comenzar con la transmsión de un dato
+
+Este autómata se implementa mediante 2 biestables DFF, uno para cada estado. Como el estado inicial es E0, está inicializado a 1. La señal `move` actúa sobre ambos biestables y es la encargada de realizar el movimiento del autómata. En este caso el movimiento sólo es debido a la única transición que hay: t1
+
+La transición se produce sólo cuando el autómata está en el estado E0 y se aprita el pulsador. Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-6-Exp9-states-2.png)  
+
+Y este es la medición con el analizador. Sólo se muestr el envío del byte. Si se aprieta el pulsador más veces NO hay transmisión (porque el transmisor SPI nunca más se activará)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-6-Exp9-states-3.png)  
+
+El dato 0xAA se envía perfectamente...
+
+### Experimento 10: Envío de un byte con cada pulsación
+
+Ahora modificamos la máquina de estados para que se envíe un byte (siempre el mismo) con cada pulsación del botón. Pero sólo puede comenzar el siguiente envío cuando ha terminado el anterior. El nuevo diagrama de estados es el siguiente:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-6-Exp10-states-1.png)  
+
+Desde el estado E1 se vuelve al estado inicial cuando se termina la transmisión (señal `done`). Si estando en E1 se aprieta el pulsador, el controlador NO hace nada. Sólo cuando está devuelta en el estado E0 es cuando se puede volver a transmitir el byte
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-6-Exp10-states-2.png)  
+
+El autómata es muy parecido al anterior: Dos biestables pero ahora están en bucle, para volver del estado E1 al E0
+
+La transición t2 se produce cuando estamos en E1 y llega Done. La señal de actualización del autómata (move) ahora se cambia bien cuando se produce la transición t1 o bien la t2
+
+El resultado en el analizador es el mismo que en el experimento 9
+
 
 
