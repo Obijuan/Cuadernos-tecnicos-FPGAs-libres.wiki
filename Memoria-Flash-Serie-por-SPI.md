@@ -265,6 +265,8 @@ Y en el analizador lógico vemos que efectivamente se envían los 2 bytes separa
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-7-Exp12-states-3.png)  
 
+### Experimento 13: Envío de dos bytes diferentes, con espera entre medias
+
 TODO
 
 
