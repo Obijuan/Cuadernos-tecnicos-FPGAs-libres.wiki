@@ -233,6 +233,38 @@ Este es el nuevo autómata. En total hay 3 transiciones. Una al apretar el pulsa
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-6-Exp11-states-1.png)  
 
+Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-6-Exp11-states-2.png)  
+
+El autómata tiene 3 estados, por lo que hay 3 biestables D. Para la espera de los 4 ciclos se utiliza un registro de desplazamiento a la derecha que se activa con la transición 2. Cuatro ciclos después se genera la señal done2. Ambas señales, done y done2 se muestran en el mismo canal 5 del analizador (porque se producen en instantes diferentes)
+
+Esta es el resultado en el analizador lógico:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-6-Exp9-states-3.png)  
+
+Vemos que la señal `done2`  sale efecivamente 4 ciclos tras la señal de done que indica el fin de la transmisión spi
+
+## 2023-09-07
+
+### Experimento 12: Envío de dos bytes iguales, con espera entre medias
+
+Modificamos la máquina estado para que cada vez que se apriete el pulsador se envía un byte, seguido de 4 ciclos de retardo y luego se envía otra vez el mismo valor. Tras esto se vuelve al estado inicial
+
+La **máquina de estados** es la siguiente:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-7-Exp12-states-1.png)  
+
+Hay un total de 4 transiciones. Ahora el transmisor se activa en las transiciones t1 y t3
+
+Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-7-Exp12-states-2.png)  
+
+Y en el analizador lógico vemos que efectivamente se envían los 2 bytes separados por una pausa:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-6-Exp11-states-3.png)  
+
 TODO
 
 
