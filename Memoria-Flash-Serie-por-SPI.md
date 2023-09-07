@@ -263,7 +263,7 @@ Este es el circuito:
 
 Y en el analizador lógico vemos que efectivamente se envían los 2 bytes separados por una pausa:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-6-Exp11-states-3.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-7-Exp12-states-3.png)  
 
 TODO
 
