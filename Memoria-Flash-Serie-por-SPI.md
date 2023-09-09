@@ -291,6 +291,8 @@ Ahora vamos a enviar los dos mismos valores pero sin pausa. Uno a continuación 
 El circuito es el siguiente:
 
 
+TODO
 
+En este ejemplo surge un problema.... hay que documentarlo y analizarlo detenidamente...
 
 
