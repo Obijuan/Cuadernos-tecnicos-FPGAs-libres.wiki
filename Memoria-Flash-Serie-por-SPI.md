@@ -265,9 +265,32 @@ Y en el analizador lógico vemos que efectivamente se envían los 2 bytes separa
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-7-Exp12-states-3.png)  
 
+## 2023-08-30
+
 ### Experimento 13: Envío de dos bytes diferentes, con espera entre medias
 
-TODO
+Vamos a enviar dos bytes diferentes. Para ello ya no introducimos por la entrada del SPI un dato constante, sino uno variable. La forma más sencilla es añadir un registro de 8 bits con el primer dato (0x01) y por su entrada una constante con el segundo dato (0x02). Cuando se active la señal de load de este registro, el dato mostrado al SPI (para su siguiente envío) será 0x02. Basta con activar esta señal en la transición t2 (aunque sería totalmente equivalente hacerlo también con la t1). Cuando llega la señal done indicando que el primer dato se ha transmitido, se actualiza el dato, se realiza la pausa de 4 ciclos y se envía el nuevo valor
+
+El autómata de estados es exactamente el mismo que el anterior
+
+El circuito es este:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-9-Exp13-states-1.png)  
+
+Y este es el resultado. Vemos los dos bytes enviados: `0x01` y `0x02`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-9-Exp13-states-2.png)  
+
+### Experimento 14: Envío de dos bytes diferentes sin espera
+
+Ahora vamos a enviar los dos mismos valores pero sin pausa. Uno a continuación del otro. Eliminaos el estado de espera, y nos quedamos sólo con 3 estados
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-9-Exp14-states-1.png)  
+
+
+El circuito es el siguiente:
+
+
 
 
 
