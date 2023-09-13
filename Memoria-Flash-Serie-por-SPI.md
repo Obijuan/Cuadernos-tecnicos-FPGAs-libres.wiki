@@ -316,5 +316,6 @@ Y este es el resultado:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-13-Exp15-2.png)  
 
+Ahora ya sí que vemos que efectivamente se envía el byte `01` y a continuación el byte `02`
 
 
