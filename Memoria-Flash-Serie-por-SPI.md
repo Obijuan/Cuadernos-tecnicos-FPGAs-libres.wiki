@@ -290,10 +290,29 @@ Ahora vamos a enviar los dos mismos valores pero sin pausa. Uno a continuación 
 
 El circuito es el siguiente:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-9-Exp14-states-2.png)  
+
+Este es el resultado con el analizador lógico:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-9-Exp14-states-3.png)  
+
+El primero byte se lee coorectamente pero el segundo no. Aparece un bit `1` de más, entre el primer byte y el segundo...
+
+He estado haciendo pruebas y más ejemplos, y no consigo solucionarlo
+
+## 2023-09-13
+
+### Experimento 15: Envío de dos bytes diferentes sin espera
+
+Hoy se me ha ocurrido una solución... la máquina de estados del transmisor tiene 9 estados (uno de load y 8 de desplazamiento). Pero esto no debería ser así, porque con el load ya se está enviando el bit más significativo por tanto tendría que haber 7 estados adicionales... lo voy a probar...
+
+siiiiiiii!!!!!!!!! Vaaaaamos!!!!!!!! Ya funciona!!!
+
+El circuito es exactamente el mismo que del experimento 14, pero ahora con el transmisor modificado (versión 0.5):
 
 TODO
 
-En este ejemplo surge un problema.... hay que documentarlo y analizarlo detenidamente...  
-Hay que mirar los cronogramas del envío de varios bytes consecutivamente...
+Imagen del nuevo controlador
+
 
 
