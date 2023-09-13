@@ -265,7 +265,7 @@ Y en el analizador lógico vemos que efectivamente se envían los 2 bytes separa
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-7-Exp12-states-3.png)  
 
-## 2023-08-30
+## 2023-09-09
 
 ### Experimento 13: Envío de dos bytes diferentes, con espera entre medias
 
@@ -310,9 +310,11 @@ siiiiiiii!!!!!!!!! Vaaaaamos!!!!!!!! Ya funciona!!!
 
 El circuito es exactamente el mismo que del experimento 14, pero ahora con el transmisor modificado (versión 0.5):
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-13-Exp15-1.png)  
 
-Imagen del nuevo controlador
+Y este es el resultado:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-13-Exp15-2.png)  
 
 
 
