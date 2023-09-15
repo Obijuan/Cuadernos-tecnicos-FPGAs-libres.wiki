@@ -318,4 +318,7 @@ Y este es el resultado:
 
 Ahora ya sí que vemos que efectivamente se envía el byte `01` y a continuación el byte `02`
 
+## 2023-09-15
+
+### Experimento 15: Envío de wakeup + readid
 
