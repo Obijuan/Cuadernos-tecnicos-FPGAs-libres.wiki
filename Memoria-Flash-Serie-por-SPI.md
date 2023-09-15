@@ -339,3 +339,16 @@ Y este es el resultado en el analizador lógico:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-15-Exp16-3.png)  
 
 ¡Funciona!!!!! siiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii Se lee la identificación de puta madre: `0xEF 0x40 0x16`
+
+### Experimento 17: Envío de wakeup + readid
+
+En este experimento repetimos lo mismo que el anterior: enviar wakeup + readid para leer el identificador de la memoria. Pero al terminar se vuelve al principio. Cada vez que se apriete el pulsador se repite el proceso
+
+El autómata ahora tiene **8 estados**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-15-Exp17-states-1.png)  
+
+
+
+
+
