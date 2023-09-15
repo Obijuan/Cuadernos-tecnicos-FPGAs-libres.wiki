@@ -330,9 +330,11 @@ Tras el envío del comando `READID` se envían los bytes 0xFF indefinidamente (p
 
 Este es el circuito:
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-15-Exp16-2.png)  
 
-Y este el resultado en el analizador lógico:
+El estado 4 (E4) se usa para mantener el SS a nivel bajo indefinidamente... Las transisiones t2 y t3 se usan para pasar al siguiente dato a transmitir
 
-TODO
+Y este es el resultado en el analizador lógico:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-15-Exp16-3.png)  
 
