@@ -348,7 +348,14 @@ El autómata ahora tiene **8 estados**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-15-Exp17-states-1.png)  
 
+El circuito es mucho más grande porque hay que implementar todas las transiciones. En los siguientes experimentos lo reduciremos, si funciona bien
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-15-Exp17-2.png)  
 
+Este es el resultado:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-15-Exp17-3.png)  
+
+siiii! Funciona!!! Ahora
 
 
