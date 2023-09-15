@@ -320,5 +320,19 @@ Ahora ya sí que vemos que efectivamente se envía el byte `01` y a continuació
 
 ## 2023-09-15
 
-### Experimento 15: Envío de wakeup + readid
+### Experimento 16: Envío de wakeup + readid
+
+En este ejemplo vamos a enviar el comando de wakeup seguido de una pausa de 1 ciclo (para que ss se desactive) y luego se envía el comando de readid seguido de infinitos ciclos de reloj... El objetivo es comprobar si se lee bien la flash con este nuevo controlador, y usando un autómata
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-15-Exp16-states-1.png)  
+
+Tras el envío del comando `READID` se envían los bytes 0xFF indefinidamente (para realizar la lectura)  (y SS queda activo todo el rato)
+
+Este es el circuito:
+
+TODO
+
+Y este el resultado en el analizador lógico:
+
+TODO
 
