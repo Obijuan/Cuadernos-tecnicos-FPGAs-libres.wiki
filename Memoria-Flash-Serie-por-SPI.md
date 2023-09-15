@@ -358,7 +358,6 @@ Este es el resultado:
 
 siiii! Funciona!!! Ahora el analizador sí que detecta el modelo de la memoria, porque la transacción ha finalizado (ss se ha puesto a 1). Detecta que se trata de una memoria modelo: **Macronix MX25L6405D**  
 
-En los siguientes experimetos repetiremos lo mismo pero simplificando el circuito
 
 
 
