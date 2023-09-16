@@ -358,6 +358,10 @@ Este es el resultado:
 
 siiii! Funciona!!! Ahora el analizador sí que detecta el modelo de la memoria, porque la transacción ha finalizado (ss se ha puesto a 1). Detecta que se trata de una memoria modelo: **Macronix MX25L6405D**  
 
+## 2023-09-16
+
+### Experimento 18: Leer identificador y mostrarlo en los LEDs
+
 
 
 
