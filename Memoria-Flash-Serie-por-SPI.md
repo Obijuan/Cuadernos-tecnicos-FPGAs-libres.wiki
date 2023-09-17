@@ -396,3 +396,11 @@ Este es el circuito:
 
 Ahora al apretar el pulsador SW1 se hace la captura y en los LEDs se muestra el valor de menor peso: `0x40`. Al apretar `SW2` se muestra el byte de mayor peso `0xEF`. ¡¡¡FUNCIONA!!!!!
 
+### Experimento 21: Leer los 4 bytes del identificador y mostrarlo en los LEDs  
+
+Usando las señales t5,t6,t7 y t8 se capturan los 4 bytes del identificador, y se muestran en los leds. Con el pulsador SW2 se cambia el byte a observar
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-17-Exp21-1.png)  
+
+¡Este circuito FUNCIONA! La lectura se hace correctamente!!!  Ahora es el momento de modularizarlo y simplificarlo
+
