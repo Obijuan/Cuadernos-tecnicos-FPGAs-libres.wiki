@@ -364,7 +364,15 @@ siiii! Funciona!!! Ahora el analizador sí que detecta el modelo de la memoria, 
 
 En este experimento vamos a leer el primer byte del identificador de la memoria y mostrarlo por los leds. Así poco a poco iremos construyendo el receptor spi
 
-Para realizar la captura
+Para realizar la captura utilizamos la transición `t5` que se produce cuando se ha recibido el primer byte. Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-17-Exp18-1.png)  
+
+El resultado en el osciloscopio es este (el mismo):
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-17-Exp18-2.png)  
+
+En los LEDs se lee correctamente el primer byte del identificador: `0xEF`
 
 
 
