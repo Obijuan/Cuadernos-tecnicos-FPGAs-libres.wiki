@@ -374,5 +374,5 @@ El resultado en el osciloscopio es este (el mismo):
 
 En los LEDs se lee correctamente el primer byte del identificador: `0xEF`
 
-
+### Experimento 19: Leer el segundo byte del identificador y mostrarlo en los LEDs
 
