@@ -376,3 +376,13 @@ En los LEDs se lee correctamente el primer byte del identificador: `0xEF`
 
 ### Experimento 19: Leer el segundo byte del identificador y mostrarlo en los LEDs
 
+Para leer el segundo byte bastaría con usar la señal de transición `t6` en lugar de `t5`. Esto es lo que se hace en este circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-17-Exp19-1.png)  
+
+El resultado en el analizador es similar al anterior. Las señales `t5` y `t6` se muestran en el canal `done`:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-17-Exp19-2.png)  
+
+SIN EMBARGO, el byte que se lee y que se muestra en los LEDs es `0x05` cuando debería ser `0x40`. En el analizador se muestra correctamente pero NO es lo que se lee en el registro de lectura del miso.... NO ESTÁ FUNCIONANDO, y hay que averiguar porqué...
+
