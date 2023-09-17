@@ -362,7 +362,9 @@ siiii! Funciona!!! Ahora el analizador sí que detecta el modelo de la memoria, 
 
 ### Experimento 18: Leer un byte del identificador y mostrarlo en los LEDs
 
+En este experimento vamos a leer el primer byte del identificador de la memoria y mostrarlo por los leds. Así poco a poco iremos construyendo el receptor spi
 
+Para realizar la captura
 
 
 
