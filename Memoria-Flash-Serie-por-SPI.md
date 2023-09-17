@@ -386,3 +386,13 @@ El resultado en el analizador es similar al anterior. Las señales `t5` y `t6` s
 
 SIN EMBARGO, el byte que se lee y que se muestra en los LEDs es `0x05` cuando debería ser `0x40`. En el analizador se muestra correctamente pero NO es lo que se lee en el registro de lectura del miso.... NO ESTÁ FUNCIONANDO, y hay que averiguar porqué...
 
+### Experimento 20: Leer dos bytese del identificador y mostrarlos en los LEDs
+
+¡Ya he encontrado el fallo! El más gordo estaba en que se usaba un registro de desplazamiento a la derecha, cuando se debería usar uno hacia la izquierda, ya que el SPI envía primero los bytes de mayor peso.... El segundo problema estaba en que hay que hacerlo en flanco de bajada del reloj, por ello realizamos las lecturas en los flancos de bajada de t5 y t6
+
+Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-17-Exp20-1.png)  
+
+Ahora al apretar el pulsador SW1 se hace la captura y en los LEDs se muestra el valor de menor peso: `0x40`. Al apretar `SW2` se muestra el byte de mayor peso `0xEF`. ¡¡¡FUNCIONA!!!!!
+
