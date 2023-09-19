@@ -454,12 +454,19 @@ Ahora al apretar SW1, sólo se envía el comando de lectura del identificador:
 
 VAmos a empezar el proceso de simplificación. Lo primero es crear un circuito que envíe el comando wakeup al arrancar (con la temporización adecuada). Una vez enviado, el circuito queda ya inicializado. Al apretar el pulsador lo que se envía es el comando READID (pero sólo el comando, no los valores 0xFF para la lectura)
 
-(Dibujo del autómata)...
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-19-Exp25-states-1.png)  
 
-(Circuito)...
+Este es el circuito:
 
-(Cronogramas)...  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-19-Exp25-2.png)  
 
-TODO
+Este es el cronograma que aparece al arrancar la placa:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-19-Exp25-3.png)  
+
+y este es el que aparece al apretar el pulsador SW1
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-19-Exp25-4.png)  
+
 
 
