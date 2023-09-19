@@ -452,7 +452,13 @@ Ahora al apretar SW1, sólo se envía el comando de lectura del identificador:
 
  ### Experimento 25: Enviar sólo wakeup al arrancar el circuito
 
-VAmos a empezar el proceso de simplificación. Lo primero es crear un circuito que envíe el comando wakeup al arrancar (con la temporización adecuada)
+VAmos a empezar el proceso de simplificación. Lo primero es crear un circuito que envíe el comando wakeup al arrancar (con la temporización adecuada). Una vez enviado, el circuito queda ya inicializado. Al apretar el pulsador lo que se envía es el comando READID (pero sólo el comando, no los valores 0xFF para la lectura)
+
+(Dibujo del autómata)...
+
+(Circuito)...
+
+(Cronogramas)...  
 
 TODO
 
