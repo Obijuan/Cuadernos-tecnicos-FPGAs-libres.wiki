@@ -434,6 +434,21 @@ Este es el nuevo autómata a implementar:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-19-Exp24-states-1.png)   
 
+En el circuito hemos cambiado la parte que envía el dato al transmisor del SPI. Ahora son unos multiplexores que envían el comando WAKEUP (0xAB) cuando el autómata está en el estado E0, el comando READID (0x0F) cuando estamos en los estados E2 y E8, y en el resto de estados el valor que se envía es 0xFF
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-19-Exp24-2.png)  
 
+En todos los casos el identificador se muestra correctamente por los LEDs
+
+En el analizador vemos los siguiente: Al apretar reset se ve que se envían los dos comandos: wakeup y rdid:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-19-Exp24-3.png)  
+
+Ahora al apretar SW1, sólo se envía el comando de lectura del identificador:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-19-Exp24-4.png) 
+
+¡¡FUNCIONA MUY BIEN!!!
+
+ 
 
