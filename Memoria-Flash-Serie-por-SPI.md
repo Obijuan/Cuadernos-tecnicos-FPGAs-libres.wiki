@@ -426,3 +426,14 @@ Ahora refinamos un poco el circuito de espera para consumir menos recursos. Usam
 
  El identificador se sigue leyendo correctamente en los LEDs
 
+### Experimento 24: Lectura identificador automática y con pulsador
+
+Vamos a modificar el autómata para que nada más arrancar se despierte la flash y se lea el identificador. Al apretar el pulsador SW1 se lee directamente el identificador (sin enviar wake-up)
+
+Este es el nuevo autómata a implementar:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-19-Exp24-states-1.png)   
+
+
+
+
