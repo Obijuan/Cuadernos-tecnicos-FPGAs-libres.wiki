@@ -404,3 +404,21 @@ Usando las señales t5,t6,t7 y t8 se capturan los 4 bytes del identificador, y s
 
 ¡Este circuito FUNCIONA! La lectura se hace correctamente!!!  Ahora es el momento de modularizarlo y simplificarlo
 
+## 2023-09-19
+
+### Experimento 22: Lectura inicial del identificador
+
+Vamos a modificar el experimento 21 para hacer que se envíe el comando wakeup + rdid nada más arrancar la placa  
+Para ello vamos a añadir un tic en la transición t1, para comenzar bien cuando se apriete la tecla SW1 o bien cuando llegue el tic inicial  
+He comprobado que si se pone un tic inicial (con el circuito start) el sistema no funciona. Para encontrar el problema lo he sustituido por un tic retrasado un número de ciclos usando el componente sys-delay. He comprobado **EXPERIMENTALMENTE** que se necesitan **al menos 50 ciclos de relog** (0x32) para que la memoria flash sea accesible a través del SPI. Si se hace antes de esos 50 ciclos, por miso sólo se recibe el valor 0xFF
+
+Este es el circuito de pruebas:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-19-Exp22-1.png)  
+
+En los LEDs se puede comprobar que efectivamente se lee el valor correcto: `0xEF 0x40 0x16 0x00`
+
+
+
+
+ 
