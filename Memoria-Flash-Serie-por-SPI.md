@@ -418,7 +418,11 @@ Este es el circuito de pruebas:
 
 En los LEDs se puede comprobar que efectivamente se lee el valor correcto: `0xEF 0x40 0x16 0x00`
 
+### Experimento 23: Lectura inicial del identificador
 
+Ahora refinamos un poco el circuito de espera para consumir menos recursos. Usamos un contador de 6 bits para esperar 64 ciclos. Cuando el contador llega al máximo, se activa la transición t1 y el contador se queda inactivo (en estado de reset): Ya no vuelve a generar el tic de inicialización
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-19-Exp23-1.png)  
 
- 
+ El identificador se sigue leyendo correctamente en los LEDs
+
