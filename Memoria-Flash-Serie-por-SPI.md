@@ -468,5 +468,25 @@ y este es el que aparece al apretar el pulsador SW1
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-19-Exp25-4.png)  
 
+### Experimento 26: Transmisor spi de bus
 
+El circuito es el mismo que el del experimento 25, pero ahora se ha creado un bloque con el transmisor SPI con una **entrada de bus**. Los 8 bits más significativos de este bus son el dato a enviar, y el bit de menor peso es la señal de transmisión (start)
+
+Este es el nuevo circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-19-Exp26-1.png)   
+
+### Experimento 27: transmisor spi de bus simplificado
+
+Este es el mismo circuito que el 26, pero con un controlador más simplificado. Inicialmente el biestable RS de estado (config) está a 0, indicando que NO está configurada la eeprom. Al cabo de 64 ciclos, se realiza el envío del comando wakeup. Cuando termina, al señal de done se retrasa 1 ciclo y se cambia el estado a config=1. Esto hace que en los próximos comandos ya no sean wakeup. Además ahora ya se devuelve la señal busy y done del propio controlador del SPI (sin retrasar)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-19-Exp27-1.png)  
+
+Este es el cronograma al arrancar:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-19-Exp27-2.png)  
+
+Y este es el cronograma al apretar el pulsador sw1:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-19-Exp27-3.png) 
 
