@@ -450,5 +450,10 @@ Ahora al apretar SW1, sólo se envía el comando de lectura del identificador:
 
 ¡¡FUNCIONA MUY BIEN!!!
 
- 
+ ### Experimento 25: Enviar sólo wakeup al arrancar el circuito
+
+VAmos a empezar el proceso de simplificación. Lo primero es crear un circuito que envíe el comando wakeup al arrancar (con la temporización adecuada)
+
+TODO
+
 
