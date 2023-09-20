@@ -495,4 +495,4 @@ Y este es el cronograma al apretar el pulsador sw1:
 ### Experimento 28: SPI flash con inicializacion  
 
 TODO
-
+El circuito ya está hecho y funciona. Hay que documentarlo (y cambiar el logo del transmisor para añadir el 0 que indica que arranca al comienzo)  
