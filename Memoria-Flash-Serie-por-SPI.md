@@ -516,7 +516,19 @@ Falta por comprobar si el comando READID funciona correctamente cuando se envía
 
 ### Experimento 29: SPI flash con inicializacion  
 
-TODO
+En este experimento se transmite indefinidamente el comando READID para comprobar que el identificador se puede leer. Sólo se lee una vez ya que la señal SS no se debería poner a 1 (por el envío continuo de READID)
+
+Este es el circuito de pruebas:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-21-Exp29-1.png)  
+
+Y este es el resultado en el **analizador lógico**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-21-Exp29-2.png)  
+
+El controlador está funcionando!!! El identificador que se lee es correcto: `0xEF`, `0x40`, `0x16`, `0x00`
+
+
 
 
 
