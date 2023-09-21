@@ -512,6 +512,11 @@ Al apretar el pulsador `SW1` se envía el comando `READID`. Este es el resultado
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-21-Exp28-3.png)  
 
+Falta por comprobar si el comando READID funciona correctamente cuando se envían más ciclos de reloj. Ese es el trabajo del próximo experimento
+
+### Experimento 29: SPI flash con inicializacion  
+
+TODO
 
 
 
