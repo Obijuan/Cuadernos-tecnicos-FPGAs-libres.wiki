@@ -494,5 +494,25 @@ Y este es el cronograma al apretar el pulsador sw1:
 
 ### Experimento 28: SPI flash con inicializacion  
 
-TODO
-El circuito ya está hecho y funciona. Hay que documentarlo (y cambiar el logo del transmisor para añadir el 0 que indica que arranca al comienzo)  
+El transmisor del SPI básico junto con el controlador para enviar el comando WAKEUP de inicialización se ha encapsulado todo en el bloque de **Nivel 1** `sys-spi-tx-bus-zero`
+
+Nada más arrancar el circuito este controlador envía el comando WAKEUP y lo señaliza activando la señal `done0`. A partir de ese momento ya se comporta como un controlador SPI normal: envía el comando y cuando termina activa `done`. La señal de `busy` está a 1 durante toda la transmisión 
+
+En este experimento se envía el comando `READID` justo al terminar la inicialización y también cada vez que se aprieta el pulsador `SW1`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-21-Exp28-1.png)  
+
+Este es el resultado al apretar el pulsador de `RESET`:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-21-Exp28-2.png)  
+
+Vemos que efectivamente se envía el comando `WAKEUP` y justo a continuación el `READID`. Entremedias la señal de `SS` se pone a 1 durante un ciclo
+
+Al apretar el pulsador `SW1` se envía el comando `READID`. Este es el resultado en el analizador:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-21-Exp28-3.png)  
+
+
+
+
+
