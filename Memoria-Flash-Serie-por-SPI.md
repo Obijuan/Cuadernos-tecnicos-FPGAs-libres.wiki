@@ -530,7 +530,17 @@ El controlador está funcionando!!! El identificador que se lee es correcto: `0x
 
 ### Experimento 30: Lectura de la identificación en los LEDs 
 
-En este experimento se lee la identificación de la flash y se muestra en los LEDs. Es lo mismo que se hacía en el experimento x
+En este experimento se lee la identificación de la flash y se muestra en los LEDs. Es lo mismo que se ha hecho en el experimento 21 pero usando el transmisor spi con la inicialización
+
+Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-21-Exp30-1.png)  
+
+Y esto es lo que se muestra en el analizador lógico:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-21-Exp30-2.png)  
+
+Efectivamente el identificador se ve en los LEDs... ¡¡FUNCIONA!!
 
 TODO
 
