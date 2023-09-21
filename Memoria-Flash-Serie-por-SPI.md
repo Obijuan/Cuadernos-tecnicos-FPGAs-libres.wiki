@@ -514,7 +514,7 @@ Al apretar el pulsador `SW1` se envía el comando `READID`. Este es el resultado
 
 Falta por comprobar si el comando READID funciona correctamente cuando se envían más ciclos de reloj. Ese es el trabajo del próximo experimento
 
-### Experimento 29: SPI flash con inicializacion  
+### Experimento 29: Comando READID
 
 En este experimento se transmite indefinidamente el comando READID para comprobar que el identificador se puede leer. Sólo se lee una vez ya que la señal SS no se debería poner a 1 (por el envío continuo de READID)
 
@@ -528,8 +528,10 @@ Y este es el resultado en el **analizador lógico**:
 
 El controlador está funcionando!!! El identificador que se lee es correcto: `0xEF`, `0x40`, `0x16`, `0x00`
 
+### Experimento 30: Lectura de la identificación en los LEDs 
 
+En este experimento se lee la identificación de la flash y se muestra en los LEDs. Es lo mismo que se hacía en el experimento x
 
-
+TODO
 
 
