@@ -490,7 +490,7 @@ Y este es el cronograma al apretar el pulsador sw1:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-19-Exp27-3.png) 
 
-## 2023-09-20 
+## 2023-09-21 
 
 ### Experimento 28: SPI flash con inicializacion  
 
