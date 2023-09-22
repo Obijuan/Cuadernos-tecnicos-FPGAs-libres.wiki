@@ -626,6 +626,28 @@ Para hacer otra prueba vamos a leer de la dirección 0x000001. Simplemente ponem
 
 Ahora los bytes leídos son: `0x00 0x00 0xFF 0x7E 0xAA 0x99 0x7E`, que son correctos
 
+### Experimento 37: Lectura de la flash y escritura desde el PC
+
+El objetivo es escribir bytes en la flash usando un programa desde el PC, y luego leerlos desde la FPGA con el controlador flash por SPI. Elegimos como dirección de prueba `0x04AABB`, que es la misma que usamos en el tutorial del spi
+
+Primero volcamos 8 bytes de esa dirección para conocer sus valores. Esto lo podemos hacer con el programa `iceprog`
+
+El comando que utilizamos es este:
+
+```
+apio raw "iceprog -o 0x04AABB -R 8 dump.bin" && hd dump.bin
+```
+
+Si nunca antes habíamos escrito nada en esa posición, estará todo a 0xFF:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp37-1.png)  
+
+El comando anterior vuelca los 8 bytes en el fichero `dump.bin` y luego se utiliza `hd` para visualizarlo
+
+
+
+
+
 TODO
 
 
