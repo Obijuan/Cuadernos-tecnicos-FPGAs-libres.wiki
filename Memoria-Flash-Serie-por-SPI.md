@@ -554,7 +554,14 @@ El último estado es para la recepción del cuarto byte del identificador. Lo ne
 
 El cronograma es exactamente el mismo que en experimento 30
 
-### Experimento 31: Lectura de la indentificación en los LEDs  
+### Experimento 32: Lectura de la indentificación en los LEDs  
+
+El circuito para la lectura del identificador lo encapsulamos en el elemento **flash-readid**. Este experimento es igual que el 31, pero mucho más simplificado
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp32-1.png)  
+
+El cronograma es exactamente el mismo que el experimento 31
+
 TODO
 
 
