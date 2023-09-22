@@ -600,6 +600,21 @@ En el analizador lógico vemos que funciona correctamente. El protocolo del anal
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp35-2.png)  
 
+### Experimento 36: hacia la lectura de un byte
+
+Llega el momento de la verdad... ahora enviamos infinitos bytes adicional para que se realice la lectura de la dirección 0x000000 y las siguientes. El autómata lo metemos en un bucle infinito. Cuando llega al estado `E4` se queda ahí indefinidamente
+
+Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp36-1.png)  
+
+En el analizador lógico vemos los primeros 7 bytes que se leen a partir de la dirección 0x000000:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp36-2.png)  
+
+Los valores leídos son: `0xFF 0x00 0x00 0xFF 0x7E 0xAA 0x99`
+
+
 TODO
 
 
