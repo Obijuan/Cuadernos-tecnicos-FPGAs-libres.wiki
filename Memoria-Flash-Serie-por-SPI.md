@@ -678,6 +678,17 @@ Ya tenemos la seguridad que nuestro circuito lee correctamente la información d
 
 ### Experimento 38: Lectura de un byte de la flash
 
-TODO
+En este experimento leemos sólo un byte de la dirección 0x04AABB, y lo mostramos en los LEDs. Lo que tiene que aparecer es el valor 0x81 que es el primer número del patrón que hemos guardado previamente en esa dirección
+
+El circuito es este:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp38-1.png)  
+
+Con el analizador vemos que se lee el valor correcto:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp38-2.png)  
+
+Y lo más importante, este valor sale por los LEDs!!! ¡¡FUNCIONA!!
+
 
 
