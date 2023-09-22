@@ -644,7 +644,15 @@ Si nunca antes habíamos escrito nada en esa posición, estará todo a 0xFF:
 
 El comando anterior vuelca los 8 bytes en el fichero `dump.bin` y luego se utiliza `hd` para visualizarlo
 
+Modificamos el circuito anterior para acceder a la dirección **0x04AABB** y ver su volcado
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp37-3.png)  
+
+En el analizador vemos el volcado. Comprobamos que efectivamente TODO está a 0xFFs
+
+Ahora creamos el fichero `test.bin` con el siguiente patrón de 8 bits: `0x81 0x42 0x24 0x18 0x08 0x04 0x02 0x01`. Para comprobar que lo tenemos correcto lo visualizamos con hd:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp37-2.png)  
 
 
 
