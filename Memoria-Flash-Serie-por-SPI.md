@@ -542,6 +542,17 @@ Y esto es lo que se muestra en el analizador lógico:
 
 Efectivamente el identificador se ve en los LEDs... ¡¡FUNCIONA!!
 
+## 2023-09-22
+
+### Experimento 31: Lectura de la identificación en los LEDs 
+
+El circuito de este experimento es igual al del experimento 30, pero simplificando el autómata del controlador. En vez de colocar 5 biestables D para los estados, se usa un registro de desplazamiento de 5 bits. Los 4 primeros bits representan los estados de transmisión de los 4 primeros bytes, de los cuales, el primero es el comando readid y los 3 siguientes se usan para la recepción
+
+El último estado es para la recepción del cuarto byte del identificador. Lo necesitamos para saber cuándo termina el controlador
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp31-1.png)  
+
+### Experimento 31: Lectura de la indentificación en los LEDs  
 TODO
 
 
