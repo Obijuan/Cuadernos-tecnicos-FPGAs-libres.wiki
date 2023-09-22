@@ -590,6 +590,15 @@ En el analizador lógico vemos que el comando `READ` se envía bien. El protocol
 
 ### Experimento 35: hacia la lectura de un byte
 
+Ampliamos el circuito del experimento 34 para enviar la dirección. Son direcciones de 3 bytes, y se envían primero los bytes de MAYOR PESO. Vaos a hacer pruebas con la dirección 0x000000. Los 4 bytes a enviar (1 del comando más 3 de las direcciones) los guardamos en registros de 8 bits conectados entre ellos, para enviarlos secuencialmente.
+
+Definimos un autómata controlador. En el estado E0 se envía el primer byte, en el E1 el primero y en el E2 el segundo. Los bytes se envían en las transiciones. La primera transición es la entrada a E0, luego de E0->E1, E1->E2 y al salir de E3 (4 transiciones en total)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp35-1.png)  
+
+En el analizador lógico vemos que funciona correctamente. El protocolo del analizador detecta el comando READ y la dirección de acceso (0x000000)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp35-2.png)  
 
 TODO
 
