@@ -552,6 +552,8 @@ El último estado es para la recepción del cuarto byte del identificador. Lo ne
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp31-1.png)  
 
+El cronograma es exactamente el mismo que en experimento 30
+
 ### Experimento 31: Lectura de la indentificación en los LEDs  
 TODO
 
