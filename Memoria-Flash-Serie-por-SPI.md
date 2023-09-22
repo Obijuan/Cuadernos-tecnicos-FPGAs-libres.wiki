@@ -676,6 +676,8 @@ SIIIIIII!!!! FUNCIONA!!!!
 
 Ya tenemos la seguridad que nuestro circuito lee correctamente la información de la flash, al menos de momento en modo "continuo"
 
+### Experimento 38: Lectura de un byte de la flash
+
 TODO
 
 
