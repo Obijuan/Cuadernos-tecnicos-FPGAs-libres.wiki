@@ -620,6 +620,12 @@ Para comprobar si esas bytes leídos son correctos, vamos a ver el contenido del
 
 SIIIIIIIIIIIIIIIIII!!! FUNCIONA!!!!!!!!!!!!! VAAAAAMOS!!!!!
 
+Para hacer otra prueba vamos a leer de la dirección 0x000001. Simplemente ponemos el valor 0x01 en el byte bajo de la dirección (A0) y repetimos. Esto es lo que sale en el analizador:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp36-4.png)  
+
+Ahora los bytes leídos son: `0x00 0x00 0xFF 0x7E 0xAA 0x99 0x7E`, que son correctos
+
 TODO
 
 
