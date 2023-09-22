@@ -562,6 +562,16 @@ El circuito para la lectura del identificador lo encapsulamos en el elemento **f
 
 El cronograma es exactamente el mismo que el experimento 31
 
+### Experimento 33: Lectura de la indentificación en los LEDs al inicio
+
+Si ahora queremos leer automáticamente el identificador de la flash, al arrancar el circuito, basta con conectar la salida `done0` con la entrada `start` del bloque **flash-readid**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp33-1.png)  
+
+Con el analizador lógico vemos que al hacer el reset se envía el comando wakeup y luego el readid. En los leds se ve perfectamente el identificador
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp33-2.png)    
+
 TODO
 
 
