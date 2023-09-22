@@ -614,6 +614,11 @@ En el analizador lógico vemos los primeros 7 bytes que se leen a partir de la d
 
 Los valores leídos son: `0xFF 0x00 0x00 0xFF 0x7E 0xAA 0x99`
 
+Para comprobar si esas bytes leídos son correctos, vamos a ver el contenido del fichero con el bitstream, que es el que se graba en la flash. 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp36-3.png)  
+
+SIIIIIIIIIIIIIIIIII!!! FUNCIONA!!!!!!!!!!!!! VAAAAAMOS!!!!!
 
 TODO
 
