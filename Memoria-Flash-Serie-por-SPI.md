@@ -656,7 +656,25 @@ Ahora creamos el fichero `test.bin` con el siguiente patrón de 8 bits: `0x81 0x
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp37-2.png)  
 
+Guardamos este fichero en la flash, en la dirección 0x04AABB, usando el comando:
 
+```
+apio raw "iceprog -o 0x04AABB test.bin"
+```
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp37-5.png)  
+
+Comprobamos, también con iceprog, que efectivamente ahora tenemos ese patrón grabado en la dirección 0x04AABB:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp37-6.png)  
+
+Hacemos la prueba DEFINITIVA con el analizador para ver si nuestro circuito lee el nuevo patrón:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp37-7.png)  
+
+SIIIIIII!!!! FUNCIONA!!!!
+
+Ya tenemos la seguridad que nuestro circuito lee correctamente la información de la flash, al menos de momento en modo "continuo"
 
 TODO
 
