@@ -572,6 +572,12 @@ Con el analizador lógico vemos que al hacer el reset se envía el comando wakeu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp33-2.png)    
 
+### Experimento 34: hacia la lectura de un byte
+
+Lo siguiente es empezar con la lectura de un byte de la flash. Lo primero es localizar el comando y saber cómo se usa
+
+
+
 TODO
 
 
