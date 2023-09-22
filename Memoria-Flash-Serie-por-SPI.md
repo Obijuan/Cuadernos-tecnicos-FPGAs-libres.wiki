@@ -576,6 +576,19 @@ Con el analizador lógico vemos que al hacer el reset se envía el comando wakeu
 
 Lo siguiente es empezar con la lectura de un byte de la flash. Lo primero es localizar el comando y saber cómo se usa
 
+Leo en la hoja de datos que el comando para leer la flash es **READ** cuyo código es `03`. A continuación hay que enviar la dirección a la que se quiere acceder (3 bytes) y luego tantos bytes como se quieran leer. Con este comando se podría volcar la memoria completa... Esto es muy interesante
+
+Comenzamos enviando el comando **READ** cuando se aprieta el pulsador. Y no metemos nada más
+
+Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp34-1.png)  
+
+En el analizador lógico vemos que el comando `READ` se envía bien. El protocolo del analizador lo detecta correctamente
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-22-Exp34-2.png)
+
+### Experimento 35: hacia la lectura de un byte
 
 
 TODO
