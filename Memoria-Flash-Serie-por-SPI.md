@@ -690,5 +690,23 @@ Con el analizador vemos que se lee el valor correcto:
 
 Y lo más importante, este valor sale por los LEDs!!! ¡¡FUNCIONA!!
 
+## 2023-09-25
+
+### Experimento 39: Bloque SL-block-3x8
+
+El bloque **SL-block-3x8** es igual que el registro de desplazamiento a la izquierda SL, pero usando bytes (grupos de 8 bits). El desplazamiento a la izquierda es de 1 bloque (1 byte)
+
+Este bloque nos servirá para simplificar y organizar mejor el circuito para leer un byte de una dirección de la flash
+
+Este es el circuito de prueba:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-25-Exp39-1.png)  
+
+### Experimento 40: Lectura de un byte de la flash
+
+Simplificamos el circuito para leer un byte de la flash usando el elemento SL-block. La dirección se pasa como parámetro
+
+Este es el circuito:
+
 
 
