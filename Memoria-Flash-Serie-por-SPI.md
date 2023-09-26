@@ -702,11 +702,17 @@ Este es el circuito de prueba:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-25-Exp39-1.png)  
 
+## 2023-09-25
+
 ### Experimento 40: Lectura de un byte de la flash
 
 Simplificamos el circuito para leer un byte de la flash usando el elemento SL-block. La dirección se pasa como parámetro
 
 Este es el circuito:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-26-Exp40-1.png)  
 
+El cronograma sigue siendo el mismo:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-26-Exp40-2.png)  
 
