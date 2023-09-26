@@ -734,4 +734,13 @@ El cronograma sigue siendo el mismo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-26-Exp42-2.png)  
 
+### Experimento 43: Lectura de un byte de la flash
+
+Este es el mismo circuito, pero más simplificado y ordenado para encapsularlo en el bloque flash-read-byte
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-26-Exp43-1.png)  
+
+Mismo cronograma (se incluye la señal de start para comprobar que busy y done funcionan bien)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-26-Exp43-2.png)  
 
