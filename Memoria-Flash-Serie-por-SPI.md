@@ -726,4 +726,12 @@ Lo utilizaremos para el circuito de la lectura de la flash
 
 ### Experimento 42: Lectura de un byte de la flash
 
+Este es el nuevo circuito usando el bloque **SL-block-ld-3x8**. Ahora la lectura se realiza con cada pulsación de SW1 (antes había que resetear antes de pulsar SW1)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-26-Exp42-1.png)  
+
+El cronograma sigue siendo el mismo
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-26-Exp42-2.png)  
+
 
