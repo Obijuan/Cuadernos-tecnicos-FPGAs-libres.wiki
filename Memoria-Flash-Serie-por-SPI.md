@@ -716,3 +716,14 @@ El cronograma sigue siendo el mismo:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-26-Exp40-2.png)  
 
+### Experimento 41: 3x8 SL-block-ld
+
+El bloque **SL-block-ld-3x8** es igual que el **SL-block-3x8** del experimento 39, pero añadiendo la entrada de **load** para cargar el valor desde el exterior
+
+Lo utilizaremos para el circuito de la lectura de la flash
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-26-Exp41-1.png)  
+
+### Experimento 42: Lectura de un byte de la flash
+
+
