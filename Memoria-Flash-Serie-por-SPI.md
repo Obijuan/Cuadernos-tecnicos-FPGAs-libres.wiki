@@ -827,5 +827,12 @@ Encapsulamos el experimento anterior en el nuevo controlador flash-read16-bus
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-28-Exp51-1.png)  
 
+### Experimento 52: bloque Flash-read16
+
+Este es el controlador final para leer una media palabra (16-bytes) de la memoria flash
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-28-Exp52-1.png)  
+
+
 
 
