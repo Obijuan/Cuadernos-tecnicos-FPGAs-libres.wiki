@@ -785,3 +785,14 @@ Este es el mismo circuito del experimento 47, pero con el nuevo bloque flash. La
 
 ¡¡Funciona!!
 
+### Experimento 48: Bloque Flash-readbyte
+
+Simplificamos el experimento anterior, encapsulando en un componente nuevo la parte de incremento/decremento de la dirección. También eliminamos la parte de visualización con el analizador, que ya no es necesario
+
+El circuito simplificado es el siguiente:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-28-Exp48-1.png)  
+
+Funciona correctamente
+
+
