@@ -758,3 +758,17 @@ Este es el resultado con el analizador lógico. Al apretar el botón de RESET se
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-28-Exp44-2.png)  
 
+### Experimento 45: Controlador flash-readbyte-bus: Lectura de varios bytes
+
+Vamos a modificar el experimento anterior para visualizar en los LEDs varios bytes. Cada vez que se aprieta SW1 se lee el siguiente byte de la memoria y se muestra en los LEDs. Esto permite recorrer la memoria flash manualmente y byte a byte
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-28-Exp45-1.png)
+
+Al probarlo vemos que efectivamente en los leds salen los bytes 0x81, 0x42, 0x24, 0x18, 0x08, 0x04, 0x02, 0x01 y a partir de ahí todo 0xFFs...
+(Esos son los valores guardados en la flash)... ¡¡FUNCIONA!!
+
+### Experimento 46: Controlador flash-readbyte-bus: desplazamiento por la memoria
+
+En este experimetno se usan los botones SW2 y SW1 para incrementar o decrementar la posición actual de la memoria y mostrar el byte que almacena en los LEDs
+
+TODO
