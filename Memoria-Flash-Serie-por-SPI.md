@@ -817,4 +817,12 @@ Estos bytes se ven en los LEDs, ya con la ordenación correcta. Primero el 0x81 
 
 ### Experimento 50: Lectura de media palabra (16-bits)
 
+Encapsulamos la funcionalidad de cambiar los pesos de los bytes en el bloque reversal-2x8, de la colección icewires. Este es el nuevo circuito, que funciona exactamente igual que el anterior
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-28-Exp50-1.png)  
+
+### Experimento 51: Controlador flash-read16-bus
+
+Encapsulamos el experimento anterior en el nuevo controlador flash-read16-bus
+
 
