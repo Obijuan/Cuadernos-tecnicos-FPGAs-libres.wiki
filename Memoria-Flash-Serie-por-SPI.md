@@ -825,7 +825,7 @@ Encapsulamos la funcionalidad de cambiar los pesos de los bytes en el bloque rev
 
 Encapsulamos el experimento anterior en el nuevo controlador flash-read16-bus
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-28-Exp50-1.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-28-Exp51-1.png)  
 
 
 
