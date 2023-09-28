@@ -744,3 +744,9 @@ Mismo cronograma (se incluye la señal de start para comprobar que busy y done f
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-26-Exp43-2.png)  
 
+## 2023-09-28
+
+### Experimento 44: Bloque Flash-readbyte-bus
+
+Es el momento de encapsularlo todo en un bloque controlador que se conecta directamente al bus spi. Que existan bloques de bus spi nos permite añadir comandos fácilmente (readid, readbyte...)
+
