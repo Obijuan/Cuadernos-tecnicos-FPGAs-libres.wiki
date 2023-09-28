@@ -795,4 +795,7 @@ El circuito simplificado es el siguiente:
 
 Funciona correctamente
 
+### Experimento 49: Lectura de media palabra (16-bits)
+
+Vamos a crear un controlador para leer una media palabra (16-bits). 
 
