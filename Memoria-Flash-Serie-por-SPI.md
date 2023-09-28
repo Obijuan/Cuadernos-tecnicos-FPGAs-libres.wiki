@@ -799,3 +799,20 @@ Funciona correctamente
 
 Vamos a crear un controlador para leer una media palabra (16-bits). 
 
+Partimos del experimento 43, y lo modificamos para la lectura de 16-bits
+
+El registro de estado de la transmisión (ETX) es de 4 bytes. Se ha incrementado a 5 bytes, ya que ahora hay un byte más (y se debe transmitir el valor 0xFF para su recepción). El resto del autómata se deja igual
+
+El registro de desplazamiento que recibe por miso pasa a ser de 16 bits (que es el tamaño del dato a recibir). Este controlador funciona en little-endian. En la memoria están guardados los bytes a y b en ese orden (ab). Primero se lee el `a` y luego el `b`. En el registro de desplazamiento quedan almacenadmos como ab, donde a es el de mayor peso y b el de menor peso.  Pero como es little endian, hay que dar la vuelta a los bytes. Se capturan en el registro como ba
+
+Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-28-Exp49-1.png)  
+
+Con el analizador vemos que se han recibido los dos bytes: 0x81 y 0x42
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-28-Exp49-2.png)  
+
+Estos bytes se ven en los LEDs, ya con la ordenación correcta. Primero el 0x81 (el de menor peso) y luego 0x42 (el de mayor peso)
+
+
