@@ -771,4 +771,14 @@ Al probarlo vemos que efectivamente en los leds salen los bytes 0x81, 0x42, 0x24
 
 En este experimetno se usan los botones SW2 y SW1 para incrementar o decrementar la posición actual de la memoria y mostrar el byte que almacena en los LEDs
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-28-Exp46-1.png)  
+
+¡¡Funciona!!
+
+### Experimento 47: Bloque Flash-readbyte
+
+Ya lo tenemos todo listo para encapsular nuevamente el controlador flash y el spi en un único bloque de acceso al a flash que permite leer un byte
+
+
+
 TODO
