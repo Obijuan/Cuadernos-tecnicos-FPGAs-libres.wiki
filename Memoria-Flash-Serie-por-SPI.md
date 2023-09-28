@@ -833,6 +833,15 @@ Este es el controlador final para leer una media palabra (16-bytes) de la memori
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-28-Exp52-1.png)  
 
+### Experimento 53: 
+
+Lectura de una palabra (32-bits)
+
+El controlador es similar al de 16 bits pero usando un registro de desplazamiento de 7 bits para incluir la transmisión de 2 bytes adicionales. Los registros de recepción pasan de 16 a 32 bits
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-28-Exp53-1.png)  
+
+
 
 
 
