@@ -779,6 +779,9 @@ En este experimetno se usan los botones SW2 y SW1 para incrementar o decrementar
 
 Ya lo tenemos todo listo para encapsular nuevamente el controlador flash y el spi en un único bloque de acceso al a flash que permite leer un byte
 
+Este es el mismo circuito del experimento 47, pero con el nuevo bloque flash. Las señales del SPI de salida se han agrupado en un bus para que sea más sencillo
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-28-Exp47-1.png)  
 
-TODO
+¡¡Funciona!!
+
