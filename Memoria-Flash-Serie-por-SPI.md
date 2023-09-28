@@ -750,3 +750,11 @@ Mismo cronograma (se incluye la señal de start para comprobar que busy y done f
 
 Es el momento de encapsularlo todo en un bloque controlador que se conecta directamente al bus spi. Que existan bloques de bus spi nos permite añadir comandos fácilmente (readid, readbyte...)
 
+Este circuito lee el byte de la posición de memoria 0x04AABB y lo muestra en los LEDS. Lo hace automáticamente al arrancar
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-28-Exp44-1.png)  
+
+Este es el resultado con el analizador lógico. Al apretar el botón de RESET se envía primero el comando wakeup y luego el de lectura del byte. El byte leído es el 0x81, que se muestra correctamente en los LEDs
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-28-Exp44-2.png)  
+
