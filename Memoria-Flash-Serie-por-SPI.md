@@ -815,4 +815,6 @@ Con el analizador vemos que se han recibido los dos bytes: 0x81 y 0x42
 
 Estos bytes se ven en los LEDs, ya con la ordenación correcta. Primero el 0x81 (el de menor peso) y luego 0x42 (el de mayor peso)
 
+### Experimento 50: Lectura de media palabra (16-bits)
+
 
