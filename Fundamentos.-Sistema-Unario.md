@@ -22,3 +22,13 @@
 * Control del volúmen: Lo mismo
 * Contar eventos. Por ejemplo los contadores mecánicos de personas. El operario hace una pulsación con cada persona que entra. El resultado se muestra luego en decimal, pero la introducción de esos datos es en UNARIO!!
 
+## Circuitos
+
+* Ejemplo 1: Mostrar un número unario de 4 bits en los LEDs
+* Ejemplo 2: Contador unario
+* Hacer cosas cuando hayan ocurrido x eventos
+* Ábaco
+* LED parpadeante sgún llegan eventos
+* LED parpadeante usando ciclos del sistema
+
+
