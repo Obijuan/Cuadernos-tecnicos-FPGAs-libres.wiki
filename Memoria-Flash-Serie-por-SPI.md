@@ -845,5 +845,9 @@ En el analizor se observan los 4 bytes leidos. En los LEDs se ven sus valores co
 
 ## 2023-09-29
 
+### Experimento 54: Lectura de una palabra (32-bits)
 
+Creamos el bloque reversal-4x8 para encapsular lo relacionado con el formato little endian
+
+TODO
 
