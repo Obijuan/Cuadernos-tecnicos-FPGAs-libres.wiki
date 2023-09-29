@@ -11,8 +11,6 @@
   * Número 2: 🟢️🟢️
   * Número 3: 🟢️🟢️🟢️
 * El sistem unario lo usa Penrose en su libro "La nueva mente del emperador", página 59, para hablar de máquinas de Turing
-* El sistema unario lo usa Turing en su artículo sobre computabilidad (Consultar el libro "The Annotated
-Turing", de Charles Petzold)
 * El sistema unario se usa en el mensaje codificado para extraterrestres (["A Beacon in the Galaxy: Updated Arecibo Message for Potential FAST and SETI Projects"](https://arxiv.org/abs/2203.04288))  
 
 ## Usos del sistema unario
