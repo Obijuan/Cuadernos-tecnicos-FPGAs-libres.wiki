@@ -847,7 +847,13 @@ En el analizor se observan los 4 bytes leidos. En los LEDs se ven sus valores co
 
 ### Experimento 54: Lectura de una palabra (32-bits)
 
-Creamos el bloque reversal-4x8 para encapsular lo relacionado con el formato little endian
+Creamos el bloque **reversal-4x8** para encapsular lo relacionado con el formato little endian. Se encuentra en la colección icewires
+
+El circuito completo es este
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-29-Exp54-1.png)  
+
+El cronograma es el mismo que el anterior. Funciona correctamente (y en los LEDs se muestran los 4 bytes correctamente)
 
 TODO
 
