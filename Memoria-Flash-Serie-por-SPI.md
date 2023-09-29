@@ -861,6 +861,9 @@ Encapsulamos el circuito en el controlador flash-read32-bus que se conecta por e
 
 Este es el circuito:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-29-Exp55-1.png)  
+
+
 TODO
 
 
