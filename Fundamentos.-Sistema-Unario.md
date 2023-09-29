@@ -12,6 +12,7 @@
   * Número 3: 🟢️🟢️🟢️
 * El sistem unario lo usa Penrose en su libro "La nueva mente del emperador", página 59, para hablar de máquinas de Turing
 * El sistema unario se usa en el mensaje codificado para extraterrestres (["A Beacon in the Galaxy: Updated Arecibo Message for Potential FAST and SETI Projects"](https://arxiv.org/abs/2203.04288))  
+* El inconveniente de los sistemas unarios es que son poco eficientes para números altos. Por ejemplo, para poner el número 2000 hay que colocar dos mil marcas! Por eso usamos sistemas de codificación más eficientes... Pero no es una limitación conceptual
 
 ## Usos del sistema unario
 * Cuentas básicas. Ej. Los presos en las cárceles para contar días (Robinson crusoe)
