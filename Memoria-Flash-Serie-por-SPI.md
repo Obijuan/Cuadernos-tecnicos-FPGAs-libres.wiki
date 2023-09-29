@@ -855,5 +855,12 @@ El circuito completo es este
 
 El cronograma es el mismo que el anterior. Funciona correctamente (y en los LEDs se muestran los 4 bytes correctamente)
 
+### Experimento 55: Controlador flash-read32-bus
+
+Encapsulamos el circuito en el controlador flash-read32-bus que se conecta por el bus SPI
+
+Este es el circuito:
+
 TODO
+
 
