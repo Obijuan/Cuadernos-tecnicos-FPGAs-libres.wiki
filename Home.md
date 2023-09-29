@@ -31,14 +31,14 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 
 | Numero  |  Título |
 |---|-----------------------------------------------|
+|   | [Memoria Flash serie SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Memoria-Flash-Serie-por-SPI) |  
+|   | [Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Fundamentos.-Sistema-Unario) |  
 |   | [Transmisión serie](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Transmisi%C3%B3n-serie-(TX)) |  
 |   | [Captura y visualización de señales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Captura-y-visualizaci%C3%B3n-de-se%C3%B1ales)  
 |   | [Tarjeta ColorLight 5A-75B V8.0](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Tarjeta-ColorLight-5A-75B-V8.0) |
 |   | [Panel de 32x32 LEDs RGB](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Panel-de-32x32-LEDs-RGB)  |
 |   | [Consola de entrada](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Consola-de-entrada) |
 |   | [Flix-V](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Flix-V:-FPGA,-Linux-y-Risc-V)  
-|   | [Memoria Flash serie SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Memoria-Flash-Serie-por-SPI) |  
-|   | [Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Fundamentos.-Sistema-Unario) |  
 |   | Lectura de teclados (Escaneo)
 |   | I2C Esclavo |
 |   | I2C maestro |
