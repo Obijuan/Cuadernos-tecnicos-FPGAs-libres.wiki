@@ -863,7 +863,12 @@ Este es el circuito:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-29-Exp55-1.png)  
 
+### Experimento 55:  bloque Flash-read32
 
-TODO
+Este es el controlador final para leer una palabra (32-bytes) de la memoria flash
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-29-Exp56-1.png)  
+
+¡¡FUNCIONA!!!
 
 
