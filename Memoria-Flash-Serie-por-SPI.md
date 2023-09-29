@@ -833,7 +833,7 @@ Este es el controlador final para leer una media palabra (16-bytes) de la memori
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-28-Exp52-1.png)  
 
-### Experimento 53: 
+### Experimento 53: bloque Flash-read16
 
 Lectura de una palabra (32-bits)
 
@@ -844,6 +844,8 @@ El controlador es similar al de 16 bits pero usando un registro de desplazamient
 En el analizor se observan los 4 bytes leidos. En los LEDs se ven sus valores correctos
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/Serial-flash-mem/Log/2023-09-28-Exp53-2.png)  
+
+## 2023-09-29
 
 
 
