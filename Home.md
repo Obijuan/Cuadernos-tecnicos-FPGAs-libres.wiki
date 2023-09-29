@@ -38,6 +38,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 |   | [Consola de entrada](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Consola-de-entrada) |
 |   | [Flix-V](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Flix-V:-FPGA,-Linux-y-Risc-V)  
 |   | [Memoria Flash serie SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Memoria-Flash-Serie-por-SPI) |  
+|   | [Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Fundamentos.-Sistema-Unario) |  
 |   | Lectura de teclados (Escaneo)
 |   | I2C Esclavo |
 |   | I2C maestro |
