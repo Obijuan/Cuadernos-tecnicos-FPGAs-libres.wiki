@@ -31,7 +31,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 
 | Numero  |  Título |
 |---|-----------------------------------------------|
-| 15 | [Memoria flash serie SPI]() |
+| 15 | [Memoria flash serie SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.15:-Memoria-flash-SPI) |
 |   | [Memoria Flash serie SPI (log)](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Memoria-Flash-Serie-por-SPI) |  
 |   | [Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Fundamentos.-Sistema-Unario) |  
 |   | [Transmisión serie](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Transmisi%C3%B3n-serie-(TX)) |  
