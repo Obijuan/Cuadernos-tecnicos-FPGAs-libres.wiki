@@ -23,7 +23,9 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
 
 # Introducción
 
-TODO
+TODO: Estudiar los niveles del ejemplo 56
+
+SUCIO  
 
 Los **Displays de Cristal líquido** (LCDs) consumen muy poco y se han utilizado durante muchas décadas para mostrar información en los dispositivos electrónicos. Aunque actualmente han sido reemplazados por las pantallas OLED, que permiten mostrar gráficos en color, los LCDs todavía se usan bastante, por su sencillez, bajo consumo y bajo precio
 
