@@ -31,7 +31,7 @@ Se usan como **MEMORIAS ROM** en nuestros circuitos, con la ventaja de que podem
 
 El principal inconveniente es que **tienen muchos pines**. Así por ejemplo, una **memoria flash de 4MB** como la mostrada en la figura anterior, necesita **al menos 31 pines**: 22 para las **direcciones**, **8** para los **datos** y **1** para activar la lectura 
 
-Por esta razón se utilizan las **memorias flash serie**, que se comunican en **serie** (y vez de en paralelo) lo que requiere muchos menos pines. Una de estas memorias es la **flash N25Q032A** que utiliza el **bus SPI** (comunicación serie síncrona). **¡¡¡Pasamos de 31 a 4 pines!!!**. Sólo necesitamos **4 pines** disponibles en la FPGA para acceder a esta memoria
+Por esta razón se utilizan las **memorias flash serie**, que se comunican en **serie** (en vez de en paralelo) lo que requiere muchos menos pines. Una de estas memorias es la **flash N25Q032A** que utiliza el **bus SPI** (comunicación serie síncrona). **¡¡¡Pasamos de 31 a 4 pines!!!**. Sólo necesitamos **4 pines** disponibles en la FPGA para acceder a esta memoria
 
 (Dibujo conexión serie)
 
