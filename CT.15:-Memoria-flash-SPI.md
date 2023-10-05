@@ -23,6 +23,18 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
 
 # Introducción
 
+Las **memorias Flash** nos permiten **almacenar** tanto **datos** como **programas** para usarlas en nuestros circuitos. Si estamos diseñando nuestro propio procesador, en la flash guardamos el **código máquina** del programa a ejecutar, así como **datos de sólo lectura**, como por ejemplo **sprites** para mostrar en una pantalla gráfica, **mensajes de texto** a imprimir en la consola de salida, valores de configuración, etc. 
+
+Se usan como **MEMORIAS ROM** en nuestros circuitos, con la ventaja de que podemos **cargarlas con nuevos datos** fácilmente, antes de que arranque el circuito
+
+El principal inconveniente es que tienen muchos pines. Así por ejemplo, una **memoria flash de 4MB**, necesita **22 pines** para las **direcciones**, **8** para los **datos** y algunos pines adicionales para las señales de control. ¡Más de 30 pines!
+
+TODO  
+
+La Alhambra II incorpora la memoria flash N25Q032A ([Hoja de datos](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-Flash-memory-SPI/datasheet/S25FL064L_64-Mbit_8-Mbyte_3.0_V_FL-L_SPI_Flash_Memory.pdf)), de 4MB. Su función es almacenar el bitstream con el circuito a cargar. Pero queda mucho espacio libre para usarlo como almacenamiento de datos de propósito general
+
+En cuadernos técnicos futuros crearemos un controlador SPI específico para este memoria, pero de momento vamos a hacer pruebas con el que ya conocemos, y usaremos el conversor serie-SPI para probar algunos comandos de esta memoria desde el PC
+
 TODO: Estudiar los niveles del ejemplo 56
 
 * Nivel 0: Acceso al medio físico. Transmisor SPI de un byte (sys-spi-tx)
