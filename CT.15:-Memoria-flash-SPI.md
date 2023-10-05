@@ -31,6 +31,10 @@ Se usan como **MEMORIAS ROM** en nuestros circuitos, con la ventaja de que podem
 
 El principal inconveniente es que **tienen muchos pines**. Así por ejemplo, una **memoria flash de 4MB** como la mostrada en la figura anterior, necesita **al menos 31 pines**: 22 para las **direcciones**, **8** para los **datos** y **1** para activar la lectura 
 
+Por esta razón se utilizan las **memorias flash serie**, que se comunican en **serie** (y vez de en paralelo) lo que requiere muchos menos pines. Una de estas memorias es la **flash N25Q032A** que utiliza el **bus SPI** (comunicación serie síncrona). **¡¡¡Pasamos de 31 a 4 pines!!!**. Sólo necesitamos **4 pines** disponibles en la FPGA para acceder a esta memoria
+
+(Dibujo conexión serie)
+
 TODO  
 
 La Alhambra II incorpora la memoria flash N25Q032A ([Hoja de datos](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-Flash-memory-SPI/datasheet/S25FL064L_64-Mbit_8-Mbyte_3.0_V_FL-L_SPI_Flash_Memory.pdf)), de 4MB. Su función es almacenar el bitstream con el circuito a cargar. Pero queda mucho espacio libre para usarlo como almacenamiento de datos de propósito general
