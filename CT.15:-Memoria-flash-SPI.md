@@ -39,32 +39,18 @@ Placas de desarrollo con FPGA como la **Alhambra-II**, **Icestick**, **Icebreake
 
 En este cuaderno técnicos **crearemos un controlador básico desde cero**, partiendo de la **hoja de datos**, para leer datos de la **memoria Flash**. Nuestro primer paso será bajarnos esta hoja de datos (y de otras memorias flash compatibles)
 
-TODO
+* **Hoja de datos memoria N25Q032A13ESE40F**: [N25Q032A13ESE40F.pdf](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Doc/N25Q032A13ESE40F.PDF?raw=true)
+* **Hoja de datos memoria S25FL064L**: [S25FL064L.pdf](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-Flash-memory-SPI/datasheet/S25FL064L_64-Mbit_8-Mbyte_3.0_V_FL-L_SPI_Flash_Memory.pdf)  
 
-* **Hoja de datos del LCD HD4478OU**: [HD44780U.pdf](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/Doc/HD44780U.pdf)
+El problema lo descomponemos en **4 Niveles**. En cada uno se resuelve un problema y se implementan una serie de bloques de Icestudio:
 
-El problema lo descomponemos en **3 Niveles**. En cada uno se resuelve un problema y se implementan una serie de bloques de Icestudio:
+(Dibujo)  TODO
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/intro-01.png)
-
-* **Nivel 0**: Acceso al medio. Primero hay que estudiar la **temporización** y la **conexión física** entre el LCD y la FPGA
-* **Nivel 1**: Controlador de escritura. Hacer un bloque capaz de enviar un comando/dato al LCD (suponiendo que el LCD ya está inicializado)  
-* **Nivel 2**: Controlador de escritura con inicialización. Es el controlador final. Primero se inicializa el LCD y luego queda listo para en envío de datos/comandos
-  
-
-
-
-TODO: Estudiar los niveles del ejemplo 56
-
-* Nivel 0: Acceso al medio físico. Transmisor SPI de un byte (sys-spi-tx)
+* **Nivel 0**: Acceso al medio físico. Transmisor SPI de un byte (sys-spi-tx)
   * sys-spi-tx-bus: Igual, pero con entrada de bus, y salida spi en bus hacia los pines (por comodidad)
-* Nivel 1: Controlador de escritura de 1 byte. Temporización inicial y configuración de la flash
-* Nivel 2: Controladores de comandos de la flash: readid, read8, read16, read32. Flash_spi_controller
-* Nivel 3: Controlador final de acceso a la flash: flash_read, flash_read16, flash_read32
-SUCIO  
-
-Los **Displays de Cristal líquido** (LCDs) consumen muy poco y se han utilizado durante muchas décadas para mostrar información en los dispositivos electrónicos. Aunque actualmente han sido reemplazados por las pantallas OLED, que permiten mostrar gráficos en color, los LCDs todavía se usan bastante, por su sencillez, bajo consumo y bajo precio
-
+* **Nivel 1**: Controlador de escritura de 1 byte. Temporización inicial y configuración de la flash
+* **Nivel 2**: Controladores de comandos de la flash: readid, read8, read16, read32. Flash_spi_controller
+* **Nivel 3**: Controlador final de acceso a la flash: flash_read, flash_read16, flash_read32
 
 
 # Enlaces
