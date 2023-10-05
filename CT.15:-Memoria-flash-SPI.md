@@ -46,3 +46,7 @@ El problema lo descomponemos en **3 Niveles**. En cada uno se resuelve un proble
 * **Nivel 1**: Controlador de escritura. Hacer un bloque capaz de enviar un comando/dato al LCD (suponiendo que el LCD ya está inicializado)  
 * **Nivel 2**: Controlador de escritura con inicialización. Es el controlador final. Primero se inicializa el LCD y luego queda listo para en envío de datos/comandos
   
+
+# Enlaces
+
+* [Apartado Memoria Flash SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro#memoria-flash-spi) dentro del Cuaderno técnico CT6: SPI Maestro
