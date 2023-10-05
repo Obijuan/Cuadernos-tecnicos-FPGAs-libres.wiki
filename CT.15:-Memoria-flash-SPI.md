@@ -25,6 +25,11 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
 
 TODO: Estudiar los niveles del ejemplo 56
 
+* Nivel 0: Acceso al medio físico. Transmisor SPI de un byte (sys-spi-tx)
+  * sys-spi-tx-bus: Igual, pero con entrada de bus, y salida spi en bus hacia los pines (por comodidad)
+* Nivel 1: Controlador de escritura de 1 byte. Temporización inicial y configuración de la flash
+* Nivel 2: Controladores de comandos de la flash: readid, read8, read16, read32. Flash_spi_controller
+* Nivel 3: Controlador final de acceso a la flash: flash_read, flash_read16, flash_read32
 SUCIO  
 
 Los **Displays de Cristal líquido** (LCDs) consumen muy poco y se han utilizado durante muchas décadas para mostrar información en los dispositivos electrónicos. Aunque actualmente han sido reemplazados por las pantallas OLED, que permiten mostrar gráficos en color, los LCDs todavía se usan bastante, por su sencillez, bajo consumo y bajo precio
