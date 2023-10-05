@@ -42,9 +42,9 @@ En este cuaderno técnicos **crearemos un controlador básico desde cero**, part
 * **Hoja de datos memoria N25Q032A13ESE40F**: [N25Q032A13ESE40F.pdf](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Doc/N25Q032A13ESE40F.PDF?raw=true)
 * **Hoja de datos memoria S25FL064L**: [S25FL064L.pdf](https://github.com/Obijuan/mynotes/raw/master/wiki/2018-12-09-Flash-memory-SPI/datasheet/S25FL064L_64-Mbit_8-Mbyte_3.0_V_FL-L_SPI_Flash_Memory.pdf)  
 
-El problema lo descomponemos en **4 Niveles**. En cada uno se resuelve un problema y se implementan una serie de bloques de Icestudio:
+El diseño lo descomponemos en **4 Niveles**. En cada uno se resuelve un problema y se implementan una serie de bloques de Icestudio:
 
-(Dibujo)  TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/intro-03-niveles.svg)  
 
 * **Nivel 0**: Acceso al medio físico. Transmisor SPI de un byte (sys-spi-tx)
   * sys-spi-tx-bus: Igual, pero con entrada de bus, y salida spi en bus hacia los pines (por comodidad)
@@ -52,6 +52,7 @@ El problema lo descomponemos en **4 Niveles**. En cada uno se resuelve un proble
 * **Nivel 2**: Controladores de comandos de la flash: readid, read8, read16, read32. Flash_spi_controller
 * **Nivel 3**: Controlador final de acceso a la flash: flash_read, flash_read16, flash_read32
 
+# Nivel 0: SPI
 
 # Enlaces
 
