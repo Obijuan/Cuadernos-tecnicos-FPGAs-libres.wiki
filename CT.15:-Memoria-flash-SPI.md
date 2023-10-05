@@ -27,7 +27,7 @@ Las **memorias Flash** nos permiten **almacenar** tanto **datos** como **program
 
 Se usan como **MEMORIAS ROM** en nuestros circuitos, con la ventaja de que podemos **cargarlas con nuevos datos** fácilmente, antes de que arranque el circuito
 
-(Dibujo de una flash/ROM de 4MB)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/intro-01-rom-cpu.svg)  
 
 El principal inconveniente es que tienen muchos pines. Así por ejemplo, una **memoria flash de 4MB** como la mostrada en la figura anterior, necesita **al menos 30 pines**: 22 para las **direcciones** y **8** para los **datos** 
 
