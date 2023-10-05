@@ -19,7 +19,8 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
 
 # Contenido
 
-* [Introducción](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.15:-Memoria-flash-SPI#introducci%C3%B3n)
+* [Introducción](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.15:-Memoria-flash-SPI#introducci%C3%B3n)  
+* [Nivel 0: SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.15:-Memoria-flash-SPI#nivel-0-spi)  
 
 # Introducción
 
