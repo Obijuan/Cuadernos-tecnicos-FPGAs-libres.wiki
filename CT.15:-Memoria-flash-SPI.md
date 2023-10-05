@@ -29,7 +29,7 @@ Se usan como **MEMORIAS ROM** en nuestros circuitos, con la ventaja de que podem
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/intro-01-rom-cpu.svg)  
 
-El principal inconveniente es que tienen muchos pines. Así por ejemplo, una **memoria flash de 4MB** como la mostrada en la figura anterior, necesita **al menos 31 pines**: 22 para las **direcciones**, **8** para los **datos** y **1** para activar la lectura 
+El principal inconveniente es que **tienen muchos pines**. Así por ejemplo, una **memoria flash de 4MB** como la mostrada en la figura anterior, necesita **al menos 31 pines**: 22 para las **direcciones**, **8** para los **datos** y **1** para activar la lectura 
 
 TODO  
 
