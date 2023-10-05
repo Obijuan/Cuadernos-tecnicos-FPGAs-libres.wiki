@@ -60,6 +60,8 @@ Empezamos por el **nivel físico**: los pines de conexión entre la FPGA y la me
 
 ## Conexión física entre la FPGA y la memoria Flash
 
+TODO  
+(Dibujo)  
 
 # Enlaces
 
