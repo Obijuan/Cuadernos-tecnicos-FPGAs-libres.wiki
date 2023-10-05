@@ -33,7 +33,7 @@ El principal inconveniente es que **tienen muchos pines**. Así por ejemplo, una
 
 Por esta razón se utilizan las **memorias flash serie**, que se comunican en **serie** (en vez de en paralelo) lo que requiere muchos menos pines. Una de estas memorias es la **flash N25Q032A** que utiliza el **bus SPI** (comunicación serie síncrona). **¡¡¡Pasamos de 31 a 4 pines!!!**. Sólo necesitamos **4 pines** disponibles en la FPGA para acceder a esta memoria
 
-(Dibujo conexión serie)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/intro-02-flash-spi.svg)  
 
 TODO  
 
