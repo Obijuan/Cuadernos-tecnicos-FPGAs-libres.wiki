@@ -27,7 +27,9 @@ Las **memorias Flash** nos permiten **almacenar** tanto **datos** como **program
 
 Se usan como **MEMORIAS ROM** en nuestros circuitos, con la ventaja de que podemos **cargarlas con nuevos datos** fácilmente, antes de que arranque el circuito
 
-El principal inconveniente es que tienen muchos pines. Así por ejemplo, una **memoria flash de 4MB**, necesita **22 pines** para las **direcciones**, **8** para los **datos** y algunos pines adicionales para las señales de control. ¡Más de 30 pines!
+(Dibujo de una flash/ROM de 4MB)
+
+El principal inconveniente es que tienen muchos pines. Así por ejemplo, una **memoria flash de 4MB** como la mostrada en la figura anterior, necesita **al menos 30 pines**: 22 para las **direcciones** y **8** para los **datos** 
 
 TODO  
 
