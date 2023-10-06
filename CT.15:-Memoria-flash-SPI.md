@@ -81,13 +81,12 @@ La memoria flash funciona por comandos. La FPGA envía un comando a través de `
 
 ## Cronograma
 
-En la página 16 de la hoja de datos 2 encontramos la información del cronograma para enviar un comando de la FPGA a la memoria flash:
+En la **página 16** de la **hoja de datos 2** encontramos la información del cronograma para enviar un comando de la FPGA a la memoria flash:
 
 (Dibujo)
 
 
 TODO  
-(Dibujo)  
 
 # Enlaces
 
