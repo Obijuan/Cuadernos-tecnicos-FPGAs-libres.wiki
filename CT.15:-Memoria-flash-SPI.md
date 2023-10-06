@@ -70,6 +70,12 @@ Nosotros desarrollaremos el controlador en la placa **Alhambra-II** que trae el 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/spi-flash-01.svg)  
 
+La frecuencia máxima del reloj del reloj (sck) es de **108MHZ**. Como el reloj del sistema de la Alhambra-II es de **12MHZ** esta será la frecuencia que utilizaremos
+
+La flash funciona en tres modos: **Normal**, **dual** y **cuádruple** (Quad). El que utilizaremos será el normal, que es el SPI estándar, en el que se envía **1 bit** en cada **flanco de subida** del reloj. Por tanto, son necesarios **8 ciclos de reloj** para enviar un byte
+
+En el modo dual se envían 2 bits en cada flanco de reloj (un byte tarda 4 ciclos) y en el modo cuádrupe se envían 4 bits en cada flanco de reloj (2 ciclos por byte)
+
 
 
 
