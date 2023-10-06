@@ -76,9 +76,13 @@ La flash funciona en tres modos: **Normal**, **dual** y **cuádruple** (Quad). E
 
 En el modo dual se envían 2 bits en cada flanco de reloj (un byte tarda 4 ciclos) y en el modo cuádrupe se envían 4 bits en cada flanco de reloj (2 ciclos por byte)
 
+La memoria flash funciona por comandos. La FPGA envía un comando a través de `MOSI` (bit a bit) y recibe la respuesta a través de `MISO`
 
+## Cronograma
 
+En la página 16 de la hoja de datos 2 encontramos la información del cronograma para enviar un comando de la FPGA a la memoria flash:
 
+(Dibujo)
 
 
 TODO  
