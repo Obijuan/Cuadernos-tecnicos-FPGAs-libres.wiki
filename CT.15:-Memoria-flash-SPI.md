@@ -60,6 +60,21 @@ Empezamos por el **nivel físico**: los pines de conexión entre la FPGA y la me
 
 ## Conexión física entre la FPGA y la memoria Flash
 
+La conexión entre la FPGA y la memoria se realiza a través del bus **SPI**. La FPGA es el **master** y la memoria el **esclavo**. Los 4 hilos son:
+* **Mosi**: Envío de datos desde la FPGA a la memoria flash (FPGA-> Memoria)
+* **Miso**: Lectura de datos de la memoria (Memoria -> FPGA)
+* **cs**: Chip Select. Activo a nivel bajo. Cuando cs=0, se accede a la memoria
+* **sck**: Señal de reloj. Generada por la FPGA
+
+Nosotros desarrollaremos el controlador en la placa **Alhambra-II** que trae el **chip N25Q032A** (memoria flash) en el propio PCB, y conectada directamente a la FPGA
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/spi-flash-01.svg)  
+
+
+
+
+
+
 TODO  
 (Dibujo)  
 
