@@ -83,6 +83,24 @@ La memoria flash funciona por comandos. La FPGA envía un comando a través de `
 
 En la **página 16** de la **hoja de datos 2** encontramos la información del cronograma para enviar un comando de la FPGA a la memoria flash:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/cronograma-01.png)  
+
+Las siglas **SDR** significan **Single Data Rate**, o lo que es lo mismo, el **modo normal** en el que transmiten todos los bits en serie por un único hilo. La **polaridad del reloj** puede ser 0 ó 1: significa que cuando no se usa, el reloj puede estar a 0, o bien a 1. Lo importante es que en ambos casos, el bit lo lee la eeprom **en flanco de subida**
+
+Además observamos las siguientes cosas:
+* La transacción comienza siempre cuando **cs** se pone a `0`
+* El primer bit enviado desde la FPGA es el de **mayor peso** (MSb)
+* La flash **lee** los bits **en flanco de subida**
+* La flash **devuelve** los bits **en flanco de bajada**
+* En nuestro controlador usaremos **POLARIDAD=1**. Cuando cs se activa, el reloj estará a 1. Cuando cs se desactiva, el reloj también pasará a 1
+* El estado del reloj cuando **CS** NO está activa ES INDIFERENTE (puede estar en cualquier estado)
+
+Todas estas ideas las recopilamos en este **nuevo cronograma**, una reconstrucción del anterior
+
+TODO: Dibujo
+
+
+
 (Dibujo)
 
 
