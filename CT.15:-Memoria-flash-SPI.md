@@ -113,6 +113,10 @@ Decimos que esta transmisión de la FPGA a la Flash sólo tiene **fase de comman
 
 ### Comando y respuesta
 
+En este cronograma se muestra **el envío de un comando** y el **byte** que devuelve como **respuesta** a ese comando
+
+(Dibujo)  
+
 TODO  
 
 # Enlaces
