@@ -117,9 +117,11 @@ En este cronograma se muestra **el envío de un comando** y el **byte** que devu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/cronograma-04.svg)  
 
-La FPGA captura los datos recibidos también el flanco de subida 
+La FPGA captura los datos recibidos también el flanco de subida. Un ejemplo sería el comando `READID` que lo envía la FPGA y la flash devuelve el identificdor (En realidad este identificador es de 32 bits, pero en el cronograma se ha puesto un ejemplo de comando recibido de 1 byte)
 
-TODO  
+### Comando, parámetro y respuesta
+
+TODO
 
 # Enlaces
 
