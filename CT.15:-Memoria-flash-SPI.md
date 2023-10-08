@@ -124,6 +124,8 @@ La FPGA captura los datos recibidos también el flanco de subida. Un ejemplo ser
 
 TODO
 
+(Aunque en el ejemplo el parámetro es de 1 byte y la respuesta también de 1 byte, pueden ser de diferentes tamaños)  
+
 # Enlaces
 
 * [Apartado Memoria Flash SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro#memoria-flash-spi) dentro del Cuaderno técnico CT6: SPI Maestro
