@@ -110,6 +110,8 @@ Para **iniciar** el envío del comando, la señal `CS` se pone a `0`. A continua
 
 Decimos que esta transmisión de la FPGA a la Flash sólo tiene **fase de commando**
 
+### Comando y respuesta
+
 TODO  
 
 # Enlaces
