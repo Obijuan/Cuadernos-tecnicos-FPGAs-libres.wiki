@@ -99,7 +99,15 @@ Todas estas ideas las recopilamos en este **nuevo cronograma**, una reconstrucci
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/cronograma-02.svg)  
 
-En la página xx de la hoja de datos 2 encontramos más detalles en el envío de un byte desde la FPGA a la Flash. Se trata del envío de un comando, que no recibe ningún dato de vuelta de la flash (TODO)
+### Envío de un comando
+
+En la página 19 de la hoja de datos 2 encontramos el cronograma para el **envío de un comando** de **8 bits**, que no recibe ningún dato de vuelta de la flash
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/cronograma-03.svg)  
+
+Para **iniciar** el envío del comando, la señal `CS` se pone a `0`. A continuación se envían los bits, comenzando por el de **mayor peso** (bit 7). La **flash** los lee en el **flanco de subida** del reloj. Cuando se ha enviado el último (bit 0) se pone la señal `CS` de nuevo a `1` para indicar que hemos terminado
+
+Decimos que esta transmisión de la FPGA a la Flash sólo tiene **fase de commando**
 
 TODO  
 
