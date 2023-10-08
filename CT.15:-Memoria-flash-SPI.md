@@ -109,11 +109,11 @@ En la página 19 de la hoja de datos 2 encontramos el cronograma para el **enví
 
 Para **iniciar** el envío del comando, la señal `CS` se pone a `0`. A continuación se envían los bits, comenzando por el de **mayor peso** (bit 7). La **flash** los lee en el **flanco de subida** del reloj. Cuando se ha enviado el último (bit 0) se pone la señal `CS` de nuevo a `1` para indicar que hemos terminado
 
-Decimos que esta transmisión de la FPGA a la Flash sólo tiene **fase de commando**
+Decimos que esta transmisión de la FPGA a la Flash sólo tiene **fase de commando**. Un ejemplo  es el **comando de dWAKEUP** (`0xAB`) que saca a la flash del modo sleep (de bajo consumo) y que se debe enviar antes de empezar a trabajar con ella
 
 ### Comando y respuesta
 
-En este cronograma se muestra **el envío de un comando** y el **byte** que devuelve como **respuesta** a ese comando
+En este cronograma se muestra **el envío de un comando** y el **byte** que devuelve como **respuesta** a ese comando.
 
 (Dibujo)  
 
