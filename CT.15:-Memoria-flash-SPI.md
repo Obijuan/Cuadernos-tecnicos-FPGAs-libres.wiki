@@ -24,6 +24,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
   * [Conexión física entre la FPGA y la memoria Flash](#conexi%C3%B3n-f%C3%ADsica-entre-la-fpga-y-la-memoria-flash)  
   * [Cronograma](#cronograma)   
     * [Envío de un comando](#env%C3%ADo-de-un-comando)  
+    * [Comando y respuesta](#comando-y-respuesta)  
 
 # Introducción
 
