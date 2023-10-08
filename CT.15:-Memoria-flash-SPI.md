@@ -97,11 +97,7 @@ Además observamos las siguientes cosas:
 
 Todas estas ideas las recopilamos en este **nuevo cronograma**, una reconstrucción del anterior
 
-TODO: Dibujo
-
-
-
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/cronograma-02.svg)  
 
 
 TODO  
