@@ -113,9 +113,11 @@ Decimos que esta transmisión de la FPGA a la Flash sólo tiene **fase de comman
 
 ### Comando y respuesta
 
-En este cronograma se muestra **el envío de un comando** y el **byte** que devuelve como **respuesta** a ese comando.
+En este cronograma se muestra **el envío de un comando** y el **byte** que devuelve como **respuesta** a ese comando. Tras recibir el último bit del comando, la flash comienza a transmitir la respuesta en la línea MISO.  
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/cronograma-04.svg)  
+
+La FPGA captura los datos recibidos también el flanco de subida 
 
 TODO  
 
