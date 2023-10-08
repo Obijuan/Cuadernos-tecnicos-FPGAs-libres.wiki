@@ -23,6 +23,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
 * [Nivel 0: SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.15:-Memoria-flash-SPI#nivel-0-spi)  
   * [Conexión física entre la FPGA y la memoria Flash](#conexi%C3%B3n-f%C3%ADsica-entre-la-fpga-y-la-memoria-flash)  
   * [Cronograma](#cronograma)   
+    * [Envío de un comando](#env%C3%ADo-de-un-comando)  
 
 # Introducción
 
