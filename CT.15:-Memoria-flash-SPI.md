@@ -99,6 +99,7 @@ Todas estas ideas las recopilamos en este **nuevo cronograma**, una reconstrucci
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/cronograma-02.svg)  
 
+En la página xx de la hoja de datos 2 encontramos más detalles en el envío de un byte desde la FPGA a la Flash. Se trata del envío de un comando, que no recibe ningún dato de vuelta de la flash (TODO)
 
 TODO  
 
