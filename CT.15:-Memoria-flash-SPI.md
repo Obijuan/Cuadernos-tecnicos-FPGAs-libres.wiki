@@ -124,6 +124,8 @@ La FPGA captura los datos recibidos también el flanco de subida. Un ejemplo ser
 
 TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/cronograma-05.svg)  
+
 (Aunque en el ejemplo el parámetro es de 1 byte y la respuesta también de 1 byte, pueden ser de diferentes tamaños)  
 
 # Enlaces
