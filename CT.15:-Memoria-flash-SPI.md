@@ -122,11 +122,9 @@ La FPGA captura los datos recibidos también el flanco de subida. Un ejemplo ser
 
 ### Comando, parámetro y respuesta
 
-TODO
+Algunos comandos requieren de argumentos adiciones, como por ejemplo el comando `READ` que se le pasa la dirección a leer. En este ejemplo el parámetro es de 1 byte y la respueta también, pero pueden ser de diferentes tamaños
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/cronograma-05.svg)  
-
-(Aunque en el ejemplo el parámetro es de 1 byte y la respuesta también de 1 byte, pueden ser de diferentes tamaños)  
 
 # Enlaces
 
