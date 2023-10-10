@@ -150,7 +150,10 @@ En las siguientes secciones lo explicamos con más detalle. Ahora de momento vam
 
 Los **canales** del **0 al 5** del analizador se conectan a **los pines D0-D5** de la Alhambra-II, respectivamente
 
-(Resultado en analizador)  
+Realizamos las mediciones. Fijamos la frecuencia de muestreo a **24MHZ** y tomamos **100 muestras**. Configuramos el disparador con el **flanco de subida** de la **señal start**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-03-medida.png)  
+
 
 (Explicación de las partes)  
 
