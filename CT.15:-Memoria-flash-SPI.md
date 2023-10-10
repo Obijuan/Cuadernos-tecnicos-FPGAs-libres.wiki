@@ -27,6 +27,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
     * [Comando y respuesta](#comando-y-respuesta)  
     * [Comando, parámetro y respuesta](#comando-par%C3%A1metro-y-respuesta)  
   * [Bloque Sys-SPI-tx](#bloque-sys-spi-tx)  
+    * [Ejemplo 1: Transmisión de 1 Byte por SPI a 12MHZ](#ejemplo-1-transmisi%C3%B3n-de-1-byte-por-spi-a-12mhz)  
 
 # Introducción
 
