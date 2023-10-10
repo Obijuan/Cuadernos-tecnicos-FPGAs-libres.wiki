@@ -154,11 +154,13 @@ Realizamos las mediciones. Fijamos la frecuencia de muestreo a **24MHZ** y tomam
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-03-medida.png)  
 
+Para **validar** su funcionamiento, en vez de comprobarlo señal por señal, activamos el **decodificador del protocolo SPI** de la herramienta PulseView. Lo configuramos para que la polaridad del reloj sea 1 (CPOL=1). En la parte inferior vemos lo que se ha decodificado. Por **MISO** se recibe `0xFF`, ya que la hemos dejado a `1`, y por **MOSI** el valor transmitido `0xAA`
 
+### Funcionamiento del Ejemplo 1
+
+TODO  
 (Explicación de las partes)  
 
-
-TODO
 
 
 
