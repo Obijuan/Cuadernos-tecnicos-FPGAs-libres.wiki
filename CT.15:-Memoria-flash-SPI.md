@@ -134,6 +134,20 @@ Comenzamos la implementación de nuestro controlador por el **bloque Sys-SPI-tx*
 
 ### Ejemplo 1: Transmisión de 1 byte por SPI a 12MHZ
 
+Comenzamos transmitiendo **un byte** por el **SPI** a la máxima velocidad (reloj del sistema). Para comprobar su funcionamiento utilizaremos el **analizador lógico** donde capturaremos **6 señales** de interés:
+* Las **4 señales del SPI**: `sck`, `ss`, `mosi`, `miso`
+* **Señales de control**: `start` y `done`
+
+La señal `MISO` no la estamos utilizando pero la dejamos para reservar ese canal del analizar (y no tener que estar cambiando cables para probar los diferentes ejemplos). Por ello la conectamos directamente a `1`
+
+Al apretar el pulsador `SW1` se transmite el byte `0xAA` por el SPI. Este es el circuito:
+
+(Circuito)  
+
+(Montaje)  
+
+(Explicación de las partes)  
+
 
 TODO
 
