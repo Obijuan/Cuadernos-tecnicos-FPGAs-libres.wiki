@@ -142,9 +142,15 @@ La señal `MISO` no la estamos utilizando pero la dejamos para reservar ese cana
 
 Al apretar el pulsador `SW1` se transmite el byte `0xAA` por el SPI. Este es el circuito:
 
-(Circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-01-ex1.png)  
+
+En las siguientes secciones lo explicamos con más detalle. Ahora de momento vamos a probarlo. Este es el **montaje**:
 
 (Montaje)  
+
+Los **canales** del **0 al 5** del analizador se conectan a **los pines D0-D5** de la Alhambra-II, respectivamente
+
+(Resultado en analizador)  
 
 (Explicación de las partes)  
 
