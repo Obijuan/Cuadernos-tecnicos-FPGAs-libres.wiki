@@ -203,6 +203,11 @@ La unidad de control implementa los **estados internos** del transmisor y genera
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-08-Ej-1-Unidad-control.png)  
 
+La representación de los 8 estados internos del transmisor se realiza mediante 8 biestables D del sistema conectados en serie. Se han separado en dos grupos de 1 y 7 bits respectivamente. El primer grupo representa el **estado de carga**: el transmisor carga el valor a enviar (con lo que el bit 7 sale por MOSI). El segundo grupo indica la fase de desplazamiento
+
+Cuando `Start` se activa, se captura en el primero biestable al llegar el reloj. A continuación se desplaza hacia la derecha en cada ciclo de reloj. Cuando llega al bit de la derecha (el de menor peso), se indica que el bit 0 del dato (b0) ya está en la línea MOSI, por lo que ya se puede terminar la transmisión. Es decir, que el bit 0 del registro de desplazamiento de la unidad de control es la señal de `DONE`
+
+(Dibujo)  
 
 
 TODO
