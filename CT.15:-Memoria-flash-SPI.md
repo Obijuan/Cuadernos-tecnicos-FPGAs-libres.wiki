@@ -181,10 +181,17 @@ Transcurridos **7 ciclos** de reloj desde la carga, el **bit de menor peso** (b0
 
 ### Estado del transmisor
 
-TODO
+El transmisor se encuentra en dos estados fundamentales: **Apagado** (en reposo) o **Encendido** (En funcionamiento), determinados por un **biestable RS**, que inicialmente está a `0` (Apagado)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-06-Ej-1-busy.png)  
 
+Cada vez que llega un tic por la señal 'start' el biestable se pone a `1` para indicar que el transmisor está encendido. Se apaga al activarse la señal de `done`
+
+### Generación de Slave Select (SS)
+
+La señal de `busy`, que indica el estado del transmisor, se usa para generar la señal `ss`
+
+TODO
 
 # Enlaces
 
