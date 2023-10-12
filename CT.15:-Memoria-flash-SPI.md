@@ -190,7 +190,11 @@ Cada vez que llega un tic por la señal 'start' el biestable se pone a `1` para 
 
 ### Generación de Slave Select (SS)
 
-La señal de `busy`, que indica el estado del transmisor, se usa para generar la señal `ss`
+La señal de `busy`, que indica el estado del transmisor, se usa para generar la señal `ss`. Basta con invertirla
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-07-Ej-1-ss.png)  
+
+La señal `SS`, por tanto, estará a `1` (desactivada) cuando el transmisor está apagado. Al empezar a transmitir, el transmisor se enciende y la señal `SS` se pone a 0, **habilitando la memoria flash** para recibir datos por el SPI
 
 TODO
 
