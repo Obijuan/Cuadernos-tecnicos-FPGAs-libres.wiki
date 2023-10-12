@@ -207,8 +207,13 @@ La representación de los 8 estados internos del transmisor se realiza mediante 
 
 Cuando `Start` se activa, se captura en el primero biestable al llegar el reloj. A continuación se desplaza hacia la derecha en cada ciclo de reloj. Cuando llega al bit de la derecha (el de menor peso), se indica que el bit 0 del dato (b0) ya está en la línea MOSI, por lo que ya se puede terminar la transmisión. Es decir, que el bit 0 del registro de desplazamiento de la unidad de control es la señal de `DONE`
 
-(Dibujo)  
+Este es el **tablero de juego**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-09-Ej1-unidad-control-2.svg)  
+
+Inicialmente todos los biestables están a `0`. En la siguiente figura se muestra la evolución del estado
+
+(Dibujo)  
 
 TODO
 
