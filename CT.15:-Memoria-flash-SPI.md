@@ -176,7 +176,11 @@ El **funcionamiento** se muestra en esta **figura**.
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-05-Ej1-reg2.svg)  
 
-Transcurridos **7 ciclos** de reloj desde la carga, el **bit de menor peso** (b0) sale por `MOSI`
+Transcurridos **7 ciclos** de reloj desde la carga, el **bit de menor peso** (b0) sale por `MOSI`. En el siguiente ciclo la transmisión ha terminado, y el registro vuelve a tener el valor inicial de reposo (`0xFF`)
+
+### Estado del transmisor
+
+TODO
 
 
 # Enlaces
