@@ -199,6 +199,12 @@ La señal `SS`, por tanto, estará a `1` (desactivada) cuando el transmisor est�
 
 ### Unidad de Control  
 
+La unidad de control implementa los **estados internos** del transmisor y genera la señal `DONE` para indicar que la transmisión debe finalizar
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-08-Ej-1-Unidad-control.png)  
+
+
+
 TODO
 
 # Enlaces
