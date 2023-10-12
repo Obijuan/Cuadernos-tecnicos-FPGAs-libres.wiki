@@ -31,6 +31,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
     * [Funcionamiento del Ejemplo 1](#funcionamiento-del-ejemplo-1)  
       * [Registro de desplazamiento](#registro-de-desplazamiento)  
       * [Estado del transmisor](#estado-del-transmisor)  
+      * [Generación de Slave Select (SS)](#generaci%C3%B3n-de-slave-select-ss)  
 
 # Introducción
 
