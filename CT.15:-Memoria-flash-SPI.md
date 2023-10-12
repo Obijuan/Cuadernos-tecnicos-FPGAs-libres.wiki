@@ -196,6 +196,8 @@ La señal de `busy`, que indica el estado del transmisor, se usa para generar la
 
 La señal `SS`, por tanto, estará a `1` (desactivada) cuando el transmisor está apagado. Al empezar a transmitir, el transmisor se enciende y la señal `SS` se pone a 0, **habilitando la memoria flash** para recibir datos por el SPI
 
+### Unidad de Control  
+
 TODO
 
 # Enlaces
