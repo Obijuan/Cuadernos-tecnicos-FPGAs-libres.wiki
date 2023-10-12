@@ -183,6 +183,8 @@ Transcurridos **7 ciclos** de reloj desde la carga, el **bit de menor peso** (b0
 
 TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-06-Ej-1-busy.png)  
+
 
 # Enlaces
 
