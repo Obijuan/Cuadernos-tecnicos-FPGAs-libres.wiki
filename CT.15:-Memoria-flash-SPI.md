@@ -159,8 +159,17 @@ Para **validar** su funcionamiento, en vez de comprobarlo señal por señal, act
 
 ### Funcionamiento del Ejemplo 1
 
-TODO  
-(Explicación de las partes)  
+La parte principal es el **registro de desplazamiento** a la izquierda de 8-bits
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-04-Ej-1-reg.png)
+
+Este registro carga el valor de 8 bits a transmitir por el SPI, y lo desplaza a la izquierda en cada ciclo reloj, realizando la transmisión. Funciona a la velocidad del sistema: 12Mhz
+
+Comienza a funcionar cuando llega un tic por `start`. El valor que se carga es el que llega por `data`, que es `0xAA` en este ejemplo. Una vez cargado, el desplazamiento se hace automáticamente, en **cada ciclo de reloj**.  El registro se rellena con un `1` en cada desplazamiento a la izquierda. El **bit de mayor peso** (b7) es el que se envía primero (especificación de la memoria flash)
+
+El **funcionamiento** se muestra en esta **figura**.
+
+(dibujo)
 
 
 
