@@ -30,6 +30,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
     * [Ejemplo 1: Transmisión de 1 Byte por SPI a 12MHZ](#ejemplo-1-transmisi%C3%B3n-de-1-byte-por-spi-a-12mhz)  
     * [Funcionamiento del Ejemplo 1](#funcionamiento-del-ejemplo-1)  
       * [Registro de desplazamiento](#registro-de-desplazamiento)  
+      * [Estado del transmisor](#estado-del-transmisor)  
 
 # Introducción
 
