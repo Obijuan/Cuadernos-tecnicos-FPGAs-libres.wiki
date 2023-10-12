@@ -169,9 +169,7 @@ Comienza a funcionar cuando llega un tic por `start`. El valor que se carga es e
 
 El **funcionamiento** se muestra en esta **figura**.
 
-(dibujo)
-
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-05-Ej1-reg2.svg)  
 
 
 
