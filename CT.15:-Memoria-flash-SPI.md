@@ -213,7 +213,7 @@ Este es el **tablero de juego**:
 
 Inicialmente todos los biestables están a `0`. En la siguiente figura se muestra la evolución del estado. En cada estado sale un bit diferente del dato por el MOSI del SPI (que se muestra en verde)
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-10-Ej1-unidad-control-3.svg)  
 
 TODO
 
