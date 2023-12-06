@@ -229,7 +229,17 @@ La implementación es la siguiente:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-12-SPI-tx-implementacion.png)  
 
+La señal de reloj del SPI (SCK) ahora sólo se activa cuando hay transmisión. Cuando el transmisor está en reposo se pone a 1 (Polaridad 1)
+
 ### Ejemplo 2: Probando el bloque: Transmisión de 1 byte
+
+Este ejemplo es similar al ejemplo 1: Se transmite el byte `0xAA` al apretar el pulsador SW1, pero ahora está mucho más simplificado, porque toda la complejidad se ha llevado al bloque `Sys-SPI-tx`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-13-Ejemplo-2.png)  
+
+Este es el resultado en el **analizador lógico**. Se observa que ahora la señal de reloj sólo funciona durante la transmisión y que efectivamente el resto del tiempo está a 1
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-14-Ejemplo-2-analizador.png)  
 
 TODO
 
