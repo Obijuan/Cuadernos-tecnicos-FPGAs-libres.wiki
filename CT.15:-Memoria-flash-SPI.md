@@ -241,6 +241,14 @@ Este es el resultado en el **analizador lógico**. Se observa que ahora la seña
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-14-Ejemplo-2-analizador.png)  
 
+### Transmisión continua
+
+El **transmisor del SPI** envía **un byte cada vez**, pero para acceder a la memoria flash tenemos que enviar **tramas más largas**: comando + parámetros. Nos tenemos que asegurar que este transmisor es capaz de **enviar más de un byte**, y en el proceso la señal `SS` NO se puede desactivar y además el reloj tiene que estar funcionando
+
+Para comprobarlo utilizamos el ejemplo 3
+
+### Ejemplo 3: Transmisión continua
+
 TODO
 
 # Enlaces
