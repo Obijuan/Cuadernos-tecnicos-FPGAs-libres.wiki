@@ -220,7 +220,13 @@ Inicialmente todos los biestables están a `0`. En la siguiente figura se muestr
 
 Ahora que ya sabemos cómo transmitir un byte por el SPI, y lo hemos comprobado con el analizador, procedemos a **encapsularlo** dentro del bloque **Sys-SPI-tx**:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-11-spi-tx-block.svg)  
+
+Las señales del SPI: `Sck`, `ss` y `Mosi` se han **agrupado en un BUS** para que sea más fácil el uso del bloque
+
+La implementación es la siguiente:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-12-SPI-tx-implementacion.png)  
 
 
 
