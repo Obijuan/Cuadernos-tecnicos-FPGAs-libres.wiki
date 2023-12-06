@@ -228,7 +228,7 @@ La implementación es la siguiente:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-12-SPI-tx-implementacion.png)  
 
-
+### Ejemplo 2: Probando el bloque: Transmisión de 1 byte
 
 TODO
 
