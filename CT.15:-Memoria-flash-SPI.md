@@ -215,6 +215,9 @@ Inicialmente todos los biestables están a `0`. En la siguiente figura se muestr
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-10-Ej1-unidad-control-3.svg)  
 
+### Creación del bloque Sys-SPI-tx
+
+
 TODO
 
 # Enlaces
