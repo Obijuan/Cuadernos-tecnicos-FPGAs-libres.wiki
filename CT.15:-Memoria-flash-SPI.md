@@ -218,6 +218,11 @@ Inicialmente todos los biestables están a `0`. En la siguiente figura se muestr
 
 ### Creación del bloque Sys-SPI-tx
 
+Ahora que ya sabemos cómo transmitir un byte por el SPI, y lo hemos comprobado con el analizador, procedemos a **encapsularlo** dentro del bloque **Sys-SPI-tx**:
+
+(Dibujo)  
+
+
 
 TODO
 
