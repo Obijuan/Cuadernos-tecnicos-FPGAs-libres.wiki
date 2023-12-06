@@ -35,6 +35,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
       * [Unidad de control](#unidad-de-control)  
     * [Creación del bloque Sys-SPI-tx](#creaci%C3%B3n-del-bloque-sys-spi-tx)  
     * [Ejemplo 2: Probando el bloque: Transmisión de 1 byte](#ejemplo-2-probando-el-bloque-transmisi%C3%B3n-de-1-byte)  
+    * [Transmisión continua](#transmisi%C3%B3n-continua)  
 
 # Introducción
 
