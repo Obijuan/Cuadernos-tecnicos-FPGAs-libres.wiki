@@ -33,6 +33,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
       * [Estado del transmisor](#estado-del-transmisor)  
       * [Generación de Slave Select (SS)](#generaci%C3%B3n-de-slave-select-ss)  
       * [Unidad de control](#unidad-de-control)  
+    * [Creación del bloque Sys-SPI-tx](#creaci%C3%B3n-del-bloque-sys-spi-tx)  
 
 # Introducción
 
