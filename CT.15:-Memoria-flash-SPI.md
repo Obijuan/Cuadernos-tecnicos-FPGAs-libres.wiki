@@ -250,6 +250,16 @@ Para comprobarlo utilizamos el ejemplo 3
 
 ### Ejemplo 3: Transmisión continua
 
+Este ejemplo es igual al anterior, pero ahora la señal `done` se realimenta a la entrada del bloque `Sys-SPI-tx` de forma que está todo el rato transmitiendo. Inicialmente el sistema está en reposo. Al apretar el pulsador `sw1` se transmite el primer byte y a partir de ahí continua transmitiendo indefinidamente
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-15-Ejemplo-3.png)  
+
+En la captura del osciloscopio podemos apreciar que efectivamente la señal `SS` permanece activa durante la transmisión de todos los bytes
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-16-Ejemplo-3-analizador.png)  
+
+Para tomar una nueva lectura hay que resetear la placa, y volver a apretar `SW1`
+
 TODO
 
 # Enlaces
