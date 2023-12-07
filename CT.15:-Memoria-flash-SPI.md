@@ -36,6 +36,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
     * [Creación del bloque Sys-SPI-tx](#creaci%C3%B3n-del-bloque-sys-spi-tx)  
     * [Ejemplo 2: Probando el bloque: Transmisión de 1 byte](#ejemplo-2-probando-el-bloque-transmisi%C3%B3n-de-1-byte)  
     * [Transmisión continua](#transmisi%C3%B3n-continua)  
+    * [Ejemplo 3: Transmisión continua](#ejemplo-3-transmisi%C3%B3n-continua)  
 
 # Introducción
 
