@@ -285,6 +285,8 @@ Este bus de 11 bits lo organizamos de la siguiente manera (realmente el cómo se
 * **Start**: Bit 8
 * **Dato**: Bits 7-0
 
+Para acceder a estas señales creamos los bloques **Split** y **Join** correspondientes:
+
 TODO
 
 
