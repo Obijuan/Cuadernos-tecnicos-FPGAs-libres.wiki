@@ -37,6 +37,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
     * [Ejemplo 2: Probando el bloque: Transmisión de 1 byte](#ejemplo-2-probando-el-bloque-transmisi%C3%B3n-de-1-byte)  
     * [Transmisión continua](#transmisi%C3%B3n-continua)  
     * [Ejemplo 3: Transmisión continua](#ejemplo-3-transmisi%C3%B3n-continua)  
+* [Nivel 1: SPI en BUS](#nivel-1-spi-en-bus)  
   * [Bloque Sys-SPI-tx-BUS](#bloque-sys-spi-tx-bus)  
     * [Ejemplo 4: Transmisión de 2 bytes independientes](#ejemplo-4-transmisi%C3%B3n-de-2-bytes-independientes)  
 * [Nivel 1: Enviando bytes](#nivel-1-enviando-bytes)  
