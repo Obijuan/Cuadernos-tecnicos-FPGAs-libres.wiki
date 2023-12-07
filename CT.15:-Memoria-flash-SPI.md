@@ -272,6 +272,9 @@ El **BUS** tiene la siguiente estructura:
 * **Bits 8-1**: Dato a enviar (de 8 bits)
 * **Bit 0**: Señal de comenzar la transmisión  
 
+### Ejemplo 4: Transmisión de 2 bytes independientes
+
+
 
 TODO
 
