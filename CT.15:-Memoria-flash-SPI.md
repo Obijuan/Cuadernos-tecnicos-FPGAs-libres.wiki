@@ -38,6 +38,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
     * [Transmisión continua](#transmisi%C3%B3n-continua)  
     * [Ejemplo 3: Transmisión continua](#ejemplo-3-transmisi%C3%B3n-continua)  
   * [Bloque Sys-SPI-tx-BUS](#bloque-sys-spi-tx-bus)  
+    * [Ejemplo 4: Transmisión de 2 bytes independientes](#ejemplo-4-transmisi%C3%B3n-de-2-bytes-independientes)  
 
 # Introducción
 
