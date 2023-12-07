@@ -261,6 +261,8 @@ En la captura del osciloscopio podemos apreciar que efectivamente la señal `SS`
 
 Para tomar una nueva lectura hay que resetear la placa, y volver a apretar `SW1`
 
+## Bloque Sys-SPI-tx-BUS
+
 TODO
 
 # Enlaces
