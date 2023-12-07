@@ -266,7 +266,11 @@ Para tomar una nueva lectura hay que resetear la placa, y volver a apretar `SW1`
 
 Para simplificar la construcción de circuitos más complejos, vamos a convertir el bloque de transmisión del SPI en uno que funcione a través de un **BUS unidireccional**
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-17-SPI-tx-bus.svg) 
+
+El **BUS** tiene la siguiente estructura:
+* **Bits 8-1**: Dato a enviar (de 8 bits)
+* **Bit 0**: Señal de comenzar la transmisión  
 
 
 TODO
