@@ -267,6 +267,23 @@ Para tomar una nueva lectura hay que resetear la placa, y volver a apretar `SW1`
 
 # Nivel 1: SPI en Bus
 
+El controlador de nivel 0 del SPI utiliza estas **4 señales**:
+* **Dato**: Dato de 8 bits a transmitir por el SPI
+* **Start**: Señal de control para indicar el comienzo de la transmisión
+* **Busy**: Estado del transmisor spi (transmitiendo dato o en reposo)
+* **Done**: Envío del dato completado
+
+Para realizar circuitos más complejos que accedan al SPI vamos a agrupar estas señales en un **BUS de 11 bits**. Esto además nos permitirá estructurar mejor los circuitos y facilitar su lectura
+
+## Estructura del bus
+
+Este bus de 11 bits lo organizamos de la siguiente manera (realmente el cómo se ordenen los cables da igual, lo importante es definir un orden y crear los componentes para acceder a ellos)
+
+* **Busy**: Bit 10
+* **Done**: Bit 9
+* **Start**: Bit 8
+* **Dato**: Bits 7-0
+
 TODO
 
 
