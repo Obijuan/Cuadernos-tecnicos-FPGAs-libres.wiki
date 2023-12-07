@@ -264,6 +264,11 @@ En la captura del osciloscopio podemos apreciar que efectivamente la señal `SS`
 
 Para tomar una nueva lectura hay que resetear la placa, y volver a apretar `SW1`
 
+# Nivel 1: SPI en Bus
+
+TODO
+
+
 ## Bloque Sys-SPI-tx-BUS
 
 Para simplificar la construcción de circuitos más complejos, vamos a convertir el bloque de transmisión del SPI en uno que funcione a través de un **BUS unidireccional**
