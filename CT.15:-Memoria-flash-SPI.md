@@ -264,6 +264,15 @@ Para tomar una nueva lectura hay que resetear la placa, y volver a apretar `SW1`
 
 ## Bloque Sys-SPI-tx-BUS
 
+Para simplificar la construcción de circuitos más complejos, vamos a convertir el bloque de transmisión del SPI en uno que funcione a través de un **BUS unidireccional**
+
+(Dibujo)
+
+
+TODO
+
+. De esta forma podremos conectar diferentes circuitos al SPI, de manera más fácil
+
 TODO
 
 # Enlaces
