@@ -287,9 +287,9 @@ Este bus de 11 bits lo organizamos de la siguiente manera (realmente el cómo se
 * **Start**: Bit 8
 * **Dato**: Bits 7-0
 
-Para acceder a estas señales creamos los bloques **Split** y **Join** correspondientes:
+Para acceder a estas señales creamos los bloques **Split** y **Join** correspondientes, que se encuentran en la **colección iceFlash**
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-01-SPI-Bus-structura.svg)  
 
 
 ## Bloque Sys-SPI-tx-BUS
