@@ -268,13 +268,15 @@ Para tomar una nueva lectura hay que resetear la placa, y volver a apretar `SW1`
 
 # Nivel 1: SPI en Bus
 
+En este nivel enviamos **bytes** a por el SPI, pero a través de un **Bus**. Esto nos permite simplificar y ordenar los circuitos. Con este bus, circuitos independientes pueden utilizar el SPI
+
 El controlador de nivel 0 del SPI utiliza estas **4 señales**:
-* **Dato**: Dato de 8 bits a transmitir por el SPI
+* **Data**: Dato de 8 bits a transmitir por el SPI
 * **Start**: Señal de control para indicar el comienzo de la transmisión
 * **Busy**: Estado del transmisor spi (transmitiendo dato o en reposo)
 * **Done**: Envío del dato completado
 
-Para realizar circuitos más complejos que accedan al SPI vamos a agrupar estas señales en un **BUS de 11 bits**. Esto además nos permitirá estructurar mejor los circuitos y facilitar su lectura
+Vamos a agrupar estas señales en un **BUS de 11 bits**. Las señales `Data` y `Start` van desde los circuitos hacia el transisor del SPI, mientras que `Busy` y `done` van del transmisor SPI hacia el resto de circuito. Son señales de realimentación. Por ello utilizaremos un **Bus Unidireccional con Feeback** (BusF). Puedes encontrar más información en el [cuaderno técnico CT14: Buses: Medio compartido](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT14:-Buses:-medio-compartido#bus-unidireccional-con-feedback)   
 
 ## Estructura del bus
 
