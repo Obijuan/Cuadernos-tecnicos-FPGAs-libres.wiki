@@ -291,6 +291,28 @@ Para acceder a estas señales creamos los bloques **Split** y **Join** correspon
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-01-SPI-Bus-structura.svg)  
 
+## Bloques de acceso al bus
+
+Para trabajar con el bus del spi fácilmente utilizamos los siguientes bloques:
+
+* **Unibus-acccess** de 11 bits. Acceso al bus. Disponible en colección **iceBus**
+* **Split-spi-bus**: Obtener todas las señales del bus. Descrito en el apartado anterior. Disponible en colección **iceFlash**
+* **Join-spi-bus**: Crear un bus a partir de las señales individuales. Descrito en el apartado anterior. Disponible en la colección **iceFlash**
+* **Split-spi-bus-done**: Sacar la señal `done` del bus. Disponible en la colección **iceFlash**
+* **Join-spi-bus-data-start**: Insertar las señales `start` y `data` en el bus. `done` y `busy` se ponen a 0. Disponible en la colección **iceFlash**
+
+### Unibus-Access (11-bits)
+
+TODO
+
+### Split-spi-bus-done
+
+TODO
+
+### Join-spi-bus-data-start
+
+TODO
+
 
 ## Bloque Sys-SPI-tx-BUS
 
