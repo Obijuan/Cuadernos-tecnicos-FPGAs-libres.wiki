@@ -405,6 +405,19 @@ Ahora en el **analizador lógico** vemos perfectamente las **dos tramas independ
 
 # Nivel 2: Inicilización de la Flash
 
+Antes de leer la memoria flash es necesario **inicializarla**. Para ello basta con enviar el **comando WAKEUP (0xAB)** al arrancar el circuito. Esta es la misión del controlador de este nivel
+
+En la tarjeta Alhambra-II, la flash entra en en modo de **bajo consumo** cada vez que se enciende o resetea la placa. Por ello, antes de usar la memoria flash es necesario activarla con el comando WAKEUP
+
+## Bloque Sys-SPI-tx-bus-zero
+
+Este bloque arranca en el **ciclo 0**, inicializa la flash (enviando el comando WAKEUP) y se queda listo para enviar los nuevos comandos que le lleguen por su entrada
+
+(Dibujo controlador)
+
+
+
+
 TODO
 
 # Enlaces
