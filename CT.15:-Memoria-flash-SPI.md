@@ -48,6 +48,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
   * [Ejemplo 5: write-bytes: Transmisión de dos bytes independientes](#ejemplo-5-write-bytes-transmisi%C3%B3n-de-dos-bytes-independientes)   
   * [Ejemplo 6: Transmisión de dos bytes consecutivos](#ejemplo-6-transmisi%C3%B3n-de-dos-bytes-consecutivos)  
   * [Ejemplo 7: Transmisión de dos bytes independientes](#ejemplo-7-transmisi%C3%B3n-de-dos-bytes-independientes)  
+* [Nivel 2: Envío de comandos a la flash](#nivel-2-env%C3%ADo-de-un-comandos-a-la-flash)  
  
 
 # Introducción
@@ -402,7 +403,7 @@ Ahora en el **analizador lógico** vemos perfectamente las **dos tramas independ
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-16-ejemplo-7-analizador.png)  
 
-# Nivel 2: Envío de un comandos a la flash
+# Nivel 2: Envío de comandos a la flash
 
 TODO
 
