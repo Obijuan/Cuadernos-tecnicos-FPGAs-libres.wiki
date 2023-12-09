@@ -333,6 +333,14 @@ Al apretar el pulsador `SW2` comprobamos que se lee byte `0x02`
 
 ## Escritura de bytes
 
+Para transmitir fácilmente bytes por el nuevo transmisor SPI de BUS, utilizamos los bloques `SPI-write-byte` y `SPI-write-k-byte`. Estos bloques son la clave: con ellos podemos enviar datos muy fácilmente, y **construir los comandos** para el control de la flash en los niveles superiores
+
+### Bloque SPI-write-byte
+
+TODO
+
+### Bloque SPI-write-k-byte
+
 TODO
 
 # Enlaces
