@@ -311,7 +311,7 @@ El bus de entarda (`bus_i`) se divide en sus dos componentes: La parte de Feedba
 
 Ampliamos el bloque **sys-SPI-tx** para permitir su conexión en un **BUSF**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-17-SPI-tx-bus.svg) 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-03-SPI-tx-bus.svg) 
 
 ### Ejemplo 4: Transmisión de 2 bytes independientes
 
