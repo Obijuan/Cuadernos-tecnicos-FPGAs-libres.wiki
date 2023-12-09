@@ -301,15 +301,17 @@ Para acceder al Bus del SPI utilizamos el componente `access-2-9` de la carpeta 
 
 Cuando se activa `oe`, el sub-bus de 9 bits con las señales `start` y `data` se inyectan en el Bus para acceder al transmisor del SPI
 
+Esta es su **implementación**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-04-SPI-access-implementation.png)  
+
+El bus de entarda (`bus_i`) se divide en sus dos componentes: La parte de Feedback (`f`) y el bus con los datos y start. La parte de feedback se lleva tal cual al bus de salida (`bus_o`). El sub-bus de datos se conecta a un elemento de acceso por donde entran los nuevos datos. Finalmente se agrupan ambas partes para volver a formar el bus de salida de 11 bits
+
 ## Bloque Sys-SPI-tx-BUS
 
-Para simplificar la construcción de circuitos más complejos, vamos a convertir el bloque de transmisión del SPI en uno que funcione a través de un **BUS unidireccional**
+Ampliamos el bloque **sys-SPI-tx** para permitir su conexión en un **BUSF**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-17-SPI-tx-bus.svg) 
-
-El **BUS** tiene la siguiente estructura:
-* **Bits 8-1**: Dato a enviar (de 8 bits)
-* **Bit 0**: Señal de comenzar la transmisión  
 
 ### Ejemplo 4: Transmisión de 2 bytes independientes
 
