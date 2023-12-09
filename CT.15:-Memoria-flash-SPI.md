@@ -328,7 +328,9 @@ Al apretar el pulsador `SW2` comprobamos que se lee byte `0x02`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-07-Ejemplo-4-analizador-2.png)  
 
+## Escritura de bytes
 
+TODO
 
 # Enlaces
 
