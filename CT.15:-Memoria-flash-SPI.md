@@ -355,6 +355,10 @@ De esta forma cada bloque spi-write-byte sabe de manera independienet cuándo se
 
 ### Bloque SPI-write-k-byte
 
+Este bloque es igual que el `SPI-write-byte` pero el byte a enviar se pasa **como parámetro** en vez de como una entrada. Esto simplifica algunos circuitos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-10-SPI-write-k-byte.svg)  
+
 TODO
 
 # Enlaces
