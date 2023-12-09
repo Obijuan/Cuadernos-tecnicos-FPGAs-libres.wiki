@@ -372,6 +372,21 @@ Este es el mismo ejemplo que el 4: se transmiten los bytes `0x01` y `0x02` al ap
 
 Vemos que ahora se simplifica la conexión de los circuitos al SPI. En el analizador lógico se obtiene exactamente lo mismo que el ejemplo 4
 
+## Ejemplo 6: Transmisión de dos bytes consecutivas
+
+En este ejemplo se transmiten 2 bytes consecutivamente, como parte de la misma trama SPI. Al apretar el pulsador `SW1` se envía el valor `0x01` y a continuación el `0x02`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-13-ejemplo-6.png)  
+
+Esta es la ventana de utilizar los bloques `spi-write-byte`. Para enviar dos bytes consecutivos basta con conectar el `done` del primero con el `write` del segundo, de forma que cuando se termina de enviar el primero, se comienza automáticamente con el segundo
+
+Así nos ahorramos la necesidad de colocar un controlador específico
+
+Esto es lo que vemos en el **analizador lógico**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-14-ejemplo-6-analizador.png)  
+
+La señal `ss` permanece a nivel bajo (activa) durante el envío de los 2 bytes. En realidad estamos enviando un único comando formado por 2 bytes (0x01 y0x02)
 
 
 TODO
