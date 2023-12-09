@@ -47,6 +47,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
     * [Bloque SPI-write-k-byte](#bloque-spi-write-k-byte)  
   * [Ejemplo 5: write-bytes: Transmisión de dos bytes independientes](#ejemplo-5-write-bytes-transmisi%C3%B3n-de-dos-bytes-independientes)   
   * [Ejemplo 6: Transmisión de dos bytes consecutivos](#ejemplo-6-transmisi%C3%B3n-de-dos-bytes-consecutivos)  
+  * [Ejemplo 7: Transmisión de dos bytes independientes](#ejemplo-7-transmisi%C3%B3n-de-dos-bytes-independientes)  
  
 
 # Introducción
