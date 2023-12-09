@@ -43,6 +43,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
   * [Bloque Sys-SPI-tx-BUS](#bloque-sys-spi-tx-bus)  
     * [Ejemplo 4: Transmisión de 2 bytes independientes](#ejemplo-4-transmisi%C3%B3n-de-2-bytes-independientes)  
   * [Escritura de bytes](#escritura-de-bytes)  
+    * [Bloque SPI-write-byte](#bloque-spi-write-byte)  
  
 
 # Introducción
