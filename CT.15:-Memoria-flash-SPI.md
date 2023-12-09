@@ -359,7 +359,9 @@ Este bloque es igual que el `SPI-write-byte` pero el byte a enviar se pasa **com
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-10-SPI-write-k-byte.svg)  
 
-TODO
+La implementación se realiza mediante un bloque `k` para definir la constante conectada a la entrada del bloque `SPI-write-byte`:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-11-SPI-write-k-byte-imp.png)  
 
 # Enlaces
 
