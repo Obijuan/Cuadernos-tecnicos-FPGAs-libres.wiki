@@ -338,7 +338,19 @@ Para transmitir fácilmente bytes por el nuevo transmisor SPI de BUS, utilizamos
 
 ### Bloque SPI-write-byte
 
-TODO
+Este bloque realiza la escritura de un byte que se le pasa como entrada
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-08-SPI-write-byte.svg)  
+
+Su implementación se muestra en esta figura:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-09-SPI-write-byte-imp.png)  
+
+El circuito se activa al recibir un tic por `write`. El dato y la señal de write se inyectan en el bus para realizar la transmisión. El estado del circuito se cambia a ocupado (y la señal `busy` se activa)
+
+Cuando la transmisión termina, el transmisor del SPI activa `done` que llega por el Bus al bloque, y se saca por la salida `done`. Cuando el bloque está en reposo la señal `done` se ignora
+
+De esta forma cada bloque spi-write-byte sabe de manera independienet cuándo se ha realizado la transmisión y los podemos conectar fácilmente en cadena para enviar varios bytes, como veremos en los ejemplos
 
 ### Bloque SPI-write-k-byte
 
