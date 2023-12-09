@@ -323,11 +323,11 @@ Hay dos circuitos independientes, conectados al SPI a través de sub-buses de 9 
 
 Esto es lo que se lee en el analizador al apretar el pulsador `SW1`:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-19-Ejemplo-4-analizador-1.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-06-Ejemplo-4-analizador-1.png)  
 
 Al apretar el pulsador `SW2` comprobamos que se lee byte `0x02`
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-20-Ejemplo-4-analizador-2.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-06-Ejemplo-4-analizador-2.png)  
 
 # Nivel 1: Enviando bytes
 
