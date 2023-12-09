@@ -46,6 +46,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
     * [Bloque SPI-write-byte](#bloque-spi-write-byte)  
     * [Bloque SPI-write-k-byte](#bloque-spi-write-k-byte)  
   * [Ejemplo 5: write-bytes: Transmisión de dos bytes independientes](#ejemplo-5-write-bytes-transmisi%C3%B3n-de-dos-bytes-independientes)   
+  * [Ejemplo 6: Transmisión de dos bytes consecutivos](#ejemplo-6-transmisi%C3%B3n-de-dos-bytes-consecutivos)  
  
 
 # Introducción
@@ -372,7 +373,7 @@ Este es el mismo ejemplo que el 4: se transmiten los bytes `0x01` y `0x02` al ap
 
 Vemos que ahora se simplifica la conexión de los circuitos al SPI. En el analizador lógico se obtiene exactamente lo mismo que el ejemplo 4
 
-## Ejemplo 6: Transmisión de dos bytes consecutivas
+## Ejemplo 6: Transmisión de dos bytes consecutivos
 
 En este ejemplo se transmiten 2 bytes consecutivamente, como parte de la misma trama SPI. Al apretar el pulsador `SW1` se envía el valor `0x01` y a continuación el `0x02`
 
