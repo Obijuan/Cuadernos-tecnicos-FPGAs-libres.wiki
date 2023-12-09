@@ -363,6 +363,10 @@ La implementación se realiza mediante un bloque `k` para definir la constante c
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-11-SPI-write-k-byte-imp.png)  
 
+## Ejemplo 5: Write-bytes: Transmisión de dos bytes independientes
+
+TODO
+
 # Enlaces
 
 * [Apartado Memoria Flash SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro#memoria-flash-spi) dentro del Cuaderno técnico CT6: SPI Maestro
