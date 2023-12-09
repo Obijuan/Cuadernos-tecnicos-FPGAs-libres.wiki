@@ -366,6 +366,14 @@ La implementación se realiza mediante un bloque `k` para definir la constante c
 
 ## Ejemplo 5: Write-bytes: Transmisión de dos bytes independientes
 
+Este es el mismo ejemplo que el 4: se transmiten los bytes `0x01` y `0x02` al apretar los botones `SW1` y `SW2` respectivamente, pero usando los bloques `SPI-write-byte`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-12-ejemplo-5.png)  
+
+Vemos que ahora se simplifica la conexión de los circuitos al SPI. En el analizador lógico se obtiene exactamente lo mismo que el ejemplo 4
+
+
+
 TODO
 
 # Enlaces
