@@ -402,6 +402,8 @@ Ahora en el **analizador lógico** vemos perfectamente las **dos tramas independ
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-16-ejemplo-7-analizador.png)  
 
+# Nivel 2: Envío de un comandos a la flash
+
 TODO
 
 # Enlaces
