@@ -39,7 +39,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
     * [Ejemplo 3: Transmisión continua](#ejemplo-3-transmisi%C3%B3n-continua)  
 * [Nivel 1: SPI en BUS](#nivel-1-spi-en-bus)  
   * [Estructura del Bus](#estructura-del-bus)
-  * [Bloques de Acceso al Bus](#bloques-de-acceso-al-bus)  
+  * [Bloque de Acceso al Bus: access-2-9](#bloques-de-acceso-al-bus)  
   * [Bloque Sys-SPI-tx-BUS](#bloque-sys-spi-tx-bus)  
     * [Ejemplo 4: Transmisión de 2 bytes independientes](#ejemplo-4-transmisi%C3%B3n-de-2-bytes-independientes)  
 * [Nivel 1: Enviando bytes](#nivel-1-enviando-bytes)  
