@@ -317,9 +317,9 @@ Ampliamos el bloque **sys-SPI-tx** para permitir su conexión en un **BUSF**
 
 Como ejemplo de manejo del bloque `sys-SPI-tx-bus` vamos a enviar los bytes `0x01` y `0x02` de forma independiente al apretar los pulsadores `SW1` y `SW2` respectivamente
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-18-Ejemplo-4.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-05-Ejemplo-4.png)  
 
-Hay dos circuitos independientes, conectados al SPI a través de un bus de 9 bits. Cada uno de ellos vuelca al bus del SPI su valor, al apretar los pulsadores correspondientes
+Hay dos circuitos independientes, conectados al SPI a través de sub-buses de 9 bits. Cada uno de ellos vuelca al bus del SPI su valor, al apretar los pulsadores correspondientes
 
 Esto es lo que se lee en el analizador al apretar el pulsador `SW1`:
 
