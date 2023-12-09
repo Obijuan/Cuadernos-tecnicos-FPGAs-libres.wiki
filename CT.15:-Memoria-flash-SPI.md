@@ -42,7 +42,6 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
   * [Bloque de Acceso al Bus: access-2-9](#bloques-de-acceso-al-bus)  
   * [Bloque Sys-SPI-tx-BUS](#bloque-sys-spi-tx-bus)  
     * [Ejemplo 4: Transmisión de 2 bytes independientes](#ejemplo-4-transmisi%C3%B3n-de-2-bytes-independientes)  
-* [Nivel 1: Enviando bytes](#nivel-1-enviando-bytes)  
  
 
 # Introducción
@@ -327,10 +326,7 @@ Esto es lo que se lee en el analizador al apretar el pulsador `SW1`:
 
 Al apretar el pulsador `SW2` comprobamos que se lee byte `0x02`
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-06-Ejemplo-4-analizador-2.png)  
-
-# Nivel 1: Enviando bytes
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-07-Ejemplo-4-analizador-2.png)  
 
 
 
