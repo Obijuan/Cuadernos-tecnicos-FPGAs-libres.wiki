@@ -42,6 +42,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
   * [Bloque de Acceso al Bus: access-2-9](#bloques-de-acceso-al-bus)  
   * [Bloque Sys-SPI-tx-BUS](#bloque-sys-spi-tx-bus)  
     * [Ejemplo 4: Transmisión de 2 bytes independientes](#ejemplo-4-transmisi%C3%B3n-de-2-bytes-independientes)  
+  * [Escritura de bytes](#escritura-de-bytes)  
  
 
 # Introducción
