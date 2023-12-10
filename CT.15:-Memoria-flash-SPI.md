@@ -445,7 +445,11 @@ Lo encapsulamos todo en el primer controlador de la flash: el bloque **flash-con
 
 Esta es la **implementación**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel2-06-flash-controller0.png) 
 
+En el analizador lógico se obtiene lo mismo que en el ejemplo 9
+
+Ya tenemos nuestro primer controlador, listo para enviar comandos de la flash en el próximo nivel 
 
 
 
