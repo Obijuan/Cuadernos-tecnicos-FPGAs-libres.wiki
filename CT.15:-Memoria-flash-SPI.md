@@ -520,6 +520,16 @@ TODO
 
 ## Bloque Flash-read32-bus
 
+# Nivel 4: Controladores finales
+
+## Bloque Flash-read8
+
+## Bloque Flash-read16
+
+## Bloque Flash-read32
+
+# Ejemplos de uso de los controladores finales...
+
 # Enlaces
 
 * [Apartado Memoria Flash SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro#memoria-flash-spi) dentro del Cuaderno técnico CT6: SPI Maestro
