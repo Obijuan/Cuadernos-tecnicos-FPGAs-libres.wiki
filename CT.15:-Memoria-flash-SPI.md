@@ -461,7 +461,34 @@ Ya tenemos nuestro primer controlador, listo para enviar comandos de la flash en
 
 # Nivel 3: Controlador final: Lectura de la Flash
 
+En este nivel construiremos los **controladores definitivos** que nos permitirán leer **bytes**, **medias palabras** o **palabras** de la memoria flash. Como siempre, los iremos construyendo poco a poco, a partir del controlador del nivel 2
+
+## Comandos de la memoria flash
+
 TODO
+
+Documentar el formato de estas instrucciones
+
+* READID
+* READ
+
+## Ejemplo 11: Lectura del primer byte de identificación
+
+En este ejemplo enviamos el **comando READID** seguido de un **byte cualquiera** (0xFF: dummy) para obtener **el primer byte de la identificación**, que se corresponde con el código del fabricante de la flash. El objetivo es ver en el analizador Lógico este código del fabricante, para comprobar que la comunicación con la flash funciona en el sentido flash->FPGA
+
+El comando READID se envía cada vez que se apreita el pulsador `SW1`:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-01-Ejemplo-11.png)  
+
+Este es el resultado en el **analizador lógico**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-02-Ejemplo-11-analizador.png)  
+
+El código del fabricante leído es `0xEF`. El identificador completo se puede ver en la ventana **Command output** que aparece en la opción `View/Command output` tras realizar la carga en la FPGA
+
+En la placa que estoy usando el identificador es: `EF 40 16 00`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-03-Ejemplo-11-command-output.png)  
 
 # Enlaces
 
