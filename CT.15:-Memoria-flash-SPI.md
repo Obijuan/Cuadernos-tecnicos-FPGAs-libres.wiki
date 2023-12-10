@@ -501,7 +501,7 @@ Este registro de 8 bits almacena el código del fabricante (0xEF) y muestra en l
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-04-Ejemplo-12.png)  
 
-La lectura ahora se hace **automáticamente** al arrancar el circuito. Por ello debemos ver en los LEDs de la Alhambra-II el código `0xEF'
+La lectura ahora se hace **automáticamente** al arrancar el circuito. Por ello debemos ver en los LEDs de la Alhambra-II el código `0xEF`
 
 (Foto de la placa)
 
