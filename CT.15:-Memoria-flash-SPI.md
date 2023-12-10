@@ -413,7 +413,19 @@ En la tarjeta Alhambra-II, la flash entra en en modo de **bajo consumo** cada ve
 
 ## Ejemplo 8: Retraso de 64 ciclos
 
-Una vez reseteada la memoria flash, hay que esperar un tiempo hasta que se activa y comienza a recibir comandos. 
+Una vez reseteada la memoria flash, hay que esperar un tiempo hasta que se activa y comienza a recibir comandos. El tiempo máximo es de unos **5µs aproximadamente** (64 ciclos del reloj a 12Mhz). Una vez transcurridos esos 64 ciclos, ya se pueden enviar comandos a la flash con normalidad.
+
+Por tanto, necesitamos un circuito que realice esta pausa. Esto se puede realizar de muchas formas. Una es como la indicada en este ejemplo: Un **contador del sistema de 6 bits**, que cuenta desde 0 hasta 63
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel2-01-ejemplo-8.png)  
+
+Cuando el contador alcanza la cuenta máxima (63) se captura un `1` en el biestable y se reinicia el contador. De esta forma el contador se queda parado en la cuenta inicial 0
+
+En el analizador lógico se comprueba que el tic de inicialización efectivamente se activa transcurridos los 64 ciclos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel2-01-ejemplo-8-analizador.png)  
+
+## Ejemplo 9: Inicialización de la flash
 
 TODO
 
