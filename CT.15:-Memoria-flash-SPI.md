@@ -437,7 +437,9 @@ Lo comprobamos en el analizador:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel2-04-ejemplo-9-analizador.png)  
 
-## Bloque Sys-SPI-tx-bus-zero
+## Bloque flash-controller0
+
+TODO
 
 Este bloque arranca en el **ciclo 0**, inicializa la flash (enviando el comando WAKEUP) y se queda listo para enviar los nuevos comandos que le lleguen por su entrada
 
