@@ -413,6 +413,8 @@ En la tarjeta Alhambra-II, la flash entra en en modo de **bajo consumo** cada ve
 
 ## Ejemplo 8: Retraso de 64 ciclos
 
+Una vez reseteada la memoria flash, hay que esperar un tiempo hasta que se activa y comienza a recibir comandos. 
+
 TODO
 
 ## Bloque Sys-SPI-tx-bus-zero
