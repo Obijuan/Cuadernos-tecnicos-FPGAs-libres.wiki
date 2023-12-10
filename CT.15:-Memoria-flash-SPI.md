@@ -51,7 +51,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
 * [Nivel 2: Inicialización de la Flash](#nivel-2-inicializaci%C3%B3n-de-la-flash)  
   * [Ejemplo 8: Retraso de 64 ciclos](#ejemplo-8-retraso-de-64-ciclos)  
   * [Ejemplo 9: Inicialización de la flash](#ejemplo-9-inicializaci%C3%B3n-de-la-flash)  
-  * [Bloque Sys-SPI-tx-bus-zero](#bloque-sys-spi-tx-bus-zero)   
+  * [Bloque Flash-controller0](#bloque-flash-controller0)   
   
  
 
