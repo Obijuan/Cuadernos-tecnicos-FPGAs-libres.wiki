@@ -57,7 +57,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
   * [Comandos de la memoria flash](#comandos-de-la-memoria-flash)  
   * [Ejemplo 11: Lectura del primer byte de identificación](#ejemplo-11-lectura-del-primer-byte-de-identificaci%C3%B3n)  
   * [Ejemplo 12: Mostrar el byte de identificación en los LEDs](#ejemplo-12-mostrar-el-byte-de-identificaci%C3%B3n-en-los-leds)  
-  * [Bloque Flash-Readid](#bloque-flash-readid)  
+  * [Bloque Flash-Readid](#bloque-flash-readid-bus)  
   
  
 
