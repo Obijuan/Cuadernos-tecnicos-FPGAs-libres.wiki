@@ -425,11 +425,17 @@ Cuando el contador alcanza la cuenta máxima (63) se captura un `1` en el biesta
 
 En el analizador lógico se comprueba que el tic de inicialización efectivamente se activa transcurridos los 64 ciclos
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel2-01-ejemplo-8-analizador.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel2-02-ejemplo-8-analizador.png)  
 
 ## Ejemplo 9: Inicialización de la flash
 
-TODO
+Este circuito realiza la inicialización completa de la flash, y la deja lista para usar. Esto lo hace de forma automática, cuando el circuito arranca en el ciclo 0
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel2-03-ejemplo-9.png)  
+
+Lo comprobamos en el analizador:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel2-04-ejemplo-9-analizador.png)  
 
 ## Bloque Sys-SPI-tx-bus-zero
 
