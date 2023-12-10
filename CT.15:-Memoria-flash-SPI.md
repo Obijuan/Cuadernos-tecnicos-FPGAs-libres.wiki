@@ -52,6 +52,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
   * [Ejemplo 8: Retraso de 64 ciclos](#ejemplo-8-retraso-de-64-ciclos)  
   * [Ejemplo 9: Inicialización de la flash](#ejemplo-9-inicializaci%C3%B3n-de-la-flash)  
   * [Bloque Flash-controller0](#bloque-flash-controller0)   
+  * [Ejemplo 10: Bloque flash controller0: inicialización de la flash](#ejemplo-10-bloque-flash-controller0-inicializaci%C3%B3n-de-la-flash)  
   
  
 
