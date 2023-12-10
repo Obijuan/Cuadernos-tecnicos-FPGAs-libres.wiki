@@ -509,7 +509,7 @@ El analizador se ha configurado para empezar a capturar cuando la señal `ss` se
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-06-Ejemplo-12-analizador.png)  
 
-## Bloque flash-readid
+## Bloque Flash-readid
 
 TODO
 
