@@ -49,6 +49,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
   * [Ejemplo 6: Transmisión de dos bytes consecutivos](#ejemplo-6-transmisi%C3%B3n-de-dos-bytes-consecutivos)  
   * [Ejemplo 7: Transmisión de dos bytes independientes](#ejemplo-7-transmisi%C3%B3n-de-dos-bytes-independientes)  
 * [Nivel 2: Inicialización de la Flash](#nivel-2-inicializaci%C3%B3n-de-la-flash)  
+  * [Ejemplo 8: Retraso de 64 ciclos](#ejemplo-8-retraso-de-64-ciclos)  
   * [Bloque Sys-SPI-tx-bus-zero](#bloque-sys-spi-tx-bus-zero)   
  
 
