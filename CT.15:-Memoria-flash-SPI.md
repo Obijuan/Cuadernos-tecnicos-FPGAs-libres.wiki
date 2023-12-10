@@ -492,6 +492,10 @@ En la placa que estoy usando el identificador es: `EF 40 16 00`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-03-Ejemplo-11-command-output.png)  
 
+## Ejemplo 12: Mostrar el byte de identificación en los LEDs
+
+TODO
+
 # Enlaces
 
 * [Apartado Memoria Flash SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro#memoria-flash-spi) dentro del Cuaderno técnico CT6: SPI Maestro
