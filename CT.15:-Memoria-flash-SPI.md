@@ -495,6 +495,14 @@ En la placa que estoy usando el identificador es: `EF 40 16 00`
 
 ## Ejemplo 12: Mostrar el byte de identificación en los LEDs
 
+La lectura del byte de identificación se hace a través de la entrada serie `MOSI`. Esta señal se introduce por un registro de desplazamiento de 8 bits para convertirlo de serie a paralelo. Cuando se activa la señal `manufac` se captura el último bit. Un ciclo después se captura el valor leído en un registro de 8 bits
+
+Este registro de 8 bits almacena el código del fabricante (0xEF) y muestra en los LEDs que tiene conectados a su salida
+
+(Dibujo)  
+
+La lectura ahora se hace **automáticamente** al arrancar el circuito. El analizador se ha configurado para empezar a capturar cuando la señal `ss` se activa (flanco de bajada). Por ello la captura comienza con el comando de WAKEUP
+
 TODO
 
 # Enlaces
