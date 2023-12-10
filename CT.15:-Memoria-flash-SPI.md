@@ -499,9 +499,17 @@ La lectura del byte de identificación se hace a través de la entrada serie `MO
 
 Este registro de 8 bits almacena el código del fabricante (0xEF) y muestra en los LEDs que tiene conectados a su salida
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-04-Ejemplo-12.png)  
 
-La lectura ahora se hace **automáticamente** al arrancar el circuito. El analizador se ha configurado para empezar a capturar cuando la señal `ss` se activa (flanco de bajada). Por ello la captura comienza con el comando de WAKEUP
+La lectura ahora se hace **automáticamente** al arrancar el circuito. Por ello debemos ver en los LEDs de la Alhambra-II el código `0xEF'
+
+(Foto de la placa)
+
+El analizador se ha configurado para empezar a capturar cuando la señal `ss` se activa (flanco de bajada). Por ello la captura comienza con el comando de WAKEUP. Este es el resultado en el **analizador lógico**
+
+(Pantallazo)
+
+## Bloque flash-readid
 
 TODO
 
