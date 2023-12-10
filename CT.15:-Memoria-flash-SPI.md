@@ -507,7 +507,7 @@ La lectura ahora se hace **automáticamente** al arrancar el circuito. Por ello 
 
 El analizador se ha configurado para empezar a capturar cuando la señal `ss` se activa (flanco de bajada). Por ello la captura comienza con el comando de WAKEUP. Este es el resultado en el **analizador lógico**
 
-(Pantallazo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-06-Ejemplo-12-analizador.png)  
 
 ## Bloque flash-readid
 
