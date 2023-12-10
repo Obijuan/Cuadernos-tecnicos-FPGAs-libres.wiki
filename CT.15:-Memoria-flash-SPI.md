@@ -503,7 +503,7 @@ Este registro de 8 bits almacena el código del fabricante (0xEF) y muestra en l
 
 La lectura ahora se hace **automáticamente** al arrancar el circuito. Por ello debemos ver en los LEDs de la Alhambra-II el código `0xEF`
 
-(Foto de la placa)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-05-Ejemplo-12-alhambra-ii.png)   
 
 El analizador se ha configurado para empezar a capturar cuando la señal `ss` se activa (flanco de bajada). Por ello la captura comienza con el comando de WAKEUP. Este es el resultado en el **analizador lógico**
 
