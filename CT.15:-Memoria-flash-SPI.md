@@ -514,6 +514,12 @@ El analizador se ha configurado para empezar a capturar cuando la señal `ss` se
 
 TODO
 
+## Bloque Flash-read8
+
+## Bloque Flash-read16
+
+## Bloque Flash-read32
+
 # Enlaces
 
 * [Apartado Memoria Flash SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro#memoria-flash-spi) dentro del Cuaderno técnico CT6: SPI Maestro
