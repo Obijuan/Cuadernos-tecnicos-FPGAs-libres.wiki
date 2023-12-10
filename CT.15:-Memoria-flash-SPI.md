@@ -439,6 +439,10 @@ Lo comprobamos en el analizador:
 
 ## Bloque flash-controller0
 
+Lo encapsulamos todo en el primer controlador de la flash: el bloque **flash-controller0**. Este bloque envía el **comando WAKEUP** a la flash (transcurridos 64 ciclos) y queda a la espera de recibir comandos a escribir a través del bus
+
+(Dibujo)  
+
 TODO
 
 Este bloque arranca en el **ciclo 0**, inicializa la flash (enviando el comando WAKEUP) y se queda listo para enviar los nuevos comandos que le lleguen por su entrada
