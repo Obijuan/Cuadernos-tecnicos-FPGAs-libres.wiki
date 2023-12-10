@@ -56,6 +56,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
 * [Nivel 3: Controlador final: Lectura de la flash](#nivel-3-controlador-final-lectura-de-la-flash)  
   * [Comandos de la memoria flash](#comandos-de-la-memoria-flash)  
   * [Ejemplo 11: Lectura del primer byte de identificación](#ejemplo-11-lectura-del-primer-byte-de-identificaci%C3%B3n)  
+  * [Ejemplo 12: Mostrar el byte de identificación en los LEDs](#ejemplo-12-mostrar-el-byte-de-identificaci%C3%B3n-en-los-leds)  
   
  
 
