@@ -58,6 +58,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
   * [Ejemplo 11: Lectura del primer byte de identificación](#ejemplo-11-lectura-del-primer-byte-de-identificaci%C3%B3n)  
   * [Ejemplo 12: Mostrar el byte de identificación en los LEDs](#ejemplo-12-mostrar-el-byte-de-identificaci%C3%B3n-en-los-leds)  
   * [Bloque Flash-Readid-bus](#bloque-flash-readid-bus)  
+    * [Ejemplo 13: Mostrar el identificador de la flash en los LEDs](#ejemplo-13-mostrar-el-identificador-de-la-flash-en-los-leds)   
   
  
 
