@@ -534,6 +534,10 @@ Este es un ejemplo de uso del bloque **Flash-readid-bus**. Al arrancar el circui
 
 Los valores leídos, para esta flash, son: primero `0x16`, luego `0x40` al apretar el pulsador y finalmente `0xEF` al volver a apretarlo. Si se aprieta de nuevo se vuelve al byte 0
 
+Esto es lo que aparece en el **analizador lógico**
+
+TODO
+
 ## Ejemplo 14: Lectura de un byte de la memoria flash
 
 
