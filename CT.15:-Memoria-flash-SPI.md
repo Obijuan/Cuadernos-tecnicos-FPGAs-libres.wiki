@@ -512,7 +512,9 @@ El analizador se ha configurado para empezar a capturar cuando la señal `ss` se
 
 ## Bloque Flash-readid-bus
 
-TODO
+En este bloque se ha encapsulado todo lo necesario para leer **3 bytes** (24 bits) del identificador de la flash
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-07-readid-bus.svg)  
 
 ## Bloque Flash-read8-bus
 
