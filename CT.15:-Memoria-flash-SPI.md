@@ -516,6 +516,18 @@ En este bloque se ha encapsulado todo lo necesario para leer **3 bytes** (24 bit
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-07-readid-bus.svg)  
 
+Esta es la implementación:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-08-readid-bus-impl.png)  
+
+Ahora hay 3 registros de 8 bits, cada uno para capturar el byte del identificador correspondiente, recibido a través del **conversor serie-paralelo**. En el Bus del SPI en total hay que escribir 4 bytes: uno con el código del **comando READID** (0x9F) y los otros tres para generar el reloj para la recepción de los 3 bytes del identificador
+
+Estos tres bytes se agrupan en un bus de 24 bits y se devuelven por la salida `id`  
+
+### Ejemplo 13: Mostrar el identificador de la flash en los LEDs
+
+
+
 ## Bloque Flash-read8-bus
 
 ## Bloque Flash-read16-bus
