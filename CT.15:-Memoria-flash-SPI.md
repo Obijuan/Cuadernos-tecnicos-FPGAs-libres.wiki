@@ -527,6 +527,11 @@ Estos tres bytes se agrupan en un bus de 24 bits y se devuelven por la salida `i
 
 ### Ejemplo 13: Mostrar el identificador de la flash en los LEDs
 
+Este es un ejemplo de uso del bloque **Flash-readid-bus**. Al arrancar el circuito se leen 3 bytes del identificador de la flash, y se muestran en los LEDs. Por defecto se muestra primero el byte de menor peso. Con el pulsador `SW1` se cambia al siguiente
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-09-Ejemplo-13.png)  
+
+Los valores leídos, para esta flash, son: primero `0x16`, luego `0x40` al apretar el pulsador y finalmente `0xEF` al volver a apretarlo. Si se aprieta de nuevo se vuelve al byte 0
 
 
 ## Bloque Flash-read8-bus
