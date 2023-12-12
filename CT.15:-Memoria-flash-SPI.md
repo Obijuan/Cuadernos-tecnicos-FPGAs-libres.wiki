@@ -536,7 +536,7 @@ Los valores leídos, para esta flash, son: primero `0x16`, luego `0x40` al apret
 
 Esto es lo que aparece en el **analizador lógico**
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-10-Ejemplo-13-analizador.png)  
 
 ## Ejemplo 14: Lectura de un byte de la memoria flash
 
