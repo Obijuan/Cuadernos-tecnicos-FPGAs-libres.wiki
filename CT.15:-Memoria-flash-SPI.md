@@ -55,6 +55,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
   * [Ejemplo 10: Bloque flash controller0: inicialización de la flash](#ejemplo-10-bloque-flash-controller0-inicializaci%C3%B3n-de-la-flash)  
 * [Nivel 3: Controlador final: Lectura de la flash](#nivel-3-controlador-final-lectura-de-la-flash)  
   * [Mapa de la memoria Flash](#mapa-de-memoria) (TODO)  
+  * [Primeros 8 bytes del bitstream](#primeros-8-bytes-del-bitstream)  
   * [Comandos de la memoria flash](#comandos-de-la-memoria-flash)  (TODO)  
   * [Ejemplo 11: Lectura del primer byte de identificación](#ejemplo-11-lectura-del-primer-byte-de-identificaci%C3%B3n)  
   * [Ejemplo 12: Mostrar el byte de identificación en los LEDs](#ejemplo-12-mostrar-el-byte-de-identificaci%C3%B3n-en-los-leds)  
