@@ -54,7 +54,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
   * [Bloque Flash-controller0](#bloque-flash-controller0)   
   * [Ejemplo 10: Bloque flash controller0: inicialización de la flash](#ejemplo-10-bloque-flash-controller0-inicializaci%C3%B3n-de-la-flash)  
 * [Nivel 3: Controlador final: Lectura de la flash](#nivel-3-controlador-final-lectura-de-la-flash)  
-  * [Mapa de la memoria Flash](#mapa-de-memoria) (TODO)  
+  * [Mapa de la memoria Flash](#mapa-de-memoria)  
   * [Primeros 8 bytes del bitstream](#primeros-8-bytes-del-bitstream)  
   * [Comandos de la memoria flash](#comandos-de-la-memoria-flash)  (TODO)  
   * [Ejemplo 11: Lectura del primer byte de identificación](#ejemplo-11-lectura-del-primer-byte-de-identificaci%C3%B3n)  
@@ -476,6 +476,8 @@ En este nivel construiremos los **controladores definitivos** que nos permitirá
 El tamaño de la memoria flash es de **4Mbytes**. Sus direcciones son de **12bits** (3 bytes), y van desde la **0x00_00_00** hasta la **0x3F_FF_FF**. El **bitstream** está almacenado a partir de la **dirección 0**, y tiene un tamaño de **32KB** para la Icezum Alhambra y Icestick, y de **136KB** para la Alhambra II. Eso nos da una idea de la cantidad de espacio disponible que queda para usar en nuestros circuitos. ¡¡Unos 3.8Mbytes libres!!!
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/spi-flash-03.svg)  
+
+Tomaremos esta dirección como referencia: **0x04_00_09**. Las posiciones de esta dirección en adelante las tenemos disponibles (en realidad desde un poco antes, pero por comidad usaremos esta dirección como límite)
 
 ## Primeros 8 bytes del Bitstream
 
