@@ -473,7 +473,7 @@ En este nivel construiremos los **controladores definitivos** que nos permitirá
 
 ## Mapa de memoria
 
-TODO
+La memoria flash es de **4Mbytes**. Sus direcciones son de **12bits** (3 bytes), y van desde la **0x00_00_00** hasta la **0x3F_FF_FF**. El **bitstream** está almacenado a partir de la **dirección 0**, y tiene un tamaño de **32KB** para la Icezum Alhambra y Icestick, y de **136KB** para la Alhambra II. Eso nos da una idea del espacio disponible para nuestras aplicaciones
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/spi-flash-03.svg)  
 
