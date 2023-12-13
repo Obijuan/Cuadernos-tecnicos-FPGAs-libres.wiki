@@ -475,6 +475,8 @@ En este nivel construiremos los **controladores definitivos** que nos permitirá
 
 TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/spi-flash-03.svg)  
+
 ## Primeros 8 bytes del Bitstream
 
 TODO
