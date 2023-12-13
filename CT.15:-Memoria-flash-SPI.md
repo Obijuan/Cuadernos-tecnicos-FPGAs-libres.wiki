@@ -481,7 +481,32 @@ Tomaremos esta dirección como referencia: **0x04_00_09**. Las posiciones de est
 
 ## Primeros 8 bytes del Bitstream
 
-TODO
+El **bitstream** de configuración de la FPGA se almacena en la memoria flash, comenzando en la dirección **0x00_00_00**. Para la tarjeta Alhambra-II observamos que los primeros 8 bytes de este bitstream tienen este valor: `FF 00 00 FF 7E AA 99 7E`
+
+El bitstream que se genera desde icestudio y se graba en la flash se encuentra dentro de la carpeta `ice-build` (en nuestro directorio de trabajo) y tiene el nombre de `hardware.bin`. Si volcamos las primeras posiciones de este fichero comprobamos que efectivamente aparece el valor antes mencionado
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-11-bitstream.png)  
+
+Este es el comando **linux** utilizado para ver el fichero `hardware.bin`:
+
+```bash
+hd hardware.bin | head
+```
+
+En esta **tabla** se muestran los mismos valores asociados a su dirección correspondiente:
+
+| Direccion flash |  Byte  |
+|-----------------|--------|
+| 00_00_00        |  FF    |
+| 00_00_01        |  00    |
+| 00_00_02        |  00    |
+| 00_00_03        |  FF    |
+| 00_00_04        |  7E    |
+| 00_00_05        |  AA    |
+| 00_00_06        |  99    |
+| 00_00_07        |  7E    |
+
+Nos resultará muy útil para utilizarla como **valores de control** para saber si la lectura la estamos realizando correctamente. Así, por ejemplo, sabemos que en la dirección `0x000005` debe estar el byte `0xAA` (que podremos enviar a los LEDs para comprobar si es correcto o no)
 
 ## Comandos de la memoria flash
 
