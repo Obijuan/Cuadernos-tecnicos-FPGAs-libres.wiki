@@ -474,6 +474,10 @@ En este nivel construiremos los **controladores definitivos** que nos permitirá
 
 TODO
 
+## Primeros 8 bytes del Bitstream
+
+TODO
+
 ## Comandos de la memoria flash
 
 TODO
