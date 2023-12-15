@@ -594,6 +594,10 @@ Y este es el resultado en el **analizador lógico**:
 
 ## Bloque Flash-read8-bus
 
+Este es el bloque para leer un byte de una posición de memoria en la flash. Se ha encapulado en un único bloque el envío de comando, la dirección, el dummy byte, así como la lectura del byte:
+
+(Dibujo)  
+
 ## Bloque Flash-read16-bus
 
 ## Bloque Flash-read32-bus
