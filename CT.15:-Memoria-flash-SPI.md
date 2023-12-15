@@ -579,6 +579,17 @@ Esto es lo que aparece en el **analizador lógico**
 
 ## Ejemplo 14: Lectura de un byte de la memoria flash
 
+En este ejemplo se lee el byte situado en la dirección `0x00_00_04` de la flash, y se muestra en los LEDs. El proceso de lectura es **similar al de la lectura del identificador**, pero ahora hay que enviar el comando `READ` seguido de los **3 bytes de la direccion**. En total necesitamos **5 transacciones** con el SPI: Envío del comando READ, envío de los 3 bytes de la dirección y envío de un valor dummy para generar el reloj para la lectura
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-12-Ejemplo-14.png)  
+
+Al apretar el pulsador `SW1` comprobamos que efectivamente sale el valor `0x7E` por los LEDs, que en binario es: `01111110`  
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-13-Ejemplo-14-alhambra-ii.svg)  
+
+Y este es el resultado en el **analizador lógico**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-14-Ejemplo-14-analizador-ii.png)  
 
 ## Bloque Flash-read8-bus
 
