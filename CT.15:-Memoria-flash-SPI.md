@@ -612,10 +612,19 @@ Ejemplo de uso del bloque **Flash-read8-bus**. Mostrar en los LEDs los bytes que
 
 El patrón de salida en los LEDs es el indicado en la sección **Primeros 8 bytes del Bitstream**: `FF`,`00`,`00`,`FF`,`7E`,`AA`,`99`,`7E`...
 
-
 ## Bloque Flash-read16-bus
 
+TODO:
+
+* Hay que implementar el bloque spi-write16
+
 ## Bloque Flash-read32-bus
+
+TODO
+* Hay que implementar el bloque spi-write32
+
+
+# Grabando datos en la flash desde el PC
 
 # Nivel 4: Controladores finales
 
