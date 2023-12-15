@@ -62,6 +62,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
   * [Bloque Flash-Readid-bus](#bloque-flash-readid-bus)  
     * [Ejemplo 13: Mostrar el identificador de la flash en los LEDs](#ejemplo-13-mostrar-el-identificador-de-la-flash-en-los-leds)   
   * [Ejemplo 14: Lectura de un byte de la memoria Flash](#ejemplo-14-lectura-de-un-byte-de-la-memoria-flash)  
+  * [Bloque Flash-read8-bus](#bloque-flash-read8-bus)  
   
  
 
