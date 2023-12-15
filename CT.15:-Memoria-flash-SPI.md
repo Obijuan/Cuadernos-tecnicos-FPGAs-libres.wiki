@@ -506,7 +506,7 @@ En esta **tabla** se muestran los mismos valores asociados a su dirección corre
 | 00_00_06        |  99    |
 | 00_00_07        |  7E    |
 
-Nos resultará muy útil para utilizarla como **valores de control** para saber si la lectura la estamos realizando correctamente. Así, por ejemplo, sabemos que en la dirección `0x000005` debe estar el byte `0xAA` (que podremos enviar a los LEDs para comprobar si es correcto o no)
+Nos resultará muy útil para utilizarla como **valores de control** para saber si la lectura la estamos realizando correctamente. Así, por ejemplo, sabemos que en la dirección `0x000004` debe estar el byte `0x7E` (que podremos enviar a los LEDs para comprobar si es correcto o no)
 
 ## Comandos de la memoria flash
 
