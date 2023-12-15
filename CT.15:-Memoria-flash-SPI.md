@@ -600,6 +600,10 @@ Este es el bloque para **leer un byte** de una posición de memoria en la flash.
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-15-read-bus.svg)  
 
+Esta es la **implementación** del bloque:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-17-flash-read8-bus-imp.png)  
+
 ### Ejemplo 15: Flash-read8-bus: Volcado manual de la flash en los LEDs
 
 Ejemplo de uso del bloque **Flash-read8-bus**. Mostrar en los LEDs los bytes que hay en la memoria a partir de la dirección 0. Cada vez que se aprieta el pulsador se pasa a la siguiente dirección
