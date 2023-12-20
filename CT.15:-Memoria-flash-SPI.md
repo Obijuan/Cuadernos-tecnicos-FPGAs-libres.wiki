@@ -616,12 +616,12 @@ El patrón de salida en los LEDs es el indicado en la sección **Primeros 8 byte
 
 TODO:
 
-* Hay que implementar el bloque spi-write16
+* Imagen: Implementación del bloque
+* Ejemplo 16: Lectura de una palabra a partir de la dirección 4
 
 ## Bloque Flash-read32-bus
 
 TODO
-* Hay que implementar el bloque spi-write32
 
 
 # Grabando datos en la flash desde el PC
