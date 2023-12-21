@@ -625,7 +625,7 @@ Es siilar a la del bloque Flash-read8-bus, pero enviando un byte adicional de du
 
 ### Ejemplo 16: Lectura de una media palabra (16-bits)  
 
-Este circuito lee la palabra que se encuentra situada en la dirección 0x04, que se corresponde con el Bitstream. Sabemos que la palabra ahí almacenada es: `0xAA7E`, con ordenación little-endian. Es decir, que en la dirección 0x04 se encuentra el byte `7E` y en la dirección 0x5 el byte `AA`
+Este circuito lee la media palabra que se encuentra situada en la dirección 0x04, que se corresponde con el Bitstream. Sabemos que la palabra ahí almacenada es: `0xAA7E`, con ordenación little-endian. Es decir, que en la dirección 0x04 se encuentra el byte `7E` y en la dirección 0x5 el byte `AA`
 
 Al apretar el pulsador `sw1` se realiza la lectura y se muestra en los LEDs
 
@@ -648,6 +648,21 @@ Esta es la **implementación**:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-20-flash-read32-bus-imp.png)  
 
 ### Ejemplo 17: Lectura de una palabra (32-bits)  
+
+Este circuito lee la palabra que se encuentra situada en la dirección 0x04, que se corresponde con el Bitstream. Sabemos que la palabra ahí almacenada es: `0x7E99AA7E`, con ordenación little-endian. Es decir, que en la dirección 0x04 se encuentra el byte `7E`, en 0x05 `AA`, en 0x06 `99` y en 0x07 `7E`
+
+Al apretar el pulsador `sw1` se realiza la lectura y se muestra en los LEDs
+
+![]()  
+
+Con el pulsador `sw2` se cambia el byte a visualizar en los leds (inicialmente el byte bajo, y al apretar se cambia al byte alto)
+
+En la Alhambra-II Veremos el valor 0x7E. Al apretar el pulsador `sw2` aparece 0xAA
+
+Esto es lo que se muestra en el **analizador lógico**:
+
+![]()  
+
 
 TODO
 
