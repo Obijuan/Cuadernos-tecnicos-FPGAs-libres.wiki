@@ -730,6 +730,8 @@ Renombramos el fichero `dump.bin` a `testFlash.bin` y lo editamos para poner est
 Este será el fichero que utilizaremos para hacer pruebas
 También se puede descargar desde aquí: [testFlash.bin](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Data/testFlash.bin)
 
+## Grabando un fichero en la flash
+
 TODO
 
 # Nivel 4: Controladores finales
