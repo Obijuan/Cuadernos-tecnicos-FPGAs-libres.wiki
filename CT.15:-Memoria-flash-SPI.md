@@ -70,6 +70,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
     * [Ejemplo 17: Lectura de una palabra](#ejemplo-17-lectura-de-una-palabra-32-bits)  
 * [Acceso a la Flash desde el PC](#acceso-a-la-flash-desde-el-pc)   
   * [Volcado de la Flash a un fichero binario](#volcado-de-la-flash-a-un-fichero-binario)  
+  * [Visualización de ficheros binarios](#visualizaci%C3%B3n-de-ficheros-binarios)  
 
 # Introducción
 
