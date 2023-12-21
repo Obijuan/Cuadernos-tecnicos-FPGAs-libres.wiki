@@ -69,6 +69,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
   * [Bloque Flash-read32-bus](#bloque-flash-read32-bus)  
     * [Ejemplo 17: Lectura de una palabra](#ejemplo-17-lectura-de-una-palabra-32-bits)  
 * [Acceso a la Flash desde el PC](#acceso-a-la-flash-desde-el-pc)   
+  * [Volcado de la Flash a un fichero binario](#volcado-de-la-flash-a-un-fichero-binario)  
 
 # Introducción
 
