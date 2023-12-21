@@ -66,6 +66,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
     * [Ejemplo 15: Volcado manual de la flash en los LEDs](#ejemplo-15-flash-read8-bus-volcado-manual-de-la-flash-en-los-leds)  
   * [Bloque Flash-read16-bus](#bloque-flash-read16-bus)  
     * [Ejemplo 16: Lectura de una media palabra](#ejemplo-16-lectura-de-una-media-palabra-16-bits)  
+  * [Bloque Flash-read32-bus](#bloque-flash-read32-bus)  
 
   
  
