@@ -65,6 +65,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
   * [Bloque Flash-read8-bus](#bloque-flash-read8-bus)  
     * [Ejemplo 15: Volcado manual de la flash en los LEDs](#ejemplo-15-flash-read8-bus-volcado-manual-de-la-flash-en-los-leds)  
   * [Bloque Flash-read16-bus](#bloque-flash-read16-bus)  
+    * [Ejemplo 16: Lectura de una media palabra](#ejemplo-16-flash-read16-bus-lectura-de-una-media-palabra)  
 
   
  
@@ -623,7 +624,7 @@ Esta es la **implementación**:
 
 Es siilar a la del bloque Flash-read8-bus, pero enviando un byte adicional de dummy y leyendo un segundo valor por el pin `miso`
 
-### Ejemplo 16: Flash-read16-bus: Lectura de una media palabra
+### Ejemplo 16: Lectura de una media palabra (16-bits)  
 
 TODO:
 
