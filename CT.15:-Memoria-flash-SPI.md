@@ -666,6 +666,31 @@ Esto es lo que se muestra en el **analizador lógico**:
 
 # Acceso a la Flash desde el PC
 
+La memoria flash de la placa Alhambra II y compatibles (icebreaker, icestick...) se puede leer y grabar utilizando la herramienta `iceprog`, que está también integrada en `apio`. Se tiene acceso a esta herramienta con el comando `apio raw "iceprog"`
+
+## Volcado de la Flash a un fichero Binario
+
+La lectura de la flash se realiza utilizando el parámetro `-o` para especificar la dirección de acceso y `-R` para el número de bytes a leer. Así por ejemplo, para volcar los 8 primeros bytes a partir de la dirección 0x000000 utilizamos este comando: `apio raw "iceprog -o 0x0 -R 8 dump.bin"`:
+
+```
+obijuan@Hoth:~
+$ apio raw "iceprog -o 0x0 -R 8 dump.bin"
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0xEF 0x40 0x16 0x00
+reading..
+done.                 
+cdone: high
+Bye.
+obijuan@Hoth:~
+$
+```
+
+## Visualización de ficheros binarios
+
+
 # Nivel 4: Controladores finales
 
 ## Bloque Flash-read8
