@@ -664,7 +664,7 @@ Esto es lo que se muestra en el **analizador lógico**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-22-Ejemplo-17-analizador.png)  
 
-# Grabando datos en la flash desde el PC
+# Acceso a la Flash desde el PC
 
 # Nivel 4: Controladores finales
 
