@@ -690,7 +690,35 @@ obijuan@Hoth:~
 $
 ```
 
+Esto genera el fichero binario `dump.bin` de un tamaño de 8 bytes (que es lo que hemos volcado)
+
+```bash
+obijuan@Hoth:~
+$ ls -l dump.bin
+-rw-rw-r-- 1 obijuan obijuan 8 dic 21 18:59 dump.bin
+```
+
 ## Visualización de ficheros binarios
+
+Para visualizar ficheros binarios hay que utilizar un **editor/visualizador hexadecimal**. En **Linux** tenemos el comando `hd` en la línea de comandos:
+
+```bash
+$ hd dump.bin
+00000000  ff 00 00 ff 7e aa 99 7e                           |....~..~|
+00000008
+```
+
+En linux también se puede utilizar el programa **Ghex**. Esta es la pinta que tiene al abrir el fichero anterior `dump.bin`:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/PC-01-ghex.png)  
+
+El **Visual Code** dispone de la extensión [Hex Editor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.hexeditor) que permite visualizar/editar ficheros binarios
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/PC-02-vscode.png)  
+
+
+
+  
 
 
 # Nivel 4: Controladores finales
