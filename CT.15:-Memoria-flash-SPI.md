@@ -716,10 +716,13 @@ El **Visual Code** dispone de la extensión [Hex Editor](https://marketplace.vis
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/PC-02-vscode.png)  
 
+También existen aplicaciones web on-line, como por ejemplo [https://hexed.it/](https://hexed.it/)   
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/PC-03-HexEd-it.png)    
 
-  
+## Creando un fichero binario de prueba
 
+TODO
 
 # Nivel 4: Controladores finales
 
