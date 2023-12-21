@@ -72,6 +72,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
   * [Volcado de la Flash a un fichero binario](#volcado-de-la-flash-a-un-fichero-binario)  
   * [Visualización de ficheros binarios](#visualizaci%C3%B3n-de-ficheros-binarios)  
   * [Creando un fichero binario de prueba](#creando-un-fichero-binario-de-prueba)  
+  * [Grabando un fichero en la flash](#grabando-un-fichero-en-la-flash)  
 
 # Introducción
 
