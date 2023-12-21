@@ -653,19 +653,15 @@ Este circuito lee la palabra que se encuentra situada en la dirección 0x04, que
 
 Al apretar el pulsador `sw1` se realiza la lectura y se muestra en los LEDs
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-21-Ejemplo-17.png)  
 
-Con el pulsador `sw2` se cambia el byte a visualizar en los leds (inicialmente el byte bajo, y al apretar se cambia al byte alto)
+Con el pulsador `sw2` se cambia el byte a visualizar en los leds
 
-En la Alhambra-II Veremos el valor 0x7E. Al apretar el pulsador `sw2` aparece 0xAA
+En la Alhambra-II Veremos el valor 0x7E. Al apretar el pulsador `sw2` sucesivamente vemos `AA`, `99` y `7E`
 
 Esto es lo que se muestra en el **analizador lógico**:
 
-![]()  
-
-
-TODO
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-22-Ejemplo-17-analizador.png)  
 
 # Grabando datos en la flash desde el PC
 
