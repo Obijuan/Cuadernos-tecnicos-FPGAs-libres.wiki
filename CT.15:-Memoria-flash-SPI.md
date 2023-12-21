@@ -637,6 +637,10 @@ Con el pulsador `sw2` se cambia el byte a visualizar en los leds (inicialmente e
 
 En la Alhambra-II Veremos el valor 0x7E. Al apretar el pulsador `sw2` aparece 0xAA
 
+Esto es lo que se muestra en el **analizador lógico**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-19-Ejemplo-16-analizador.png)  
+
 ## Bloque Flash-read32-bus
 
 TODO
