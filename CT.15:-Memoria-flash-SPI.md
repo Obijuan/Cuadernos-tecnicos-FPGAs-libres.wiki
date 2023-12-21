@@ -68,6 +68,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
     * [Ejemplo 16: Lectura de una media palabra](#ejemplo-16-lectura-de-una-media-palabra-16-bits)  
   * [Bloque Flash-read32-bus](#bloque-flash-read32-bus)  
     * [Ejemplo 17: Lectura de una palabra](#ejemplo-17-lectura-de-una-palabra-32-bits)  
+* [Grabando datos en la Flash desde el PC](#grabando-datos-en-la-flash-desde-el-pc)  
 
 # Introducción
 
