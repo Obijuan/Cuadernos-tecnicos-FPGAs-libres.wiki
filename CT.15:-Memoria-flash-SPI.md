@@ -614,10 +614,18 @@ El patrón de salida en los LEDs es el indicado en la sección **Primeros 8 byte
 
 ## Bloque Flash-read16-bus
 
+Este bloque realiza la lectura de una **media palabra** (16-bits) de la memoria flash, asumiendo una ordenación **little endian**: es decir, que el byte de menor peso está en la dirección de lectura, y en la siguiente dirección está el byte de mayor peso
+
+Esta es la **implementación**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-18-flash-read16-bus-imp.png)  
+
+Es siilar a la del bloque Flash-read8-bus, pero enviando un byte adicional de dummy y leyendo un segundo valor por el pin `miso`
+
+### Ejemplo 16: Flash-read16-bus: Lectura de una media palabra
+
 TODO:
 
-* Imagen: Implementación del bloque
-* Ejemplo 16: Lectura de una palabra a partir de la dirección 4
 
 ## Bloque Flash-read32-bus
 
