@@ -755,8 +755,6 @@ obijuan@Hoth:~
 $ 
 ```
 
-TODO
-
 # Nivel 4: Controladores finales
 
 ## Bloque Flash-read8
