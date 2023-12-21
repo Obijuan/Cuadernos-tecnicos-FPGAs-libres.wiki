@@ -643,6 +643,14 @@ Esto es lo que se muestra en el **analizador lógico**:
 
 ## Bloque Flash-read32-bus
 
+Este bloque realiza la lectura de una **palabra** (32-bits) de la memoria flash, asumiendo una ordenación **little endian**: es decir, que el byte de menor peso está en la dirección de lectura, y el de mayor peso está 3 bytes más arriba
+
+Esta es la **implementación**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-20-flash-read32-bus-imp.png)  
+
+### Ejemplo 17: Lectura de una palabra (32-bits)  
+
 TODO
 
 
