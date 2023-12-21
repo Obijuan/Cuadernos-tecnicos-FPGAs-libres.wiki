@@ -723,6 +723,13 @@ También existen aplicaciones web on-line, como por ejemplo [https://hexed.it/](
 
 ## Creando un fichero binario de prueba
 
+Renombramos el fichero `dump.bin` a `testFlash.bin` y lo editamos para poner estos bytes: `81 42 24 18 08 04 02 01`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/PC-03-HexEd-it-2.png)  
+
+Este será el fichero que utilizaremos para hacer pruebas
+También se puede descargar desde aquí: [testFlash.bin](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Data/testFlash.bin)
+
 TODO
 
 # Nivel 4: Controladores finales
