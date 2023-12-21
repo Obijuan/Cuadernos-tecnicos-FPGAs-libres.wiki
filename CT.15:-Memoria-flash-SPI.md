@@ -673,7 +673,7 @@ La memoria flash de la placa Alhambra II y compatibles (icebreaker, icestick...)
 
 La lectura de la flash se realiza utilizando el parámetro `-o` para especificar la dirección de acceso y `-R` para el número de bytes a leer. Así por ejemplo, para volcar los 8 primeros bytes a partir de la dirección 0x000000 utilizamos este comando: `apio raw "iceprog -o 0x0 -R 8 dump.bin"`:
 
-```
+```bash
 obijuan@Hoth:~
 $ apio raw "iceprog -o 0x0 -R 8 dump.bin"
 init..
