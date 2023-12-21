@@ -733,6 +733,28 @@ También se puede descargar desde aquí: [testFlash.bin](https://github.com/Obij
 
 ## Grabando un fichero en la flash
 
+Para grabar un ficheor binario hay que especificar la dirección de comienzo con el parámetro `-o` y el fichero binario. Así por ejemplo, vamos a grabar el fichero `testFlash.bin` en la dirección **0x040000**. Usamos el comando: `apio raw "iceprog -o 0x040000 testFlash.bin"`:
+
+```bash
+obijuan@Hoth:~
+$ apio raw "iceprog -o 0x040000 testFlash.bin"
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0xEF 0x40 0x16 0x00
+file size: 8
+erase 64kB sector at 0x040000..
+programming..
+done.                 
+reading..
+VERIFY OK             
+cdone: high
+Bye.
+obijuan@Hoth:~
+$ 
+```
+
 TODO
 
 # Nivel 4: Controladores finales
