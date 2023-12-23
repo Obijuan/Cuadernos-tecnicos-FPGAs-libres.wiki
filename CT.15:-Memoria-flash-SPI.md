@@ -792,7 +792,7 @@ Este es la medida con el **analizador lógico**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-04-Ejemplo-18-analizador.png)  
 
-## Flash-read8
+## Flash-Read8
 
 ## Bloque Flash-read16
 
