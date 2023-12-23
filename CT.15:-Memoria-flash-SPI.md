@@ -855,8 +855,11 @@ Este es la medida con el **analizador lógico**:
 
 # Ejemplos finales
 
+Ya tenemos creados nuestros controladores FINALES. Ahora toda la complejidad está dentro de ellos, y nos resultará muy fácil incluirlos en nuestros propios circuitos. A partir de ahora la memoria flash se comporta como una memoria normal, a la que accedemos indicando la dirección y la orden de lectura
+
+## Ejemplo 22: Volcado de la memoria en los LEDs
+
 TODO
-* Volcado de memoria en los leds
 * Navegación de 16-bits
 * Navegación de 32-bits
 * Secuencia en los LEDs
