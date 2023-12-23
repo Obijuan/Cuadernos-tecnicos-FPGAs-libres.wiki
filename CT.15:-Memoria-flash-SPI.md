@@ -846,7 +846,7 @@ Esta es la **implementación**:
 
 Al arrancar el circuito se lee la palabra de la direción 0x000004 (que es `7E99AA7E`) y se muesta en los LEDs
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-11-Ejemplo-21.png)  
 
 Este es la medida con el **analizador lógico**:
 
