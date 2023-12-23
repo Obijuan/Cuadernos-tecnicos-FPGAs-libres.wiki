@@ -758,6 +758,17 @@ $
 
 # Nivel 4: Controladores finales
 
+En este nivel se encuentran los controladores finales para acceder a la memoria flash en lectura, de forma fácil y directa
+
+Hay 4 controladores, según la operación que se quiera realizar
+
+* **Flash-readid**: Lectura del identificador de la flash. Este bloque es útil para hacer pruebas
+* **Flash-read8**: Lectura de un byte
+* **Flash-read16**: Lectura de una media palabra (16-bits)
+* **Flash-read32**: Lectura de una palabra (32-bits)
+
+(Dibujo)  
+
 ## Bloque Flash-read8
 
 ## Bloque Flash-read16
