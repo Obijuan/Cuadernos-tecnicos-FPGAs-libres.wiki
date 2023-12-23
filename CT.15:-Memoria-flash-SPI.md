@@ -785,7 +785,7 @@ Esta es la **implementación**:
 
 ### Ejemplo 18: Lectura del identificador en los LEDs
 
-Este ejemplo es igual que el 12: Al arrancar el circuito se leen los 3 bytes del identificador de la memoria flash y se muestra en los LEDs. Con el pulsador SW1 se selecciona el byte que se quiere ver. Estos bytes son: `EF 40 16`
+Este ejemplo es igual que el 13: Al arrancar el circuito se leen los **3 bytes del identificador** de la memoria flash y se muestra en los LEDs. Con el pulsador SW1 se selecciona el byte que se quiere ver. Estos bytes son: `EF 40 16`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-03-Ejemplo-18.png)  
 
