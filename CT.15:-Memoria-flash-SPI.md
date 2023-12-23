@@ -80,6 +80,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
     * [Ejemplo 19: Lectura de un byte de la dirección 0x04](#ejemplo-19-lectura-de-un-byte-de-la-direcci%C3%B3n-0x04)  
   * [Flash-Read16](#flash-read16)  
     * [Ejemplo 20: Lectura de una media palabra de la dirección 0x04](#ejemplo-20-lectura-de-una-media-palabra-de-la-direcci%C3%B3n-0x04)  
+  * [Flash-Read32](#flash-read32)  
 
 # Introducción
 
