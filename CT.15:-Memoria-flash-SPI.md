@@ -767,10 +767,18 @@ Hay **4 controladores** independientes, según la operación que se quiera reali
 * **Flash-read16**: Lectura de una media palabra (16-bits)
 * **Flash-read32**: Lectura de una palabra (32-bits)
 
+TODO
 (Dibujo)  
 
 ## Flash-readid
 
+Este controlador lee los 3 bytes del identificador de la flash. Su única utilidad es hacer pruebas de funcionamiento
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-01-readid.svg)  
+
+Esta es la **implementación**:
+
+(Dibujo)  
 
 
 ## Flash-read8
