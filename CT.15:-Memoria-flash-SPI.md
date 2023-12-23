@@ -806,9 +806,17 @@ Esta es la **implementación**:
 
 ### Ejemplo 19: Lectura de un byte de la dirección 0x04
 
-## Bloque Flash-read16
+Al arrancar el circuito se lee el byte de la direción 0x000004 (que es `7E`) y se muesta en los LEDs
 
-## Bloque Flash-read32
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-07-Ejemplo-19.png)  
+
+Este es la medida con el **analizador lógico**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-07-Ejemplo-19-analizador.png)  
+
+## Flash-read16
+
+## Flash-read32
 
 # Ejemplos de uso de los controladores finales...
 
