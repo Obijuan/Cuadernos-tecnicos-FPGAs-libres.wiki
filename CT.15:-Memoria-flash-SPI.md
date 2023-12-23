@@ -817,6 +817,13 @@ Este es la medida con el **analizador lógico**:
 
 ## Flash-read16
 
+Este controlador se usa para leer **una media-palabra (16-bits)** de la memoria flash  
+Esta es la **implementación**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-08-read16.png)   
+
+### Ejemplo 20: Lectura de una media palabra de la dirección 0x04
+
 ## Flash-read32
 
 # Ejemplos de uso de los controladores finales...
