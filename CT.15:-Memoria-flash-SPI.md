@@ -803,6 +803,8 @@ Esta es la **implementación**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-06-read8-imp.png)   
 
+### Ejemplo 19: Lectura de un byte de la dirección 0x04
+
 ## Bloque Flash-read16
 
 ## Bloque Flash-read32
