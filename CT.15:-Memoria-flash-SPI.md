@@ -82,6 +82,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
     * [Ejemplo 20: Lectura de una media palabra de la dirección 0x04](#ejemplo-20-lectura-de-una-media-palabra-de-la-direcci%C3%B3n-0x04)  
   * [Flash-Read32](#flash-read32)  
     * [Ejemplo 21: Lectura de una palabra de la dirección 0x04](#ejemplo-21-lectura-de-una-palabra-de-la-direcci%C3%B3n-0x04)  
+* [Ejemplos finales](#ejemplos-finales)  
 
 # Introducción
 
