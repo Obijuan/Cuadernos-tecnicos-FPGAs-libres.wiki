@@ -850,9 +850,9 @@ Al arrancar el circuito se lee la palabra de la direción 0x000004 (que es `7E99
 
 Este es la medida con el **analizador lógico**:
 
-![]() 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-12-Ejemplo-21-analizador.png) 
 
-# Ejemplos de uso de los controladores finales...
+# Ejemplos finales
 
 # Enlaces
 
