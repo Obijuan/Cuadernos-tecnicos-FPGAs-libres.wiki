@@ -779,8 +779,9 @@ Este controlador lee los 3 bytes del identificador de la flash. Su única utilid
 
 Esta es la **implementación**:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-02-readid-imp.png)  
 
+### Ejemplo 18: Lectura del identificador en los LEDs
 
 ## Flash-read8
 
