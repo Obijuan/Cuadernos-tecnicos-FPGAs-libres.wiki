@@ -836,6 +836,21 @@ Este es la medida con el **analizador lógico**:
 
 ## Flash-read32
 
+Este controlador se usa para leer **una palabra (32-bits)** de la memoria flash  
+Esta es la **implementación**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-10-read32-imp.png)   
+
+### Ejemplo 21: Lectura de una palabra de la dirección 0x04
+
+Al arrancar el circuito se lee la palabra de la direción 0x000004 (que es `7E99AA7E`) y se muesta en los LEDs
+
+![]()  
+
+Este es la medida con el **analizador lógico**:
+
+![]() 
+
 # Ejemplos de uso de los controladores finales...
 
 # Enlaces
