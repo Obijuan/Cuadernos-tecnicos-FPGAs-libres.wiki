@@ -74,8 +74,9 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
   * [Creando un fichero binario de prueba](#creando-un-fichero-binario-de-prueba)  
   * [Grabando un fichero en la flash](#grabando-un-fichero-en-la-flash)  
 * [Nivel 4: Controladores finales](#nivel-4-controladores-finales)  
-  * [Flash ReadID](#flash-readid)  
+  * [Flash-ReadID](#flash-readid)  
     * [Ejemplo 18: Lectura del identificador en los LEDs](#ejemplo-18-lectura-del-identificador-en-los-leds)  
+  * [Flash-Read8](#flash-read8)  
 
 # Introducción
 
