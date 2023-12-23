@@ -78,6 +78,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
     * [Ejemplo 18: Lectura del identificador en los LEDs](#ejemplo-18-lectura-del-identificador-en-los-leds)  
   * [Flash-Read8](#flash-read8)  
     * [Ejemplo 19: Lectura de un byte de la dirección 0x04](#ejemplo-19-lectura-de-un-byte-de-la-direcci%C3%B3n-0x04)  
+  * [Flash-Read16](#flash-read16)  
 
 # Introducción
 
