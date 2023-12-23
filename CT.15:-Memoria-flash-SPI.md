@@ -795,6 +795,14 @@ Este es la medida con el **analizador lógico**:
 
 ## Flash-Read8
 
+Este controlador se usa para leer **un byte** de la memoria flash. El bloque es similar para la lectura de medias palabras (16-bits) y palabras (32-bits). La única diferencia es el tamaño del pin `dat`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-05-read8.svg) 
+
+Esta es la **implementación**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-06-read8-imp.png)   
+
 ## Bloque Flash-read16
 
 ## Bloque Flash-read32
