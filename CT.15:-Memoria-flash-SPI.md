@@ -825,6 +825,14 @@ Esta es la **implementación**:
 
 ### Ejemplo 20: Lectura de una media palabra de la dirección 0x04
 
+Al arrancar el circuito se lee la media palabra de la direción 0x000004 (que es `AA7E`) y se muesta en los LEDs
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-08-read16-imp.png)  
+
+Este es la medida con el **analizador lógico**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-09-Ejemplo-20.png)  
+
 ## Flash-read32
 
 # Ejemplos de uso de los controladores finales...
