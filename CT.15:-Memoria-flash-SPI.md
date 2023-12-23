@@ -855,6 +855,12 @@ Este es la medida con el **analizador lógico**:
 
 # Ejemplos finales
 
+TODO
+* Volcado de memoria en los leds
+* Navegación de 16-bits
+* Navegación de 32-bits
+* Secuencia en los LEDs
+
 # Enlaces
 
 * [Apartado Memoria Flash SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro#memoria-flash-spi) dentro del Cuaderno técnico CT6: SPI Maestro
