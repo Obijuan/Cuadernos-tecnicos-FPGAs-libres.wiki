@@ -880,9 +880,9 @@ Este ejemplo es el mismo que el 22, pero ahora se leen **medias palabras** (16-b
 
 Con un **pulsador externo** conectado al pin D7 se selecciona qué byte observar (byte alto o byte bajo)
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Ejemplos-02-Ej-23-read-16.png)  
 
-Las medias palabras almacenas se muestran en esta tabla:
+Las **medias palabras** almacenas se muestran en esta tabla:
 
 | Direccion | Media palabra (16-bits) |
 |-----------|-------------------------|
@@ -892,8 +892,17 @@ Las medias palabras almacenas se muestran en esta tabla:
 | 0x040008  |  0x0102                 |
 | 0x04000A  |  0xFFFF                 |
 
+La dirección inicial de acceso (0x040000) se almacena en un **registro de 23 bits** con **incremento y decremento**. Es un registro especial que se incrementa o decrementa en 2 unidades, según la orden (tic) recibida por sus entradas `inc`/`dec`
+
+Al **arrancar** el circuito se accede a la dirección 0x040000 para mostrar este primer valor. En los LEDs veremos el valor 0x81 (10000001) (Que es el byte de menor peso de la primera media palabra)
+
+En este **vídeo de youtube** lo vemos en acción:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/7R8J2VM375Q/0.jpg)](https://www.youtube.com/watch?v=7R8J2VM375Q)
+
+
+
 TODO
-* Navegación de 16-bits
 * Navegación de 32-bits
 * Secuencia en los LEDs
 
