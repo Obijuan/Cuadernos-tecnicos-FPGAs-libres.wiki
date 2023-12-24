@@ -868,6 +868,8 @@ En este ejemplo **navegamos por la memoria flash** utilizando las teclas `sw1` y
 
 La dirección inicial de acceso (0x040000) se almacena en un **registro de 23 bits** con **incremento y decremento**. Es un registro especial que se incrementa en 1 cuando llega un tic por su entrada `inc`, y se decrementa también en 1 al recibir un tic por `dec`
 
+Al **arrancar** el circuito se accede a la dirección 0x040000 para mostrar este primer valor. En los LEDs veremos el valor 0x81 (10000001)
+
 En este **vídeo de youtube** lo vemos en acción:
 
 
