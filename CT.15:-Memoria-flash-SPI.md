@@ -907,8 +907,7 @@ Este ejemplo es el mismo que el 23, pero ahora se leen **palabras** (32-bits). S
 
 Con un **pulsador externo** conectado al pin D7 se selecciona qué byte observar (byte0 (menor peso), byte1, byte2 ó byte3 (mayor peso))
 
-TODO
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Ejemplos-03-Ej-24-read-32.png)  
 
 Las **palabras** almacenas se muestran en esta tabla:
 
@@ -924,12 +923,11 @@ Al **arrancar** el circuito se accede a la dirección 0x040000 para mostrar este
 
 En este **vídeo de youtube** lo vemos en acción:
 
-[![Click to see the youtube video](http://img.youtube.com/vi/7R8J2VM375Q/0.jpg)](https://www.youtube.com/watch?v=7R8J2VM375Q)
+[![Click to see the youtube video](http://img.youtube.com/vi/lsyR5JZBiw0/0.jpg)](https://www.youtube.com/watch?v=lsyR5JZBiw0)
 
-
+## Ejemplo 25: Secuencia en los LEDs                                                                  
 
 TODO
-* Secuencia en los LEDs
 
 # Enlaces
 
