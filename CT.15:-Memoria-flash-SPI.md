@@ -856,10 +856,15 @@ Este es la medida con el **analizador lógico**:
 
 # Ejemplos finales
 
-Ya tenemos creados nuestros controladores FINALES. Ahora toda la complejidad está dentro de ellos, y nos resultará muy fácil incluirlos en nuestros propios circuitos. A partir de ahora la memoria flash se comporta como una memoria normal, a la que accedemos indicando la dirección y la orden de lectura
+Ya tenemos creados nuestros **controladores FINALES**. Ahora toda la complejidad está dentro de ellos, y nos resultará **muy fácil** incluirlos en nuestros propios circuitos. A partir de ahora la **memoria flash** se comporta como una memoria normal, a la que accedemos indicando la **dirección** y la orden de **lectura**
+
+Para probar estos ejemplos previamente **debemos grabar** en la dirección **0x040000** estos 8 bytes: `81 42 24 18 08 04 02 01` (Ver apartado x)
 
 ## Ejemplo 22: Volcado de la memoria en los LEDs
 
+En este ejemplo navegamos por la memoria flash utilizando las teclas `sw1` y `sw2`. La dirección inicial es la **0x040000** donde previamente hemos grabado la secuencia
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Ejemplos-01-Ej-22-read-bytes.png)  
 TODO
 * Navegación de 16-bits
 * Navegación de 32-bits
