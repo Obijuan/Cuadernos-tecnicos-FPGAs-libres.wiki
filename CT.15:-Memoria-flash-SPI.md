@@ -872,7 +872,7 @@ Al **arrancar** el circuito se accede a la dirección 0x040000 para mostrar este
 
 En este **vídeo de youtube** lo vemos en acción:
 
-![](https://www.youtube.com/watch?v=oIsDQW6F9QI)
+[![Click to see the youtube video](http://img.youtube.com/vi/oIsDQW6F9QI/0.jpg)](https://www.youtube.com/watch?v=oIsDQW6F9QI)
 
 
 TODO
