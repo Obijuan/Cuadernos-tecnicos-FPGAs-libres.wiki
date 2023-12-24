@@ -866,6 +866,8 @@ En este ejemplo **navegamos por la memoria flash** utilizando las teclas `sw1` y
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Ejemplos-01-Ej-22-read-bytes.png)  
 
+La dirección inicial de acceso (0x040000) se almacena en un **registro de 23 bits** con **incremento y decremento**. Es un registro especial que se incrementa en 1 cuando llega un tic por su entrada `inc`, y se decrementa también en 1 al recibir un tic por `dec`
+
 En este **vídeo de youtube** lo vemos en acción:
 
 
