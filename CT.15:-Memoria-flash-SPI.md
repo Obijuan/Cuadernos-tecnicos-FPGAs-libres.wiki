@@ -874,6 +874,23 @@ En este **vídeo de youtube** lo vemos en acción:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/oIsDQW6F9QI/0.jpg)](https://www.youtube.com/watch?v=oIsDQW6F9QI)
 
+## Ejemplo 23: Navegación de 16 bits
+
+Este ejemplo es el mismo que el 22, pero ahora se leen **medias palabras** (16-bits). Se comienza en la dirección **0x040000**. Con el pulsador `sw2` se avanza a la siguiente palabra, que está en la dirección **0x040002**, la siguiente en la **0x040004** etc...
+
+Con un **pulsador externo** conectado al pin D7 se selecciona qué byte observar (byte alto o byte bajo)
+
+(Dibujo)
+
+Las medias palabras almacenas se muestran en esta tabla:
+
+| Direccion | Media palabra (16-bits) |
+|-----------|-------------------------|
+| 0x040000  |  0x4281                 |
+| 0x040002  |  0x1824                 |
+| 0x040004  |  0x0408                 |
+| 0x040008  |  0x0102                 |
+| 0x04000A  |  0xFFFF                 |
 
 TODO
 * Navegación de 16-bits
