@@ -85,6 +85,7 @@ Todos los **ejemplos** de este cuaderno técnico están accesibles en su *reposi
 * [Ejemplos finales](#ejemplos-finales)  
   * [Ejemplo 22: Volcado de la memoria en los LEDs](#ejemplo-22-volcado-de-la-memoria-en-los-leds)  
   * [Ejemplo 23: Navegación de 16 bits](#ejemplo-23-navegaci%C3%B3n-de-16-bits)  
+  * [Ejemplo 24: Secuencia en los LEDs](#ejemplo-24-navegaci%C3%B3n-de-32-bits)  
 
 # Introducción
 
