@@ -4,18 +4,10 @@
 
 Experimentos y puesta en marcha de la **Memoria flash serie** por SPI de la placa Alhambra II. Creación del controlador de bajo nivel desde cero
 
-# Icestudio
-
-Todos los ejemplos se han probado con **Icestudio 0.11**. Usa esta versión o superior
-
-# Colecciones
-
-* **iceFlash**: Colección para este cuaderno técnico, con todos los bloques controladores de la flash y sus sub-bloques. Descargar e instalar. Usa esta versión o superior  
-TODO
-
-# Ejemplos 
-
-Todos los **ejemplos** de este cuaderno técnico están accesibles en su *repositorio en github* (TODO: poner enlace) 
+* **Icestudio**: Todos los ejemplos se han probado con **Icestudio 0.11.1w**. Usa esta versión o superior  
+* **Colecciones**: 
+  * [iceFlash](https://github.com/FPGAwars/iceFlash): Bloques para acceder a la memoria flash serie en modo de lectura
+* **Ejemplos**: Todos los **ejemplos** de este cuaderno técnico están accesibles en [su repositorio en github](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT15-Memoria-flash-SPI/Examples) 
 
 # Contenido
 
