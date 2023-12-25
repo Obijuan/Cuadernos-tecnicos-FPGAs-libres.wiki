@@ -1,4 +1,4 @@
-(TODO: Portada)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Portada/Portada.svg)  
 
 # Descripción
 
