@@ -937,6 +937,10 @@ La secuencia que se muestra en los LEDs es: `81 42 24 18 08 04 02 01`
 
 En esta **animación** se muestra el funcionamiento:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Ejemplos-05-Ej-25-dump-leds-anim.gif)  
+
+# Conclusiones
+
 TODO
 
 # Enlaces
