@@ -929,6 +929,14 @@ En este **vídeo de youtube** lo vemos en acción:
 
 ## Ejemplo 25: Secuencia en los LEDs                                                                  
 
+En este último ejemplo se recorren las 8 posiciones de memoria flash: desde la dirección `04_00_00` hasta las `04_00_07` automáticamente, mostrando su contenido en los LEDs cada medio segundo. El resultado es que se muestra una secuencia en los LEDs. Esta secuencia depende de los valores almacenados en estas 8 posiciones
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Ejemplos-04-Ej-25-dump-leds.png)  
+
+La secuencia que se muestra en los LEDs es: `81 42 24 18 08 04 02 01`
+
+En esta **animación** se muestra el funcionamiento:
+
 TODO
 
 # Enlaces
