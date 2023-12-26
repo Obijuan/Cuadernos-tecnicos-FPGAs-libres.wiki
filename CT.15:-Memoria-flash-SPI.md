@@ -113,7 +113,7 @@ El diseño lo descomponemos en **4 Niveles**. En cada uno se resuelve un problem
 
 # Nivel 0: SPI
 
-Empezamos por el **nivel físico**: los pines de conexión entre la FPGA y la memoria flash, así como la temporización
+Empezamos por el **nivel físico**: los pines de conexión entre la FPGA y la memoria flash, así como la temporización de los bits
 
 ## Conexión física entre la FPGA y la memoria Flash
 
