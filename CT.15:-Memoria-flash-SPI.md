@@ -106,10 +106,10 @@ El diseño lo descomponemos en **4 Niveles**. En cada uno se resuelve un problem
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/intro-03-niveles.svg)  
 
 * **Nivel 0**: Acceso al medio físico. Transmisor SPI de un byte (sys-spi-tx)
-  * sys-spi-tx-bus: Igual, pero con entrada de bus, y salida spi en bus hacia los pines (por comodidad)
-* **Nivel 1**: Controlador de escritura de 1 byte. Temporización inicial y configuración de la flash
-* **Nivel 2**: Controladores de comandos de la flash: readid, read8, read16, read32. Flash_spi_controller
-* **Nivel 3**: Controlador final de acceso a la flash: flash_read, flash_read16, flash_read32
+* **Nivel 1**: SPI en BUS. Transmisión de varios bytes, de manera independiente
+* **Nivel 2**: Temporización inicial y configuración de la flash
+* **Nivel 3**: Controladores de comandos de la flash: readid, read8, read16, read32. Flash_spi_controller
+* **Nivel 4**: Controladores finales de acceso a la flash: flash_read, flash_read16, flash_read32
 
 # Nivel 0: SPI
 
