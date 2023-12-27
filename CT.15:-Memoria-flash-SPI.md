@@ -854,6 +854,7 @@ Esta es la **implementación**:
 
 Al arrancar el circuito se lee la media palabra de la direción 0x000004 (que es `AA7E`) y se muesta en los LEDs
 
+([20-flash-read16.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Examples/20-flash-read16.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-08-read16-imp.png)  
 
 Este es la medida con el **analizador lógico**:
