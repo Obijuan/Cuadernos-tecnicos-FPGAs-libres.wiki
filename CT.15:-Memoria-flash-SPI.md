@@ -558,6 +558,7 @@ En este ejemplo enviamos el **comando READID** seguido de un **byte cualquiera**
 
 El comando READID se envía cada vez que se apreita el pulsador `SW1`:
 
+([11-read-id-manufacturer-analizador.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Examples/11-read-id-manufacturer-analizador.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-01-Ejemplo-11.png)  
 
 Este es el resultado en el **analizador lógico**:
