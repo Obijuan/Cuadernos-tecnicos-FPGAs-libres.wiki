@@ -333,7 +333,7 @@ Para acceder a estas señales creamos los bloques **Split** y **Join** correspon
 
 ## Bloque de acceso al bus: access-2-9
 
-Para acceder al Bus del SPI utilizamos el componente `access-2-9` de la carpeta **BUSF** de la colección **iceBus**. El Bus el SPI es de 11-bits, pero los 2 de mayor peso (`busy` y `done`) son las señales de realimentación. El resto de señales (`start` y `data`) son las que hay que inyectar en el bus (9 bits)
+Para acceder al Bus del SPI utilizamos el componente `access-2-9` de la carpeta **BUSF** de la colección **iceBus**. El Bus del SPI es de 11-bits, pero los 2 de mayor peso (`busy` y `done`) son las señales de realimentación. El resto de señales (`start` y `data`) son las que hay que inyectar en el bus (9 bits)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-02-SPI-Bus-acceso.svg)  
 
