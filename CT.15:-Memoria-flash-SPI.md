@@ -492,7 +492,7 @@ En el analizador lógico se obtiene lo mismo que en el ejemplo 9
 
 Ya tenemos **nuestro primer controlador**, listo para enviar comandos de la flash en el próximo nivel 
 
-# Nivel 3: Controlador final: Lectura de la Flash
+# Nivel 3: Lectura de la Flash
 
 En este nivel construiremos los **controladores definitivos** que nos permitirán leer **bytes**, **medias palabras** o **palabras** de la memoria flash. Como siempre, los iremos construyendo poco a poco, a partir del controlador del nivel 2
 
