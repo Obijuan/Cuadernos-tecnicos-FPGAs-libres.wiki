@@ -657,7 +657,7 @@ Esta es la **implementación**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-18-flash-read16-bus-imp.png)  
 
-Es siilar a la del bloque Flash-read8-bus, pero enviando un byte adicional de dummy y leyendo un segundo valor por el pin `miso`
+Es similar a la del bloque Flash-read8-bus, pero enviando un byte adicional de dummy y leyendo un segundo valor por el pin `miso`
 
 ### Ejemplo 16: Lectura de una media palabra (16-bits)  
 
