@@ -45,7 +45,7 @@ Experimentos y puesta en marcha de la **Memoria flash serie** por SPI de la plac
   * [Ejemplo 9: Inicialización de la flash](#ejemplo-9-inicializaci%C3%B3n-de-la-flash)  
   * [Bloque Flash-controller0](#bloque-flash-controller0)   
   * [Ejemplo 10: Bloque flash controller0: inicialización de la flash](#ejemplo-10-bloque-flash-controller0-inicializaci%C3%B3n-de-la-flash)  
-* [Nivel 3: Controlador final: Lectura de la flash](#nivel-3-controlador-final-lectura-de-la-flash)  
+* [Nivel 3: Lectura de la flash](#nivel-3-lectura-de-la-flash)  
   * [Mapa de la memoria Flash](#mapa-de-memoria)  
   * [Primeros 8 bytes del bitstream](#primeros-8-bytes-del-bitstream)  
   * [Comandos de la memoria flash](#comandos-de-la-memoria-flash)  (TODO)  
