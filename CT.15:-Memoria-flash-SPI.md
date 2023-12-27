@@ -498,7 +498,7 @@ En este nivel construiremos los **controladores** que nos permitirán leer **byt
 
 ## Mapa de memoria
 
-El tamaño de la memoria flash es de **4Mbytes**. Sus direcciones son de **12bits** (3 bytes), y van desde la **0x00_00_00** hasta la **0x3F_FF_FF**. El **bitstream** está almacenado a partir de la **dirección 0**, y tiene un tamaño de **32KB** para la Icezum Alhambra y Icestick, y de **136KB** para la Alhambra II. Eso nos da una idea de la cantidad de espacio disponible que queda para usar en nuestros circuitos. ¡¡Unos 3.8Mbytes libres!!!
+El tamaño de la memoria flash es de **4Mbytes**. Sus direcciones son de **22bits** (casi 3 bytes), y van desde la **0x00_00_00** hasta la **0x3F_FF_FF**. El **bitstream** está almacenado a partir de la **dirección 0**, y tiene un tamaño de **32KB** para la Icezum Alhambra y Icestick, y de **136KB** para la Alhambra II. Eso nos da una idea de la cantidad de espacio disponible que queda para usar en nuestros circuitos. ¡¡Unos 3.8Mbytes libres!!!
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/spi-flash-03.svg)  
 
