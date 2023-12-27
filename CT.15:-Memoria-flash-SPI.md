@@ -451,6 +451,7 @@ Una vez reseteada la memoria flash, hay que esperar un tiempo hasta que se activ
 
 Por tanto, necesitamos un circuito que realice esta pausa. Esto se puede realizar de muchas formas. Una es como la indicada en este ejemplo: Un **contador del sistema de 6 bits**, que cuenta desde 0 hasta 63
 
+([08-retraso-64-ciclos.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Examples/08-retraso-64-ciclos.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel2-01-ejemplo-8.png)  
 
 Cuando el contador alcanza la cuenta máxima (63) se captura un `1` en el biestable y se reinicia el contador. De esta forma el contador se queda parado en la cuenta inicial 0
