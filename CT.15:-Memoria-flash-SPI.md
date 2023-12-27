@@ -280,6 +280,7 @@ La señal de reloj del SPI (SCK) ahora sólo se activa cuando hay transmisión. 
 
 Este ejemplo es similar al ejemplo 1: Se transmite el byte `0xAA` al apretar el pulsador SW1, pero ahora está mucho más simplificado, porque toda la complejidad se ha llevado al bloque `Sys-SPI-tx`
 
+([02-SPI-byte-block-1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Examples/02-SPI-byte-block-1.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-13-Ejemplo-2.png)  
 
 Este es el resultado en el **analizador lógico**. Se observa que ahora la señal de reloj sólo funciona durante la transmisión y que efectivamente el resto del tiempo está a 1
