@@ -388,7 +388,7 @@ El circuito se activa al recibir un tic por `write`. El dato y la señal de writ
 
 Cuando la transmisión termina, el transmisor del SPI activa `done` que llega por el Bus al bloque, y se saca por la salida `done`. Cuando el bloque está en reposo la señal `done` se ignora
 
-De esta forma cada bloque spi-write-byte sabe de manera independienet cuándo se ha realizado la transmisión y los podemos conectar fácilmente en cadena para enviar varios bytes, como veremos en los ejemplos
+De esta forma cada bloque spi-write-byte sabe de manera independiente cuándo se ha realizado la transmisión y los podemos conectar fácilmente en cadena para enviar varios bytes, como veremos en los ejemplos
 
 ### Bloque SPI-write-k-byte
 
