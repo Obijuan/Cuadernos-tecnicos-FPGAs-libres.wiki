@@ -415,7 +415,7 @@ En este ejemplo se transmiten 2 bytes consecutivamente, como parte de la misma t
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-13-ejemplo-6.png)  
 
-Esta es la ventana de utilizar los bloques `spi-write-byte`. Para enviar dos bytes consecutivos basta con conectar el `done` del primero con el `write` del segundo, de forma que cuando se termina de enviar el primero, se comienza automáticamente con el segundo
+Esta es la ventaja de utilizar los bloques `spi-write-byte`. Para enviar dos bytes consecutivos basta con conectar el `done` del primero con el `write` del segundo, de forma que cuando se termina de enviar el primero, se comienza automáticamente con el segundo
 
 Así nos ahorramos la necesidad de colocar un controlador específico
 
