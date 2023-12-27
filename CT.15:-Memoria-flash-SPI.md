@@ -540,7 +540,7 @@ La memoria SPI se controla mediante comandos. En la hoja de datos están los det
 |  Nombre | Código comando | Parámetros | Bytes de respuesta | Descripción |
 |---------|----------------|------------|--------------------|-------------|
 | **WAKEUP**  |  0xAB          | Ninguno    |  Ninguno           | Activar la flash. Es necesario ejecutarlo después de haber hecho un reset o el encendido de la placa. De lo contrario no se podrá leer nada |
-| **READID**  | 0x9F           | Ninugno   | 4 ó más | Devolver el identificador del chip de la flash |
+| **READID**  | 0x9F           | Ninguno   | 4 ó más | Devolver el identificador del chip de la flash |
 | **READ**    | 0x03           | Dirección (3 bytes): A2 A1 A0 | 1 ó más | Devolver los bytes que se encuentran en la dirección A2_A1_A0 |
 
 En esta **tabla** se muestra un ejemplo de uso de cada comando. Son los que usaremos en las pruebas
@@ -548,9 +548,9 @@ En esta **tabla** se muestra un ejemplo de uso de cada comando. Son los que usar
 | Comando | Ejemplo | Descripción |
 |---------|---------|-------------|
 |  **WAKEUP** |  0xAB |  Sólo con enviarlo la memoria se activa |
-|  **READID** | 0x9F 0x00 0x00 0x00 | Se reciben 4 bytes. El primero es basura. Los 3 restantes contienen la identificación. Ej: ID válido: EF 40 16 
-|  **READ**   | 0x03 0x04 0x00 0x00 | Lectura del byte que se encuentra en la dirección 0x040000 |
-| **READ**    | 0x03 0x00 0x00 0x04 | Lectura del byte de la dirección 0x04 |
+|  **READID** | 0x9F 0xFF 0xFF 0xFF | Se reciben 4 bytes. El primero es basura. Los 3 restantes contienen la identificación. Ej: ID válido: EF 40 16 
+|  **READ**   | 0x03 0x04 0x00 0x00 0xFF | Lectura del byte que se encuentra en la dirección 0x040000 |
+| **READ**    | 0x03 0x00 0x00 0x04 0xFF | Lectura del byte de la dirección 0x04 |
 
 ## Ejemplo 11: Lectura del primer byte de identificación
 
