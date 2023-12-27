@@ -661,7 +661,7 @@ Es similar a la del bloque Flash-read8-bus, pero enviando un byte adicional de d
 
 ### Ejemplo 16: Lectura de una media palabra (16-bits)  
 
-Este circuito lee la media palabra que se encuentra situada en la dirección 0x04, que se corresponde con el Bitstream. Sabemos que la palabra ahí almacenada es: `0xAA7E`, con ordenación little-endian. Es decir, que en la dirección 0x04 se encuentra el byte `7E` y en la dirección 0x5 el byte `AA`
+Este circuito lee la **media palabra** que se encuentra situada en la dirección 0x04, que se corresponde con el Bitstream. Sabemos que la palabra ahí almacenada es: `0xAA7E`, con ordenación little-endian. Es decir, que en la dirección 0x04 se encuentra el byte `7E` y en la dirección 0x5 el byte `AA`
 
 Al apretar el pulsador `sw1` se realiza la lectura y se muestra en los LEDs
 
