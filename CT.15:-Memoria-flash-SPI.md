@@ -644,6 +644,7 @@ Esta es la **implementación** del bloque:
 
 Ejemplo de uso del bloque **Flash-read8-bus**. Mostrar en los LEDs los bytes que hay en la memoria a partir de la dirección 0. Cada vez que se aprieta el pulsador se pasa a la siguiente dirección
 
+([15-manual-byte-dump-0.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Examples/15-manual-byte-dump-0.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-16-Ejemplo-15.png)  
 
 El patrón de salida en los LEDs es el indicado en la sección [Primeros 8 bytes del Bitstream](#primeros-8-bytes-del-bitstream): `FF`,`00`,`00`,`FF`,`7E`,`AA`,`99`,`7E`...
