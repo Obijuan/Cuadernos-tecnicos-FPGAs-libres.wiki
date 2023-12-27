@@ -485,6 +485,7 @@ Esta es la **implementación**
 
 Este es el mismo ejemplo que el 9, pero usando el nuevo controlador **flash-controller0**. Al arrancar el circuito el controllador se inicializa automáticamente, y queda listo para recibir comandos del usuario. Ahora todo queda mucho más simplificado
 
+([10-inicializacion-2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Examples/10-inicializacion-2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel2-07-Ejemplo-10.png)  
 
 En el analizador lógico se obtiene lo mismo que en el ejemplo 9
