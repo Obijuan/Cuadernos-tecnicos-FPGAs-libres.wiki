@@ -214,7 +214,7 @@ El circuito está divido en diferentes partes, que las estudiamos por separado
 
 ### Registro de desplazamiento
 
-La parte principal es el **registro de desplazamiento** a la izquierda de 8-bits. Es el que se encarga de la transmisión propiamente dicha
+La parte principal es el **registro de desplazamiento** a la izquierda de 8-bits. Es el que **se encarga de la transmisión** propiamente dicha
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel0-04-Ej-1-reg.png)
 
