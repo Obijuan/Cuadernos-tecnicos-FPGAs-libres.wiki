@@ -48,7 +48,7 @@ Experimentos y puesta en marcha de la **Memoria flash serie** por SPI de la plac
 * [Nivel 3: Lectura de la flash](#nivel-3-lectura-de-la-flash)  
   * [Mapa de la memoria Flash](#mapa-de-memoria)  
   * [Primeros 8 bytes del bitstream](#primeros-8-bytes-del-bitstream)  
-  * [Comandos de la memoria flash](#comandos-de-la-memoria-flash)  (TODO)  
+  * [Comandos de la memoria flash](#comandos-de-la-memoria-flash)  
   * [Ejemplo 11: Lectura del primer byte de identificación](#ejemplo-11-lectura-del-primer-byte-de-identificaci%C3%B3n)  
   * [Ejemplo 12: Mostrar el byte de identificación en los LEDs](#ejemplo-12-mostrar-el-byte-de-identificaci%C3%B3n-en-los-leds)  
   * [Bloque Flash-Readid-bus](#bloque-flash-readid-bus)  
