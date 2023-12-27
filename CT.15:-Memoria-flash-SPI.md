@@ -308,7 +308,7 @@ Para tomar una nueva lectura hay que resetear la placa, y volver a apretar `SW1`
 
 # Nivel 1: SPI en Bus
 
-En este nivel enviamos **bytes** a por el SPI, pero a través de un **BusF**. Esto nos permite simplificar y ordenar los circuitos. Con este bus, circuitos independientes pueden utilizar el SPI
+En este nivel enviamos **bytes** por el SPI, pero a través de un **BusF**. Esto nos permite simplificar y ordenar los circuitos. Con este bus, circuitos independientes pueden utilizar el SPI
 
 El controlador de nivel 0 del SPI utiliza estas **4 señales**:
 * **Data**: Dato de 8 bits a transmitir por el SPI
