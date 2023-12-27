@@ -464,6 +464,7 @@ En el analizador lógico se comprueba que el tic de inicialización efectivament
 
 Este circuito realiza la **inicialización completa de la flash**, y la deja lista para usar. Esto lo hace de forma automática, cuando el circuito arranca en **el ciclo 0**
 
+([09-inicializacion-1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Examples/09-inicializacion-1.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel2-03-ejemplo-9.png)  
 
 Lo comprobamos en el analizador:
