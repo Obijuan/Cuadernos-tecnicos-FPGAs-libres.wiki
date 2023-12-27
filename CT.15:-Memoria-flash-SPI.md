@@ -690,6 +690,7 @@ Este circuito lee la palabra que se encuentra situada en la dirección 0x04, que
 
 Al apretar el pulsador `sw1` se realiza la lectura y se muestra en los LEDs
 
+([17-read32.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Examples/17-read32.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-21-Ejemplo-17.png)  
 
 Con el pulsador `sw2` se cambia el byte a visualizar en los leds
