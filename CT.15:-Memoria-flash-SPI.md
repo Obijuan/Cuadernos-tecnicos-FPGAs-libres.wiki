@@ -799,8 +799,7 @@ Hay **4 controladores** independientes, según la operación que se quiera reali
 * **Flash-read16**: Lectura de una media palabra (16-bits)
 * **Flash-read32**: Lectura de una palabra (32-bits)
 
-TODO
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-00-bloques.png)  
 
 ## Flash-readid
 
