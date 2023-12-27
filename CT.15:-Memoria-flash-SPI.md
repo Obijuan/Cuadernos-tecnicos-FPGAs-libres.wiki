@@ -413,6 +413,7 @@ Vemos que ahora se simplifica la conexión de los circuitos al SPI. En el analiz
 
 En este ejemplo se transmiten 2 bytes consecutivamente, como parte de la misma trama SPI. Al apretar el pulsador `SW1` se envía el valor `0x01` y a continuación el `0x02`
 
+([06-write-two-consecutive-bytes.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Examples/06-write-two-consecutive-bytes.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-13-ejemplo-6.png)  
 
 Esta es la ventaja de utilizar los bloques `spi-write-byte`. Para enviar dos bytes consecutivos basta con conectar el `done` del primero con el `write` del segundo, de forma que cuando se termina de enviar el primero, se comienza automáticamente con el segundo
