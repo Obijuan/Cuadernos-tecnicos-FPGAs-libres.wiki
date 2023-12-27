@@ -535,7 +535,7 @@ Nos resultará muy útil para utilizarla como **valores de control** para saber 
 
 ## Comandos de la memoria flash
 
-La memoria SPI se controla mediante comandos. En la hoja de datos están los detalles de todos. Aquí sólo usaremos 3 para las pruebas: **Activar** (WAKEUP), **leer el identificador** (READID) y **leer de una dirección**(READ). Cada comando tiene su código, sus parámetros y los bytes para las respuestas
+La memoria SPI se controla mediante comandos. En la hoja de datos están los detalles de todos. En este cuaderno técnico sólo usaremos 3 para las pruebas: **Activar** (WAKEUP), **leer el identificador** (READID) y **leer de una dirección**(READ). Cada comando tiene su código, sus parámetros y los bytes para las respuestas
 
 |  Nombre | Código comando | Parámetros | Bytes de respuesta | Descripción |
 |---------|----------------|------------|--------------------|-------------|
