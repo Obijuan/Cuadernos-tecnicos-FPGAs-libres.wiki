@@ -502,7 +502,7 @@ El tamaño de la memoria flash es de **4Mbytes**. Sus direcciones son de **22bit
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/spi-flash-03.svg)  
 
-Tomaremos esta dirección como referencia: **0x04_00_09**. Las posiciones de esta dirección en adelante las tenemos disponibles (en realidad desde un poco antes, pero por comidad usaremos esta dirección como límite)
+Tomaremos esta dirección como referencia: **0x04_00_00**. Las posiciones de esta dirección en adelante las tenemos disponibles (en realidad desde un poco antes, pero por comidad usaremos esta dirección como límite)
 
 ## Primeros 8 bytes del Bitstream
 
