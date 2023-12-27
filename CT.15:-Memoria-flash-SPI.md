@@ -575,7 +575,7 @@ En la placa que estoy usando el identificador es: `EF 40 16 00`
 
 La lectura del byte de identificación se hace a través de la entrada serie `MOSI`. Esta señal se introduce por un registro de desplazamiento de 8 bits para convertirlo de serie a paralelo. Cuando se activa la señal `manufac` se captura el último bit. Un ciclo después se captura el valor leído en un registro de 8 bits
 
-Este registro de 8 bits almacena el código del fabricante (0xEF) y muestra en los LEDs que tiene conectados a su salida
+Este registro de 8 bits almacena el **código del fabricante** (0xEF) y lo muestra en los **LEDs** que tiene conectados a su salida
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-04-Ejemplo-12.png)  
 
