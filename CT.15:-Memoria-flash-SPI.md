@@ -506,7 +506,7 @@ Tomaremos esta dirección como referencia: **0x04_00_00**. Las posiciones de est
 
 ## Primeros 8 bytes del Bitstream
 
-El **bitstream** de configuración de la FPGA se almacena en la memoria flash, comenzando en la dirección **0x00_00_00**. Para la tarjeta Alhambra-II observamos que los primeros 8 bytes de este bitstream tienen este valor: `FF 00 00 FF 7E AA 99 7E`
+El **bitstream** de configuración de la FPGA se almacena en la memoria flash, comenzando en la dirección **0x00_00_00**. Para la tarjeta Alhambra-II observamos que **los primeros 8 bytes** de este bitstream tienen este valor: `FF 00 00 FF 7E AA 99 7E`
 
 El bitstream que se genera desde icestudio y se graba en la flash se encuentra dentro de la carpeta `ice-build` (en nuestro directorio de trabajo) y tiene el nombre de `hardware.bin`. Si volcamos las primeras posiciones de este fichero comprobamos que efectivamente aparece el valor antes mencionado
 
