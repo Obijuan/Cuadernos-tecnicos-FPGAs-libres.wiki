@@ -432,6 +432,7 @@ Si ahora queremos enviar **dos tramas** independientes, una llevando el byte `0x
 
 Para realizar esto basta con conectar un **biestable D del sistema** entre los dos bloques `SPI-write-byte`, que realiza **una pausa de 1 ciclo**
 
+([07-write-two-independent-bytes.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Examples/07-write-two-independent-bytes.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-15-ejemplo-7.png)  
 
 Ahora en el **analizador lógico** vemos perfectamente las **dos tramas independientes**:
