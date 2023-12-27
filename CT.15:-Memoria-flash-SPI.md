@@ -430,7 +430,7 @@ La señal `ss` permanece a nivel bajo (activa) durante el envío de los 2 bytes.
 
 Si ahora queremos enviar **dos tramas** independientes, una llevando el byte `0x01` y la otra el byte `0x02`, hay que realizar una espera al terminar la primera transmisión. De esta forma la señal `ss` se pone a uno para terminar la trama 1. Tras esta pausa se realiza el envío del segundo byte
 
-Para realizar esto basta con conectar un biestable D del sistema entre los dos bloques `SPI-write-byte`, que realiza una pausa de 1 ciclo
+Para realizar esto basta con conectar un **biestable D del sistema** entre los dos bloques `SPI-write-byte`, que realiza una pausa de 1 ciclo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel1-15-ejemplo-7.png)  
 
