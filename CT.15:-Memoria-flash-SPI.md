@@ -665,6 +665,7 @@ Este circuito lee la media palabra que se encuentra situada en la dirección 0x0
 
 Al apretar el pulsador `sw1` se realiza la lectura y se muestra en los LEDs
 
+([16-read16.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Examples/16-read16.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel3-19-Ejemplo-16.png)  
 
 Con el pulsador `sw2` se cambia el byte a visualizar en los leds (inicialmente el byte bajo, y al apretar se cambia al byte alto)
