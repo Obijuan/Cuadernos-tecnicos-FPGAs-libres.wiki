@@ -815,9 +815,10 @@ Esta es la **implementación**:
 
 Este ejemplo es igual que el 13: Al arrancar el circuito se leen los **3 bytes del identificador** de la memoria flash y se muestra en los LEDs. Con el pulsador SW1 se selecciona el byte que se quiere ver. Estos bytes son: `EF 40 16`
 
+([18-flash-read-id.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Examples/18-flash-read-id.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-03-Ejemplo-18.png)  
 
-Este es la medida con el **analizador lógico**:
+Esta es la medida con el **analizador lógico**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Nivel4-04-Ejemplo-18-analizador.png)  
 
