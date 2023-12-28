@@ -944,7 +944,7 @@ Las **palabras** almacenas se muestran en esta tabla:
 | 0x040004  |  0x01020408             |
 | 0x040008  |  0xFFFFFFFF             |
 
-La dirección inicial de acceso (0x040000) se almacena en un **registro de 23 bits** con **incremento y decremento**. Es un registro especial que se incrementa o decrementa en 4 unidades, según la orden (tic) recibida por sus entradas `inc`/`dec`
+La dirección inicial de acceso (0x040000) se almacena en un **registro de 24 bits** con **incremento y decremento**. Es un registro especial que se incrementa o decrementa en 4 unidades, según la orden (tic) recibida por sus entradas `inc`/`dec`
 
 Al **arrancar** el circuito se accede a la dirección 0x040000 para mostrar este primer valor. En los LEDs veremos el valor 0x81 (10000001) (Que es el byte de menor peso de la primera palabra)
 
