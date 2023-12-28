@@ -79,6 +79,7 @@ Experimentos y puesta en marcha de la **Memoria flash serie** por SPI de la plac
   * [Ejemplo 23: Navegación de 16 bits](#ejemplo-23-navegaci%C3%B3n-de-16-bits)  
   * [Ejemplo 24: Navegación de 32 bits](#ejemplo-24-navegaci%C3%B3n-de-32-bits)  
   * [Ejemplo 25: Secuencia en los LEDs](#ejemplo-25-secuencia-en-los-leds)  
+* [Conclusiones](#conclusiones)  
 
 # Introducción
 
