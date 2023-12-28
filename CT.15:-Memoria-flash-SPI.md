@@ -974,4 +974,5 @@ Ya disponemos de un controlador para leer información de la flash. Además, por
 
 # Enlaces
 
+* [Log de la Memoria Flash: experimentos iniciales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Memoria-Flash-Serie-por-SPI)  
 * [Apartado Memoria Flash SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro#memoria-flash-spi) dentro del Cuaderno técnico CT6: SPI Maestro
