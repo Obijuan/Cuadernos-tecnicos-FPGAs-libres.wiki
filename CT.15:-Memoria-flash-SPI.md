@@ -906,6 +906,7 @@ Este ejemplo es el mismo que el 22, pero ahora se leen **medias palabras** (16-b
 
 Con un **pulsador externo** conectado al pin D7 se selecciona qué byte observar (byte alto o byte bajo)
 
+([23-Navegacion-16.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Examples/23-Navegacion-16.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Ejemplos-02-Ej-23-read-16.png)  
 
 Las **medias palabras** almacenas se muestran en esta tabla:
