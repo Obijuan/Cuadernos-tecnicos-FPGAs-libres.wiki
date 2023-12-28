@@ -931,7 +931,7 @@ En este **vídeo de youtube** lo vemos en acción:
 
 Este ejemplo es el mismo que el 23, pero ahora se leen **palabras** (32-bits). Se comienza en la dirección **0x040000**. Con el pulsador `sw2` se avanza a la siguiente palabra, que está en la dirección **0x040004**, la siguiente en la **0x040008** etc...
 
-Con un **pulsador externo** conectado al pin D7 se selecciona qué byte observar (byte0 (menor peso), byte1, byte2 ó byte3 (mayor peso))
+Con un **pulsador externo** conectado al pin D7 se selecciona qué byte observar (byte0 (menor peso), byte1, byte2 ó byte3 (mayor peso)
 
 ([24-Navegacion-32.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Examples/24-Navegacion-32.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Ejemplos-03-Ej-24-read-32.png)  
