@@ -16,3 +16,4 @@
 12. [Controlador LCD 16x2](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.12:-Controlador-LCD-16x2)  
 13. [Señales periódicas y temporización](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT13:-Se%C3%B1ales-peri%C3%B3dicas-y-temporizaci%C3%B3n)  
 14. [Buses: Medio compartido](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT14:-Buses:-medio-compartido)  
+15. [Memoria Flash SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.15:-Memoria-flash-SPI)  
