@@ -967,7 +967,7 @@ En esta **animación** se muestra el funcionamiento:
 
 # Conclusiones
 
-TODO
+Ya disponemos de un controlador para leer información de la flash. Además, por el camino hemos aprendido cómo hacer controladores de este tipo desde 0. Estos componentes nos van a ser muy útiles para nuestros sistemas basados en microprocesadores, y también para almacenar datos para mostrar en las pantallas gráficas
 
 # Enlaces
 
