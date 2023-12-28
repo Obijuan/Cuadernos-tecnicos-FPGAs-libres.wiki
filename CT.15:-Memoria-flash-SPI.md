@@ -933,6 +933,7 @@ Este ejemplo es el mismo que el 23, pero ahora se leen **palabras** (32-bits). S
 
 Con un **pulsador externo** conectado al pin D7 se selecciona qué byte observar (byte0 (menor peso), byte1, byte2 ó byte3 (mayor peso))
 
+([24-Navegacion-32.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Examples/24-Navegacion-32.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Ejemplos-03-Ej-24-read-32.png)  
 
 Las **palabras** almacenas se muestran en esta tabla:
