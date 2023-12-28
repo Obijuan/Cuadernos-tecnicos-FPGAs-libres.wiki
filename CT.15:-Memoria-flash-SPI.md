@@ -889,6 +889,7 @@ Para probar estos ejemplos previamente **debemos grabar** en la dirección **0x0
 
 En este ejemplo **navegamos por la memoria flash** utilizando las teclas `sw1` y `sw2`. La dirección inicial es la **0x040000** donde previamente hemos grabado el fichero Testflash.bin con la secuencia `81 42 24 18 08 04 02 01`
 
+([22-volcado-leds.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Examples/22-volcado-leds.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT15-Memoria-flash-SPI/Ejemplos-01-Ej-22-read-bytes.png)  
 
 La dirección inicial de acceso (0x040000) se almacena en un **registro de 23 bits** con **incremento y decremento**. Es un registro especial que se incrementa en 1 cuando llega un tic por su entrada `inc`, y se decrementa también en 1 al recibir un tic por `dec`
