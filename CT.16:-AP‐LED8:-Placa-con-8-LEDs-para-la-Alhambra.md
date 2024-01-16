@@ -21,6 +21,10 @@ El **esquema** es el siguiente:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-01-esquema.svg)  
 
+El **LED** que usaremos es uno de **3mm**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-05-led.svg)  
+
 ## Ejemplo 1: Encender un LED indefinidamente
 
 Para probar el LED utilizamos un circuito en icestudio como el siguiente:
