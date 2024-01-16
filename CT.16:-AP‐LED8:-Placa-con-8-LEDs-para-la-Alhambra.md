@@ -32,7 +32,11 @@ Simplemente enviamos un `1` por el pin `D0`, por lo que el LED permanece encendi
 
 Una forma muy sencilla de conectar un LED a la Alhambra II es pinchar la pata larga del LED (el positivo) al pin `Dx` de la Alhambra II (Por ejemplo el pin `D0`) y el otro pin se lleva al pin macho de GND. Esta conexión no es muy estable, pero sirve para hacer pruebas rápidas (por ejemplo comprobar si un LED está fundido o no)
 
-(Foto: Conexión de 1 led)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-03-conn-dir.svg)  
+
+En esta imagen se ven más detalles (el LED está apagado):
+
+https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-04-conn-dir.svg  
 
 # CONEXIÓN MANUAL en PROTOBOARD
 
