@@ -27,6 +27,10 @@ Para probar el LED utilizamos un circuito en icestudio como el siguiente:
 
 Simplemente enviamos un `1` por el pin `D0`, por lo que el LED permanece encendido indefinidamente, siempre y cuando esté correctamente conectado
 
+## Conexión directa
+
+
+
 (Foto: Conexión de 1 led)  
 
 # CONEXIÓN MANUAL en PROTOBOARD
