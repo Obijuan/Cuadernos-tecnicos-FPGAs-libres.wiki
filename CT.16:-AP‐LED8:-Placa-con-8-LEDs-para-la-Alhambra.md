@@ -45,6 +45,12 @@ En esta imagen se ven más detalles (el LED está apagado):
 
 ## Conexión con dos cables hembra-hembra
 
+Otra opción sencilla y rápida es utilizar dos cables hembra-hembra para conectar el LED
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-06-cables.svg)  
+
+
+
 # CONEXIÓN MANUAL en PROTOBOARD
 
 La opción más sencilla es usar una protoboard
