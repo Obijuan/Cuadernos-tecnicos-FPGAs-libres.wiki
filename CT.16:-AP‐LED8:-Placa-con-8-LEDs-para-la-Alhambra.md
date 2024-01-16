@@ -61,6 +61,8 @@ En esta foto se pueden ver los detalles de conexión de los cables a los pines m
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-09-Alhambra-led1-cables-hembra-hembra.svg)  
 
+## Conexión en protoboard
+
 
 # CONEXIÓN MANUAL en PROTOBOARD
 
