@@ -19,7 +19,7 @@ El **esquema** es el siguiente:
 
 Para probar el LED utilizamos un circuito en icestudio como el siguiente:
 
-(circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-02-ledon.png)
 
 Simplemente enviamos un `1` por el pin `D0`, por lo que el LED permanece encendido indefinidamente, siempre y cuando esté correctamente conectado
 
