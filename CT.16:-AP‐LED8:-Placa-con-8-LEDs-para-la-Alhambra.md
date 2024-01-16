@@ -3,6 +3,8 @@
 
 # Contenido
 
+* [Introducción](#introducci%C3%B3n)  
+
 # Introducción
 
 La placa Alhambra-II incluye 8 LEDs para hacer pruebas. Sin embargo, muchas veces necesitamos más LEDS para visualizar los números en binario o el estado de nuestros circuito
