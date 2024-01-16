@@ -13,10 +13,7 @@ Los pines de la Alhambra-II incorporan una **resistencia en serie de 200 ohm** l
 
 El **esquema** es el siguiente:
 
-(Dibujo esquema de conexión de 1 LED)  
-
-
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-01-esquema.svg)  
 
 
 (Foto: Conexión de 1 led)  
