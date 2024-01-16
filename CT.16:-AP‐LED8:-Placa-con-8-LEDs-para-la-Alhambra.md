@@ -5,7 +5,8 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Conexión de un LED a la Alhambra-II](#conexi%C3%B3n-de-un-led-a-la-alhambra-ii)  
-
+  * [Ejemplo 1: Encender un LED indefinidamente](#ejemplo-1-encender-un-led-indefinidamente)  
+  
 # Introducción
 
 La placa Alhambra-II incluye 8 LEDs para hacer pruebas. Sin embargo, muchas veces necesitamos más LEDS para visualizar los números en binario o el estado de nuestros circuito
