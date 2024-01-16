@@ -36,7 +36,7 @@ Una forma muy sencilla de conectar un LED a la Alhambra II es pinchar la pata la
 
 En esta imagen se ven más detalles (el LED está apagado):
 
-https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-04-conn-dir.svg  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-04-conn-dir.svg)  
 
 # CONEXIÓN MANUAL en PROTOBOARD
 
