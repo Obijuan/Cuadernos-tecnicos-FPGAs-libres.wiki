@@ -64,6 +64,17 @@ En esta foto se pueden ver los detalles de conexión de los cables a los pines m
 
 ## Conexión en protoboard
 
+Una opción muy fácil también es usar una placa de prototipado (protoboard) donde colocar el LED y usar cables macho-hembra para conectar a la Alhambra II
+
+Esto son los componentes a usar:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-10-protoboard.svg)  
+
+## Soldando LED en conector hembra de 3 vías
+
+## Soldando LED en placa prototipo
+
+# Conexión de más LEDs a la Alhambra-II
 
 # CONEXIÓN MANUAL en PROTOBOARD
 
