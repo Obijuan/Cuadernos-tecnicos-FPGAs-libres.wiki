@@ -9,6 +9,7 @@
   * [Conexión directa](#conexi%C3%B3n-directa)  
   * [Conexión con dos cables hembra-hembra](#conexi%C3%B3n-con-dos-cables-hembra-hembra)  
   * [Conexión en protoboard](#conexi%C3%B3n-en-protoboard)  
+  * [Soldando LED en conector hembra de 3 vías](#soldando-led-en-conector-hembra-de-3-v%C3%ADas)  
   
 # Introducción
 
