@@ -49,6 +49,17 @@ Otra opción sencilla y rápida es utilizar dos cables hembra-hembra para conect
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-06-cables.svg)  
 
+En este esquema se muestra la conexión a la Alhambra-II
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-07-Alhambra-led1-cables-hembra-hembra.svg)  
+
+Este es el **montaje real**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-08-Alhambra-led1-cables-hembra-hembra.svg)  
+
+En esta foto se pueden ver los detalles de conexión de los cables a los pines macho de la Alhambra-II
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-09-Alhambra-led1-cables-hembra-hembra.svg)  
 
 
 # CONEXIÓN MANUAL en PROTOBOARD
