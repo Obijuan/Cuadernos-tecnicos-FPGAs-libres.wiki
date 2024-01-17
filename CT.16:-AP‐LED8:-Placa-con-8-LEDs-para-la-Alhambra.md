@@ -15,6 +15,12 @@
 
 La placa Alhambra-II incluye 8 LEDs para hacer pruebas. Sin embargo, muchas veces necesitamos más LEDS para visualizar los números en binario o el estado de nuestros circuito
 
+# Lista de materiales
+
+TODO
+
+* **Mini breadboard** (0.9€): https://tienda.bricogeek.com/herramientas-de-prototipado/211-mini-breadboard-adhesiva.html
+
 # Conexión de un LED a la Alhambra-II
 
 Los pines de la Alhambra-II incorporan una **resistencia en serie de 200 ohm** lo que permite **encender LEDs directamente**, sin tener que añadir ninguna resistencia externa. Por ello podemos tomar cualquier LED, conectar su pata larga (el positivo) a un pin `Dx` de la Alhambra-II y la otra pata a cualquiera de los pines de `GND` (negros) 
