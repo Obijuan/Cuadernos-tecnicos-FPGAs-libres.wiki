@@ -27,8 +27,8 @@ Aunque los LEDs se pueden comprar sueltos, existen **kits** con muchos leds, de 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/material-01-leds.png)  
 
-* **Pack de 300 LEDs de 3mm y 5mm** (5.50€): https://tienda.bricogeek.com/diodos-led/1397-pack-de-led-300-unidades-35mm.html  
-* **Pack de 750 LEDs de 3mm** (10.30€): https://www.amazon.es/gp/product/B097BQVPKQ/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1 (Este es el que yo compré)  
+* **Pack de 300 LEDs de 3mm y 5mm** (5.50€): [BricoGeek](https://tienda.bricogeek.com/diodos-led/1397-pack-de-led-300-unidades-35mm.html)  
+* **Pack de 750 LEDs de 3mm** (10.30€): [Amazon](https://www.amazon.es/gp/product/B097BQVPKQ/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1) (Este es el que yo compré)  
 
 ## Placa de prototipado (Breadboard)
 
