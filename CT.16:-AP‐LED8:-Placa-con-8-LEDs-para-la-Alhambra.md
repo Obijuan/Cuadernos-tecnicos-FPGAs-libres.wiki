@@ -4,6 +4,7 @@
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
+* [Lista de materiales](#lista-de-materiales)  
 * [Conexión de un LED a la Alhambra-II](#conexi%C3%B3n-de-un-led-a-la-alhambra-ii)  
   * [Ejemplo 1: Encender un LED indefinidamente](#ejemplo-1-encender-un-led-indefinidamente)  
   * [Conexión directa](#conexi%C3%B3n-directa)  
