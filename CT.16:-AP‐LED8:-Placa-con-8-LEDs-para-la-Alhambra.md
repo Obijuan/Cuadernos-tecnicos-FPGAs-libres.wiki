@@ -210,7 +210,9 @@ y aquí se pueden ver más detalles de la conexión:
 
 TODO
 
-## Soldando LED en placa prototipo
+## Soldando un LED en PCB prototipo
+
+TODO
 
 # Conexión de más LEDs a la Alhambra-II
 
