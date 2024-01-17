@@ -92,12 +92,22 @@ Hay kits que vienen sólo con los PCBs y otros que traen además los conectores:
 
 ## Cable de wire-wrapping  
  
-Para conectar los elementos que soldamos en los PCBs podemos usar cualquier cable. Sin embargo, resulta muy útil utilizar hilos finos de **0.08mm de diámetro**, que se usan normalmente con las herramientas de **wire-wrapping** (hilo filo que se enrolla en los pines de los componentes)
+Para conectar los elementos que soldamos en los PCBs podemos usar cualquier cable. Sin embargo, resulta muy útil utilizar hilos finos de **0.25mm de diámetro**, que se usan normalmente con las herramientas de **wire-wrapping** (hilo filo que se enrolla en los pines de los componentes)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/material-08-wire-wrapping.png)
+
+Como el hilo es muy fino (diámetro exterior de 0.55mm, interior de 0.25mm), se pueden colocar muchos en nuestro PCB ocupando poco espacio, lo que nos permite hacer placas más pequeñas y más complejas
+
+*  **Rollo de hilo de wire-wapping** (15.65€): [Amazon](https://www.amazon.es/Wrapping-Red-circuito-Reparaci%C3%B3n-anti-oxidaci%C3%B3n-Wrapping/dp/B092PTLM1N/ref=sr_1_4_sspa?dib=eyJ2IjoiMSJ9.q3at12qD84xzw9ArYUxtekZB5Qj385gWM5nj8HH4-7nz1tzLrWlIhBeiAZr92b38mSwGGwoFkKW--X2MoQPNJkxe9oRVVBeQbsdS1FRmbbj0-q7Oz3TxCkP8FfRT0aszSk0hNRPBKlo9xvO_BKqZC_3kXV3nxijGewtiXzmIEUqiq2BV-NafAEdF26dYTMT5PO1bAkTEO1Ozw4tIU_P9TO0lL1574hpB26gYJkYw_6y5w7gkUWxi4TB0LwKTS7dKrf1daBn8mE05dDSLIVC7BACnDGQImvtGeibN_EmpTgs.3Ryk-O2QDVUVp4I3pvPeilJUGldLZGKu1KK2T93jLCo&dib_tag=se&keywords=wire+wrapping+wire&qid=1705518632&sr=8-4-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1)
+
+## Herramienta de wire-wrapping
+
+Esta herramienta NO ES NECESARIA. La pongo aquí como referencia. Es muy útil para pelar los cables de wrapping y para enrollarlos en pines largos. Pero para soldar cables a prototipos PCB no es necesaria
 
 
 
-* 0,08 mm
-* 6 bobinas de cable de 0.08mm (19€): https://www.amazon.es/dp/B07G712DY4/?coliid=IBXDCLFA3QAX6&colid=3CHKS27T4TZ5O&ref_=list_c_wl_lv_ov_lig_dp_it&th=1
+* **Herramienta de wire-wrapping** (18€): [Amazon](https://www.amazon.es/dp/B07524GKFX/?coliid=I2EEDQC77T4M77&colid=3CHKS27T4TZ5O&ref_=list_c_wl_lv_ov_lig_dp_it&th=1)  
+
 
 # Conexión de un LED a la Alhambra-II
 
