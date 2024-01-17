@@ -48,12 +48,21 @@ Son cables que ya están cortados a diferentes longitudes y doblados, listos par
 
 * **Kit de 140 Cables puente** (2.45€): [Bricogeek](https://tienda.bricogeek.com/cables/831-kit-140-cables-puente-para-prototipado.html)  
 
+## Cables Dupont
 
-TODO
+Son cables que tienen **dos pines** en sus extremos. Cada pine puede ser **macho** o **hembra**. En esta foto se muestran los dos tipos que vamos a usar: Cable Hembra-hembra y cable macho-hembra
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/material-04-cables-dupont.svg)  
+
+En esta foto se ven más detalles
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/material-05-cables-dupont-pines.svg)  
 
 * **Cables dupont Macho-hembra** (1.6€): https://tienda.bricogeek.com/cables/1362-cables-dupont-macho-hembra-20-cm-40-unidades.html  
 * **Cables dupont Hembra-hembra** (1.6€): https://tienda.bricogeek.com/cables/1363-cables-dupont-hembra-hembra-20-cm-40-unidades.html  
+
+TODO
+
 * **PCB Kits + conectores**: https://www.amazon.es/VooGenzek-Circuito-Conectores-Terminales-Tornillo/dp/B09NDP48TX/ref=pd_rhf_ee_s_pd_sbs_rvi_d_sccl_2_7/260-1535529-3696257?pd_rd_w=yvthJ&content-id=amzn1.sym.62196583-be11-4547-93c5-e3949187f4c7&pf_rd_p=62196583-be11-4547-93c5-e3949187f4c7&pf_rd_r=1FB07225K86E6276PK0E&pd_rd_wg=5hjrD&pd_rd_r=49d006d7-11cd-4f6b-a927-90c0d38ebcfa&pd_rd_i=B09NDP48TX&th=1  
 * **PCB Kits**: https://tienda.bricogeek.com/herramientas-de-prototipado/1140-kit-8-placas-pcb-doble-cara-perforadas-para-prototipos.html  
 * **Conectores**: https://www.amazon.es/dp/B01MDRPUFU/?coliid=I3GRIBV4DXCFTZ&colid=3CHKS27T4TZ5O&psc=1&ref_=list_c_wl_lv_ov_lig_dp_it  
