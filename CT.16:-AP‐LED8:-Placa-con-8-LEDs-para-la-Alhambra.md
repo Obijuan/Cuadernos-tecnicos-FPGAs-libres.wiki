@@ -7,6 +7,7 @@
 * [Lista de materiales](#lista-de-materiales)  
   * [LEDs](#leds)  
   * [Placa de prototipado](#placa-de-prototipado-breadboard)  
+  * [Cables puente para prototipado](#cables-puente-para-prototipado)  
 * [Conexión de un LED a la Alhambra-II](#conexi%C3%B3n-de-un-led-a-la-alhambra-ii)  
   * [Ejemplo 1: Encender un LED indefinidamente](#ejemplo-1-encender-un-led-indefinidamente)  
   * [Conexión directa](#conexi%C3%B3n-directa)  
