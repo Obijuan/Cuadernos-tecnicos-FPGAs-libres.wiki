@@ -18,13 +18,31 @@ La placa Alhambra-II incluye 8 LEDs para hacer pruebas. Sin embargo, muchas vece
 
 # Lista de materiales
 
+Estos son los **materiales** utilizados en este cuaderno técnico, con sus enlaces donde se pueden encotrar. Estos enlaces **NO ESTÁN ESPONSORIZADOS**. Es decir, **NO son publicidad**. Son los que he usado yo para consultar/comprar el material, y son de confianza, pero el material se puede encontrar en otros sitios y a otros precios
+
+## LEDs
+
+Aunque los LEDs se pueden comprar sueltos, existen **kits** con muchos leds, de diferentes colores y tamaños, a buen precio
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/material-01-leds.png)  
+
+* **Pack de 300 LEDs de 3mm y 5mm** (5.50€): https://tienda.bricogeek.com/diodos-led/1397-pack-de-led-300-unidades-35mm.html  
+* **Pack de 750 LEDs de 3mm** (10.30€): https://www.amazon.es/gp/product/B097BQVPKQ/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1 (Este es el que yo compré)  
+
+## Placa de prototipado (Breadboard)
+
+
+
+(Foto)
+
+
+
 TODO
 
 * **Mini breadboard** (0.9€): https://tienda.bricogeek.com/herramientas-de-prototipado/211-mini-breadboard-adhesiva.html  
 * **Cables dupont Macho-hembra** (1.6€): https://tienda.bricogeek.com/cables/1362-cables-dupont-macho-hembra-20-cm-40-unidades.html  
 * **Cables dupont Hembra-hembra** (1.6€): https://tienda.bricogeek.com/cables/1363-cables-dupont-hembra-hembra-20-cm-40-unidades.html  
-* **Pack de 300 LEDs de 3mm y 5mm** (5.50€): https://tienda.bricogeek.com/diodos-led/1397-pack-de-led-300-unidades-35mm.html  
-* **Pack de 750 LEDs de 3mm** (10.30€): https://www.amazon.es/gp/product/B097BQVPKQ/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1 (Este es el que yo compré)  
+ 
 * **PCB Kits + conectores**: https://www.amazon.es/VooGenzek-Circuito-Conectores-Terminales-Tornillo/dp/B09NDP48TX/ref=pd_rhf_ee_s_pd_sbs_rvi_d_sccl_2_7/260-1535529-3696257?pd_rd_w=yvthJ&content-id=amzn1.sym.62196583-be11-4547-93c5-e3949187f4c7&pf_rd_p=62196583-be11-4547-93c5-e3949187f4c7&pf_rd_r=1FB07225K86E6276PK0E&pd_rd_wg=5hjrD&pd_rd_r=49d006d7-11cd-4f6b-a927-90c0d38ebcfa&pd_rd_i=B09NDP48TX&th=1  
 * **PCB Kits**: https://tienda.bricogeek.com/herramientas-de-prototipado/1140-kit-8-placas-pcb-doble-cara-perforadas-para-prototipos.html  
 * **Conectores**: https://www.amazon.es/dp/B01MDRPUFU/?coliid=I3GRIBV4DXCFTZ&colid=3CHKS27T4TZ5O&psc=1&ref_=list_c_wl_lv_ov_lig_dp_it  
