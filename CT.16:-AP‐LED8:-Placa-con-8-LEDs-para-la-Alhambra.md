@@ -87,7 +87,9 @@ Como son de doble cara podemos soldar componentes en cualquier de las dos caras.
 Hay kits que vienen sólo con los PCBs y otros que traen además los conectores:
 
 * **Kit de 8 placas PCB** (6.95€): [BricoGeek](https://tienda.bricogeek.com/herramientas-de-prototipado/1140-kit-8-placas-pcb-doble-cara-perforadas-para-prototipos.html)
-* **PCB Kits + conectores**: [Amazon](https://www.amazon.es/VooGenzek-Circuito-Conectores-Terminales-Tornillo/dp/B09NDP48TX/ref=pd_rhf_ee_s_pd_sbs_rvi_d_sccl_2_7/260-1535529-3696257?pd_rd_w=yvthJ&content-id=amzn1.sym.62196583-be11-4547-93c5-e3949187f4c7&pf_rd_p=62196583-be11-4547-93c5-e3949187f4c7&pf_rd_r=1FB07225K86E6276PK0E&pd_rd_wg=5hjrD&pd_rd_r=49d006d7-11cd-4f6b-a927-90c0d38ebcfa&pd_rd_i=B09NDP48TX&th=1)  
+* **Kit de 20 PCB + 75 conectores** (15€): [Amazon](https://www.amazon.es/VooGenzek-Circuito-Conectores-Terminales-Tornillo/dp/B09NDP48TX/ref=pd_rhf_ee_s_pd_sbs_rvi_d_sccl_2_7/260-1535529-3696257?pd_rd_w=yvthJ&content-id=amzn1.sym.62196583-be11-4547-93c5-e3949187f4c7&pf_rd_p=62196583-be11-4547-93c5-e3949187f4c7&pf_rd_r=1FB07225K86E6276PK0E&pd_rd_wg=5hjrD&pd_rd_r=49d006d7-11cd-4f6b-a927-90c0d38ebcfa&pd_rd_i=B09NDP48TX&th=1)  
+
+## Cable de wrapping  
  
 
 # Conexión de un LED a la Alhambra-II
