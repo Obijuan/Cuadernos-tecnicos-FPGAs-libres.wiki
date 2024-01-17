@@ -9,7 +9,7 @@
   * [Placa de prototipado](#placa-de-prototipado-breadboard)  
   * [Cables puente para prototipado](#cables-puente-para-prototipado)  
   * [Cables dupont](#cables-dupont)   
-  * [Conectores hembra](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-AP%E2%80%90LED8:-Placa-con-8-LEDs-para-la-Alhambra#conectores-hembra)  
+  * [Conectores hembra](#conectores-hembra)  
 * [Conexión de un LED a la Alhambra-II](#conexi%C3%B3n-de-un-led-a-la-alhambra-ii)  
   * [Ejemplo 1: Encender un LED indefinidamente](#ejemplo-1-encender-un-led-indefinidamente)  
   * [Conexión directa](#conexi%C3%B3n-directa)  
@@ -65,13 +65,27 @@ En esta foto se ven más detalles
 
 ## Conectores hembra
 
+Tiras de conectores hembra, de 1 fila para soldar en placas de PCB. Los utilizaremos para construir placas que se puedan enchufar directamente a los pines machos de la Alhambra-II. Tienen un **paso de 2.54mm** (10 mils)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/material-06-pines-hembra-pcb.png)  
+
+Se pueden comprar por separado, pero existen kits que incluyen además conectores macho rectos y acodados
+
+* **Kit de 60 Conectores de diferentes tipos**: [Amazon](https://www.amazon.es/dp/B01MDRPUFU/?coliid=I3GRIBV4DXCFTZ&colid=3CHKS27T4TZ5O&psc=1&)ref_=list_c_wl_lv_ov_lig_dp_it  
+
+## Placas de PCB prototipo
+
+Son placas a doble cara para soldar componentes y conectores para PCBs. Con ellas se pueden hacer prototipos más duraderos que los que se hacen con las placas de prototipado
+
+
+
 
 
 TODO
 
 * **PCB Kits + conectores**: https://www.amazon.es/VooGenzek-Circuito-Conectores-Terminales-Tornillo/dp/B09NDP48TX/ref=pd_rhf_ee_s_pd_sbs_rvi_d_sccl_2_7/260-1535529-3696257?pd_rd_w=yvthJ&content-id=amzn1.sym.62196583-be11-4547-93c5-e3949187f4c7&pf_rd_p=62196583-be11-4547-93c5-e3949187f4c7&pf_rd_r=1FB07225K86E6276PK0E&pd_rd_wg=5hjrD&pd_rd_r=49d006d7-11cd-4f6b-a927-90c0d38ebcfa&pd_rd_i=B09NDP48TX&th=1  
 * **PCB Kits**: https://tienda.bricogeek.com/herramientas-de-prototipado/1140-kit-8-placas-pcb-doble-cara-perforadas-para-prototipos.html  
-* **Conectores**: https://www.amazon.es/dp/B01MDRPUFU/?coliid=I3GRIBV4DXCFTZ&colid=3CHKS27T4TZ5O&psc=1&ref_=list_c_wl_lv_ov_lig_dp_it  
+
 
 
 # Conexión de un LED a la Alhambra-II
