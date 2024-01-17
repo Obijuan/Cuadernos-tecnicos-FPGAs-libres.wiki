@@ -23,6 +23,8 @@ TODO
 * **Mini breadboard** (0.9€): https://tienda.bricogeek.com/herramientas-de-prototipado/211-mini-breadboard-adhesiva.html  
 * **Cables dupont Macho-hembra** (1.6€): https://tienda.bricogeek.com/cables/1362-cables-dupont-macho-hembra-20-cm-40-unidades.html  
 * **Cables dupont Hembra-hembra** (1.6€): https://tienda.bricogeek.com/cables/1363-cables-dupont-hembra-hembra-20-cm-40-unidades.html  
+* **Pack de 300 LEDs de 3mm y 5mm** (5.50€): https://tienda.bricogeek.com/diodos-led/1397-pack-de-led-300-unidades-35mm.html  
+* **Pack de 750 LEDs de 3mm** (10.30€): https://www.amazon.es/gp/product/B097BQVPKQ/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1 (Este es el que yo compré)  
 
 # Conexión de un LED a la Alhambra-II
 
