@@ -78,16 +78,17 @@ Se pueden comprar por separado, pero existen kits que incluyen además conectore
 
 Son placas a doble cara para soldar componentes y conectores para PCBs. Con ellas se pueden hacer prototipos más duraderos que los que se hacen con las placas de prototipado
 
+Vienen en diferentes tamaño, pero se pueden cortar fácilmente con sierras de marquetería para hacerlas del tamaño que queramos
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/material-07-pcbs-prototipado.png)  
 
+Como son de doble cara podemos soldar componentes en cualquier de las dos caras. En las placas periféricas para conectar a la Alhambra-II pondremos los leds en una cara y los conectores en la otra
 
+Hay kits que vienen sólo con los PCBs y otros que traen además los conectores:
 
-TODO
-
-* **PCB Kits + conectores**: https://www.amazon.es/VooGenzek-Circuito-Conectores-Terminales-Tornillo/dp/B09NDP48TX/ref=pd_rhf_ee_s_pd_sbs_rvi_d_sccl_2_7/260-1535529-3696257?pd_rd_w=yvthJ&content-id=amzn1.sym.62196583-be11-4547-93c5-e3949187f4c7&pf_rd_p=62196583-be11-4547-93c5-e3949187f4c7&pf_rd_r=1FB07225K86E6276PK0E&pd_rd_wg=5hjrD&pd_rd_r=49d006d7-11cd-4f6b-a927-90c0d38ebcfa&pd_rd_i=B09NDP48TX&th=1  
-* **PCB Kits**: https://tienda.bricogeek.com/herramientas-de-prototipado/1140-kit-8-placas-pcb-doble-cara-perforadas-para-prototipos.html  
-
-
+* **Kit de 8 placas PCB** (6.95€): [BricoGeek](https://tienda.bricogeek.com/herramientas-de-prototipado/1140-kit-8-placas-pcb-doble-cara-perforadas-para-prototipos.html)
+* **PCB Kits + conectores**: [Amazon](https://www.amazon.es/VooGenzek-Circuito-Conectores-Terminales-Tornillo/dp/B09NDP48TX/ref=pd_rhf_ee_s_pd_sbs_rvi_d_sccl_2_7/260-1535529-3696257?pd_rd_w=yvthJ&content-id=amzn1.sym.62196583-be11-4547-93c5-e3949187f4c7&pf_rd_p=62196583-be11-4547-93c5-e3949187f4c7&pf_rd_r=1FB07225K86E6276PK0E&pd_rd_wg=5hjrD&pd_rd_r=49d006d7-11cd-4f6b-a927-90c0d38ebcfa&pd_rd_i=B09NDP48TX&th=1)  
+ 
 
 # Conexión de un LED a la Alhambra-II
 
