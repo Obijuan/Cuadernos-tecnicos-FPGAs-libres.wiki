@@ -105,7 +105,7 @@ Como el hilo es muy fino (diámetro exterior de 0.55mm, interior de 0.25mm), se 
 
 Esta herramienta NO ES NECESARIA. La pongo aquí como referencia. Es muy útil para pelar los cables de wrapping y para enrollarlos en pines largos. Pero para soldar cables a prototipos PCB no es necesaria
 
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/material-09-wire-wrapping.png)  
 
 * **Herramienta de wire-wrapping** (18€): [Amazon](https://www.amazon.es/dp/B07524GKFX/?coliid=I2EEDQC77T4M77&colid=3CHKS27T4TZ5O&ref_=list_c_wl_lv_ov_lig_dp_it&th=1)  
 
