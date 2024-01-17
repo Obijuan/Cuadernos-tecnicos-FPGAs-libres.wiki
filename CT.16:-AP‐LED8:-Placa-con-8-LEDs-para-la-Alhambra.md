@@ -89,8 +89,14 @@ Hay kits que vienen sólo con los PCBs y otros que traen además los conectores:
 * **Kit de 8 placas PCB** (6.95€): [BricoGeek](https://tienda.bricogeek.com/herramientas-de-prototipado/1140-kit-8-placas-pcb-doble-cara-perforadas-para-prototipos.html)
 * **Kit de 20 PCB + 75 conectores** (15€): [Amazon](https://www.amazon.es/VooGenzek-Circuito-Conectores-Terminales-Tornillo/dp/B09NDP48TX/ref=pd_rhf_ee_s_pd_sbs_rvi_d_sccl_2_7/260-1535529-3696257?pd_rd_w=yvthJ&content-id=amzn1.sym.62196583-be11-4547-93c5-e3949187f4c7&pf_rd_p=62196583-be11-4547-93c5-e3949187f4c7&pf_rd_r=1FB07225K86E6276PK0E&pd_rd_wg=5hjrD&pd_rd_r=49d006d7-11cd-4f6b-a927-90c0d38ebcfa&pd_rd_i=B09NDP48TX&th=1)  
 
-## Cable de wrapping  
+## Cable de wire-wrapping  
  
+Para conectar los elementos que soldamos en los PCBs podemos usar cualquier cable. Sin embargo, resulta muy útil utilizar hilos finos de **0.08mm de diámetro**, que se usan normalmente con las herramientas de **wire-wrapping** (hilo filo que se enrolla en los pines de los componentes)
+
+
+
+* 0,08 mm
+* 6 bobinas de cable de 0.08mm (19€): https://www.amazon.es/dp/B07G712DY4/?coliid=IBXDCLFA3QAX6&colid=3CHKS27T4TZ5O&ref_=list_c_wl_lv_ov_lig_dp_it&th=1
 
 # Conexión de un LED a la Alhambra-II
 
