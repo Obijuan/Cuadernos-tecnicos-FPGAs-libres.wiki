@@ -193,7 +193,9 @@ Este es el **Montaje real**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-12-protoboard_bb.svg)  
 
-## Soldando LED en conector hembra de 3 vías
+## Soldando un LED en un conector hembra de 3 vías
+
+TODO
 
 ## Soldando LED en placa prototipo
 
