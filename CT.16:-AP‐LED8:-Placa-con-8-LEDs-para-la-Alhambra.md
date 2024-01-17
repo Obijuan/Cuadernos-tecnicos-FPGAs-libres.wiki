@@ -117,7 +117,17 @@ Todos los enlaces anteriores están recopilados en esta tabla:
 
 | Componente | Precio | Enlace |
 |------------|--------|--------|
-
+| Pack de 300 LEDs de 3mm y 5mm | 5.50€  | [BricoGeek](https://tienda.bricogeek.com/diodos-led/1397-pack-de-led-300-unidades-35mm.html) | 
+| Pack de 750 LEDs de 3mm       | 10.30€ | [Amazon](https://www.amazon.es/gp/product/B097BQVPKQ/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1) |
+| Mini breadboard               | 0.9€   | [BricoGeek](https://tienda.bricogeek.com/herramientas-de-prototipado/211-mini-breadboard-adhesiva.html)  |
+| Kit de 140 Cables puente      | 2.45€  | [Bricogeek](https://tienda.bricogeek.com/cables/831-kit-140-cables-puente-para-prototipado.html) |
+| Cables dupont Macho-hembra    | 1.6€   | [BricoGeek](https://tienda.bricogeek.com/cables/1362-cables-dupont-macho-hembra-20-cm-40-unidades.html) |
+| Cables dupont Hembra-hembra   | 1.6€   | [BricoGeek](https://tienda.bricogeek.com/cables/1363-cables-dupont-hembra-hembra-20-cm-40-unidades.html) |
+| Kit de 60 Conectores de diferentes tipos | 15.29€ | [Amazon](https://www.amazon.es/dp/B01MDRPUFU/?coliid=I3GRIBV4DXCFTZ&colid=3CHKS27T4TZ5O&psc=1&)ref_=list_c_wl_lv_ov_lig_dp_it |
+| Kit de 8 placas PCB           | 6.95€  | [BricoGeek](https://tienda.bricogeek.com/herramientas-de-prototipado/1140-kit-8-placas-pcb-doble-cara-perforadas-para-prototipos.html) |
+| Kit de 20 PCB + 75 conectores | 15€ | [Amazon](https://www.amazon.es/VooGenzek-Circuito-Conectores-Terminales-Tornillo/dp/B09NDP48TX /ref=pd_rhf_ee_s_pd_sbs_rvi_d_sccl_2_7/260-1535529-3696257?pd_rd_w=yvthJ&content-id=amzn1.sym.62196583-be11-4547-93c5-e3949187f4c7&pf_rd_p=62196583-be11-4547-93c5-e3949187f4c7&pf_rd_r=1FB07225K86E6276PK0E&pd_rd_wg=5hjrD&pd_rd_r=49d006d7-11cd-4f6b-a927-90c0d38ebcfa&pd_rd_i=B09NDP48TX&th=1) |
+| Rollo de hilo de wire-wapping | 15.65€ | [Amazon](https://www.amazon.es/Wrapping-Red-circuito-Reparaci%C3%B3n-anti-oxidaci%C3%B3n-Wrapping/dp/B092PTLM1N/ref=sr_1_4_sspa?dib=eyJ2IjoiMSJ9.q3at12qD84xzw9ArYUxtekZB5Qj385gWM5nj8HH4-7nz1tzLrWlIhBeiAZr92b38mSwGGwoFkKW--X2MoQPNJkxe9oRVVBeQbsdS1FRmbbj0-q7Oz3TxCkP8FfRT0aszSk0hNRPBKlo9xvO_BKqZC_3kXV3nxijGewtiXzmIEUqiq2BV-NafAEdF26dYTMT5PO1bAkTEO1Ozw4tIU_P9TO0lL1574hpB26gYJkYw_6y5w7gkUWxi4TB0LwKTS7dKrf1daBn8mE05dDSLIVC7BACnDGQImvtGeibN_EmpTgs.3Ryk-O2QDVUVp4I3pvPeilJUGldLZGKu1KK2T93jLCo&dib_tag=se&keywords=wire+wrapping+wire&qid=1705518632&sr=8-4-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1) |
+| Herramienta de wire-wrapping | 18€ | [Amazon](https://www.amazon.es/dp/B07524GKFX/?coliid=I2EEDQC77T4M77&colid=3CHKS27T4TZ5O&ref_=list_c_wl_lv_ov_lig_dp_it&th=1)  |
 
 # Conexión de un LED a la Alhambra-II
 
