@@ -20,6 +20,7 @@
   * [Conexión con dos cables hembra-hembra](#conexi%C3%B3n-con-dos-cables-hembra-hembra)  
   * [Conexión en protoboard](#conexi%C3%B3n-en-protoboard)  
   * [Soldando un LED en un conector hembra de 3 vías](#soldando-un-led-en-un-conector-hembra-de-3-v%C3%ADas)  
+  * [Soldando un LED en un PCB prototipo](#soldando-un-led-en-pcb-prototipo)  
   
 # Introducción
 
@@ -207,8 +208,6 @@ Así es como queda conectado a la placa y con el LED encendido:
 y aquí se pueden ver más detalles de la conexión:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/material-12-led-conector-hembra-3-Alhambra.png)   
-
-TODO
 
 ## Soldando un LED en PCB prototipo
 
