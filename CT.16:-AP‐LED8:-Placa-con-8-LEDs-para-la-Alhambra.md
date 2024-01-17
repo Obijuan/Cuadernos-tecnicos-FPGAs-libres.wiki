@@ -109,6 +109,13 @@ Esta herramienta NO ES NECESARIA. La pongo aquí como referencia. Es muy útil p
 
 * **Herramienta de wire-wrapping** (18€): [Amazon](https://www.amazon.es/dp/B07524GKFX/?coliid=I2EEDQC77T4M77&colid=3CHKS27T4TZ5O&ref_=list_c_wl_lv_ov_lig_dp_it&th=1)  
 
+## Resumen de enlaces
+
+Todos los enlaces anteriores están recopilados en esta tabla:
+
+| Componente | Precio | Enlace |
+|------------|--------|--------|
+
 
 # Conexión de un LED a la Alhambra-II
 
