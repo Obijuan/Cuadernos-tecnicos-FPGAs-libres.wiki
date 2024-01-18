@@ -21,6 +21,7 @@
   * [Conexión en protoboard](#conexi%C3%B3n-en-protoboard)  
   * [Soldando un LED en un conector hembra de 3 vías](#soldando-un-led-en-un-conector-hembra-de-3-v%C3%ADas)  
   * [Soldando un LED en un PCB prototipo](#soldando-un-led-en-pcb-prototipo)  
+    * [Placa 1](#placa-1)  
   
 # Introducción
 
