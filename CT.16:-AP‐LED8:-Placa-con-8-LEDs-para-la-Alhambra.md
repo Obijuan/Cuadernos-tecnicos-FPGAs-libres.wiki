@@ -228,9 +228,12 @@ Así es como queda cuando se conecta al pin `D0`:
 
 Detalles de la conexión:
 
-(foto)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-15-pcb1-green.png)  
 
 Esta placa es muy cómoda y se puede conectar en cualquiera de los pines de la Alhambra-II. El inconveniente es que el PCB es muy estrecho y cuesta cortarlo. Podría ser una opción muy interesante si se hace un PCB industrial
+
+### Placa 2
+
 
 
 TODO
