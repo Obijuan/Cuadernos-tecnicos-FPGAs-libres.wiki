@@ -211,6 +211,27 @@ y aquí se pueden ver más detalles de la conexión:
 
 ## Soldando un LED en PCB prototipo
 
+En vez de soldar el LED directamente al conector hembra, otra opción es crear un **mini-PCB** prototipo, con el LED soldado, junto a un conector hembra de 3 vías para la conexión a la Alhambra-II
+
+Este PCB se puede crear de muchas formas y tamaño. En estos dos ejemplos que presento he construido **dos placas mínimas**, con el objetivo de hacerlas lo más pequeñas posibles
+
+### Placa 1
+
+En esta **primera versión** el PCB es alargado verticalmente. El LED verde está en la parte superior
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-13-pcb1-green.svg)  
+
+Así es como queda cuando se conecta al pin `D0`:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-14-pcb1-green.png)  
+
+Detalles de la conexión:
+
+(foto)
+
+Esta placa es muy cómoda y se puede conectar en cualquiera de los pines de la Alhambra-II. El inconveniente es que el PCB es muy estrecho y cuesta cortarlo. Podría ser una opción muy interesante si se hace un PCB industrial
+
+
 TODO
 
 # Conexión de más LEDs a la Alhambra-II
