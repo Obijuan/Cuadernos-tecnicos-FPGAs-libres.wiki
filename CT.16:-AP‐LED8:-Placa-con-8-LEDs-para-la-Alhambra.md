@@ -24,6 +24,7 @@
     * [Placa 1](#placa-1)  
     * [Placa 2](#placa-2)  
 * [Conexión de DOS LEDS a la Alhambra-II](#conexi%C3%B3n-de-dos-leds-a-la-alhambra-ii)  
+  * [Conexión en placa de prototipado](#conexi%C3%B3n-en-placa-de-prototipado)  
   
 # Introducción
 
