@@ -14,7 +14,7 @@
   * [Cable de wire-wrapping](#cable-de-wire-wrapping)  
   * [Herramienta de Wire-wrapping](#herramienta-de-wire-wrapping)  
   * [Resumen de enlaces](#resumen-de-enlaces)  
-* [Conexión de un LED a la Alhambra-II](#conexi%C3%B3n-de-un-led-a-la-alhambra-ii)  
+* [Conexión de UN LED a la Alhambra-II](#conexi%C3%B3n-de-un-led-a-la-alhambra-ii)  
   * [Ejemplo 1: Encender un LED indefinidamente](#ejemplo-1-encender-un-led-indefinidamente)  
   * [Conexión directa](#conexi%C3%B3n-directa)  
   * [Conexión con dos cables hembra-hembra](#conexi%C3%B3n-con-dos-cables-hembra-hembra)  
@@ -243,9 +243,11 @@ Así es como queda cuando se conecta al pin `D0`:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-17-pcb2-blue.svg)  
 
-# Conexión de más LEDs a la Alhambra-II
+# Conexión de DOS LEDs a la Alhambra-II
 
-# CONEXIÓN MANUAL en PROTOBOARD
+
+
+# Conexión de 8 LEDS a la Alhambra-II
 
 La opción más sencilla es usar una protoboard
 
@@ -255,5 +257,7 @@ La opción más sencilla es usar una protoboard
 
 # DISEÑA TU PROPIO PCB
 
-# PLACA AP-LED8-THT
+
+# La placa AP-LED8-THT
+
 
