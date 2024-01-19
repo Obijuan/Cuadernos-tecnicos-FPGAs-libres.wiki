@@ -23,7 +23,7 @@
   * [Soldando un LED en un PCB prototipo](#soldando-un-led-en-pcb-prototipo)  
     * [Placa 1](#placa-1)  
     * [Placa 2](#placa-2)  
-  * [Conexión de DOS LEDS a la Alhambra-II](#conexi%C3%B3n-de-dos-leds-a-la-alhambra-ii)  
+* [Conexión de DOS LEDS a la Alhambra-II](#conexi%C3%B3n-de-dos-leds-a-la-alhambra-ii)  
   
 # Introducción
 
