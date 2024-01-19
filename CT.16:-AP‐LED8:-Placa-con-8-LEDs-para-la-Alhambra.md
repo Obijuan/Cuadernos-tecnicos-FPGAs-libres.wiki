@@ -26,6 +26,7 @@
 * [Conexión de DOS LEDS a la Alhambra-II](#conexi%C3%B3n-de-dos-leds-a-la-alhambra-ii)  
   * [Conexión en placa de prototipado](#conexi%C3%B3n-en-placa-de-prototipado)  
   
+  
 # Introducción
 
 La placa Alhambra-II incluye 8 LEDs para hacer pruebas. Sin embargo, muchas veces necesitamos más LEDS para visualizar los números en binario o el estado de nuestros circuito
