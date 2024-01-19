@@ -241,9 +241,7 @@ En esta versión el PCB es más cuadrado, y el LED se sitúa a la derecha del co
 
 Así es como queda cuando se conecta al pin `D0`:
 
-
-
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-17-pcb2-blue.svg)  
 
 # Conexión de más LEDs a la Alhambra-II
 
