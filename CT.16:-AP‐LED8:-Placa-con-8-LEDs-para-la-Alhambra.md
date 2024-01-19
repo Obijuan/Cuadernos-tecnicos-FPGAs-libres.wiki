@@ -248,6 +248,16 @@ Esta placa es más fácil de cortar porque es más grande, y también es más f�
 
 # Conexión de DOS LEDs a la Alhambra-II
 
+Para conectar **2 LEDs** a la Alhambra-II, podemos usar lo mismo que hemos visto en el apartado anterior: conectar los leds directamente con cables, mediante protoboard, soldar a conectore de 3 vías, soldarlos en nuestro PCB prototipo...
+
+En este apartado documentaremos algunos de ellos, para tenerlos como referencia
+
+## Conexión en placa de prototipado
+
+TODO
+
+* Conexión de 2 LEDs separados en conectores
+* Conexión de 2 LEDs en PCB prototipo
 
 
 # Conexión de 8 LEDS a la Alhambra-II
