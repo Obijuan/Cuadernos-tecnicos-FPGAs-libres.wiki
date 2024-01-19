@@ -235,6 +235,12 @@ Esta placa es muy cómoda y se puede conectar en cualquiera de los pines de la A
 
 ### Placa 2
 
+En esta versión el PCB es más cuadrado, y el LED se sitúa a la derecha del conector (en vez de arriba):
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-13-pcb1-green.svg)  
+
+Así es como queda cuando se conecta al pin `D0`:
+
 
 
 TODO
