@@ -243,6 +243,8 @@ Así es como queda cuando se conecta al pin `D0`:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-17-pcb2-blue.svg)  
 
+Esta placa es más fácil de cortar porque es más grande, y también es más fácil de soldar el LED y las conexiones al conector hembra
+
 # Conexión de DOS LEDs a la Alhambra-II
 
 
