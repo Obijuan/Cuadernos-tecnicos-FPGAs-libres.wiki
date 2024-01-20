@@ -25,7 +25,8 @@
     * [Placa 1](#placa-1)  
     * [Placa 2](#placa-2)  
 * [Conexión de DOS LEDS a la Alhambra-II](#conexi%C3%B3n-de-dos-leds-a-la-alhambra-ii)  
-  * [Ejemplo 3: Encender DOS LEDS indefinidamente](#ejemplo-3-encender-dos-leds-indefinidamente)  
+  * [Ejemplo 3: Encender DOS LEDS indefinidamente](#ejemplo-3-encender-dos-leds-indefinidamente)   
+  * [Ejemplo 4: Secuencia de prueba en dos LEDs](#ejemplo-4-parpadeo-de-dos-leds)  
   * [Conexión en placa de prototipado](#conexi%C3%B3n-en-placa-de-prototipado)  
   
   
