@@ -16,6 +16,7 @@
   * [Resumen de enlaces](#resumen-de-enlaces)  
 * [Conexión de UN LED a la Alhambra-II](#conexi%C3%B3n-de-un-led-a-la-alhambra-ii)  
   * [Ejemplo 1: Encender un LED indefinidamente](#ejemplo-1-encender-un-led-indefinidamente)  
+  * [Ejemplo 2: Parpadear un LED](#ejemplo-2-parpadear-un-led)  
   * [Conexión directa](#conexi%C3%B3n-directa)  
   * [Conexión con dos cables hembra-hembra](#conexi%C3%B3n-con-dos-cables-hembra-hembra)  
   * [Conexión en protoboard](#conexi%C3%B3n-en-protoboard)  
