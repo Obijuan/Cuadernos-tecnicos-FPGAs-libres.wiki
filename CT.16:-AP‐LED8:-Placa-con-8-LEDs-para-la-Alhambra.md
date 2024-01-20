@@ -28,6 +28,7 @@
   * [Ejemplo 3: Encender DOS LEDS indefinidamente](#ejemplo-3-encender-dos-leds-indefinidamente)   
   * [Ejemplo 4: Secuencia de prueba en dos LEDs](#ejemplo-4-secuencia-de-prueba-en-dos-leds)  
   * [Conexión en placa de prototipado](#conexi%C3%B3n-en-placa-de-prototipado)  
+  * [Conexión en dos conectores hembra de 3 pines](#conexi%C3%B3n-en-dos-conectores-hembra-de-3-pines)  
   
   
 # Introducción
