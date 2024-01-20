@@ -263,6 +263,11 @@ Para conectar **2 LEDs** a la Alhambra-II, podemos usar lo mismo que hemos visto
 
 En este apartado documentaremos algunos de ellos, para tenerlos como referencia
 
+## Ejemplo 3: Encender DOS LEDs indefinidamente  
+
+## Ejemplo 4: Parpadeo de DOS LEDs  
+
+
 ## Conexión en placa de prototipado
 
 TODO
