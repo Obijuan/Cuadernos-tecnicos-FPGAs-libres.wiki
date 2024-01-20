@@ -275,6 +275,9 @@ Se utiliza el bloque **Copy** de 2 bits para obtener un bus de 2-bits a `1` que 
 
 ## Ejemplo 4: Secuencia de prueba en DOS LEDs
 
+Este circuito desplaza un bit a la derecha por los dos LEDs, lo que provoca el efecto de dos leds parpadeantes desfasados 180 grados. Pero tiene la ventaja de poderse usar para probar N leds. Se utilizan un **registro de desplazamiento a la derecha** (SR), de N bits
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-02-sequence.png)  
 
 ## Conexión en placa de prototipado
 
