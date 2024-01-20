@@ -265,6 +265,10 @@ Para conectar **2 LEDs** a la Alhambra-II, podemos usar lo mismo que hemos visto
 
 En este apartado documentaremos algunos de ellos, para tenerlos como referencia
 
+Este es el esquema genérico, común a todos los montajes:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-04-esquema.svg)  
+
 ## Ejemplo 3: Encender DOS LEDs indefinidamente  
 
 Este es el circuito de prueba para encender DOS LEDs indefinidamente. Por defecto se usan los pines `D0` y `D1`
@@ -291,6 +295,8 @@ El material que necesitamos es:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-03-protoboard.svg)  
 
 Este es el esquema del montaje
+
+
 
 TODO
 
