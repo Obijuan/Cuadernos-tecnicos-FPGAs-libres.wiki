@@ -304,7 +304,8 @@ En esta foto se muestra el **montaje real**, con los dos LEDs encendidos
 
 En este **vídeo** se muestra el sistema en funcionamiento, cuando se carga el **ejemplo 4**
 
-(Vídeo youtube)  
+[![Click to see the youtube video](http://img.youtube.com/vi/WBwxmuxlzcs/0.jpg)](https://www.youtube.com/watch?v=WBwxmuxlzcs)
+
 
 TODO
 
