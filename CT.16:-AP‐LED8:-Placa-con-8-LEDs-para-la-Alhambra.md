@@ -270,6 +270,8 @@ Este es el circuito de prueba para encender DOS LEDs indefinidamente. Por defect
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-01-ledon.png)  
 
+Se utiliza el bloque **Copy** de 2 bits para obtener un bus de 2-bits a `1` que se saca hacia los dos LEDs
+
 ## Ejemplo 4: Parpadeo de DOS LEDs  
 
 
