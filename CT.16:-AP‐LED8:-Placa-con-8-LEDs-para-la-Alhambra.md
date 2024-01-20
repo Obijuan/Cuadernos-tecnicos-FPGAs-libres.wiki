@@ -266,6 +266,10 @@ En este apartado documentaremos algunos de ellos, para tenerlos como referencia
 
 ## Ejemplo 3: Encender DOS LEDs indefinidamente  
 
+Este es el circuito de prueba para encender DOS LEDs indefinidamente. Por defecto se usan los pines `D0` y `D1`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-01-ledon.png)  
+
 ## Ejemplo 4: Parpadeo de DOS LEDs  
 
 
