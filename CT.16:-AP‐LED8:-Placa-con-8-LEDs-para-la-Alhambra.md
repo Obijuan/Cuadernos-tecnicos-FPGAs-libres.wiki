@@ -281,6 +281,17 @@ Este circuito desplaza un bit a la derecha por los dos LEDs, lo que provoca el e
 
 ## Conexión en placa de prototipado
 
+El material que necesitamos es:
+
+* 1 placa de prototipado (breadboard)
+* 3 cables dupont macho-hembra
+* 1 cable puente
+* 2 LEDs de 3mm
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-03-protoboard.svg)  
+
+Este es el esquema del montaje
+
 TODO
 
 * Conexión de 2 LEDs separados en conectores
