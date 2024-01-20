@@ -306,10 +306,10 @@ En este **vídeo** se muestra el sistema en funcionamiento, cuando se carga el *
 
 [![Click to see the youtube video](http://img.youtube.com/vi/WBwxmuxlzcs/0.jpg)](https://www.youtube.com/watch?v=WBwxmuxlzcs)
 
+## Conexión en dos conectores hembra de 3 pines  
 
 TODO
 
-* Conexión de 2 LEDs separados en conectores
 * Conexión de 2 LEDs en PCB prototipo
 
 
