@@ -154,6 +154,14 @@ Para probar el LED utilizamos un circuito en icestudio como el siguiente:
 
 Simplemente enviamos un `1` por el pin `D0`, por lo que el LED permanece encendido indefinidamente, siempre y cuando esté correctamente conectado
 
+## Ejemplo 2: Parpadear un LED
+
+Otra prueba clásica para un LED es hacerlo parpadear:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-18-ejemplo2.png)  
+
+El periodo de parpadeo de este ejemplo es de medio segundo (500ms). Se está utilizando el componente **Heart-ms** de la colección **iceHeart**
+
 ## Conexión directa
 
 Una forma muy sencilla de conectar un LED a la Alhambra II es pinchar la pata larga del LED (el positivo) al pin `Dx` de la Alhambra II (Por ejemplo el pin `D0`) y el otro pin se lleva al pin macho de GND. Esta conexión no es muy estable, pero sirve para hacer pruebas rápidas (por ejemplo comprobar si un LED está fundido o no)
