@@ -321,7 +321,7 @@ Cortamos las patas de los LEDs, cortamos el pin central del conector hembra, rea
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-08-conn-hembra.png)  
 
-Lo conectamos a la Alhambra-II para probarlo. En este ejemplo se han utilizado los pines `D0` y `D1` para encender ambos leds
+Lo conectamos a la **Alhambra-II** para probarlo. En este ejemplo se han utilizado los pines `D0` y `D1` para encender ambos LEDs
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-09-conn-hembra-alhambra.svg)  
 
