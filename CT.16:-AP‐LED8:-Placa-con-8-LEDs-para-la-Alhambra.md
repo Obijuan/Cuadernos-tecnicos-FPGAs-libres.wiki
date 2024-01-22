@@ -29,6 +29,7 @@
   * [Ejemplo 4: Secuencia de prueba en dos LEDs](#ejemplo-4-secuencia-de-prueba-en-dos-leds)  
   * [Conexión en placa de prototipado](#conexi%C3%B3n-en-placa-de-prototipado)  
   * [Conexión en dos conectores hembra de 3 pines](#conexi%C3%B3n-en-dos-conectores-hembra-de-3-pines)  
+  * [Conexión de 2 LEDs en PCB prototipo](#conexi%C3%B3n-de-2-leds-en-pcb-prototipo)  
   
   
 # Introducción
