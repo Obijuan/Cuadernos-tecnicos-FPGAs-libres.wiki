@@ -327,13 +327,8 @@ Lo conectamos a la **Alhambra-II** para probarlo. En este ejemplo se han utiliza
 
 En este **vídeo** lo vemos en acción. Ambos LEDs están parpadeando (usando el ejemplo 4):
 
-(Vídeo)  
+[![Click to see the youtube video](http://img.youtube.com/vi/sKWNgI6ovs4/0.jpg)](https://www.youtube.com/watch?v=sKWNgI6ovs4)
 
-
-
-
-
-TODO
 
 * Conexión de 2 LEDs en PCB prototipo
 
