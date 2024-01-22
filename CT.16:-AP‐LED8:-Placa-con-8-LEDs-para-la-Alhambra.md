@@ -332,6 +332,17 @@ En este **vídeo** lo vemos en acción. Ambos LEDs están parpadeando (usando el
 
 ## Conexión de 2 LEDs en PCB prototipo
 
+En esta opción construimos nuestra placa soldando los componentes en un **PCB de prototipado**, que previamente hemos **cortado** con una segueta de marquetería
+
+Soldamos los dos **LEDs de 3mm** y dos **conectores hembra de 2 pines**. Utilizamos los cables de wrapping para las conexiones
+
+* Foto: Placa. Arriba, abajo y perspectiva
+
+TODO
+
+
+* Foto: Placa conectada a la Alhambra-II. Dos leds encendidos y otra con ellos apagados
+* Video: Secuencia en los dos leds
 
 # Conexión de 8 LEDS a la Alhambra-II
 
