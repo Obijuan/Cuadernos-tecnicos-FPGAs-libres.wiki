@@ -317,7 +317,7 @@ Para el caso de 2 LEDs necesitamos los **2 conectores hembra de 3 pines** y los 
 
 Los **conectores hembra** los hemos cortado de la tira larga con unos alicates, y hemos limado la parte lateral
 
-Cortamos las patas de los LEDs, cortamos el pin central del conector hembra, realizamos las soldaduras y obtenemos nuestros LEDs **listos para conectarse**
+Cortamos las patas de los LEDs, cortamos el pin central del conector hembra, realizamos las soldaduras y obtenemos nuestros LEDs **listos para conectarse**. Hacemos unas muescas con el soldador para indicar la conexión a GND
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-08-conn-hembra.png)  
 
