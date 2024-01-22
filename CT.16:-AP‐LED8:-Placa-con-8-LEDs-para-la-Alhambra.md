@@ -329,8 +329,7 @@ En este **vídeo** lo vemos en acción. Ambos LEDs están parpadeando (usando el
 
 [![Click to see the youtube video](http://img.youtube.com/vi/sKWNgI6ovs4/0.jpg)](https://www.youtube.com/watch?v=sKWNgI6ovs4)
 
-
-* Conexión de 2 LEDs en PCB prototipo
+## Conexión de 2 LEDs en PCB prototipo
 
 
 # Conexión de 8 LEDS a la Alhambra-II
