@@ -309,15 +309,15 @@ En este **vídeo** se muestra el sistema en funcionamiento, cuando se carga el *
 
 ## Conexión en dos conectores hembra de 3 pines  
 
-Este proceso ya lo hemos visto en secciones anteriores. Pero ahora lo repetimos con 2 LEDs independientes. Lo que obtenemos son 2 LEDs discretos que podemos conectar de forma independiente a los pines que queramos. Y la cantidad de led que queramos
+Este proceso ya lo hemos visto en secciones anteriores. Pero ahora lo repetimos con **2 LEDs independientes**. Lo que obtenemos son 2 LEDs discretos que podemos conectar de forma independiente a los pines que queramos. Y la cantidad de LEDs que queramos
 
 Para el caso de 2 LEDs necesitamos los **2 conectores hembra de 3 pines** y los **2 LEDs**:
 
-(Dibujo 2 leds y dos conectores hembra ya cortados)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-07-conn-hembra-material.svg)  
 
-Los conectores hembra los hemos cortado de la tira larga con unos alicates, y hemos limado la parte lateral
+Los **conectores hembra** los hemos cortado de la tira larga con unos alicates, y hemos limado la parte lateral
 
-Cortamos las patas de los LEDs, cortamos el pin central del conector hembra, realizamos las soldaduras y obtenemos nuestros LEDs listos para conectarse
+Cortamos las patas de los LEDs, cortamos el pin central del conector hembra, realizamos las soldaduras y obtenemos nuestros LEDs **listos para conectarse**
 
 (Dibujo)  
 
