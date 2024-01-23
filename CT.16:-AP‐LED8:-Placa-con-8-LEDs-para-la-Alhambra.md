@@ -340,6 +340,8 @@ Soldamos los dos **LEDs de 3mm** en la cara superior y dos **conectores hembra d
 
 Esta es la placa conectada a los pines `D0` y `D1`, con los dos leds encendidos. En la foto de la derecha se ven los detalles de conexión (y los LEDS están apagados
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-11-pcb.svg)  
+
 * Foto: Placa conectada a la Alhambra-II. Dos leds encendidos y otra con ellos apagados
 
 En este **vídeo** lo vemos en acción. Ambos LEDs están parpadeando (usando el ejemplo 4):
