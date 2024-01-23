@@ -355,8 +355,7 @@ Por eso, para conectar 8 LEDS más fácilmente y **depurar** nuestro circuitos, 
 
 Este es el **esquema genérico**, común a todos los montajes:
 
-![]()  
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-01-esquema.svg)  
 
 ## Ejemplo 5: Encender 8 LEDs indefinidamente  
 
