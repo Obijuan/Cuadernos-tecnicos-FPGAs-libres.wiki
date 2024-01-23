@@ -30,6 +30,7 @@
   * [Conexión en placa de prototipado](#conexi%C3%B3n-en-placa-de-prototipado)  
   * [Conexión en dos conectores hembra de 3 pines](#conexi%C3%B3n-en-dos-conectores-hembra-de-3-pines)  
   * [Conexión de 2 LEDs en PCB prototipo](#conexi%C3%B3n-de-2-leds-en-pcb-prototipo)  
+* [Conexión de 8 LEDs la Alhambra-II](#conexi%C3%B3n-de-8-leds-a-la-alhambra-ii)  
   
   
 # Introducción
