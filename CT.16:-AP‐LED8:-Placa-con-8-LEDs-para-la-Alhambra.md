@@ -358,17 +358,22 @@ Este es el **esquema genérico**, común a todos los montajes:
 ![]()  
 
 
+## Ejemplo 5: Encender 8 LEDs indefinidamente  
 
+## Ejemplo 6: Secuencia: Movimiento de un bit a la derecha
+
+## Conexión en placa de prototipado
 
 La opción más sencilla es usar una protoboard
 
 * Inconvenientes: Difícil de utilizar entre proyectos
 
-# CONEXIONES SOLDADAS EN PLACA PROTOTIPO
-
-# DISEÑA TU PROPIO PCB
-
+## Conexión de 8 LEDs en PCB prototipo
 
 # La placa AP-LED8-THT
 
+* Diseña tu propio PCB
+* Diseño del PCB
+* Montaje de la placa
+* Probando la placa
 
