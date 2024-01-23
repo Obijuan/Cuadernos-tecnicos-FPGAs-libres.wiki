@@ -342,12 +342,9 @@ Esta es la placa conectada a los pines `D0` y `D1`, con los dos leds encendidos.
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-11-pcb.svg)  
 
-* Foto: Placa conectada a la Alhambra-II. Dos leds encendidos y otra con ellos apagados
-
 En este **vídeo** lo vemos en acción. Ambos LEDs están parpadeando (usando el ejemplo 4):
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
-
+[![Click to see the youtube video](http://img.youtube.com/vi/A4vqPbVHH2A/0.jpg)](https://www.youtube.com/watch?v=A4vqPbVHH2A)
 
 # Conexión de 8 LEDS a la Alhambra-II
 
