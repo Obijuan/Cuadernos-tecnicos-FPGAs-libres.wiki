@@ -360,7 +360,7 @@ Este es el **esquema genérico**, común a todos los montajes:
 
 ## Ejemplo 5: Encender 8 LEDs indefinidamente  
 
-Este es el circuito de prueba para encender 8 LEDs indefinidamente, conectados sos pines `D0`-`D7`. El ejemplo es similar al ejemplo 3, pero ahora el bloque **copy** es de 8 bits
+Este es el circuito de prueba para encender 8 LEDs indefinidamente, conectados en los pines `D0`-`D7`. Es similar al ejemplo 3, pero ahora el bloque **copy** es de **8 bits**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-02-ledon.png)  
 
