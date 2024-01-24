@@ -365,14 +365,19 @@ Este es el circuito de prueba para encender 8 LEDs indefinidamente, conectados e
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-02-ledon.png)  
 
-
 ## Ejemplo 6: Secuencia: Movimiento de un bit a la derecha
+
+Este circuito desplaza un bit a la derecha por los 8 LEDs. Cuando el bit llega a la derecha, comienza de nuevo por la izquierda. El movimiento se realiza a velocidad constante. Se utilizan un **registro de desplazamiento a la derecha** (SR), de **8 bits**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-02-sequence.png)  
+
 
 ## Conexión en placa de prototipado
 
 La opción más sencilla es usar una protoboard
 
 * Inconvenientes: Difícil de utilizar entre proyectos
+
 
 ## Conexión de 8 LEDs en PCB prototipo
 
