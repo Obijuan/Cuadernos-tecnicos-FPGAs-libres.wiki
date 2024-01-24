@@ -31,6 +31,7 @@
   * [Conexión en dos conectores hembra de 3 pines](#conexi%C3%B3n-en-dos-conectores-hembra-de-3-pines)  
   * [Conexión de 2 LEDs en PCB prototipo](#conexi%C3%B3n-de-2-leds-en-pcb-prototipo)  
 * [Conexión de 8 LEDs la Alhambra-II](#conexi%C3%B3n-de-8-leds-a-la-alhambra-ii)  
+  * [Ejemplo 5: Encender 8 LEDs indefinidamente](#ejemplo-5-encender-8-leds-indefinidamente)  
   
   
 # Introducción
@@ -358,6 +359,11 @@ Este es el **esquema genérico**, común a todos los montajes:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-01-esquema.svg)  
 
 ## Ejemplo 5: Encender 8 LEDs indefinidamente  
+
+Este es el circuito de prueba para encender 8 LEDs indefinidamente, conectados sos pines `D0`-`D7`. El ejemplo es similar al ejemplo 3, pero ahora el bloque **copy** es de 8 bits
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-01-ledon.png)  
+
 
 ## Ejemplo 6: Secuencia: Movimiento de un bit a la derecha
 
