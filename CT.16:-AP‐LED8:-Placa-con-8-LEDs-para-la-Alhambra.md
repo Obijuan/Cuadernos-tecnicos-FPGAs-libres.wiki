@@ -372,8 +372,30 @@ Este circuito **desplaza un bit a la derecha** por los **8 LEDs**. Cuando el bit
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-03-sequence.png)  
 
-
 ## Conexión en placa de prototipado
+
+El material que necesitamos es:
+
+* 1 placa de prototipado (breadboard)
+* 9 cables dupont macho-hembra
+* 7 cables puente cortos (separación de 200 mils (5mm))
+* 8 LEDs de 3mm
+
+TODO
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-03-protoboard.svg)  
+
+Este es el esquema del montaje
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-05-esquema-protoboard.svg)  
+
+En esta foto se muestra el **montaje real**, con los dos LEDs encendidos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-06-protoboard.png)  
+
+En este **vídeo** se muestra el sistema en funcionamiento, cuando se carga el **ejemplo 4**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/WBwxmuxlzcs/0.jpg)](https://www.youtube.com/watch?v=WBwxmuxlzcs)
 
 La opción más sencilla es usar una protoboard
 
