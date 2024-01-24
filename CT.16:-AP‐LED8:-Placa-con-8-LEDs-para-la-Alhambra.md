@@ -32,6 +32,7 @@
   * [Conexión de 2 LEDs en PCB prototipo](#conexi%C3%B3n-de-2-leds-en-pcb-prototipo)  
 * [Conexión de 8 LEDs la Alhambra-II](#conexi%C3%B3n-de-8-leds-a-la-alhambra-ii)  
   * [Ejemplo 5: Encender 8 LEDs indefinidamente](#ejemplo-5-encender-8-leds-indefinidamente)  
+  * [Ejemplo 6: Secuencia: Movimiento de un bit a la derecha](#ejemplo-6-secuencia-movimiento-de-un-bit-a-la-derecha)  
   
   
 # Introducción
