@@ -33,6 +33,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 | Numero  |  Título |
 |---|-----------------------------------------------|
 | 16 | [AP‐LED8: Placa con 8 LEDs para la Alhambra](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-AP%E2%80%90LED8:-Placa-con-8-LEDs-para-la-Alhambra) |      
+| 17 | [Periféricos PMOD](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT17:-Perif%C3%A9ricos-PMOD)  |  
 |   | [Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Fundamentos.-Sistema-Unario) |  
 |   | [Transmisión serie](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Transmisi%C3%B3n-serie-(TX)) |  
 |   | [Captura y visualización de señales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Captura-y-visualizaci%C3%B3n-de-se%C3%B1ales)  
