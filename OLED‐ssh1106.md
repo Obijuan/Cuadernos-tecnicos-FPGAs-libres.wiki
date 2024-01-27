@@ -90,8 +90,23 @@ Al apretar el pulsador `SW2` se transfiere la imagen a la pantalla OLED, y apare
 
 Ahora pulsador `SW1` para que se dibuje la línea en la memoria externa, y nuevamente `SW2` para transferir esa memoria al OLED. Este es el resultado: la línea se ha dibujado!
 
-(Foto)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-27-Ex01-test4.png)  
 
- 
+Este ejemplo de Demócrito ha funciona perfectamente, y será mi base de estudio para construir un controlador de la OLED desde 0, usando la conexión SPI
+
+### Cambiando el cableado
+
+Ahora que está funcionando, voy a cambiar el cableado para que sea más fácil el montaje. Voy a hacer que se pueda conectar con un fajo de 7 conectores macho-hembra. La conexión la voy a hacer a partir del pin D8 (D8-D12), para dejar libreos los pnes D0-D7 para poder conectar en ellos la AP-LED8 o cualquier otro periférico PMOD
+
+|                | 6   | 5 | 4 | 3 | 2 | 1 | 0 |
+|----------------|-----|---|---|---|---|---|---|
+| Señales OLED   | GND |VCC|CLK|MOS|RES|DC |CS |
+| Pines Alhambra | GND |VCC|D12|D11|D10|D9 |D8 |
+
+El pin D13 todavía queda libre para conectar otro periférico (un led?)
+
+
+
+
 
 
