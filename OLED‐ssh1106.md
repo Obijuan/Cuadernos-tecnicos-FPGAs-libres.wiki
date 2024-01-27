@@ -123,10 +123,21 @@ Cambiamos el cableado a los nuevos cables (comprados en BricoGeek también):
 
 También he conectado la AP-LED8 para mostrar que queda espacio libre
 
+### PCB Prototipo
+
+Para que el conexionado sea más rápido, y no tener que estar con la protoboard, conectando y desconectando cables, he creado este PCB prototipo para conectar la pantalla OLED
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-27-Ex02-test5.png)   
+
+Está probado y funciona bien!! Ha funcionado perfectamente el ejemplo de Demócrito
+
+### Experimento 3: Probando el reset
+
 TODO
 
-* Comprobar dimensiones para conectar OLED en D8-D12
-* PCB prototipo para enchufar la OLED!
+* Eliminar la parte de la línea
+* Conectar el pulsador Reset  
+
 
 
 
