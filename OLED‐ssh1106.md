@@ -76,4 +76,22 @@ Y quí se ven más detalles de las conexiones con los pines:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-27-alhambra-ii-02.png)  
 
+Este es el circuito de prueba de Demócrito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-27-Ex01-test1.png)  
+
+Lo cargamos en la Alhambra y lo probamos. Nada más conectarlo aparece "Ruido" en la pantalla. Esto es lo esperado, como indica Demócrito
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-27-Ex01-test2.png) 
+
+Al apretar el pulsador `SW2` se transfiere la imagen a la pantalla OLED, y aparecen 4 puntos en las 4 esquinas de la OLED, tal cual indica demócrito en su documentación
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-27-Ex01-test3.png)  
+
+Ahora pulsador `SW1` para que se dibuje la línea en la memoria externa, y nuevamente `SW2` para transferir esa memoria al OLED. Este es el resultado: la línea se ha dibujado!
+
+(Foto)
+
+ 
+
 
