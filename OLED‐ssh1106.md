@@ -94,7 +94,7 @@ Ahora pulsador `SW1` para que se dibuje la línea en la memoria externa, y nueva
 
 Este ejemplo de Demócrito ha funciona perfectamente, y será mi base de estudio para construir un controlador de la OLED desde 0, usando la conexión SPI
 
-### Cambiando el cableado
+### Experimento 2: Cambiando el cableado
 
 Ahora que está funcionando, voy a cambiar el cableado para que sea más fácil el montaje. Voy a hacer que se pueda conectar con un fajo de 7 conectores macho-hembra. La conexión la voy a hacer a partir del pin D8 (D8-D12), para dejar libreos los pnes D0-D7 para poder conectar en ellos la AP-LED8 o cualquier otro periférico PMOD
 
@@ -105,7 +105,21 @@ Ahora que está funcionando, voy a cambiar el cableado para que sea más fácil 
 
 El pin D13 todavía queda libre para conectar otro periférico (un led?)
 
+El nuevo circuito de Icestudio es este: 
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-27-Ex02-test1.png)  
+
+Se han cambiado los pines a los nuevos. Se ha añaido el pin `RES` que siempre se pone a 1 y se han añadido etiquetas para que el diseño sea más legible. También se han eliminado los pines `NC` que había
+
+Este nuevo circuito funciona perfectamente. Este es el recableado y el resultado de las pruebas:
+
+(Fotos)  
+
+
+TODO
+* Cambiar a cables unidos, para mejorar el conexionado
+* Comprobar dimensiones para conectar OLED en D8-D12
+* PCB prototipo para enchufar la OLED!
 
 
 
