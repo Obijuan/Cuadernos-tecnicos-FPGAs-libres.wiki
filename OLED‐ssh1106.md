@@ -113,8 +113,11 @@ Se han cambiado los pines a los nuevos. Se ha añaido el pin `RES` que siempre s
 
 Este nuevo circuito funciona perfectamente. Este es el recableado y el resultado de las pruebas:
 
-(Fotos)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-27-Ex02-test2.png)  
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-27-Ex02-test3.png)  
+
+Cambiamos el cableado a los nuevos cables (comprados en BricoGeek también):
 
 TODO
 * Cambiar a cables unidos, para mejorar el conexionado
