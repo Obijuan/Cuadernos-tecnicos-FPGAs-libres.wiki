@@ -56,4 +56,8 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 |   | Procesador SAP |
 |   | Intel 4004  |
 
+## LOGs de desarrollo
 
+| Título | Descripción |
+|--------|-------------|
+| [Memoria Flash Serie por SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Memoria-Flash-Serie-por-SPI)  | Trabajos preliminares para el cuaderno técnico 15 |  
