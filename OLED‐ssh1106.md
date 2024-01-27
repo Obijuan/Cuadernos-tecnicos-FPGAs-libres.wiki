@@ -119,8 +119,12 @@ Este nuevo circuito funciona perfectamente. Este es el recableado y el resultado
 
 Cambiamos el cableado a los nuevos cables (comprados en BricoGeek también):
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-27-Ex02-test4.png)  
+
+También he conectado la AP-LED8 para mostrar que queda espacio libre
+
 TODO
-* Cambiar a cables unidos, para mejorar el conexionado
+
 * Comprobar dimensiones para conectar OLED en D8-D12
 * PCB prototipo para enchufar la OLED!
 
