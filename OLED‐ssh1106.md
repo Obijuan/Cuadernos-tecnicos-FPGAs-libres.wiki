@@ -204,6 +204,10 @@ Este es el resultado del **lamp test**:
 
 ¡Funciona! Comando controlado
 
+### Experimento 8: Lamp test ON/OFF
+
+
+
 TODO
 
 
