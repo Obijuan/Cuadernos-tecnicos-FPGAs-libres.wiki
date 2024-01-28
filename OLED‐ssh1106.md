@@ -172,13 +172,40 @@ Cuando se enciende la pantalla, por defecto lo que muestra es "ruido". La memori
 
 ### Experimento 5: Encender/apagar la pantalla
 
+En este experimento enviamos el comando **0xAF** para encender el Display al apretar el pulsador SW1. Al apretar el pulsador SW2 se envía el comando **0xAE** para apagarlo
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-28-Ex05-circuito-on-off.png)  
 
+Funciona bien. Aunque he detectado que a veces el OLED no se inicializa bien. Tal vez convenga tener un pulsador externo para hacer reset del OLED
+
+### Experimento 6: Encender/apagar pantalla. Refactorización
+
+Para ir poco a poco ampliando el circuito, voy a encapsular el controlador actual en un nuevo bloque. El envío de los comandos de ON y OFF lo voy a hacer a través de un bus
+
+Además he añadido el botón externo de reset, para llevar la OLED al estado original
+
+Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-28-Ex06-circuito-on-off.png)  
+
+Funciona perfectamente
+
+### Experimento 7: Lamp test: Encendido de todos los píxeles
+
+El comando **set entire display** (0xA5) activa todos los píxeles del display (no afecta al contenido de la RAM). El comando 0xA4 vuelve al modo normal (para mostrar lo que hay en la RAM)
+
+En este circuito el pulsador SW1 enciende la pantalla, y el pulsador SW2 enciende todos los LEDs:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-28-Ex07-lamp-test.png)  
+
+Este es el resultado del **lamp test**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-28-Ex07-lamp-test-2.png)  
+
+¡Funciona! Comando controlado
 
 TODO
 
-* Eliminar la parte de la línea
-* Conectar el pulsador Reset  
 
 
 
