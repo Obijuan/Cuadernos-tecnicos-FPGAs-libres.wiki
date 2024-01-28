@@ -131,7 +131,43 @@ Para que el conexionado sea más rápido, y no tener que estar con la protoboard
 
 Está probado y funciona bien!! Ha funcionado perfectamente el ejemplo de Demócrito
 
+## Domingo, 2024-01-28
+
 ### Experimento 3: Probando el reset
+
+Vamos a probar la pata del reset, a ver qué pasa. El reset es activo a nivel bajo: cuando `RES` es 0, se hace el reset y todos los registros internos se inicializan. La situación normal es `RES' igual a 1
+
+Usamos este circuito simplificado. Se ha aliminado la parte de dibujar la línea. Con el pulsador `SW1` se dibujan los 4 puntos en las esquinas, y al apretar `SW2` se hace el reset de la pantalla
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-28-Ex03-circuit.png)  
+
+Este es el estado cuando arrancamos la placa y pulsamos `SW1`:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-28-Ex03-test1.png)  
+
+Al apretar el botón de RESET la pantalla se apaga. Para que vuelva a arrancar hay que hacer un reset de la FPGA, pulsar `SW1` y la pantalla se vuelve a encender mostrando los 4 puntos
+
+### Experimento 4: Comando para encender la OLED
+
+En la hoja de datos, a partir de la página 19 se describen los comandos de la pantalla OLED. En la página 23 se describe el comando **DISPLAY ON/OFF**  
+
+Se indica que por defecto, al arrancar, la pantalla está APAGADA. Para encenderla hay que enviar el comando **0xAF**. Este es el objetivo de esta prueba: un circuito que envíe por el SPI el **comando 0xAF** para encender la pantalla
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-28-Ex04-circuito.png)  
+
+Hay que enviar dos cosas, por un lado el dato/comando de 8 bits (0xAF en este caso). Por otro lado el bit DC que indica si es un dato o un comando. En nuestro caso un 0 porque es un comando. Al apretarse el pulsador SW1 se captura el dato y se envía. En paralelo se captura el valor de dc. Según el cronograma, este valor lo captura la OLED tras la recepción del dato. Por eso hay que capturarlo al comienzo
+
+El resultado de las pruebas es que efectivamente al apretar `SW1` se enciende el LED. Y al darle a `SW2` se hace reset (y se apaga la pantalla)  
+
+¡¡Funciona!!!. Ya tenemos un controlador básico de bajo nivel, que envía un comando/dato a la pantalla OLED
+Cuando se enciende la pantalla, por defecto lo que muestra es "ruido". La memoria contiene cualquier cosas, y se muestra:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-28-Ex04-test1.png)  
+
+### Experimento 5: Encender/apagar la pantalla
+
+
+
 
 TODO
 
