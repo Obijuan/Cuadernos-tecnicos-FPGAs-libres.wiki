@@ -206,7 +206,13 @@ Este es el resultado del **lamp test**:
 
 ### Experimento 8: Lamp test ON/OFF
 
+En este experimento se usa el pulsador `SW1` para encender la pantalla. A continuación se entra en un bucle en el que cambia de estado con cada pulsación de `SW1`: Primero se activa el modo lamp-test y a continuación se desactiva
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-28-Ex08-lamp-test-on-off.png)  
+
+El comando para desactivar el lamp-test es **0xA4**
+
+### Experimento 9: Escritura de datos
 
 TODO
 
