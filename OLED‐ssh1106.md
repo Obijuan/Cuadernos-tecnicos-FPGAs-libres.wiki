@@ -250,6 +250,20 @@ Conclusiones del experimento:
 * Como parte del proceso de inicialización hay que activar la pantalla y hacer un flip-y
 * Necesitamos encontrar cómo hacer un flix para que el origen se sitúe en la esquina superior izquierda
 
+### Experimento 11: Inicialización y escritura de valores
+
+El comando para hacer flip-x es el 0xA1, y para volver al estado inicial el 0xA0. Sin embargo este comando no afecta al render de la OLED actual por lo que al aplicarlo no vemos ningún cambio en la pantalla. Lo que ha hecho flip-x es el cursor: la posición actual donde se van a escribir nuevos datos
+
+En este experimento hay que apretar 3 veces el pulsador `SW1` para realizar la inicialización del LED. Tras ello, el origen ya está en la esquina superior izquierda. A continuación se entra en la fase de escritura de datos. Hay que apretar otras 3 veces más para obtener la primera barra vertical (0xFF)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-29-Ex11-data-1.png)  
+
+Este es el resultado. Se ha apretado SW1 muchas veces para realizar la escribura de 16 barras verticales de 8 píxeles. Se ve que aparecen ahora en la posición correcta: Esquina superior izquierda
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-29-Ex11-data-2.png)  
+
+### Experimento 12: Selección de página
+
 
 
 
