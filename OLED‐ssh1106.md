@@ -322,7 +322,27 @@ Efectivamente en el Circuito de demócrito, cada vez que se accede a una página
 * 02: Establecer el nibble bajo de la columna a 2
 * 10: Establecer el nibble alto de la columna a 0 
 
-### TODO
+### Experimento 16: Inicialización automática
 
+En este experimento vamos a hacer que la pantalla se inicialice automáticamente, sin esperar a pulsar SW1... Para ello hay que leer los tiempos en la hoja de datos
+
+En la página 44 aparece el timming del reset. Debe permanecer al menos 10µs a nivel bajo. Luego estar 1µs hasta que se completa el reset.
+En la página 32 se indica el proceso completo de inicialización del display. Tras el comando 0xAF hay que esperar al menos 100ms antes de poder enviar datos al display... El CLS se hace antes de encender el display
+
+Para generar un retraso de 10µs hay que esperar 120 ciclos de reloj
+
+ciclos = 10µs * 12Mhz = 120
+
+Necesitamos un contador de 7 bits: nos genera un retraso de 128 ciclos
+
+Por los experimentos hecho, además hay que esperar un cierto tiempo (estoy usando 100ms) antes de hacer el reset. Es necesario para que funcione cuando se enchufa al USB, y por tanto el LCD tiene que arrancar... antes de hacerle el reset damos un poco de tiempo
+
+Este es el circuito que empíricamente ha funcionado bien:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-29-Ex16-data-1.png)  
+
+Ahora, al conectar la placa, se envía el reset, se inicializa el display, y queda a la espera de pulsar `SW1`. Con cada pulsación se escribe el valor 0xFF que provoca la aparición de 8 píxeles verticales en el origen, con auto-incremento. Al darle más veces al `SW1` se escribe la barra en las posiciones siguientes...
+
+Funciona muy bien!!! Todo listo para implementar rutinas de CLS!
 
 
