@@ -314,6 +314,14 @@ He reducido la configuración inicial el ejemplo de Demócrito a lo mínimo: inv
 
 La conclusión que saco es que no hay ningún comando de configuración especial...
 
+**SOLUCIONADO!!!**
+
+Efectivamente en el Circuito de demócrito, cada vez que se accede a una página nueva hay que enviar 3 bytes:
+
+* Bx: donde x es la página (0-7)
+* 02: Establecer el nibble bajo de la columna a 2
+* 10: Establecer el nibble alto de la columna a 0 
+
 ### TODO
 
 
