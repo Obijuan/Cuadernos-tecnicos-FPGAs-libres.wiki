@@ -264,7 +264,17 @@ Este es el resultado. Se ha apretado SW1 muchas veces para realizar la escribura
 
 ### Experimento 12: Selección de página
 
+La memoria de video está dividida en 8 bancos de 8 líneas cada uno. Eso nos da las 64 líneas de altura. Por defecto está seleccionado el Banco 0, que incluye las primeras 8 líneas. Mediante el comando 0xBN, donde N = 0...7 es el número de banco. En este ejemplo se selecciona el banco 1 (0xB1). Las escrituras de datos se hacen, por tanto, en ese banco:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-29-Ex12-data-1.png)  
+
+Este es el resultado. Ahora vemos que los valores introducidos aparecen 8 líneas por debajo del ejemplo anterior:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-29-Ex12-data-2.png)  
+
+Cambiando en el circuito de pruebas el valor del banco: Comandos 0xB0, 0xB1...0xB7 ... vemos cómo efectivamente se cambian las líneas donde escribir los datos
+
+### Experimento 13: Selección de columna
 
 
 
