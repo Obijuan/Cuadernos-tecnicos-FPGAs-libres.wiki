@@ -276,5 +276,37 @@ Cambiando en el circuito de pruebas el valor del banco: Comandos 0xB0, 0xB1...0x
 
 ### Experimento 13: Selección de columna
 
+El comando Set-LCOL (0x0N) permite establecer el valor de los 4 bites de menor peso del registro de columnas (N es la posicion). El comando Set-HCOL (0x1N) establece los 4 bits de mayor peso
+
+En este experimento estableemos el valor de la columna a 0x0F, de manera que se escribe a partir de la posición 15
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-29-Ex13-data-1.png)  
+
+Vemos el resultado:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-29-Ex13-data-2.png)  
+
+Efectivamente se empieza a escribir en una posición situada más a la derecha... PERO no es exactamente la posición 15 en la pantalla. En la pantalla empieza en el pixe 13 (empezando desde el 0). Es debido a que las posiciones 0 y 1, por una razón que todavía desconozco, NO APARECEN en la pantalla. La zona visible empieza a partir de la posición 2 (contando desde 0). Es decir, hay 2 píxeles en la zona de la izquierda que no son visibles
+
+Esto en principio podría tener algo que ver con la inicialización. Hay que configurar algo... pero vete tú a saber qué... Esto lo estudiaré más adelante
+
+### Experimento 14: Inicialización Manual
+
+En este experimeto, al apretar `SW1` se realiza la inicialización completa:
+* Encender oled
+* Flip-y
+* Flip-x
+* Establecer la x=2 como inicio (ya que es lo que se ve en la pantalla...)
+
+Una vez terminada la iniciación, el LED0 se enciende. A partir de ahí, si pulsamos SW1 se imprimirá en la pantalla el valor 0xFF (líneas verticales de 8 bits)
+
+Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-29-Ex14-data-1.png)  
+
+Lo probamos y funciona según lo esperado. Primera pulsación: inicialización. Segunda pulsación aparece una `|` en la primer posición (que en realidad es la 2 por motivos desconocidos...)
+
+### TODO
+
 
 
