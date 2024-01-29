@@ -212,10 +212,43 @@ En este experimento se usa el pulsador `SW1` para encender la pantalla. A contin
 
 El comando para desactivar el lamp-test es **0xA4**
 
+## Lunes, 2024-01-29
+
 ### Experimento 9: Escritura de datos
 
-TODO
+Para escribir datos en la memoria de video de la OLED, y que se muestre algo en pantalla hay que poner la señal `dc` a 1. En este experimento hacemos un circuito que enciende la pantalla al pulsar `SW1` (envío del comando 0xAF). En las sucesivas pulsaciones de `SW1` lo que se envía a la OLED es el dato 0xFF, para ver qué ocurre...
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-29-Ex09-data-1.png)  
+
+En la tercera pulsación de `SW1` (tras el encendido de la pantalla) aparece una línea vertical de 8 píxeles encendiddos en la esquina inferior derecha. Si continuamos apretando `SW1` aparecen más líneas, que se desplazan de izquierda a derecha, en la parte inferior. En esta imagen vemos lo que ha ocurrido cuando tenemos 16 líneas:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-29-Ex09-data-2.png)   
+
+Las conclusiones de este experimento son las siguientes:
+
+* El origen está en la esquina inferior derecha
+* Con cada escritura de un valor se auto-incrementa la posición actual, que pasa a la siguiente hacia la izquierda
+* Las dos pulsaciones primeras escribien en dos posiciones NO VISIBLES. La tercera ya sí se corresponde con el origen
+* Si escribimos más de 128 valores, vemos que sólo se rellena la línea inferior de 8 píxeles de alto. NO al resto de la memoria
+
+Hay que leer la hoja de datos para obtener más información
+
+### Experimento 10: Flip vertical (y)  
+
+Leyendo el datasheet de la OLED vemos que existen un comando: 0xC8 que cambia el renderizado de la OLED de forma que se hace un flip del eje y. Con el comando 0xC0 se vuelve al modo original
+
+Lo probamos con este circuito que inicialmente activa la OLED y luego envía consecutivamente los comandos 0xC8 y 0xC0 alternativamente con cada pulsación de `SW1`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-29-Ex10-data-1.png)  
+
+En las imágenes es difícil ver el flip, pero en directo se ve perfectamente cómo cambia:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-29-Ex10-data-2.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-29-Ex10-data-3.png)  
+
+Conclusiones del experimento:
+* Como parte del proceso de inicialización hay que activar la pantalla y hacer un flip-y
+* Necesitamos encontrar cómo hacer un flix para que el origen se sitúe en la esquina superior izquierda
 
 
 
