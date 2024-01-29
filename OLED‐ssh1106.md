@@ -306,6 +306,14 @@ Este es el circuito:
 
 Lo probamos y funciona según lo esperado. Primera pulsación: inicialización. Segunda pulsación aparece una `|` en la primer posición (que en realidad es la 2 por motivos desconocidos...)
 
+### Experimento 15: Pruebas de configuración
+
+He reducido la configuración inicial el ejemplo de Demócrito a lo mínimo: inversion eje x, inversion eje y, y activar la pantalla.... El ejemplo sigue funcionando con normalidad... Entiendo que el circuito de Demócrito tiene en cuenta que lo que se dibuja en la pantalla es desde la dirección 02 (columna 2)...
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-29-Ex15-data-1.png)   
+
+La conclusión que saco es que no hay ningún comando de configuración especial...
+
 ### TODO
 
 
