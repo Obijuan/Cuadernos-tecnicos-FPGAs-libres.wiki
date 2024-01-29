@@ -345,4 +345,8 @@ Ahora, al conectar la placa, se envía el reset, se inicializa el display, y que
 
 Funciona muy bien!!! Todo listo para implementar rutinas de CLS!
 
+### Experimento 17: Encapsulación!
+
+Toda la inicialización y preparación del display lo metemos en un bloque. Una vez acabado este proceso, se invoca al proceso de usuario, que escribe una serie de valores en el primer banco...
+
 
