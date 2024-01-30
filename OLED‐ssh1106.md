@@ -369,4 +369,16 @@ Ahora podemos crear patrones en la página 0:
 
 ### Experimento 19: Escribir dos valores con SW1 y SW2 en otra página
 
-Ahora hay que hacer lo mismo, pero primero cambiamos de página. Esto nos permitirá probar que el envío de comandos funciona desde este nivel superior. 
+Ahora hay que hacer lo mismo, pero primero cambiamos de página. Esto nos permitirá probar que el envío de comandos funciona desde este nivel superior
+
+Para facilitar las cosas vamos a hacerlo a través de un bus de 9-bits. Los 8 de mayor peso llevan el dato, y el de menor peso indica si se trata de un dato o un comando.
+
+Cuando se termina la inicialización del OLED (init_done) se envía el comando 0xB1 para situarse en la página 1. Al apretar SW1 ó SW2 se envían los dos valores de prueba.  El comando 0xB1 lo construimos a partir de sus nibbles. Uno es fijo: 0xB y el otro indica la página, que en este ejemplo es la 1. Se puede poner cualquier valor entre 0-7
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-30-Ex19-data-1.png)  
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-30-Ex19-data-2.png)  
+
+### Experimento 20:  
