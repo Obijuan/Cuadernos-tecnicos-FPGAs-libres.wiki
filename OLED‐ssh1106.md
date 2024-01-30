@@ -381,4 +381,17 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-30-Ex19-data-2.png)  
 
-### Experimento 20:  
+### Experimento 20: Escribir varios valores en una página
+
+El circuito se va complicando. Lo primero que hacemos es pasar a un bus de 10 bits. Ahora lleva los 9 bits del comando/data más el bit de transmisión para arrancar el SPI
+
+El sistema lo controla un autómata que primero envía la página, luego envía la columna y por último activa una máquina de contar de 128 (7 bits) para enviar el patron 0x81 a todas las posiciones de la página seleccionada
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-30-Ex20-data-1.png)  
+
+En el LCD vemos este patrón en la página 1:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-30-Ex20-data-2.png)  
+
+
+
