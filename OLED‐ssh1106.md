@@ -345,8 +345,28 @@ Ahora, al conectar la placa, se envía el reset, se inicializa el display, y que
 
 Funciona muy bien!!! Todo listo para implementar rutinas de CLS!
 
+## Martes, 2024-01-30
+
 ### Experimento 17: Encapsulación!
 
 Toda la inicialización y preparación del display lo metemos en un bloque. Una vez acabado este proceso, se invoca al proceso de usuario, que escribe una serie de valores en el primer banco...
 
+Este es el nuevo circuito:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-30-Ex17-data-1.png)  
+
+¡Queda super simplificado!
+
+### Experimento 18: Escribir dos valores con SW1 y SW2
+
+En este experimeto se imprimen dos valores diferentes: 0x55 y 0xAA con las teclas SW1 y SW2 respectivamente
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-30-Ex18-data-1.png)  
+
+Ahora podemos crear patrones en la página 0:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-30-Ex18-data-2.png)  
+
+### Experimento 19: Escribir dos valores con SW1 y SW2 en otra página
+
+Ahora hay que hacer lo mismo, pero primero cambiamos de página. Esto nos permitirá probar que el envío de comandos funciona desde este nivel superior. 
