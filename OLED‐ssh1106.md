@@ -408,3 +408,15 @@ Esto es lo que aparece en la pantalla:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-30-Ex21-data-2.png)  
 
 ### Experimento 22: Dibujo de Patrones
+
+Partimos del circuito anterior. Ahora cambiamos el valor a imprimir en la pantalla (`valor1`). En vez de ser un valor constante para todas las posiciones de la pantalla, varía según la columna y la página. Se consiguen patrones muy interesantes. Uno muy chulo es si simplemente imprimimos en cada página el valor de la columna.. sale un patrón que recuerda a un fractal...
+
+En este circuito se utilizan multiplexores como instrucciones `IF` para dibujar un marcho. Si la página es la 0, se dibuja un pixel superior (para que se cree una línea horizontal de 128 píxeles). Si la página es la último, el valor es un pixel inferior (línea horizontal). Si la columna es 0, se dibua una barra vertical y si la columna es 127 se dibuja otra barra vertical. En el resto de casos se imprime 0 para borrar esa posición. El resultado es que sale un marco... ¡Mola!
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-30-Ex22-data-1.png)  
+
+Este es el resultado del marco:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-30-Ex22-data-2.png)  
+
+
