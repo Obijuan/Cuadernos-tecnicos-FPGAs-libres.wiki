@@ -395,5 +395,16 @@ En el LCD vemos este patrón en la página 1:
 
 ### Experimento 21: Relleno de varias páginas
 
+Este circuito es más complicado. Habrá que modularizarlo poco a poco para que se pueda entender mejor y expandir
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-30-Ex21-data-1.png)  
 
+La idea es que hay un autómata que activa una máquina de contar de 0 a 7, que cuenta páginas. Por cada página el autómata envía el comando `page` seguido de `coll` y `colh` para situar el cursor al comienzo y luego imprime 128 caracteres
+
+Según el `valor1` establecido, saldrán diferentes patrones, como borrar la pantalla, líneas horizontales, pantalla rellena...
+
+Esto es lo que aparece en la pantalla:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-30-Ex21-data-2.png)  
+
+### Experimento 22: Dibujo de Patrones
