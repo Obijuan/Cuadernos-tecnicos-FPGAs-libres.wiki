@@ -393,5 +393,7 @@ En el LCD vemos este patrón en la página 1:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-30-Ex20-data-2.png)  
 
+### Experimento 21: Relleno de varias páginas
+
 
 
