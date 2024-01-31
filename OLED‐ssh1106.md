@@ -435,4 +435,14 @@ En el ejemplo se imprime 2 valores consecutivos al apretar el pulsador SW1, y ot
 
 Como son bloques "andamio", no voy a crear imagen SVG... lo dejo para más adelante
 
-### Experimento 24: 
+### Experimento 24: Bloque de escritura de página
+
+Ya está encapsulado en un bloque el circuito para rellenar una página entera. Una de las salidas es la columna actual (col). Sirve para que el valor a introducir de relleno sea función de la x, y crear así patrones interesantes. En este circuito se introduce un valor fijo
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-31-Ex24-data-1.png)  
+
+El bloque funciona perfecto!
+
+### Experimento 25: Bloque para introducir la columna
+
+
