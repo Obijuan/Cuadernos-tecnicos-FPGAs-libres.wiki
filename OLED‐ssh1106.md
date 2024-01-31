@@ -433,3 +433,6 @@ En el ejemplo se imprime 2 valores consecutivos al apretar el pulsador SW1, y ot
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-31-Ex23-data-1.png)  
 
+Como son bloques "andamio", no voy a crear imagen SVG... lo dejo para más adelante
+
+### Experimento 24: 
