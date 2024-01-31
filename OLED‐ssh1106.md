@@ -419,4 +419,17 @@ Este es el resultado del marco:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-30-Ex22-data-2.png)  
 
+## miércoles, 2024-01-31
+
+Antes de seguir avanzando tengo que refactorizar los bloques, para que el circuito quede más simplificado. La idea es usar bloques como andamios: para que me permitan avanzar en las pruebas. No son bloques definitivos ni están "bien pensdos". Simplemente son funcionales y permiten liberar espacio y complejidad para explorar los siguientes niveles
+
+### Experimento 23: Bloque para escritura de datos
+
+Ya tengo hecho un bloque para escribir directamente en el bus de la OLED un dato. Este componente, además, mantiene el estado. Cuando se activa su entrada de write, cambia a busy y envía el dato al SPI. Se queda esperando a que el SPI complete la transacción, y cuando esto ocurre lo notifica por su salida done
+
+Esto permite que se puedan en cadenar estos bloques y no tener que añadir un autómata de control
+
+En el ejemplo se imprime 2 valores consecutivos al apretar el pulsador SW1, y otro valor diferente al apretar SW2
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-31-Ex23-data-1.png)  
 
