@@ -445,4 +445,26 @@ El bloque funciona perfecto!
 
 ### Experimento 25: Bloque para introducir la columna
 
+Este es el bloque para escribir el nibble bajo de la columna (col_l), y también el alto (col_h)
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-31-Ex25-data-1.png)  
+
+### Experimento 26: Bloque para establecer la página
+
+Ya tenemos el bloque para establecer la página (0-7). Funciona perfectamente!
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-31-Ex26-data-1.png)  
+
+### Experimento 27: Bloque para repetir las páginas
+
+Bloque para repetir las páginas listo!!! Ya lo tengo todo listo para refactorizar!
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-31-Ex27-data-1.png)  
+
+### Experimeto 28: Bloque para rellenar la pantalla de un valor (CLS)  
+
+Con este circuito ya se puede hacer el CLS, o rellenar la pantalla con cualquier otro valor
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-31-Ex28-data-1.png)  
+
+### Experimento 29: 
