@@ -467,4 +467,13 @@ Con este circuito ya se puede hacer el CLS, o rellenar la pantalla con cualquier
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-31-Ex28-data-1.png)  
 
-### Experimento 29: 
+### Experimento 29: CLS y escritura
+
+Ya con el bloque CLS encapsulado... este circuito borra la pantalla nada más empezar, y escribe el valor 0xFF en la esquina superior izquierda. Al apretar el pulsador externo se imprime otro valor 0xFF
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-31-Ex29-data-1.png)  
+
+Así queda la pantalla al arrancar:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-31-Ex29-data-2.png)  
+
