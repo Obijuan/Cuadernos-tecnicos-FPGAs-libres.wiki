@@ -477,7 +477,35 @@ Así queda la pantalla al arrancar:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-31-Ex29-data-2.png)  
 
+## miércoles, 2024-01-31
+
 ### Experimento 30: sprites!
+
+Es el momento de hacer un sprite... Voy a utilizar la llave del Manic miner, de 8x8, que hice en el log de aprendizaje del spectrum: https://github.com/Obijuan/Learn-zx-spectrum-asm/wiki/LOG#2023-07-15
+
+Este es el sprite y sus valores. Los valores se toman por columnas, siendo el pixel de la parte superior el de menor peso y el inferior el de mayor
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-01-Ex30-data-1.png)  
+
+Estos valores los metemos en una tabla de 8x8 (8 posiciones de 8 bits) que se recorre con una máquina de contar que se activa al inicio (y también al apretar el botón). Al arrancar se hace un locate a la posición 0 y se escribe el sprite. Sucesivas pulsaciones hacen que aparezcan más llaves
+
+Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-01-Ex30-data-2.png)  
+
+Y este es el resultado, cuando se aprieta el botón varias veces:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-01-Ex30-data-3.png)  
+
+En esta imagen se muestra más detalle:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-01-Ex30-data-4.png) 
+
+Y en esta más todavía:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-01-Ex30-data-5.png)   
+
+
 ```
 ####   ##
 ####   ##
