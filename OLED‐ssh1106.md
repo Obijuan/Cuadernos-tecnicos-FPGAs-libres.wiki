@@ -505,6 +505,7 @@ Y en esta más todavía:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-01-Ex30-data-5.png)   
 
+Aquí dejo algunos sprites más para probar más adelante. Los dejo hechos en modo prototipo:
 
 ```
 ####   ##
@@ -573,3 +574,18 @@ F0 FF FF F0
  ```
 3C 7E FF FF FF FF 7E 3C  
 3C 42 81 81 81 81 42 3C
+
+### Experimento 31: Animación!
+
+Voy a hacer la misma animación que hice para el zx spectrum:  https://github.com/Obijuan/Learn-zx-spectrum-asm/wiki/Curso:-Dominando-Ensamblador-Z80,-para-ZX-Spectrum#reto-24-animar-un-sprite-de-8x8
+
+Creamos los sprites y los metemos en el circuito. La organización es la siguiente: La tabla es ahora de 32 posiciones (5 bits de direcciones). Los 3 bits de menor peso indican la columna del sprite (0-7) a dibujar. Y los 2 bits de mayor peso indican el sprite a pinta (0-3)
+
+Los sprites se pueden pintar en espacio o en tiempo. Esto lo cambiamos situando la etiqueta `boton1` conectada al pulsador SW1 (espacial) o al corazón (tiempo).
+
+El circuito completo es este:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-01-Ex31-data-1.png)  
+
+Si lo confiramos en modo espacio y apretamos el pulsador `SW2` 4 veces, veremos  la "animación" en el espacio: Se imprimen los 4 fotogramas de la animación, uno a continuación del otro. El último es otra vez el primero: (Se han dibujado 5 en total)
+
