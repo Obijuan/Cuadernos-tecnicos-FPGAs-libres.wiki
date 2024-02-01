@@ -589,3 +589,12 @@ El circuito completo es este:
 
 Si lo confiramos en modo espacio y apretamos el pulsador `SW2` 4 veces, veremos  la "animación" en el espacio: Se imprimen los 4 fotogramas de la animación, uno a continuación del otro. El último es otra vez el primero: (Se han dibujado 5 en total)
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-01-Ex31-data-2.png)  
+
+y aquí se muestra con un poco más de detalle:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-01-Ex31-data-3.png)  
+
+
+
+
