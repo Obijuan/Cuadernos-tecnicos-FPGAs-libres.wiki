@@ -595,6 +595,17 @@ y aquí se muestra con un poco más de detalle:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-01-Ex31-data-3.png)  
 
+Aquí se puede ver la animación en el tiempo, conectando la etiqueta `boton1` al corazón:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-01-Ex31-data-4.gif)  
+
+Y esta es la animación con más detalle:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-01-Ex31-data-5.gif)  
+
+
+
+
 
 
 
