@@ -603,7 +603,9 @@ Y esta es la animación con más detalle:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-01-Ex31-data-5.gif)  
 
+### Experimento 32: Volcado de la flash...
 
+TODO
 
 
 
