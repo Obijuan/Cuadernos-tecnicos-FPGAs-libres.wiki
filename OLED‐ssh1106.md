@@ -477,7 +477,7 @@ Así queda la pantalla al arrancar:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-01-31-Ex29-data-2.png)  
 
-## miércoles, 2024-01-31
+## Jueves, 2024-02-01
 
 ### Experimento 30: sprites!
 
@@ -560,7 +560,7 @@ F0 FF FF F0
   #####    #   #
    ###      ###
 ```
-1C 37 7F 7F 7F 37 1C  00
+1C 3E 7F 7F 7F 3E 1C  00
 1C 22 41 41 41 22 1c  00
 ```
    ####      ####
@@ -603,11 +603,47 @@ Y esta es la animación con más detalle:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-01-Ex31-data-5.gif)  
 
-### Experimento 32: Volcado de la flash...
+## Jueves, 2024-02-02
 
-TODO
+### Experimento 32: Volcado de la flash
 
+Primero vamos a grabar contenido en la flash. Lo hacemos desde el Visual code. Metemos **16 sprites** de **8x8**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-02-Ex32-data-1.png)  
 
+Lo grabamos en la flash, en la dirección 0x04_0000
 
+```
+apio raw "iceprog -o 0x040000 sprites-1.bin"
+```
+
+Esta es la salida
+
+```bash
+obijuan@Hoth:~/Develop/Cuadernos-tecnicos-FPGAs-libres/wiki/OLED-ssh1106/Flash
+$ apio raw "iceprog -o 0x040000 sprites-1.bin"
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0xEF 0x40 0x16 0x00
+file size: 1035
+erase 64kB sector at 0x040000..
+programming..
+done.                 
+reading..
+VERIFY OK             
+cdone: high
+Bye.
+```
+
+Este es el circuito que imprime en la pantalla, byte a byte, cada uno de los sprites:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-02-Ex32-data-2.png)  
+
+Al apretar 16 veces el pulsador `SW1` esto es lo que aparece en la pantalla:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-02-Ex32-data-3.png)  
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-02-Ex32-data-4.png)  
 
