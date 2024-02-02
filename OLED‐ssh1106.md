@@ -653,4 +653,11 @@ Vamos a mostrar una animación de 8 fotogramas, leidos desde la flash. Lo primer
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-02-Ex33-data-1.png)  
 
+Para hacer pruebas hay más animaciones creadas. Cada animación empieza en una dirección diferente. Desde el circuito podemos cambiar la dirección inicial y final, para seleccionar una u otra:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-02-Ex33-data-2.png)  
+
+Este es el resultado en la pantalla:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-02-Ex33-data-4.gif)  
 
