@@ -647,3 +647,10 @@ Al apretar 16 veces el pulsador `SW1` esto es lo que aparece en la pantalla:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-02-Ex32-data-4.png)  
 
+### Experimento 33: Animación desde la flash
+
+Vamos a mostrar una animación de 8 fotogramas, leidos desde la flash. Lo primero que hacemos es crear los sprites de la animación. Voy a partir de un círculo de 4x4 píxeles y tomar 3 píxeles de su contorno. Este contorno avanza un pixel hacia la derecha. Este es el dibujo en Inkscape:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-02-Ex33-data-1.png)  
+
+
