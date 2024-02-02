@@ -661,3 +661,13 @@ Este es el resultado en la pantalla:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-02-Ex33-data-4.gif)  
 
+### Experimento 34: LEDs virtuales
+
+He creado un bloque para integrar un LED virtual. Lee el estado de un pulsador y lo dibuja en la pantalla, en la posición x indicada (en la página 0). He colocado dos en serie para ver dos LEDs virtuales. El circuito es este:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/OLED-ssh1106/Log/2024-02-02-Ex34-data-1.png)  
+
+Este es el funcionamiento. Al apretar los pulsadores `SW1` y `SW2` su estado se refleja en los LEDs virtuales (Vídeo de youtube):
+
+[![Click to see the youtube video](http://img.youtube.com/vi/kqpsmLofbeE/0.jpg)](https://www.youtube.com/watch?v=kqpsmLofbeE)
+
