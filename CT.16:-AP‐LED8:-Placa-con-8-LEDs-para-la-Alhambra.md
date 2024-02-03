@@ -391,12 +391,13 @@ En esta foto se muestra el **montaje real**, con los dos LEDs apagados:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-06-montaje.png)  
 
-Lo conectamos y cargamos el ejemplo 5 para encender los LEDs y probarlos:
+Lo conectamos y cargamos el **ejemplo 5** para encender los LEDs y probarlos:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-07-montaje-on.png)  
+
+En este **vídeo** se muestra el sistema en funcionamiento, cuando se carga el **ejemplo 6**
 
 TODO
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-06-protoboard.png)  
-
-En este **vídeo** se muestra el sistema en funcionamiento, cuando se carga el **ejemplo 4**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/WBwxmuxlzcs/0.jpg)](https://www.youtube.com/watch?v=WBwxmuxlzcs)
 
