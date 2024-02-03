@@ -397,14 +397,9 @@ Lo conectamos y cargamos el **ejemplo 5** para encender los LEDs y probarlos:
 
 En este **vídeo** se muestra el sistema en funcionamiento, cuando se carga el **ejemplo 6**
 
-TODO
+[![Click to see the youtube video](http://img.youtube.com/vi/1Al9aC-7zE0/0.jpg)](https://www.youtube.com/watch?v=1Al9aC-7zE0)
 
-[![Click to see the youtube video](http://img.youtube.com/vi/WBwxmuxlzcs/0.jpg)](https://www.youtube.com/watch?v=WBwxmuxlzcs)
-
-La opción más sencilla es usar una protoboard
-
-* Inconvenientes: Difícil de utilizar entre proyectos
-
+La opción más sencilla es usar una protoboard, pero tiene el **inconveniente** de que **los cables se sueltan** y es difícil reutilizarlo de un proyecto a otro. Hay que estar comprobando y rechequeando las conexiones con cada cambio. También cuando hay que llevarse el proyecto de un lugar físico a otro
 
 ## Conexión de 8 LEDs en PCB prototipo
 
