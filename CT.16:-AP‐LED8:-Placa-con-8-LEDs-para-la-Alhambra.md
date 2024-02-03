@@ -404,6 +404,23 @@ La opción más sencilla es usar una protoboard, pero tiene el **inconveniente**
 
 ## Conexión de 8 LEDs en PCB prototipo
 
+TODO
+
+En esta opción construimos nuestra placa soldando los componentes en un **PCB de prototipado**, que previamente hemos **cortado** con una segueta de marquetería
+
+Soldamos los dos **LEDs de 3mm** en la cara superior y dos **conectores hembra de 2 pines** en la inferior. Utilizamos los **cables de wire-wrapping** para las conexiones
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-10-pcb.svg)  
+
+Esta es la placa conectada a los pines `D0` y `D1`, con los dos leds encendidos. En la foto de la derecha se ven los detalles de conexión (y los LEDS están apagados
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-11-pcb.svg)  
+
+En este **vídeo** lo vemos en acción. Ambos LEDs están parpadeando (usando el ejemplo 4):
+
+[![Click to see the youtube video](http://img.youtube.com/vi/A4vqPbVHH2A/0.jpg)](https://www.youtube.com/watch?v=A4vqPbVHH2A)
+
+
 # La placa AP-LED8-THT
 
 * Diseña tu propio PCB
