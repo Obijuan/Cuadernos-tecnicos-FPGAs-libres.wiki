@@ -385,9 +385,9 @@ El material que necesitamos es:
 
 Este es el esquema del montaje
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-05-fritzing.svg)  
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-05-esquema-protoboard.svg)  
+TODO
 
 En esta foto se muestra el **montaje real**, con los dos LEDs encendidos
 
