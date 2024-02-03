@@ -387,10 +387,12 @@ Este es el esquema del montaje
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-05-fritzing.svg)  
 
+En esta foto se muestra el **montaje real**, con los dos LEDs apagados:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-06-montaje.png)  
+
+
 TODO
-
-En esta foto se muestra el **montaje real**, con los dos LEDs encendidos
-
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-06-protoboard.png)  
 
 En este **vídeo** se muestra el sistema en funcionamiento, cuando se carga el **ejemplo 4**
