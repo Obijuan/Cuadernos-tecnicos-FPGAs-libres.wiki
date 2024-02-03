@@ -381,11 +381,11 @@ El material que necesitamos es:
 * 7 cables puente cortos (separación de 200 mils (5mm))
 * 8 LEDs de 3mm
 
-TODO
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-03-protoboard.svg)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-04-protoboard.svg)  
 
 Este es el esquema del montaje
+
+TODO
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-05-esquema-protoboard.svg)  
 
