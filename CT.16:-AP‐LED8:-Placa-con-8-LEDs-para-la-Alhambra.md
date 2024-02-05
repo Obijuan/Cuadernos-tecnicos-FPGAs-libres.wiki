@@ -425,6 +425,18 @@ En esta figura se muestra un diagrama de las conexiones. Las de la parte superio
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-PCB-03-top-connections.svg)  
 
+Para montar la placa seguir las siguientes instrucciones:
+
+1. **Insertar los LEDs** en la parte superior. Asegurarse de que se han introducido todos con la misma polaridad. La pata larga (+) debe estar mirando hacia arriba, y la corta (negativa) hacia abajo
+2. Para cada LED, **soldar primero sólo una pata**. Asegurarse que su base está totalmente apoyada sobre la cara superior del PCB, para que el LED quede recto. Si sólo soldamos una pata es muy fácil recolocar el LED, simplemente calentando la soldadura. Cuando todos los LEDs están rectos y bien alineados, pasamos al punto 3
+3. Soldar la otra pata de cada LED. Al terminar cortamos las patas para dejarlas a ras de la cara inferior
+4. Soldar el conector hembra de 8 pines en la cara inferior (GND)
+5. Hacer todas las conexiones de GND. Muchas se pueden hacer directamente con estaño. También se pueden utilizar las propias patas cortadas de los LEDs para unir todas las GNDs
+6. Tirar cables de wrapping para unir las patas positivas de los LEDs con los puntos destino en el PCB
+7. Soldar el conector hembra de 8 pines que falta en la cara inferior. Este conector conviene solarlo el último para dejar espacio para meter el soldador y soldar los cables. Si se ha soldado primero el conector queda muy poco espacio libre y las soldaduras se complican 
+
+Así es como queda la placa: 
+
 TODO
 
 En esta opción construimos nuestra placa soldando los componentes en un **PCB de prototipado**, que previamente hemos **cortado** con una segueta de marquetería
