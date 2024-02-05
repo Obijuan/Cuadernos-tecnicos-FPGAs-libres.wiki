@@ -412,6 +412,7 @@ Esta opción es **laboriosa** porque tienes que **soldar** la placa.  Pero tiene
 * **Material necesario**:
   * 1x**Placa de PCB prototipo** de 20x80mm. Tiene 28x6 taladros con paso de 100 mils (2.54mm)
   * 8x**LEDs de 3mm**
+  * 2x**Conectores hembra de 8 pines** y paso de 2.54mm (100 mils)
   * **Cable de wrapping**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-PCB-01-material.svg)  
