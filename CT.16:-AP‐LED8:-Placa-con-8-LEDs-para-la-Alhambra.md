@@ -35,7 +35,7 @@
   * [Ejemplo 6: Secuencia: Movimiento de un bit a la derecha](#ejemplo-6-secuencia-movimiento-de-un-bit-a-la-derecha)  
   * [Conexión en placa de prototipado](#conexi%C3%B3n-en-placa-de-prototipado-1)  
   * [Conexión de 8 LEDs en PCB prototipo](#conexi%C3%B3n-de-8-leds-en-pcb-prototipo)  
-  * [Construcción de la placa](#construcci%C3%B3n-de-la-placa)  
+    * [Construcción de la placa](#construcci%C3%B3n-de-la-placa)  
   
   
 # Introducción
