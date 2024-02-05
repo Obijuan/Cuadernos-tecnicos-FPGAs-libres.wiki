@@ -437,13 +437,9 @@ Para montar la placa seguir las siguientes **instrucciones**:
 
 Así es como queda la placa: 
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-PCB-04-aspecto.svg)  
+
 TODO
-
-En esta opción construimos nuestra placa soldando los componentes en un **PCB de prototipado**, que previamente hemos **cortado** con una segueta de marquetería
-
-Soldamos los dos **LEDs de 3mm** en la cara superior y dos **conectores hembra de 2 pines** en la inferior. Utilizamos los **cables de wire-wrapping** para las conexiones
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-10-pcb.svg)  
 
 Esta es la placa conectada a los pines `D0` y `D1`, con los dos leds encendidos. En la foto de la derecha se ven los detalles de conexión (y los LEDS están apagados
 
