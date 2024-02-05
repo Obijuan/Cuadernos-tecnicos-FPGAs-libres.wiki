@@ -404,6 +404,12 @@ La opción más sencilla es usar una protoboard, pero tiene el **inconveniente**
 
 ## Conexión de 8 LEDs en PCB prototipo
 
+Esta opción es **laboriosa** porque tienes que **soldar** la placa.  Pero tiene la ventaja de la **comodidad** una vez construida: cada vez que necesites 8 LEDs adicionales sólo tienes que conectarla y listo. El desarrollo de los prototipos es también más robusto. Los cables no se sueltan y se puede transportar más fácilmente
+
+### Construcción de la placa
+
+
+
 TODO
 
 En esta opción construimos nuestra placa soldando los componentes en un **PCB de prototipado**, que previamente hemos **cortado** con una segueta de marquetería
