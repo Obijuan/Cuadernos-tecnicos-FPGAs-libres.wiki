@@ -439,6 +439,8 @@ Así es como queda la placa:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-PCB-04-aspecto.svg)  
 
+### Probando la placa
+
 TODO
 
 Esta es la placa conectada a los pines `D0` y `D1`, con los dos leds encendidos. En la foto de la derecha se ven los detalles de conexión (y los LEDS están apagados
