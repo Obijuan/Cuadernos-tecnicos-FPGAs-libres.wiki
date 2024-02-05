@@ -416,6 +416,12 @@ Esta opción es **laboriosa** porque tienes que **soldar** la placa.  Pero tiene
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-PCB-01-material.svg)  
 
+La placa de PCB prototipo es más grande de lo necesario. Para construir la placa la recortamos a un tamaño de **15x6 taladros**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-PCB-02-material.svg)  
+
+
+
 TODO
 
 En esta opción construimos nuestra placa soldando los componentes en un **PCB de prototipado**, que previamente hemos **cortado** con una segueta de marquetería
@@ -431,6 +437,7 @@ Esta es la placa conectada a los pines `D0` y `D1`, con los dos leds encendidos.
 En este **vídeo** lo vemos en acción. Ambos LEDs están parpadeando (usando el ejemplo 4):
 
 [![Click to see the youtube video](http://img.youtube.com/vi/A4vqPbVHH2A/0.jpg)](https://www.youtube.com/watch?v=A4vqPbVHH2A)
+
 
 
 # La placa AP-LED8-THT
