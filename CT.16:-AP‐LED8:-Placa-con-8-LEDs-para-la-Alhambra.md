@@ -481,6 +481,10 @@ La **configuración** que usamos es conectar las siguientes placas:
 
 ### Ejemplo 7: Encender 14 LEDs indefinidamente  
 
+Este es el circuito de prueba para encender **14 LEDs** indefinidamente, conectados en los pines `D0`-`D13`. Se utiliza el bloque **copy** de **14 bits**
+
+![]](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED14-02-Ejemplo-7.png)  
+
 ### Ejemplo 8: Secuencia de 14 bits: Movimiento de un bit a la derecha
 
 ### Pruebas
