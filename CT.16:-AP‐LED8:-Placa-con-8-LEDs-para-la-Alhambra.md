@@ -41,6 +41,7 @@
   * [Placa PCB protipo LED6](#placa-pcb-prototipo-led6)  
   * [Conexión de 14 LEDs](#conexi%C3%B3n-de-14-leds)  
     * [Ejemplo 7: Encender 14 LEDs indefinidamente](#ejemplo-7-encender-14-leds-indefinidamente)  
+    * [Pruebas](#pruebas)  
   
   
 # Introducción
