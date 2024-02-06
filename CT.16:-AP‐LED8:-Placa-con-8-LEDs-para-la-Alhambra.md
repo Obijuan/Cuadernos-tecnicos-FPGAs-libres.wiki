@@ -487,6 +487,10 @@ Este es el circuito de prueba para encender **14 LEDs** indefinidamente, conecta
 
 ### Ejemplo 8: Secuencia de 14 bits: Movimiento de un bit a la derecha
 
+Este circuito **desplaza un bit a la derecha** por los **14 LEDs**. Cuando el bit llega al extremo derecho comienza de nuevo por la izquierda. El movimiento se realiza a velocidad constante. Se utilizan un **registro de desplazamiento a la derecha** (SR), de **14 bits**
+
+(FOTO)  
+
 ### Pruebas
 
 ## Conexión de 20 LEDs
