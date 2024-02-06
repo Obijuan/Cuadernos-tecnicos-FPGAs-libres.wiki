@@ -453,6 +453,23 @@ En este **vídeo** lo vemos en acción. Ambos LEDs están parpadeando (usando el
 
 # Conexión de más LEDS a la Alhambra-II
 
+En algunas aplicaciones necesitaremos tener todavía más LEDs conectados. Por ejemplo para mostrar **números de más de 8 bits** en binario, o representar **barras de progreso** más largas. En total en la Alhambra-II disponemos de **20 pines**, distribuidos en 3 conectores de 8, 6 y 6 bits. Por tanto, en total podemos conectar hasta **20 LEDs**. Que unidos a los 8 LEDS internos, nos da un total de **28 LEDS**
+
+Los LEDs los podemos conectar utilizando cualquiera de las formas indicadas en las secciones anteriores. Pero en este apartado utilizaremos **PCBs prototipos**, que nos permite reutilizar los LEDs más fácilmente. Una manera muy sencilla es construirse un **PCB de 6 LEDs**, que podemos conectar en los pines D8-D13 y DD0-DD5. Si partimos de la placa de 8 LEDs conectada en D0-D7 y añadimos una de 6 LEDs, nos dará un total de 8+6 = **14 LEDs**. Si ahora conectamos otra de 6 LEDs, tendremos **20 LEDs**. Y si utilizamos los LEDs internos tendremos el máximo de **28 LEDs**
+
+Para todas esas cantidades de LEDs se han creado los **dos ejemplos**: uno para **encender todos los LEDS** (y comprobar las conexiones) y otro para **desplazar un bit** por todos los LEDs 
+
+## Ejemplo 7: Encender 14 LEDs indefinidamente  
+
+TODO
+
+Este es el circuito de prueba para encender 8 LEDs indefinidamente, conectados en los pines `D0`-`D7`. Es similar al ejemplo 3, pero ahora el bloque **copy** es de **8 bits**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-02-ledon.png)  
+
+## Ejemplo 8: Secuencia: Movimiento de un bit a la derecha
+
+
 TODO
 
 # La placa AP-LED8-THT
