@@ -450,6 +450,9 @@ En este **vídeo** lo vemos en acción. Ambos LEDs están parpadeando (usando el
 
 [![Click to see the youtube video](http://img.youtube.com/vi/1PQkYjDqyis/0.jpg)](https://www.youtube.com/watch?v=1PQkYjDqyis)
 
+# Conexión de más LEDS a la Alhambra-II
+
+TODO
 
 # La placa AP-LED8-THT
 
