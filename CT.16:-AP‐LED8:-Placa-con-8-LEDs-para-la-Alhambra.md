@@ -495,6 +495,16 @@ Este circuito **desplaza un bit a la derecha** por los **14 LEDs**. Cuando el bi
 
 ### Pruebas
 
+Este es el resultado cuando se carga el circuito del **ejemplo 7**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED14-04-Alhambra-leds-on.png)  
+
+En este **vídeo** lo vemos en acción cuando se carga el circuito **ejemplo 8**
+
+TODO
+
+[![Click to see the youtube video](http://img.youtube.com/vi/1PQkYjDqyis/0.jpg)](https://www.youtube.com/watch?v=1PQkYjDqyis)
+
 ## Conexión de 20 LEDs
 
 ### Ejemplo 9: Encender 20 LEDs indefinidamente
