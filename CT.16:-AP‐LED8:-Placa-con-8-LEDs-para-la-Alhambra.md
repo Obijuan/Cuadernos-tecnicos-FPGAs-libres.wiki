@@ -448,8 +448,7 @@ Aquí está la placa conectada a la Alhambra-II, y con los LEDs encendido (Circu
 
 En este **vídeo** lo vemos en acción. Ambos LEDs están parpadeando (usando el ejemplo 4)5
 
-[![Click to see the youtube video](http://img.youtube.com/vi/A4vqPbVHH2A/0.jpg)](https://www.youtube.com/watch?v=A4vqPbVHH2A)
-
+[![Click to see the youtube video](http://img.youtube.com/vi/1PQkYjDqyis/0.jpg)](https://www.youtube.com/watch?v=1PQkYjDqyis)
 
 
 # La placa AP-LED8-THT
