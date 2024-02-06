@@ -460,49 +460,33 @@ Los LEDs los podemos conectar utilizando cualquiera de las formas indicadas en l
 
 Para todas esas cantidades de LEDs se han creado los **dos ejemplos**: uno para **encender todos los LEDS** (y comprobar las conexiones) y otro para **desplazar un bit** por todos los LEDs 
 
-## Ejemplo 7: Encender 14 LEDs indefinidamente  
-
-TODO
-
-Este es el circuito de prueba para encender 8 LEDs indefinidamente, conectados en los pines `D0`-`D7`. Es similar al ejemplo 3, pero ahora el bloque **copy** es de **8 bits**
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-02-ledon.png)  
-
-## Ejemplo 8: Secuencia de 14 bits: Movimiento de un bit a la derecha
-
-TODO
-
-## Ejemplo 9: Encender 20 LEDs indefinidamente
-
-TODO
-
-## Ejemplo 10: Secuencia de 20 bits: Movimiento de un bit a la derecha
-
-TODO
-
-## Ejemplo 11: Encender 28 LEDs indefinidamente
-
-TODO
-
-## Ejemplo 12: Secuencia de 28 bits: Movimiento de un bit a la derecha
-
-TODO
-
 ## Placa PCB prototipo LED6
 
 TODO
 
 ## Conexión de 14 LEDs
 
-TODO
+### Ejemplo 7: Encender 14 LEDs indefinidamente  
+
+### Ejemplo 8: Secuencia de 14 bits: Movimiento de un bit a la derecha
+
+### Pruebas
 
 ## Conexión de 20 LEDs
 
-TODO
+### Ejemplo 9: Encender 20 LEDs indefinidamente
+
+### Ejemplo 10: Secuencia de 20 bits: Movimiento de un bit a la derecha
+
+### Pruebas
 
 ## Conexión de 28 LEDs
 
-TODO
+### Ejemplo 11: Encender 28 LEDs indefinidamente
+
+### Ejemplo 12: Secuencia de 28 bits: Movimiento de un bit a la derecha
+
+### Pruebas
 
 # La placa AP-LED8-THT
 
