@@ -37,6 +37,7 @@
   * [Conexión de 8 LEDs en PCB prototipo](#conexi%C3%B3n-de-8-leds-en-pcb-prototipo)  
     * [Construcción de la placa](#construcci%C3%B3n-de-la-placa)  
     * [Probando la placa](#probando-la-placa)  
+* [Conexión de más LEDs a la Alhambra-II](#conexi%C3%B3n-de-m%C3%A1s-leds-a-la-alhambra-ii)  
   
   
 # Introducción
