@@ -468,8 +468,39 @@ Este es el circuito de prueba para encender 8 LEDs indefinidamente, conectados e
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-02-ledon.png)  
 
-## Ejemplo 8: Secuencia: Movimiento de un bit a la derecha
+## Ejemplo 8: Secuencia de 14 bits: Movimiento de un bit a la derecha
 
+TODO
+
+## Ejemplo 9: Encender 20 LEDs indefinidamente
+
+TODO
+
+## Ejemplo 10: Secuencia de 20 bits: Movimiento de un bit a la derecha
+
+TODO
+
+## Ejemplo 11: Encender 28 LEDs indefinidamente
+
+TODO
+
+## Ejemplo 12: Secuencia de 28 bits: Movimiento de un bit a la derecha
+
+TODO
+
+## Placa PCB prototipo LED6
+
+TODO
+
+## Conexión de 14 LEDs
+
+TODO
+
+## Conexión de 20 LEDs
+
+TODO
+
+## Conexión de 28 LEDs
 
 TODO
 
