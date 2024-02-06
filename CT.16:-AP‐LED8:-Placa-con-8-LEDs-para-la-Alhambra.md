@@ -442,13 +442,11 @@ Así es como queda la placa:
 
 ### Probando la placa
 
-TODO
+Aquí está la placa conectada a la Alhambra-II, y con los LEDs encendido (Circuito del ejemplo 5 cargado). En la izquierda se ven detalles de la placa, con los LEDs apagados
 
-Esta es la placa conectada a los pines `D0` y `D1`, con los dos leds encendidos. En la foto de la derecha se ven los detalles de conexión (y los LEDS están apagados
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-PCB-05-alhabra-ii.svg)  
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-11-pcb.svg)  
-
-En este **vídeo** lo vemos en acción. Ambos LEDs están parpadeando (usando el ejemplo 4):
+En este **vídeo** lo vemos en acción. Ambos LEDs están parpadeando (usando el ejemplo 4)5
 
 [![Click to see the youtube video](http://img.youtube.com/vi/A4vqPbVHH2A/0.jpg)](https://www.youtube.com/watch?v=A4vqPbVHH2A)
 
