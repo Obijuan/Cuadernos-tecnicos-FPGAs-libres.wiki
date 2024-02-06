@@ -506,6 +506,16 @@ En este **vídeo** lo vemos en acción cuando se carga el circuito **ejemplo 8**
 
 ## Conexión de 20 LEDs
 
+La **configuración** que usamos es conectar las siguientes placas:
+
+* **LED8**: En los pines D0-D7
+* **LED6**: En los pines D8-D13
+* **LED6**: En los pines DD0-DD5
+
+TODO
+
+(Foto con las placas conectadas. LEDs apagados)  
+
 ### Ejemplo 9: Encender 20 LEDs indefinidamente
 
 ### Ejemplo 10: Secuencia de 20 bits: Movimiento de un bit a la derecha
