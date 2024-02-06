@@ -470,6 +470,13 @@ La placa LED6 se puede conectar a los pines **D8-D13** o a los pines **DD0-DD5**
 
 ## Conexión de 14 LEDs
 
+La **configuración** que usamos es conectar las siguientes placas:
+
+* **LED8**: En los pines D0-D7
+* **LED6**: En los pines D8-D13
+
+(Foto con las placas conectadas, pero leds apagados)  
+
 ### Ejemplo 7: Encender 14 LEDs indefinidamente  
 
 ### Ejemplo 8: Secuencia de 14 bits: Movimiento de un bit a la derecha
