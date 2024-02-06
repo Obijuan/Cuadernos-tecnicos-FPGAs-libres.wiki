@@ -501,9 +501,7 @@ Este es el resultado cuando se carga el circuito del **ejemplo 7**:
 
 En este **vídeo** lo vemos en acción cuando se carga el circuito **ejemplo 8**
 
-TODO
-
-[![Click to see the youtube video](http://img.youtube.com/vi/1PQkYjDqyis/0.jpg)](https://www.youtube.com/watch?v=1PQkYjDqyis)
+[![Click to see the youtube video](http://img.youtube.com/vi/VXgaB3-0kxc/0.jpg)](https://www.youtube.com/watch?v=VXgaB3-0kxc)
 
 ## Conexión de 20 LEDs
 
