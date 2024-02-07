@@ -547,6 +547,10 @@ Si en la configuración de 20 LEDs utilizamos los 8 LEDs integrados en la Alhamb
 
 ### Ejemplo 11: Encender 28 LEDs indefinidamente
 
+Este es el circuito de prueba para encender **28 LEDs** indefinidamente, conectados en los pines `D0`-`D13`, `DD0-DD5` y LEDs integrados LED0-LED7. Se utiliza el bloque **copy** de **28 bits**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED28-01-Ejemplo-11.png)  
+
 ### Ejemplo 12: Secuencia de 28 bits: Movimiento de un bit a la derecha
 
 ### Pruebas
