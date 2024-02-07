@@ -524,6 +524,11 @@ Este es el circuito de prueba para encender **20 LEDs** indefinidamente, conecta
 
 ### Ejemplo 10: Secuencia de 20 bits: Movimiento de un bit a la derecha
 
+Este circuito **desplaza un bit a la derecha** por los **20 LEDs**. Cuando el bit llega al extremo derecho comienza de nuevo por la izquierda. El movimiento se realiza a velocidad constante. Se utilizan un **registro de desplazamiento a la derecha** (SR), de **20 bits**
+
+![]()  
+
+
 ### Pruebas
 
 ## Conexión de 28 LEDs
