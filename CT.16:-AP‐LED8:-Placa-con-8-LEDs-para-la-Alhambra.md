@@ -542,6 +542,8 @@ En este **vídeo** lo vemos en acción cuando se carga el circuito **ejemplo 10*
 
 ## Conexión de 28 LEDs
 
+Si en la configuración de 20 LEDs utilizamos los 8 LEDs integrados en la Alhambra II, tenemos un total de 28 LEDs
+
 ### Ejemplo 11: Encender 28 LEDs indefinidamente
 
 ### Ejemplo 12: Secuencia de 28 bits: Movimiento de un bit a la derecha
