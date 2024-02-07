@@ -561,6 +561,16 @@ Este circuito **desplaza un bit a la derecha** por los **28 LEDs**. Cuando el bi
 
 ### Pruebas
 
+Este es el resultado cuando se carga el circuito del **ejemplo 11**:
+
+TODO
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED20-04-Alhambra-leds-on.png)  
+
+En este **vídeo** lo vemos en acción cuando se carga el circuito **ejemplo 10**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/bTeZU9RdHwE/0.jpg)](https://www.youtube.com/watch?v=bTeZU9RdHwE)
+
 # La placa AP-LED8-THT
 
 * Diseña tu propio PCB
