@@ -526,8 +526,7 @@ Este es el circuito de prueba para encender **20 LEDs** indefinidamente, conecta
 
 Este circuito **desplaza un bit a la derecha** por los **20 LEDs**. Cuando el bit llega al extremo derecho comienza de nuevo por la izquierda. El movimiento se realiza a velocidad constante. Se utilizan un **registro de desplazamiento a la derecha** (SR), de **20 bits**
 
-![]()  
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED20-03-Ejemplo-10.png)  
 
 ### Pruebas
 
