@@ -46,6 +46,7 @@
   * [Conexión de 20 LEDs](#conexi%C3%B3n-de-20-leds)  
     * [Ejemplo 9: Encender 20 LEDs indefinidamente](#ejemplo-9-encender-20-leds-indefinidamente)  
     * [Ejemplo 10: Secuencia de 20 bits: movimiento de un bit a la derecha](#ejemplo-10-secuencia-de-20-bits-movimiento-de-un-bit-a-la-derecha)  
+    * [Pruebas](#pruebas-1)  
   
   
 # Introducción
@@ -529,6 +530,18 @@ Este circuito **desplaza un bit a la derecha** por los **20 LEDs**. Cuando el bi
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED20-03-Ejemplo-10.png)  
 
 ### Pruebas
+
+Este es el resultado cuando se carga el circuito del **ejemplo 9**:
+
+
+TODO
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED14-04-Alhambra-leds-on.png)  
+
+En este **vídeo** lo vemos en acción cuando se carga el circuito **ejemplo 10**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/VXgaB3-0kxc/0.jpg)](https://www.youtube.com/watch?v=VXgaB3-0kxc)
+
 
 ## Conexión de 28 LEDs
 
