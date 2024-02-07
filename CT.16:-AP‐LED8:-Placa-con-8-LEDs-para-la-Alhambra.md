@@ -51,6 +51,7 @@
     * [Ejemplo 11: Encender 28 LEDs indefinidamente](#ejemplo-11-encender-28-leds-indefinidamente)  
     * [Ejemplo 12: Secuencia de 28 bits: Movimiento de un bit a la derecha](#ejemplo-12-secuencia-de-28-bits-movimiento-de-un-bit-a-la-derecha)  
     * [Pruebas](#pruebas-2)  
+* [La placa AP-LED8-THT](#la-placa-ap-led8-tht)   
   
   
 # Introducción
