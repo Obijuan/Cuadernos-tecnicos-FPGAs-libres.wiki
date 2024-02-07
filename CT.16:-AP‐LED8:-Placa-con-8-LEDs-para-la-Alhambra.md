@@ -50,6 +50,7 @@
   * [Conexión de 28 LEDs](#conexi%C3%B3n-de-28-leds)  
     * [Ejemplo 11: Encender 28 LEDs indefinidamente](#ejemplo-11-encender-28-leds-indefinidamente)  
     * [Ejemplo 12: Secuencia de 28 bits: Movimiento de un bit a la derecha](#ejemplo-12-secuencia-de-28-bits-movimiento-de-un-bit-a-la-derecha)  
+    * [Pruebas](#pruebas-2)  
   
   
 # Introducción
