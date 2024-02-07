@@ -567,9 +567,7 @@ Este es el resultado cuando se carga el circuito del **ejemplo 11**:
 
 En este **vídeo** lo vemos en acción cuando se carga el circuito **ejemplo 12**
 
-TODO
-
-[![Click to see the youtube video](http://img.youtube.com/vi/bTeZU9RdHwE/0.jpg)](https://www.youtube.com/watch?v=bTeZU9RdHwE)
+[![Click to see the youtube video](http://img.youtube.com/vi/4EjmdYcSQL0/0.jpg)](https://www.youtube.com/watch?v=4EjmdYcSQL0)
 
 # La placa AP-LED8-THT
 
