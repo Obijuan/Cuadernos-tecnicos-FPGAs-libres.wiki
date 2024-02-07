@@ -512,9 +512,7 @@ La **configuración** que usamos es conectar las siguientes placas:
 * **LED6**: En los pines D8-D13
 * **LED6**: En los pines DD0-DD5
 
-TODO
-
-(Foto con las placas conectadas. LEDs apagados)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED20-01-conexion.png)  
 
 ### Ejemplo 9: Encender 20 LEDs indefinidamente
 
