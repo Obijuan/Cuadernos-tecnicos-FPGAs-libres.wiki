@@ -517,6 +517,10 @@ La **configuración** que usamos es conectar las siguientes placas:
 
 ### Ejemplo 9: Encender 20 LEDs indefinidamente
 
+Este es el circuito de prueba para encender **20 LEDs** indefinidamente, conectados en los pines `D0`-`D13` y `DD0-DD5`. Se utiliza el bloque **copy** de **20 bits**
+
+(Pantallazo)  
+
 ### Ejemplo 10: Secuencia de 20 bits: Movimiento de un bit a la derecha
 
 ### Pruebas
