@@ -533,12 +533,12 @@ Este circuito **desplaza un bit a la derecha** por los **20 LEDs**. Cuando el bi
 
 Este es el resultado cuando se carga el circuito del **ejemplo 9**:
 
-
-TODO
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED14-04-Alhambra-leds-on.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED20-04-Alhambra-leds-on.png)  
 
 En este **vídeo** lo vemos en acción cuando se carga el circuito **ejemplo 10**
+
+
+TODO
 
 [![Click to see the youtube video](http://img.youtube.com/vi/VXgaB3-0kxc/0.jpg)](https://www.youtube.com/watch?v=VXgaB3-0kxc)
 
