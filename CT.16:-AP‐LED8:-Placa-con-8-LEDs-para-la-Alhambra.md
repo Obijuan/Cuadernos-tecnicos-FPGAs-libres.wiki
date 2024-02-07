@@ -537,11 +537,7 @@ Este es el resultado cuando se carga el circuito del **ejemplo 9**:
 
 En este **vídeo** lo vemos en acción cuando se carga el circuito **ejemplo 10**
 
-
-TODO
-
-[![Click to see the youtube video](http://img.youtube.com/vi/VXgaB3-0kxc/0.jpg)](https://www.youtube.com/watch?v=VXgaB3-0kxc)
-
+[![Click to see the youtube video](http://img.youtube.com/vi/bTeZU9RdHwE/0.jpg)](https://www.youtube.com/watch?v=bTeZU9RdHwE)
 
 ## Conexión de 28 LEDs
 
