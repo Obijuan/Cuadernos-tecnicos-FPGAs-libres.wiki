@@ -519,7 +519,7 @@ La **configuración** que usamos es conectar las siguientes placas:
 
 Este es el circuito de prueba para encender **20 LEDs** indefinidamente, conectados en los pines `D0`-`D13` y `DD0-DD5`. Se utiliza el bloque **copy** de **20 bits**
 
-(Pantallazo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED20-02-Ejemplo-9.png)  
 
 ### Ejemplo 10: Secuencia de 20 bits: Movimiento de un bit a la derecha
 
