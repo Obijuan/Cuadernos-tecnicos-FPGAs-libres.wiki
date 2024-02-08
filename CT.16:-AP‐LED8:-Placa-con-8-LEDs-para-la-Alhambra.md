@@ -576,6 +576,14 @@ La placa [AP-LED8-THT](https://github.com/FPGAwars/AP-LED8-THT) es un periféric
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/AP-LED8-01.png)  
 
+La ventaja de utilizar un PCB industrial es que su uso es muy **cómodo** y **fiable**, además de tener documentación en la serigrafía
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/AP-LED8-02.svg)  
+
+## Características
+
+TODO
+
 * Diseña tu propio PCB
 * Diseño del PCB
 * Montaje de la placa
