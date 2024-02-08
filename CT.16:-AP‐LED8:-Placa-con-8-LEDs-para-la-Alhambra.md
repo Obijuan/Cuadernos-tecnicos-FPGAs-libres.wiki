@@ -593,10 +593,15 @@ La ventaja de utilizar un PCB industrial es que su uso es muy **cómodo** y **fi
   * **Fabricante**: [PCBWAY](https://www.pcbway.com/) 
   * **Fecha**: 25-Enero-2024
   * **Cantidad**: 20 placas 
+* **Repositorio**: https://github.com/FPGAwars/AP-LED8-THT
 * **Licencia**: Placa certificada como **Hardware Libre**, por la [OSHWA](https://www.oshwa.org/)  
 * **Identificador de certificación**: [ES000043](https://certification.oshwa.org/es000043.html)  
 
 ![](https://github.com/FPGAwars/AP-LED8-THT/blob/main/DOC/OSHWA-certification/certification-mark-ES000043-stacked.svg)  
+
+## Esquema de la placa
+
+
 
 TODO
 
