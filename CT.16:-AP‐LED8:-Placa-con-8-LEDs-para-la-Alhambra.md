@@ -572,6 +572,10 @@ En este **vídeo** lo vemos en acción cuando se carga el circuito **ejemplo 12*
 
 # La placa AP-LED8-THT
 
+La placa [AP-LED8-THT](https://github.com/FPGAwars/AP-LED8-THT) es un periférico para la Alhambra-II que incluye **8 LEDs** pasantes. Se conecta a los pines D0-D7
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/AP-LED8-01.png)  
+
 * Diseña tu propio PCB
 * Diseño del PCB
 * Montaje de la placa
