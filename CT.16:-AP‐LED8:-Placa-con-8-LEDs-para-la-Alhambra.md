@@ -54,6 +54,7 @@
 * [La placa AP-LED8-THT](#la-placa-ap-led8-tht)   
   * [Características](#caracter%C3%ADsticas)  
   * [Esquema de la placa](#esquema-de-la-placa)  
+  * [PCB](#pcb)  
   
   
 # Introducción
