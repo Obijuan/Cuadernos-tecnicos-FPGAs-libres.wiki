@@ -589,6 +589,10 @@ La ventaja de utilizar un PCB industrial es que su uso es muy **cómodo** y **fi
 * **Programa de diseño**: [Kicad](https://www.kicad.org/) 7  
 * **Número de LEDs**: 8
 * **Pines**: D0-D7
+* **Fabricación del primer lote**:
+  * **Fabricante**: [PCBWAY](https://www.pcbway.com/) 
+  * **Fecha**: 25-Enero-2024
+  * **Cantidad**: 20 placas 
 * **Licencia**: Placa certificada como **Hardware Libre**, por la [OSHWA](https://www.oshwa.org/)  
 * **Identificador de certificación**: [ES000043](https://certification.oshwa.org/es000043.html)  
 
