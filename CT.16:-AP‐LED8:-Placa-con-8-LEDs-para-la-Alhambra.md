@@ -52,6 +52,7 @@
     * [Ejemplo 12: Secuencia de 28 bits: Movimiento de un bit a la derecha](#ejemplo-12-secuencia-de-28-bits-movimiento-de-un-bit-a-la-derecha)  
     * [Pruebas](#pruebas-2)  
 * [La placa AP-LED8-THT](#la-placa-ap-led8-tht)   
+  * [Características](#caracter%C3%ADsticas)  
   
   
 # Introducción
