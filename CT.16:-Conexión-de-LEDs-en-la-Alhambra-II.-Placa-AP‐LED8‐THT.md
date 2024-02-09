@@ -273,7 +273,7 @@ y aquí se pueden ver más detalles de la conexión:
 
 En vez de soldar el LED directamente al conector hembra, otra opción es crear un **mini-PCB** prototipo, con el LED soldado, junto a un conector hembra de 3 vías para la conexión a la Alhambra-II
 
-Este PCB se puede crear de muchas formas y tamaño. En estos dos ejemplos que presento he construido **dos placas mínimas**, con el objetivo de hacerlas lo más pequeñas posibles
+Este PCB se puede crear de **muchas formas** y **tamaños**. En estos dos ejemplos que presento he construido **dos placas mínimas**, con el objetivo de hacerlas lo más pequeñas posibles
 
 ### Placa 1
 
