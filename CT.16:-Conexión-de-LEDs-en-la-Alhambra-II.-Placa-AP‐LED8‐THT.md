@@ -126,7 +126,7 @@ Tiras de conectores hembra, de 1 fila para soldar en placas de PCB. Los utilizar
 
 Se pueden comprar por separado, pero existen kits que incluyen además conectores macho rectos y acodados
 
-* **Kit de 60 Conectores de diferentes tipos**: [Amazon](https://www.amazon.es/dp/B01MDRPUFU/?coliid=I3GRIBV4DXCFTZ&colid=3CHKS27T4TZ5O&psc=1&)ref_=list_c_wl_lv_ov_lig_dp_it  
+* **Kit de 60 Conectores de diferentes tipos**: [Amazon](https://www.amazon.es/dp/B01MDRPUFU/?coliid=I3GRIBV4DXCFTZ&colid=3CHKS27T4TZ5O&psc=1&ref_=list_c_wl_lv_ov_lig_dp_it)  
 
 ## Placas de PCB prototipo
 
