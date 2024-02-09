@@ -703,6 +703,10 @@ Y este es el **video** donde se muestra su funcionamiento:
 
 # Conclusiones
 
+Conectar muchos LEDs nos permite mostrar números binarios de hasta 28 bits. Esto es algo que necesitaremos para depurar nuestros circuitos en los cuadernos técnicos venideros
+
+De todas las opciones, la de tener los **LEDs soldados** en placas de PCB es la **más fiable** y **cómoda**, tanto si son PCBs prototipos como PCBs industriales, y es la que utilizaremos a partir de ahora
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
