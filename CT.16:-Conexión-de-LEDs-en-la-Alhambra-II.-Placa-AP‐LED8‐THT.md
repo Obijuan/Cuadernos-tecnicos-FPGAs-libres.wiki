@@ -60,6 +60,8 @@
     * [Encendiendo todos los LEDs](#encendiendo-todos-los-leds)  
     * [Secuencia: Moviendo un bit hacia la derecha](#secuencia-movimiento-de-un-bit-hacia-la-derecha)  
     * [Ejemplo 13: Secuencia del coche fantástico](#ejemplo-13-secuencia-del-coche-fant%C3%A1stico)  
+* [Autor](#autor)  
+* 
   
   
 # Introducción
