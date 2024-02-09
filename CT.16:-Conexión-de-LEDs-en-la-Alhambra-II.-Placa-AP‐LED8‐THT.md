@@ -99,7 +99,7 @@ Las **placas de prototipado** (Breadboard o protoboards) permite construir circu
 
 ## Cables puente para prototipado
 
-Son cables que ya están cortados a diferentes longitudes y doblados, listos para conectar nuestros componentes pinchados en la placa de prototipado
+Son cables que **ya están cortados** a diferentes longitudes y doblados, listos para conectar nuestros componentes pinchados en la placa de prototipado
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/material-03-cable-puente.png)  
 
