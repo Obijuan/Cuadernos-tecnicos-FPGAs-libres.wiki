@@ -607,6 +607,9 @@ La ventaja de utilizar un PCB industrial es que su uso es muy **cómodo** y **fi
 
 ## PCB
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/AP-LED8-04-pcb.svg)  
+
+(Fotos del PCB)  
 
 
 TODO
