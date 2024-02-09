@@ -691,5 +691,8 @@ Y este es el **video** donde se muestra su funcionamiento:
 
 # Enlaces
 
+* [Tarjeta Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki)  
+* [Tarjeta AP-LED8-THT](https://github.com/FPGAwars/AP-LED8-THT)  
+* [FPGAwars](https://fpgawars.github.io/)  
 
 
