@@ -475,7 +475,7 @@ Para montar la placa seguir las siguientes **instrucciones**:
 6. **Tirar cables de wrapping** para unir las patas positivas de los LEDs con los puntos destino en el PCB
 7. **Soldar el conector hembra de 8 pines** que falta en la cara inferior. Este conector conviene soldarlo el último para dejar espacio para meter el soldador y soldar los cables. Si se ha soldado primero el conector queda muy poco espacio libre y las soldaduras se complican 
 
-Así es como queda la placa: 
+Este es el aspecto de la placa: 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-PCB-04-aspecto.svg)  
 
