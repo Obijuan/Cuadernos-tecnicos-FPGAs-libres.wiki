@@ -239,7 +239,7 @@ En esta foto se pueden ver los detalles de conexión de los cables a los pines m
 
 ## Conexión en protoboard
 
-Una opción muy fácil también es usar una placa de prototipado (protoboard) donde colocar el LED y usar cables macho-hembra para conectar a la Alhambra II
+Una opción muy fácil también es usar una placa de prototipado (protoboard) donde colocar el LED y usar **cables macho-hembra** para conectar a la Alhambra II
 
 Estos son los **componentes** a usar:
 
