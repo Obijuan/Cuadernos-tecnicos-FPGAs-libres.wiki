@@ -74,7 +74,7 @@ Diferentes alternativas para la conexión de LEDs en la placa Alhambra-II, para 
   
 # Introducción
 
-La placa Alhambra-II incluye **8 LEDs** para hacer pruebas. Sin embargo, muchas veces **necesitamos más LEDS** para visualizar los números en binario o el estado de nuestros circuito. En este cuaderno técnico describiremos **diferentes alternativas** para añadir LEDs
+La placa **Alhambra-II** incluye **8 LEDs** para hacer pruebas. Sin embargo, muchas veces **necesitamos más LEDS** para visualizar los números en binario o el estado de nuestros circuito. En este cuaderno técnico describiremos **diferentes alternativas** para añadir LEDs
 
 # Lista de materiales
 
