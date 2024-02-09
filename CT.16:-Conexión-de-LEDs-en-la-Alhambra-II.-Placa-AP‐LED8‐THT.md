@@ -404,6 +404,7 @@ Este es el **esquema genérico**, común a todos los montajes:
 
 Este es el circuito de prueba para encender 8 LEDs indefinidamente, conectados en los pines `D0`-`D7`. Es similar al ejemplo 3, pero ahora el bloque **copy** es de **8 bits**
 
+([05-eight-LEDs-on.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT16-AP-LED8/Ejemplos/05-eight-LEDs-on.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-02-ledon.png)  
 
 ## Ejemplo 6: Secuencia: Movimiento de un bit a la derecha
