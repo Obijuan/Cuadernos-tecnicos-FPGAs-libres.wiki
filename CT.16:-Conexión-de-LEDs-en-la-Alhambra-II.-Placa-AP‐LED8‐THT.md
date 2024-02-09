@@ -694,6 +694,7 @@ Este circuito está implementado mediante una **máquina de estados**. Hay dos e
 
 Este es el circuito
 
+([13-LED8-cylon.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT16-AP-LED8/Ejemplos/13-LED8-cylon.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/AP-LED8-13-prueba-ejemplo-cylon.png)  
 
 Y este es el **video** donde se muestra su funcionamiento:
