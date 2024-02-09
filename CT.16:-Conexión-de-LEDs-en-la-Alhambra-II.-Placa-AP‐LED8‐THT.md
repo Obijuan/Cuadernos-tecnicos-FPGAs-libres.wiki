@@ -394,7 +394,7 @@ En este **vídeo** lo vemos en acción. Ambos LEDs están parpadeando (usando el
 
 Vamos a ver diferentes opciones para conectar **8 LEDS** a la Alhambra-II. Este número es **MUY IMPORTANTE** porque representa **UN BYTE** de información, que se utiliza muchísimo. Estos 8 LEDs, además, se pueden utilizar para **representar números de 16 y 32 bits**, mostrando en cada momento los bytes de diferentes pesos de estos números más grande
 
-Por eso, para conectar 8 LEDS más fácilmente y **depurar** nuestros circuitos, se ha diseñado y construido la placa [AP-LED8-THT](https://github.com/FPGAwars/AP-LED8-THT), que se presenta en detalle en la sección siguiente
+Por eso, para conectar 8 LEDS más fácilmente y **depurar** nuestros circuitos, se ha diseñado y construido la placa [AP-LED8-THT](https://github.com/FPGAwars/AP-LED8-THT), que se presenta en detalle en la última sección
 
 Este es el **esquema genérico**, común a todos los montajes:
 
