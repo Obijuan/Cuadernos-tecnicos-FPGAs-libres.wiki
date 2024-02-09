@@ -91,7 +91,7 @@ Aunque los LEDs se pueden comprar sueltos, existen **kits** con muchos leds, de 
 
 ## Placa de prototipado (Breadboard)
 
-Las **placas de prototipado** (Breadboard o protoboards) permite construir circuitos sencillos **pinchando** los componentes en ellas y **uniéndolos mediante cables** que también se pinchan en la propia placa, sin necesidad de soldar. Las hay de muchos tamaños. La que yo estoy usando en este cuaderno técnica es una versión **mini**, que tiene 170 agujeros distribuitos en dos bloques de 5 filas y 17 columnas
+Las **placas de prototipado** (Breadboard o protoboards) permite construir circuitos sencillos **pinchando** los componentes en ellas y **uniéndolos mediante cables** que también se pinchan en la propia placa, **sin necesidad de soldar**. Las hay de muchos tamaños. La que yo estoy usando en este cuaderno técnica es una versión **mini**, que tiene 170 agujeros distribuitos en dos bloques de 5 filas y 17 columnas
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/material-02-breadboard.png)  
 
