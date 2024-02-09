@@ -495,7 +495,7 @@ En algunas aplicaciones necesitaremos tener todavía más LEDs conectados. Por e
 
 ## Placa PCB prototipo LED6
 
-Los LEDs los podemos conectar utilizando cualquiera de las formas indicadas en las secciones anteriores. Pero en este apartado utilizaremos **PCBs prototipos**, que nos permite reutilizar los LEDs más fácilmente. Una manera muy sencilla es construirse un **PCB de 6 LEDs**, que podemos conectar en los pines D8-D13 y DD0-DD5. Si partimos de la placa de 8 LEDs conectada en D0-D7 y añadimos una de 6 LEDs, nos dará un total de 8+6 = **14 LEDs**. Si ahora conectamos otra de 6 LEDs, tendremos **20 LEDs**. Y si utilizamos los LEDs internos tendremos el máximo de **28 LEDs**
+Los LEDs los podemos conectar utilizando cualquiera de las formas indicadas en las secciones anteriores. Pero en este apartado utilizaremos **PCBs prototipos**, que nos permite reutilizar los LEDs más fácilmente. Una manera muy sencilla es construirse un **PCB de 6 LEDs**, que podemos conectar en los pines **D8-D13** y **DD0-DD5**. Si partimos de la placa de 8 LEDs conectada en D0-D7 y añadimos una de 6 LEDs, nos dará un total de 8+6 = **14 LEDs**. Si ahora conectamos otra de 6 LEDs, tendremos **20 LEDs**. Y si utilizamos los LEDs internos tendremos el máximo de **28 LEDs**
 
 La placa **LED6** se construye de forma similar a la **LED8**. Hay que utilizar una placa de **11x6 taladros**. Este es el aspecto que tiene:
 
