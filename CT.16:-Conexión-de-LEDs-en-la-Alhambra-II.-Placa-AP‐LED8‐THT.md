@@ -132,7 +132,7 @@ Se pueden comprar por separado, pero existen kits que incluyen además conectore
 
 Son placas a doble cara para soldar componentes y conectores para PCBs. Con ellas se pueden hacer prototipos más duraderos que los que se hacen con las placas de prototipado
 
-Vienen en diferentes tamaño, pero se pueden cortar fácilmente con sierras de marquetería para hacerlas del tamaño que queramos
+Vienen en diferentes tamaño, pero se pueden cortar fácilmente con **sierras de marquetería** para hacerlas del tamaño que queramos
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/material-07-pcbs-prototipado.png)  
 
