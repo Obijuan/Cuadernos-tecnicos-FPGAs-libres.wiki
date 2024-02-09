@@ -55,6 +55,7 @@
   * [Características](#caracter%C3%ADsticas)  
   * [Esquema de la placa](#esquema-de-la-placa)  
   * [PCB](#pcb)  
+  * [Montaje de la placa](#montaje-de-la-placa)  
   
   
 # Introducción
