@@ -2,6 +2,11 @@
 
 # Descripción
 
+Diferentes alternativas para la conexión de LEDs en la placa Alhambra-II, para depurar nuestros circuitos. Descripción de la placa AP-LED8-THT
+
+* **Icestudio**: Todos los ejemplos se han probado con **Icestudio-0.11.1w**. Usa esta versión o superior  
+* **Ejemplos**: Todos los **ejemplos** de este cuaderno técnico están accesibles en [su repositorio en github](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT16-AP-LED8/Ejemplos) 
+
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
