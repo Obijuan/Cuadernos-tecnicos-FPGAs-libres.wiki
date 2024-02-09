@@ -204,6 +204,7 @@ Simplemente enviamos un `1` por el pin `D0`, por lo que el LED permanece encendi
 
 Otra prueba clásica para un LED es hacerlo parpadear:
 
+([02-LED-blink.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT16-AP-LED8/Ejemplos/02-LED-blink.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-18-ejemplo2.png)  
 
 El periodo de parpadeo de este ejemplo es de medio segundo (500ms). Se está utilizando el componente **Heart-ms** de la colección **iceHeart**
