@@ -534,7 +534,7 @@ Este es el resultado cuando se carga el circuito del **ejemplo 7**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED14-04-Alhambra-leds-on.png)  
 
-En este **vídeo** lo vemos en acción cuando se carga el circuito **ejemplo 8**
+En este **vídeo** lo vemos en acción cuando se carga el circuito del **ejemplo 8**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/VXgaB3-0kxc/0.jpg)](https://www.youtube.com/watch?v=VXgaB3-0kxc)
 
