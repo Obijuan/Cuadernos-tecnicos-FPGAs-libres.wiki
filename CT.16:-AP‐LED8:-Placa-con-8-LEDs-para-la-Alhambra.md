@@ -660,11 +660,13 @@ Si la placa se ha soldado correctamente, al cargar el **ejemplo 5** se deben enc
 
 ### Secuencia: Movimiento de un bit hacia la derecha
 
+Este es el resultado al cargar el circuito del **ejemplo 6**: un bit se desplaza hacia la derecha encendiendo el LED correspondiente. Al llegar a la derecha comienza de nuevo por la izquierda
+
+[![Click to see the youtube video](http://img.youtube.com/vi/OHqdEKLn7Iw/0.jpg)](https://www.youtube.com/watch?v=OHqdEKLn7Iw)
+
+### Ejemplo 13: Secuencia de el coche fantástico  
+
 TODO
-
-(Vídeo)  
-
-### Ejemplo 3: El coche fantástico  
 
 (Circuito)  
 
