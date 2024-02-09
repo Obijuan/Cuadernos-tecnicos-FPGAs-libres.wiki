@@ -255,7 +255,7 @@ Este es el **Montaje real**:
 
 ## Soldando un LED en un conector hembra de 3 vías
 
-El LED de 3mm se puede soldar a un conector hembra de 3 vías y conectarlo así muy fácilmente a la Alhambra II. Partimos de una tira de pines hembra y usando unos alicates lo cortamos en un conector de 3 pines. Al realizar el corte es posible que haya que utilizar una lima para dejar los bordes lisos (ya que normalmente estos cortes no salen limpios)
+El LED de 3mm se puede soldar a un conector hembra de 3 vías y conectarlo así muy fácilmente a la Alhambra II. Partimos de una tira de pines hembra y usando unos alicates lo cortamos en **un conector de 3 pines** (1). Al realizar el corte es posible que haya que utilizar una lima para dejar los bordes lisos (ya que normalmente estos cortes no salen limpios)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/material-10-led-conector-hemra-3.svg)  
 
