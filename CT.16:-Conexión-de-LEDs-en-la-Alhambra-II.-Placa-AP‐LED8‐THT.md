@@ -382,7 +382,7 @@ Soldamos los dos **LEDs de 3mm** en la cara superior y dos **conectores hembra d
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-10-pcb.svg)  
 
-Esta es la placa conectada a los pines `D0` y `D1`, con los dos leds encendidos. En la foto de la derecha se ven los detalles de conexión (y los LEDS están apagados
+Esta es la placa conectada a los pines `D0` y `D1`, con los dos leds encendidos. En la foto de la derecha se ven los detalles de conexión (los LEDS están apagados)  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-11-pcb.svg)  
 
