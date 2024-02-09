@@ -609,13 +609,13 @@ La ventaja de utilizar un PCB industrial es que su uso es muy **cómodo** y **fi
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/AP-LED8-04-pcb.svg)  
 
-(Fotos del PCB)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/AP-LED8-05-pcb.png)  
 
+El PCB es muy sencillo. Se ha diseñado así para que resulte muy fácil de replicar por estudiantes que estén aprendiendo a hacer PCBs. Se han utilizado componentes pasantes para que resulte más fácil de montar y soldar, para que los estudiantes lo aprendan y practiquen
+
+## Montaje de la placa
 
 TODO
 
-* Diseña tu propio PCB
-* Diseño del PCB
-* Montaje de la placa
 * Probando la placa
 
