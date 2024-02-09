@@ -317,6 +317,7 @@ Este es el esquema genérico, común a todos los montajes:
 
 Este es el circuito de prueba para encender DOS LEDs indefinidamente. Por defecto se usan los pines `D0` y `D1`
 
+([03-two-LEDs-on.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT16-AP-LED8/Ejemplos/03-two-LEDs-on.ice)  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED2-01-ledon.png)  
 
 Se utiliza el bloque **Copy** de 2 bits para obtener un bus de 2-bits a `1` que se saca hacia los dos LEDs. Lo interesante de este ejemplo es que escala fácilmente para encender N LEDs. Basta con colocar el bloque **copy** de N bits
