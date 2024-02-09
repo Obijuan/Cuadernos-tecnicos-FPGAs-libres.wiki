@@ -648,6 +648,12 @@ Para montarla hay que seguir estos pasos:
 
 ## Probando la placa
 
+La placa la probamos usando los **ejemplos 5** y **6**: encender todos los LEDs y mostrar una secuencia de un LED desplazándose
+
+### Encendiendo todos los LEDs
+
+
+
 TODO
 
 
