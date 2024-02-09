@@ -692,7 +692,7 @@ Este es el resultado al cargar el circuito del **ejemplo 6**: un bit se desplaza
 Una secuencia "clásica" es la del **coche fantástico** (Knight rider) o la del **ojo de Cylon** de la serie **Galáctica**  
 Este circuito está implementado mediante una **máquina de estados**. Hay dos estados: derecha e izquierda. Cuando se activan los extremos del registro de desplazamiento derecha-izquierda (endR, endL) se cambia al estado correspondiente para cambiar la dirección
 
-Este es el circuito
+Este es el circuito:
 
 ([13-LED8-cylon.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT16-AP-LED8/Ejemplos/13-LED8-cylon.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/AP-LED8-13-prueba-ejemplo-cylon.png)  
