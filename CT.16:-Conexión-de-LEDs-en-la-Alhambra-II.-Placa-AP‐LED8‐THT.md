@@ -481,7 +481,7 @@ Así es como queda la placa:
 
 ### Probando la placa
 
-Aquí está la placa conectada a la Alhambra-II, y con los LEDs encendido (Circuito del ejemplo 5 cargado). En la izquierda se ven detalles de la placa, con los LEDs apagados
+Aquí está la placa conectada a la Alhambra-II, y con los LEDs encendido (Circuito del ejemplo 5 cargado). En la derecha se ven detalles de la placa, con los LEDs apagados
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-PCB-05-alhabra-ii.svg)  
 
