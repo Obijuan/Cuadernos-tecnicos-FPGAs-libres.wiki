@@ -687,6 +687,8 @@ Y este es el **video** donde se muestra su funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/udTLXzjnCnY/0.jpg)](https://www.youtube.com/watch?v=udTLXzjnCnY)
 
+# Conclusiones
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
