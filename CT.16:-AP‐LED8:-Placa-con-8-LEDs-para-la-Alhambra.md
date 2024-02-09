@@ -614,6 +614,10 @@ La ventaja de utilizar un PCB industrial es que su uso es muy **cómodo** y **fi
 
 El PCB es muy sencillo. Se ha diseñado así para que resulte muy fácil de replicar por estudiantes que estén aprendiendo a hacer PCBs. Se han utilizado componentes pasantes para que resulte más fácil de montar y soldar, para que los estudiantes lo aprendan y practiquen
 
+En total se han fabricado 20 PCBs en esta primera tirada
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/AP-LED8-06-pcb.png)  
+
 ## Montaje de la placa
 
 TODO
