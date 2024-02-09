@@ -485,7 +485,7 @@ Aquí está la placa conectada a la Alhambra-II, y con los LEDs encendido (Circu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-PCB-05-alhabra-ii.svg)  
 
-En este **vídeo** lo vemos en acción. Ambos LEDs están parpadeando (usando el ejemplo 4)5
+En este **vídeo** lo vemos en acción. Ambos LEDs están parpadeando (usando el ejemplo 6)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/1PQkYjDqyis/0.jpg)](https://www.youtube.com/watch?v=1PQkYjDqyis)
 
