@@ -642,7 +642,7 @@ Para montarla hay que seguir estos pasos:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/AP-LED8-10-montaje.png)  
 
-4. **Soldar los conectores hembra**. ¡Ya tenemos la placa lista!
+4. **Soldar los conectores hembra**. Insertar los conectores hembra por la cara inferior, y soldarlos por la cara superior. Es importante soldar primero sólo un pin de un conector, y asegurarse de que el conector queda recto y totalmente apoyado en el PCB. Luego ya se pueden soldar el resto de pines. Se repite para el segundo conector. ¡Ya tenemos la placa lista!
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/AP-LED8-11-montaje.png)  
 
