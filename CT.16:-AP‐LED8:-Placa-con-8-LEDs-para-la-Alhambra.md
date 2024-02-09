@@ -59,7 +59,7 @@
   * [Probando la placa](#probando-la-placa-1)  
     * [Encendiendo todos los LEDs](#encendiendo-todos-los-leds)  
     * [Secuencia: Moviendo un bit hacia la derecha](#secuencia-movimiento-de-un-bit-hacia-la-derecha)  
-    * [Ejemplo 13: Secuencia del coche fantástico](#ejemplo-13-secuencia-de-el-coche-fant%C3%A1stico)  
+    * [Ejemplo 13: Secuencia del coche fantástico](#ejemplo-13-secuencia-del-coche-fant%C3%A1stico)  
   
   
 # Introducción
@@ -665,7 +665,7 @@ Este es el resultado al cargar el circuito del **ejemplo 6**: un bit se desplaza
 
 [![Click to see the youtube video](http://img.youtube.com/vi/OHqdEKLn7Iw/0.jpg)](https://www.youtube.com/watch?v=OHqdEKLn7Iw)
 
-### Ejemplo 13: Secuencia de el coche fantástico  
+### Ejemplo 13: Secuencia del coche fantástico  
 
 TODO
 
