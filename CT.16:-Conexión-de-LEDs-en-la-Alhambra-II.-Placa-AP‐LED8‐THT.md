@@ -461,7 +461,7 @@ La placa de PCB prototipo es más grande de lo necesario. Para construir la plac
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-PCB-02-material.svg)  
 
-En esta figura se muestra un diagrama de las conexiones. Las de la parte superior están hechas directamente con estaño, uniendo pines adyacentes. Las de la cara inferior están hechas con estañao (GND, negativo de los LEDs) y cables de wrapping (Positivo de los LEDs)  
+En esta figura se muestra un diagrama de las conexiones. Las de la parte superior están hechas directamente con estaño, uniendo pines adyacentes. Las de la cara inferior están hechas con estaño (GND, negativo de los LEDs) y cables de wrapping (Positivo de los LEDs)  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-PCB-03-top-connections.svg)  
 
