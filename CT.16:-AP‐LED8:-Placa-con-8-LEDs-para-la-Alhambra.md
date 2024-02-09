@@ -676,9 +676,7 @@ Este es el circuito
 
 Y este es el **video** donde se muestra su funcionamiento:
 
-TODO
-
-[![Click to see the youtube video](http://img.youtube.com/vi/OHqdEKLn7Iw/0.jpg)](https://www.youtube.com/watch?v=OHqdEKLn7Iw)
+[![Click to see the youtube video](http://img.youtube.com/vi/udTLXzjnCnY/0.jpg)](https://www.youtube.com/watch?v=udTLXzjnCnY)
 
 
 
