@@ -655,12 +655,11 @@ La placa la probamos usando los **ejemplos 5** y **6**: encender todos los LEDs 
 
 Si la placa se ha soldado correctamente, al cargar el **ejemplo 5** se deben encender todos los LEDs:
 
-(foto)  
-
-
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/AP-LED8-12-prueba-leds-on.png)  
 
 ### Secuencia: Movimiento de un bit hacia la derecha
+
+TODO
 
 (Vídeo)  
 
