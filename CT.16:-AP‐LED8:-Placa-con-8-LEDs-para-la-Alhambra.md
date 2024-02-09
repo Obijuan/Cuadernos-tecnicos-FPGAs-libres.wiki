@@ -58,6 +58,7 @@
   * [Montaje de la placa](#montaje-de-la-placa)  
   * [Probando la placa](#probando-la-placa-1)  
     * [Encendiendo todos los LEDs](#encendiendo-todos-los-leds)  
+    * [Secuencia: Moviendo un bit hacia la derecha](#secuencia-movimiento-de-un-bit-hacia-la-derecha)  
   
   
 # Introducción
