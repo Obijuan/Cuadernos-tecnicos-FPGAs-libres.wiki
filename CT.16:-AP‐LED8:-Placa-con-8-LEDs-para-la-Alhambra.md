@@ -620,7 +620,33 @@ En total se han fabricado 20 PCBs en esta primera tirada
 
 ## Montaje de la placa
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/AP-LED8-07-montaje.svg)  
+
+Para **montar la placa** necesitamos estos componentes:
+
+* **8 LEDs de 3mm**
+* **2 conectores hembra de 8 pines** (Paso de 2.54mm)
+
+Para montarla hay que seguir estos pasos:
+
+1. **Insertar los LEDs**, con la polaridad correcta. La pata más larga (+) hay que ponerla hacia arriba. La pata corta (-) entra por el pad cuadrado (inferior). Las patas hay que separarlas para que los LEDs no se caigan
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/AP-LED8-08-montaje.png)  
+
+2. **Soldar una de las dos patas** de cada LED. Soldar una pata nos permite recolocar el LED fácilmente para que quede totalmente apoyado en el PCB, y sobre todo, que queden todos los LEDs alineados
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/AP-LED8-09-montaje.png)  
+
+3. **Soldar la otra pata** de cada LED. Ahora ya se pueden cortar las dos patas
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/AP-LED8-10-montaje.png)  
+
+4. **Soldar los conectores hembra**. ¡Ya tenemos la placa lista!
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/AP-LED8-11-montaje.png)  
+
+## Probando la placa
+
 TODO
 
-* Probando la placa
 
