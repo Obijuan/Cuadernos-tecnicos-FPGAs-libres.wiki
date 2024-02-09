@@ -211,7 +211,7 @@ El periodo de parpadeo de este ejemplo es de medio segundo (500ms). Se está uti
 
 ## Conexión directa
 
-Una forma muy sencilla de conectar un LED a la Alhambra II es pinchar la pata larga del LED (el positivo) al pin `Dx` de la Alhambra II (Por ejemplo el pin `D0`) y el otro pin se lleva al pin macho de GND. Esta conexión no es muy estable, pero sirve para hacer pruebas rápidas (por ejemplo comprobar si un LED está fundido o no)
+Una forma muy sencilla de conectar un LED a la Alhambra II es pinchar la pata larga del LED (el positivo) al pin `Dx` de la Alhambra II (Por ejemplo el pin `D0`) y el otro pin se lleva al pin macho de GND. Esta conexión **no es muy estable**, pero sirve para hacer pruebas rápidas (por ejemplo comprobar si un LED está fundido o no)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED1-03-conn-dir.svg)  
 
