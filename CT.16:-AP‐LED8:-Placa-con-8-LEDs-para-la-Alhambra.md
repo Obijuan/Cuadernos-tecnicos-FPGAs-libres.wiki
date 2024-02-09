@@ -57,6 +57,7 @@
   * [PCB](#pcb)  
   * [Montaje de la placa](#montaje-de-la-placa)  
   * [Probando la placa](#probando-la-placa-1)  
+    * [Encendiendo todos los LEDs](#encendiendo-todos-los-leds)  
   
   
 # Introducción
@@ -652,8 +653,23 @@ La placa la probamos usando los **ejemplos 5** y **6**: encender todos los LEDs 
 
 ### Encendiendo todos los LEDs
 
+Si la placa se ha soldado correctamente, al cargar el **ejemplo 5** se deben encender todos los LEDs:
+
+(foto)  
 
 
 TODO
+
+### Secuencia: Movimiento de un bit hacia la derecha
+
+(Vídeo)  
+
+### Ejemplo 3: El coche fantástico  
+
+(Circuito)  
+
+(Video)  
+
+
 
 
