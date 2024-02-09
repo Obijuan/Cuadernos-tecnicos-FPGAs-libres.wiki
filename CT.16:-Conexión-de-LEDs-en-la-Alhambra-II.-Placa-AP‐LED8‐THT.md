@@ -587,6 +587,7 @@ Este es el circuito de prueba para encender **28 LEDs** indefinidamente, conecta
 
 Este circuito **desplaza un bit a la derecha** por los **28 LEDs**. Cuando el bit llega al extremo derecho comienza de nuevo por la izquierda. El movimiento se realiza a velocidad constante. Se utilizan un **registro de desplazamiento a la derecha** (SR), de **28 bits**
 
+([12-28-LEDs-blink.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT16-AP-LED8/Ejemplos/12-28-LEDs-blink.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED28-02-Ejemplo-12.png)  
 
 ### Pruebas
