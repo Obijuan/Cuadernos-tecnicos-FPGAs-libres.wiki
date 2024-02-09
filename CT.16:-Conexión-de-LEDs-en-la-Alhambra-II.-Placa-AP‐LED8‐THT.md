@@ -429,7 +429,7 @@ Este es el esquema del montaje
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-05-fritzing.svg)  
 
-En esta foto se muestra el **montaje real**, con los dos LEDs apagados:
+En esta foto se muestra el **montaje real**, con los ocho LEDs apagados:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-06-montaje.png)  
 
