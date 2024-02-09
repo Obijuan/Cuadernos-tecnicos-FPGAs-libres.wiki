@@ -56,6 +56,7 @@
   * [Esquema de la placa](#esquema-de-la-placa)  
   * [PCB](#pcb)  
   * [Montaje de la placa](#montaje-de-la-placa)  
+  * [Probando la placa](#probando-la-placa-1)  
   
   
 # Introducción
