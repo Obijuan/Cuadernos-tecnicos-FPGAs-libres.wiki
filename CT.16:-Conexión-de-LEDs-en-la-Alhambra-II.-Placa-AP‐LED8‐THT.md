@@ -678,7 +678,13 @@ Y este es el **video** donde se muestra su funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/udTLXzjnCnY/0.jpg)](https://www.youtube.com/watch?v=udTLXzjnCnY)
 
+# Autor
 
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/CC_BY-SA_icon.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
 
 
 
