@@ -25,14 +25,14 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 | 13  | [Señales periódicas y temporización](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT13:-Se%C3%B1ales-peri%C3%B3dicas-y-temporizaci%C3%B3n)        |  
 |14 | [Buses: Medio compartido](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT14:-Buses:-medio-compartido)  |                   
 | 15 | [Memoria flash serie SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.15:-Memoria-flash-SPI) |  
+| 16 | [AP‐LED8: Placa con 8 LEDs para la Alhambra](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT) |   
 
 ### Pendientes:
 
 (No necesariamente en este orden)
 
 | Numero  |  Título |
-|---|-----------------------------------------------|
-| 16 | [AP‐LED8: Placa con 8 LEDs para la Alhambra](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT) |      
+|---|-----------------------------------------------|   
 | 17 | [Periféricos PMOD](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT17:-Perif%C3%A9ricos-PMOD)  |  
 |    | [Log: Pantalla OLED-SSH1106](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/OLED%E2%80%90ssh1106)  |
 |   | [Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Fundamentos.-Sistema-Unario) |  
