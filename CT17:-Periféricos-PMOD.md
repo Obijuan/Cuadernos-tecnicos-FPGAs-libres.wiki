@@ -2,6 +2,8 @@
 
 # Contenido
 
+* [Introducción](#introducci%C3%B3n)  
+
 # Introducción
 
 Para **conectar placas periféricas sencillas** a nuestra FPGA podemos utilizar **cables dupont** (los vimos en el [cuaderno técnico 16](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT)), para unir los pines de ambas placas, o para conectar directamente componentes discretos pinchados en una **breadboard**. Esto nos permite conectar fácilmente LEDs, pantallas LCDs, displays de 7 segmentos, etc.
