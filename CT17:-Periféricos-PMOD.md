@@ -6,7 +6,9 @@
 
 # Interfaz PMOD
 
-La **especifición oficial del PMOD** está disponible en este documento PDF: [pmod-interface-specification-1_3_1.pdf](https://digilent.com/reference/_media/reference/pmod/pmod-interface-specification-1_3_1.pdf)  
+La **especifición oficial del PMOD** está disponible en este documento PDF: [pmod-interface-specification-1_3_1.pdf](https://digilent.com/reference/_media/reference/pmod/pmod-interface-specification-1_3_1.pdf). En él se definen todos los tipos de conector a usar, las dimensiones, la disposición de los pines (pinout), etc.
+
+En este cuaderno técnico lo resumiremos y presentaremos **las ideas más imporantes** 
 
 
 
