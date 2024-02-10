@@ -4,19 +4,15 @@
 
 # Introducción
 
-TODO
+# Interfaz PMOD
+
+La **especifición oficial del PMOD** está disponible en este documento PDF: [pmod-interface-specification-1_3_1.pdf](https://digilent.com/reference/_media/reference/pmod/pmod-interface-specification-1_3_1.pdf)  
+
+
+
+
 
 # Placas FPGA con conexión directa de PMOD
-
-## Icestick
-
-## icebreaker
-
-## Nandland go-board
-
-## Radiona ULX3s
-
-## iceSugar
 
 # Algunos PMODs
 
@@ -34,5 +30,29 @@ Información para procesar de los PMODS:
 
 https://en.wikipedia.org/wiki/Pmod_Interface
 
-https://digilent.com/reference/_media/reference/pmod/pmod-interface-specification-1_3_1.pdf
+
+
+# LOG
+
+## Sábado, 10-Feb-2024
+
+Comenzamos este CT... lo primero es recopilar todas las placas y pmods que tengo. Luego las iremos documentando y probando una a una...  
+
+* Placas FPGA con PMODs que tengo:
+  * Icestick
+  * ULX3S Radiona
+  * iceBreker
+  * NandLand Go-board
+  * iceSugar
+  * MyStrom blackIce
+
+* Módulos pmod
+  * 8 LEDs
+  * 5 LEDs + 3 pulsadores (icebreker)
+  * 8 switches (icebreaker)
+  * 8 switches icesugar
+  * 2x7 segmentos
+  * Sonido
+  * Dinamic RAM SPI
+
 
