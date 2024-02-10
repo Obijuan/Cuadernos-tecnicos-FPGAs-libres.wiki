@@ -10,6 +10,8 @@ Para **conectar placas periféricas sencillas** a nuestra FPGA podemos utilizar 
 
 En este ejemplo vemos cómo está conectada una placa con **4 pulsadores** a los pines `D0-D3` de la Alhambra-II, utilizando **5 cables dupont hembra-hembra** (4 para los pulsadores y 1 para GND)
 
+TODO
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Intro-01.svg)  
 
 Para que sea más cómodo utilizamos placas en PCB que se conectan directamente a nuestra FPGA. Un ejemplo es la placa AP-LED8-THT que está diseñada para conectarse directamente a la Alhambra-II, y facilitar muchísimo las pruebas
