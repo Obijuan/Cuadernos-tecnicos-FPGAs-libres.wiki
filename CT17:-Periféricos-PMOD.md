@@ -8,7 +8,9 @@
 
 Para **conectar placas periféricas sencillas** a nuestra FPGA podemos utilizar **cables dupont** (los vimos en el [cuaderno técnico 16](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT)), para unir los pines de ambas placas, o para conectar directamente componentes discretos pinchados en una **breadboard**. Esto nos permite conectar fácilmente LEDs, pantallas LCDs, displays de 7 segmentos, etc.
 
-(Foto)
+En este ejemplo vemos cómo está conectada una placa con 4 pulsadores a los pines D0-D3 de la Alhambra-II, utilizando 5 cables dupont hembra-hembra (4 para los pulsadores y 1 para GND)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Intro-01.svg)  
 
 Para que sea más cómodo utilizamos placas en PCB que se conectan directamente a nuestra FPGA. Un ejemplo es la placa AP-LED8-THT que está diseñada para conectarse directamente a la Alhambra-II, y facilitar muchísimo las pruebas
 
