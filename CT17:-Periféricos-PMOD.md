@@ -10,6 +10,16 @@ La **especifición oficial del PMOD** está disponible en este documento PDF: [p
 
 En este cuaderno técnico lo resumiremos y presentaremos **las ideas más imporantes** 
 
+## Terminología
+
+Partimos de una **placa principal** con una FPGA, a la que llamaremos **placa base**. Queremos conectarle diferentes **periféricos**, que denominaremos **PMODS**
+
+La idea que hay detrás de todo esto es que los **PMODS** se puedan utilizar desde diferentes placas bases. Así por ejemplo, un PMOD de 8 leds lo podemos usar con la placa Icestick, o bien con la NandLand Go-board.  El mismo PMOD lo **reutilizamos** entre dos placas diferentes:
+
+(Foto)  
+
+
+
 
 
 
