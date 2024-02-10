@@ -25,7 +25,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 | 13  | [Señales periódicas y temporización](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT13:-Se%C3%B1ales-peri%C3%B3dicas-y-temporizaci%C3%B3n)        |  
 |14 | [Buses: Medio compartido](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT14:-Buses:-medio-compartido)  |                   
 | 15 | [Memoria flash serie SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.15:-Memoria-flash-SPI) |  
-| 16 | [AP‐LED8: Placa con 8 LEDs para la Alhambra](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT) |   
+| 16 | [Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT) |   
 
 ### Pendientes:
 
