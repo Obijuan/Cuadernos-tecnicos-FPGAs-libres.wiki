@@ -4,6 +4,18 @@
 
 # Introducción
 
+Para **conectar placas periféricas sencillas** a nuestra FPGA podemos utilizar **cables dupont** (los vimos en el [cuaderno técnico 16](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT)), para unir los pines de ambas placas, o para conectar directamente componentes discretos pinchados en una **breadboard**. Esto nos permite conectar fácilmente LEDs, pantallas LCDs, displays de 7 segmentos, etc.
+
+(Foto)
+
+Para que sea más cómodo utilizamos placas en PCB que se conectan directamente a nuestra FPGA. Un ejemplo es la placa AP-LED8-THT que está diseñada para conectarse directamente a la Alhambra-II, y facilitar muchísimo las pruebas
+
+(Foto) 
+
+Sin embargo, esto es un problema. Cada fabricante define su propio conectar y sólo se puede usar con sus propias placas. Lo ideal sería tener una **INTERFAZ UNIVERSAL** que permite, dentro de lo posible, utilizar una misma placa periférica para diferenes FPGAs
+
+Ese es el objeto de la INTERFAZ PMOD: **Peripheral MODules**. Es un estándar abierto para construir placas periféricas, con pocos pines de datos y baja velocidad, que se pueda conectar a diferentes placas de FPGAs
+
 # Interfaz PMOD
 
 La **especifición oficial del PMOD** está disponible en este documento PDF: [pmod-interface-specification-1_3_1.pdf](https://digilent.com/reference/_media/reference/pmod/pmod-interface-specification-1_3_1.pdf). En él se definen todos los tipos de conector a usar, las dimensiones, la disposición de los pines (pinout), etc.
@@ -12,11 +24,17 @@ En este cuaderno técnico lo resumiremos y presentaremos **las ideas más impora
 
 ## Terminología
 
-Partimos de una **placa principal** con una FPGA, a la que llamaremos **placa base**. Queremos conectarle diferentes **periféricos**, que denominaremos **PMODS**
+Partimos de una **placa principal** con una FPGA, a la que llamaremos **placa base**. Queremos conectarle diferentes **periféricos**, que denominaremos **PMODs**
+
+La conexión se realiza a través de **2 conectores**, uno en la placa base y otro en el PDMO. El conector de la placa base es **HEMBRA** mientras que el conector del PMOD es **MACHO**
+
+(Dibujo ejemplo de la Nandland go-board y un pmod de 8 leds, con explicación de cada parte)  
 
 La idea que hay detrás de todo esto es que los **PMODS** se puedan utilizar desde diferentes placas bases. Así por ejemplo, un PMOD de 8 leds lo podemos usar con la placa Icestick, o bien con la NandLand Go-board.  El mismo PMOD lo **reutilizamos** entre dos placas diferentes:
 
-(Foto)  
+(Foto de la placa de los LEDs conectado a una Icestick)
+
+(Foto de la placa de los LEDs conectada a una iceBreaker)    
 
 
 
