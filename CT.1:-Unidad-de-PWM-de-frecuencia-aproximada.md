@@ -4,8 +4,11 @@
 
 Las **señales PWM** nos permite tener **salidas analógicos** a partir de pines digitales, y se usan en aplicaciones como el **control de motores** de corriente continúa o modulación de la **intesidad de brillo de los LEDs**, entre otras cosas. En este cuaderno técnico aprenderemos cómo hacer nuestros propias **unidades de PWM** y cómo usarlas en nuestras aplicaciones
 
-# Historia
-* 2019-Enero-02: Version inicial del cuaderno técnico
+# Historial
+
+* **2019-Enero-02**: Version inicial del cuaderno técnico
+* **2023-Junio-23**: Añadida versión PDF, maquetada por Carlos Venegas (@cavearr)
+* **2024-Abril-03**: Ejemplos adaptados a la nueva toolchain: apio-0.9.3. Eliminado el error en la verificación. Probados con icestudio 0.11.3wip
 
 # VERSION EN PDF
 
