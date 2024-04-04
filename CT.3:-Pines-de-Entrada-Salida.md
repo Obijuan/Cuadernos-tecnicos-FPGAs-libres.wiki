@@ -148,7 +148,7 @@ Este circuito es **equivalente** al **ejemplo 1** (consume los mismos recursos),
 Si conectamos cualquier otra cosa que no sea un **pin real**, a su **entrada pin**, obtendremos el siguiente **error**:
 
 ```
-SB_IO PACKAGE_PIN not connected to toplevel port
+ERROR: No wire found for port PACKAGE_PIN on destination cell
 ```
 
 Imaginemos que en nuestro circuito queremos **negar** la entrada. Si colocamos la **puerta NOT** a continuación del bloque entrada... se producirá el **error**. ¡Es incorrecto! El bloque InOut es un **bloque PIO**, y está asociado **SIEMPRE** a un **pin físico**. Por lo que a su entrada pin debe conectarse bien a un bloque de entrada o de salida
