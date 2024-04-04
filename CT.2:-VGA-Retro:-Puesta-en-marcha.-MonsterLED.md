@@ -4,6 +4,11 @@
 
 Los **controladores VGA** nos permiten mostrar **información gráfica** en los **monitores**. Empezaremos a entenderlos, de manera práctica, partiendo de lo más básico: una **resolución de 256x240** y un **único canal** de color. Haremos experimentos para encender un pixel "gordo" (MonsterLED) y lo ampliaremos a dos píxeles (VGALED), para sentar la bases prácticas y poder realizar diseños más complejos en los siguientes cuadernos técnicos
 
+# Historial
+
+* **2019-Abril-2019**: Version inicial del cuaderno técnico
+* **2024-Abril-04**: Ejemplos adaptados a la nueva toolchain: apio-0.9.3. Eliminado el error en la verificación. Probados con icestudio 0.11.3wip. Los ejemplos actualizados se encuentra en [este repo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT2-VGA-Retro-I/examples). Los ejemplos que están en la colección Jedi (considerada ya obsoleta) no se han modificado
+
 # Colección
 
 [Colection-Jedi-v1.3.0.zip](https://github.com/FPGAwars/Collection-Jedi/archive/v1.3.0.zip): Colección para este cuaderno técnico. Descargar e instalar 
