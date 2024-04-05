@@ -4,6 +4,11 @@
 
 Los **pines** de la FPGA se pueden configurar como **entradas**, **salidas** o **entrada/salida**. La configuración **bidireccional** de los pines es muy importante para implementar controladores de buses, como por ejemplo el I2C, 1-wire, LCDs, etc. Aprenderemos cómo configurarlos en Icestudio
 
+# Historial
+
+* **2019-Abril-20**: Version inicial del cuaderno técnico
+* **2024-Abril-05**: Ejemplos adaptados a la nueva toolchain: apio-0.9.3. Eliminado el error en la verificación. Probados con icestudio 0.11.3wip (futura versión 0.12)
+
 # Colección
 
 [Colection-Jedi-v1.4.0.zip](https://github.com/FPGAwars/Collection-Jedi/archive/v1.4.0.zip): Colección para este cuaderno técnico. Descargar e instalar 
