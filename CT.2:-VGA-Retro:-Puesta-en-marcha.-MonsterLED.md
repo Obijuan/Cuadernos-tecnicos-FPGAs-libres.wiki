@@ -7,7 +7,7 @@ Los **controladores VGA** nos permiten mostrar **información gráfica** en los 
 # Historial
 
 * **2019-Abril-11**: Version inicial del cuaderno técnico
-* **2024-Abril-04**: Ejemplos adaptados a la nueva toolchain: apio-0.9.3. Eliminado el error en la verificación. Probados con icestudio 0.11.3wip. Los ejemplos actualizados se encuentra en [este repo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT2-VGA-Retro-I/examples). Los ejemplos que están en la colección Jedi (considerada ya obsoleta) no se han modificado
+* **2024-Abril-04**: Ejemplos adaptados a la nueva toolchain: apio-0.9.3. Eliminado el error en la verificación. Probados con icestudio 0.11.3wip (Futura versión 0.12). Los ejemplos actualizados se encuentra en [este repo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT2-VGA-Retro-I/examples). Los ejemplos que están en la colección Jedi (considerada ya obsoleta) no se han modificado
 
 # Colección
 
