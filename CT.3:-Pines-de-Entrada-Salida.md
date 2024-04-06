@@ -7,7 +7,9 @@ Los **pines** de la FPGA se pueden configurar como **entradas**, **salidas** o *
 # Historial
 
 * **2019-Abril-20**: Version inicial del cuaderno técnico
-* **2024-Abril-05**: Ejemplos adaptados a la nueva toolchain: apio-0.9.3. Eliminado el error en la verificación. Probados con icestudio 0.11.3wip (futura versión 0.12). Los pantallazos de los ejemplos no se han actualizado todavía
+* **2024-Abril-05**: 
+  * Ejemplos adaptados a la nueva toolchain: apio-0.9.3. Eliminado el error en la verificación. Probados con icestudio 0.11.3wip (futura versión 0.12). Los pantallazos de los ejemplos no se han actualizado todavía
+  * Todos los bloques `InOut` se han actualizado con los de la versión 0.2 de la colección `iceIO` 
 
 # Colección y ejemplos
 
