@@ -99,7 +99,7 @@ Lo **cargamos** y **probamos**. No hay nada espcial: Los dos LEDs, 0 y 1, se enc
 
 ### Ejemplo 2-2: Grupo de dos LEDs, con bloque multiplicador de cables
 
-Otra manera de agrupar los LEDs es utilizar **salidas de bus**, con el grupo de LEDs, y usar el **bloque multiplicador de cables** conectado a ese bus. Para obtener el grupo del ejemplo anterior, de **dos LEDs**, usamos el bloque **mult-1-2**, disponible en **Varios/Bus/2_bits/mult-1-2**
+Otra manera de agrupar los LEDs es utilizar **salidas de bus**, con el grupo de LEDs, y usar el **bloque multiplicador de cables** conectado a ese bus. Para obtener el grupo del ejemplo anterior, de **dos LEDs**, usamos el bloque **copy-02**, de la [colección icewires](https://github.com/FPGAwars/iceWires/wiki)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT4-control-LEDs/leds-07.png)
 
