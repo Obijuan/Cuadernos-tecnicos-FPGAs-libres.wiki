@@ -4,6 +4,13 @@
 
 La **intensidad** del brillo de los LEDs la podemos controlar de forma analógica, usando **señales PWM**. Mediante los nuevos bloques que se muestra en este cuadernos podremos **cambiar el brillo** y generar fácilmente efectos de **fundido** y **desvanecimiento** 
 
+# Historial
+
+* **2019-Abril-20**: Version inicial del cuaderno técnico
+* **2024-Abril-05**: 
+  * Ejemplos adaptados a la nueva toolchain: apio-0.9.3. Eliminado el error en la verificación. Probados con icestudio 0.11.3wip (futura versión 0.12). Los pantallazos de los ejemplos no se han actualizado todavía
+  * Todos los bloques `InOut` se han actualizado con los de la versión 0.2 de la colección `iceIO` 
+
 # Vídeo
 
 * **Fecha**: 2019/Mayo/29
