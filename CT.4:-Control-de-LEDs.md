@@ -6,10 +6,10 @@ La **intensidad** del brillo de los LEDs la podemos controlar de forma analógic
 
 # Historial
 
-* **2019-Abril-20**: Version inicial del cuaderno técnico
-* **2024-Abril-05**: 
+* **2019-Mayo-24**: Version inicial del cuaderno técnico
+* **2024-Abril-06**: 
   * Ejemplos adaptados a la nueva toolchain: apio-0.9.3. Eliminado el error en la verificación. Probados con icestudio 0.11.3wip (futura versión 0.12). Los pantallazos de los ejemplos no se han actualizado todavía
-  * Todos los bloques `InOut` se han actualizado con los de la versión 0.2 de la colección `iceIO` 
+  * Todos los bloques se han movido a la [colección iceLEDs](https://github.com/FPGAwars/iceLeds). Previamente estaban en la colección **Jedi**
 
 # Vídeo
 
@@ -19,9 +19,10 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/0ybt8NOvmWs/0.jpg)](https://www.youtube.com/watch?v=0ybt8NOvmWs&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=29)
 
-# Colección
+# Colecciones y ejemplos
 
-[Colection-Jedi-v1.5.0.zip](https://github.com/FPGAwars/Collection-Jedi/archive/v1.5.0.zip): Colección para este cuaderno técnico. Descargar e instalar 
+* [Colección iceLEDs](https://github.com/FPGAwars/iceLeds): Colección para este cuaderno técnico. Descargar e instalar  
+* Todos los ejemplos están disponibles [en este repositorio](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT4-control-LEDs/examples)
 
 # Contenido
 
