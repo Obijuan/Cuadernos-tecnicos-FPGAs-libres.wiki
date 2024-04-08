@@ -94,7 +94,7 @@ Para hacer pruebas genéricas usaremos **cuatro bloques esclavos** en la FPGA: *
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/spi-slave-01.png)
 
-Cada bloque implementa un **periférico spi completo**, que nos ayudará a probar y depurar. Son configurables mediante **parámetros**. Todos los ellos se conecta a las 4 señales del SPI: sclk, mosi, miso y ss. Tienen conexión a los leds y a los pulsadores
+Cada bloque implementa un **periférico spi completo**, que nos ayudará a probar y depurar. Son configurables mediante **parámetros**. Todos ellos se conecta a las 4 señales del SPI: sclk, mosi, miso y ss. Tienen conexión a los leds y a los pulsadores
 
 | Bloque spi de test | Parámetros | Descripción |
 |--------------------|-------------|--------------|
