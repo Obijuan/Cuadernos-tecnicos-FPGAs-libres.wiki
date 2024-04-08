@@ -7,8 +7,7 @@ Aprenderemos a hacer **periféricos por el bus SPI**, para que un maestro acceda
 # Historial
 
 * **2019-Junio-13**: Version inicial del cuaderno técnico
-* **2024-Abril-06**: 
-  * Ejemplos adaptados a la nueva toolchain: apio-0.9.3. Eliminado el error en la verificación. Probados con icestudio 0.11.3wip (futura versión 0.12). Los pantallazos de los ejemplos no se han actualizado todavía
+* **2024-Abril-08**: Ejemplos adaptados a la nueva toolchain: apio-0.9.3. Eliminado el error en la verificación. Probados con icestudio 0.11.3wip (futura versión 0.12). Los pantallazos de los ejemplos no se han actualizado todavía
 
 # Vídeos
 
