@@ -4,6 +4,11 @@
 
 Ya sabemos crear esclavos SPI. Ahora aprenderemos a hacer **maestros**, aunque de momento sólo a **nivel físico**, ya que cada periféricos tiene sus propios comandos y requiere por tanto de un controlador específico. Gracias al bloque **serial-SPI** podremos hacer pruebas fácilmente
 
+# Historial
+
+* **2019-Junio-13**: Version inicial del cuaderno técnico
+* **2024-Abril-08**: Ejemplos adaptados a la nueva toolchain: apio-0.9.3. Eliminado el error en la verificación. Probados con icestudio 0.11.3wip (futura versión 0.12). Los pantallazos de los ejemplos no se han actualizado todavía
+
 # Vídeos
 
 * **Fecha**: 2019/Julio/6
