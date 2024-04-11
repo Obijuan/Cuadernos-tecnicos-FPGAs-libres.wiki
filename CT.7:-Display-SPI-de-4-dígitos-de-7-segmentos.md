@@ -4,6 +4,12 @@
 
 Manejo del **display** de 4 dígitos de 7 segmentos de Sparkfun, que se conecta por el **SPI**. Se pone en marcha usando el puerto serie primero, y luego se desarrollan **controladores** propios para manejarlo desde nuestros **circuitos de aplicación**
 
+# Historial
+
+* **2019-Julio-20**: Version inicial del cuaderno técnico
+* **2024-Abril-11**: Ejemplos adaptados a la nueva toolchain: apio-0.9.3. Eliminado el error en la verificación. Probados con icestudio 0.11.3wip (futura versión 0.12). Los pantallazos de los ejemplos no se han actualizado todavía
+
+
 # Vídeo
 
 * **Fecha**: 2019/Julio/22
