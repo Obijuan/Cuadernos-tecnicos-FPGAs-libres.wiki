@@ -161,33 +161,9 @@ Para acceder al **Panel de pruebas** pinchamos en este enlace: [Panel de pruebas
 
 Puedes encontrar **más información** en el [Capítulo 37: WebSerial y FPGAs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-37:-Webserial-y-FPGAs) del Videoblog
 
-Al día de hoy, el **WebSerial** es todavía experimental y está soportado por los navegadores [Chromium](https://www.chromium.org/Home), [Chrome](https://www.google.com/intl/es_es/chrome/) y Edge. En este cuaderno técnicos usaremos Chromium, que es **software libre**. La versión que estoy usando es la 81.0.4044.122 
+Webserial de momento no está soportado por todos los navegadores. En [esta página](https://caniuse.com/?search=web%20serial) se puede comprobar qué navegadores lo soportan
 
-Como Webserial es experimental, **NO** está habilitado por defecto todavía, por lo que al conectarnos al panel nos aparecerá un **mensaje rojo** indicando que nuestro navegador **no soporta Webserial**
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-12.png)
-
-Activarlo es muy sencillo, sólo hay que poner en la **barra de navegación** esta URL:
-
-```
-chrome://flags/#enable-experimental-web-platform-features
-```
-
-Nos fijamos en la primera opción: **Experimental Web Platform Features**, que por defecto estará desabilitada (Disabled)
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-13.png)
-
-La **activamos** (Enabled). En la parte inferior nos aparecerá una nueva opción indicando que **relancemos** el navegador para que se active la nueva opción 
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-14.png)
-
-Se nos abrirá de nuevo el navegador, en la misma página de configuración. Ahora nos volvemos a conectar a la [URL del PANEL](https://fpgawars.github.io/LOVE-FPGA/Releases/v0.1.0/Web-panels/panel.html). Y nos aparecerá el panel completo, sin el mensaje en rojo anterior, auque estará **deshabilitado**:
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-15.png)
-
-Este **proceso de configuración**, que **sólo hay que hacerlo la primera vez**, se muestra en este **vídeo**:
-
-[![Click to see the youtube video](http://img.youtube.com/vi/2EeAGieWyEI/0.jpg)](https://www.youtube.com/watch?v=2EeAGieWyEI)
+En este cuaderno técnico usaremos **Chrome 124** en Linux
 
 ### Conexión del panel web a la placa
 
