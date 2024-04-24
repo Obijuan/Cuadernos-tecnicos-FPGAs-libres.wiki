@@ -6,8 +6,8 @@ Aprenderemos a utilizar **elementos virtuales**: Interruptores, pulsadores y LED
 
 # Historial
 
-* **2022-Mayo-22**: Version inicial del cuaderno técnico
-* **2024-Abril-11**: Ejemplos adaptados a la nueva toolchain: apio-0.9.3. Eliminado el error en la verificación. Probados con icestudio 0.11.3wip (futura versión 0.12). Los pantallazos de los ejemplos no se han actualizado todavía
+* **2020-Mayo-22**: Version inicial del cuaderno técnico
+* **2024-Abril-11**: Ejemplos adaptados a la nueva toolchain: apio-0.9.3. Eliminado el error en la verificación. Probados con icestudio 0.12. Los pantallazos de los ejemplos no se han actualizado todavía
 
 
 # Vídeo
