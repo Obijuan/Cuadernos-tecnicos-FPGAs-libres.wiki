@@ -38,7 +38,6 @@ También los podrás encontrar en el [repositorio de este cuaderno ténico](http
 * [Componentes virtuales](#componentes-virtuales)  
   * [Variables booleanas](#variables-booleanas)
   * [Panel web de Prueba](#panel-web-de-prueba)
-  * [Accediendo al panel la primera vez](#accediendo-al-panel-la-primera-vez)  
   * [Conexión del panel Web a la palca](#conexi%C3%B3n-del-panel-web-a-la-placa)  
 * [LEDs virtuales](#leds-virtuales)
   * [Ejemplo 1: encendiendo un LED físico y otro virtual](#ejemplo-1-encendiendo-un-led-f%C3%ADsico-y-otro-virtual)  
