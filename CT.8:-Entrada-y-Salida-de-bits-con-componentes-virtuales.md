@@ -155,19 +155,15 @@ Al **panel** nos conectamos a través de este enlace: [PANEL WEB DE TEST](https:
 
 Incorpora **4 interruptores** (switches) asociados a las variables booleanas de entrada **a**, **b**, **c** y **d**, **4 pulsadores** asociados a **e**, **f**, **g** y **h**, y **8 LEDs** asociados a las variables booleanas de salida desde la **a** hasta la **h**
 
-### Accediendo al panel la primera vez
+### Conexión del panel web a la placa
 
 Para acceder al **Panel de pruebas** pinchamos en este enlace: [Panel de pruebas de 8 entradas y 8 salidas](https://fpgawars.github.io/LOVE-FPGA/Releases/v0.1.0/Web-panels/panel.html). Es importante que usemos un **navegador que soporte WebSerial**, que es una nueva interfaz que permite a los **programas javascript** que se ejecuta en el **navegador** acceder al puerto serie para **comunicarse** con el hardware
-
-Puedes encontrar **más información** en el [Capítulo 37: WebSerial y FPGAs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-37:-Webserial-y-FPGAs) del Videoblog
 
 Webserial de momento no está soportado por todos los navegadores. En [esta página](https://caniuse.com/?search=web%20serial) se puede comprobar qué navegadores lo soportan
 
 En este cuaderno técnico usaremos **Chrome 124** en Linux
 
-### Conexión del panel web a la placa
-
-Para acceder al **puerto serie**, primero tenemos que **abrirlo** pinchando en **Connect**. Esto es obligatorio siempre, porque **por motivos de seguridad**, el navegador no deja acceder al puerto serie a los programas en javascript, sin nuestro consentimiento
+Lo primero que tenemos que hacer es conectar el panel con la placa. Para ello pinchamos en **Connect**. Esto es obligatorio siempre, porque **por motivos de seguridad**, el navegador no deja acceder al puerto serie a los programas en javascript, sin nuestro consentimiento
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT8-componentes-virtuales/leds-16.png)
 
