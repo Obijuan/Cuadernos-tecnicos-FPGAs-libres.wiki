@@ -14,11 +14,11 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 # Icestudio
 
-Todos los ejemplos se han probado con [Icestudio nightly-build 0.5.1n200403](https://icestudio.io/#lk-download). Usa esta versión o superior
+Todos los ejemplos se han probado con **Icestudio 0.12**. Usa esta versión o superior
 
 # Colección
 
-* [LOVE-FPGA-Collection-0.1.0.zip](https://github.com/FPGAwars/LOVE-FPGA-Collection/archive/v0.1.0.zip): Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/LOVE-FPGA-Collection/releases)
+* [LOVE-FPGA-Collection-0.2.0.zip](https://github.com/FPGAwars/LOVE-FPGA-Collection/archive/v0.2.0.zip): Colección para este cuaderno técnico. Descargar e instalar [esta versión o superior](https://github.com/FPGAwars/LOVE-FPGA-Collection/releases)
 
 # Ejemplos 
 
