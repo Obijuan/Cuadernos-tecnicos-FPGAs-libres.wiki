@@ -65,7 +65,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 # Icestudio
 
-Todos los ejemplos se han probado con [Icestudio nightly-build 0.5.1n201009](https://icestudio.io/#lk-download). Usa esta versión o superior
+Todos los ejemplos se han probado con [Icestudio 0.12](https://github.com/FPGAwars/icestudio/releases). Usa esta versión o superior
 
 # Colección
 
