@@ -4,6 +4,11 @@
 
 Las memorias son **importantísimas**. Es el lugar donde almacenamos grandes cantidades de información y datos para que otros circuitos, como los procesadores, los puedan usar, y crear nuevos datos a partir de ellos. Estudiaremos las memorias empezando desde **lo más básico**: los biestables D que almacenan 1 bit. Terminaremos mostrando cómo implementar **mapas de memoria**, con diferentes recursos mapeados
 
+# Historial
+
+* **2020-Mayo-22**: Version inicial del cuaderno técnico
+* **2024-Abril-11**: Ejemplos adaptados a la nueva toolchain: **apio-0.9.3**. Eliminado el error en la verificación. Probados con **icestudio 0.12**. Los pantallazos de los ejemplos no se han actualizado todavía
+
 # Vídeos
 
 ### Vídeo 1: Del biestable D al registro
