@@ -6,8 +6,8 @@ Las memorias son **importantísimas**. Es el lugar donde almacenamos grandes can
 
 # Historial
 
-* **2020-Mayo-22**: Version inicial del cuaderno técnico
-* **2024-Abril-11**: Ejemplos adaptados a la nueva toolchain: **apio-0.9.3**. Eliminado el error en la verificación. Probados con **icestudio 0.12**. Los pantallazos de los ejemplos no se han actualizado todavía
+* **2020-Sep-24**: Version inicial del cuaderno técnico
+* **2024-Mayo-13**: Ejemplos adaptados a la nueva toolchain: **apio-0.9.4**. Eliminado el error en la verificación. Probados con **icestudio 0.12**. Los pantallazos de los ejemplos no se han actualizado todavía
 
 # Vídeos
 
