@@ -69,7 +69,7 @@ Todos los ejemplos se han probado con [Icestudio 0.12](https://github.com/FPGAwa
 
 # Colección
 
-* [iceMem-Collection-0.1.0.zip](https://github.com/FPGAwars/iceMem/archive/v0.1.0.zip): Colección para este cuaderno técnico. Descargar e instalar. [Usa esta versión o superior](https://github.com/FPGAwars/iceMem/releases)
+* [iceMem-Collection-0.2.0.zip](https://github.com/FPGAwars/iceMem/archive/refs/tags/v0.2.0.zip): Colección para este cuaderno técnico. Descargar e instalar. [Usa esta versión o superior](https://github.com/FPGAwars/iceMem/releases)
 
 # Ejemplos 
 
