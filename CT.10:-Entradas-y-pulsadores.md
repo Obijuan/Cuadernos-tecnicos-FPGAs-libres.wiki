@@ -70,11 +70,11 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 # Icestudio
 
-Todos los ejemplos se han probado con **Icestudio 0.5.1w210224**. Usa esta versión o superior
+Todos los ejemplos se han probado con [Icestudio 0.12](https://github.com/FPGAwars/icestudio/releases). Usa esta versión o superior
 
 # Colección
 
-* [iceInput](https://github.com/FPGAwars/iceInputs): Colección para este cuaderno técnico. Descargar e instalar. Usa esta versión o superior
+* [iceInput](https://github.com/FPGAwars/iceInputs): Colección para este cuaderno técnico. Descargar e instalar la última versión
 
 # Ejemplos 
 
