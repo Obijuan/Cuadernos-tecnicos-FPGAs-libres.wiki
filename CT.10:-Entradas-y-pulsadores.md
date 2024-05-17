@@ -6,8 +6,8 @@ Viaje al funcionamiento de los pulsadores, desde que se aprietan hasta que se ob
 
 # Historial
 
-* **2020-Sep-24**: Version inicial del cuaderno técnico
-* **2024-Mayo-13**: Ejemplos adaptados a la nueva toolchain: **apio-0.9.4**. Eliminado el error en la verificación. Probados con **icestudio 0.12**. Los pantallazos de los ejemplos no se han actualizado todavía
+* **2021-Abril-07**: Version inicial del cuaderno técnico
+* **2024-Mayo-17**: Ejemplos adaptados a la nueva toolchain: **apio-0.9.4**. Eliminado el error en la verificación. Probados con **icestudio 0.12**. Los pantallazos de los ejemplos no se han actualizado todavía
 
 # Vídeos
 
