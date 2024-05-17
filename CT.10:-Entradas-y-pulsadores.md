@@ -4,6 +4,11 @@
 
 Viaje al funcionamiento de los pulsadores, desde que se aprietan hasta que se obtiene su información de 1 bit en nuestros circuitos digitales de la FPGA. Ejemplos y bloques de Icestudio para su utilización
 
+# Historial
+
+* **2020-Sep-24**: Version inicial del cuaderno técnico
+* **2024-Mayo-13**: Ejemplos adaptados a la nueva toolchain: **apio-0.9.4**. Eliminado el error en la verificación. Probados con **icestudio 0.12**. Los pantallazos de los ejemplos no se han actualizado todavía
+
 # Vídeos
 
 ### Vídeo 1: Etapas de procesamiento de las entradas
