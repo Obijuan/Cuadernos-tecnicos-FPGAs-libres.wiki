@@ -334,7 +334,7 @@ Y el **cronograma** obtenido es el esperado. Obtenemos un ciclo de 1µs
 
 Sin embargo, ahora si ponemos por ejemplo un valor del **periodo de 8 ciclos**, nos aparece un nuevo cronograma en el que **los slots son ahora de 2 ciclos**. Este cronograma **No cumple especificaciones** (en el caso de la Alhambra II), pero se pone aquí como ejemplo de que nuestro circuito paramétrico funciona bien
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-14.png)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT12-LCD_16x2/cronograma-14-2.png)
 
 Y este sería el cronograma correspondiente a un **periodo de 4 ciclos**
 
