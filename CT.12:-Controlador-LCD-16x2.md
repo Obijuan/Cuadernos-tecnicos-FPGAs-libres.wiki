@@ -4,6 +4,11 @@
 
 Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de dos filas de 16 caracteres. Creación del controlador de bajo nivel desde cero
 
+# Historial
+
+* **2022-Julio-24**: Version inicial del cuaderno técnico
+* **2024-Mayo-18**: Ejemplos adaptados a la nueva toolchain: **apio-0.9.4**. Eliminado el error en la verificación. Probados con **icestudio 0.12**. Los pantallazos de los ejemplos no se han actualizado todavía
+
 # Icestudio
 
 Todos los ejemplos se han probado con **Icestudio 0.9.2w202208260408**. Usa esta versión o superior
