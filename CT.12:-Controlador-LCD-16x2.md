@@ -11,7 +11,7 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
 
 # Icestudio
 
-Todos los ejemplos se han probado con **Icestudio 0.9.2w202208260408**. Usa esta versión o superior
+Todos los ejemplos se han probado con [Icestudio 0.12](https://github.com/FPGAwars/icestudio/releases). Usa esta versión o superior
 
 # Colecciones
 
