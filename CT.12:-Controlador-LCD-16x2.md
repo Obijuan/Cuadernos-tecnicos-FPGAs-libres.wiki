@@ -6,8 +6,8 @@ Experimentos y puesta en marcha de un **display de cristal líquido** (LCD) de d
 
 # Historial
 
-* **2022-Julio-24**: Version inicial del cuaderno técnico
-* **2024-Mayo-18**: Ejemplos adaptados a la nueva toolchain: **apio-0.9.4**. Eliminado el error en la verificación. Probados con **icestudio 0.12**. Los pantallazos de los ejemplos no se han actualizado todavía
+* **2022-Nov-01**: Version inicial del cuaderno técnico
+* **2024-Mayo-21**: Ejemplos adaptados a la nueva toolchain: **apio-0.9.4**. Eliminado el error en la verificación. Probados con **icestudio 0.12**. Los pantallazos de los ejemplos no se han actualizado todavía
 
 # Icestudio
 
