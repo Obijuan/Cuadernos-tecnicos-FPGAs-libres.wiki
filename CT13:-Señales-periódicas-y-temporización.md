@@ -4,6 +4,11 @@
 
 Estudio de las señales periódicas, clasificación y generación desde los componentes de más bajo nivel. Las señales periodicas son esenciales para la generación de temporizaciones
 
+# Historial
+
+* **2022-Nov-01**: Version inicial del cuaderno técnico
+* **2024-Mayo-21**: Ejemplos adaptados a la nueva toolchain: **apio-0.9.4**. Eliminado el error en la verificación. Probados con **icestudio 0.12**. Los pantallazos de los ejemplos no se han actualizado todavía
+
 # Icestudio
 
 Todos los ejemplos se han probado con **Icestudio 0.10-rc1**. Usa esta versión o superior
