@@ -6,12 +6,12 @@ Estudio de las señales periódicas, clasificación y generación desde los comp
 
 # Historial
 
-* **2022-Nov-01**: Version inicial del cuaderno técnico
-* **2024-Mayo-21**: Ejemplos adaptados a la nueva toolchain: **apio-0.9.4**. Eliminado el error en la verificación. Probados con **icestudio 0.12**. Los pantallazos de los ejemplos no se han actualizado todavía
+* **2022-Dic-27**: Version inicial del cuaderno técnico
+* **2024-Mayo-22**: Ejemplos adaptados a la nueva toolchain: **apio-0.9.4**. Eliminado el error en la verificación. Probados con **icestudio 0.12**. Los pantallazos de los ejemplos no se han actualizado todavía
 
 # Icestudio
 
-Todos los ejemplos se han probado con **Icestudio 0.10-rc1**. Usa esta versión o superior
+Todos los ejemplos se han probado con [Icestudio 0.12](https://github.com/FPGAwars/icestudio/releases). Usa esta versión o superior
 
 # Colecciones
 
