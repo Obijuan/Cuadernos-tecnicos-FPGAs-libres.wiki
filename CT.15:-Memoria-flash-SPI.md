@@ -9,6 +9,11 @@ Experimentos y puesta en marcha de la **Memoria flash serie** por SPI de la plac
   * [iceFlash](https://github.com/FPGAwars/iceFlash): Bloques para acceder a la memoria flash serie en modo de lectura
 * **Ejemplos**: Todos los **ejemplos** de este cuaderno técnico están accesibles en [su repositorio en github](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT15-Memoria-flash-SPI/Examples) 
 
+# Historial
+
+* **2023-Enero-17**: Version inicial del cuaderno técnico
+* **2024-Mayo-24**: Ejemplos adaptados a la nueva toolchain: **apio-0.9.4**. Eliminado el error en la verificación. Probados con **icestudio 0.12**. Los pantallazos de los ejemplos no se han actualizado todavía
+
 # Contenido
 
 * [Introducción](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.15:-Memoria-flash-SPI#introducci%C3%B3n)  
