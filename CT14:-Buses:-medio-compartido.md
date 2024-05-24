@@ -9,6 +9,11 @@ Ejemplos y bloques para la organización de circuitos que **comparten** informac
   * [iceBus](https://github.com/FPGAwars/iceBus): Elementos para la creación y el acceso a Buses
 * **Ejemplos**: Todos los **ejemplos** de este cuaderno técnico están accesibles en [su repositorio en github](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT14-Buses-medio-compartido/Examples) 
 
+# Historial
+
+* **2022-Dic-27**: Version inicial del cuaderno técnico
+* **2024-Mayo-22**: Ejemplos adaptados a la nueva toolchain: **apio-0.9.4**. Eliminado el error en la verificación. Probados con **icestudio 0.12**. Los pantallazos de los ejemplos no se han actualizado todavía
+
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
