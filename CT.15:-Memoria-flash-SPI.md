@@ -11,7 +11,7 @@ Experimentos y puesta en marcha de la **Memoria flash serie** por SPI de la plac
 
 # Historial
 
-* **2023-Enero-17**: Version inicial del cuaderno técnico
+* **2023-Dic-28**: Version inicial del cuaderno técnico
 * **2024-Mayo-24**: Ejemplos adaptados a la nueva toolchain: **apio-0.9.4**. Eliminado el error en la verificación. Probados con **icestudio 0.12**. Los pantallazos de los ejemplos no se han actualizado todavía
 
 # Contenido
