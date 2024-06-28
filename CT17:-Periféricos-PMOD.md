@@ -34,7 +34,9 @@ Partimos de una **placa principal** con una FPGA, a la que llamaremos **placa ba
 
 La conexión se realiza a través de **2 conectores**, uno en la placa base y otro en el PDMO. El conector de la placa base es **HEMBRA** mientras que el conector del PMOD es **MACHO**
 
-(Dibujo ejemplo de la Nandland go-board y un pmod de 8 leds, con explicación de cada parte)  
+En esta foto se tiene la placa base Nandland **go-board** que tiene un **conector hembra** en su derecha, y una **placa periférica de 8 LEDs**, que tiene un **conector macho**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-01.svg)  
 
 La idea que hay detrás de todo esto es que los **PMODS** se puedan utilizar desde diferentes placas bases. Así por ejemplo, un PMOD de 8 leds lo podemos usar con la placa Icestick, o bien con la NandLand Go-board.  El mismo PMOD lo **reutilizamos** entre dos placas diferentes:
 
