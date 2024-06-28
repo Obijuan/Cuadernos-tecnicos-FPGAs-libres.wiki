@@ -16,9 +16,7 @@ Sin embargo, aunque esta conexión es muy sencilla, **nos podemos confundir** al
 
 En estos casos nos interesa que la placa periférica **se conecte directamente** a nuestra FPGA, sin necesidad de clables. Un ejemplo es la [placa AP-LED8-THT](https://github.com/FPGAwars/AP-LED8-THT) que está diseñada para **conectarse directamente** a la **Alhambra-II**, y facilitar muchísimo las pruebas
 
-TODO
-(Imagen de la AP-LED8-THT conectada a la Alhambra-II)
-(Foto) 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT17-PMODs/Intro-02.svg)  
 
 Sin embargo, esto presenta **otro problema**. Cada fabricante define su propio conector y sólo se puede usar con sus propias placas. Lo ideal sería tener una **INTERFAZ UNIVERSAL** que permita, dentro de lo posible, utilizar una **misma placa periférica** para diferenes FPGAs
 
