@@ -40,7 +40,12 @@ En esta foto se tiene la placa base Nandland **go-board** que tiene un **conecto
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-01.svg)  
 
+En esta otra figura está la placa periférica **conectada** a la go-board
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-02.svg)  
+
 La idea que hay detrás de todo esto es que los **PMODS** se puedan utilizar desde diferentes placas bases. Así por ejemplo, un PMOD de 8 leds lo podemos usar con la placa Icestick, o bien con la NandLand Go-board.  El mismo PMOD lo **reutilizamos** entre dos placas diferentes:
+
 
 (Foto de la placa de los LEDs conectado a una Icestick)
 
