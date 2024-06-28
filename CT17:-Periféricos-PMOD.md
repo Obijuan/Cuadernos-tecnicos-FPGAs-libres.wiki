@@ -4,6 +4,7 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Interfaz PMOD](#interfaz-pmod)  
+  * [Terminología](#terminolog%C3%ADa)  
 
 # Introducción
 
