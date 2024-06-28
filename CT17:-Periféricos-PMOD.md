@@ -52,11 +52,7 @@ En esta foto vemos el PMOD anterior conectado a una **placa icestick**
 
 Y en esta otra foto está conectado a una **placa icebreaker**
 
-(Foto de la placa de los LEDs conectada a una iceBreaker)    
-
-
-
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-04.svg)  
 
 
 
