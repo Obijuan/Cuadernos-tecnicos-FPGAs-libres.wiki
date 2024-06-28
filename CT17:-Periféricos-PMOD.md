@@ -20,7 +20,7 @@ En estos casos nos interesa que la placa periférica **se conecte directamente**
 
 Sin embargo, esto presenta **otro problema**. Cada fabricante define su propio conector y sólo se puede usar con sus propias placas. Lo ideal sería tener una **INTERFAZ UNIVERSAL** que permita, dentro de lo posible, utilizar una **misma placa periférica** para diferenes FPGAs
 
-Ese es el objeto de la INTERFAZ PMOD: **Peripheral MODules**. Es un estándar abierto para construir placas periféricas, con pocos pines de datos y baja velocidad, que se pueda conectar a diferentes placas de FPGAs
+Ese es el objeto de la **INTERFAZ PMOD**: **P**eripheral **MOD**ules. Es un **estándar abierto** para construir placas periféricas, con pocos pines de datos y baja velocidad, que se pueda conectar a diferentes placas de FPGAs
 
 # Interfaz PMOD
 
