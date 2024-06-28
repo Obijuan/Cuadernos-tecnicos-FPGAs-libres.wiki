@@ -12,7 +12,7 @@ En este ejemplo vemos cómo está conectada una placa con **4 pulsadores** a los
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Intro-01.svg)  
 
-Sin embargo, aunque esta conexión es muy sencilla, **nos podemos confundir** al conectar los cables. O puede ocurrir que **algún cable se suelte** o que haga mal contacto. O que queramos **probarlo en otra placa**, por lo que hay que desconectar todo y conectarlo en la nueva.
+Sin embargo, aunque esta conexión es muy sencilla, **nos podemos confundir** al conectar los cables. O puede ocurrir que **algún cable se suelte** o que haga mal contacto. O que queramos **probarlo en otra placa**, por lo que hay que desconectar todo y conectarlo en la nueva placa.
 
 En estos casos nos interesa que la placa periférica **se conecte directamente** a nuestra FPGA, sin necesidad de clables. Un ejemplo es la [placa AP-LED8-THT](https://github.com/FPGAwars/AP-LED8-THT) que está diseñada para **conectarse directamente** a la **Alhambra-II**, y facilitar muchísimo las pruebas
 
@@ -20,7 +20,7 @@ TODO
 (Imagen de la AP-LED8-THT conectada a la Alhambra-II)
 (Foto) 
 
-Sin embargo, esto es un problema. Cada fabricante define su propio conectar y sólo se puede usar con sus propias placas. Lo ideal sería tener una **INTERFAZ UNIVERSAL** que permite, dentro de lo posible, utilizar una misma placa periférica para diferenes FPGAs
+Sin embargo, esto presenta **otro problema**. Cada fabricante define su propio conector y sólo se puede usar con sus propias placas. Lo ideal sería tener una **INTERFAZ UNIVERSAL** que permita, dentro de lo posible, utilizar una **misma placa periférica** para diferenes FPGAs
 
 Ese es el objeto de la INTERFAZ PMOD: **Peripheral MODules**. Es un estándar abierto para construir placas periféricas, con pocos pines de datos y baja velocidad, que se pueda conectar a diferentes placas de FPGAs
 
