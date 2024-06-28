@@ -54,6 +54,11 @@ Y en esta otra foto está conectado a una **placa icebreaker**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-04.svg)  
 
+Esta es la clave: el mismo periférico puede conectarse a diferentes placas, gracias a que la interfaz es abierta
+
+## Tipos de conectores para PMODS
+
+TODO
 
 
 # Placas FPGA con conexión directa de PMOD
