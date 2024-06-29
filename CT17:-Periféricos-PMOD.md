@@ -58,6 +58,21 @@ Esta es la clave: el mismo periférico puede conectarse a diferentes placas, gra
 
 ## Tipos de conectores para PMODS
 
+Se estándard de PMOD se definen **dos interfaces**: una formada por conectores de **6 pines** y la otra de **12 pines**. El conector de la placa base SIEMPRE es una **HEMBRA**, mientras que el conector del periférico (PMOD) siempre es **MACHO**
+
+### Interfaz de 6 pines
+
+Esta es la interfaz mínima. Consta sólo de **6 pines**, de los cuales uno es **GND** y el otro **VCC**. Quedan 4 pines restantes para datos
+
+| Pin | Descripcion |
+|-----|-------------|
+|  1  |  Dato       |
+|  2  |  Dato       |
+|  3  |  Dato       |
+|  4  |  Dato       |
+|  5  |  GND        |
+|  6  |  VCC        | 
+
 TODO
 
 
