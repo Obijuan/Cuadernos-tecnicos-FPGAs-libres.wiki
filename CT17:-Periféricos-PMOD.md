@@ -6,6 +6,7 @@
 * [Interfaz PMOD](#interfaz-pmod)  
   * [Terminología](#terminolog%C3%ADa)  
   * [Tipos de conectores](#tipos-de-conectores-para-pmods)  
+    * [Interfaz de 6 pines](#interfaz-de-6-pines)  
 
 # Introducción
 
