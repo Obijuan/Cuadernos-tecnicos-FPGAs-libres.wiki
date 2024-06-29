@@ -75,6 +75,11 @@ Esta es la interfaz mínima. Consta sólo de **6 pines**, de los cuales uno es *
 |  5  |  GND        |
 |  6  |  VCC        | 
 
+#### TODO
+
+(Dibujo del conector hembra de 6 pines, en la placa base dummy, con la numeración)  
+(Dibujo del conector macho de 6 pines, en el PMOD, con la numeración)
+
 TODO
 
 
