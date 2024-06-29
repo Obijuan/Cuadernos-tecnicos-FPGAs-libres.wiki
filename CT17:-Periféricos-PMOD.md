@@ -5,6 +5,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Interfaz PMOD](#interfaz-pmod)  
   * [Terminología](#terminolog%C3%ADa)  
+  * [Tipos de conectores](#tipos-de-conectores-para-pmods)  
 
 # Introducción
 
