@@ -82,6 +82,9 @@ Esta es la interfaz mínima. Consta sólo de **6 pines**, de los cuales uno es *
 
 TODO
 
+### Interfaz de 12 pines
+
+TODO
 
 # Placas FPGA con conexión directa de PMOD
 
