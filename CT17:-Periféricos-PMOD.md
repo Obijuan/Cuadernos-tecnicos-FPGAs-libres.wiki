@@ -66,16 +66,16 @@ Se estándard de PMOD se definen **dos interfaces**: una formada por conectores 
 
 Esta es la interfaz mínima. Consta sólo de **6 pines**, de los cuales uno es **GND**, otro **VCC** y los 4 pines restantes para datos. Se numeran desde el 1 hasta el 6. El **pin 5** SIEMPRE es **GND**, y el **6** SIEMPRE es **VCC**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-05-Int-06-1.svg)  
-
 | Pin | Descripcion |
 |-----|-------------|
 |  1  |  Dato       |
 |  2  |  Dato       |
 |  3  |  Dato       |
 |  4  |  Dato       |
-|  5  |  GND        |
-|  6  |  VCC        | 
+|  **5**  |  **GND**        |
+|  **6**  |  **VCC**        | 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-05-Int-06-1.svg)  
 
 Fíjate que la numeración de los conectores de la placa base y el periférico tienen **SIMETRIA DE ESPEJO**. Esto es así para que al conectarse queden unidos los pines con el mismo número
 
