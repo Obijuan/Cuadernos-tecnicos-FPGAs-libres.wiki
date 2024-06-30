@@ -105,8 +105,10 @@ En esta interfaz en total hay **8 pines de datos**, dos de GND y dos de VCC. La 
 
 Los pines **5** y **11** SIEMPRE son de **GND**. Los pines **6** y **12** SIEMPRE son de **VCC**
 
-
 TODO
+
+* (Figura: Placa base dummy y PMOD dummy separadas)  
+* (Figura: Placa base dummy y PMOD dummy unidos)  
 
 # Placas FPGA con conexión directa de PMOD
 
