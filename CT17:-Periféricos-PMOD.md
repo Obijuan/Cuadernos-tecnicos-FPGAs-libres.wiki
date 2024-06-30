@@ -98,8 +98,8 @@ En la segunda fila los **pines 7-10** son de **datos**, el **Pin 11** es **GND**
 |  2  |  Dato       |  8  | Dato        |
 |  3  |  Dato       |  9  | Dato        |
 |  4  |  Dato       | 10  | Dato        |
-|  **5**  |  **GND** | 11 | **GND**     |
-|  **6**  |  **VCC** | 12 | **VCC**     |
+|  **5**  |  **GND** | **11** | **GND**     |
+|  **6**  |  **VCC** | **12** | **VCC**     |
 
 En esta interfaz en total hay **8 pines de datos**, dos de GND y dos de VCC. La idea es que ambas filas pueden ser independientes, y son compatibles con interfaces de 6 vías. Es decir, que el interfaz de 12 pines se puede ver en realidad como 2 interfaces de 6 pines apilados (y se podrían usar de manera independiente)
 
