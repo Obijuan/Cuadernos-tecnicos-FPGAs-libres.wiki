@@ -81,12 +81,9 @@ La numeración de los conectores de la placa base y el periférico tienen **SIME
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-06-Int-06-2.svg)  
 
+En esta figura se resume el pinout de los conectores PMOD de 6 vías
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-07-Int-06-3.svg)  
-
-
-#### TODO
-
-TODO
 
 ### Interfaz de 12 pines
 
