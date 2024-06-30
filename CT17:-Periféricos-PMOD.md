@@ -88,6 +88,24 @@ En esta figura se resume el pinout de los conectores PMOD de 6 vías
 
 ### Interfaz de 12 pines
 
+Esta es la interfaz más común. Consta sólo de **12 pines** divididos en **dos filas de 6 pines** (2x6), una encima de la otra. La fila superior es similar a la interfaz de 6, con la misma numeración: **Pines 1-4 de datos**, **Pin 5** es **GND** y **Pin 6** es **VCC**
+
+En la segunda fila los **pines 7-10** son de **datos**, el **Pin 11** es **GND** y el **Pin 12** de **VCC**
+
+| Pin | Descripcion | Pin | Descripcion |
+|-----|-------------|-----|-------------|
+|  1  |  Dato       |  7  | Dato        |
+|  2  |  Dato       |  8  | Dato        |
+|  3  |  Dato       |  9  | Dato        |
+|  4  |  Dato       | 10  | Dato        |
+|  **5**  |  **GND** | 11 | **GND**     |
+|  **6**  |  **VCC** | 12 | **VCC**     |
+
+En esta interfaz en total hay **8 pines de datos**, dos de GND y dos de VCC. La idea es que ambas filas pueden ser independientes, y son compatibles con interfaces de 6 vías. Es decir, que el interfaz de 12 pines se puede ver en realidad como 2 interfaces de 6 pines apilados (y se podrían usar de manera independiente)
+
+Los pines **5** y **11** SIEMPRE son de **GND**. Los pines **6** y **12** SIEMPRE son de **VCC**
+
+
 TODO
 
 # Placas FPGA con conexión directa de PMOD
