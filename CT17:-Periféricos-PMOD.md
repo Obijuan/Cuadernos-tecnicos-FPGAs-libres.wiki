@@ -81,7 +81,7 @@ Fíjate que la numeración de los conectores de la placa base y el periférico t
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-06-Int-06-2.svg)  
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-07-Int-06-3.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-07-Int-06-3.svg)  
 
 
 #### TODO
