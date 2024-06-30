@@ -58,13 +58,15 @@ Y en esta otra foto está conectado a una **placa icebreaker**
 
 Esta es la clave: el mismo periférico puede conectarse a diferentes placas, gracias a que la interfaz es abierta
 
-## Tipos de conectores para PMODS
+## Tipos de conectores para PMODs
 
 Se estándard de PMOD se definen **dos interfaces**: una formada por conectores de **6 pines** y la otra de **12 pines**. El conector de la placa base SIEMPRE es una **HEMBRA**, mientras que el conector del periférico (PMOD) siempre es **MACHO**
 
 ### Interfaz de 6 pines
 
 Esta es la interfaz mínima. Consta sólo de **6 pines**, de los cuales uno es **GND**, otro **VCC** y los 4 pines restantes para datos. Se numeran desde el 1 hasta el 6. El **pin 5** SIEMPRE es **GND**, y el **6** SIEMPRE es **VCC**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-05-Int-06-1.svg)  
 
 | Pin | Descripcion |
 |-----|-------------|
@@ -75,10 +77,11 @@ Esta es la interfaz mínima. Consta sólo de **6 pines**, de los cuales uno es *
 |  5  |  GND        |
 |  6  |  VCC        | 
 
-#### TODO
+Fíjate que la numeración de los conectores de la placa base y el periférico tienen **SIMETRIA DE ESPEJO**. Esto es así para que al conectarse queden unidos los pines con el mismo número
 
-(Dibujo del conector hembra de 6 pines, en la placa base dummy, con la numeración)  
-(Dibujo del conector macho de 6 pines, en el PMOD, con la numeración)
+(Dibujo placas unidas)  
+
+#### TODO
 
 TODO
 
