@@ -79,7 +79,9 @@ Esta es la interfaz mínima. Consta sólo de **6 pines**, de los cuales uno es *
 
 Fíjate que la numeración de los conectores de la placa base y el periférico tienen **SIMETRIA DE ESPEJO**. Esto es así para que al conectarse queden unidos los pines con el mismo número
 
-(Dibujo placas unidas)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-06-Int-06-2.svg)  
+
+(Esquema de ambos conectores con vista frontal: Hembra y macho)  
 
 #### TODO
 
