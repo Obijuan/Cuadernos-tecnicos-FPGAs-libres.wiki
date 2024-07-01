@@ -150,11 +150,11 @@ En esta foto se muestra el **PMOD 8LD** conectado a la **placa Icebreaker** (al 
 Este es el circuito para probar la placa PMOD 8LD en la icebreaker: se muestra el patrón 0xAA (10101010) en los LEDs  
 Los LEDs se activan mediante **Lógica positiva** por lo que basta con enviar el valor 0xAA directamente:
 
-(Circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-04-8LDs-Ej1.png)  
 
-(Foto del resultado)  
+Y esto es lo que se muestra en los LEDs:
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-05-8LDs-Ej-01.svg)  
 
 ## 7 segmentos
 
