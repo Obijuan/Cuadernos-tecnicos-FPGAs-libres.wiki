@@ -10,6 +10,7 @@
     * [Interfaz de 12 pines](#interfaz-de-12-pines)  
 * [Algunos PMODs](#algunos-pmods)  
   * [Digilent PMOD 8LD: 8 Leds](#digilent-pmod-8ld-8-leds)  
+  * [Icebreaker Dip Switch: 8 switches](#icebreaker-dip-switch-8-switches)  
 
 # Introducción
 
