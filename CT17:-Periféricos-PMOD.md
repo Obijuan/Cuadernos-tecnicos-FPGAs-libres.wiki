@@ -124,7 +124,14 @@ En esta sección se muestran algunos módulos PMODs, mostrando sus detalles y ha
 
 ## Digilent PMOD 8LD: 8 LEDs
 
-https://digilent.com/reference/pmod/pmod8ld/start
+La placa [PMOD 8LD](https://digilent.com/reference/pmod/pmod8ld/start) de Digilent tiene 8 LEDs verdes. Utiliza una interfaz de 12 pines (2x06)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-01-8LDs.png)  
+
+Este es su pinout:
+
+(Dibujo)  
+
 
 ## 7 segmentos
 
