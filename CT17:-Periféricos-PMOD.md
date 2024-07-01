@@ -119,6 +119,8 @@ En esta figura se resume el pinout de los conectores PMOD de 12 vías
 
 # Algunos PMODs
 
+En esta sección se muestran algunos módulos PMODs, mostrando sus detalles y haciendo circuitos de ejemplo de conexión a la placa **IceBreaker**
+
 ## 8 LEDs
 
 ## 7 segmentos
