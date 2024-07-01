@@ -163,12 +163,9 @@ https://docs.icebreaker-fpga.org/hardware/pmod/dip-switch/
 
 ## Icebreaker: 3 pulsadores y 5 LEDs
 
-
-
-
 ## 7 segmentos
 
-
+https://1bitsquared.com/products/pmod-7-segment-display
 
 ## Sonido
 
