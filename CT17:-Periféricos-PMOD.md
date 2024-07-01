@@ -130,6 +130,17 @@ La placa [PMOD 8LD](https://digilent.com/reference/pmod/pmod8ld/start) de Digile
 
 Este es su pinout:
 
+| PMOD pin | Señal       | PMOD pin |  Señal |
+|----------|-------------|----------|--------|
+| 1        | LD0: LED 0  | 7        | LD4: LED 4 |
+| 2        | LD1: LED 1  | 8        | LD5: LED 5 |
+| 3        | LD2: LED 2  | 9        | LD6: LED 6 |
+| 4        | LD3: LED 3  | 10       | LD7: LED 7 |
+| 5        | GND         | 11       | GND  |
+| 6        | VCC         | 12       | VCC  |
+
+
+
 (Dibujo)  
 
 
