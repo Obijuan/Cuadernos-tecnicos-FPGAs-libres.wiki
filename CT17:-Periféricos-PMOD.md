@@ -156,9 +156,11 @@ Y esto es lo que se muestra en los LEDs:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-05-8LDs-Ej-01.svg)  
 
-## 7 segmentos
+## Icebreaker DIP Switch: 8 switches
 
-## 8 Switches
+https://docs.icebreaker-fpga.org/hardware/pmod/dip-switch/
+
+## 7 segmentos
 
 ## 3 pulsadores y 5 LEDs
 
