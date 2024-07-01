@@ -114,7 +114,7 @@ La numeración de los conectores de la placa base y el periférico tienen **SIME
 
 En esta figura se resume el pinout de los conectores PMOD de 12 vías
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-11-Int-12-4.svg)  
 
 # Placas FPGA con conexión directa de PMOD
 
