@@ -161,9 +161,14 @@ Y esto es lo que se muestra en los LEDs:
 
 https://docs.icebreaker-fpga.org/hardware/pmod/dip-switch/
 
+## Icebreaker: 3 pulsadores y 5 LEDs
+
+
+
+
 ## 7 segmentos
 
-## 3 pulsadores y 5 LEDs
+
 
 ## Sonido
 
