@@ -169,6 +169,12 @@ https://1bitsquared.com/products/pmod-7-segment-display
 
 ## Sonido
 
+https://www.tindie.com/products/johnnywu/pmod-audio-expansion-board/
+
+## SPI-RAM
+
+
+
 # Placas FPGA con conexión directa de PMOD
 
 
