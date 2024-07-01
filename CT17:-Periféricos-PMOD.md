@@ -139,10 +139,9 @@ Este es su pinout:
 | 5        | GND         | 11       | GND  |
 | 6        | VCC         | 12       | VCC  |
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-02-8LDs.svg)  
 
-
-(Dibujo)  
-
+TODO
 
 ## 7 segmentos
 
