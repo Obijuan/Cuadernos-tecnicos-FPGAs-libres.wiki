@@ -108,9 +108,13 @@ Los pines **5** y **11** SIEMPRE son de **GND**. Los pines **6** y **12** SIEMPR
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-08-Int-12-1.svg)  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-09-Int-12-2.svg)  
 
-TODO
+La numeración de los conectores de la placa base y el periférico tienen **SIMETRIA DE ESPEJO**. Esto es así para que al conectarse queden unidos los pines con el mismo número
 
-* (Figura: Placa base dummy y PMOD dummy unidos)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-10-Int-12-3.svg)  
+
+En esta figura se resume el pinout de los conectores PMOD de 12 vías
+
+TODO
 
 # Placas FPGA con conexión directa de PMOD
 
