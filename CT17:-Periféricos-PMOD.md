@@ -141,6 +141,10 @@ Este es su pinout:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-02-8LDs.svg)  
 
+En esta foto se muestra el **PMOD 8LD** conectado a la **placa Icebreaker** (al conector PMOD1A)
+
+(Dibujo)  
+
 TODO
 
 ## 7 segmentos
