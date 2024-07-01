@@ -8,6 +8,7 @@
   * [Tipos de conectores](#tipos-de-conectores-para-pmods)  
     * [Interfaz de 6 pines](#interfaz-de-6-pines)  
     * [Interfaz de 12 pines](#interfaz-de-12-pines)  
+* [Algunos PMODs](#algunos-pmods)  
 
 # Introducción
 
