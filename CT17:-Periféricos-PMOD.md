@@ -116,8 +116,6 @@ En esta figura se resume el pinout de los conectores PMOD de 12 vías
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMOD-11-Int-12-4.svg)  
 
-# Placas FPGA con conexión directa de PMOD
-
 # Algunos PMODs
 
 ## 8 LEDs
@@ -129,6 +127,11 @@ En esta figura se resume el pinout de los conectores PMOD de 12 vías
 ## 3 pulsadores y 5 LEDs
 
 ## Sonido
+
+# Placas FPGA con conexión directa de PMOD
+
+
+# TODO
 
 Información para procesar de los PMODS:
 
