@@ -9,6 +9,7 @@
     * [Interfaz de 6 pines](#interfaz-de-6-pines)  
     * [Interfaz de 12 pines](#interfaz-de-12-pines)  
 * [Algunos PMODs](#algunos-pmods)  
+  * [Digilent PMOD 8LD: 8 Leds](#digilent-pmod-8ld-8-leds)  
 
 # Introducción
 
