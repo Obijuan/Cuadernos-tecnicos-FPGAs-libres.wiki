@@ -173,7 +173,7 @@ https://www.tindie.com/products/johnnywu/pmod-audio-expansion-board/
 
 ## SPI-RAM
 
-
+https://github.com/machdyne/qqspi
 
 # Placas FPGA con conexión directa de PMOD
 
