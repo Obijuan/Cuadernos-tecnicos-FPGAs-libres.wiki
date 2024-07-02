@@ -178,7 +178,7 @@ Este es su pinout:
 
 En esta foto se muestra el **PMOD Switch-Dip** conectado a la **placa Icebreaker** (al conector PMOD1B)
 
-![]() 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-07-8Dip-sw.svg) 
 
 TODO
 
