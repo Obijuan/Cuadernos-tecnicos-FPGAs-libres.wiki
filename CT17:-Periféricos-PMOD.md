@@ -174,7 +174,9 @@ Este es su pinout:
 | 5        | GND   | 11       | GND   |
 | 6        | VCC   | 12       | VCC   |
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-06-8Dip-sw.svg)  
+
+TODO
 
 ## Icebreaker: 3 pulsadores y 5 LEDs
 
