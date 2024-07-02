@@ -11,6 +11,7 @@
 * [Algunos PMODs](#algunos-pmods)  
   * [Digilent PMOD 8LD: 8 Leds](#digilent-pmod-8ld-8-leds)  
   * [Icebreaker Dip Switch: 8 switches](#icebreaker-dip-switch-8-switches)  
+  * [Ejemplo 2: Mostrar los switches en los LEDs](#ejemplo-2-mostrar-los-switches-en-los-leds)   
 
 # Introducción
 
