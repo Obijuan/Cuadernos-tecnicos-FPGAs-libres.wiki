@@ -176,6 +176,10 @@ Este es su pinout:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-06-8Dip-sw.svg)  
 
+En esta foto se muestra el **PMOD Switch-Dip** conectado a la **placa Icebreaker** (al conector PMOD1B)
+
+![]() 
+
 TODO
 
 ## Icebreaker: 3 pulsadores y 5 LEDs
