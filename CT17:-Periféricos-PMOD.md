@@ -180,6 +180,8 @@ En esta foto se muestra el **PMOD Switch-Dip** conectado a la **placa Icebreaker
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-07-8Dip-sw.svg) 
 
+## Ejemplo 2: Mostrar los switches en los LEDs
+
 TODO
 
 ## Icebreaker: 3 pulsadores y 5 LEDs
