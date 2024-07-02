@@ -159,7 +159,22 @@ Y esto es lo que se muestra en los LEDs:
 
 ## Icebreaker DIP Switch: 8 switches
 
-https://docs.icebreaker-fpga.org/hardware/pmod/dip-switch/
+La placa [PMOD DIP-Switch](https://docs.icebreaker-fpga.org/hardware/pmod/dip-switch/) de 1BitSqueare tiene **8 micro Switches**. Utiliza una interfaz de 12 pines (2x06)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-06-8Dip-sw.png)  
+
+Este es su pinout:
+
+| PMOD pin | Señal | PMOD pin | Señal |
+|----------|-------|----------|-------|
+| 1        | SW1   | 7        | SW5   |
+| 2        | SW2   | 8        | SW6   |
+| 3        | SW3   | 9        | SW7   |
+| 4        | SW4   | 10       | SW8   |
+| 5        | GND   | 11       | GND   |
+| 6        | VCC   | 12       | VCC   |
+
+(Dibujo)  
 
 ## Icebreaker: 3 pulsadores y 5 LEDs
 
