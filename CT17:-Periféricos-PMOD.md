@@ -10,8 +10,9 @@
     * [Interfaz de 12 pines](#interfaz-de-12-pines)  
 * [Algunos PMODs](#algunos-pmods)  
   * [Digilent PMOD 8LD: 8 Leds](#digilent-pmod-8ld-8-leds)  
+    * [Ejemplo 1: Patrón 0xAA en los LEDs](#ejemplo-1-patr%C3%B3n-0xaa-en-leds)  
   * [Icebreaker Dip Switch: 8 switches](#icebreaker-dip-switch-8-switches)  
-  * [Ejemplo 2: Mostrar los switches en los LEDs](#ejemplo-2-mostrar-los-switches-en-los-leds)   
+    * [Ejemplo 2: Mostrar los switches en los LEDs](#ejemplo-2-mostrar-los-switches-en-los-leds)   
 
 # Introducción
 
