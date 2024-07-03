@@ -237,7 +237,7 @@ El LED L1 (rojo) y el L5 (verde) están encenidos. El resto están apagados porq
 
 En este **vídeo** de youtube se muestra el funcionamiento cuando se aprietan los botones:
 
-(Video youtube)  
+[![Click to see the youtube video](http://img.youtube.com/vi/KBdv5xJ-sAg/0.jpg)](https://www.youtube.com/watch?v=KBdv5xJ-sAg)
 
 
 ## 7 segmentos
