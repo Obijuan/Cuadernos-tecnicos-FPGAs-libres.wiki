@@ -16,6 +16,7 @@
   * [Icebreaker: PMOD de Test](#icebreaker-pmod-de-test)  
     * [Ejemplo 3: Botones en LEDs](#ejemplo-3-botones-en-leds)  
   * [Icebreaker: Dos displays de 7 segmentos](#icebreaker-dos-displays-de-7-segmentos)   
+    * [Ejemplo 4: Encender todos los segmentos de un display](#ejemplo-4-encender-todos-los-segmentos-de-un-display)  
 
 # Introducción
 
