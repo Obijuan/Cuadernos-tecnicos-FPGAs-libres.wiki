@@ -231,6 +231,13 @@ En este ejemplo se encienden los LEDs **L1** (rojo) y **L5** (verde). Los botone
 
 Este es el escenario, una vez cargado el circuito y sin ningún botón apretado:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-14-icebreaker-test.png)  
+
+El LED L1 (rojo) y el L5 (verde) están encenidos. El resto están apagados porque no hay ningún botón pulsador
+
+En este **vídeo** de youtube se muestra el funcionamiento cuando se aprietan los botones:
+
+(Video youtube)  
 
 
 ## 7 segmentos
