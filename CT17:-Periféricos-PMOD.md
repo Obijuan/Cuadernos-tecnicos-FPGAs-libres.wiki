@@ -293,12 +293,12 @@ En este ejemplo se muestran **dos dígitos**, uno en cada display. En el **displ
 
 Este es el resultado al cargar el circuito:
 
-TODO  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-21-icebreaker-7seg.svg)  
 
-(Digito 0)  
-(Dígito 1)  
+En este **vídeo** de youtube se muestra su funcionamiento:  
 
-Vídeo
+[![Click to see the youtube video](http://img.youtube.com/vi/FfZqSsHNp28/0.jpg)](https://www.youtube.com/watch?v=FfZqSsHNp28)
+
 
 TODO
 
