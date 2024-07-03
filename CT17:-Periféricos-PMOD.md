@@ -197,7 +197,7 @@ Este es el resultado. En los switches se ha metido el valor `11100011`, que es j
 
 La placa **icebreaker** viene por defecto con un **PMOD de test**, integrado en la propia placa, en la parte de la derecha. Dispone de **3 pulsadores** (B1, B2, B3) y **5 LEDs** (L1, L2, L3, L4, L5)
 
-(Dibujo icebreaker con el PMOD integrado)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-10-icebreaker-test.svg)  
 
 Opcionalmente este PMOD se puede separar del PCB principal (partiendo la icebreaker como si fuese una galleta), obteniendo la placa base icebreaker y el PMOD de test separado. Hay que soldar el conector hembra a la icebreaker y el macho a al PMOD de test. Este es el resultado:
 
