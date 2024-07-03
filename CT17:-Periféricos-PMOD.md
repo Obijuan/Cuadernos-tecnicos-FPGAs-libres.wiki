@@ -17,6 +17,7 @@
     * [Ejemplo 3: Botones en LEDs](#ejemplo-3-botones-en-leds)  
   * [Icebreaker: Dos displays de 7 segmentos](#icebreaker-dos-displays-de-7-segmentos)   
     * [Ejemplo 4: Encender todos los segmentos de un display](#ejemplo-4-encender-todos-los-segmentos-de-un-display)  
+    * [Ejemplo 5: Mostrando un número en cada display (Modo manual)](#ejemplo-5-mostrando-un-n%C3%BAmero-en-cada-display-modo-manual)  
 
 # Introducción
 
