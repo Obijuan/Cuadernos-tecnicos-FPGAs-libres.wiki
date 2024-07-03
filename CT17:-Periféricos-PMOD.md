@@ -362,8 +362,6 @@ La placa [QQSPI PSRAM](https://github.com/machdyne/qqspi) de Machdyne es un PMOD
 
 TODO
 
-https://github.com/machdyne/qqspi
-
 # Placas FPGA con conexión directa de PMOD
 
 
