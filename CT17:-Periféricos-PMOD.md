@@ -262,15 +262,15 @@ Este es su **pinout**:
 | 5        | GND             | 11       | GND  |
 | 6        | VCC             | 12       | VCC  |
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-16-icebreaker-7seg.svg)  
+
+Esta es la **denominación** de los segmentos:
+
+(Dibujo)
+
+### Ejemplo 4: Encender todos los segmentos de un display
+
 TODO
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-02-8LDs.svg)  
-
-En esta foto se muestra el **PMOD 8LD** conectado a la **placa Icebreaker** (al conector PMOD1A)
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-03-8LDs.svg)  
-
-### Ejemplo 1: Patrón 0xAA en LEDs
 
 Este es el circuito para probar la placa PMOD 8LD en la icebreaker: se muestra el patrón 0xAA (10101010) en los LEDs  
 Los LEDs se activan mediante **Lógica positiva** por lo que basta con enviar el valor 0xAA directamente:
