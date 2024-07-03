@@ -205,6 +205,8 @@ Opcionalmente este PMOD se puede separar del PCB principal (partiendo la icebrea
 
 Este es el aspecto del PMOD de test
 
+(Foto del pmod de test)  
+
 ## 7 segmentos
 
 https://1bitsquared.com/products/pmod-7-segment-display
