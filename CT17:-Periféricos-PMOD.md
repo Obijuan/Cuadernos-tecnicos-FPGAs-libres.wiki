@@ -240,9 +240,54 @@ En este **vídeo** de youtube se muestra el funcionamiento cuando se aprietan lo
 [![Click to see the youtube video](http://img.youtube.com/vi/KBdv5xJ-sAg/0.jpg)](https://www.youtube.com/watch?v=KBdv5xJ-sAg)
 
 
-## 7 segmentos
+## PMOD: Dos Displays de 7 segmentos
 
-https://1bitsquared.com/products/pmod-7-segment-display
+La placa [7segment](https://1bitsquared.com/products/pmod-7-segment-display)  de 1bitsqueared dispone de 2 displays de 7 segmentos. Utiliza una interfaz de 12 pines (2x06)
+
+(foto)  
+
+TODO
+
+
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-01-8LDs.png)  
+
+Este es su pinout:
+
+| PMOD pin | Señal       | PMOD pin |  Señal |
+|----------|-------------|----------|--------|
+| 1        | LD0: LED 0  | 7        | LD4: LED 4 |
+| 2        | LD1: LED 1  | 8        | LD5: LED 5 |
+| 3        | LD2: LED 2  | 9        | LD6: LED 6 |
+| 4        | LD3: LED 3  | 10       | LD7: LED 7 |
+| 5        | GND         | 11       | GND  |
+| 6        | VCC         | 12       | VCC  |
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-02-8LDs.svg)  
+
+En esta foto se muestra el **PMOD 8LD** conectado a la **placa Icebreaker** (al conector PMOD1A)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-03-8LDs.svg)  
+
+### Ejemplo 1: Patrón 0xAA en LEDs
+
+Este es el circuito para probar la placa PMOD 8LD en la icebreaker: se muestra el patrón 0xAA (10101010) en los LEDs  
+Los LEDs se activan mediante **Lógica positiva** por lo que basta con enviar el valor 0xAA directamente:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-04-8LDs-Ej1.png)  
+
+Y esto es lo que se muestra en los LEDs:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-05-8LDs-Ej-01.svg)  
+
+
+
+
+
+
+
+
+
 
 ## Sonido
 
