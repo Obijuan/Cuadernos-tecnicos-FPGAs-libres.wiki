@@ -287,7 +287,17 @@ En este **vídeo** de youtube se muestra su funcionamiento:
 
 ### Ejemplo 5: Mostrando un número en cada display (modo manual)  
 
+En este ejemplo se muestran **dos dígitos**, uno en cada display. En el **display izquierdo** se muestra el **dígito 0**, y en el **derecho** el **dígito 1**. Con el pulsador B1 se muestra **manualmente** qué display activar
+
+(Circuito)  
+
+(Digito 0)  
+(Dígito 1)  
+
+Vídeo
+
 TODO
+
 
 ### Ejemplo 6: Mostrando un número de dos dígitos (modo automático)  
 
