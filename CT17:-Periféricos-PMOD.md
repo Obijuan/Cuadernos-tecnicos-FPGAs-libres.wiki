@@ -13,6 +13,7 @@
     * [Ejemplo 1: Patrón 0xAA en los LEDs](#ejemplo-1-patr%C3%B3n-0xaa-en-leds)  
   * [Icebreaker Dip Switch: 8 switches](#icebreaker-dip-switch-8-switches)  
     * [Ejemplo 2: Mostrar los switches en los LEDs](#ejemplo-2-mostrar-los-switches-en-los-leds)   
+  * [Icebreaker: 3 pulsadores y 5 LEDs](#icebreaker-3-pulsadores-y-5-leds)  
 
 # Introducción
 
