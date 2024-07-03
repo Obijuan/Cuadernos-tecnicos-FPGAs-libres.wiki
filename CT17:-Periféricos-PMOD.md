@@ -190,7 +190,7 @@ Circuito de prueba del PMOD DIP-SWITCHES. Está conectado al **PMOD1B** de la Ic
 
 Este es el resultado. En los switches se ha metido el valor `11100011`, que es justo lo que se muestra en los LEDs:
 
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-09-8Dip-sw-leds.svg)  
 
 ## Icebreaker: 3 pulsadores y 5 LEDs
 
