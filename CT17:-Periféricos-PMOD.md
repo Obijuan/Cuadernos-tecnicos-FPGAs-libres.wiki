@@ -338,6 +338,9 @@ Este es su **pinout**:
 
 ### Ejemplo 7: Pitido de 100Hz con pulsador
 
+Este circuito emite un pitido de 100Hz por ambos canales. Se oye tanto por el altavoz como por los cascos (por ambos canales)
+
+
   
 
 ## SPI-RAM
