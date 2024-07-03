@@ -205,7 +205,11 @@ Opcionalmente este PMOD se puede **separar del PCB principal** (partiendo la ice
 
 Este es el aspecto del **PMOD de test**
 
-(Foto del pmod de test)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-12-icebreaker-test.svg)  
+
+El **LED 1** (L1) es **rojo**, y el resto de LEDs **verdes** (L2, L3, L4 y L5)
+
+TODO
 
 ## 7 segmentos
 
