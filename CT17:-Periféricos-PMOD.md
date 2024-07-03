@@ -291,6 +291,8 @@ En este ejemplo se muestran **dos dígitos**, uno en cada display. En el **displ
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-20-icebreaker-7seg.png)  
 
+Este es el resultado al cargar el circuito:
+
 TODO  
 
 (Digito 0)  
