@@ -209,6 +209,12 @@ Este es el aspecto del **PMOD de test**
 
 El **LED 1** (L1) es **rojo**, y el resto de LEDs **verdes** (L2, L3, L4 y L5)
 
+La ventaja de tener el PMOD de Test separado es que se puede usar como cualquier otro PMOD, y conectarlo a cualquier otra placa que tenga interfaces PMOD
+
+### Ejemplo 3: Botones en LEDs
+
+En este ejemplo se encienden los LEDs **L1** (rojo) y **L5** (verde). Los botones **B1**, **B2** y **B3** controlan los LEDs **L2**, **L3** y **L4** respectivamente
+
 TODO
 
 ## 7 segmentos
