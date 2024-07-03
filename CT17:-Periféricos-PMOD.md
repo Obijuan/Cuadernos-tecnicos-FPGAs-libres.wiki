@@ -20,6 +20,7 @@
     * [Ejemplo 5: Mostrando un número en cada display (Modo manual)](#ejemplo-5-mostrando-un-n%C3%BAmero-en-cada-display-modo-manual)  
     * [Ejemplo 6: Mostrando un número de dos dígitos (Modo automático)](#ejemplo-6-mostrando-un-n%C3%BAmero-de-dos-d%C3%ADgitos-modo-autom%C3%A1tico)  
   * [PMOD-Audio](#pmod-audio)  
+    * [Ejemplo 7: Pitido de 100Hz con pulsador](#ejemplo-7-pitido-de-100hz-con-pulsador)  
 
 # Introducción
 
