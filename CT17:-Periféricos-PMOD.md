@@ -245,13 +245,10 @@ En este **vídeo** de youtube se muestra el funcionamiento cuando se aprietan lo
 
 La placa [7segment](https://1bitsquared.com/products/pmod-7-segment-display)  de 1bitsqueared dispone de 2 displays de 7 segmentos. Utiliza una interfaz de 12 pines (2x06)
 
-(foto)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-15-icebreaker-7seg.png)  
+  
 
 TODO
-
-
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-01-8LDs.png)  
 
 Este es su pinout:
 
