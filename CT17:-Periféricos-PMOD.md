@@ -316,9 +316,12 @@ Y esto es lo que se muestra en los displays de 7 segmentos:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-23-icebreaker-7seg.png)  
 
-## Sonido
+## PMOD-Audio
 
-https://www.tindie.com/products/johnnywu/pmod-audio-expansion-board/
+La placa [PMOD-Audio](https://www.tindie.com/products/johnnywu/pmod-audio-expansion-board/) de MuseLab dispone de 2 canales de audio (izquierdo y derecho) con volumen ajustable, que se sacan por un altavoz o salida de cascos. Utiliza una interfaz de 12 pines (2x06) aunque sólo usa 2 pines
+
+TODO
+
 
 ## SPI-RAM
 
