@@ -312,15 +312,9 @@ Este es el circuito:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-22-icebreaker-7seg.png)  
 
+Y esto es lo que se muestra en los displays de 7 segmentos:
 
-
-TODO
-
-
-
-
-
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-23-icebreaker-7seg.png)  
 
 ## Sonido
 
