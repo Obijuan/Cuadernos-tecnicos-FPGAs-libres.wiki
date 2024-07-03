@@ -275,7 +275,7 @@ En este ejemplo se comprueban todos los segmentos de uno de los displays. Se enc
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-18-icebreaker-7seg.png)  
 
-Este es el resultado, cuando no está apretado el botón 1. Todos los segmentos del display izquierdo se muestran
+Este es el resultado, cuando no está apretado el botón 1. Todos los segmentos del display izquierdo están encendidos
 
 (Dibujo)  
 
