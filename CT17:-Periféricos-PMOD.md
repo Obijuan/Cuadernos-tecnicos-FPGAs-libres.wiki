@@ -240,7 +240,7 @@ En este **vídeo** de youtube se muestra el funcionamiento cuando se aprietan lo
 [![Click to see the youtube video](http://img.youtube.com/vi/KBdv5xJ-sAg/0.jpg)](https://www.youtube.com/watch?v=KBdv5xJ-sAg)
 
 
-## PMOD: Dos Displays de 7 segmentos
+## Icebreaker: Dos Displays de 7 segmentos
 
 La placa [7segment](https://1bitsquared.com/products/pmod-7-segment-display)  de 1bitsqueared dispone de 2 displays de 7 segmentos. Utiliza una interfaz de 12 pines (2x06)
 
