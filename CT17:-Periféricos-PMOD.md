@@ -373,10 +373,19 @@ Este es su pinout:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-29-QQSPI-PSRAM.svg)  
 
-Para la transferencia de datos entre la memoria y la FPGA se pueden utilizar diferentes modos:
+El periférico está formado por 4 bloques de 8MB (32MB en total). La selección de cada bloque se hace con las señales **CS0** y **CS1** según la siguiente tabla:
 
-* **Modo SPI**: Transmisión sería síncrona, típica del SPI. Se usan las señales MOSI y MISO. Se transfiere un bit por cada señal de reloj
-* **Modo QSPI**:  
+| CS0 | CS1 | Bloque         |
+|-----|-----|----------------|
+|  0  | 0   | Bloque 0 (8MB) |
+|  0  | 1   | Bloque 1 (8MB) |
+|  1  | 0   | Bloque 2 (8MB) |
+|  1  | 1   | Bloque 3 (8MB) |
+
+Para la **transferencia de datos** entre la memoria y la FPGA se pueden utilizar **dos modos**:
+
+* **Modo SPI**: Transmisión sería síncrona, típica del SPI. Se usan las señales MOSI y MISO. Se transfiere un bit por cada señal de reloj. Es el modo por defecto
+* **Modo QPI**:  La transferencia se hace en grupos de 4 bits, por los pines SIO0, SIO1, SIO2 y SIO3
 
 TODO
 
