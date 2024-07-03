@@ -373,11 +373,20 @@ Este es su pinout:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-29-QQSPI-PSRAM.svg)  
 
+Para la transferencia de datos entre la memoria y la FPGA se pueden utilizar diferentes modos:
+
+* **Modo SPI**: Transmisión sería síncrona, típica del SPI. Se usan las señales MOSI y MISO. Se transfiere un bit por cada señal de reloj
+* **Modo QSPI**:  
+
 TODO
 
 Datasheet:
 
 https://machdyne.com/wp-content/uploads/2022/03/ld-qqspi-psram32.pdf
+
+https://www.apmemory.com/wp-content/uploads/APM_PSRAM_QSPI-APS6404L-3SQR-v2.3-PKG.pdf
+
+
 
 # Placas FPGA con conexión directa de PMOD
 
