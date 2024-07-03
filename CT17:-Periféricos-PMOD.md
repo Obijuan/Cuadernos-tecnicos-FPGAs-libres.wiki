@@ -184,7 +184,10 @@ En esta foto se muestra el **PMOD Switch-Dip** conectado a la **placa Icebreaker
 
 ## Ejemplo 2: Mostrar los switches en los LEDs
 
-TODO
+Circuito de prueba del PMOD DIP-SWITCHES. Está conectado al **PMOD1B** de la Icebreaker. El estado de los switches se muestra directamente en los 8 leds del PMOD 8LDs, que se encuentra conectado al conector PMOD1A
+
+(Dibujo ciruito)  
+
 
 ## Icebreaker: 3 pulsadores y 5 LEDs
 
