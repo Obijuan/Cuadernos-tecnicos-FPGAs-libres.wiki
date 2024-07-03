@@ -319,9 +319,31 @@ Y esto es lo que se muestra en los displays de 7 segmentos:
 
 ## PMOD-Audio
 
-La placa [PMOD-Audio](https://www.tindie.com/products/johnnywu/pmod-audio-expansion-board/) de MuseLab dispone de 2 canales de audio (izquierdo y derecho) con volumen ajustable, que se sacan por un altavoz o salida de cascos. Utiliza una interfaz de 12 pines (2x06) aunque sólo usa 2 pines
+La placa [PMOD-Audio](https://www.tindie.com/products/johnnywu/pmod-audio-expansion-board/) de MuseLab dispone de **2 canales de audio** (izquierdo y derecho) con volumen ajustable, que se sacan por un **altavoz** o **salida de cascos**. Utiliza una interfaz de 12 pines (2x06) aunque sólo usa 2 pines
+
+(Foto de la placa)  
+
+
 
 TODO
+
+
+Este es su **pinout**:
+
+| PMOD pin | Señal           | PMOD pin |  Señal |
+|----------|-----------------|----------|--------|
+| 1        | Segmento A (AA) | 7        | Segmento E (AE) |
+| 2        | Segmento B (AB) | 8        | Segmento F (AF) |
+| 3        | Segmento C (AC) | 9        | Segmento G (AG) |
+| 4        | Segmento D (AD) | 10       | Selección de display (CAT) |
+| 5        | GND             | 11       | GND  |
+| 6        | VCC             | 12       | VCC  |
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-16-icebreaker-7seg.svg)  
+
+Esta es la **denominación** de los segmentos:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-17-icebreaker-7seg.svg)  
 
 
 ## SPI-RAM
