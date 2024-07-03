@@ -201,9 +201,9 @@ La placa **icebreaker** viene por defecto con un **PMOD de test**, integrado en 
 
 Opcionalmente este PMOD se puede **separar del PCB principal** (partiendo la icebreaker como si fuese una galleta), obteniendo la **placa base icebreaker** por un lado y el **PMOD de test** por otro. Hay que **soldar** el **conector hembra** a la icebreaker y el **macho** a al **PMOD de test**. Este es el resultado:
 
-(Dibujo icebreaker partida en dos)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-11-icebreaker-test.svg)  
 
-Este es el aspecto del PMOD de test
+Este es el aspecto del **PMOD de test**
 
 (Foto del pmod de test)  
 
