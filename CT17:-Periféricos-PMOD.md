@@ -271,19 +271,27 @@ Esta es la **denominación** de los segmentos:
 
 ### Ejemplo 4: Encender todos los segmentos de un display
 
+En este ejemplo se comprueban todos los segmentos de uno de los displays. Se encienden **todos los segmentos** del display seleccionado. La selección se hace con el **botón 1** (Del PMOD2, el que está integrado en la Icebreaker)
+
+(Dibujo circuito)
+
+Este es el resultado, cuando no está apretado el botón 1. Todos los segmentos del display izquierdo se muestran
+
+(Dibujo)  
+
+En este vídeo de youtube se muestra su funcionamiento:  
+
+(Vídeo)  
+
+
+### Ejemplo 5: Mostrando un número en cada display (modo manual)  
+
 TODO
 
-Este es el circuito para probar la placa PMOD 8LD en la icebreaker: se muestra el patrón 0xAA (10101010) en los LEDs  
-Los LEDs se activan mediante **Lógica positiva** por lo que basta con enviar el valor 0xAA directamente:
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-04-8LDs-Ej1.png)  
-
-Y esto es lo que se muestra en los LEDs:
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-05-8LDs-Ej-01.svg)  
+### Ejemplo 6: Mostrando un número de dos dígitos (modo automático)  
 
 
-
+TODO
 
 
 
