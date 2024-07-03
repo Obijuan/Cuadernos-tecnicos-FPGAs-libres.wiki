@@ -18,6 +18,7 @@
   * [Icebreaker: Dos displays de 7 segmentos](#icebreaker-dos-displays-de-7-segmentos)   
     * [Ejemplo 4: Encender todos los segmentos de un display](#ejemplo-4-encender-todos-los-segmentos-de-un-display)  
     * [Ejemplo 5: Mostrando un número en cada display (Modo manual)](#ejemplo-5-mostrando-un-n%C3%BAmero-en-cada-display-modo-manual)  
+    * [Ejemplo 6: Mostrando un número de dos dígitos (Modo automático)](#ejemplo-6-mostrando-un-n%C3%BAmero-de-dos-d%C3%ADgitos-modo-autom%C3%A1tico)  
 
 # Introducción
 
