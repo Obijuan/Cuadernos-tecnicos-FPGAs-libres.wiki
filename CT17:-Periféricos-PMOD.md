@@ -347,8 +347,11 @@ Este es el escenario. El periférico de Audio está conectado al **PMOD1A** de l
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-27-Audio.svg)  
 
-(Vídeo)  
-  
+En este **vídeo** de youtube se muestra su funcionamiento:  
+
+TODO
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?)
+ 
 
 ## SPI-RAM
 
