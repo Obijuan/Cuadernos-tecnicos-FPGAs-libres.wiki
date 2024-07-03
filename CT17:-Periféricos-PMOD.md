@@ -327,8 +327,8 @@ Este es su **pinout**:
 
 | PMOD pin | Señal           | PMOD pin |  Señal   |
 |----------|-----------------|----------|----------|
-| 1        | Canal izquierdo | 7        | No usado |
-| 2        | Canal derecho   | 8        | No usado |
+| 1        | No usado        | 7        | Canal izquierdo (Altavoz) |
+| 2        | No usado        | 8        | Canal derecho |
 | 3        | No usado        | 9        | No usado |
 | 4        | No usado        | 10       | No usado |
 | 5        | GND             | 11       | GND  |
@@ -336,6 +336,9 @@ Este es su **pinout**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-25-Audio.svg)  
 
+### Ejemplo 7: Pitido de 100Hz con pulsador
+
+  
 
 ## SPI-RAM
 
