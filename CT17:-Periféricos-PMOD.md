@@ -289,7 +289,9 @@ En este **vídeo** de youtube se muestra su funcionamiento:
 
 En este ejemplo se muestran **dos dígitos**, uno en cada display. En el **display izquierdo** se muestra el **dígito 0**, y en el **derecho** el **dígito 1**. Con el pulsador B1 se muestra **manualmente** qué display activar
 
-(Circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-20-icebreaker-7seg.png)  
+
+TODO  
 
 (Digito 0)  
 (Dígito 1)  
