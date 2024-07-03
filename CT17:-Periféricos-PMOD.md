@@ -334,13 +334,7 @@ Este es su **pinout**:
 | 5        | GND             | 11       | GND  |
 | 6        | VCC             | 12       | VCC  |
 
-TODO
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-16-icebreaker-7seg.svg)  
-
-Esta es la **denominación** de los segmentos:
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-17-icebreaker-7seg.svg)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-25-Audio.svg)  
 
 
 ## SPI-RAM
