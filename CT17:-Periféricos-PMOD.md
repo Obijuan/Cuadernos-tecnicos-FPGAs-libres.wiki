@@ -266,7 +266,7 @@ Este es su **pinout**:
 
 Esta es la **denominación** de los segmentos:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-17-icebreaker-7seg.svg)  
 
 ### Ejemplo 4: Encender todos los segmentos de un display
 
