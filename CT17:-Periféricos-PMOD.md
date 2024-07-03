@@ -302,7 +302,7 @@ En este **vídeo** de youtube se muestra su funcionamiento:
 
 ### Ejemplo 6: Mostrando un número de dos dígitos (modo automático)  
 
-Este circuito muestra el dígito **01** en los dos displays. Para lograr que se vea correctamente hay que activar alternativamente el display izquierdo y el derecho alternativamente, a una frecuencia elevada para que no lo perciba el ojo humano
+Este circuito muestra el dígito `01` en los dos displays. Para lograr que se vea correctamente hay que **activar alternativamente** el display izquierdo y el derecho alternativamente, a una frecuencia elevada para que no lo perciba el ojo humano
 
 En cada instante de tiempo sólo hay un display activo, pero como se activan a la suficiente velocidad, el ojo humano NO lo percibe, y lo ve todo como si estuviesen los dos displays activados a la vez
 
