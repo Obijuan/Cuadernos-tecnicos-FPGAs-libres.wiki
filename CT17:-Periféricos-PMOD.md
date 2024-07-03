@@ -310,6 +310,10 @@ Esto permite mostrar dos dígitos utilizando menos bits que si tenemos dos displ
 
 Este es el circuito:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-22-icebreaker-7seg.png)  
+
+
+
 TODO
 
 
