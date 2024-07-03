@@ -353,7 +353,9 @@ TODO
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?)
  
 
-## SPI-RAM
+## QQSPI PSRAM Pmod (32MB)
+
+TODO
 
 https://github.com/machdyne/qqspi
 
