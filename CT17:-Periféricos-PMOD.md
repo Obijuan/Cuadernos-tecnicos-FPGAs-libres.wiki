@@ -281,7 +281,7 @@ Este es el resultado, cuando no está apretado el botón 1. **Todos los segmento
 
 En este **vídeo** de youtube se muestra su funcionamiento:  
 
-(Vídeo)  
+[![Click to see the youtube video](http://img.youtube.com/vi/FfZqSsHNp28/0.jpg)](https://www.youtube.com/watch?v=FfZqSsHNp28)
 
 
 ### Ejemplo 5: Mostrando un número en cada display (modo manual)  
