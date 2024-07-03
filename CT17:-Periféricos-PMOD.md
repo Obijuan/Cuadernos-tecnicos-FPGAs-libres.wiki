@@ -356,6 +356,12 @@ TODO
 
 ## QQSPI PSRAM Pmod (32MB)
 
+La placa [QQSPI PSRAM](https://github.com/machdyne/qqspi) de Machdyne es un PMOD con **memoria RAM de 32MBytes** accesible por **SPI**.  Utiliza una interfaz de 12 pines (2x06)
+
+TODO
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-15-icebreaker-7seg.png) 
+
 TODO
 
 https://github.com/machdyne/qqspi
