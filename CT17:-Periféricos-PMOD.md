@@ -297,11 +297,7 @@ Este es el resultado al cargar el circuito:
 
 En este **vídeo** de youtube se muestra su funcionamiento:  
 
-[![Click to see the youtube video](http://img.youtube.com/vi/FfZqSsHNp28/0.jpg)](https://www.youtube.com/watch?v=FfZqSsHNp28)
-
-
-TODO
-
+[![Click to see the youtube video](http://img.youtube.com/vi/khmnv0ihpEc/0.jpg)](https://www.youtube.com/watch?v=khmnv0ihpEc)
 
 ### Ejemplo 6: Mostrando un número de dos dígitos (modo automático)  
 
