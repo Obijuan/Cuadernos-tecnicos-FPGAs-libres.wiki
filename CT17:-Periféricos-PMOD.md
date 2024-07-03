@@ -186,7 +186,10 @@ En esta foto se muestra el **PMOD Switch-Dip** conectado a la **placa Icebreaker
 
 Circuito de prueba del PMOD DIP-SWITCHES. Está conectado al **PMOD1B** de la Icebreaker. El estado de los switches se muestra directamente en los 8 leds del PMOD 8LDs, que se encuentra conectado al conector PMOD1A
 
-(Dibujo ciruito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-08-8Dip-sw.png)  
+
+Este es el resultado. En los switches se ha metido el valor `11100011`, que es justo lo que se muestra en los LEDs:
+
 
 
 ## Icebreaker: 3 pulsadores y 5 LEDs
