@@ -358,9 +358,26 @@ TODO
 
 La placa [QQSPI PSRAM](https://github.com/machdyne/qqspi) de Machdyne es un PMOD con **memoria RAM de 32MBytes** accesible por **SPI**.  Utiliza una interfaz de 12 pines (2x06)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-28-QQSPI-PSRAM.png) 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-28-QQSPI-PSRAM.png)  
+
+Este es su pinout:
+
+| PMOD pin | Señal       | PMOD pin | Señal |
+|----------|-------------|----------|-------|
+| 1        | SS          | 7        | SIO2  |
+| 2        | MOSI (SIO0) | 8        | SIO3  |
+| 3        | MISO (SIO1  | 9        | CS0   |
+| 4        | SCLK        | 10       | CS1   |
+| 5        | GND         | 11       | GND   |
+| 6        | VCC         | 12       | VCC   |
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-29-QQSPI-PSRAM.svg)  
 
 TODO
+
+Datasheet:
+
+https://machdyne.com/wp-content/uploads/2022/03/ld-qqspi-psram32.pdf
 
 # Placas FPGA con conexión directa de PMOD
 
