@@ -247,15 +247,18 @@ La placa [7segment](https://1bitsquared.com/products/pmod-7-segment-display)  de
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-15-icebreaker-7seg.png)  
   
+Dispone de 2 displays de 7 segmentos de **cátodo común**, por lo que trabaja en **lógica negativa** (1=Segmento apagado. 0: Segmento encendido). La señal **CAT** es la que selecciona qué display usar:
+  * CAT = 1: Display derecho
+  * CAT = 0: Display izquiedo
 
 TODO
 
 Este es su pinout:
 
-| PMOD pin | Señal       | PMOD pin |  Señal |
-|----------|-------------|----------|--------|
-| 1        | LD0: LED 0  | 7        | LD4: LED 4 |
-| 2        | LD1: LED 1  | 8        | LD5: LED 5 |
+| PMOD pin | Señal           | PMOD pin |  Señal |
+|----------|-----------------|----------|--------|
+| 1        | Segmento A (AA) | 7        | LD4: LED 4 |
+| 2        | Segmento B (AB) | 8        | LD5: LED 5 |
 | 3        | LD2: LED 2  | 9        | LD6: LED 6 |
 | 4        | LD3: LED 3  | 10       | LD7: LED 7 |
 | 5        | GND         | 11       | GND  |
