@@ -149,7 +149,21 @@ Y es que hay un problema: nos falta la señal de reloj. Pero no la podemos inclu
 
 Es decir, que para poder usar el decodificador del SPI necesitamos incluir la señal de reloj, como un canal más...
 
+## Ejemplo 6: Envío de un byte por el SPI (II)  
 
+La señal de reloj la incluiremos por Software. Pero es necesario dejar un canal libre para colocarla ahí. Seleccionamos el **canal 0**. Es necesario ponerlo a '1':
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-24-Ej-6-cto.png)  
+
+Ahora ejecutamos el script **CT9-Memorias/software/16B/pyicerok-16B-clk-loop.py**. Es igual que el anterior, pero añade la señal de reloj en el canal 0. Al importar el fichero `data.raw` en el Pulseview hay que indicar que la frecuencia de muestreo es de 24Mhz
+
+Este es el resultado. Ahora el decodificador ya sí que funciona. Vemos que la primera señal es la de reloj. Para comprobar que está todo ok hemos calculado su frecuencia en la parte inferior: **freq_clk**. Efectivamente es de 12Mhz.
+
+También podemos ver que el byte transmitido por el SPI es el 0xAA
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-25-Ej-6-pulseview.png)  
+
+El SPI nos funciona a nivel teórico.. pero no sabemos todavía si la memoria recibe lo enviado...
 
 TODO
 
