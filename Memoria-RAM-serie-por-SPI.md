@@ -47,10 +47,30 @@ Además, en los LEDs vemos que aparece el número binario `01000001` (0x41) que 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-06-Serial-carA.png)  
 
-## TODO
+## Ejemplo 3: Puesta en marcha del LEDoscopio
 
-* Empezar por el LEDoscopio...
-* Puesta en marcha de iceRok: Medir una señal cuadrada de frecuencia conocida (1Mhz?)
+Vamos a poner en marcha el LEDOscopio de 8 LEDs, para asegurarnos que funciona, y sobre todo para asegurarnos que somos capaces de generar una señal conocida en la icebreaker. La señal más sencilla posible es dividir entre 2 la señal del sistema, que es de 12Mhz, lo que nos genera una señal de 6Mhz
+
+Esta es la señal que mediremos en el LEDoscopio. El patrón que se debe observar es `01010101`
+
+Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-07-LEDOscopio-6MHZ.png)  
+
+Y esto es lo que se muestra en los LEDs:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-08-LEDOscopio-6MHZ.png)  
+
+Efectivamente observamos el patrón correcto en los LEDs. Hemos generado una señal de 6Mhz... Esta será nuestra señal de referencia para usarla con iceRok...
+
+## Ejemplo 4: Puesta en marcha de iceRok
+
+
+
+TODO
+
+
+
 
 
 
