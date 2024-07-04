@@ -27,4 +27,29 @@ Y este es el escenario de trabajo:
 
 ¡¡Todo Listo para empezar!!
 
+## Ejemplo 2: Puesta en marcha del puerto serie
+
+El siguiente hito es comprobar que el puerto serie del SPI funciona correctamente. Lo voy a probar con la velocidad estándar de 115200 baudios, que es conservadora. Utilizamos el bloque iceSerial/TX/Serial-TX-sys
+
+Al apretar el pulsador B1 de la icebreaker (PMOD2) se envía el carácter A por el puerto serie, y también se muestra en los LEDs. De esta forma también ponemos en marcha el PMOD de LEDs y nos aseguramos que funciona correctamente
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-03-Serial-carA.png)  
+
+Para probarlo abrimos el terminal serie de Icestudio y seleccionamos el puerto `/dev/ttyUSB1`  
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-04-Serial-carA.png)  
+
+Ahora apretamos el pulsador B1 varias veces... y ahí nos aparecen los caracteres 'A'... ¡El puerto serie funciona!  
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-05-Serial-carA.png)  
+
+Además, en los LEDs vemos que aparece el número binario `01000001` (0x41) que efectivamente es el carácter `A`:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-05-Serial-carA.png)  
+
+## TODO
+
+
+
+
 
