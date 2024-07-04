@@ -336,7 +336,7 @@ Este es su **pinout**:
 | 5        | GND             | 11       | GND  |
 | 6        | VCC             | 12       | VCC  |
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-25-Audio.svg)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-22-Audio.svg)  
 
 ### Ejemplo 7: Pitido de 100Hz con pulsador
 
