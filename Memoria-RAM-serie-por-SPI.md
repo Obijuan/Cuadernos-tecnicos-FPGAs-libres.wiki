@@ -140,6 +140,17 @@ El byte que se envía es `0xAA` al apretar el botón B1:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-22-Ej-5-cto.png)  
 
+Generamos la captura igual que antes, y configuramos ICEROK para ver las señales. Usamos el decodificador del SPI para ver qué se está enviando...
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-23-Ej-5-pulseview.png)  
+
+Todas las señales son correctas. Efectivamente comprobamos que por MOSI sale el byte 0xAA... PERO el decodificador NO está funcionando  
+Y es que hay un problema: nos falta la señal de reloj. Pero no la podemos incluir porque es justo a la frecuencia la que muestreamos... si la incluimos leeríamos unas señal que está siempre a 1...
+
+Es decir, que para poder usar el decodificador del SPI necesitamos incluir la señal de reloj, como un canal más...
+
+
+
 TODO
 
 
