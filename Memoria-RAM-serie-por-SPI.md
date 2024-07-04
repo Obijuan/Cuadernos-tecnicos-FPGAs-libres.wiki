@@ -99,9 +99,20 @@ Ahora importamos el fichero `data.raw`:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-16-LEDOscopio-6MHZ.png)  
 
+Seleccionamos el fichero `data.raw` y pinchamos en **open**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-17-LEDOscopio-6MHZ.png)  
 
+Ahora ponemos la frecuencia del reloj del sistema de la placa que estamos usando, que en este caso es de 12Mhz. Lo escribimos en Hz: '12000000', y pinchamos en **OK**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-18-LEDOscopio-6MHZ.png)  
+
+Se nos muestran las señales. La que viene con el canal 0 es la señal de disparo, que sólo está activa un ciclo. La del canal 1 es la señal de 6 Mhz, que la reconocemos porque está un ciclo a 1 y un ciclo a 0. 
+
+>[!Note]
+> Ojo! La señal capturada puede ser diferente a esta: que presente un desfase de 180 grados. Esto es debido a que la captura NO es síncrona. Se realiza al apretar el pulsador, por tanto en el primer ciclo de captura la señal puede estar bien a 0 (como en mi caso) o bien a 1. Al volver a capturar la señal, puede ser la misma que esta o la desfasada
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-19-LEDOscopio-6MHZ.png)  
 
 TODO
 
