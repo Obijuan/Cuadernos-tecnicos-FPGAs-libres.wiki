@@ -65,6 +65,24 @@ Efectivamente observamos el patrón correcto en los LEDs. Hemos generado una se�
 
 ## Ejemplo 4: Puesta en marcha de iceRok
 
+Ahora que ya tenemos garantizada la generación de una señal de referencia conocida (6Mhz), vamos a **medirla con el analizador lógico interno** del proyecto **iceRok**. Como es una señal "rápida" (Tiene de periodo 2 ciclos de reloj), no necesitamos tomar muchas muestras para visualizarla. Así que vamos a tomar sólo **16 muestras**. Esto nos permitirá ver aproximadamente 8 periodos de la señal
+
+El circuito es este:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-09-LEDOscopio-6MHZ.png)  
+
+Lo cargamos en la icebreaker y ahora hay que ejecutar el programa servidor que reciba las muestras en el PC. Esto hay que sistematizarlo y documentarlo, es lo que incluiré en el proyecto iceLab... pero de momento voy a documentar cómo hacerlo con lo que hay
+
+El servidor a ejecutar es el programa **pyicerok-16B-loop.py** que se encuentra dentro del Cuaderno técnico 9 de Memorias.
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-10-LEDOscopio-6MHZ.png)  
+
+Lo ejecutamos directamente desde el VSCODE, desde el **modo DEBUG**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-11-LEDOscopio-6MHZ.png)  
+
+
+
 
 
 TODO
