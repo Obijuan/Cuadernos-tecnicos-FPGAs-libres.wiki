@@ -391,6 +391,12 @@ En estas **hojas de datos** se puede encontrar más información:
 * **Datasheet del PMOD**: [ld-qqspi-psram32.pdf](https://machdyne.com/wp-content/uploads/2022/03/ld-qqspi-psram32.pdf)  
 * **Datasheet del bloque de memoria de 8MB**: [APM_PSRAM_QSPI-APS6404L-3SQR-v2.3-PKG.pdf](https://www.apmemory.com/wp-content/uploads/APM_PSRAM_QSPI-APS6404L-3SQR-v2.3-PKG.pdf)  
 
+Para la utilización de este módulo se requiere de un **controlador específico**, que diseñaremos en un cuaderno técnico futuro. Como ejemplo se utilizará un circuito tomado del [cuaderno técnico 15: Memoria Flash](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.15:-Memoria-flash-SPI) para leer el identificador de la memoria
+
+### Ejemplo 8: Lectura del identificador de la memoria
+
+TODO
+
 # Placas FPGA con conexión directa de PMOD
 
 
