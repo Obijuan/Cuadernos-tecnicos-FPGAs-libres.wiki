@@ -114,12 +114,23 @@ Se nos muestran las señales. La que viene con el canal 0 es la señal de dispar
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-19-LEDOscopio-6MHZ.png)  
 
+Ahora lo configuramos para verlo mejor:
+* Oculatar los canales no usados (canales del 2 al 8)
+* Poner nombre a las señales
+* Añadir el decodificador **Timing** para mostrar la frecuencia y el periodo de la señal medida
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-20-LEDOscopio-6MHZ.png)  
+
+Ahora ya comprobamos que efectivmamente la señal generada es de **6 MHz**
+
+## Realizando una segunda captura
+
+Lo bueno es que una vez que se ha tomado la primera captura, y tenemos todo configura, ahora para tomar otra medida la cosa es muy fácil. Sólo hay que hacer lo siguiente:
+
+1. Apretar el pulsador B1 para tomar una nueva captura
+2. Apretar en **iceRok** el botón de **Reload**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-20-LEDOscopio-6MHZ.png)  
+
 TODO
-
-
-
-
-
-
-
 
