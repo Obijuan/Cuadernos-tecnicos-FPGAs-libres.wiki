@@ -165,6 +165,12 @@ También podemos ver que el byte transmitido por el SPI es el 0xAA
 
 El SPI nos funciona a nivel teórico.. pero no sabemos todavía si la memoria recibe lo enviado...
 
+## Ejemplo 7: Transmisión de 2 bytes consecutivos
+
+La idea es reutilizar los componentes de bus del SPI para conectar en cascada dos bloques SPI-write-Bytes para enviar dos bytes en la misma trama
+
+
 TODO
 
-
+* Circuito, con muestreo de 16B
+* Problem!! El de 16KB no funciona en la icebreaker!! Tal vez porque no hay memoria suficiente? Tengo que probar con uno menor a 16KB, pero mayor a 16Bytes... Al final para ver las tramas necesito 1 byte para el comando + 3 bytes para dirección + 1 byte para dato: 5*8 = 40.. Al menos necesito 40 Bytes.. es decir, una memoria de 64Bytes... Es la siguiente que habrá que hacer....
