@@ -22,6 +22,7 @@
   * [PMOD-Audio](#pmod-audio)  
     * [Ejemplo 7: Pitido de 100Hz con pulsador](#ejemplo-7-pitido-de-100hz-con-pulsador)  
   * [QQSPI PSRAM Pmod (32MB)](#qqspi-psram-pmod-32mb)  
+    * [Ejemplo 8: Lectura del identificador de la memoria](#ejemplo-8-lectura-del-identificador-de-la-memoria)  
 
 # Introducción
 
