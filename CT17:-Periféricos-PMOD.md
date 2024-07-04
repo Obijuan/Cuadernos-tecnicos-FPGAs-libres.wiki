@@ -350,8 +350,7 @@ Este es el escenario. El periférico de Audio está conectado al **PMOD1A** de l
 
 En este **vídeo** de youtube se muestra su funcionamiento:  
 
-TODO
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?)
+[![Click to see the youtube video](http://img.youtube.com/vi/Bii4eO9Qm6I/0.jpg)](https://www.youtube.com/watch?v=Bii4eO9Qm6I)
  
 
 ## QQSPI PSRAM Pmod (32MB)
