@@ -49,6 +49,9 @@ Además, en los LEDs vemos que aparece el número binario `01000001` (0x41) que 
 
 ## TODO
 
+* Empezar por el LEDoscopio...
+* Puesta en marcha de iceRok: Medir una señal cuadrada de frecuencia conocida (1Mhz?)
+
 
 
 
