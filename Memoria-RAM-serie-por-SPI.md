@@ -45,7 +45,7 @@ Ahora apretamos el pulsador B1 varias veces... y ahí nos aparecen los caractere
 
 Además, en los LEDs vemos que aparece el número binario `01000001` (0x41) que efectivamente es el carácter `A`:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-05-Serial-carA.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-06-Serial-carA.png)  
 
 ## TODO
 
