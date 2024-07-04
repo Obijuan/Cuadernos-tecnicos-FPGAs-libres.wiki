@@ -130,7 +130,15 @@ Lo bueno es que una vez que se ha tomado la primera captura, y tenemos todo conf
 1. Apretar el pulsador B1 para tomar una nueva captura
 2. Apretar en **iceRok** el botón de **Reload**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-20-LEDOscopio-6MHZ.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-21-LEDOscopio-6MHZ.png)  
+
+## Ejemplo 5: Envío de un byte por el SPI
+
+Vamos a transmitir un byte por el SPI, basándonos en los transmisores hechos para la memoria Flash, y lo vamos a medir con IceRok en la icebreaker, a ver qué pasa...
+
+El byte que se envía es `0xAA` al apretar el botón B1:
+
+
 
 TODO
 * Configurar las señales de la QQSPI-RAM  
