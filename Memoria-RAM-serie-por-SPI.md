@@ -138,10 +138,8 @@ Vamos a transmitir un byte por el SPI, basándonos en los transmisores hechos pa
 
 El byte que se envía es `0xAA` al apretar el botón B1:
 
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-22-Ej-5-cto.png)  
 
 TODO
-* Configurar las señales de la QQSPI-RAM  
-* Enviar un byte por el SPI y capturar las señales!
 
 
