@@ -61,3 +61,4 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 | Título | Descripción |
 |--------|-------------|
 | [Memoria Flash Serie por SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Memoria-Flash-Serie-por-SPI)  | Trabajos preliminares para el cuaderno técnico 15 |  
+| [Memoria RAM serie por SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Memoria-RAM-serie-por-SPI) | Trabajos preliminales para el cuaderno técnico 17 |  
