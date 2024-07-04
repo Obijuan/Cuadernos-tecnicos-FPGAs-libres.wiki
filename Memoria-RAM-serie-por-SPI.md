@@ -133,4 +133,7 @@ Lo bueno es que una vez que se ha tomado la primera captura, y tenemos todo conf
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-20-LEDOscopio-6MHZ.png)  
 
 TODO
+* Configurar las señales de la QQSPI-RAM  
+* Enviar un byte por el SPI y capturar las señales!
+
 
