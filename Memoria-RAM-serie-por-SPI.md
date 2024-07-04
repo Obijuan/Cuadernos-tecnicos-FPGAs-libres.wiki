@@ -81,6 +81,24 @@ Lo ejecutamos directamente desde el VSCODE, desde el **modo DEBUG**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-11-LEDOscopio-6MHZ.png)  
 
+Al pinchar en el botón "Play" de Debug, se ejecuta el programa y se nos abre la ventana del terminal donde aparecen los mensajes del programa servidor
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-12-LEDOscopio-6MHZ.png)  
+
+Ahora apretamos el pulsador B1 de la icebreaker, se realiza la captura, se envía al PC, la recibe el servidor y se genera el fichero `data.raw` con las 16 muestras
+
+Ahora lo vamos a visualizar con el programa **PulseView**. Lo lanzamos. Posiblemente al ejecutarlo aparezca la última sesión abierta. Aparezca lo que aparezca lo primero que hacemos es crear una sesión nueva pichando en el icono indicado:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-14-LEDOscopio-6MHZ.png)  
+
+Se nos crea una sesión nueva en blanco. 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-15-LEDOscopio-6MHZ.png)  
+
+Ahora importamos el fichero `data.raw`:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-04-Pant-16-LEDOscopio-6MHZ.png)  
+
 
 
 
