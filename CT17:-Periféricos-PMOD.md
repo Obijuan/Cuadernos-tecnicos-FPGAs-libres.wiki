@@ -424,12 +424,6 @@ Comenzamos este CT... lo primero es recopilar todas las placas y pmods que tengo
   * MyStrom blackIce
 
 * Módulos pmod
-  * 8 LEDs
-  * 5 LEDs + 3 pulsadores (icebreker)
-  * 8 switches (icebreaker)
   * 8 switches icesugar
-  * 2x7 segmentos
-  * Sonido
-  * Dinamic RAM SPI
 
 
