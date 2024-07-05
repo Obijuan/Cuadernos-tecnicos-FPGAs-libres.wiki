@@ -165,6 +165,8 @@ También podemos ver que el byte transmitido por el SPI es el 0xAA
 
 El SPI nos funciona a nivel teórico.. pero no sabemos todavía si la memoria recibe lo enviado...
 
+# 2024-07-05: Viernes, 5 de Julio de 2024
+
 ## Ejemplo 7: Transmisión de 2 bytes consecutivos
 
 La idea es reutilizar los componentes de bus del SPI para conectar en cascada dos bloques SPI-write-Bytes para enviar dos bytes en la misma trama
