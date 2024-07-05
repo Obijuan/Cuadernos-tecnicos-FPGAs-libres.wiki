@@ -184,7 +184,12 @@ Vemos en la señal de MISO que el primer byte que se transmite es efectivamente 
 
 Tenemos un problema de resolución: Es necesario utilizar un icerok de más muestras. 16 se queda corto...
 
+Y aquí es donde viene el problema... he probado con el icerok de 16KB y se obtiene un mensaje de error en la icebreaker...
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-05-Pant-28-Ej-8-error.png)  
+
+No tengo muy claro cuál es el problema. Intuyo que podría ser porque no hay suficiente espacio en la FPGA... Lo que voy a hacer es utilizar un icerok de menor tamaño... el problema es que hay que crearlo... en icerok sólo tengo de 16B y 16KB...
+
 TODO
 
-* Circuito, con muestreo de 16B
-* Problem!! El de 16KB no funciona en la icebreaker!! Tal vez porque no hay memoria suficiente? Tengo que probar con uno menor a 16KB, pero mayor a 16Bytes... Al final para ver las tramas necesito 1 byte para el comando + 3 bytes para dirección + 1 byte para dato: 5*8 = 40.. Al menos necesito 40 Bytes.. es decir, una memoria de 64Bytes... Es la siguiente que habrá que hacer....
+
