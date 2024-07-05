@@ -169,7 +169,12 @@ El SPI nos funciona a nivel teórico.. pero no sabemos todavía si la memoria re
 
 ## Ejemplo 7: Transmisión de 2 bytes consecutivos
 
-La idea es reutilizar los componentes de bus del SPI para conectar en cascada dos bloques SPI-write-Bytes para enviar dos bytes en la misma trama
+Vamos a transmitir más de un byte. Esto se puede hacer fácilmente conectando en cascada bloques SPI-write-bytes.
+Comenzamos transmitiendo sólo 2 bytes, por lo que conectamos en cascada dos bloques SPI-write-Bytes.
+
+Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-05-Pant-26-Ej-7-cto.png)  
 
 
 TODO
