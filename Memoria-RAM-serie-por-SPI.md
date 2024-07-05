@@ -176,6 +176,13 @@ Este es el circuito:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-05-Pant-26-Ej-7-cto.png)  
 
+Se envía el dato `0x01` y luego el `0x02`. Lo medimos con **icerok**. Este es el resultado:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-05-Pant-27-Ej-7-pulseview.png)  
+
+Vemos en la señal de MISO que el primer byte que se transmite es efectivamente `0x01`. El segundo byte no se puede ver porque faltan muestras, y por tanto el decodificador no lo muestra. Aunque viendo directamente las señales se intuye que efectivament el segundo bytes podría ser `0x02`
+
+Tenemos un problema de resolución: Es necesario utilizar un icerok de más muestras. 16 se queda corto...
 
 TODO
 
