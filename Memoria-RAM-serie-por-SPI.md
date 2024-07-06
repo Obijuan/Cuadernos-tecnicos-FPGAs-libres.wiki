@@ -196,7 +196,11 @@ Ya tengo listo un icerok de 32B para retomar las pruebas
 
 ## Ejemplo 8: Transmisión de 2 bytes consecutivos (II)
 
-Es el mismo ejemplo que el 7, pero con un icerok de 32B... 
+Es el mismo ejemplo que el 7, pero con un icerok de 32B... Ya no se produce el error de síntesis. Todavía no lo tengo confirmado, pero casi seguro que es por el tamaño
+
+Este es el circuito:
+
+(Dibujo)  
 
 
 
