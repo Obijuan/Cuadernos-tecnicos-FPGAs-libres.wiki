@@ -190,6 +190,16 @@ Y aquí es donde viene el problema... he probado con el icerok de 16KB y se obti
 
 No tengo muy claro cuál es el problema. Intuyo que podría ser porque no hay suficiente espacio en la FPGA... Lo que voy a hacer es utilizar un icerok de menor tamaño... el problema es que hay que crearlo... en icerok sólo tengo de 16B y 16KB...
 
+# 2024-07-06: Sábado, 6 de Julio de 2024
+
+Ya tengo listo un icerok de 32B para retomar las pruebas
+
+## Ejemplo 8: Transmisión de 2 bytes consecutivos (II)
+
+Es el mismo ejemplo que el 7, pero con un icerok de 32B... 
+
+
+
 TODO
 
 
