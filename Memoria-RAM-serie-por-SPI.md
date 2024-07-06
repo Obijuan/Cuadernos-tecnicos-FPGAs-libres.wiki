@@ -200,9 +200,13 @@ Es el mismo ejemplo que el 7, pero con un icerok de 32B... Ya no se produce el e
 
 Este es el circuito:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-06-Pant-01-Ej-8.png)  
 
+Y este es el resultado de la medición:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-06-Pant-02-Ej-8.png)  
+
+Se transfieren los bytes 0x01 y 0x02... El protocolo es correcto. Sin embargo todavía no podemos estar seguro de que esos bytes se hayan recibido en la memoria
 
 TODO
 
