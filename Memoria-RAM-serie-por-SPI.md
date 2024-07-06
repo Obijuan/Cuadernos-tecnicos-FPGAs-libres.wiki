@@ -208,6 +208,11 @@ Y este es el resultado de la medición:
 
 Se transfieren los bytes 0x01 y 0x02... El protocolo es correcto. Sin embargo todavía no podemos estar seguro de que esos bytes se hayan recibido en la memoria
 
+## Lectura del identificador del chip
+
+
+
 TODO
 
+* Mirar temporización del comando de lectura del identificador de la memoria...
 
