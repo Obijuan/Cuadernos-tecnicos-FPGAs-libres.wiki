@@ -210,9 +210,33 @@ Se transfieren los bytes 0x01 y 0x02... El protocolo es correcto. Sin embargo to
 
 ## Lectura del identificador del chip
 
+El comando de lectura de identificación (READ_ID) tiene el código `0x9F` y está documentado en la página 15 de la hoja de datos de la memoria.
+El formado del comando es:
+
+* READID: 9F Dummy2 Dummy1 Dummy0,  donde Dummyx son bytes de rellono, que pueden tener cualquier valor. Yo voy a utilizar el 0
+
+El formato de esta instrucción es el mismo que el de leer la memoria, donde se especifica el comando y luego los 3 bytes de la dirección
+
+Por tanto, para hacer esta primera prueba hay que **enviar 4 bytes por el SPI**. Al terminar de enviar el último, se recibe una respuesta de 8 bytes, con este formato:
+* Byte 1: 0x0D
+* Byte 2: 0x5D
+* 6 bytes: Identificador (EID)
+
+Basta leer el primer byte para tener feedback de si está funcionando o no... es la prueba definitiva....Pero necesito al menos medir 4 bytes del comando y 1 byte de la respuest: 5 bytes: 40 bits.... es decir, que hay que tomar 40 muestras. Con el icerok de 32B no nos sirve, tenemos que crear el icerok de 64B
+
+Para leer el identificador completo necesitamos 4 + 8 = 12 bytes  = 96 bits = 96 muestras... Necesitamos icerok 128B
+
 
 
 TODO
 
-* Mirar temporización del comando de lectura del identificador de la memoria...
+* Crear icerok 64B
+* Crear icerok 128B
+* Crear icerok 256B
+* Crear icerok 512B
+* Crear icerok 1KB
+* Crear icerok 2KB
+* Crear icerok 4KB
+* Crear icerok 8KB
+
 
