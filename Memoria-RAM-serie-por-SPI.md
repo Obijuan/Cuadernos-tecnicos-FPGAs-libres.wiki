@@ -230,6 +230,17 @@ Para leer el identificador completo necesitamos 4 + 8 = 12 bytes  = 96 bits = 96
 
 ## Ejemplo 9: Comando READID
 
+Esta es la prueba de fuego. Vamos a enviar el comando READID junto a sus 3 dummy bytes, y luego un byte adicional para leer de momento sólo el primer byte devuelto. Según la hoja de datos este byte debe ser `0x0D`
+
+Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-07-Pant-01-Ej-9-cto.png)  
+
+Comprobamos con Pulseview el resultado....
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-07-Pant-02-Ej-9-pulseview.png)  
+
+Siiiiii!!!!!!! FUNCIONA!!!! Vaaaaamos!!! Se lee correctamente el byte `0x0D`. Esto significa que la temporización del SPI es correcta, y que el módulo pmod está funcionando bien. Las conexiones y todo están ok!!! Esto es un gran logro!!!!
 
 TODO
 
