@@ -242,6 +242,11 @@ Comprobamos con Pulseview el resultado....
 
 Siiiiii!!!!!!! FUNCIONA!!!! Vaaaaamos!!! Se lee correctamente el byte `0x0D`. Esto significa que la temporización del SPI es correcta, y que el módulo pmod está funcionando bien. Las conexiones y todo están ok!!! Esto es un gran logro!!!!
 
+## Ejemplo 10: Comando READID (II)
+
+TODO
+* Lectura de 2 bytes del identificador
+
 TODO
 
 * Crear icerok 128B
