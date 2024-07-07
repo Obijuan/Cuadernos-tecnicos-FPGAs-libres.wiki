@@ -244,8 +244,14 @@ Siiiiii!!!!!!! FUNCIONA!!!! Vaaaaamos!!! Se lee correctamente el byte `0x0D`. Es
 
 ## Ejemplo 10: Comando READID (II)
 
-TODO
-* Lectura de 2 bytes del identificador
+Vamos a confirmar estos buenos resultados leyendo 2 bytes del READID, que según el datasheet deben ser `0x0D` y `0x5D`  
+El circuito es igual que el del ejemplo 9, pero transmitiendo un byte adicional para recibir la respuesta:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-07-Pant-03-Ej-10-cto.png)  
+
+Y este es el resultado:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-07-Pant-04-Ej-10-pulseview.png)  
 
 TODO
 
