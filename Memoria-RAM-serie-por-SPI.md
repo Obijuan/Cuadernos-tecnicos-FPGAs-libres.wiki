@@ -253,14 +253,32 @@ Y este es el resultado:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-07-Pant-04-Ej-10-pulseview.png)  
 
+## Ejemplo 11: Comando READID (III)
+
+En este ejemplo leemos el identificador completo: los 6 bytes. Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-07-Pant-05-Ej-11-cto.png)  
+
+Y este el resultado:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-07-Pant-06-Ej-11-pulseview.png)  
+
+El identificador completo es:  `0x0D5D52F60837`
+
+Los dos primeros bytes son siempre 0x0D y 0x5D. Los 4 bytes siguientes son el identificador del chip de RAM. En este caso es:
+
+* `0x52F60837` --> `52 F6 08 37`
+
+Lo más interesante es que este identificador es para cada chip de RAM. En el PMOD hay 4 chips de ram independientes. He probado a cambiar las señales de CS para leer el ID de cada bloque, y este es el resultado:
+
+| Bloque | Identificador |
+|--------|---------------|
+|   0,2    |  52 F6 08 37  |
+|   1,3    |  52 F6 08 39  |  
+
+Los bloques 0 y 2 tienen el mismo identificador. Y lo mismo para los bloques 1,3... Esto me resulta muy muy extraño. Creo que deberían tener identificadores diferentes cada uno... puede ser que haya algún error. Bien que el chip select no se esté enviando correctamente a la memoria (por un problema de pinout) o por cualquier otro problema... es algo a tener en cuenta....
+
 TODO
 
-* Crear icerok 128B
-* Crear icerok 256B
-* Crear icerok 512B
-* Crear icerok 1KB
-* Crear icerok 2KB
-* Crear icerok 4KB
-* Crear icerok 8KB
 
 
