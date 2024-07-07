@@ -280,5 +280,6 @@ Los bloques 0 y 2 tienen el mismo identificador. Y lo mismo para los bloques 1,3
 
 TODO
 
+* Lectura del primer byte del identificador en los LEDs...
 
 
