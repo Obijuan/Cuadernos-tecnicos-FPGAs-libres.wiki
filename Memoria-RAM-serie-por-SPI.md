@@ -226,11 +226,13 @@ Basta leer el primer byte para tener feedback de si está funcionando o no... es
 
 Para leer el identificador completo necesitamos 4 + 8 = 12 bytes  = 96 bits = 96 muestras... Necesitamos icerok 128B
 
+# 2024-07-07: Domingo, 7 de Julio de 2024
+
+## Ejemplo 9: Comando READID
 
 
 TODO
 
-* Crear icerok 64B
 * Crear icerok 128B
 * Crear icerok 256B
 * Crear icerok 512B
