@@ -421,14 +421,20 @@ En este apartado vamos a mostrar ejemplo de prueba de conexión de PMODs en dife
 
 
 # TODO
+* Documentación del PMOD de la Icestick
+* Ejemplo 8: LEDs
+* Ejemplo 9: Botones
+* Ejemplo 10: Display 7 seg?
+* Ejemplo 11: Sonido?
+* Ejemplo 12: RAM?
+* Ejemplo: Switches??
 
-* Placas FPGA con PMODs que tengo:
-  * Icestick
-  * ULX3S Radiona
-  * iceBreker
-  * NandLand Go-board
-  * iceSugar
-  * MyStrom blackIce
+# TODO
+* iceBreaker
+* NandLand Go-board
+* ULX3S Radiona
+* iceSugar
+* MyStrom blackIce
 
 # Conexión de placas PMOD en la Alhambra II
 
