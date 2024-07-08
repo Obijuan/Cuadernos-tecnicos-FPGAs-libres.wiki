@@ -412,20 +412,14 @@ En este vídeo de Youtube se muestra su funcionamiento. Al apretar el botón B2 
 
 # Placas FPGA con conexión directa de PMOD
 
+Muchas de las placas con FPGAs libres disponen de uno o varios conectores PMOD, de 12 vías, para enchufar diferentes periféricos. Y esto es algo muy cómodo: Poder usar el mismo periférico en diferentes placas, de distintos fabricantes y con FPGAs diferentes
+
+En este apartado vamos a mostrar ejemplo de prueba de conexión de PMODs en diferentes placas base
+
+## Icestick
+
 
 # TODO
-
-Información para procesar de los PMODS:
-
-https://en.wikipedia.org/wiki/Pmod_Interface
-
-
-
-# LOG
-
-## Sábado, 10-Feb-2024
-
-Comenzamos este CT... lo primero es recopilar todas las placas y pmods que tengo. Luego las iremos documentando y probando una a una...  
 
 * Placas FPGA con PMODs que tengo:
   * Icestick
@@ -435,5 +429,10 @@ Comenzamos este CT... lo primero es recopilar todas las placas y pmods que tengo
   * iceSugar
   * MyStrom blackIce
 
+# Conexión de placas PMOD en la Alhambra II
 
+TODO
 
+Información para procesar de los PMODS:
+
+https://en.wikipedia.org/wiki/Pmod_Interface
