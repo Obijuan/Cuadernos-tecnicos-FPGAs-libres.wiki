@@ -294,6 +294,16 @@ Efectivamente vemos el valor `0x0D` en los LEDs
 
 ## Ejemplo 13: READID: Mostrar 4 bytes del identificador en los LEDs
 
+Repetimos pero con la lectura de los 4 bytes, que se muestra en los LEDs. Con el pulsador B2 se selecciona el byte del identificador a mostrar
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-08-Pant-03-Ej-13-leds.png)  
+
+Comprobamos que efectivamente salen los 4 valores correctos: 0x0D, 0x5D, 0x52 y 0xF6
+
+### Ejemplo 14: Bloque READID4
+
+
+
 TODO
 
 
