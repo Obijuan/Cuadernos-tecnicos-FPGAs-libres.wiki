@@ -282,7 +282,17 @@ Los bloques 0 y 2 tienen el mismo identificador. Y lo mismo para los bloques 1,3
 
 ## Ejemplo 12: Mostrar READID en los LEDs
 
+Este ejemplo se puede probar sin necesidad de usar Pulseview. El primer byte del identificador (`0x0D`) se lee en un registro y se muestra en los LEDs
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-08-Pant-01-Ej-12-cto.png)  
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-08-Pant-02-Ej-12-leds.png)  
+
+Efectivamente vemos el valor `0x0D` en los LEDs
+
+## Ejemplo 13: READID: Mostrar 4 bytes del identificador en los LEDs
 
 TODO
 
