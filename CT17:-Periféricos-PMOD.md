@@ -396,6 +396,12 @@ Para la utilización de este módulo se requiere de un **controlador específico
 
 ### Ejemplo 8: Lectura del identificador de la memoria
 
+Este circuito comprueba el funcionamiento del PMOD, leyendo el identificador de la RAM. Al apretar el pulsador B1 se leen 4 bytes del identificador de la RAM y se muestran en los LEDs. Primero se muestra el byte 0, que es `0x0D`. Con el botón B2 se muestran los 3 bytes restantes, cuyos valores son `0x5D`,`0x52`, `0xF6`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-08-Pant-04-Ej-14-leds.png)  
+
+El módulo de la RAM está conectado al PMOD1A, y los LEDs en el PMOD1B. Este es el escenario:
+
 TODO
 
 # Placas FPGA con conexión directa de PMOD
