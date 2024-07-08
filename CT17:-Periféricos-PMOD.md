@@ -406,9 +406,7 @@ El módulo de la RAM está conectado al PMOD1A, y los LEDs en el PMOD1B. Este es
 
 En este vídeo de Youtube se muestra su funcionamiento. Al apretar el botón B2 se muestran en los LEDs los bytes consecutivos del identificador
 
-TODO
-
-[![Click to see the youtube video](http://img.youtube.com/vi/Bii4eO9Qm6I/0.jpg)](https://www.youtube.com/watch?v=Bii4eO9Qm6I)
+[![Click to see the youtube video](http://img.youtube.com/vi/W6Bf29xlG-0/0.jpg)](https://www.youtube.com/watch?v=W6Bf29xlG-0)
 
 
 # Placas FPGA con conexión directa de PMOD
