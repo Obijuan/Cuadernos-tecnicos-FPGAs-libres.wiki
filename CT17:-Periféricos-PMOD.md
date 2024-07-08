@@ -24,6 +24,7 @@
   * [QQSPI PSRAM Pmod (32MB)](#qqspi-psram-pmod-32mb)  
     * [Ejemplo 8: Lectura del identificador de la memoria](#ejemplo-8-lectura-del-identificador-de-la-memoria)  
 * [Placas FPGA con conexión directa de PMOD](#placas-fpga-con-conexi%C3%B3n-directa-de-pmod)  
+  * [Icestick](#icestick)  
 
 # Introducción
 
