@@ -402,11 +402,14 @@ Este circuito comprueba el funcionamiento del PMOD, leyendo el identificador de 
 
 El módulo de la RAM está conectado al PMOD1A, y los LEDs en el PMOD1B. Este es el escenario:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-30-QQSPI-PSRAM.svg)  
+
+En este vídeo de Youtube se muestra su funcionamiento. Al apretar el botón B2 se muestran en los LEDs los bytes consecutivos del identificador
+
 TODO
 
-(foto)
+[![Click to see the youtube video](http://img.youtube.com/vi/Bii4eO9Qm6I/0.jpg)](https://www.youtube.com/watch?v=Bii4eO9Qm6I)
 
-(Vídeo)  
 
 # Placas FPGA con conexión directa de PMOD
 
