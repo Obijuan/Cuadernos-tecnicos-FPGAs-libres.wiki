@@ -430,11 +430,15 @@ Ejemplo de uso del **PMOD de 8 LEDs** en la Icestick. Movimiento de un LED despl
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-02-Ej-9-cto.png)  
 
+Este es el escenario:
+
+![]()  
+
 En este vídeo de Youtube se muestra en acción:
 
 TODO
 
-[![Click to see the youtube video](http://img.youtube.com/vi/W6Bf29xlG-0/0.jpg)](https://www.youtube.com/watch?v=W6Bf29xlG-0)
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
 
 # TODO
 
