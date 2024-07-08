@@ -302,9 +302,13 @@ Comprobamos que efectivamente salen los 4 valores correctos: 0x0D, 0x5D, 0x52 y 
 
 ### Ejemplo 14: Bloque READID4
 
+Toda la lógica para la lectura del identificador del la RAM la integramos en el bloque READID_4. En vez de leer los 6 bytes, se leen sólo 4, para poder mostrarlos fácilmente en los LEDs
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/QQSPI_PSRAM_Pmod/Images/2024-07-08-Pant-04-Ej-14-leds.png)  
 
-TODO
+El funcionamiento es el mismo que el ejemplo 3, pero todo queda más ordenado
+
+Con esto se termina esta primera parte del log... El objetivo era comprobar el PMOD de la RAM, para usarlo como ejemplo en el Cuaderno técnico 17 sobre PMODs. Queda pendiente hacer un controlador específico para la RAM por SPI (lectura y escritura de datos)
 
 
 
