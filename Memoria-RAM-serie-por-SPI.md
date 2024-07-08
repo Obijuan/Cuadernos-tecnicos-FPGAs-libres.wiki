@@ -278,8 +278,13 @@ Lo más interesante es que este identificador es para cada chip de RAM. En el PM
 
 Los bloques 0 y 2 tienen el mismo identificador. Y lo mismo para los bloques 1,3... Esto me resulta muy muy extraño. Creo que deberían tener identificadores diferentes cada uno... puede ser que haya algún error. Bien que el chip select no se esté enviando correctamente a la memoria (por un problema de pinout) o por cualquier otro problema... es algo a tener en cuenta....
 
+# 2024-07-08: Lunes, 8 de Julio de 2024  
+
+## Ejemplo 12: Mostrar READID en los LEDs
+
+
+
 TODO
 
-* Lectura del primer byte del identificador en los LEDs...
 
 
