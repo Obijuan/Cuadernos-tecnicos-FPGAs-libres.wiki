@@ -435,7 +435,5 @@ Comenzamos este CT... lo primero es recopilar todas las placas y pmods que tengo
   * iceSugar
   * MyStrom blackIce
 
-* Módulos pmod
-  * 8 switches icesugar
 
 
