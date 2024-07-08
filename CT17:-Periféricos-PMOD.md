@@ -404,6 +404,10 @@ El módulo de la RAM está conectado al PMOD1A, y los LEDs en el PMOD1B. Este es
 
 TODO
 
+(foto)
+
+(Vídeo)  
+
 # Placas FPGA con conexión directa de PMOD
 
 
