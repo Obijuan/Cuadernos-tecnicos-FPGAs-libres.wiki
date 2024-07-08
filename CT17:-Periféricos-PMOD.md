@@ -25,6 +25,7 @@
     * [Ejemplo 8: Lectura del identificador de la memoria](#ejemplo-8-lectura-del-identificador-de-la-memoria)  
 * [Placas FPGA con conexión directa de PMOD](#placas-fpga-con-conexi%C3%B3n-directa-de-pmod)  
   * [Icestick](#icestick)  
+    * [Ejemplo 9: Animación en los LEDs](#ejemplo-9-animaci%C3%B3n-en-los-leds)  
 
 # Introducción
 
