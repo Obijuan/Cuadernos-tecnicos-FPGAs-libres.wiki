@@ -419,15 +419,30 @@ En este apartado vamos a mostrar ejemplo de prueba de conexión de PMODs en dife
 
 ## Icestick
 
+La placa Icestick tiene un único conector para PMODs de 12 vías. Este es su pinout:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-01-pinout.svg)  
+
+### Ejemplo 9: Animación en los LEDs
+
+Ejemplo de uso del **PMOD de 8 LEDs** en la Icestick. Movimiento de un LED desplazándose de izquierda a derecha
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-02-Ej-9-cto.png)  
+
+En este vídeo de Youtube se muestra en acción:
+
+TODO
+
+[![Click to see the youtube video](http://img.youtube.com/vi/W6Bf29xlG-0/0.jpg)](https://www.youtube.com/watch?v=W6Bf29xlG-0)
 
 # TODO
-* Documentación del PMOD de la Icestick
-* Ejemplo 8: LEDs
-* Ejemplo 9: Botones
-* Ejemplo 10: Display 7 seg?
-* Ejemplo 11: Sonido?
-* Ejemplo 12: RAM?
+
 * Ejemplo: Switches??
+* Ejemplo Botones
+* Ejemplo Display 7 seg?
+* Ejemplo Sonido?
+* Ejemplo  RAM?
+
 
 # TODO
 * iceBreaker
