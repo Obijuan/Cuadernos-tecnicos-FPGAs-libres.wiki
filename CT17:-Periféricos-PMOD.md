@@ -467,7 +467,8 @@ Este es el escenario:
 
 En este vídeo de Youtube se muestra su funcionamiento:
 
-(TODO)  
+![](https://www.youtube.com/watch?v=2fMMjmc1KU8)  
+
 
 # TODO
 
