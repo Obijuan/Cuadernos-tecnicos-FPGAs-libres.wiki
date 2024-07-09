@@ -490,9 +490,11 @@ Ejemplo de uso del PMOD de Audio. Se emite una sirena compuesta por dos tonos al
 
 Este es el escenario:
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-12-Ej-13-escenario.png)  
 
-En este vídeo de youtube se meustra el funcionamiento:
+En este vídeo de youtube se muestra el funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
 
 TODO
 
