@@ -479,7 +479,8 @@ Ejemplo de uso del PMOD con 2 displays de 7 segmentos en la Icestick. Se muestra
 
 Este es el escenario:
 
-(TODO)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-10-Ej-12-escenario.png)  
+
 
 # TODO
 
