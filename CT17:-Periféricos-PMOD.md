@@ -494,7 +494,9 @@ Este es el escenario:
 
 En este vídeo de youtube se muestra el funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+[![Click to see the youtube video](http://img.youtube.com/vi/oCJXrF1Dlq0/0.jpg)](https://www.youtube.com/watch?v=oCJXrF1Dlq0)
+
+### Ejemplo 14: QQSPI RAM
 
 TODO
 
