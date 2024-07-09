@@ -454,6 +454,8 @@ Aquí se muestra en otro ángulo. Los LEDs 1,2 y 5 están encendidos. Los otros 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-06-Ej-10-escenario.png)  
 
+### Ejemplo 11: Botones en LEDs
+
 # TODO
 
 * Ejemplo Botones
