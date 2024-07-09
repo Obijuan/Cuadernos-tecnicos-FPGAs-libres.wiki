@@ -439,10 +439,22 @@ En este vídeo de Youtube se muestra en acción:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/rudju29mPuI/0.jpg)](https://www.youtube.com/watch?v=rudju29mPuI)
 
+### Ejemplo 10: Switches en LEDs
+
+En este ejemplo se conecta el PMOD de 8 switches a la Icestick. El estado de los switches de 1 a 5 se muestran en los 5 LEDs integrados de la icestick
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-04-Ej-10-cto.png)  
+
+Este es el escenario. Para hacer las pruebas se han activado los switches 1,2 y 5:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-05-Ej-10-escenario.png)  
+
+Aquí se muestra en otro ángulo. Los LEDs 1,2 y 5 están encendidos. Los otros dos apagados
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-06-Ej-10-escenario.png)  
 
 # TODO
 
-* Ejemplo: Switches??
 * Ejemplo Botones
 * Ejemplo Display 7 seg?
 * Ejemplo Sonido?
