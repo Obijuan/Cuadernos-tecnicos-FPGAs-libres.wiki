@@ -537,13 +537,28 @@ En este vídeo de Youtube se muestra en acción:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/SsH4MNoY4r8/0.jpg)](https://www.youtube.com/watch?v=SsH4MNoY4r8)
 
+### Ejemplo 16: Switches en LEDs
+
+En este ejemplo se conecta el PMOD de 8 switches a la Go-Board. El estado de los switches de 1 a 4 se muestran en los 4 LEDs integrados de la Go-board
+
+TODO
+
+![]()  
+
+Este es el escenario. Para hacer las pruebas se han activado los switches 1,2 y 5:
+
+![]()  
+
+Aquí se muestra en otro ángulo. Los LEDs 1,2 y 5 están encendidos. Los otros dos apagados
+
+![]()  
 
 TODO
 
 
 # TODO
-* ULX3S Radiona
 * iceSugar
+* ULX3S Radiona
 * MyStrom blackIce
 
 # Conexión de placas PMOD en la Alhambra II
