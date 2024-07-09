@@ -519,6 +519,12 @@ La placa **icebreaker** dispone de 3 conectores de PMODs: **PMOD1A**, **PMOD1B**
 
 ## Nandland Go-Board
 
+La placa Go-Board tiene un único conector para PMODs de 12 vías. Este es su pinout:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Go-board-01-pinout.svg)  
+
+### Ejemplo 15: Animación en los LEDs
+
 TODO
 
 
