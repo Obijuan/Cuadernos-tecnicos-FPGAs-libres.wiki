@@ -470,6 +470,10 @@ En este vídeo de Youtube se muestra su funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/2fMMjmc1KU8/0.jpg)](https://www.youtube.com/watch?v=2fMMjmc1KU8)
 
 
+### Ejemplo 12: Displays de 7 segmentos
+
+
+
 # TODO
 
 * Ejemplo Display 7 seg?
