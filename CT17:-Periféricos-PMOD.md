@@ -27,6 +27,7 @@
   * [Icestick](#icestick)  
     * [Ejemplo 9: Animación en los LEDs](#ejemplo-9-animaci%C3%B3n-en-los-leds)  
 
+
 # Introducción
 
 Para **conectar placas periféricas sencillas** a nuestra FPGA podemos utilizar **cables dupont** (los vimos en el [cuaderno técnico 16](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT)), para unir los pines de ambas placas, o para conectar directamente componentes discretos pinchados en una **breadboard**. Esto nos permite conectar fácilmente LEDs, pantallas LCDs, displays de 7 segmentos, etc.
@@ -432,11 +433,9 @@ Ejemplo de uso del **PMOD de 8 LEDs** en la Icestick. Movimiento de un LED despl
 
 Este es el escenario:
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-03-Ej-9-escenario.png)  
 
 En este vídeo de Youtube se muestra en acción:
-
-TODO
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
 
