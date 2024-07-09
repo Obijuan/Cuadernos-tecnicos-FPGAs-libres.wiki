@@ -516,11 +516,12 @@ Si la lectura del identificador es correcta, se deben ver los 3 LEDs rojos encen
 
 La placa **icebreaker** dispone de 3 conectores de PMODs: **PMOD1A**, **PMOD1B** y **PMOD2**. Es la placa que hemos usado para mostrar el funcionamient de los PMODs, por lo que todos los ejemplos se pueden encontrar en la sección [Algunos PMODs](#algunos-pmods) 
 
+## Nandland Go-Board
+
 TODO
 
 
 # TODO
-* NandLand Go-board
 * ULX3S Radiona
 * iceSugar
 * MyStrom blackIce
