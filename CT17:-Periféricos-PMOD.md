@@ -484,7 +484,6 @@ Este es el escenario:
 
 # TODO
 
-* Ejemplo Display 7 seg?
 * Ejemplo Sonido?
 * Ejemplo  RAM?
 
