@@ -531,7 +531,7 @@ Ejemplo de uso del **PMOD de 8 LEDs** en la Go-board. Movimiento de un LED despl
 
 Este es el escenario:
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Go-board-03-Ej-15-escenario.png)  
 
 En este vídeo de Youtube se muestra en acción:
 
