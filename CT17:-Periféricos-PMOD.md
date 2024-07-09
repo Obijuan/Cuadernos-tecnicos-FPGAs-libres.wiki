@@ -525,6 +525,20 @@ La placa Go-Board tiene un único conector para PMODs de 12 vías. Este es su pi
 
 ### Ejemplo 15: Animación en los LEDs
 
+Ejemplo de uso del **PMOD de 8 LEDs** en la Go-board. Movimiento de un LED desplazándose de izquierda a derecha
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Go-board-02-Ej-15-cto.png)  
+
+Este es el escenario:
+
+![]()  
+
+En este vídeo de Youtube se muestra en acción:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+
+
+
 TODO
 
 
