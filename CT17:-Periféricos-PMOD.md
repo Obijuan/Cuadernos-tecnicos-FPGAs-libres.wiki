@@ -481,12 +481,23 @@ Este es el escenario:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-10-Ej-12-escenario.png)  
 
+### Ejemplo 13: Sirena
+
+Ejemplo de uso del PMOD de Audio. Se emite una sirena compuesta por dos tonos alternantes de 100 y 200 Hz. Se alternan a la frecuencia de 2 Hz
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-11-Ej-13-cto.png)  
+
+Este es el escenario:
+
+TODO
+
+En este vídeo de youtube se meustra el funcionamiento:
+
+TODO
 
 # TODO
 
-* Ejemplo Sonido?
 * Ejemplo  RAM?
-
 
 # TODO
 * iceBreaker
