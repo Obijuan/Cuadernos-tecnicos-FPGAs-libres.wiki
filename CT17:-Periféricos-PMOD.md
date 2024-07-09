@@ -29,6 +29,7 @@
     * [Ejemplo 10: Switches en LEDs](#ejemplo-10-switches-en-leds)  
     * [Ejemplo 11: Botones en LEDs](#ejemplo-11-botones-en-leds)  
     * [Ejemplo 12: Displays de 7 segmentos](#ejemplo-12-displays-de-7-segmentos)  
+    * [Ejemplo 13: Sirena](#ejemplo-13-sirena)  
 
 
 # Introducción
