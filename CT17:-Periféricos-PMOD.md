@@ -499,14 +499,26 @@ En este vídeo de youtube se muestra el funcionamiento:
 
 ### Ejemplo 14: QQSPI RAM
 
+Ejemplo del uso del PMOD de RAM serie en la Icestick. Se leen 5 bits del identificador del chip de RAM y se muestran en los LEDs de la Icestick. El primer byte leido dege ser `0x0D` por lo que si el acceso es correcto se deben encender los LEDs D4, D3 Y D1
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-13-Ej-14-cto.png)  
+
+Este es el escenario:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-14-Ej-14-escenario.png)  
+
+Si la lectura del identificador es correcta, se deben ver los 3 LEDs rojos encendidos: D1, D3 y D4:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-15-Ej-14-escenario.png)  
+
+## Icebreaker
+
+La placa **icebreaker** dispone de 3 conectores de PMODs: **PMOD1A**, **PMOD1B** y **PMOD2**. Es la placa que hemos usado para mostrar el funcionamient de los PMODs, por lo que todos los ejemplos se pueden encontrar en la sección [Algunos PMODs](#algunos-pmods) 
+
 TODO
 
-# TODO
-
-* Ejemplo  RAM?
 
 # TODO
-* iceBreaker
 * NandLand Go-board
 * ULX3S Radiona
 * iceSugar
