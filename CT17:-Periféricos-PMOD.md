@@ -27,6 +27,7 @@
   * [Icestick](#icestick)  
     * [Ejemplo 9: Animación en los LEDs](#ejemplo-9-animaci%C3%B3n-en-los-leds)  
     * [Ejemplo 10: Switches en LEDs](#ejemplo-10-switches-en-leds)  
+    * [Ejemplo 11: Botones en LEDs](#ejemplo-11-botones-en-leds)  
 
 
 # Introducción
