@@ -542,19 +542,27 @@ En este vídeo de Youtube se muestra en acción:
 
 En este ejemplo se conecta el PMOD de 8 switches a la Go-Board. El estado de los switches de 1 a 4 se muestran en los 4 LEDs integrados de la Go-board
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Go-board-04-Ej-16-cto.png)  
 
-![]()  
+Este es el escenario. Para hacer las pruebas se han activado los switches 1,2 y 4, y por tanto se encienden los LEDs D1,D2 y D4:
 
-Este es el escenario. Para hacer las pruebas se han activado los switches 1,2 y 5:
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Go-board-05-Ej-16-escenario.png)  
 
-![]()  
+### Ejemplo 17: Botones en LEDs
 
-Aquí se muestra en otro ángulo. Los LEDs 1,2 y 5 están encendidos. Los otros dos apagados
-
-![]()  
+En este ejemplo se prueba el PMOD de Test de 3 pulsadores y 5 LEDs en la Go-board. Los LEDs L1 y L5 están encendidos. Los botones B1, B2 y B3 se conectan a los LEDs L2, L3 y L4
 
 TODO
+
+![]()  
+
+Este es el escenario:
+
+![]()  
+
+En este vídeo de Youtube se muestra su funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
 
 
 # TODO
