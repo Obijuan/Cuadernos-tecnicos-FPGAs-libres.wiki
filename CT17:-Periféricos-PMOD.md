@@ -591,6 +591,20 @@ En este vídeo de youtube se muestra el funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/9LT_Bka0FIQ/0.jpg)](https://www.youtube.com/watch?v=9LT_Bka0FIQ)
 
 
+### Ejemplo 20: QQSPI RAM
+
+Ejemplo del uso del PMOD de RAM serie en la Go-Board. Se leen 5 bits del identificador del chip de RAM y se muestran en los LEDs de la Go-board. El primer byte leido dege ser `0x0D` por lo que si el acceso es correcto se deben encender los LEDs D1, D2 y D4
+
+![]()  
+
+Este es el escenario:
+
+![]()  
+
+Si la lectura del identificador es correcta, se deben ver los 3 LEDs rojos encendidos: D1, D3 y D4:
+
+![]()  
+
 # TODO
 * iceSugar
 * ULX3S Radiona
