@@ -557,9 +557,7 @@ En este ejemplo se prueba el PMOD de Test de 3 pulsadores y 5 LEDs en la Go-boar
 
 Este es el escenario:
 
-![]()  
-
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Go-board-07-Ej-17-escenario.png)  
 
 En este vídeo de Youtube se muestra su funcionamiento:
 
