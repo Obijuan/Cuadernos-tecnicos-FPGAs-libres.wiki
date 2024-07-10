@@ -588,7 +588,8 @@ Este es el escenario:
 
 En este vídeo de youtube se muestra el funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+[![Click to see the youtube video](http://img.youtube.com/vi/9LT_Bka0FIQ/0.jpg)](https://www.youtube.com/watch?v=9LT_Bka0FIQ)
+
 
 # TODO
 * iceSugar
