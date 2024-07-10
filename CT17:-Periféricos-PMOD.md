@@ -598,15 +598,15 @@ Ejemplo del uso del PMOD de RAM serie en la Go-Board. Se leen 5 bits del identif
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Go-board-12-Ej-20-cto.png)  
 
-Este es el escenario. Si la lectura del identificador es correcta, se deben ver los 3 LEDs rojos encendidos: D1, D2 y D4
+Este es el escenario. Si la lectura del identificador es correcta, se deben ver los 3 LEDs encendidos: D1, D2 y D4
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Go-board-13-Ej-20-escenario.png)  
 
+## Icesugar
 
-
+TODO
 
 # TODO
-* iceSugar
 * ULX3S Radiona
 * MyStrom blackIce
 
