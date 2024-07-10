@@ -596,7 +596,7 @@ En este vídeo de youtube se muestra el funcionamiento:
 
 Ejemplo del uso del PMOD de RAM serie en la Go-Board. Se leen 5 bits del identificador del chip de RAM y se muestran en los LEDs de la Go-board. El primer byte leido dege ser `0x0D` por lo que si el acceso es correcto se deben encender los LEDs D1, D2 y D4
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Go-board-12-Ej-20-cto.png)  
 
 Este es el escenario. Si la lectura del identificador es correcta, se deben ver los 3 LEDs rojos encendidos: D1, D2 y D4
 
