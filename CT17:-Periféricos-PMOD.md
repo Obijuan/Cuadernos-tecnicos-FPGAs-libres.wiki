@@ -598,13 +598,12 @@ Ejemplo del uso del PMOD de RAM serie en la Go-Board. Se leen 5 bits del identif
 
 ![]()  
 
-Este es el escenario:
+Este es el escenario. Si la lectura del identificador es correcta, se deben ver los 3 LEDs rojos encendidos: D1, D2 y D4
 
 ![]()  
 
-Si la lectura del identificador es correcta, se deben ver los 3 LEDs rojos encendidos: D1, D3 y D4:
 
-![]()  
+
 
 # TODO
 * iceSugar
