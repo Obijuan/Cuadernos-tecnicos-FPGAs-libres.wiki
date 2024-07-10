@@ -605,7 +605,7 @@ Este es el escenario. Si la lectura del identificador es correcta, se deben ver 
 
 ## Icesugar
 
-La placa Icesugar tiene tres conectores para PMODs de 12 vías, denominados **PMOD1**, **PMOD2** y **PMOD3**. El PMOD1 es especial, y tiene pines compartidos con otros recursos de la icesugar: El puerto serie (TX, RX) y dos pines del usb superior. Para que el puerto serie no interfiera hay que quitar los jumpers **J5**
+La placa Icesugar tiene **tres conectores** para PMODs de 12 vías, denominados **PMOD1**, **PMOD2** y **PMOD3**. El PMOD1 es especial, y tiene pines compartidos con otros recursos de la icesugar: El puerto serie (TX, RX) y dos pines del usb superior. Para que el puerto serie no interfiera hay que quitar los jumpers **J5**
 
 Este es su pinout:
 
