@@ -35,6 +35,7 @@
     * [Ejemplo 15: Animación en los LEDs](#ejemplo-15-animaci%C3%B3n-en-los-leds)  
     * [Ejemplo 16: Switches en LEDs](#ejemplo-16-switches-en-leds)  
     * [Ejemplo 17: Botones en LEDs](#ejemplo-17-botones-en-leds)  
+    * [Ejemplo 18: Displays de 7 segmentos](#ejemplo-18-displays-de-7-segmentos)  
 
 
 # Introducción
