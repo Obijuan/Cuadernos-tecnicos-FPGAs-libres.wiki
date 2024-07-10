@@ -563,6 +563,16 @@ En este vídeo de Youtube se muestra su funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/-4Q9lxPDYnM/0.jpg)](https://www.youtube.com/watch?v=-4Q9lxPDYnM)
 
+### Ejemplo 18: Displays de 7 segmentos
+
+Ejemplo de uso del PMOD con 2 displays de 7 segmentos en la Go-Board. Se muestran los dígitos `01` en los displays
+
+![]()   
+
+Este es el escenario:
+
+![]()  
+
 
 # TODO
 * iceSugar
