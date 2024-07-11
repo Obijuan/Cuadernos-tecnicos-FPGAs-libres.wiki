@@ -615,6 +615,15 @@ En el lateral derecho de la placa hay un único conector hembra. La parte superi
 
 Este es el pinout del **PMOD1**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-02-pinout.svg)  
+
+La notación `Px` se refiere al número de pin de la FPGA, y está marcado en la parte inferior de las serigrafías de la placa
+
+> [!Note]
+> En Icestudio se utiliza esta misma notación, PERO es mejor cambiarlo en versiones futuras. La notación correcta sería Px_y, donde `x` se refiere al número de PMOD (1,2,3) e `y` el pin del pmod (1,2,3,4,7,8,9,10)
+
+Este es el pinout del **PMOD2** y **PMOD3**:
+
 
 
 TODO
