@@ -628,6 +628,8 @@ Este es el pinout del **PMOD2** y **PMOD3**:
 
 TODO
 
+* Poner pinouts en tablas: PMOD1, PMOD2, PMOD3
+
 # TODO
 * ULX3S Radiona
 * MyStrom blackIce
