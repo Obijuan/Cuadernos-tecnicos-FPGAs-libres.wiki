@@ -624,7 +624,7 @@ La notación `Px` se refiere al número de pin de la FPGA, y está marcado en la
 
 Este es el pinout del **PMOD2** y **PMOD3**:
 
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-03-pinout.svg)  
 
 TODO
 
