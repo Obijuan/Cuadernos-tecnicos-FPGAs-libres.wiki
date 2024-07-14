@@ -663,6 +663,8 @@ En este vídeo de Youtube se muestra en acción:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/3TDJIrz3-C8/0.jpg)](https://www.youtube.com/watch?v=3TDJIrz3-C8)  
 
+### Ejemplo 22: Switches y botones en LEDs  
+
 TODO
 
 # TODO
