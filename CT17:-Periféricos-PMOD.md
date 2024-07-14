@@ -626,9 +626,25 @@ Este es el pinout del **PMOD2** y **PMOD3**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-03-pinout.svg)  
 
-TODO
+En esta tabla se resumen los pines de los PMODs de la Icesugar:
 
-* Poner pinouts en tablas: PMOD1, PMOD2, PMOD3
+| Pin PMOD | PMOD1 | PMOD2 | PMOD3 |
+|----------|-------|-------|-------| 
+| 1        | P10   | P46   | P34   |
+| 2        | P6    | P44   | P31   |
+| 3        | P3    | P42   | P27   |
+| 4        | P48   | P37   | P25   |
+| 5        | **GND**   | **GND**   | **GND**   |
+| 6        | **VCC**   | **VCC**   | **VCC**   |
+| 7        | P9    | P45   | P32   |
+| 8        | P4    | P43   | P28   |
+| 9        | P7    | P38   | P26   |
+| 10       | P47   | P36   | P23   |
+| 11       | **GND**   | **GND**   | **GND**   |
+| 12       | **VCC**   | **VCC**   | **VCC**   |
+
+
+TODO
 
 # TODO
 * ULX3S Radiona
