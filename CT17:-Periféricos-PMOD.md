@@ -661,7 +661,7 @@ Y en este otro escenario las mismas placas de LEDs están conectadas en el **PMO
 
 En este vídeo de Youtube se muestra en acción:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+[![Click to see the youtube video](http://img.youtube.com/vi/3TDJIrz3-C8/0.jpg)](https://www.youtube.com/watch?v=3TDJIrz3-C8)  
 
 TODO
 
