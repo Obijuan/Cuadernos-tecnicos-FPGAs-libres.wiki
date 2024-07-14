@@ -41,6 +41,7 @@
     * [Ejemplo 20: QQSPI-RAM](#ejemplo-20-qqspi-ram)  
   * [Icesugar](#icesugar)  
     * [Ejemplo 21: Animación en los LEDs](#ejemplo-21-animaci%C3%B3n-en-los-leds)  
+    * [Ejemplo 22: Switches y botones en LEDs](#ejemplo-22-switches-y-botones-en-leds)  
 
 
 # Introducción
