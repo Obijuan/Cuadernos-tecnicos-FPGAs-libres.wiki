@@ -657,7 +657,7 @@ En este escenario está la isugar a la que se le han conectado 2 placas de 8 led
 
 Y en este otro escenario las mismas placas de LEDs están conectadas en el **PMOD2** y **PMOD3**:
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-06-Ej-21-escenario.png)  
 
 En este vídeo de Youtube se muestra en acción:
 
