@@ -644,6 +644,22 @@ En esta tabla se resumen los pines de los PMODs de la Icesugar:
 | 12       | **VCC**   | **VCC**   | **VCC**   |
 
 
+### Ejemplo 21: Animación en los LEDs
+
+Ejemplo de uso del **PMOD de 8 LEDs** en la icesugar. Movimiento de un LED desplazándose de izquierda a derecha. La misma secuencia del LED se saca por TODOS los PMODS: PMOD1, PMOD2 y PMOD3
+
+TODO
+
+![]()  
+
+Este es el escenario:
+
+![]()  
+
+En este vídeo de Youtube se muestra en acción:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+
 TODO
 
 # TODO
