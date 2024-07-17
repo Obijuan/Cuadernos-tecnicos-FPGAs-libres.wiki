@@ -641,7 +641,7 @@ En esta tabla se resumen los pines de los PMODs de la Icesugar:
 | 6        | **VCC**   | **VCC**   | **VCC**   |
 | 7        | P9    | P45   | P32   |
 | 8        | P4    | P43   | P28   |
-| 9        | P7    | P38   | P26   |
+| 9        | P2    | P38   | P26   |
 | 10       | P47   | P36   | P23   |
 | 11       | **GND**   | **GND**   | **GND**   |
 | 12       | **VCC**   | **VCC**   | **VCC**   |
