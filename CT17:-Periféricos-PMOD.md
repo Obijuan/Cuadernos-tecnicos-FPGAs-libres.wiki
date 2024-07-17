@@ -671,6 +671,14 @@ En el PMOD de test, los LEDs L1 y L5 se encienden. Los botones B1,B2 y B3 se con
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-07-Ej-22-cto.png)  
 
+Este es el escenario:
+
+(Dibujo)  
+
+En este vídeo de Youtube se muestra su funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+
 TODO
 
 # TODO
