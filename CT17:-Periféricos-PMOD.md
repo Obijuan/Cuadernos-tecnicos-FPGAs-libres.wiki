@@ -45,6 +45,7 @@
     * [Ejemplo 23: QQSPI-RAM y Display de 7 segmentos](#ejemplo-23-qqspi-ram-y-display-de-7-segmentos)  
     * [Ejemplo 24: Sirena](#ejemplo-24-sirena)  
   * [Radiona ULX3S-12F](#radiona-ulx3s-12f)  
+    * [Pinout PMOD1 y PMOD2](#pinout-pmod1-y-pmod2)  
 
 
 # Introducción
