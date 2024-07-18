@@ -712,13 +712,13 @@ En este vídeo de youtube se muestra el funcionamiento:
 
 La placa ULX3S permite conectar **cuatro PMODS** de 12 vías. Dispone de **dos conectores de 40 pines hembra** en ambos lados. En posiciones específicas de estos conectores es donde se conectan los PMODS. El fabricante NO ha numerado estos PMODS. Nosotros usaremos la notación **PMOD1**, **PMOD2**, **PMOD3** y **PMOD4**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-01-pinout.svg)  
+
+En esta foto se han conectado 4 PMODs, para apreciar sus posiciones. El **PMOD2** está alineado con la parte inferior, y el **PMOD3** lo está con la parte superior. El **PMOD1** y el **PMOD4** están en el interior. La conexión de los PMOD NO es simétrica
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-02-pinout.svg)  
+
 TODO
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-01-pinout.svg)  
-
-El **PMOD1** es especial, y tiene pines compartidos con otros recursos de la icesugar: El puerto serie (TX, RX) y dos pines del usb superior. Para que el puerto serie no interfiera hay que quitar los jumpers **J5**
-
-En el lateral derecho de la placa hay un único conector hembra. La parte superior es el **PMOD2** y la parte inferior el **PMOD3**. En la parte central hay 7 pines disponibles de propósito general (J7)
 
 Este es el pinout del **PMOD1**:
 
