@@ -721,9 +721,14 @@ En esta foto se han conectado 4 PMODs, para apreciar sus posiciones. El **PMOD2*
 
 ### Pinout: PMOD1 y PMOD2
 
-TODO
+Aquí se muestran más detalles del PMOD1 y PMOD2, donde se han conectado las dos placas de LEDs
 
-Este es el pinout del **PMOD1**:
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-03-pinout1-2.svg)  
+
+Este es el pinout:
+
+
+TODO
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-02-pinout.svg)  
 
