@@ -701,11 +701,11 @@ Ejemplo de uso del PMOD de Audio en la icesugar. Se emite una sirena compuesta p
 
 Este es el escenario:
 
-TODO
-
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-12-Ej-25-escenario.png)  
 
 En este vídeo de youtube se muestra el funcionamiento:
+
+TODO
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
 
