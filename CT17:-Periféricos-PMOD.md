@@ -718,6 +718,8 @@ En esta foto se han conectado 4 PMODs, para apreciar sus posiciones. El **PMOD2*
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-02-pinout.svg)  
 
+### Pinout: PMOD1 y PMOD2
+
 TODO
 
 Este es el pinout del **PMOD1**:
