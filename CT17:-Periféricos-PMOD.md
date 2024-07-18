@@ -732,6 +732,8 @@ Este es el pinout:
 
 ### Pinout: PMOD3 y PMOD4
 
+Aquí se muestran más detalles del PMOD3 y PMOD4, donde se han conectado las dos placas de LEDs
+
 TODO
 
 
