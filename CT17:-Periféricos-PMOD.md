@@ -710,9 +710,9 @@ En este vídeo de youtube se muestra el funcionamiento:
 
 ## Radiona ULX3S-12F
 
-TODO
+La placa ULX3S permite conectar **cuatro PMODS** de 12 vías. Dispone de **dos conectores de 40 pines hembra** en ambos lados. En posiciones específicas de estos conectores es donde se conectan los PMODS. El fabricante NO ha numerado estos PMODS. Nosotros usaremos la notación **PMOD1**, **PMOD2**, **PMOD3** y **PMOD4**
 
-La placa Icesugar tiene **tres conectores** para PMODs de 12 vías, denominados **PMOD1**, **PMOD2** y **PMOD3**.
+TODO
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-01-pinout.svg)  
 
