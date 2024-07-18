@@ -705,9 +705,50 @@ Este es el escenario:
 
 En este vídeo de youtube se muestra el funcionamiento:
 
+[![Click to see the youtube video](http://img.youtube.com/vi/yFsJkvg04r4/0.jpg)](https://www.youtube.com/watch?v=yFsJkvg04r4)
+
+## Radiona ULX3S-12F
+
 TODO
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+La placa Icesugar tiene **tres conectores** para PMODs de 12 vías, denominados **PMOD1**, **PMOD2** y **PMOD3**.
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-01-pinout.svg)  
+
+El **PMOD1** es especial, y tiene pines compartidos con otros recursos de la icesugar: El puerto serie (TX, RX) y dos pines del usb superior. Para que el puerto serie no interfiera hay que quitar los jumpers **J5**
+
+En el lateral derecho de la placa hay un único conector hembra. La parte superior es el **PMOD2** y la parte inferior el **PMOD3**. En la parte central hay 7 pines disponibles de propósito general (J7)
+
+Este es el pinout del **PMOD1**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-02-pinout.svg)  
+
+La notación `Px` se refiere al número de pin de la FPGA, y está marcado en la parte inferior de las serigrafías de la placa
+
+> [!Note]
+> En Icestudio se utiliza esta misma notación, PERO es mejor cambiarlo en versiones futuras. La notación correcta sería Px_y, donde `x` se refiere al número de PMOD (1,2,3) e `y` el pin del pmod (1,2,3,4,7,8,9,10)
+
+Este es el pinout del **PMOD2** y **PMOD3**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-03-pinout.svg)  
+
+En esta tabla se resumen los pines de los PMODs de la Icesugar:
+
+| Pin PMOD | PMOD1 | PMOD2 | PMOD3 |
+|----------|-------|-------|-------| 
+| 1        | P10   | P46   | P34   |
+| 2        | P6    | P44   | P31   |
+| 3        | P3    | P42   | P27   |
+| 4        | P48   | P37   | P25   |
+| 5        | **GND**   | **GND**   | **GND**   |
+| 6        | **VCC**   | **VCC**   | **VCC**   |
+| 7        | P9    | P45   | P32   |
+| 8        | P4    | P43   | P28   |
+| 9        | P2    | P38   | P26   |
+| 10       | P47   | P36   | P23   |
+| 11       | **GND**   | **GND**   | **GND**   |
+| 12       | **VCC**   | **VCC**   | **VCC**   |
+
 
 # TODO
 * ULX3S Radiona
