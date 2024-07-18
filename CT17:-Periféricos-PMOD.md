@@ -682,7 +682,31 @@ En este vídeo de Youtube se muestra su funcionamiento:
 
 ### Ejemplo 23: QQSPI-RAM y Display de 7 segmentos  
 
+Ejemplo de uso del **PMOD QQSPI-RAM** y del **PMOD Display de 7 segmentos** en la Icesugar. En el display de 7 segmentos se muestran los dígitos `01`. El identificador de la RAM se lee y se muestra en los LEDs. Si la lectura es correcta se muestra el valor `0x0D` en binario
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-09-Ej-23-cto.png)  
+
+Este es el escenario:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-10-Ej-23-escenario.png)  
+
+Comprobamos que efectivamente en los LEDs se muestra el valor `0x0D`
+
+### Ejemplo 24: Sirena
+
+Ejemplo de uso del PMOD de Audio en la icesugar. Se emite una sirena compuesta por dos tonos alternantes de 100 y 200 Hz. Se alternan a la frecuencia de 2 Hz
+
 TODO
+
+![]()  
+
+Este es el escenario:
+
+![]()  
+
+En este vídeo de youtube se muestra el funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
 
 # TODO
 * ULX3S Radiona
