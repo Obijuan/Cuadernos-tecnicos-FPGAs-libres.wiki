@@ -46,6 +46,7 @@
     * [Ejemplo 24: Sirena](#ejemplo-24-sirena)  
   * [Radiona ULX3S-12F](#radiona-ulx3s-12f)  
     * [Pinout PMOD1 y PMOD2](#pinout-pmod1-y-pmod2)  
+    * [Pinout PMOD3 y PMOD4](#pinout-pmod3-y-pmod4)  
 
 
 # Introducción
