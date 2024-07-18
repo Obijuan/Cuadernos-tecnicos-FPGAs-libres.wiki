@@ -697,11 +697,11 @@ Comprobamos que efectivamente en los LEDs se muestra el valor `0x0D`
 
 Ejemplo de uso del PMOD de Audio en la icesugar. Se emite una sirena compuesta por dos tonos alternantes de 100 y 200 Hz. Se alternan a la frecuencia de 2 Hz
 
-TODO
-
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-11-Ej-24-cto.png)  
 
 Este es el escenario:
+
+TODO
 
 ![]()  
 
