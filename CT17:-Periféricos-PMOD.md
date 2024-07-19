@@ -834,29 +834,25 @@ Este es el pinout del PMOD7/8, PMOD9/10 y PMOD11/12:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/BlackIce-03-pinout-78-910-1112.svg)  
 
-TODO
+En esta tabla se resumen los pines de TODOS los PMODs de la BlackIce:
 
-En esta tabla se resumen los pines de TODOS los PMODs de la ULX3S:
-
-| Pin | PMOD1/2 | PMOD3/4 | PMOD5/6 | PMOD7/8| PMOD9/10 | PMOD11/12 | PMOD13 | PMOD14 |
-|-----|---------|---------|---------|--------|----------|-----------|--------|--------| 
-| 1   | P10     | P30     | P50     | P70    | P90      |
-| 2   | P11     | P31     | P51     | P71    | P91      |
-| 3   | P12     | P32     | P52     | P72    | P92      |
-| 4   | P13     | P33     | P53     | P73    | P93      |
-| 5   | **GND** | **GND** | **GND** |**GND** | **GND**  | **GND** | **GND** |**GND** |
-| 6   | **VCC** | **VCC** | **VCC** |**VCC** | **VCC**  | **VCC** | **VCC** |**VCC** |
-| 7   | P20     | P40     | P60     | P80    | P100
-| 8   | P21     | P41     | P61     | P81    | P101
-| 9   | P22     | P42     | P62     | P82    | P102
-| 10  | P23     | P43     | P63     | P83    | P103
-| 11  | **GND** | **GND** | **GND** |**GND** | **GND**  | **GND** | **GND** |**GND** |
-| 12  | **VCC** | **VCC** | **VCC** |**VCC** | **VCC**  | **VCC** | **VCC** |**VCC** |
-
+| Pin | PMOD1/2 | PMOD3/4 | PMOD5/6 | PMOD7/8| PMOD9/10 | PMOD11/12 | PMOD13 | PMOD14  |
+|-----|---------|---------|---------|--------|----------|-----------|--------|---------| 
+| 1   | P10     | P30     | P50     | P70    | P90      | P110      | P130   | P140    |
+| 2   | P11     | P31     | P51     | P71    | P91      | P111      | P131   | P141    |
+| 3   | P12     | P32     | P52     | P72    | P92      | P112      | P132   | P142    |
+| 4   | P13     | P33     | P53     | P73    | P93      | P113      | P133   | P143    |
+| 5   | **GND** | **GND** | **GND** |**GND** | **GND**  | **GND**   | **GND** |**GND** |
+| 6   | **VCC** | **VCC** | **VCC** |**VCC** | **VCC**  | **VCC**   | **VCC** |**VCC** |
+| 7   | P20     | P40     | P60     | P80    | P100     | P120      | ---     | ---    |
+| 8   | P21     | P41     | P61     | P81    | P101     | P121      | ---     | ---    |
+| 9   | P22     | P42     | P62     | P82    | P102     | P122      | ---     | ---    |
+| 10  | P23     | P43     | P63     | P83    | P103     | P123      | ---     | ---    |
+| 11  | **GND** | **GND** | **GND** |**GND** | **GND**  | **GND**   | **GND** |**GND** |
+| 12  | **VCC** | **VCC** | **VCC** |**VCC** | **VCC**  | **VCC**   | **VCC** |**VCC** |
 
 
 # TODO
-* MyStrom blackIce
 * Go-Board: Modificar ejemplo añadiendo la frecuencia de 25Mhz...
 
 # Conexión de placas PMOD en la Alhambra II
