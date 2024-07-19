@@ -838,8 +838,8 @@ TODO
 
 En esta tabla se resumen los pines de TODOS los PMODs de la ULX3S:
 
-| Pin PMOD | PMOD1  | PMOD2  | PMOD3  | PMOD4 |
-|----------|--------|--------|--------|-------| 
+| Pin PMOD | PMOD1/2 | PMOD3/4 | PMOD5/6 | PMOD7/8| PMOD9/10 | PMOD11/12 | PMOD13 | PMOD14 |
+|----------|---------|---------|---------|--------|----------|-----------|--------|--------| 
 | 1        | gn24   | gn17   | gn3    | gn10  |
 | 2        | gn23   | gn16   | gn2    | gn9   |
 | 3        | gn22   | gn15   | gn1    | gn8   |
