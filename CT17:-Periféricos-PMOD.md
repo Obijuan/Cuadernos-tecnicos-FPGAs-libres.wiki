@@ -49,6 +49,7 @@
     * [Pinout PMOD3 y PMOD4](#pinout-pmod3-y-pmod4)  
     * [Ejemplo 25: Animación en los LEDs](#ejemplo-25-animaci%C3%B3n-en-los-leds)  
     * [Ejemplo 26: Switches y botones en LEDs](#ejemplo-26-switches-y-botones-en-leds)  
+    * [Ejemplo 27: QQSPI-RAM y Display de 7 segmentos](#ejemplo-27-qqspi-ram-y-display-de-7-segmentos)  
 
 
 
