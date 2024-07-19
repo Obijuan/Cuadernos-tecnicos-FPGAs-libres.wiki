@@ -787,11 +787,11 @@ En el PMOD de test, los LEDs L1 y L5 se encienden. Los botones B1,B2 y B3 se con
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-10-Ej-26-cto.png)  
 
-TODO
-
 Este es el escenario:
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-11-Ej-26-escenario.png)  
+
+TODO
 
 En este vídeo de Youtube se muestra su funcionamiento:
 
