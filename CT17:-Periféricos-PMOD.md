@@ -838,20 +838,20 @@ TODO
 
 En esta tabla se resumen los pines de TODOS los PMODs de la ULX3S:
 
-| Pin PMOD | PMOD1/2 | PMOD3/4 | PMOD5/6 | PMOD7/8| PMOD9/10 | PMOD11/12 | PMOD13 | PMOD14 |
-|----------|---------|---------|---------|--------|----------|-----------|--------|--------| 
-| 1        | gn24   | gn17   | gn3    | gn10  |
-| 2        | gn23   | gn16   | gn2    | gn9   |
-| 3        | gn22   | gn15   | gn1    | gn8   |
-| 4        | gn21   | gn14   | gn0    | gn7   |
-| 5        | **GND**| **GND**| **GND**|**GND**|
-| 6        | **VCC**| **VCC**| **VCC**|**VCC**|
-| 7        | gp24   | gp17   | gp3    | gp10  |
-| 8        | gp23   | gp16   | gp2    | gp9   |
-| 9        | gp22   | gp15   | gp1    | gp8   |
-| 10       | gp21   | gp14   | gp0    | gp7   |
-| 11       | **GND**| **GND**| **GND**|**GND**|
-| 12       | **VCC**| **VCC**| **VCC**|**VCC**|
+| Pin | PMOD1/2 | PMOD3/4 | PMOD5/6 | PMOD7/8| PMOD9/10 | PMOD11/12 | PMOD13 | PMOD14 |
+|-----|---------|---------|---------|--------|----------|-----------|--------|--------| 
+| 1   | P10     | P30     | P50     | P70    | P90      |
+| 2   | P11     | P31     | P51     | P71    | P91      |
+| 3   | P12     | P32     | P52     | P72    | P92      |
+| 4   | P13     | P33     | P53     | P73    | P93      |
+| 5   | **GND** | **GND** | **GND** |**GND** | **GND**  | **GND** | **GND** |**GND** |
+| 6   | **VCC** | **VCC** | **VCC** |**VCC** | **VCC**  | **VCC** | **VCC** |**VCC** |
+| 7   | P20     | P40     | P60     | P80    | P100
+| 8   | P21     | P41     | P61     | P81    | P101
+| 9   | P22     | P42     | P62     | P82    | P102
+| 10  | P23     | P43     | P63     | P83    | P103
+| 11  | **GND** | **GND** | **GND** |**GND** | **GND**  | **GND** | **GND** |**GND** |
+| 12  | **VCC** | **VCC** | **VCC** |**VCC** | **VCC**  | **VCC** | **VCC** |**VCC** |
 
 
 
