@@ -310,5 +310,6 @@ El funcionamiento es el mismo que el ejemplo 3, pero todo queda más ordenado
 
 Con esto se termina esta primera parte del log... El objetivo era comprobar el PMOD de la RAM, para usarlo como ejemplo en el Cuaderno técnico 17 sobre PMODs. Queda pendiente hacer un controlador específico para la RAM por SPI (lectura y escritura de datos)
 
+# 2024-07-19: Jueves, 19 de Julio de 2024
 
-
+Hoy he hecho el ejemplo para probar la placa QQSPI-RAM en la placa ULX3S, que en principio va a 25Mhz, y no he conseguido que funcione. No lo he probado a fondo, pero no lo he conseguido poner en marcha. Lo dejo apartado. Es algo que tendré que depurar poco a poco para encontrar el problema. No parece un tema de frecuencias porque en  la go-board sí ha funcionado, que también va a 25Mhz...
