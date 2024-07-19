@@ -782,20 +782,20 @@ En este vídeo de Youtube se muestra en acción:
 
 ### Ejemplo 26: Switches y botones en LEDs  
 
-TODO
-
-Ejemplo de uso del **PMOD de 8 switches** y del **PMOD de Test** en la Icesugar. Los Switches se muestran en los LEDs conectados al PMOD2.  
+Ejemplo de uso del **PMOD de 8 switches** y del **PMOD de Test** en la ULX3S. Los Switches se muestran en los LEDs conectados al PMOD1.  
 En el PMOD de test, los LEDs L1 y L5 se encienden. Los botones B1,B2 y B3 se conectan a los LEDs L2, L3 y L4 respectivamente
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-07-Ej-22-cto.png)  
+TODO
+
+![]()  
 
 Este es el escenario:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-08-Ej-22-escenario.png)  
+![]()  
 
 En este vídeo de Youtube se muestra su funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi/MdPKSQXj-Lo/0.jpg)](https://www.youtube.com/watch?v=MdPKSQXj-Lo)
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
 
 
 
