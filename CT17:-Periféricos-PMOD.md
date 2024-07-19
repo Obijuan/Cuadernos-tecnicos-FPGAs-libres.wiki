@@ -734,6 +734,10 @@ Este es el pinout:
 
 Aquí se muestran más detalles del PMOD3 y PMOD4, donde se han conectado las dos placas de LEDs
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-05-pinout3-4.svg)  
+
+Este es el pinout:
+
 TODO
 
 
