@@ -803,9 +803,7 @@ En este vídeo de Youtube se muestra su funcionamiento:
 Ejemplo de uso del PMOD Display de 7 segmentos y el PMOD de audio en la ULX3S. En el display de 7 segmentos se muestran los dígitos `01`  
 En el audio se reproduce una sirena compuesta por 2 tonos alternantes, de 100 y 200 Hz
 
-TODO
-
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-12-Ej-27-cto.png)  
 
 Este es el escenario:
 
