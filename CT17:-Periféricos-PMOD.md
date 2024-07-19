@@ -832,8 +832,9 @@ Este es el pinout del PMOD1/2, PMOD3/4 y PMOD5/6
 
 Este es el pinout del PMOD7/8, PMOD9/10 y PMOD11/12:
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/BlackIce-03-pinout-78-910-1112.svg)  
 
+TODO
 
 En esta tabla se resumen los pines de TODOS los PMODs de la ULX3S:
 
