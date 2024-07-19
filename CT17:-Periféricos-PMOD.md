@@ -807,7 +807,7 @@ En el audio se reproduce una sirena compuesta por 2 tonos alternantes, de 100 y 
 
 Este es el escenario:
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-13-Ej-27-escenario.png)  
 
 En este vídeo de Youtube se muestra en acción:
 
