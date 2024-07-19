@@ -851,6 +851,26 @@ En esta tabla se resumen los pines de TODOS los PMODs de la BlackIce:
 | 11  | **GND** | **GND** | **GND** |**GND** | **GND**  | **GND**   | ---     | ---    |
 | 12  | **VCC** | **VCC** | **VCC** |**VCC** | **VCC**  | **VCC**   | ---     | ---    |
 
+### Ejemplo 28: Animación en los LEDs
+
+TODO
+
+Ejemplo de uso del **PMOD de 8 LEDs** en la ULX3S. Movimiento de un LED desplazándose de izquierda a derecha. La misma secuencia del LED se saca por **TODOS** los PMODS: **PMOD1**, **PMOD2**, **PMOD3** y **PMOD4**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-07-Ej-25-cto.png)  
+
+En este escenario se muestra la ULX3S a la que se le han conectado 2 placas de 8 leds, en el **PMOD1** y **PMOD2**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-08-Ej-25-escenario.png)  
+
+Y en este otro escenario las mismas placas de LEDs están conectadas en el **PMOD3** y **PMOD4**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-09-Ej-25-escenario.png)  
+
+En este vídeo de Youtube se muestra en acción:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/ZmBAZ0HoT-o/0.jpg)](https://www.youtube.com/watch?v=ZmBAZ0HoT-o)  
+
 
 # TODO
 * Go-Board: Modificar ejemplo añadiendo la frecuencia de 25Mhz...
