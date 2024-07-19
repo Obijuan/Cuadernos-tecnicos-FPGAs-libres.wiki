@@ -784,6 +784,7 @@ En este vídeo de Youtube se muestra en acción:
 
 # TODO
 * MyStrom blackIce
+* Go-Board: Modificar ejemplo añadiendo la frecuencia de 25Mhz...
 
 # Conexión de placas PMOD en la Alhambra II
 
