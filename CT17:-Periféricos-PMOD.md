@@ -813,7 +813,7 @@ Este es el escenario:
 
 En este vídeo de Youtube se muestra en acción:
 
-[![Click to see the youtube video](http://img.youtube.com/vi/ZmBAZ0HoT-o/0.jpg)](https://www.youtube.com/watch?v=ZmBAZ0HoT-o)  
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
 
 TODO
