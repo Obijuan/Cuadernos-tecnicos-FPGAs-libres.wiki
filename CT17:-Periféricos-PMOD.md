@@ -827,17 +827,11 @@ Este es el pinout del PMOD1/2, PMOD3/4 y PMOD5/6
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/BlackIce-02-pinout-12-34-56.svg)  
 
-### Pinout: PMOD3 y PMOD4
+### Pinout: PMOD7/8, PMOD9/10 y PMOD11/12
 
-TODO
+Este es el pinout del PMOD7/8, PMOD9/10 y PMOD11/12:
 
-Aquí se muestran más detalles del PMOD3 y PMOD4, donde se han conectado las dos placas de LEDs
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-05-pinout3-4.svg)  
-
-Este es el pinout:
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-06-pinout3-4.svg)  
+![]()  
 
 
 En esta tabla se resumen los pines de TODOS los PMODs de la ULX3S:
