@@ -797,7 +797,7 @@ En este vídeo de Youtube se muestra su funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/jACkDsRH0mw/0.jpg)](https://www.youtube.com/watch?v=jACkDsRH0mw)
 
 
-### Ejemplo 27: QQSPI-RAM y Display de 7 segmentos  
+### Ejemplo 27: Display de 7 segmentos y Audio  
 
 TODO
 
