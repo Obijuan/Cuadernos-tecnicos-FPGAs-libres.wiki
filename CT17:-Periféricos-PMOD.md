@@ -53,6 +53,7 @@
   * [MyStorm BlackIce](#mystorm-blackice)  
     * [Pinout: PMOD12, PMOD34 y PMOD56](#pinout-pmod12-pmod34-y-pmod56)  
     * [Pinout: PMOD78, PMOD910 y PMOD1112](#pinout-pmod78-pmod910-y-pmod1112)  
+    * [Ejemplo 28: Animación en los LEDs](#ejemplo-28-animaci%C3%B3n-en-los-leds)  
 
 
 
