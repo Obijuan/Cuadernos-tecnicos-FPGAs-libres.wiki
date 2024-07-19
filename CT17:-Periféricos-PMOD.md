@@ -816,7 +816,55 @@ En este vídeo de Youtube se muestra en acción:
 
 ## MyStorm BlackIce
 
+La placa Mystorm BlackIce permite conectar **seis PMODS** de 12 vías y 2 de 6 vías. Sin embargo la numeración de cada PMOD la toma como si fuesen 14 PMODs simples (de 6 vías). Así, tenemos los siguintes PMODS:  PMOD1/2, PMOD3/4, PMOD5/6, PMOD7/8, PMOD9/10, PMOD11/12, PMOD13 y PMOD14. El PMOD14 Coparte sus pines con los LEDS: LED1, LED2, LED3 y LED4 
+
 TODO
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-01-pinout.svg)  
+
+En esta foto se han conectado 4 PMODs, para apreciar sus posiciones. El **PMOD2** está alineado con la parte inferior, y el **PMOD3** lo está con la parte superior. El **PMOD1** y el **PMOD4** están en el interior. La conexión de los PMOD NO es simétrica
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-02-pinout.svg)  
+
+### Pinout: PMOD1 y PMOD2
+
+Aquí se muestran más detalles del PMOD1 y PMOD2, donde se han conectado las dos placas de LEDs
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-03-pinout1-2.svg)  
+
+Este es el pinout:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-04-pinout1-2.svg)  
+
+### Pinout: PMOD3 y PMOD4
+
+Aquí se muestran más detalles del PMOD3 y PMOD4, donde se han conectado las dos placas de LEDs
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-05-pinout3-4.svg)  
+
+Este es el pinout:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-06-pinout3-4.svg)  
+
+
+En esta tabla se resumen los pines de TODOS los PMODs de la ULX3S:
+
+| Pin PMOD | PMOD1  | PMOD2  | PMOD3  | PMOD4 |
+|----------|--------|--------|--------|-------| 
+| 1        | gn24   | gn17   | gn3    | gn10  |
+| 2        | gn23   | gn16   | gn2    | gn9   |
+| 3        | gn22   | gn15   | gn1    | gn8   |
+| 4        | gn21   | gn14   | gn0    | gn7   |
+| 5        | **GND**| **GND**| **GND**|**GND**|
+| 6        | **VCC**| **VCC**| **VCC**|**VCC**|
+| 7        | gp24   | gp17   | gp3    | gp10  |
+| 8        | gp23   | gp16   | gp2    | gp9   |
+| 9        | gp22   | gp15   | gp1    | gp8   |
+| 10       | gp21   | gp14   | gp0    | gp7   |
+| 11       | **GND**| **GND**| **GND**|**GND**|
+| 12       | **VCC**| **VCC**| **VCC**|**VCC**|
+
+
 
 # TODO
 * MyStrom blackIce
