@@ -785,9 +785,9 @@ En este vídeo de Youtube se muestra en acción:
 Ejemplo de uso del **PMOD de 8 switches** y del **PMOD de Test** en la ULX3S. Los Switches se muestran en los LEDs conectados al PMOD1.  
 En el PMOD de test, los LEDs L1 y L5 se encienden. Los botones B1,B2 y B3 se conectan a los LEDs L2, L3 y L4 respectivamente
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-10-Ej-26-cto.png)  
 
-![]()  
+TODO
 
 Este es el escenario:
 
