@@ -775,12 +775,11 @@ Y en este otro escenario las mismas placas de LEDs están conectadas en el **PMO
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-09-Ej-25-escenario.png)  
 
-TODO
-
 En este vídeo de Youtube se muestra en acción:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/ZmBAZ0HoT-o/0.jpg)](https://www.youtube.com/watch?v=ZmBAZ0HoT-o)  
 
+TODO
 
 # TODO
 * MyStrom blackIce
