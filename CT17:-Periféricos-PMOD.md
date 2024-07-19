@@ -822,17 +822,13 @@ La placa Mystorm BlackIce permite conectar **seis PMODS** de 12 vías y 2 de 6 v
 
 ### Pinout: PMOD1/2, PMOD3/4 y PMOD5/6
 
-TODO
+Este es el pinout del PMOD1/2, PMOD3/4 y PMOD5/6
 
-Aquí se muestran más detalles del PMOD1 y PMOD2, donde se han conectado las dos placas de LEDs
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-03-pinout1-2.svg)  
-
-Este es el pinout:
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-04-pinout1-2.svg)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/BlackIce-02-pinout-12-34-56.svg)  
 
 ### Pinout: PMOD3 y PMOD4
+
+TODO
 
 Aquí se muestran más detalles del PMOD3 y PMOD4, donde se han conectado las dos placas de LEDs
 
