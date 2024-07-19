@@ -51,6 +51,7 @@
     * [Ejemplo 26: Switches y botones en LEDs](#ejemplo-26-switches-y-botones-en-leds)  
     * [Ejemplo 27: Display de 7 segmentos y Audio](#ejemplo-27-display-de-7-segmentos-y-audio)  
   * [MyStorm BlackIce](#mystorm-blackice)  
+    * [Pinout: PMOD12, PMOD34 y PMOD56](#pinout-pmod12-pmod34-y-pmod56)  
 
 
 
