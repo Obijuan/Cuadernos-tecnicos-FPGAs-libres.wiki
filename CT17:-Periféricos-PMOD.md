@@ -49,6 +49,7 @@
     * [Pinout PMOD3 y PMOD4](#pinout-pmod3-y-pmod4)  
 
 
+
 # Introducción
 
 Para **conectar placas periféricas sencillas** a nuestra FPGA podemos utilizar **cables dupont** (los vimos en el [cuaderno técnico 16](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT)), para unir los pines de ambas placas, o para conectar directamente componentes discretos pinchados en una **breadboard**. Esto nos permite conectar fácilmente LEDs, pantallas LCDs, displays de 7 segmentos, etc.
@@ -738,31 +739,30 @@ Aquí se muestran más detalles del PMOD3 y PMOD4, donde se han conectado las do
 
 Este es el pinout:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-06-pinout3-4.svg)  
+
+
+En esta tabla se resumen los pines de los PMODs de la ULX3S:
+
 TODO
 
-
-
-
-En esta tabla se resumen los pines de los PMODs de la Icesugar:
-
-| Pin PMOD | PMOD1 | PMOD2 | PMOD3 |
-|----------|-------|-------|-------| 
-| 1        | P10   | P46   | P34   |
-| 2        | P6    | P44   | P31   |
-| 3        | P3    | P42   | P27   |
-| 4        | P48   | P37   | P25   |
-| 5        | **GND**   | **GND**   | **GND**   |
-| 6        | **VCC**   | **VCC**   | **VCC**   |
-| 7        | P9    | P45   | P32   |
-| 8        | P4    | P43   | P28   |
-| 9        | P2    | P38   | P26   |
-| 10       | P47   | P36   | P23   |
-| 11       | **GND**   | **GND**   | **GND**   |
-| 12       | **VCC**   | **VCC**   | **VCC**   |
+| Pin PMOD | PMOD1  | PMOD2  | PMOD3 | PMOD4 |
+|----------|--------|--------|-------|-------| 
+| 1        | gn24   | gn17   | P34   |
+| 2        | gn23   | gn16   | P31   |
+| 3        | gn22   | gn15   | P27   |
+| 4        | gn21   | gn14   | P25   |
+| 5        | **GND**| **GND**| **GND**|
+| 6        | **VCC**| **VCC**| **VCC**|
+| 7        | gp24   | gp17   | P32    |
+| 8        | gp23   | gp16   | P28    |
+| 9        | gp22   | gp15   | P26   |
+| 10       | gp21   | gp14   | P23   |
+| 11       | **GND**| **GND**   | **GND**   |
+| 12       | **VCC**| **VCC**   | **VCC**   |
 
 
 # TODO
-* ULX3S Radiona
 * MyStrom blackIce
 
 # Conexión de placas PMOD en la Alhambra II
