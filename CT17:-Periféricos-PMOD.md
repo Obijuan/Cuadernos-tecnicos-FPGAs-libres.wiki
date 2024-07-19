@@ -799,17 +799,22 @@ En este vídeo de Youtube se muestra su funcionamiento:
 
 ### Ejemplo 27: Display de 7 segmentos y Audio  
 
+
+Ejemplo de uso del PMOD Display de 7 segmentos y el PMOD de audio en la ULX3S. En el display de 7 segmentos se muestran los dígitos `01`  
+En el audio se reproduce una sirena compuesta por 2 tonos alternantes, de 100 y 200 Hz
+
 TODO
 
-Ejemplo de uso del **PMOD QQSPI-RAM** y del **PMOD Display de 7 segmentos** en la ULX3S. En el display de 7 segmentos se muestran los dígitos `01`. El identificador de la RAM se lee y se muestra en los LEDs. Si la lectura es correcta se muestra el valor `0x0D` en binario
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-09-Ej-23-cto.png)  
+![]()  
 
 Este es el escenario:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-10-Ej-23-escenario.png)  
+![]()  
 
-Comprobamos que efectivamente en los LEDs se muestra el valor `0x0D`
+En este vídeo de Youtube se muestra en acción:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/ZmBAZ0HoT-o/0.jpg)](https://www.youtube.com/watch?v=ZmBAZ0HoT-o)  
+
 
 TODO
 
