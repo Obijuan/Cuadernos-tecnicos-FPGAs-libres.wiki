@@ -742,24 +742,22 @@ Este es el pinout:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-06-pinout3-4.svg)  
 
 
-En esta tabla se resumen los pines de los PMODs de la ULX3S:
+En esta tabla se resumen los pines de TODOS los PMODs de la ULX3S:
 
-TODO
-
-| Pin PMOD | PMOD1  | PMOD2  | PMOD3 | PMOD4 |
-|----------|--------|--------|-------|-------| 
-| 1        | gn24   | gn17   | P34   |
-| 2        | gn23   | gn16   | P31   |
-| 3        | gn22   | gn15   | P27   |
-| 4        | gn21   | gn14   | P25   |
-| 5        | **GND**| **GND**| **GND**|
-| 6        | **VCC**| **VCC**| **VCC**|
-| 7        | gp24   | gp17   | P32    |
-| 8        | gp23   | gp16   | P28    |
-| 9        | gp22   | gp15   | P26   |
-| 10       | gp21   | gp14   | P23   |
-| 11       | **GND**| **GND**   | **GND**   |
-| 12       | **VCC**| **VCC**   | **VCC**   |
+| Pin PMOD | PMOD1  | PMOD2  | PMOD3  | PMOD4 |
+|----------|--------|--------|--------|-------| 
+| 1        | gn24   | gn17   | gn3    | gn10  |
+| 2        | gn23   | gn16   | gn2    | gn9   |
+| 3        | gn22   | gn15   | gn1    | gn8   |
+| 4        | gn21   | gn14   | gn0    | gn7   |
+| 5        | **GND**| **GND**| **GND**|**GND**|
+| 6        | **VCC**| **VCC**| **VCC**|**VCC**|
+| 7        | gp24   | gp17   | gp3    | gp10  |
+| 8        | gp23   | gp16   | gp2    | gp9   |
+| 9        | gp22   | gp15   | gp1    | gp8   |
+| 10       | gp21   | gp14   | gp0    | gp7   |
+| 11       | **GND**| **GND**| **GND**|**GND**|
+| 12       | **VCC**| **VCC**| **VCC**|**VCC**|
 
 
 # TODO
