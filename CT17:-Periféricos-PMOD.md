@@ -811,7 +811,7 @@ Este es el escenario:
 
 En este vídeo de Youtube se muestra en acción:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/YksuHbShi9o/0.jpg)](https://www.youtube.com/watch?v=YksuHbShi9o)  
 
 
 TODO
