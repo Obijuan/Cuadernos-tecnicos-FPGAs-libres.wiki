@@ -791,12 +791,9 @@ Este es el escenario:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-11-Ej-26-escenario.png)  
 
-TODO
-
 En este vídeo de Youtube se muestra su funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
-
+[![Click to see the youtube video](http://img.youtube.com/vi/jACkDsRH0mw/0.jpg)](https://www.youtube.com/watch?v=jACkDsRH0mw)
 
 
 TODO
