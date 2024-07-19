@@ -47,6 +47,7 @@
   * [Radiona ULX3S-12F](#radiona-ulx3s-12f)  
     * [Pinout PMOD1 y PMOD2](#pinout-pmod1-y-pmod2)  
     * [Pinout PMOD3 y PMOD4](#pinout-pmod3-y-pmod4)  
+    * [Ejemplo 25: Animación en los LEDs](#ejemplo-25-animaci%C3%B3n-en-los-leds)  
 
 
 
