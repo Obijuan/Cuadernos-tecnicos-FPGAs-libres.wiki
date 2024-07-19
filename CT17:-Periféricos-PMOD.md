@@ -769,9 +769,9 @@ Ejemplo de uso del **PMOD de 8 LEDs** en la ULX3S. Movimiento de un LED desplaz√
 
 En este escenario se muestra la ULX3S a la que se le han conectado 2 placas de 8 leds, en el **PMOD1** y **PMOD2**:
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-08-Ej-25-escenario.png)  
 
-![]()  
+TODO
 
 Y en este otro escenario las mismas placas de LEDs est√°n conectadas en el **PMOD2** y **PMOD3**:
 
