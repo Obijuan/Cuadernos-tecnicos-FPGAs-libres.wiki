@@ -848,8 +848,8 @@ En esta tabla se resumen los pines de TODOS los PMODs de la BlackIce:
 | 8   | P21     | P41     | P61     | P81    | P101     | P121      | ---     | ---    |
 | 9   | P22     | P42     | P62     | P82    | P102     | P122      | ---     | ---    |
 | 10  | P23     | P43     | P63     | P83    | P103     | P123      | ---     | ---    |
-| 11  | **GND** | **GND** | **GND** |**GND** | **GND**  | **GND**   | **GND** |**GND** |
-| 12  | **VCC** | **VCC** | **VCC** |**VCC** | **VCC**  | **VCC**   | **VCC** |**VCC** |
+| 11  | **GND** | **GND** | **GND** |**GND** | **GND**  | **GND**   | ---     | ---    |
+| 12  | **VCC** | **VCC** | **VCC** |**VCC** | **VCC**  | **VCC**   | ---     | ---    |
 
 
 # TODO
