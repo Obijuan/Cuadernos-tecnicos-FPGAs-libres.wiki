@@ -840,9 +840,7 @@ Este es el pinout del PMOD7/8, PMOD9/10 y PMOD11/12:
 
 Este es el pinout de los PMOD13 y PMOD14, que son de 6 vías (simples):
 
-
-
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/BlackIce-04-pinout-13-14.svg)  
 
 ### Tabla resumen
 
