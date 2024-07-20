@@ -870,13 +870,11 @@ Ejemplo de uso del **PMOD de 8 LEDs** en la BlackIce. Movimiento de un LED despl
 
 En este escenario se muestra la BlackIce a la que se le han conectado 2 placas de 8 leds, en el **PMOD1/2** y **PMOD7/8**:
 
-TODO
-
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/BlackIce-06-Ej-28-escenario.png)  
 
 En este vídeo de Youtube se muestra en acción:
 
-[![Click to see the youtube video](http://img.youtube.com/vi/ZmBAZ0HoT-o/0.jpg)](https://www.youtube.com/watch?v=ZmBAZ0HoT-o)  
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
 
 # TODO
