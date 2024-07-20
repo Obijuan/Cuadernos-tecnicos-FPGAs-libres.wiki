@@ -886,7 +886,7 @@ En el PMOD de test, los LEDs L1 y L5 se encienden. Los botones B1,B2 y B3 se con
 
 Este es el escenario:
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/BlackIce-08-Ej-29-escenario.png)  
 
 En este vídeo de Youtube se muestra su funcionamiento:
 
