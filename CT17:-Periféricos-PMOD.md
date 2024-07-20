@@ -57,6 +57,7 @@
     * [Tabla resumen](#tabla-resumen)  
     * [Ejemplo 28: Animación en los LEDs](#ejemplo-28-animaci%C3%B3n-en-los-leds)  
     * [Ejemplo 29: Switches y boones en LEDs](#ejemplo-29-switches-y-botones-en-leds)    
+    * [Ejemplo 30: Display de 7 segmentos y audio](#ejemplo-30-display-de-7-segmentos-y-audio)  
 
 
 
