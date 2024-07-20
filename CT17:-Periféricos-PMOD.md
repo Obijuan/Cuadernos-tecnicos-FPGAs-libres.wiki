@@ -892,6 +892,24 @@ En este vídeo de Youtube se muestra su funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/EkoT3KE6fkY/0.jpg)](https://www.youtube.com/watch?v=EkoT3KE6fkY)
 
+### Ejemplo 30: Display de 7 segmentos y Audio  
+
+TODO
+
+
+Ejemplo de uso del PMOD Display de 7 segmentos y el PMOD de audio en la ULX3S. En el display de 7 segmentos se muestran los dígitos `01`  
+En el audio se reproduce una sirena compuesta por 2 tonos alternantes, de 100 y 200 Hz
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-12-Ej-27-cto.png)  
+
+Este es el escenario:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-13-Ej-27-escenario.png)  
+
+En este vídeo de Youtube se muestra en acción:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/YksuHbShi9o/0.jpg)](https://www.youtube.com/watch?v=YksuHbShi9o)  
+
 
 # TODO
 * Go-Board: Modificar ejemplo añadiendo la frecuencia de 25Mhz...
