@@ -879,20 +879,18 @@ En este vídeo de Youtube se muestra en acción:
 
 ### Ejemplo 29: Switches y botones en LEDs  
 
-TODO
-
-Ejemplo de uso del **PMOD de 8 switches** y del **PMOD de Test** en la BlackIce. Los Switches se muestran en los LEDs conectados al PMOD1.  
+Ejemplo de uso del **PMOD de 8 switches** y del **PMOD de Test** en la BlackIce. Los Switches se muestran en los LEDs conectados al PMOD5/6.  
 En el PMOD de test, los LEDs L1 y L5 se encienden. Los botones B1,B2 y B3 se conectan a los LEDs L2, L3 y L4 respectivamente
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-10-Ej-26-cto.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/BlackIce-07-Ej-29-cto.png)  
 
 Este es el escenario:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-11-Ej-26-escenario.png)  
+![]()  
 
 En este vídeo de Youtube se muestra su funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi/jACkDsRH0mw/0.jpg)](https://www.youtube.com/watch?v=jACkDsRH0mw)
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
 
 # TODO
 * Go-Board: Modificar ejemplo añadiendo la frecuencia de 25Mhz...
