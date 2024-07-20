@@ -874,7 +874,7 @@ En este escenario se muestra la BlackIce a la que se le han conectado 2 placas d
 
 En este vídeo de Youtube se muestra en acción:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/8WMEaAM4fZk/0.jpg)](https://www.youtube.com/watch?v=8WMEaAM4fZk)  
 
 
 # TODO
