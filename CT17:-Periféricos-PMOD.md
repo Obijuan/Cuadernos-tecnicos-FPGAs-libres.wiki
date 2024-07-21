@@ -915,19 +915,20 @@ Ejemplo de uso del **PMOD QQSPI-RAM** en la BlackIceIce. El identificador de la 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/BlackIce-11-Ej-31-cto.png)  
 
-TODO
-
 Este es el escenario:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-10-Ej-23-escenario.png)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/BlackIce-12-Ej-31-escenario.png)  
 
 Comprobamos que efectivamente en los LEDs se muestra el valor `0x0D`
 
+# Conexión de placas PMOD en la Alhambra II
+
+TODO
 
 # TODO
 * Go-Board: Modificar ejemplo añadiendo la frecuencia de 25Mhz...
 
-# Conexión de placas PMOD en la Alhambra II
+
 
 TODO
 
