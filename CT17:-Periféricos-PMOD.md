@@ -906,8 +906,7 @@ Este es el escenario:
 
 En este vídeo de Youtube se muestra en acción:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
-
+[![Click to see the youtube video](http://img.youtube.com/vi/-n_ANRcpAjU/0.jpg)](https://www.youtube.com/watch?v=-n_ANRcpAjU)  
 
 # TODO
 * Go-Board: Modificar ejemplo añadiendo la frecuencia de 25Mhz...
