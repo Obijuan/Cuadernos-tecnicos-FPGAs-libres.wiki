@@ -925,9 +925,28 @@ Comprobamos que efectivamente en los LEDs se muestra el valor `0x0D`
 
 TODO
 
-
+## Adaptador PMOD para Alhambra-II: AP-PMOD
 
 TODO
+
+### Ejemplo 32: Animación en los LEDs
+
+TODO
+
+### Ejemplo 33: Switches en LEDs
+
+TODO
+
+### Ejemplo 34: Botones en LEDs
+
+TODO
+
+### Ejemplo 35: Displays de 7 segmentos
+
+TODO
+
+### Ejemplo 36: Sirena ?
+### Ejemplo 20: QQSPI RAM ?
 
 Información para procesar de los PMODS:
 
