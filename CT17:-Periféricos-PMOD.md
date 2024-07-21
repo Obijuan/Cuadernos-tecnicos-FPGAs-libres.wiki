@@ -912,9 +912,9 @@ En este vídeo de Youtube se muestra en acción:
 
 Ejemplo de uso del **PMOD QQSPI-RAM** en la BlackIceIce. El identificador de la RAM se lee y se muestra en los LEDs. Si la lectura es correcta se muestra el valor `0x0D` en binario
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/BlackIce-11-Ej-31-cto.png)  
 
-![]()  
+TODO
 
 Este es el escenario:
 
