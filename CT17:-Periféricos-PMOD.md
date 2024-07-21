@@ -902,9 +902,7 @@ En el audio se reproduce una sirena compuesta por 2 tonos alternantes, de 100 y 
 
 Este es el escenario:
 
-TODO
-
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/BlackIce-10-Ej-30-escenario.png)  
 
 En este vídeo de Youtube se muestra en acción:
 
