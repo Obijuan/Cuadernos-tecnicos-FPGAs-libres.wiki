@@ -908,6 +908,21 @@ En este vídeo de Youtube se muestra en acción:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/-n_ANRcpAjU/0.jpg)](https://www.youtube.com/watch?v=-n_ANRcpAjU)  
 
+### Ejemplo 30: QQSPI-RAM
+
+Ejemplo de uso del **PMOD QQSPI-RAM** en la BlackIceIce. El identificador de la RAM se lee y se muestra en los LEDs. Si la lectura es correcta se muestra el valor `0x0D` en binario
+
+TODO
+
+![]()  
+
+Este es el escenario:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-10-Ej-23-escenario.png)  
+
+Comprobamos que efectivamente en los LEDs se muestra el valor `0x0D`
+
+
 # TODO
 * Go-Board: Modificar ejemplo añadiendo la frecuencia de 25Mhz...
 
