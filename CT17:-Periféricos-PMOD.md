@@ -923,11 +923,22 @@ Comprobamos que efectivamente en los LEDs se muestra el valor `0x0D`
 
 # Conexión de placas PMOD en la Alhambra II
 
-TODO
+La placa **Alhambra-II** NO dispone de conectores para enchufar directamente placas PMOD. Por ello necesitamos utilizar una **placa adaptadora**, como la **AP-PMOD**
 
 ## Adaptador PMOD para Alhambra-II: AP-PMOD
 
+(Foto de la placa prototipo)  
+
+(Pinout de la AP-PMOD)
+
+(Foto de la AP-PMOD conectada a la Alhambra-II)  
+
 ## Construcción del prototipo
+
+
+
+
+https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/AP-PMOD-PCB-01-material.svg)  
 
