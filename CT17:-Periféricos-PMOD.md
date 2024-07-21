@@ -58,6 +58,7 @@
     * [Ejemplo 28: Animación en los LEDs](#ejemplo-28-animaci%C3%B3n-en-los-leds)  
     * [Ejemplo 29: Switches y boones en LEDs](#ejemplo-29-switches-y-botones-en-leds)    
     * [Ejemplo 30: Display de 7 segmentos y audio](#ejemplo-30-display-de-7-segmentos-y-audio)  
+    * [Ejemplo 31: QQSPI-RAM](#ejemplo-31-qqspi-ram)  
 
 
 
@@ -908,7 +909,7 @@ En este vídeo de Youtube se muestra en acción:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/-n_ANRcpAjU/0.jpg)](https://www.youtube.com/watch?v=-n_ANRcpAjU)  
 
-### Ejemplo 30: QQSPI-RAM
+### Ejemplo 31: QQSPI-RAM
 
 Ejemplo de uso del **PMOD QQSPI-RAM** en la BlackIceIce. El identificador de la RAM se lee y se muestra en los LEDs. Si la lectura es correcta se muestra el valor `0x0D` en binario
 
