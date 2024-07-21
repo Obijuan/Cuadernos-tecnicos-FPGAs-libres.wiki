@@ -925,9 +925,6 @@ Comprobamos que efectivamente en los LEDs se muestra el valor `0x0D`
 
 TODO
 
-# TODO
-* Go-Board: Modificar ejemplo añadiendo la frecuencia de 25Mhz...
-
 
 
 TODO
