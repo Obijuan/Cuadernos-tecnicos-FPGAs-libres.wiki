@@ -927,26 +927,30 @@ TODO
 
 ## Adaptador PMOD para Alhambra-II: AP-PMOD
 
-TODO
+## Construcción del prototipo
 
-### Ejemplo 32: Animación en los LEDs
-
-TODO
-
-### Ejemplo 33: Switches en LEDs
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/AP-PMOD-PCB-01-material.svg)  
 
 TODO
 
-### Ejemplo 34: Botones en LEDs
+## Ejemplo 32: Animación en los LEDs
 
 TODO
 
-### Ejemplo 35: Displays de 7 segmentos
+## Ejemplo 33: Switches en LEDs
 
 TODO
 
-### Ejemplo 36: Sirena ?
-### Ejemplo 20: QQSPI RAM ?
+## Ejemplo 34: Botones en LEDs
+
+TODO
+
+## Ejemplo 35: Displays de 7 segmentos
+
+TODO
+
+## Ejemplo 36: Sirena ?
+## Ejemplo 20: QQSPI RAM ?
 
 Información para procesar de los PMODS:
 
