@@ -59,7 +59,7 @@
     * [Ejemplo 29: Switches y boones en LEDs](#ejemplo-29-switches-y-botones-en-leds)    
     * [Ejemplo 30: Display de 7 segmentos y audio](#ejemplo-30-display-de-7-segmentos-y-audio)  
     * [Ejemplo 31: QQSPI-RAM](#ejemplo-31-qqspi-ram)  
-
+* [Conexión de placas PMOD a la Alhambra-II](#conexi%C3%B3n-de-placas-pmod-en-la-alhambra-ii)  
 
 
 # Introducción
