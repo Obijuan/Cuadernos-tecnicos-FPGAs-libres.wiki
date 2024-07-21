@@ -954,6 +954,8 @@ La placa de PCB prototipo es más grande de lo necesario. Para construir la plac
 
 TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/AP-PMOD-PCB-03-material.svg)  
+
 ## Ejemplo 32: Animación en los LEDs
 
 TODO
