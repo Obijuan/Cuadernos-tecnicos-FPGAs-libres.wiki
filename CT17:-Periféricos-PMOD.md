@@ -948,13 +948,11 @@ En el [Cuaderno técnico 16: Conexión de LEDs en la Alhambra II. Placa AP‐LED
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/AP-PMOD-PCB-01-material.svg)  
 
-La placa de PCB prototipo es más grande de lo necesario. Para construir la placa la recortamos a un tamaño de **11x10 taladros**
+La placa de PCB prototipo es más grande de lo necesario. Para construir la placa la recortamos a un tamaño de **10x11 taladros**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/AP-PMOD-PCB-02-material.svg)  
 
 TODO
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/LED8-PCB-02-material.svg)  
-
-
 
 ## Ejemplo 32: Animación en los LEDs
 
