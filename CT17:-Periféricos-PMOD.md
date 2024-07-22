@@ -960,7 +960,9 @@ En esta figura se muestra un diagrama de las conexiones. Las de la parte superio
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/AP-PMOD-PCB-04-material.svg)  
 
-TODO
+Este es el aspecto de la placa
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/AP-PMOD-PCB-05-material.svg)  
 
 ## Ejemplo 32: Animación en los LEDs
 
