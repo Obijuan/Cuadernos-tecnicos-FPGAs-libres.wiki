@@ -956,9 +956,11 @@ La placa de PCB prototipo es más grande de lo necesario. Para construir la plac
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/AP-PMOD-PCB-03-material.svg)  
 
+En esta figura se muestra un diagrama de las conexiones. Las de la parte superior están hechas directamente con estaño, uniendo pines adyacentes (Azul). Las de la cara inferior (Rojas) están hechas con estaño y cables de wrapping 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/AP-PMOD-PCB-04-material.svg)  
+
 TODO
-
-
 
 ## Ejemplo 32: Animación en los LEDs
 
