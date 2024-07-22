@@ -1043,8 +1043,19 @@ Este es el escenario:
 
 ## Ejemplo 36: Sirena 
 
+Ejemplo de uso del PMOD de Audio. Se emite una sirena compuesta por dos tonos alternantes de 100 y 200 Hz. Se alternan a la frecuencia de 2 Hz
+
 TODO
 
+![]()  
+
+Este es el escenario:
+
+![]()  
+
+En este vídeo de youtube se muestra el funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
 
 ## Ejemplo 20: QQSPI RAM ?
 
