@@ -65,6 +65,7 @@
   * [Construcción del prototipo 1](#construcci%C3%B3n-del-prototipo-1)  
   * [Ejemplo 32: Animación en los LEDs](#ejemplo-32-animaci%C3%B3n-en-los-leds)  
   * [Ejemplo 33: Switches en LEDs](#ejemplo-33-switches-en-leds)  
+  * [Ejemplo 34: Botones en LEDs](#ejemplo-34-botones-en-leds)  
 
 
 # Introducción
