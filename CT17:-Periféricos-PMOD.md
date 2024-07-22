@@ -68,6 +68,10 @@
   * [Ejemplo 34: Botones en LEDs](#ejemplo-34-botones-en-leds)  
   * [Ejemplo 35: Displays de 7 segmentos](#ejemplo-35-displays-de-7-segmentos)  
   * [Ejemplo 36: Sirena](#ejemplo-36-sirena)  
+* [Conclusiones](#conclusiones)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
+* [Enlaces](#enlaces) 
 
 
 # Introducción
@@ -1057,6 +1061,26 @@ Este es el escenario:
 En este vídeo de youtube se muestra el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/5-ylsV4lAGk/0.jpg)](https://www.youtube.com/watch?v=5-ylsV4lAGk)
+
+# Conclusiones
+
+Conectar muchos LEDs nos permite mostrar números binarios de hasta 28 bits. Esto es algo que necesitaremos para depurar nuestros circuitos en los cuadernos técnicos venideros
+
+De todas las opciones, la de tener los **LEDs soldados** en placas de PCB es la **más fiable** y **cómoda**, tanto si son PCBs prototipos como PCBs industriales, y es la que utilizaremos a partir de ahora
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/CC_BY-SA_icon.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
+
+# Enlaces
+
+* [Tarjeta Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki)  
+* [Tarjeta AP-LED8-THT](https://github.com/FPGAwars/AP-LED8-THT)  
+* [FPGAwars](https://fpgawars.github.io/)  
 
 
 ## TODO
