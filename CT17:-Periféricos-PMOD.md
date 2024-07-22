@@ -998,7 +998,7 @@ Este es el mismo escenario, usando el **Prototipo 2** (recto):
 
 En este vídeo de Youtube se muestra en acción:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+[![Click to see the youtube video](http://img.youtube.com/vi/pwxiPgmBBY8/0.jpg)](https://www.youtube.com/watch?v=pwxiPgmBBY8)
 
 
 ## Ejemplo 33: Switches en LEDs
