@@ -943,7 +943,7 @@ En el [Cuaderno técnico 16: Conexión de LEDs en la Alhambra II. Placa AP‐LED
 
 * **1xPlaca de PCB prototipo** de 30x70mm. Tiene 24x10 taladros con paso de 100 mils (2.54mm)  
 * **1xConector hembra acodado** de 2x6 pines y paso de 2.54mm (100 mils)
-* **2xConectores hembra** de 8 pines y paseo de 2.54mm (100 mils)  
+* **3xConectores hembra** de 8 pines y paseo de 2.54mm (100 mils)  
 * **Cable de Wrapping**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/AP-PMOD-PCB-01-material.svg)  
