@@ -2,6 +2,12 @@
 
 # Descripción
 
+Descripción de periféricos PMOD, documentación y ejemplos de uso en diferentes placas. Adaptador PMOD para la Alhambra-II
+
+* **Icestudio**: Todos los ejemplos se han probado con **Icestudio-0.12**. Usa esta versión o superior  
+* **Ejemplos**: Todos los **ejemplos** de este cuaderno técnico están accesibles en [su repositorio en github](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT17-PMODs/Ejemplos) 
+
+
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
