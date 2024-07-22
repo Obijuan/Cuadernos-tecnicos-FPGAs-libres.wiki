@@ -994,7 +994,7 @@ Este es el escenario, usando el **Prototipo 1** (acodado):
 
 Este es el mismo escenario, usando el **Prototipo 2** (recto):  
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Alhambra-II-03-Ej-32-escenario.png)  
 
 En este vídeo de Youtube se muestra en acción:
 
