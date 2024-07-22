@@ -944,7 +944,11 @@ En esta foto se ha conectao el **Prototipo 1** (Con conector acodado) a la Alham
 
 ## Pinout
 
-TODO
+Este es el Pinout del **Prototipo 1**, con el conector acodado:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/AP-PMOD-05.svg)  
+
+Y este es el Pinout del **Prototipo 2**, con el conector recto:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/AP-PMOD-03.svg)    
 
