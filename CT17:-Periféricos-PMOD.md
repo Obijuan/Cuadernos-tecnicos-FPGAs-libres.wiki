@@ -62,7 +62,7 @@
 * [Conexión de placas PMOD a la Alhambra-II](#conexi%C3%B3n-de-placas-pmod-en-la-alhambra-ii)  
   * [Adaptador PMOD para Alhambra-II: AP-PMOD](#adaptador-pmod-para-alhambra-ii-ap-pmod)  
   * [Pinout](#pinout)  
-  * [Construcción del prototipo](#construcci%C3%B3n-del-prototipo)  
+  * [Construcción del prototipo](#construcci%C3%B3n-del-prototipo-1)  
 
 
 # Introducción
