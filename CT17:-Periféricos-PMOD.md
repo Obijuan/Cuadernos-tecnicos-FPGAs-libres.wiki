@@ -946,6 +946,8 @@ En esta foto se ha conectao el **Prototipo 1** (Con conector acodado) a la Alham
 
 TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/AP-PMOD-03.svg)    
+
 ## Construcción del prototipo 1
 
 En el [Cuaderno técnico 16: Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT) se muestran los materiales y enlaces para la construcción de placas prototipos en PCB
