@@ -929,7 +929,9 @@ La placa **Alhambra-II** NO dispone de conectores para enchufar directamente pla
 
 ## Adaptador PMOD para Alhambra-II: AP-PMOD
 
-(Foto de la placa prototipo)  
+Para hacer las pruebas con este cuaderno técnico he construido **dos prototipos** de adaptadores PMOD, ambos para PMODs de 12 pines. Uno es el cĺasico, con un conector 2x6 hembra acodado. El otro es un conector 2x6 hembra **recto** 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/AP-PMOD-01.svg)  
 
 (Pinout de la AP-PMOD)
 
