@@ -1018,9 +1018,9 @@ Este es el escenario. Para hacer las pruebas se han activado los switches 1,2,6,
 
 En este ejemplo se prueba el PMOD de Test de 3 pulsadores y 5 LEDs en la Alhambra-II. Los LEDs L1 y L5 están encendidos. Los botones B1, B2 y B3 se conectan a los LEDs L2, L3 y L4
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Alhambra-II-06-Ej-34-cto.png)  
 
-![]()  
+TODO
 
 Este es el escenario:
 
