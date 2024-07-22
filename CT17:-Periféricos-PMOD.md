@@ -1034,14 +1034,11 @@ En este vídeo de Youtube se muestra su funcionamiento:
 
 Ejemplo de uso del PMOD con 2 displays de 7 segmentos en la Alhambra-II. Se muestran los dígitos `01` en los displays
 
-TODO
-
-![]()   
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Alhambra-II-08-Ej-35-cto.png)   
 
 Este es el escenario:
 
-![]()  
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Alhambra-II-09-Ej-35-escenario.png)  
 
 ## Ejemplo 36: Sirena ?
 ## Ejemplo 20: QQSPI RAM ?
