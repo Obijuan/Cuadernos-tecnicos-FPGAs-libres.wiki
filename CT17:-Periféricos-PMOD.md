@@ -1007,15 +1007,11 @@ En este vídeo de Youtube se muestra en acción:
 
 En este ejemplo se conecta el PMOD de 8 switches a la Alhamra-II. El estado de los switches de 1 a 8 se muestran en los 8 LEDs integrados de la Alhambra-II
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Alhambra-II-04-Ej-33-cto.png)  
 
-![]()  
+Este es el escenario. Para hacer las pruebas se han activado los switches 1,2,6,7 y 8, y por tanto se encienden los LEDs 0,1,5,6 y 7:
 
-Este es el escenario. Para hacer las pruebas se han activado los switches 1,2 y 4, y por tanto se encienden los LEDs D1,D2 y D4:
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Go-board-05-Ej-16-escenario.png)  
-
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Alhambra-II-05-Ej-33-escenario.png)  
 
 ## Ejemplo 34: Botones en LEDs
 
