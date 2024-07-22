@@ -933,9 +933,13 @@ Para hacer las pruebas con este cuaderno técnico he construido **dos prototipos
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/AP-PMOD-01.svg)  
 
-(Pinout de la AP-PMOD)
+En estas fotos se muestran los prototipos conectados a la Alhambra-II
 
-(Foto de la AP-PMOD conectada a la Alhambra-II)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/AP-PMOD-02.svg)  
+
+## Pinout
+
+TODO
 
 ## Construcción del prototipo
 
