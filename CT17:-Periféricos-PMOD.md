@@ -1045,13 +1045,14 @@ Este es el escenario:
 
 Ejemplo de uso del PMOD de Audio. Se emite una sirena compuesta por dos tonos alternantes de 100 y 200 Hz. Se alternan a la frecuencia de 2 Hz
 
-TODO
-
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Alhambra-II-10-Ej-36-cto.png)  
 
 Este es el escenario:
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Alhambra-II-11-Ej-36-escenario.png)  
+
+>[!Note]  
+> El PMOD de audio funciona a 3.3V. La alimentación de la Alhambra-II es de 5v. Sin embargo el PMOD de audio funciona correctamente. Parece seguro utilizarlo con la Alhambra-II
 
 En este vídeo de youtube se muestra el funcionamiento:
 
