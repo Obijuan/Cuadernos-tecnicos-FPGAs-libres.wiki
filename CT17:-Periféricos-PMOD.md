@@ -1024,12 +1024,9 @@ Este es el escenario:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Alhambra-II-07-Ej-34-escenario.png)  
 
-TODO
-
 En este vídeo de Youtube se muestra su funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
-
+[![Click to see the youtube video](http://img.youtube.com/vi/7VxociFxqV0/0.jpg)](https://www.youtube.com/watch?v=7VxociFxqV0)
 
 
 ## Ejemplo 35: Displays de 7 segmentos
