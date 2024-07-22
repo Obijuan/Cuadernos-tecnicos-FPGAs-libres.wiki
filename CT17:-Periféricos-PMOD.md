@@ -938,6 +938,10 @@ En estas fotos se muestran los prototipos conectados a la Alhambra-II
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/AP-PMOD-02.svg)  
 
+En esta foto se ha conectao el **Prototipo 1** (Con conector acodado) a la Alhambra-II y a su izquierda se ha conectado una placa de 6 LEDs. Es importante notar que la placa NO se puede extender por la izquierda (sí por la derecha) porque si no colisionaría con otras placas conectadas. En la foto se ve claramente que NO hay colisión entre ambos periféricos. Esto es algo que hay que tener en cuenta al construir los prototipos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/AP-PMOD-04.svg)  
+
 ## Pinout
 
 TODO
