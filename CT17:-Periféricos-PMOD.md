@@ -983,7 +983,20 @@ Este es el aspecto de la placa
 
 ## Ejemplo 32: Animación en los LEDs
 
+Ejemplo de uso del **PMOD de 8 LEDs** en la Alhambra-II. Movimiento de un LED desplazándose de izquierda a derecha
+
 TODO
+
+![]()  
+
+Este es el escenario:
+
+![]()  
+
+En este vídeo de Youtube se muestra en acción:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+
 
 ## Ejemplo 33: Switches en LEDs
 
