@@ -1020,11 +1020,11 @@ En este ejemplo se prueba el PMOD de Test de 3 pulsadores y 5 LEDs en la Alhambr
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Alhambra-II-06-Ej-34-cto.png)  
 
-TODO
-
 Este es el escenario:
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Alhambra-II-07-Ej-34-escenario.png)  
+
+TODO
 
 En este vídeo de Youtube se muestra su funcionamiento:
 
