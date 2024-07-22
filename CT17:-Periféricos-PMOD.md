@@ -1032,7 +1032,16 @@ En este vídeo de Youtube se muestra su funcionamiento:
 
 ## Ejemplo 35: Displays de 7 segmentos
 
+Ejemplo de uso del PMOD con 2 displays de 7 segmentos en la Alhambra-II. Se muestran los dígitos `01` en los displays
+
 TODO
+
+![]()   
+
+Este es el escenario:
+
+![]()  
+
 
 ## Ejemplo 36: Sirena ?
 ## Ejemplo 20: QQSPI RAM ?
