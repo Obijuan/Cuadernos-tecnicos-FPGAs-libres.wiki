@@ -942,7 +942,7 @@ En estas fotos se muestran los prototipos conectados a la Alhambra-II
 
 TODO
 
-## Construcción del prototipo
+## Construcción del prototipo 1
 
 En el [Cuaderno técnico 16: Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT) se muestran los materiales y enlaces para la construcción de placas prototipos en PCB
 
