@@ -1059,7 +1059,7 @@ En este vídeo de youtube se muestra el funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/5-ylsV4lAGk/0.jpg)](https://www.youtube.com/watch?v=5-ylsV4lAGk)
 
 
-## Ejemplo 20: QQSPI RAM ?
+## TODO
 
 Información para procesar de los PMODS:
 
