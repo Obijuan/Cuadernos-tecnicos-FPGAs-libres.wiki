@@ -988,7 +988,11 @@ Ejemplo de uso del **PMOD de 8 LEDs** en la Alhambra-II. Movimiento de un LED de
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Alhambra-II-01-Ej-32-cto.png)  
 
-Este es el escenario:
+Este es el escenario, usando el **Prototipo 1** (acodado):
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Alhambra-II-02-Ej-32-escenario.png)  
+
+Este es el mismo escenario, usando el **Prototipo 2** (recto):  
 
 ![]()  
 
