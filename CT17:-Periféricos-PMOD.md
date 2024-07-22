@@ -1040,7 +1040,11 @@ Este es el escenario:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Alhambra-II-09-Ej-35-escenario.png)  
 
-## Ejemplo 36: Sirena ?
+## Ejemplo 36: Sirena 
+
+TODO
+
+
 ## Ejemplo 20: QQSPI RAM ?
 
 Información para procesar de los PMODS:
