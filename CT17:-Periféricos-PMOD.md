@@ -495,6 +495,7 @@ La placa Icestick tiene un único conector para PMODs de 12 vías. Este es su pi
 
 Ejemplo de uso del **PMOD de 8 LEDs** en la Icestick. Movimiento de un LED desplazándose de izquierda a derecha
 
+([Ej-09-Icestick-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT17-PMODs/Ejemplos/Ej-09-Icestick-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-02-Ej-9-cto.png)  
 
 Este es el escenario:
