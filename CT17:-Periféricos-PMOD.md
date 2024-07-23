@@ -777,7 +777,7 @@ La placa ULX3S permite conectar **cuatro PMODS** de 12 vías. Dispone de **dos c
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-01-pinout.svg)  
 
-En esta foto se han conectado 4 PMODs, para apreciar sus posiciones. El **PMOD2** está alineado con la parte inferior, y el **PMOD3** lo está con la parte superior. El **PMOD1** y el **PMOD4** están en el interior. La conexión de los PMOD NO es simétrica
+En esta foto se han conectado 4 PMODs, para apreciar sus posiciones. El **PMOD2** está alineado con la parte inferior, y el **PMOD3** lo está con la parte superior. El **PMOD1** y el **PMOD4** están en el interior. La conexión de los PMODs NO es simétrica
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/ULX3S-02-pinout.svg)  
 
