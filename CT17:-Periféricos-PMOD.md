@@ -715,7 +715,7 @@ Ejemplo de uso del **PMOD de 8 LEDs** en la icesugar. Movimiento de un LED despl
 ([Ej-21-Icesugar-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT17-PMODs/Ejemplos/Ej-21-Icesugar-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-04-Ej-21-cto.png)  
 
-En este escenario está la isugar a la que se le han conectado 2 placas de 8 leds, en el **PMOD1** y **PMOD2**:
+En este escenario está la icesugar a la que se le han conectado 2 placas de 8 leds, en el **PMOD1** y **PMOD2**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-05-Ej-21-escenario.png)  
 
