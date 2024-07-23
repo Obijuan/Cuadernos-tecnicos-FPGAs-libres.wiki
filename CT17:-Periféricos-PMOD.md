@@ -525,6 +525,7 @@ Aquí se muestra en otro ángulo. Los LEDs 1,2 y 5 están encendidos. Los otros 
 
 En este ejemplo se prueba el PMOD de Test de 3 pulsadores y 5 LEDs en la Icestick. Los LEDs L1 y L5 están encendidos. Los botones B1, B2 y B3 se conectan a los LEDs L2, L3 y L4
 
+([Ej-11-Icestick-test.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Ejemplos/Ej-11-Icestick-test.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-07-Ej-11-cto.png)  
 
 Este es el escenario:
