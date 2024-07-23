@@ -409,6 +409,7 @@ Este es su **pinout**:
 
 Este circuito emite un pitido de 100Hz por ambos canales. Se oye tanto por el altavoz como por los cascos (por ambos canales)
 
+([Ej-07-Audio.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT17-PMODs/Ejemplos/Ej-07-Audio.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-26-Audio.png)  
 
 Este es el escenario. El periférico de Audio está conectado al **PMOD1A** de la placa Icebreaker:
