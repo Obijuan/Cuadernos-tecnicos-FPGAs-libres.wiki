@@ -745,8 +745,9 @@ En este vídeo de Youtube se muestra su funcionamiento:
 
 ### Ejemplo 23: QQSPI-RAM y Display de 7 segmentos  
 
-Ejemplo de uso del **PMOD QQSPI-RAM** y del **PMOD Display de 7 segmentos** en la Icesugar. En el display de 7 segmentos se muestran los dígitos `01`. El identificador de la RAM se lee y se muestra en los LEDs. Si la lectura es correcta se muestra el valor `0x0D` en binario
+Ejemplo de uso del **PMOD QQSPI-RAM** y del **PMOD Display de 7 segmentos** en la Icesugar. En el display de 7 segmentos se muestra el número `01`. El identificador de la RAM se lee y se muestra en los LEDs. Si la lectura es correcta se muestra el valor `0x0D` en binario  
 
+([Ej-23-Icesugar-QQSPI-RAM-7seg.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT17-PMODs/Ejemplos/Ej-23-Icesugar-QQSPI-RAM-7seg.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-09-Ej-23-cto.png)  
 
 Este es el escenario:
