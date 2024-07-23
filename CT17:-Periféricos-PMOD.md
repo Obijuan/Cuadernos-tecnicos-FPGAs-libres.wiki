@@ -161,7 +161,7 @@ En esta figura se resume el pinout de los conectores PMOD de 6 vías
 
 ### Interfaz de 12 pines
 
-Esta es la interfaz más común. Consta sólo de **12 pines** divididos en **dos filas de 6 pines** (2x6), una encima de la otra. La fila superior es similar a la interfaz de 6, con la misma numeración: **Pines 1-4 de datos**, **Pin 5** es **GND** y **Pin 6** es **VCC**
+Esta es la interfaz **más común**. Consta de **12 pines** divididos en **dos filas de 6 pines** (2x6), una encima de la otra. La fila superior es similar a la interfaz de 6, con la misma numeración: **Pines 1-4 de datos**, **Pin 5** es **GND** y **Pin 6** es **VCC**
 
 En la segunda fila los **pines 7-10** son de **datos**, el **Pin 11** es **GND** y el **Pin 12** de **VCC**
 
