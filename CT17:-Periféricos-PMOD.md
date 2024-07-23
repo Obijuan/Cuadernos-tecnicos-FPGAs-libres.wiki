@@ -317,7 +317,7 @@ La placa [7segment](https://1bitsquared.com/products/pmod-7-segment-display)  de
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-15-icebreaker-7seg.png)  
   
-Los displays de 7 segmentos de **cátodo común**, por lo que trabaja en **lógica negativa** (1=Segmento apagado. 0: Segmento encendido). La señal **CAT** es la que selecciona qué display usar:
+Los displays de 7 segmentos son de **cátodo común**, por lo que trabaja en **lógica negativa** (1=Segmento apagado. 0: Segmento encendido). La señal **CAT** es la que selecciona qué display usar:
   * CAT = 1: Display derecho
   * CAT = 0: Display izquiedo
 
