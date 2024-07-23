@@ -483,6 +483,8 @@ Muchas de las placas con FPGAs libres disponen de uno o varios conectores PMOD, 
 
 En este apartado vamos a mostrar ejemplo de prueba de conexión de PMODs en diferentes placas base
 
+(TODO: Foto de placas base con PMOD)  
+
 ## Icestick
 
 La placa Icestick tiene un único conector para PMODs de 12 vías. Este es su pinout:
