@@ -508,7 +508,7 @@ En este vídeo de Youtube se muestra en acción:
 
 ### Ejemplo 10: Switches en LEDs
 
-En este ejemplo se conecta el PMOD de 8 switches a la Icestick. El estado de los switches de 1 a 5 se muestran en los 5 LEDs integrados de la icestick
+En este ejemplo se conecta el PMOD de 8 switches a la Icestick. El estado de los switches de 1 a 5 se muestran en los 5 LEDs integrados en la icestick
 
 ([Ej-10-Icestick-switches.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Ejemplos/Ej-10-Icestick-switches.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-04-Ej-10-cto.png)  
