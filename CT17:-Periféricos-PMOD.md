@@ -607,6 +607,7 @@ En este vídeo de Youtube se muestra en acción:
 
 En este ejemplo se conecta el PMOD de 8 switches a la Go-Board. El estado de los switches de 1 a 4 se muestran en los 4 LEDs integrados de la Go-board
 
+([Ej-16-Go-board-switches.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT17-PMODs/Ejemplos/Ej-16-Go-board-switches.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Go-board-04-Ej-16-cto.png)  
 
 Este es el escenario. Para hacer las pruebas se han activado los switches 1,2 y 4, y por tanto se encienden los LEDs D1,D2 y D4:
