@@ -342,6 +342,7 @@ Esta es la **denominación** de los segmentos:
 
 En este ejemplo se comprueban todos los segmentos de uno de los displays. Se encienden **todos los segmentos** del display seleccionado. La selección se hace con el **botón 1** (Del PMOD2, el que está integrado en la Icebreaker)
 
+([Ej-04-7Seg-lamp-test.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT17-PMODs/Ejemplos/Ej-04-7Seg-lamp-test.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-18-icebreaker-7seg.png)  
 
 Este es el resultado, cuando no está apretado el botón 1. **Todos los segmentos del display izquierdo** están encendidos
