@@ -483,7 +483,7 @@ Muchas de las placas con FPGAs libres disponen de uno o varios conectores PMOD, 
 
 En este apartado vamos a mostrar ejemplo de prueba de conexión de PMODs en diferentes placas base
 
-(TODO: Foto de placas base con PMOD)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Placas-FPGA.jpg)  
 
 ## Icestick
 
