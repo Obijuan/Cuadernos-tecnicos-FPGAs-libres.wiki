@@ -875,7 +875,7 @@ En este vídeo de Youtube se muestra en acción:
 
 ## MyStorm BlackIce
 
-La placa Mystorm BlackIce permite conectar **seis PMODS** de 12 vías y 2 de 6 vías. Sin embargo la numeración de cada PMOD la toma como si fuesen **14 PMODs simples** (de 6 vías). Así, tenemos los siguintes PMODS:  **PMOD1/2**, **PMOD3/4**, **PMOD5/6**, **PMOD7/8**, **PMOD9/10**, **PMOD11/12**, que son **dobles** y **PMOD13** y **PMOD14** que son **simples**. El PMOD14 Coparte sus pines con los LEDS: **LED1**, **LED2**, **LED3** y **LED4** 
+La placa Mystorm BlackIce permite conectar **seis PMODS** de 12 vías y 2 de 6 vías. Sin embargo la numeración de cada PMOD la toma como si fuesen **14 PMODs simples** (de 6 vías). Así, tenemos los sigueintes PMODS:  **PMOD1/2**, **PMOD3/4**, **PMOD5/6**, **PMOD7/8**, **PMOD9/10**, **PMOD11/12**, que son **dobles** y **PMOD13** y **PMOD14** que son **simples**. El PMOD14 Coparte sus pines con los LEDS: **LED1**, **LED2**, **LED3** y **LED4** 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/BlackIce-01-pinout.svg)  
 
