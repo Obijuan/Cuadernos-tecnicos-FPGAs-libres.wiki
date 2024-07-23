@@ -297,6 +297,7 @@ Este es su **pinout**:
 
 En este ejemplo se encienden los LEDs **L1** (rojo) y **L5** (verde). Los botones **B1**, **B2** y **B3** controlan los LEDs **L2**, **L3** y **L4** respectivamente
 
+([Ej-03-Test-Button-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT17-PMODs/Ejemplos/Ej-03-Test-Button-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-13-icebreaker-test.png)  
 
 Este es el escenario, una vez cargado el circuito y sin ningún botón apretado:
