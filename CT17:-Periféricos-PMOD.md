@@ -539,8 +539,9 @@ En este vídeo de Youtube se muestra su funcionamiento:
 
 ### Ejemplo 12: Displays de 7 segmentos
 
-Ejemplo de uso del PMOD con 2 displays de 7 segmentos en la Icestick. Se muestran los dígitos `01` en los displays
+Ejemplo de uso del PMOD con 2 displays de 7 segmentos en la Icestick. Se muestran el número `01` en los displays
 
+([Ej-12-7seg.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Ejemplos/Ej-12-7seg.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-09-Ej-12-cto.png)   
 
 Este es el escenario:
