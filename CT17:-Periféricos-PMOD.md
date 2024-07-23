@@ -138,7 +138,7 @@ En el estándar de PMOD se definen **dos interfaces**: una formada por conectore
 
 ### Interfaz de 6 pines
 
-Esta es la interfaz mínima. Consta sólo de **6 pines**, de los cuales uno es **GND**, otro **VCC** y los 4 pines restantes para datos. Se numeran desde el 1 hasta el 6. El **pin 5** SIEMPRE es **GND**, y el **6** SIEMPRE es **VCC**
+Esta es la **interfaz mínima**. Consta sólo de **6 pines**, de los cuales uno es **GND**, otro **VCC** y los 4 pines restantes para datos. Se numeran desde el 1 hasta el 6. El **pin 5** SIEMPRE es **GND**, y el **6** SIEMPRE es **VCC**
 
 | Pin | Descripcion |
 |-----|-------------|
