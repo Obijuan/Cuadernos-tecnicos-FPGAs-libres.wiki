@@ -633,6 +633,7 @@ En este vídeo de Youtube se muestra su funcionamiento:
 
 Ejemplo de uso del PMOD con 2 displays de 7 segmentos en la Go-Board. Se muestran los dígitos `01` en los displays
 
+([Ej-18-Go-board-7seg.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Ejemplos/Ej-18-Go-board-7seg.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Go-board-08-Ej-18-cto.png)   
 
 Este es el escenario:
