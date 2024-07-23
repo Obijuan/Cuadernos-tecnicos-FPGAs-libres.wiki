@@ -618,6 +618,7 @@ Este es el escenario. Para hacer las pruebas se han activado los switches 1,2 y 
 
 En este ejemplo se prueba el PMOD de Test de 3 pulsadores y 5 LEDs en la Go-board. Los LEDs L1 y L5 están encendidos. Los botones B1, B2 y B3 se conectan a los LEDs L2, L3 y L4
 
+([Ej-17-Go-board-test.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Ejemplos/Ej-17-Go-board-test.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Go-board-06-Ej-17-cto.png)  
 
 Este es el escenario:
