@@ -712,6 +712,7 @@ En esta tabla se resumen los pines de los PMODs de la Icesugar:
 
 Ejemplo de uso del **PMOD de 8 LEDs** en la icesugar. Movimiento de un LED desplazándose de izquierda a derecha. La misma secuencia del LED se saca por **TODOS** los PMODS: **PMOD1**, **PMOD2** y **PMOD3**
 
+([Ej-21-Icesugar-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT17-PMODs/Ejemplos/Ej-21-Icesugar-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icesugar-04-Ej-21-cto.png)  
 
 En este escenario está la isugar a la que se le han conectado 2 placas de 8 leds, en el **PMOD1** y **PMOD2**:
