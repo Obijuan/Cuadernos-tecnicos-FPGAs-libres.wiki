@@ -605,7 +605,7 @@ En este vídeo de Youtube se muestra en acción:
 
 ### Ejemplo 16: Switches en LEDs
 
-En este ejemplo se conecta el PMOD de 8 switches a la Go-Board. El estado de los switches de 1 a 4 se muestran en los 4 LEDs integrados de la Go-board
+En este ejemplo se conecta el PMOD de 8 switches a la Go-Board. El estado de los switches de 1 a 4 se muestran en los 4 LEDs integrados en la Go-board
 
 ([Ej-16-Go-board-switches.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT17-PMODs/Ejemplos/Ej-16-Go-board-switches.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Go-board-04-Ej-16-cto.png)  
