@@ -567,6 +567,7 @@ En este vídeo de youtube se muestra el funcionamiento:
 
 Ejemplo del uso del PMOD de RAM serie en la Icestick. Se leen 5 bits del identificador del chip de RAM y se muestran en los LEDs de la Icestick. El primer byte leido dege ser `0x0D` por lo que si el acceso es correcto se deben encender los LEDs D4, D3 Y D1
 
+([Ej-14-QQSPI-RAM.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT17-PMODs/Ejemplos/Ej-14-QQSPI-RAM.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Icestick-13-Ej-14-cto.png)  
 
 Este es el escenario:
