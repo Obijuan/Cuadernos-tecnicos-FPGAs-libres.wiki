@@ -193,7 +193,7 @@ En esta figura se resume el pinout de los conectores PMOD de 12 vías
 
 En esta sección se muestran algunos módulos PMODs, mostrando sus detalles y haciendo circuitos de ejemplo de conexión a la placa **IceBreaker**
 
-(TODO: Foto de TODOS los PMODs que tengo)...
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/PMODS-00-placas.png)  
 
 ## Digilent PMOD 8LD: 8 LEDs
 
