@@ -2,7 +2,7 @@
 
 # Descripción
 
-Descripción de periféricos PMOD, documentación y ejemplos de uso en diferentes placas. Adaptador PMOD para la Alhambra-II
+Descripción de [periféricos PMOD](https://en.wikipedia.org/wiki/Pmod_Interface), documentación y ejemplos de uso en diferentes placas. Adaptador PMOD para la Alhambra-II
 
 * **Icestudio**: Todos los ejemplos se han probado con **Icestudio-0.12**. Usa esta versión o superior  
 * **Ejemplos**: Todos los **ejemplos** de este cuaderno técnico están accesibles en [su repositorio en github](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT17-PMODs/Ejemplos) 
@@ -1113,11 +1113,7 @@ En este vídeo de youtube se muestra el funcionamiento:
 
 # Conclusiones
 
-TODO
-
-Conectar muchos LEDs nos permite mostrar números binarios de hasta 28 bits. Esto es algo que necesitaremos para depurar nuestros circuitos en los cuadernos técnicos venideros
-
-De todas las opciones, la de tener los **LEDs soldados** en placas de PCB es la **más fiable** y **cómoda**, tanto si son PCBs prototipos como PCBs industriales, y es la que utilizaremos a partir de ahora
+Los PMODs son el camino a seguir. Podemos aprender a controlar un mismo periférico, usando la placa base con FPGA que más nos guste, o que mejor se ajuste a nuestros proyectos. Gracias al PMOD NO es necesario comprar periféricos para las diferentes placas, sino que las podemos reutilizar fácilmente
 
 # Autor
 
@@ -1132,10 +1128,4 @@ De todas las opciones, la de tener los **LEDs soldados** en placas de PCB es la 
 * [Tarjeta Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki)  
 * [Tarjeta AP-LED8-THT](https://github.com/FPGAwars/AP-LED8-THT)  
 * [FPGAwars](https://fpgawars.github.io/)  
-
-
-## TODO
-
-Información para procesar de los PMODS:
-
-https://en.wikipedia.org/wiki/Pmod_Interface
+* [Interfaz PMOD (Wikipedia)](https://en.wikipedia.org/wiki/Pmod_Interface)  
