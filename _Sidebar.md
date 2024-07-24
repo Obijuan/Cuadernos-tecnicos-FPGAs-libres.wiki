@@ -18,3 +18,4 @@
 14. [Buses: Medio compartido](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT14:-Buses:-medio-compartido)  
 15. [Memoria Flash SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.15:-Memoria-flash-SPI)  
 16. [Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT)  
+17. [Periféricos PMOD](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT17:-Perif%C3%A9ricos-PMOD)   
