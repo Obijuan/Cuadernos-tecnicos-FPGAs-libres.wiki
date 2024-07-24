@@ -1086,6 +1086,7 @@ En este vídeo de Youtube se muestra su funcionamiento:
 
 Ejemplo de uso del PMOD con 2 displays de 7 segmentos en la Alhambra-II. Se muestran los dígitos `01` en los displays
 
+([Ej-35-Alhambra-II-7Seg.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT17-PMODs/Ejemplos/Ej-35-Alhambra-II-7Seg.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Alhambra-II-08-Ej-35-cto.png)   
 
 Este es el escenario:
