@@ -920,6 +920,7 @@ En esta tabla se resumen los pines de TODOS los PMODs de la BlackIce:
 
 Ejemplo de uso del **PMOD de 8 LEDs** en la BlackIce. Movimiento de un LED desplazándose de izquierda a derecha. La misma secuencia del LED se saca por **TODOS** los PMODS: **PMOD1/2**, **PMOD3/4**, **PMOD5/6**, **PMOD7/8**, **PMOD9/10**, **PMOD11/12**, **PMOD13** y **PMOD14** 
 
+([Ej-28-BlackIce-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT17-PMODs/Ejemplos/Ej-28-BlackIce-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/BlackIce-05-Ej-28-cto.png)  
 
 En este escenario se muestra la BlackIce a la que se le han conectado 2 placas de 8 leds, en el **PMOD1/2** y **PMOD7/8**:
