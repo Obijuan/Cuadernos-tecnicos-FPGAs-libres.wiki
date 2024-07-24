@@ -936,6 +936,7 @@ En este vídeo de Youtube se muestra en acción:
 Ejemplo de uso del **PMOD de 8 switches** y del **PMOD de Test** en la BlackIce. Los Switches se muestran en los LEDs conectados al PMOD5/6.  
 En el PMOD de test, los LEDs L1 y L5 se encienden. Los botones B1,B2 y B3 se conectan a los LEDs L2, L3 y L4 respectivamente
 
+([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT17-PMODs/Ejemplos/Ej-29-BlackIce-Switch-butt-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/BlackIce-07-Ej-29-cto.png)  
 
 Este es el escenario:
