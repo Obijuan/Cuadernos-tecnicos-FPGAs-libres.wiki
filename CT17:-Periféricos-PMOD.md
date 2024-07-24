@@ -1037,6 +1037,8 @@ Este es el aspecto de la placa
 
 Ejemplo de uso del **PMOD de 8 LEDs** en la Alhambra-II. Movimiento de un LED desplazándose de izquierda a derecha
 
+
+([Ej-32-Alhambra-II-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT17-PMODs/Ejemplos/Ej-32-Alhambra-II-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Alhambra-II-01-Ej-32-cto.png)  
 
 Este es el escenario, usando el **Prototipo 1** (acodado):
