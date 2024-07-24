@@ -1059,6 +1059,7 @@ En este vídeo de Youtube se muestra en acción:
 
 En este ejemplo se conecta el PMOD de 8 switches a la Alhamra-II. El estado de los switches de 1 a 8 se muestran en los 8 LEDs integrados de la Alhambra-II
 
+([Ej-33-Alhambra-II-Switches.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT17-PMODs/Ejemplos/Ej-33-Alhambra-II-Switches.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT17-PMODs/Alhambra-II-04-Ej-33-cto.png)  
 
 Este es el escenario. Para hacer las pruebas se han activado los switches 1,2,6,7 y 8, y por tanto se encienden los LEDs 0,1,5,6 y 7:
