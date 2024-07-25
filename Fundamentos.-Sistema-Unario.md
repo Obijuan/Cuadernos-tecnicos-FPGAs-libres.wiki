@@ -1,3 +1,11 @@
+
+
+
+
+
+
+
+-------------------
 # Borrador. Ideas preliminares
 
 * Es la forma más básica de contar
