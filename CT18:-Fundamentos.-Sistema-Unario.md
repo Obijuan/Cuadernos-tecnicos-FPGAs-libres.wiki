@@ -28,8 +28,10 @@ Los números unarios típicamente se escriben en **horizontal**, de **izquierda 
 
 # Operación de contar
 
+El sistema unario es **la forma más básica de contar**
+
 TODO
-* Sistema unario: Es la forma más básica de contar
+* Desarrollar la idea de contar...
 
 ## Usos del sistema unario
 * Cuentas básicas. Ej. Los presos en las cárceles para contar días (Robinson crusoe)
