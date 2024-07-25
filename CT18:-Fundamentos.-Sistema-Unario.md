@@ -36,9 +36,12 @@ Cada caramelo es una marca. Para contarlos basta con cogerlos uno a uno y coloca
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-05.svg)  
 
-Ahora establecemos una correspondencia entre uno-uno entre el objeto físico y una **marca**. Podemos contar los mismos caramelos pero sin tenerlos físicamente. Contamos las **marcas** y sabemos que cada marca representa un caramelo
+Ahora **establecemos una correspondencia uno-uno** entre el **objeto físico** y una **marca**. Podemos contar los mismos caramelos pero sin tenerlos físicamente. Contamos las **marcas** y sabemos que cada marca representa un caramelo
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-06.svg)  
 
 TODO
+* Salto En abstracción. De objeto físico a Marca. Ahora la marca puede representar "cualquier cosa" no sólo un caramelo
 * Contando votos en la pizarra
 * Contando días (Robinson Crusoe, un preso)
 * Cuentas básicas con los dedos. Cada dedo es una marca unaria. Tenemos 10 dedos contamos del 1 al 10 fácilmente, en unario  
