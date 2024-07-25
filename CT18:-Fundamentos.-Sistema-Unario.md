@@ -20,6 +20,9 @@ PERO se puede utilizar cualquier otra marca: **raya vertical**, **cuadrado**, el
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-03.svg)  
 
+Todas las marcas tienen el **mismo peso**, es decir, valen lo mismo con independencia de la posición en la que se encuentren. Su valor representa SIEMPRE **una unidad**. Por ejemplo, en el número unario 🟢️🟢️🟢️🟢️, la primera marca vale 1 (la de la izquierd), lo mismo que la última marca (la de la derech) y lo mismo que el resto de marcas
+
+
 
 -------------------
 # Borrador. Ideas preliminares
