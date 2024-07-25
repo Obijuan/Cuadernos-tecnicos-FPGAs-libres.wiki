@@ -4,6 +4,7 @@
 
 # Contenido
 * [Introducción](#introducci%C3%B3n)  
+* [Operación de contar](#operaci%C3%B3n-de-contar)  
 
 # Introducción
 
