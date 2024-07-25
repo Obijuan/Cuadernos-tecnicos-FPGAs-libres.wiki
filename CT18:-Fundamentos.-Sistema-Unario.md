@@ -31,7 +31,7 @@ Los números unarios típicamente se escriben en **horizontal**, de **izquierda 
 El sistema unario es **la forma más básica de contar**
 
 TODO
-* Desarrollar la idea de contar...
+* Desarrollar la idea de contar... (Cada marca es un Objeto físico)  
 
 ## Usos del sistema unario
 * Cuentas básicas. Ej. Los presos en las cárceles para contar días (Robinson crusoe)
