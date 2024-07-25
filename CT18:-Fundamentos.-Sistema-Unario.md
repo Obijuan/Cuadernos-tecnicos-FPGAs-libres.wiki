@@ -29,15 +29,7 @@ Los números unarios típicamente se escriben en **horizontal**, de **izquierda 
 # Operación de contar
 
 TODO
-
--------------------
-# Borrador. Ideas preliminares
-
-* Es la forma más básica de contar
-* Todas las operaciones aritméticas se pueden hacer en Unario. Esto nos permite comprender fácilmente la naturaleza de los cálculos
-* El sistem unario lo usa Penrose en su libro "La nueva mente del emperador", página 59, para hablar de máquinas de Turing
-* El sistema unario se usa en el mensaje codificado para extraterrestres (["A Beacon in the Galaxy: Updated Arecibo Message for Potential FAST and SETI Projects"](https://arxiv.org/abs/2203.04288))  
-* El inconveniente de los sistemas unarios es que son poco eficientes para números altos. Por ejemplo, para poner el número 2000 hay que colocar dos mil marcas! Por eso usamos sistemas de codificación más eficientes... Pero no es una limitación conceptual
+* Sistema unario: Es la forma más básica de contar
 
 ## Usos del sistema unario
 * Cuentas básicas. Ej. Los presos en las cárceles para contar días (Robinson crusoe)
@@ -47,6 +39,19 @@ TODO
 * Vúmetro: Cada led o nivel es una marca
 * Control del volúmen: Lo mismo
 * Contar eventos. Por ejemplo los contadores mecánicos de personas. El operario hace una pulsación con cada persona que entra. El resultado se muestra luego en decimal, pero la introducción de esos datos es en UNARIO!!
+
+
+
+-------------------
+# Borrador. Ideas preliminares
+
+
+* Todas las operaciones aritméticas se pueden hacer en Unario. Esto nos permite comprender fácilmente la naturaleza de los cálculos
+* El sistem unario lo usa Penrose en su libro "La nueva mente del emperador", página 59, para hablar de máquinas de Turing
+* El sistema unario se usa en el mensaje codificado para extraterrestres (["A Beacon in the Galaxy: Updated Arecibo Message for Potential FAST and SETI Projects"](https://arxiv.org/abs/2203.04288))  
+* El inconveniente de los sistemas unarios es que son poco eficientes para números altos. Por ejemplo, para poner el número 2000 hay que colocar dos mil marcas! Por eso usamos sistemas de codificación más eficientes... Pero no es una limitación conceptual
+
+
 
 ## Circuitos
 
