@@ -34,7 +34,7 @@ El sistema unario es **la forma más básica de contar**. Y también es la más 
 
 Cada caramelo es una marca. Para contarlos basta con cogerlos uno a uno y colocarlos en una línea horizontal. Esa línea es su representación en el sistema unario
 
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-05.svg)  
 
 TODO
 
