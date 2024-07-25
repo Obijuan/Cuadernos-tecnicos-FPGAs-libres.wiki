@@ -25,6 +25,9 @@ Todas las marcas tienen el **mismo peso**, es decir, valen lo mismo con independ
 
 Los números unarios típicamente se escriben en **horizontal**, de **izquierda a derecha**, igual que los números en decimal, pero como las marcas tienen el mismo peso en realidad se pueden escribir al revés. Son **simétricos**. También se podrían escribir en vertical, de arriba a abajo o de abajo a arriba. O en cualquier otra disposición
 
+# Operación de contar
+
+TODO
 
 -------------------
 # Borrador. Ideas preliminares
