@@ -23,12 +23,12 @@ PERO se puede utilizar cualquier otra marca: **raya vertical**, **cuadrado**, el
 
 Todas las marcas tienen el **mismo peso**, es decir, valen lo mismo con independencia de la posición en la que se encuentren. Su valor representa SIEMPRE **una unidad**. Por ejemplo, en el número unario 🟢️🟢️🟢️🟢️, la primera marca vale 1 (la de la izquierda), lo mismo que la última marca (la de la derecha) y lo mismo que el resto de marcas
 
+Los números unarios típicamente se escriben en **horizontal**, de **izquierda a derecha**, igual que los números en decimal, pero como las marcas tienen el mismo peso en realidad se pueden escribir al revés. Son **simétricos**. También se podrían escribir en vertical, de arriba a abajo o de abajo a arriba. O en cualquier otra disposición
 
 
 -------------------
 # Borrador. Ideas preliminares
 
-* Típicamente los escribimos de izquierda a derecha, PERO si lo vemos al revés sería equivalente. Son simétricos porque su peso es siempre 1
 * Es la forma más básica de contar
 * Todas las operaciones aritméticas se pueden hacer en Unario. Esto nos permite comprender fácilmente la naturaleza de los cálculos
 * El sistem unario lo usa Penrose en su libro "La nueva mente del emperador", página 59, para hablar de máquinas de Turing
