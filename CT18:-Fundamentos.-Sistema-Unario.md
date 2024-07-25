@@ -16,7 +16,7 @@ En esta figura se muestra la cuenta de 1 al 5 en Decimal y en Unario, usando com
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-02.svg)  
 
-PERO se puede utilizar cualquier otra marca: **raya vertical**, el número **1**, una **X**, **cuadrados** o **cuentas de un ábaco**
+PERO se puede utilizar cualquier otra marca: **raya vertical**, **cuadrados**, el número **1**, una **X**,  o **cuentas de un ábaco**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-03.svg)  
 
