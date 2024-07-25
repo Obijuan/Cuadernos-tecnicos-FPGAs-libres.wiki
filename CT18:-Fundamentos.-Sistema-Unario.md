@@ -24,15 +24,10 @@ PERO se puede utilizar cualquier otra marca: **raya vertical**, **cuadrado**, el
 -------------------
 # Borrador. Ideas preliminares
 
-* Es la forma más básica de contar
-* Todas las operaciones aritméticas se pueden hacer en Unario. Esto nos permite comprender fácilmente la naturaleza de los cálculos
 * Todas las marcas tienen el mismo peso (1)
 * Típicamente los escribimos de izquierda a derecha, PERO si lo vemos al revés sería equivalente. Son simétricos porque su peso es siempre 1
-* Como marcas usaremos asteriscos (*), Xs ó caracteres unicode: 🟩️, 🟢️
-* Ejemplos:
-  * Número 1: 🟢️
-  * Número 2: 🟢️🟢️
-  * Número 3: 🟢️🟢️🟢️
+* Es la forma más básica de contar
+* Todas las operaciones aritméticas se pueden hacer en Unario. Esto nos permite comprender fácilmente la naturaleza de los cálculos
 * El sistem unario lo usa Penrose en su libro "La nueva mente del emperador", página 59, para hablar de máquinas de Turing
 * El sistema unario se usa en el mensaje codificado para extraterrestres (["A Beacon in the Galaxy: Updated Arecibo Message for Potential FAST and SETI Projects"](https://arxiv.org/abs/2203.04288))  
 * El inconveniente de los sistemas unarios es que son poco eficientes para números altos. Por ejemplo, para poner el número 2000 hay que colocar dos mil marcas! Por eso usamos sistemas de codificación más eficientes... Pero no es una limitación conceptual
@@ -57,5 +52,8 @@ PERO se puede utilizar cualquier otra marca: **raya vertical**, **cuadrado**, el
 * Conversión Unario-binario
 * Conversión Binario-unario
 
+## Almacen
+
+* Marca:  🟩️
 
 
