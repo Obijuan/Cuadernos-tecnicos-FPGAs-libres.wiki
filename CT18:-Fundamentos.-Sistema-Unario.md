@@ -31,6 +31,10 @@ Los números unarios típicamente se escriben en **horizontal**, de **izquierda 
 El sistema unario es **la forma más básica de contar**
 
 TODO
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-04.svg)  
+
+
 * Desarrollar la idea de contar... (Cada marca es un Objeto físico)  
 
 ## Usos del sistema unario
@@ -70,4 +74,7 @@ TODO
 
 * Marca:  🟩️
 
+# Enlaces
+
+* De Emoji One, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=37427761
 
