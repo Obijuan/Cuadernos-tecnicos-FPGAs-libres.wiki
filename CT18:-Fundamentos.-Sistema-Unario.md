@@ -8,7 +8,7 @@
 
 La electrónica digital se entiende muy bien si descendemos a los fundamentos. Una vez entendidos estos fundamentos pasamos a su optimización: crear circuitos más complejos usando menos recursos
 
-Los circuitos digitales trabajan con números. Con la tecnología actual, estos números se representan en el sitema binario, donde tenemos dígitos que toman sólo 2 valores: 0 y 1.  PERO existe un sistema de representación todavía más fundamental. Más básico. Es el sistema unario. En este sistema sólo se utiliza un único símbolo, que denominamos **marca**
+Los circuitos digitales trabajan con **números**. Con la tecnología actual, estos números se representan en el **sitema binario**, donde tenemos dígitos que toman sólo 2 valores: **0** y **1**.  PERO existe un sistema de representación todavía más fundamental. Más básico. Es el **sistema unario**. En este sistema sólo se utiliza **un único símbolo**, que denominamos **marca**
 
 
 
