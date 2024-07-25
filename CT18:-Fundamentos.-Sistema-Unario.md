@@ -37,11 +37,12 @@ Cada caramelo es una marca. Para contarlos basta con cogerlos uno a uno y coloca
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-05.svg)  
 
 TODO
-
+* Contando votos en la pizarra
+* Contando días (Robinson Crusoe, un preso)
+* Cuentas básicas con los dedos. Cada dedo es una marca unaria. Tenemos 10 dedos contamos del 1 al 10 fácilmente, en unario  
 
 ## Usos del sistema unario
-* Cuentas básicas. Ej. Los presos en las cárceles para contar días (Robinson crusoe)
-* Cuentas básicas con los dedos. Cada dedo es una marca unaria. Tenemos 10 dedos contamos del 1 al 10 fácilmente, en unario
+
 * Batería del móvil: "Me quedan 3 rayas". Cada raya es una marca
 * Barras de progreso: Es en realidad un sistema unario!
 * Vúmetro: Cada led o nivel es una marca
