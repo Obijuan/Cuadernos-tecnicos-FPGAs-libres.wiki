@@ -28,11 +28,15 @@ Los números unarios típicamente se escriben en **horizontal**, de **izquierda 
 
 # Operación de contar
 
-El sistema unario es **la forma más básica de contar**
-
-TODO
+El sistema unario es **la forma más básica de contar**. Y también es la más natural. No es necesario saber escribir, ni practicar, ni tener conocimientos avanzados... En el mundo real las marcas son **Objetos** físicos. Así, por ejemplo, imaginemos que un niño tiene unos cuantos caramelos
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-04.svg)  
+
+Cada caramelo es una marca. Para contarlos basta con cogerlos uno a uno y colocarlos en una línea horizontal. Esa línea es su representación en el sistema unario
+
+
+
+TODO
 
 
 * Desarrollar la idea de contar... (Cada marca es un Objeto físico)  
