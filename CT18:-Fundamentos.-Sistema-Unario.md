@@ -28,7 +28,6 @@ Todas las marcas tienen el **mismo peso**, es decir, valen lo mismo con independ
 -------------------
 # Borrador. Ideas preliminares
 
-* Todas las marcas tienen el mismo peso (1)
 * Típicamente los escribimos de izquierda a derecha, PERO si lo vemos al revés sería equivalente. Son simétricos porque su peso es siempre 1
 * Es la forma más básica de contar
 * Todas las operaciones aritméticas se pueden hacer en Unario. Esto nos permite comprender fácilmente la naturaleza de los cálculos
