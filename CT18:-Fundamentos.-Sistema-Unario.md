@@ -36,6 +36,8 @@ Cada caramelo es una marca. Para contarlos basta con cogerlos uno a uno y coloca
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-05.svg)  
 
+Ahora establecemos una correspondencia entre uno-uno entre el objeto físico y una **marca**. Podemos contar los mismos caramelos pero sin tenerlos físicamente. Contamos las **marcas** y sabemos que cada marca representa un caramelo
+
 TODO
 * Contando votos en la pizarra
 * Contando días (Robinson Crusoe, un preso)
