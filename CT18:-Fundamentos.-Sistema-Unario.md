@@ -39,8 +39,6 @@ Cada caramelo es una marca. Para contarlos basta con cogerlos uno a uno y coloca
 TODO
 
 
-* Desarrollar la idea de contar... (Cada marca es un Objeto físico)  
-
 ## Usos del sistema unario
 * Cuentas básicas. Ej. Los presos en las cárceles para contar días (Robinson crusoe)
 * Cuentas básicas con los dedos. Cada dedo es una marca unaria. Tenemos 10 dedos contamos del 1 al 10 fácilmente, en unario
