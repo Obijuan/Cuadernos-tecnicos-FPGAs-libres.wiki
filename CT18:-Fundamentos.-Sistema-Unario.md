@@ -8,7 +8,7 @@
 
 La **electrónica digital** se entiende muy bien si descendemos a los **fundamentos**. Una vez entendidos estos fundamentos se puede pasar la siguiente fase: su optimización, para crear circuitos más complejos usando menos recursos. Pero esto NO es el objetivo de este cuaderno. Empezaremos primero por **entender los fundamentos**
 
-(TODO: Dibujo: fundamentos)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-01.svg)    
 
 Los **circuitos digitales** trabajan con **números**. Con la tecnología actual, estos números se representan en el **sitema binario**, donde tenemos dígitos que toman sólo 2 valores: **0** y **1**.  PERO existe un sistema de representación todavía más fundamental. Más básico. Es el **sistema unario**. En este sistema sólo se utiliza **un único símbolo**, que denominamos **marca**
 
