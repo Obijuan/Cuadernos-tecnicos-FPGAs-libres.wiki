@@ -12,6 +12,11 @@ La **electrónica digital** se entiende muy bien si descendemos a los **fundamen
 
 Los **circuitos digitales** trabajan con **números**. Con la tecnología actual, estos números se representan en el **sitema binario**, donde tenemos dígitos que toman sólo 2 valores: **0** y **1**.  PERO existe un sistema de representación todavía más fundamental. Más básico. Es el **sistema unario**. En este sistema sólo se utiliza **un único símbolo**, que denominamos **marca**
 
+En esta figura se muestra la cuenta de 1 al 5 en Decimal y en Unario, usando como marca un círculo verde 🟢️
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-02.svg)  
+
+
 
 
 
@@ -20,7 +25,6 @@ Los **circuitos digitales** trabajan con **números**. Con la tecnología actual
 
 * Es la forma más básica de contar
 * Todas las operaciones aritméticas se pueden hacer en Unario. Esto nos permite comprender fácilmente la naturaleza de los cálculos
-* Los elementos usados se llaman marcas
 * Todas las marcas tienen el mismo peso (1)
 * Típicamente los escribimos de izquierda a derecha, PERO si lo vemos al revés sería equivalente. Son simétricos porque su peso es siempre 1
 * Como marcas usaremos asteriscos (*), Xs ó caracteres unicode: 🟩️, 🟢️
