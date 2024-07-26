@@ -75,9 +75,10 @@ Vamos a pensar en el ejemplo de **contar pasajeros de un avión**, que ya están
 
 El resultado de la cuenta, obviamente, NO se muestra en Unario, sino en decimal. Pero **la manera de contar es UNARIA**: un click por cada pasajero (Todos los click valen la unidad)
 
-El sistema unario tiene **una propiedad** muy interesante: Su **longitud crece** con el número. Es decir, que cada número **es más largo** que el anterior. Esto es debido a que todas las marcas valen lo mismo: la unidad. Y esta propiedad hace que sea muy fácil **comparar los números unarios** y determinar cuál es mayor: el más largo. Esto se aprovecha para expresar cosas como la **capacidad de la batería** de nuestro **teléfono móvil**
+El sistema unario tiene **una propiedad** muy interesante: Su **longitud crece** con el número. Es decir, que cada número **es más largo** que el anterior. Esto es debido a que todas las marcas valen lo mismo: la unidad. Y esta propiedad hace que sea muy fácil **comparar los números unarios** y determinar cuál es mayor: el más largo. Esto se aprovecha para expresar cosas como la **capacidad de la batería** de nuestro **teléfono móvil**. Cada rectángulo representa una marca
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-02-bateria.svg)  
+
 
 
 TODO
