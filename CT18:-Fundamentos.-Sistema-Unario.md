@@ -50,8 +50,14 @@ Por ejemplo, el **sistema Unario** todos lo hemos usado en el colegio para la el
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-08.svg)  
 
+Otro uso muy típico, que se ve en el cine, es la **cuenta de los días** de un preso en la cárcel, o de un **naúfrago** en la pared de una gruta en una isla desierta (Robinson Crusoe)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-09.svg)  
+
+En estas cuetas es habitual **agrupar las marcas en grupos de 5**, de las cuales una de las marcas se pone en diagonal para indicar que ese grupo de 5 días está completo. Da igual si las marcas son diferentes, ya que todas tienen **el mismo peso**: valen lo mismo: **la unidad**. Es indiferente si unas se escriben con orientaciones diferentes. Sigue siendo un **sistema unario**
+
+
 TODO
-* Contando días (Robinson Crusoe, un preso)
 * Cuentas básicas con los dedos. Cada dedo es una marca unaria. Tenemos 10 dedos contamos del 1 al 10 fácilmente, en unario  
 
 ## Usos del sistema unario
