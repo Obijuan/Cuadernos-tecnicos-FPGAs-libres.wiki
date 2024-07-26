@@ -67,6 +67,14 @@ Por último, una curiosidad. El sistema de numeración **Romano** NO es UNARIO, 
 
 # Otros usos del sistema unario  
 
+El **sistema Unario** lo utilizamos más de lo que creemos. Está entre nosotros, pero no nos damos cuenta, o no nos hemos parado a pensar sobre ello
+
+
+TODO 
+(Contador mecánico)  
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-01-cont-mecanico.svg)  
+
 TODO
 * Contar eventos. Por ejemplo los contadores mecánicos de personas. El operario hace una pulsación con cada persona que entra. El resultado se muestra luego en decimal, pero la introducción de esos datos es en UNARIO!!
 * Batería del móvil: "Me quedan 3 rayas". Cada raya es una marca
@@ -74,13 +82,14 @@ TODO
 * Control del volúmen: Lo mismo
 * Barras de progreso: Es en realidad un sistema unario!
 
+* El sistem unario lo usa Penrose en su libro "La nueva mente del emperador", página 59, para hablar de máquinas de Turing
+* El sistema unario se usa en el mensaje codificado para extraterrestres (["A Beacon in the Galaxy: Updated Arecibo Message for Potential FAST and SETI Projects"](https://arxiv.org/abs/2203.04288))  
+
 -------------------
 # Borrador. Ideas preliminares
 
 
 * Todas las operaciones aritméticas se pueden hacer en Unario. Esto nos permite comprender fácilmente la naturaleza de los cálculos
-* El sistem unario lo usa Penrose en su libro "La nueva mente del emperador", página 59, para hablar de máquinas de Turing
-* El sistema unario se usa en el mensaje codificado para extraterrestres (["A Beacon in the Galaxy: Updated Arecibo Message for Potential FAST and SETI Projects"](https://arxiv.org/abs/2203.04288))  
 * El inconveniente de los sistemas unarios es que son poco eficientes para números altos. Por ejemplo, para poner el número 2000 hay que colocar dos mil marcas! Por eso usamos sistemas de codificación más eficientes... Pero no es una limitación conceptual
 
 
