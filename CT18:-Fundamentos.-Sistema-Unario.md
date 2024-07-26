@@ -63,11 +63,9 @@ Otro ejemplo de uso del **sistema Unario**, que hemos usado todos alguna vez, es
 
 Como tenemos 10 dedos, con este sistema podemos contar fácilmente hasta 10
 
-## Otros usos del sistema unario  
+# Otros usos del sistema unario  
 
 TODO
-
-## Usos del sistema unario
 
 * Batería del móvil: "Me quedan 3 rayas". Cada raya es una marca
 * Barras de progreso: Es en realidad un sistema unario!
