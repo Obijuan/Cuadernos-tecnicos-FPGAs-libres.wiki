@@ -44,6 +44,10 @@ Esto representa un **salto en la abstracción**. En vez de caramelos físicos, e
 
 Si además de los caramelos, ahora quiere contar las monedas que tiene en su hucha, usará también esas marcas. Esos números unarios, con sus marcas, pueden representar infinitas cosas. El sistema de numeración unario, que nace de lo físico, pase a ser algo más potente y abstracto que permite **contar** cualquier otra cosa
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-07.svg)  
+
+
+
 TODO
 * Contando votos en la pizarra
 * Contando días (Robinson Crusoe, un preso)
