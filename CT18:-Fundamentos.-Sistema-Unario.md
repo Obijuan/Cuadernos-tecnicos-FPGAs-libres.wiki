@@ -79,10 +79,12 @@ El sistema unario tiene **una propiedad** muy interesante: Su **longitud crece**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-02-bateria.svg)  
 
+Esta misma idea también la vemos para expresar la **cobertura** de la **wifi** y de los **datos**, también en los teléfonos móviles:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-03-wifi.svg)  
 
 TODO
-* Batería del móvil: "Me quedan 3 rayas". Cada raya es una marca
+
 * Vúmetro: Cada led o nivel es una marca
 * Control del volúmen: Lo mismo
 * Barras de progreso: Es en realidad un sistema unario!
