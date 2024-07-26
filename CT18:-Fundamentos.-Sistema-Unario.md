@@ -63,17 +63,16 @@ Otro ejemplo de uso del **sistema Unario**, que hemos usado todos alguna vez, es
 
 Como tenemos 10 dedos, con este sistema podemos contar fácilmente hasta 10
 
+Por último, una curiosidad. El sistema de numeración **Romano** NO es UNARIO, pero sí es una evolución a partir de él. La representación de los números 1, 2 y 3 se hace en UNARIO, usando el símbolo **I**: I, II, III. ¡Es una cuenta unaria!
+
 # Otros usos del sistema unario  
 
 TODO
-
+* Contar eventos. Por ejemplo los contadores mecánicos de personas. El operario hace una pulsación con cada persona que entra. El resultado se muestra luego en decimal, pero la introducción de esos datos es en UNARIO!!
 * Batería del móvil: "Me quedan 3 rayas". Cada raya es una marca
-* Barras de progreso: Es en realidad un sistema unario!
 * Vúmetro: Cada led o nivel es una marca
 * Control del volúmen: Lo mismo
-* Contar eventos. Por ejemplo los contadores mecánicos de personas. El operario hace una pulsación con cada persona que entra. El resultado se muestra luego en decimal, pero la introducción de esos datos es en UNARIO!!
-
-
+* Barras de progreso: Es en realidad un sistema unario!
 
 -------------------
 # Borrador. Ideas preliminares
