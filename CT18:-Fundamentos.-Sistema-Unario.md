@@ -54,7 +54,7 @@ Otro uso muy típico, que se ve en el cine, es la **cuenta de los días** de un 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-09.svg)  
 
-En estas cuetas es habitual **agrupar las marcas en grupos de 5**, de las cuales una de las marcas se pone en diagonal para indicar que ese grupo de 5 días está completo. Da igual si las marcas son diferentes, ya que todas tienen **el mismo peso**: valen lo mismo: **la unidad**. Es indiferente si unas se escriben con orientaciones diferentes. Sigue siendo un **sistema unario**
+En estas cuetas es habitual **agrupar las marcas en grupos de 5**, de las cuales una de las marcas se pone **en diagonal** para indicar que ese grupo de 5 días está completo. Da igual si las marcas son diferentes, ya que todas tienen **el mismo peso**: valen lo mismo: **la unidad**. Es indiferente si unas se escriben con orientaciones diferentes. Sigue siendo un **sistema unario**
 
 
 TODO
