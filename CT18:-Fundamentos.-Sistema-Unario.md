@@ -5,6 +5,7 @@
 # Contenido
 * [Introducción](#introducci%C3%B3n)  
 * [Operación de contar](#operaci%C3%B3n-de-contar)  
+* [Otros usos del sistema Unario](#otros-usos-del-sistema-unario)  
 
 # Introducción
 
