@@ -83,10 +83,12 @@ Esta misma idea también la vemos para expresar la **cobertura** de la **wifi** 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-03-wifi.svg)  
 
+Los **vúmetros** son dispositivos que indican **el nivel de una señal de audio** en unidades de volumen. También se conocen como **indicadores de volumen**. Los vúmetros digitales expresan el volumen en el **sistema UNARIO**. En este dibujo se muestra un vúmetro que tiene 12 canales. Por cada canal se usan 14 marcas para expresar el nivel de volúmen
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-04-vumetro.svg)  
+
 TODO
 
-* Vúmetro: Cada led o nivel es una marca
-* Control del volúmen: Lo mismo
 * Barras de progreso: Es en realidad un sistema unario!
 
 * El sistem unario lo usa Penrose en su libro "La nueva mente del emperador", página 59, para hablar de máquinas de Turing
