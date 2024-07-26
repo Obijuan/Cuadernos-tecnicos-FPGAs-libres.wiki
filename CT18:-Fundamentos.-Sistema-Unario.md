@@ -58,7 +58,7 @@ En estas cuetas es habitual **agrupar las marcas en grupos de 5**, de las cuales
 
 Otro ejemplo de uso del **sistema Unario**, que hemos usado todos alguna vez, es **contar con los dedos**. En este caso los dedos son las marcas de nuestro sistema unario. En esta imagen se muestra una mano que ha contado hasta 3: tiene 3 dedos estirados. Representa el número unario 🟢️🟢️🟢️
 
-(Mano contando 3)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-10.svg)  
 
 
 TODO
