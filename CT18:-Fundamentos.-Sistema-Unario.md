@@ -87,5 +87,6 @@ TODO
 
 # Enlaces
 
-* De Emoji One, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=37427761
+* Imagen de los caramelos. De Emoji One, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=37427761
+* Imagen del Euro. By frankes (Openclipart - worksheet 1 euro coloured, CC0, https://commons.wikimedia.org/w/index.php?curid=127251514
 
