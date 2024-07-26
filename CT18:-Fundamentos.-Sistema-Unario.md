@@ -56,13 +56,15 @@ Otro uso muy típico, que se ve en el cine, es la **cuenta de los días** de un 
 
 En estas cuetas es habitual **agrupar las marcas en grupos de 5**, de las cuales una de las marcas se pone **en diagonal** para indicar que ese grupo de 5 días está completo. Da igual si las marcas son diferentes, ya que todas tienen **el mismo peso**: valen lo mismo: **la unidad**. Es indiferente si unas se escriben con orientaciones diferentes. Sigue siendo un **sistema unario**
 
-Otro ejemplo de uso del **sistema Unario**, que hemos usado todos alguna vez, es **contar con los dedos**. En este caso los dedos son las marcas de nuestro sistema unario. En esta imagen se muestra una mano que ha contado hasta 3: tiene 3 dedos estirados. Representa el número unario 🟢️🟢️🟢️
+Otro ejemplo de uso del **sistema Unario**, que hemos usado todos alguna vez, es **contar con los dedos**. En este caso los dedos son las **marcas** de nuestro sistema unario. En esta imagen se muestra una mano que cuenta hasta 3. Al final tiene 3 dedos estirados. Representa el número unario 🟢️🟢️🟢️
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-10.svg)  
 
+Como tenemos 10 dedos, con este sistema podemos contar fácilmente hasta 10
+
+## Otros usos del sistema unario  
 
 TODO
-* Cuentas básicas con los dedos. Cada dedo es una marca unaria. Tenemos 10 dedos contamos del 1 al 10 fácilmente, en unario  
 
 ## Usos del sistema unario
 
