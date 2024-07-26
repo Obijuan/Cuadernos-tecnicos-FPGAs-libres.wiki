@@ -46,7 +46,7 @@ Si además de los caramelos, ahora quiere contar **las monedas** que tiene en su
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-07.svg)  
 
-Por ejemplo, el sistema Unario todos lo hemos usado en el colegio para la elección de delegados. Se anotan en una pizarra los nombres de los candidatos y se van colocando **barras verticales** (Marcas) por cada uno de los **votos**. El que más marcas tenga es el que más votos tienen y por tanto será nombrado delegado
+Por ejemplo, el **sistema Unario** todos lo hemos usado en el colegio para la elección de delegados. Se anotan en una pizarra los nombres de los candidatos y se van colocando **barras verticales** (Marcas) por cada uno de los **votos**. El que más marcas tenga es el que más votos tienen y por tanto será nombrado delegado
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-08.svg)  
 
