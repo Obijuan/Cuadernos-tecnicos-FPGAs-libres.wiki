@@ -40,8 +40,11 @@ Ahora **establecemos una correspondencia uno-uno** entre el **objeto físico** y
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-06.svg)  
 
+Esto representa un **salto en la abstracción**. En vez de caramelos físicos, el niño ahora tiene unas marcas para representarlos. Esto le permite anotarlo en su cuaderno, o en un lugar físico diferente de donde están los caramelos. Pero esta abstracción es más potenten, porque las marcas ya no sólo representan estos caramelos, sino que pueden representar **cualquier otro objeto físico**
+
+Si además de los caramelos, ahora quiere contar las monedas que tiene en su hucha, usará también esas marcas. Esos números unarios, con sus marcas, pueden representar infinitas cosas. El sistema de numeración unario, que nace de lo físico, pase a ser algo más potente y abstracto que permite **contar** cualquier otra cosa
+
 TODO
-* Salto En abstracción. De objeto físico a Marca. Ahora la marca puede representar "cualquier cosa" no sólo un caramelo
 * Contando votos en la pizarra
 * Contando días (Robinson Crusoe, un preso)
 * Cuentas básicas con los dedos. Cada dedo es una marca unaria. Tenemos 10 dedos contamos del 1 al 10 fácilmente, en unario  
