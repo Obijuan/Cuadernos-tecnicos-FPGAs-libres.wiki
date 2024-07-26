@@ -69,14 +69,15 @@ Por último, una curiosidad. El sistema de numeración **Romano** NO es UNARIO, 
 
 El **sistema Unario** lo utilizamos más de lo que creemos. Está entre nosotros, pero no nos damos cuenta, o no nos hemos parado a pensar sobre ello
 
-
-TODO 
-(Contador mecánico)  
+Vamos a pensar en el ejemplo de **contar pasajeros de un avión**, que ya están sentados. Para contarlos y dejar un **registro**, podríamos tener una hoja en la que vayamos poniendo una marca (cruz, check, raya...) por cada pasajero. Esto sería una cuenta en Unario. En vez de eso, en muchas líneas aéreas utilizan **contadores mecánicos**. La azafata se va desplazando por el pasillo y va pulsando un botón por cada pasajero. Así, la marca es el **click** que hace el aparato
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-01-cont-mecanico.svg)  
 
+El resultado de la cuenta, obviamente, no se muestra en Unario, sino en decimal. Pero la manera de contar es UNARIA: un click por cada pasajero (Todos los click valen la unidad)
+
+
+
 TODO
-* Contar eventos. Por ejemplo los contadores mecánicos de personas. El operario hace una pulsación con cada persona que entra. El resultado se muestra luego en decimal, pero la introducción de esos datos es en UNARIO!!
 * Batería del móvil: "Me quedan 3 rayas". Cada raya es una marca
 * Vúmetro: Cada led o nivel es una marca
 * Control del volúmen: Lo mismo
