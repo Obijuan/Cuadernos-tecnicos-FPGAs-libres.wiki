@@ -73,7 +73,7 @@ Vamos a pensar en el ejemplo de **contar pasajeros de un avión**, que ya están
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-01-cont-mecanico.svg)  
 
-El resultado de la cuenta, obviamente, no se muestra en Unario, sino en decimal. Pero la manera de contar es UNARIA: un click por cada pasajero (Todos los click valen la unidad)
+El resultado de la cuenta, obviamente, no se muestra en Unario, sino en decimal. Pero **la manera de contar es UNARIA**: un click por cada pasajero (Todos los click valen la unidad)
 
 
 
