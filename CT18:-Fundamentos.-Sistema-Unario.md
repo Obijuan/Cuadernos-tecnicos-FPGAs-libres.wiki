@@ -116,6 +116,10 @@ Más adelante indica que: *"Por supuesto, la representación del número n simpl
 
 Más adelante trataremos este tema
 
+# Definiciones
+
+TODO
+
 -------------------
 # Borrador. Ideas preliminares
 
