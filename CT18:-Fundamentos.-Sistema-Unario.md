@@ -6,6 +6,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Contando en unario](#contando-en-unario)  
 * [Otros usos del sistema Unario](#otros-usos-del-sistema-unario)  
+* [Definiciones](#definiciones)  
 
 # Introducción
 
