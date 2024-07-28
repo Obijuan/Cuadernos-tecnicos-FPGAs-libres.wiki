@@ -119,6 +119,16 @@ Más adelante trataremos este tema
 
 # Definiciones
 
+Hay tres conceptos que nos interesa conocer: **Tamaño**, **Posición** y **Alineamiento**
+
+Primero los veremos para el **sistema binario** porque lo conocemos muy bien, y luego lo aplicaremos al unario
+
+El **tamaño** de los números binarios se define en **bits**. Cada bit es uno de los dígitos del número. Así, por ejemplo, estos números tienen todos un tamaño de 4 bits: **0000**, **0110**, **1111**... Dado un número binario de n bits, puede representar en total **2 elevado a n** valores. Para el caso de 4 bits, serán 16 valores, desde el 0 hasta el 15
+
+En esta figura se muestra el **número 3** usando **4 bits** (Su tamaño es 4 bits)
+
+(Dibujo)  
+
 TODO
 
 * Mostar estos conceptos primero en binario, que es más conocido
