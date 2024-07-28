@@ -27,7 +27,7 @@ Todas las marcas tienen el **mismo peso**, es decir, valen lo mismo con independ
 
 Los números unarios típicamente se escriben en **horizontal**, de **izquierda a derecha**, igual que los números en decimal, pero como las marcas tienen el mismo peso en realidad se pueden escribir al revés. Son **simétricos**. También se podrían escribir en vertical, de arriba a abajo o de abajo a arriba. O en cualquier otra disposición
 
-# Operación de contar
+# Contando
 
 El sistema unario es **la forma más básica de contar**. Y también es la más natural. No es necesario saber escribir, ni practicar, ni tener conocimientos avanzados... En el mundo real las marcas son **Objetos** físicos. Así, por ejemplo, imaginemos que un niño tiene unos cuantos caramelos
 
@@ -114,6 +114,7 @@ Penrose primero describe la codificación de los números, y más adelante nos e
 
 Más adelante indica que: *"Por supuesto, la representación del número n simplemente como n puntos resulta muy poco eficaz cuando intervienen números muy grandes, razón por la que normalmente utilizamos una notación más compata como lo es la notación estándar (decimal). Sin embargo aquí no estamos demasiado interesados por la eficacia de las operaciones o las notaiones"*
 
+Más adelante trataremos este tema
 
 -------------------
 # Borrador. Ideas preliminares
