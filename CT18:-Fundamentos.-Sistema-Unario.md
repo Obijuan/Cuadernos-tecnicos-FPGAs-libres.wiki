@@ -107,9 +107,6 @@ En esta imagen se muestran todos los símbolos (Como curiosidd se muestra tambi�
 
 TODO
 
-* El sistema unario se usa en el mensaje codificado para extraterrestres ()  
-
-
 * El sistem unario lo usa Penrose en su libro "La nueva mente del emperador", página 59, para hablar de máquinas de Turing
 
 -------------------
