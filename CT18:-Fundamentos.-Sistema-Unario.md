@@ -95,6 +95,11 @@ Un uso peculiar del **sistema unario** es el empleado en el **mensaje para comun
 
 Este es el aspecto del mensaje que propone enviar para comunicarnos con los extraterrestres que pudiera haber en nuestra galaxia:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-06-seti.svg)  
+
+Se **definen unos símbolos** para codificar números en el sistema decimal, y con ellos expresar **números primeros** y operaciones matemáticas  
+Para introducir estos símbolos se utiliza el **sistema unario**. Las **marcas** son **cuadrados pequeños**, que se apilan formando dos líneas de 5 cuadros, en una matriz de 5x2 cuadrados
+
 (Dibujo)  
 
 (Dibujo de la parte del sistema unario)  
