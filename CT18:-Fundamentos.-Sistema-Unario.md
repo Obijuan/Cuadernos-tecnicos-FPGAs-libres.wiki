@@ -104,7 +104,10 @@ En esta imagen se muestran todos los símbolos (Como curiosidd se muestra tambi�
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-07-seti-2.svg)  
 
+TODO
 
+El **sistema unario** lo utiliza el matemático **Roger Penrose** en su famoso libro **La nueva mente del emperador** para explicarnos los fundamentos de la computación y las máquinas de Turing. Citando textualmente: "Por supuesto, la representación del número n simplemente como n puntos resulta muy poco eficaz cuando intervienen números muy grandes, razón por la que normalmente utilizamos una notación más compata como lo es la notación estándar (decimal). Sin embargo aquí no estamos demasiado interesados por la eficacia de las operaciones o las notaiones. Más bien estamos interesados en la cuestión de acerca  de qué operaciones pueden realizarse en principio algorítmicamente. Lo que es algorítmico si utilizamos una notación para los números es también algorítmico si utilizamos las otra. La única diferenia reside en el detalle y la complicación de los casos" (Pag 59). Más adelante añade: "Este primitivo sistema de numeración se llama sistema unario""
+(Pag 69)
 TODO
 
 * El sistem unario lo usa Penrose en su libro "La nueva mente del emperador", página 59, para hablar de máquinas de Turing
