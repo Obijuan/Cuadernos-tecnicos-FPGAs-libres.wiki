@@ -91,12 +91,20 @@ Las **barras de progreso** tienen su base también en el sistema unario. Crecen 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-05-barra-progreso.svg)  
 
+Un uso peculiar del **sistema unario** es el empleado en el **mensaje para comunicarnos con inteligencias extraterrestres**, publicado en el artículo científico: ["A Beacon in the Galaxy: Updated Arecibo Message for Potential FAST and SETI Projects"](https://arxiv.org/abs/2203.04288)
 
+Este es el aspecto del mensaje que propone enviar para comunicarnos con los extraterrestres que pudiera haber en nuestra galaxia:
+
+(Dibujo)  
+
+(Dibujo de la parte del sistema unario)  
 
 TODO
 
+* El sistema unario se usa en el mensaje codificado para extraterrestres ()  
+
+
 * El sistem unario lo usa Penrose en su libro "La nueva mente del emperador", página 59, para hablar de máquinas de Turing
-* El sistema unario se usa en el mensaje codificado para extraterrestres (["A Beacon in the Galaxy: Updated Arecibo Message for Potential FAST and SETI Projects"](https://arxiv.org/abs/2203.04288))  
 
 -------------------
 # Borrador. Ideas preliminares
