@@ -4,7 +4,7 @@
 
 # Contenido
 * [Introducción](#introducci%C3%B3n)  
-* [Contando](#contando)  
+* [Contando en unario](#contando-en-unario)  
 * [Otros usos del sistema Unario](#otros-usos-del-sistema-unario)  
 
 # Introducción
