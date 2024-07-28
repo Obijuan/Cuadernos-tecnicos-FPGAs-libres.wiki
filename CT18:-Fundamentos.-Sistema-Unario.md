@@ -104,13 +104,16 @@ En esta imagen se muestran todos los símbolos (Como curiosidd se muestra tambi�
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-07-seti-2.svg)  
 
-TODO
+El **sistema unario** lo utiliza el matemático **Roger Penrose** en su famoso libro **La nueva mente del emperador** para explicarnos los fundamentos de la computación y las máquinas de Turing (Capítulo 2: Algoritmos y máquinas de Turing. Pag. 56). Utiliza el ejemplo de una máquina de Turing que es capaz de calcular el máximo común divisor de dos números, usando el algoritmo de Euclides. Esta máquina sólo usa los símbolos **1** y **0** para la cinta. Los números se introducen en el **sistema Unario**, usando como marcas el símbolo **1**. El símbolo **0** se utiliza como separador entre ambos números (Y su significado es: no hay marca)
 
-El **sistema unario** lo utiliza el matemático **Roger Penrose** en su famoso libro **La nueva mente del emperador** para explicarnos los fundamentos de la computación y las máquinas de Turing. Citando textualmente: "Por supuesto, la representación del número n simplemente como n puntos resulta muy poco eficaz cuando intervienen números muy grandes, razón por la que normalmente utilizamos una notación más compata como lo es la notación estándar (decimal). Sin embargo aquí no estamos demasiado interesados por la eficacia de las operaciones o las notaiones. Más bien estamos interesados en la cuestión de acerca  de qué operaciones pueden realizarse en principio algorítmicamente. Lo que es algorítmico si utilizamos una notación para los números es también algorítmico si utilizamos las otra. La única diferenia reside en el detalle y la complicación de los casos" (Pag 59). Más adelante añade: "Este primitivo sistema de numeración se llama sistema unario""
-(Pag 69)
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-08-turing.svg)  
 
-* El sistem unario lo usa Penrose en su libro "La nueva mente del emperador", página 59, para hablar de máquinas de Turing
+Tras finalizar la máquina, se obtiene el resultado en la cinta también en Unario. El resultado es 2, por lo que aparece codificado en Unario en la cinta como **11**
+
+Penrose primero describe la codificación de los números, y más adelante nos explica que "*Este primitivo sistema de numeración se llama sistema unario*". El objetivo es profundizar en los fundamentos de la computación. Justifica el utilizar el sistema unario de la siguiente manera: "*...estamos interesados en la cuestión de acerca  de qué operaciones pueden realizarse en principio algorítmicamente. Lo que es algorítmico si utilizamos una notación para los números es también algorítmico si utilizamos las otra. La única diferenia reside en el detalle y la complicación de los casos*". Es decir, que el usar un sistema unario o decimal, **NO afecta** a la parte algorítmica
+
+Más adelante indica que: *"Por supuesto, la representación del número n simplemente como n puntos resulta muy poco eficaz cuando intervienen números muy grandes, razón por la que normalmente utilizamos una notación más compata como lo es la notación estándar (decimal). Sin embargo aquí no estamos demasiado interesados por la eficacia de las operaciones o las notaiones"*
+
 
 -------------------
 # Borrador. Ideas preliminares
