@@ -100,9 +100,10 @@ Este es el aspecto del mensaje que propone enviar para comunicarnos con los extr
 Se **definen unos símbolos** para codificar números en el sistema decimal, y con ellos expresar **números primeros** y operaciones matemáticas  
 Para introducir estos símbolos se utiliza el **sistema unario**. Las **marcas** son **cuadrados pequeños**, que se apilan formando dos líneas de 5 cuadros, en una matriz de 5x2 cuadrados
 
-(Dibujo)  
+En esta imagen se muestran todos los símbolos (Como curiosidd se muestra también el símbolo igual, que aparece mucho en el mensaje original)
 
-(Dibujo de la parte del sistema unario)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-07-seti-2.svg)  
+
 
 TODO
 
