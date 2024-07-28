@@ -112,13 +112,26 @@ Tras finalizar la máquina, se obtiene el resultado en la cinta también en Unar
 
 Penrose primero describe la codificación de los números, y más adelante nos explica que "*Este primitivo sistema de numeración se llama sistema unario*". El objetivo es profundizar en los fundamentos de la computación. Justifica el utilizar el sistema unario de la siguiente manera: "*...estamos interesados en la cuestión de acerca  de qué operaciones pueden realizarse en principio algorítmicamente. Lo que es algorítmico si utilizamos una notación para los números es también algorítmico si utilizamos las otra. La única diferenia reside en el detalle y la complicación de los casos*". Es decir, que el usar un sistema unario o decimal, **NO afecta** a la parte algorítmica
 
-Más adelante indica que: *"Por supuesto, la representación del número n simplemente como n puntos resulta muy poco eficaz cuando intervienen números muy grandes, razón por la que normalmente utilizamos una notación más compata como lo es la notación estándar (decimal). Sin embargo aquí no estamos demasiado interesados por la eficacia de las operaciones o las notaiones"*
+Más adelante indica que: *"Por supuesto, la representación del número n simplemente como n puntos resulta muy poco eficaz cuando intervienen números muy grandes, razón por la que normalmente utilizamos una notación más compata como lo es la notación estándar (decimal). Sin embargo aquí no estamos demasiado interesados por la eficacia de las operaciones o las notaciones"*
 
 Más adelante trataremos este tema
 
 # Definiciones
 
 TODO
+
+* Mostar estos conceptos primero en binario, que es más conocido
+  * Tamaño
+  * Posicion
+  * Alineamiento
+* Mostrar los conceptos para el caso del unario
+  * En Binario los números están alineados a la derecha siempre. Los ceros de relleno se ponen en la izquierda. No se pueden poner en la derecha porque el peso varía!!!
+  * En unario se pueden alinear a la izquierda o a la derecha. Normalmente los dibujamos alineados a la izquierda. Pero trabajaremos con ellos también alineados a la derecha, por similitud con el sistema binario
+
+# Circuitos
+* Constantes en Unario
+  * Ej 1: Numero unario de 4 marcas, alineado a la izquierda, en los LEDs. Mediante marcas discretas: 111 (En realidad es 1110)
+  * Ej 2: Mismo número pero utilizando los bloques genéricos...
 
 -------------------
 # Borrador. Ideas preliminares
@@ -131,8 +144,7 @@ TODO
 
 ## Circuitos
 
-* Ejemplo 1: Mostrar un número unario de 4 bits en los LEDs
-* Ejemplo 2: Contador unario
+* Ejemplo: Contador unario
 * Hacer cosas cuando hayan ocurrido x eventos
 * Ábaco
 * LED parpadeante sgún llegan eventos
