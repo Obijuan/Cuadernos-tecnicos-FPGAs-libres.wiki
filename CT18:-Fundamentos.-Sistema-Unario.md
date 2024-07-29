@@ -133,6 +133,19 @@ Cada bit ocupa una **posición**. Estas posiciones se numeran desde **la derecha
 
 El sistema binario es **posicional**. Esto significa que los bits tienen un valor diferente, según la posición que ocupa. En el ejemplo del número 3, el bit **d0** tiene un peso de 1, el bit **d1** un peso de 2. Por eso, si añadimos 0s en la derecha, **el número cambia** (No se puede hacer). Si añadimos ceros por la izquierda, el valor no cambia. Esto nos lleva al concepto de **alineación**. En el sistema binario diremos que los bits están **alineados a la derecha**. Indicando que el bit **d0** está SIEMPRE en la derecha, con un peso de 1
 
+Ahora veremos estos conceptos para **el sistema Unario**. El **tamaño** nos indica **la cantidad máxima de marcas** que tiene el número. Recordamos que sólo hay una marca: **1**. Pero, como el sistema unario lo vamos a utilizar en circuitos digitales, donde todo se implementa mediante bits (0s y 1s), usaremos el **0** para indicar **ausencia de marca**. Así, lo siguiente son números de 4 marcas: **0000**, **1000**, **1100**, **1111**...
+
+Un número de n marcas puede representar en total n+1 números, desde el 0 hasta el n (el 0 es la ausencia de marcas)
+En esta figura se muestra un ejemplo de representanción del número 3, usando un sistema unario de tamaño 4 marcas  
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/definiciones-2.svg)  
+
+Las **posiciones** de las marcas las numeramos **igual que en el sistema binario**: La marca de la dercha es la **d0**, mientras que la de la izquierda (en el ejemplo de tamaño 4) es la **d3**. Sin embargo, en el sistema unario TODAS LAS MARCAS valen 0, por lo que es indiferente si añadimos ceros por la izquierda o por la derecha: el número NO cambia
+
+Esto hace que tengamos **dos posibilidades** para representar los números unarios: comenzar por la **izquierda** o comenzar por la **derecha**. Típicamente, cuando escribimos los Unarios en un papel o una pizarra, lo hacemos comenzando por la izquierda (Decimos que el número está alineado a la izquierda). Pero Lo podríamos hacer empezando por la derecha, igual que en el sistema binario
+
+
+
 (Dibujo)  
 
 TODO
