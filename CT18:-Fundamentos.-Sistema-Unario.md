@@ -144,19 +144,9 @@ Las **posiciones** de las marcas las numeramos **igual que en el sistema binario
 
 Esto hace que tengamos **dos posibilidades** para representar los números unarios: comenzar por la **izquierda** o comenzar por la **derecha**. Típicamente, cuando escribimos los Unarios en un papel o una pizarra, lo hacemos comenzando por la izquierda (Decimos que el número está alineado a la izquierda). Pero Lo podríamos hacer empezando por la derecha, igual que en el sistema binario
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/definiciones-3.svg)  
 
-
-(Dibujo)  
-
-TODO
-
-* Mostar estos conceptos primero en binario, que es más conocido
-  * Tamaño
-  * Posicion
-  * Alineamiento
-* Mostrar los conceptos para el caso del unario
-  * En Binario los números están alineados a la derecha siempre. Los ceros de relleno se ponen en la izquierda. No se pueden poner en la derecha porque el peso varía!!!
-  * En unario se pueden alinear a la izquierda o a la derecha. Normalmente los dibujamos alineados a la izquierda. Pero trabajaremos con ellos también alineados a la derecha, por similitud con el sistema binario
+En este ejemplo de 5 marcas vemos que los números alineados a la izquierda tienen un `1` en la posición de la izquierda `d4` (descartando el 0), mientras que los números alineados a la derecha tienen un `1` en la posición `d0` (descartando también el 0)
 
 # Circuitos
 * Constantes en Unario
