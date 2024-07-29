@@ -159,8 +159,15 @@ Comenzamos a construir circuitos para trabajar con **números unarios** desde lo
 
 ## Ejemplo 1: Número constante. Alineación izquierda
 
-Ej. Numero de 4 marcas, alineado a la izquierda en los LEDs
+En este ejemplo se muestra el **número 3**, usando un **sistema unario de 4 marcas**, con **alineación a la izquierda**, en los LEDs de la placa AP-LED8
 
+Lo hacemos usando los bloques constantes de un bit **1**, conectándolos directamente a los LEDs. La marca de la izquierda está en la posición `d3`, y se saca por el LED izquierdo (conectado al pin D7 de la Alhambra-II). La marca de la derecha está en la posición `d0`, y se saca por el LED conectado al pin D4
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ej-01-cte.png)  
+
+Este es el resultado:
+
+(Imagen)  
 
 
 
