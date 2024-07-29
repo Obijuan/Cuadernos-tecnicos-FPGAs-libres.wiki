@@ -169,6 +169,12 @@ El resultado lo vemos en este **escenario**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-02-Ej-01-escenario.svg)  
 
+## Ejemplo 2: Número constante. Alineación izquierda. Bus
+
+TODO
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-03-Ej-02-cto.png)  
+
 TODO
 
 # Circuitos
