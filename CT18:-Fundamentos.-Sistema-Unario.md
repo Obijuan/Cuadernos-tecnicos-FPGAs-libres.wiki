@@ -127,6 +127,12 @@ El **tamaño** de los números binarios se define en **bits**. Cada bit es uno d
 
 En esta figura se muestra el **número 3** usando **4 bits** (Su tamaño es 4 bits)
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/definiciones-1.svg)  
+
+Cada bit ocupa una **posición**. Estas posiciones se numeran desde **la derecha** comenzando por 0. Así, el dígito **d0** es el que está más a la derecha, y en este ejemplo, el dígito **d3** el que está más a la izquierda
+
+El sistema binario es **posicional**. Esto significa que los bits tienen un valor diferente, según la posición que ocupa. En el ejemplo del número 3, el bit **d0** tiene un peso de 1, el bit **d1** un peso de 2. Por eso, si añadimos 0s en la derecha, **el número cambia** (No se puede hacer). Si añadimos ceros por la izquierda, el valor no cambia. Esto nos lleva al concepto de **alineación**. En el sistema binario diremos que los bits están **alineados a la derecha**. Indicando que el bit **d0** está SIEMPRE en la derecha, con un peso de 1
+
 (Dibujo)  
 
 TODO
