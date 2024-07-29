@@ -167,13 +167,12 @@ Lo hacemos usando los bloques constantes de un bit **1**, conectándolos directa
 
 El resultado lo vemos en este **escenario**:
 
-(Imagen)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-02-Ej-01-escenario.svg)  
 
-
+TODO
 
 # Circuitos
 * Constantes en Unario
-  * Ej 1: Numero unario de 4 marcas, alineado a la izquierda, en los LEDs. Mediante marcas discretas: 111 (En realidad es 1110)
   * Ej 2: Mismo número pero utilizando los bloques genéricos...
 
 -------------------
