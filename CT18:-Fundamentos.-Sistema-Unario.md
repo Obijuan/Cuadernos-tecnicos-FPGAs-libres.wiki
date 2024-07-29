@@ -7,6 +7,7 @@
 * [Contando en unario](#contando-en-unario)  
 * [Otros usos del sistema Unario](#otros-usos-del-sistema-unario)  
 * [Definiciones](#definiciones)  
+* [Números constantes](#n%C3%BAmeros-constantes)  
 
 # Introducción
 
