@@ -8,6 +8,7 @@
 * [Otros usos del sistema Unario](#otros-usos-del-sistema-unario)  
 * [Definiciones](#definiciones)  
 * [Números constantes](#n%C3%BAmeros-constantes)  
+  * [Ejemplo 1: Número constante. Alineación izquierda](#ejemplo-1-n%C3%BAmero-constante-alineaci%C3%B3n-izquierda)  
 
 # Introducción
 
