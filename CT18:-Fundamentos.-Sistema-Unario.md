@@ -154,6 +154,13 @@ En este ejemplo de 5 marcas vemos que los números alineados a la izquierda tien
 
 TODO
 
+Comenzamos a construir circuitos para trabajar con números unarios desde lo más básico: con números constantes de tamaño fijo
+
+Ej. Numero de 4 marcas, alineado a la izquierda en los LEDs
+
+
+
+
 # Circuitos
 * Constantes en Unario
   * Ej 1: Numero unario de 4 marcas, alineado a la izquierda, en los LEDs. Mediante marcas discretas: 111 (En realidad es 1110)
