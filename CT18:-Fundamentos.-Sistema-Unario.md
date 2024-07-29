@@ -172,7 +172,7 @@ El resultado lo vemos en este **escenario**:
 
 ## Ejemplo 2: Número constante. Alineación izquierda. Bus
 
-Se muestra el número 2, usando un tamaño de 4 marcas y alineación izquierda. La diferencia con el ejemplo anterior es que se usa un **BUS** para llevar el número a los LEDs
+Se muestra el número 2, usando un tamaño de 4 marcas y alineación izquierda. La diferencia con el ejemplo anterior es que se usa un **BUS** para llevar el número a los LEDs. La marca de la posición `d0` se lleva por el bit de menos peso del bus, y la posición `d3` por el bit de mayor peso. **Siempre** que trabajemos con buses **se usará esta disposición**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-03-Ej-02-cto.png)  
 
