@@ -185,6 +185,12 @@ Este es el resultado:
 Para trabajar con constantes unarias **es más cómodo** utilizar **bloques constantes**, que nos sacan directamente un **BUS** con la constante en cuestión, en vez de tener que construirlo nosotros usando bloques Join, como hemos visto en el ejemplo 2
 
 TODO
+
+Hay dos formas de hacerlo:
+* Bloque constante (colección iceK): Usando notación binaria
+* Bloque Unario constante (colección iceUnary)
+
+
 ## Ejemplo 3: Número constante. Block Ku
 
 TODO
