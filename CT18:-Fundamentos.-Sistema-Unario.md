@@ -10,6 +10,7 @@
 * [Números constantes](#n%C3%BAmeros-constantes)  
   * [Ejemplo 1: Número constante. Alineación izquierda](#ejemplo-1-n%C3%BAmero-constante-alineaci%C3%B3n-izquierda)  
   * [Ejemplo 2: Número constante. Alineación izquiera. Bus](#ejemplo-2-n%C3%BAmero-constante-alineaci%C3%B3n-izquierda-bus)  
+  * [Ejemplo 3: Número constante. Bloque Ku](#ejemplo-3-n%C3%BAmero-constante-block-ku)  
 
 # Introducción
 
