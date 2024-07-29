@@ -148,6 +148,11 @@ Esto hace que tengamos **dos posibilidades** para representar los números unari
 
 En este ejemplo de 5 marcas vemos que los números alineados a la izquierda tienen un `1` en la posición de la izquierda `d4` (descartando el 0), mientras que los números alineados a la derecha tienen un `1` en la posición `d0` (descartando también el 0)
 
+
+# Números constantes
+
+TODO
+
 # Circuitos
 * Constantes en Unario
   * Ej 1: Numero unario de 4 marcas, alineado a la izquierda, en los LEDs. Mediante marcas discretas: 111 (En realidad es 1110)
