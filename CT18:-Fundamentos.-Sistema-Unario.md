@@ -180,6 +180,8 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-04-Ej-02-escenario.svg)  
 
+## Ejemplo 3: Número constante. Block Ku
+
 TODO
 
 # Circuitos
