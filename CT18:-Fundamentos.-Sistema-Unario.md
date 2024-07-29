@@ -154,7 +154,9 @@ En este ejemplo de 5 marcas vemos que los números alineados a la izquierda tien
 
 TODO
 
-Comenzamos a construir circuitos para trabajar con números unarios desde lo más básico: con números constantes de tamaño fijo
+Comenzamos a construir circuitos para trabajar con **números unarios** desde lo más básico: con **números constantes de tamaño fijo**
+
+## Ejemplo 1: Número constante. Alineación izquierda
 
 Ej. Numero de 4 marcas, alineado a la izquierda en los LEDs
 
