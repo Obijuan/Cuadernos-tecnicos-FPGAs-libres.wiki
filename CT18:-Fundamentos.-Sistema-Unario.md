@@ -178,7 +178,7 @@ Se muestra el número 2, usando un tamaño de 4 marcas y alineación izquierda. 
 
 Este es el resultado:
 
-(Foto)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-04-Ej-02-escenario.svg)  
 
 TODO
 
