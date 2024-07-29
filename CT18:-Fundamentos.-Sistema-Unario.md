@@ -172,9 +172,13 @@ El resultado lo vemos en este **escenario**:
 
 ## Ejemplo 2: Número constante. Alineación izquierda. Bus
 
-TODO
+Se muestra el número 2, usando un tamaño de 4 marcas y alineación izquierda. La diferencia con el ejemplo anterior es que se usa un **BUS** para llevar el número a los LEDs
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-03-Ej-02-cto.png)  
+
+Este es el resultado:
+
+(Foto)  
 
 TODO
 
