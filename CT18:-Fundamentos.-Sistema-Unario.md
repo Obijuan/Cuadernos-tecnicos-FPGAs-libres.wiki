@@ -13,7 +13,7 @@
   * [Bloques constantes](#bloques-constantes)  
     * [Bloques k](#bloques-k)  
     * [Bloques ku](#bloques-ku)  
-  * [Ejemplo 3: Número constante. Bloque Ku](#ejemplo-3-n%C3%BAmero-constante-block-ku)  
+  * [Ejemplo 3: Número constante. Bloque Ku](#ejemplo-3-n%C3%BAmero-constante-bloque-ku)  
 
 # Introducción
 
