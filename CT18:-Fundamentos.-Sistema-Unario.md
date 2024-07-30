@@ -193,10 +193,10 @@ Tenemos dos formas de expresar constantes unarias: usando **bloques k** o **bloq
 
 La primera forma es usando las **constantes genéricas** (bloques k) de la colección [iceK](https://github.com/FPGAwars/iceK/wiki#generic-constants). En Verilog NO hay una manera de expresar números en Unario explícitamente, por lo que hay que utilizar la **notación binaria**: `'b`. Por ejemplo, para expresar el número unario `111` de tamaño 4 marcas hay que usar esta notación: `'b111`. También se puede expresar el tamaño como prefijo: `4'b111`
 
+### Bloques ku
+
 TODO
 
-Hay dos formas de hacerlo:
-* Bloque constante (colección iceK): Usando notación binaria
 * Bloque Unario constante (colección iceUnary)
 
 
