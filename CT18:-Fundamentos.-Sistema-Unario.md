@@ -229,9 +229,11 @@ El número obtenido del bloque constante **ku** está alineado a la derecha. Par
 
 Este es el **resultado**:
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-09-Ej-04-escenario.svg)  
 
 # Contando
+
+TODO
 
 -------------------
 # Borrador. Ideas preliminares
