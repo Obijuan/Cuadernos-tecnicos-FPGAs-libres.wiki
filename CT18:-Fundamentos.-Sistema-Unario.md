@@ -212,7 +212,9 @@ Ambos bloques **consumen** exactamente **los mismos recursos**
 
 Se muestra el número unario `111` de tamaño de **4 marcas** en los LEDs de menor peso de la placa AP-LED8, alineado a la derecha, utilizando el bloque **ku**
 
-(Circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-06-Ej-03-cto.png)  
+
+Y este es el **resultado**:
 
 (Foto)  
 
