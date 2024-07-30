@@ -255,10 +255,11 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/4y9bcoM9kEg/0.jpg)](https://www.youtube.com/watch?v=4y9bcoM9kEg)  
 
+## Ejemplo 6: Secuencia de dos números de 4 marcas
 
 TODO
 
-* Secuencia de dos números de 4 marcas (11 - 1111)
+* Se muestran alternativamente los números unarios  11 - 1111
 
 # Contando
 
