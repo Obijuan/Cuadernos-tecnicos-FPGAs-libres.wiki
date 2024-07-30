@@ -184,6 +184,10 @@ Este es el resultado:
 
 Para trabajar con constantes unarias **es más cómodo** utilizar **bloques constantes**, que nos sacan directamente un **BUS** con la constante en cuestión, en vez de tener que construirlo nosotros usando bloques Join, como hemos visto en el ejemplo 2
 
+Tenemos dos formas de expresar constantes unarias: usando **bloques k** o **bloques ku**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-05-bloques.png)  
+
 TODO
 
 Hay dos formas de hacerlo:
