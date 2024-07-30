@@ -15,6 +15,7 @@
     * [Bloques ku](#bloques-ku)  
   * [Ejemplo 3: Número constante. Bloque Ku](#ejemplo-3-n%C3%BAmero-constante-bloque-ku)  
   * [Ejemplo 4: Dos números constantes](#ejemplo-4-dos-n%C3%BAmero-constantes)  
+* [Contando](#contando)  
 
 # Introducción
 
