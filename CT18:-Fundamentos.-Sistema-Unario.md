@@ -218,7 +218,11 @@ Y este es el **resultado**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-07-Ej-03-escenario.svg)  
 
+## Ejemplo 4: Dos Número constantes
+
 TODO
+
+# Contando
 
 -------------------
 # Borrador. Ideas preliminares
