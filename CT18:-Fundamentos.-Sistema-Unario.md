@@ -242,6 +242,8 @@ El siguiente paso es utilizar **números en unario variables**, es decir, con la
 
 Aunque se pueden crear registros específicos en unario, nosotros utilizaremos los **registros estándar** de la colección [iceRegs](https://github.com/FPGAwars/iceRegs/wiki). Para **almacenar** un **número unario de tamaño `n` marcas**, necesitamos un **registro de `n` bits**
 
+## Ejemplo 5: Almacenando un número de 4 marcas
+
 TODO  
 
 * Almacenando un número de 4 marcas (0 - 111)
