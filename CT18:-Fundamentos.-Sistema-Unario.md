@@ -236,7 +236,16 @@ Este es el **resultado**:
 
 # Números variables
 
+Los **números unarios** que hemos visto hasta ahora son **fijos**: Es decir, no cambian con el tiempo. **Siempre tienen el mismo valor**. Esto es interesante para aprender sobre el sistema unario
+
+El siguiente paso es utilizar **números en unario variables**, es decir, con la capacidad de cambiar con el tiempo. En electrónica digital esto lo realizamos con **registros**. Da igual si el número está expresado en unario o binario, lo que necesitamos es un **elemento que permita almacenarlo**, y que este valor almacenado **se pueda sustituir por otro**
+
+Aunque se pueden crear registros específicos en unario, nosotros utilizaremos los **registros estándar** de la colección [iceRegs](https://github.com/FPGAwars/iceRegs/wiki). Para **almacenar** un **número unario de tamaño `n` marcas**, necesitamos un **registro de `n` bits**
+
 TODO  
+
+* Almacenando un número de 4 marcas (0 - 111)
+* Secuencia de dos números de 4 marcas (11 - 1111)
 
 # Contando
 
