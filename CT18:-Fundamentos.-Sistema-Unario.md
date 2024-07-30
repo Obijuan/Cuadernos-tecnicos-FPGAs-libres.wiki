@@ -245,9 +245,18 @@ Aunque se pueden crear registros específicos en unario, nosotros utilizaremos l
 
 ## Ejemplo 5: Almacenando un número de 4 marcas
 
-TODO  
+Se usa un registro de 4 bits para almacenar un número unario de 4 marcas. Inicialmente está almacenado el número 0 (ninguna marca). Al apretar el pulsador `sw1` se captura el número unario `111` en el registro. Este número proviene del bloque constante ku, por lo que está **alineado a la derecha**. La salida del registro se muestra en los 4 LEDs de menor peso de la placa **AP-LED8**
 
-* Almacenando un número de 4 marcas (0 - 111)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-01-Ej-5-cto.png)  
+
+El resultado es que inicialmente los LEDs están apagado, y al apretar el pulsador se muestra el número `111` en los LEDs. El registro ha cambiado de `0000` a `0111`. ¡Ya tenemos nuestro primero número unario variable!
+
+En este **vídeo de Youtube** vemos el funcionamiento:
+
+
+
+TODO
+
 * Secuencia de dos números de 4 marcas (11 - 1111)
 
 # Contando
