@@ -196,11 +196,15 @@ La primera forma es usando las **constantes genéricas** (bloques k) de la colec
 
 El número obtenido en el bus está **alineado a la derecha**: La primera marca es la situada en la derecha (posición `d0`)
 
+El **inconveniente** de usar **bloques k** es que **la notación es ambigua**: no se sabe si el número está en unario o en binario. Hay que indicarlo explícitamente con comentarios
+
 ### Bloques ku
 
 La otra forma es utilizar los **bloques ku** de la colección [iceUnary](https://github.com/FPGAwars/iceUnary). El **número unario** a expresar hay que meterlo **entre comillas** (`""`), ya que en verilog no hay una manera explícita para indicar notación unaria. Por ejemplo, para expresar el número `111` hay que ponerlo de esta manera: `"111"`
 
 El número obtenido en el bus está **alineado a la derecha**: La primera marca es la situada en la derecha (posición `d0`)
+
+La **ventaja** de este bloque es que se indica explícitamente que el número es unario, y así **NO hay ambigüedad en los circuitos**
 
 ## Ejemplo 3: Número constante. Bloque Ku
 
