@@ -206,6 +206,8 @@ El número obtenido en el bus está **alineado a la derecha**: La primera marca 
 
 La **ventaja** de este bloque es que se indica explícitamente que el número es unario, y así **NO hay ambigüedad en los circuitos**
 
+Ambos bloques **consumen** exactamente **los mismos recursos**
+
 ## Ejemplo 3: Número constante. Bloque Ku
 
 Se muestra el número unario `111` de tamaño de **4 marcas** en los LEDs de menor peso de la placa AP-LED8, alineado a la derecha, utilizando el bloque **ku**
