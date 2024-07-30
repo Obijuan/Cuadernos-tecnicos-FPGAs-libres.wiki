@@ -253,7 +253,7 @@ El resultado es que inicialmente los LEDs están apagado, y al apretar el pulsad
 
 En este **vídeo de Youtube** vemos el funcionamiento:
 
-
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
 TODO
 
