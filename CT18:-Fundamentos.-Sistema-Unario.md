@@ -221,6 +221,14 @@ Y este es el **resultado**:
 
 ## Ejemplo 4: Dos Número constantes
 
+Se muestra el número unario `111` de 4 marcas de tamaño, dos veces. En los 4 LEDs de la derecha se muestra el número **alineado a la derecha**, y en los 4 LEDs de mayor peso se muestra **alineado a la izquierda**
+
+El número obtenido del bloque constante **ku** está alineado a la derecha. Para obtener el correspondiente **alineado a la izquierda** se utiliza el **bloque reversal** de la colección [iceWires](https://github.com/FPGAwars/iceWires/wiki#reversal-reversing-the-bits-of-a-bus)  
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-08-Ej-04-cto.png)  
+
+Este es el **resultado**:
+
 TODO
 
 # Contando
