@@ -262,6 +262,13 @@ TODO
 
 * Se muestran alternativamente los números unarios  11 - 1111
 
+(Dibujo circuito)  
+
+En este **vídeo de Youtube** vemos el funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
+
 # Contando
 
 TODO
