@@ -184,9 +184,13 @@ Este es el resultado:
 
 Para trabajar con constantes unarias **es más cómodo** utilizar **bloques constantes**, que nos sacan directamente un **BUS** con la constante en cuestión, en vez de tener que construirlo nosotros usando bloques Join, como hemos visto en el ejemplo 2
 
-Tenemos dos formas de expresar constantes unarias: usando **bloques k** o **bloques ku**
+Tenemos dos formas de expresar constantes unarias: usando **bloques k** o **bloques ku**. En esta imagen se muestra el número unario `111` expresado con estos dos bloques, de tamaño de 4 marcas. En ambos casos el **número unario** está SIEMPRE **alineado a la derecha** (como lo números en binario)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-05-bloques.png)  
+
+### Bloques k
+
+La primera forma es usando las **constantes genéricas** (bloques k) de la colección [iceK](https://github.com/FPGAwars/iceK/wiki#generic-constants). En Verilog NO hay una manera de expresar números en Unario explícitamente, por lo que hay que utilizar la **notación binaria**: `'b`. Por ejemplo, para expresar el número unario `111` de tamaño 4 marcas hay que usar esta notación: `'b111`. También se puede expresar el tamaño como prefijo: `4'b111`
 
 TODO
 
