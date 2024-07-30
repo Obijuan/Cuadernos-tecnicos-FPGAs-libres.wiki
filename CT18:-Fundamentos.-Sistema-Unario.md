@@ -236,6 +236,12 @@ Este es el **resultado**:
 
 TODO
 
+* Contador unario de 1 marca (Discreto)  
+* Contador unario de 2 marcas (Discreto)  
+* Contador unario de 4 marcas (Registro)  
+* Contador unario de 4 marcas. Derecha (Registro)
+* Dos contadores unarios de 4 marcas (izquierda y derecha)  
+
 -------------------
 # Borrador. Ideas preliminares
 
@@ -245,7 +251,6 @@ TODO
 
 ## Circuitos
 
-* Ejemplo: Contador unario
 * Hacer cosas cuando hayan ocurrido x eventos
 * Ábaco
 * LED parpadeante sgún llegan eventos
