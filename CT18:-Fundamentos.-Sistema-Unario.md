@@ -232,6 +232,10 @@ Este es el **resultado**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-09-Ej-04-escenario.svg)  
 
+# Números variables
+
+TODO  
+
 # Contando
 
 TODO
