@@ -355,7 +355,8 @@ En este ejemplo se tiene un **contador de 4 marcas** que se incrementa cada segu
 
 En este video de Youtube se muestra su funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/GHxcvpzE4Yg/0.jpg)](https://www.youtube.com/watch?v=GHxcvpzE4Yg)  
+
 
 -------------------
 # Borrador. Ideas preliminares
