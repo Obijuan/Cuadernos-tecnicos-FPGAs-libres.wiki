@@ -307,6 +307,7 @@ En este vídeo de Youtube lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/C2-Q8XJJUSE/0.jpg)](https://www.youtube.com/watch?v=C2-Q8XJJUSE)  
 
+## Ejemplo 9: Contador unario de 3 marcas
 
 TODO
 * Contador unario de 4 marcas (Registro)  
