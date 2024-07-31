@@ -322,11 +322,11 @@ El funcionamiento es exactamente el mismo que si usásemos biestables D, y consu
 
 [![Click to see the youtube video](http://img.youtube.com/vi/dDDxDiF3XTI/0.jpg)](https://www.youtube.com/watch?v=dDDxDiF3XTI)  
 
+## Ejemplo 10: Contador unario de 3 marcas. Alineación derecha
 
 TODO
-* Contador unario de 4 marcas (Registro)  
-* Contador unario de 4 marcas. Derecha (Registro)
-* Dos contadores unarios de 4 marcas (izquierda y derecha)  
+* Contador unario de 4 marcas: Segundero
+* Dos contadores unarios de 4 marcas (izquierda y derecha). Usando reversal
 
 -------------------
 # Borrador. Ideas preliminares
@@ -343,6 +343,7 @@ TODO
 * LED parpadeante usando ciclos del sistema
 * Conversión Unario-binario
 * Conversión Binario-unario
+* Codificación one-hot
 
 ## Almacen
 
