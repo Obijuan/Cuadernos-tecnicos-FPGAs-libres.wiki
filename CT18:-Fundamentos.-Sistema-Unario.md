@@ -326,6 +326,9 @@ El funcionamiento es exactamente el mismo que si usásemos biestables D, y consu
 ## Ejemplo 10: Contador unario de 3 marcas. Alineación derecha
 
 TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-06-Ej-10-cto.png)  
+
+TODO
 * Contador unario de 4 marcas: Segundero
 * Dos contadores unarios de 4 marcas (izquierda y derecha). Usando reversal
 
