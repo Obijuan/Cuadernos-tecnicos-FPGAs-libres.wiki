@@ -292,9 +292,11 @@ En este **video de youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/wAhVbtIXtl4/0.jpg)](https://www.youtube.com/watch?v=wAhVbtIXtl4)  
 
-TODO
+## Ejemplo 8: Contador unario de 2 marcas
 
-* Contador unario de 2 marcas (Discreto)  
+
+
+TODO
 * Contador unario de 4 marcas (Registro)  
 * Contador unario de 4 marcas. Derecha (Registro)
 * Dos contadores unarios de 4 marcas (izquierda y derecha)  
