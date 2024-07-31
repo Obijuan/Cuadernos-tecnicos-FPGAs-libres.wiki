@@ -258,13 +258,9 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 ## Ejemplo 6: Secuencia de dos números de 4 marcas
 
-TODO
+En un registro de 4 bits se almacenan, alternativamente, los valores unarios `11` y `1111`, y se muestran en los LEDs. El resultado es que se muestra una secuencia de dos valores en los LEDs, que cambian cada segundo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-02-Ej-6-cto.png)  
-
-* Se muestran alternativamente los números unarios  11 - 1111
-
-(Dibujo circuito)  
 
 En este **vídeo de Youtube** vemos el funcionamiento:
 
