@@ -305,7 +305,7 @@ Parimos del estado inicial, en el que los LEDs están apagados. Al apretar el pu
 
 En este vídeo de Youtube lo vemos en funcionamiento: 
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/C2-Q8XJJUSE/0.jpg)](https://www.youtube.com/watch?v=C2-Q8XJJUSE)  
 
 
 TODO
