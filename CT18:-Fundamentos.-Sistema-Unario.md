@@ -295,6 +295,17 @@ En este **video de youtube** vemos el funcionamiento:
 
 ## Ejemplo 8: Contador unario de 2 marcas
 
+Ampliamos el contador anterior para utilizar un número unario de 2 marcas. El contador empieza en 0 y cuenta `1` y `11`. Al llegar a su valor máximo ya no se incrementa más. El evento que contamos es, igual que en el ejemplo anterior, la pulsación del botón `SW1`
+
+Si nos fijamos en cómo se hace la cuenta unaria, esta **operación de incremento** en una unidad no es más que poner a `1` el siguiente biestable. Es decir, que basta con **añadir un biestable D** por la derecha al contador de 1 marca, conectado al biestable anterior. Un **contador de 2 marcas** lo constuimos conectando **en cascada** 2 biestables D. El biestable de la izquierda lo conectamos a la marca constante `1`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-04-Ej-8-cto.png)  
+
+Parimos del estado inicial, en el que los LEDs están apagados. Al apretar el pulsador una vez el contador pasa a valer `1`. Con la segunda pulsación cambia a `11`. Sucesivas pulsaciones no tienen efecto, ya que se ha alcanzado el valor máximo
+
+En este vídeo de Youtube lo vemos en funcionamiento: 
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
 
 TODO
