@@ -260,6 +260,8 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-02-Ej-6-cto.png)  
+
 * Se muestran alternativamente los números unarios  11 - 1111
 
 (Dibujo circuito)  
