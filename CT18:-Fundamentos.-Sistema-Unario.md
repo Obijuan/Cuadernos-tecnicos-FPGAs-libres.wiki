@@ -310,8 +310,17 @@ En este vídeo de Youtube lo vemos en funcionamiento:
 
 ## Ejemplo 9: Contador unario de 3 marcas
 
-TODO
+En vez de utilizar **biestables D discretos encadenados**, los circuitos se simplifican si utilizamos los **registros de desplazamiento** a la derecha (SR) de la colección [iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki)
+
+Para implementar un **contador unario de 3 marcas** utilizamos un **Registro de desplazamiento a la derecha de 3 bits**. La salida en paralelo de este registro es la que sacamos por los LEDs
+
+El pulsador `SW1` lo conectamos a su entrada de `shift`, para realizar el desplazamiento que se añada la siguiente marca
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-05-Ej-9-cto.png)  
+
+El funcionamiento es exactamente el mismo que si usásemos biestables D, y consume los mismos recursos, pero ahora está más simplificado. En este Vídeo de Youtubue se muestra su funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
 TODO
 * Contador unario de 4 marcas (Registro)  
