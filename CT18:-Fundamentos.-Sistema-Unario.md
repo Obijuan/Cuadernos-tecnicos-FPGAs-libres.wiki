@@ -19,7 +19,7 @@
   * [Ejemplo 5: Almacenando un número de 4 marcas](#ejemplo-5-almacenando-un-n%C3%BAmero-de-4-marcas)  
   * [Ejemplo 6: Secuencia de dos números de 4 marcas](#ejemplo-6-secuencia-de-dos-n%C3%BAmeros-de-4-marcas)  
 * [Contando](#contando)  
-
+  * [Ejemplo 7: Contador unario de 1 marca](#ejemplo-7-contador-unario-de-1-marca)  
 
 # Introducción
 
