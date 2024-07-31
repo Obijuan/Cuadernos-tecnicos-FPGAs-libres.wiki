@@ -325,8 +325,13 @@ El funcionamiento es exactamente el mismo que si usásemos biestables D, y consu
 
 ## Ejemplo 10: Contador unario de 3 marcas. Alineación derecha
 
-TODO
+Para tener un contador unario **alineado a la derecha**, una opción es utilizar el bloque **reversal** de la colección icewires, que ya conocemos. Pero otra posibilidad es utilizar **un Registro de desplazamiento a la izquierda**. Este ejemplo es un contador unario de 3 marcas, alineado a la derecha, que se incrementa al apretar el pulsador `SW1`
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-06-Ej-10-cto.png)  
+
+En este vídeo de Youtube se muestar el funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
 TODO
 * Contador unario de 4 marcas: Segundero
