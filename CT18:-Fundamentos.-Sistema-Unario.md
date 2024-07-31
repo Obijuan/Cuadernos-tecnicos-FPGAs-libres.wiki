@@ -349,8 +349,13 @@ Al observar su funcionamiento se aprecia que en realidad es una **barra de progr
 
 ## Ejemplo 12: Dos contadores unarios de 4 marcas con alineación izquierda y derecha
 
-TODO
-* Dos contadores unarios de 4 marcas (izquierda y derecha). Usando reversal
+En este ejemplo se tiene un **contador de 4 marcas** que se incrementa cada segundo. En los LEDs se muestran dos contadores: uno alineado a la izquierda y otro a la derecha. Para obtener la alineación a la derecha se utiliza el bloque **reversal**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Contador-02-Ej-12-cto.png)  
+
+En este video de Youtube se muestra su funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
 -------------------
 # Borrador. Ideas preliminares
