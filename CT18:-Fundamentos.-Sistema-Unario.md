@@ -24,6 +24,7 @@
   * [Ejemplo 9: Contador unario de 3 marcas](#ejemplo-9-contador-unario-de-3-marcas)  
   * [Ejemplo 10: Contador unario de 3 marcas. Alineación derecha](#ejemplo-10-contador-unario-de-3-marcas-alineaci%C3%B3n-derecha)   
   * [Ejemplo 11: Contador unario de 4 marcas. Segundero](#ejemplo-11-contador-unario-de-4-marcas-segundero)  
+  * [Ejemplo 12: Dos contadores unarios de 4 marcas con alineación izquierda y derecha](#ejemplo-12-dos-contadores-unarios-de-4-marcas-con-alineaci%C3%B3n-izquierda-y-derecha)  
 
 # Introducción
 
