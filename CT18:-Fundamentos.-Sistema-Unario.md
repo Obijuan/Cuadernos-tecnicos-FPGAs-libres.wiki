@@ -329,9 +329,10 @@ Para tener un contador unario **alineado a la derecha**, una opción es utilizar
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-06-Ej-10-cto.png)  
 
-En este vídeo de Youtube se muestar el funcionamiento:
+En este vídeo de Youtube se muestra el funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/1VrFWBwxAJQ/0.jpg)](https://www.youtube.com/watch?v=1VrFWBwxAJQ)  
+
 
 TODO
 * Contador unario de 4 marcas: Segundero
