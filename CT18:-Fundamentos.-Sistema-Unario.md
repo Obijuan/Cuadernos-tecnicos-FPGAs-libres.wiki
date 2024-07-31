@@ -333,9 +333,9 @@ En este vídeo de Youtube se muestra el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/1VrFWBwxAJQ/0.jpg)](https://www.youtube.com/watch?v=1VrFWBwxAJQ)  
 
+## Ejemplo 11: Contador unario de 4 marcas. Segundero  
 
 TODO
-* Contador unario de 4 marcas: Segundero
 * Dos contadores unarios de 4 marcas (izquierda y derecha). Usando reversal
 
 -------------------
