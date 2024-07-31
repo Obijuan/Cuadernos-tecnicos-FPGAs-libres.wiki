@@ -264,8 +264,7 @@ En un registro de 4 bits se almacenan, alternativamente, los valores unarios `11
 
 En este **vídeo de Youtube** vemos el funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
-
+[![Click to see the youtube video](http://img.youtube.com/vi/VXU_qeAYu1c/0.jpg)](https://www.youtube.com/watch?v=VXU_qeAYu1c)  
 
 # Contando
 
