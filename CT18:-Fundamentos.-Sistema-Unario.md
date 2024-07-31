@@ -336,6 +336,12 @@ En este vídeo de Youtube se muestra el funcionamiento:
 
 ## Ejemplo 11: Contador unario de 4 marcas. Segundero  
 
+En este ejemplo se muestra un **contador unario de 4 marcas**, que cuenta de 0 a `1111`, y que **se incrementa cada segundo**. Es decir, evoluciona automáticamente, por tiempo, y no por la ocurrencia de un evento, como en el ejemplo anterior
+
+Cuando la cuenta llega a su valor máximo (`1111`), permanece con ese valor
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Contador-01-Ej-11-cto.png)  
+
 TODO
 * Segundero... barra de progreso...
 
