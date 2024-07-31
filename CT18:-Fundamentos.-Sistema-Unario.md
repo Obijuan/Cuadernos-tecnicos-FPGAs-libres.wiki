@@ -342,8 +342,11 @@ Cuando la cuenta llega a su valor máximo (`1111`), permanece con ese valor
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Contador-01-Ej-11-cto.png)  
 
-TODO
-* Segundero... barra de progreso...
+Al observar su funcionamiento se aprecia que en realidad es una **barra de progreso**, que crece cada segundo. En este vídeo de youtube se muestra su funcionamiento
+
+[![Click to see the youtube video](http://img.youtube.com/vi/31apl1X3BPE/0.jpg)](https://www.youtube.com/watch?v=31apl1X3BPE)  
+
+## Ejemplo 12: Dos contadores unarios de 4 marcas con alineación izquierda y derecha
 
 TODO
 * Dos contadores unarios de 4 marcas (izquierda y derecha). Usando reversal
