@@ -268,6 +268,22 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 # Contando
 
+En la base de los circuitos digitales está la **propiedad de contar**. Esto nos permite **contar eventos discretos**,como la pulsación de botones, activaciones de sensores, número de repeticiones (bucles) a realizar... Y también nos permite **contar eventos de tiempo**, con los que adquirimos la capacidad de medir el tiempo (cronometrar)
+
+Vamos a construir los circuitos más básicos para contar, utilizando el **sistema unario**
+
+## Ejemplo 7: Contador unario de 1 marca
+
+Empezamos por el **contador mínimo**: uno que sólo cuenta hasta 1. Utilizaremos el pulsador `SW1` para generar el evento discreto de *contar*
+
+Este contador lo implementamos en **unario**, usando **una única marca variable**. Por ello utilizamos un registro de 1 bit: el **biestable D**
+
+El **biestable D** representa **una marca unaria**, que inicialmente está a 0 (NO hay marca). Por su entada `d` metemos la **marca constante** (`1`). Esta es la marca que se capturará en el biestable cuando se aprieta el pulsador
+
+Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-03-Ej-7-cto.png)  
+
 TODO
 
 * Contador unario de 1 marca (Discreto)  
