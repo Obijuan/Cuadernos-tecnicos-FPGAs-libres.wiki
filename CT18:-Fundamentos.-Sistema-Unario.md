@@ -26,6 +26,7 @@
   * [Ejemplo 11: Contador unario de 4 marcas. Segundero](#ejemplo-11-contador-unario-de-4-marcas-segundero)  
   * [Ejemplo 12: Dos contadores unarios de 4 marcas con alineación izquierda y derecha](#ejemplo-12-dos-contadores-unarios-de-4-marcas-con-alineaci%C3%B3n-izquierda-y-derecha)  
 
+
 # Introducción
 
 La **electrónica digital** se entiende muy bien si descendemos a los **fundamentos**. Una vez entendidos estos fundamentos se puede pasar la siguiente fase: su optimización, para crear circuitos más complejos usando menos recursos. Pero esto NO es el objetivo de este cuaderno. Empezaremos primero por **entender los fundamentos**
@@ -357,6 +358,25 @@ En este video de Youtube se muestra su funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/GHxcvpzE4Yg/0.jpg)](https://www.youtube.com/watch?v=GHxcvpzE4Yg)  
 
+TODO
+
+# Activando circuitos
+
+TODO
+
+Los contadores unarios nos permiten contar **eventos** y generar señales para activar otros circuitos cuando hayan ocurrido un determinado número de estos eventos. Por ejemplo para saber cuándo se ha recibido el último bit de una transmisión serie, o cuándo se ha terminado de transmitir, o realizar alguna acción cuando se está transmitiendo/recibiendo el bit n-esimo
+
+Los eventos que se cuentan pueden ser de tiempo, lo que nos abre las puertas a la construcción de temporizadores: realizar una acción transcurrido un cierto tiempo (medido en eventos de tiempo), como por ejemplo activar un circuito transcurridos 4 segundos
+
+# Contadores unarios módulo M
+TODO
+
+* Contador unario módulo 4
+
+# Activando circuitos
+
+* Por evento,
+* Por tiempo...
 
 -------------------
 # Borrador. Ideas preliminares
