@@ -286,7 +286,9 @@ Este es el circuito:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-03-Ej-7-cto.png)  
 
-Al arrancar el circuito no hay ninguna marca, por lo que el LED 7 (de la izquierda) está apagado. Al apretar el pulsador este LED se enciende: Hemos contado de 0 a 1. En este **video de youtube** vemos el funcionamiento:
+Al arrancar el circuito no hay ninguna marca, por lo que el LED 7 (de la izquierda) está apagado. Al apretar el pulsador este LED se enciende: Hemos contado de 0 a 1. Como estamos usando un número usario de tamaño 1, al volver a apretar el pulsador **ya NO cuenta más**, porque el contador a llegado a su **valor máximo** `1`
+
+En este **video de youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
