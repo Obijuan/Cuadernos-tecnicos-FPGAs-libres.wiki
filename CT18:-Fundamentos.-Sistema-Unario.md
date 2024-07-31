@@ -337,6 +337,9 @@ En este vídeo de Youtube se muestra el funcionamiento:
 ## Ejemplo 11: Contador unario de 4 marcas. Segundero  
 
 TODO
+* Segundero... barra de progreso...
+
+TODO
 * Dos contadores unarios de 4 marcas (izquierda y derecha). Usando reversal
 
 -------------------
