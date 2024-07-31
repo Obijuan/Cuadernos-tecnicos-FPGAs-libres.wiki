@@ -290,7 +290,7 @@ Al arrancar el circuito no hay ninguna marca, por lo que el LED 7 (de la izquier
 
 En este **video de youtube** vemos el funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/wAhVbtIXtl4/0.jpg)](https://www.youtube.com/watch?v=wAhVbtIXtl4)  
 
 TODO
 
