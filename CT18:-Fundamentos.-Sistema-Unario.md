@@ -311,6 +311,9 @@ En este vídeo de Youtube lo vemos en funcionamiento:
 ## Ejemplo 9: Contador unario de 3 marcas
 
 TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-05-Ej-9-cto.png)  
+
+TODO
 * Contador unario de 4 marcas (Registro)  
 * Contador unario de 4 marcas. Derecha (Registro)
 * Dos contadores unarios de 4 marcas (izquierda y derecha)  
