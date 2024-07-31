@@ -320,7 +320,8 @@ El pulsador `SW1` lo conectamos a su entrada de `shift`, para realizar el despla
 
 El funcionamiento es exactamente el mismo que si usásemos biestables D, y consume los mismos recursos, pero ahora está más simplificado. En este Vídeo de Youtubue se muestra su funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/dDDxDiF3XTI/0.jpg)](https://www.youtube.com/watch?v=dDDxDiF3XTI)  
+
 
 TODO
 * Contador unario de 4 marcas (Registro)  
