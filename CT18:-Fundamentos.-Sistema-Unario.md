@@ -272,6 +272,8 @@ En la base de los circuitos digitales está la **propiedad de contar**. Esto nos
 
 Vamos a construir los circuitos más básicos para contar, utilizando el **sistema unario**
 
+TODO: Fundamentos... explicar cómo se construyen los contadores unarios
+
 ## Ejemplo 7: Contador unario de 1 marca
 
 Empezamos por el **contador mínimo**: uno que sólo cuenta hasta 1. Utilizaremos el pulsador `SW1` para generar el evento discreto de *contar*
@@ -284,9 +286,12 @@ Este es el circuito:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-03-Ej-7-cto.png)  
 
+Al arrancar el circuito no hay ninguna marca, por lo que el LED 7 (de la izquierda) está apagado. Al apretar el pulsador este LED se enciende: Hemos contado de 0 a 1. En este **video de youtube** vemos el funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
 TODO
 
-* Contador unario de 1 marca (Discreto)  
 * Contador unario de 2 marcas (Discreto)  
 * Contador unario de 4 marcas (Registro)  
 * Contador unario de 4 marcas. Derecha (Registro)
