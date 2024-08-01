@@ -389,7 +389,7 @@ En estos controladores **se dispara una acción** cuando han ocurrido `n` evento
 
 Estos controladores los implementaremos utilizando un **contador unario de `n` marcas**
 
-## Ejemplo 14: Disparar acción al apretar el pulsador
+### Ejemplo 14: Disparar acción al apretar el pulsador
 
 TODO
 * Control por eventos
