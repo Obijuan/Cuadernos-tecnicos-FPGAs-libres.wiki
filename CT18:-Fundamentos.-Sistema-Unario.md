@@ -360,7 +360,7 @@ En este video de Youtube se muestra su funcionamiento:
 
 # Controladores
 
-Los **controladores** son la parte de los circuitos que genera las **micro-órdenes** (señales de control) para gobernar **el comportamiento** del circuito. Por ejemplo, si estamos diseñando un **transmisor serie**, necesitamos un controlador que **lleve la cuenta** de cuántos bits se han transmitido para saber cuándo se ha completado la transmisión, y detenerse. O en el caso de un receptor serie, es el controlador el que **cuenta** los bits recibios para determinar cuándo se ha recibido el dato completo, y devolverlo por su salida
+Los **controladores** son la parte de los circuitos que genera las **micro-órdenes** (señales de control) para gobernar **el comportamiento** del circuito. Por ejemplo, si estamos diseñando un **transmisor serie**, necesitamos un controlador que **lleve la cuenta** de cuántos bits se han transmitido para saber cuándo se ha completado la transmisión, y detenerse. O en el caso de un **receptor serie**, es el controlador el que **cuenta** los bits recibios para determinar cuándo se ha recibido el dato completo, y devolverlo por su salida
 
 
 
