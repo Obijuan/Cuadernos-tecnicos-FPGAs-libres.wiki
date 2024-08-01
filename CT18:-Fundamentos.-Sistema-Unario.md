@@ -417,11 +417,13 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 ### Ejemplo 16: Disparar acción al apretar el pulsador 4 veces
 
-TODO
+Se dispara la acción al apretar el pulsador **4 veces**. El ejemplo es igual que los anteriores, pero usando ahora un **contador unario de 4 marcas**
 
-(Circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Controlador-04-Ej-16-cto.png)  
 
 En este **video de Youtube** se muestra su funcionamiento:
+
+TODO
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
