@@ -377,15 +377,9 @@ En este ejemplo se reproduce la secuencia del coche fantástico en los LEDs, sin
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Controlador-01-Ej-13-cto.png)  
 
+En este **video de Youtube** se muestra su funcionamiento:
 
-TODO
-
-En este video de Youtube se muestra su funcionamiento:
-
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
-
-
-TODO
+[![Click to see the youtube video](http://img.youtube.com/vi/U9yguabxeoI/0.jpg)](https://www.youtube.com/watch?v=U9yguabxeoI)  
 
 ## Control por eventos
 
