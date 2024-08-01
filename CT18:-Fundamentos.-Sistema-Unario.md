@@ -397,9 +397,7 @@ En este ejemplo se ejecuta la secuencia del coche fantáscico cuando se aprieta 
 
 En este **video de Youtube** se muestra su funcionamiento:
 
-TODO
-
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/r1vJgZ6evWA/0.jpg)](https://www.youtube.com/watch?v=r1vJgZ6evWA)  
 
 
 TODO
