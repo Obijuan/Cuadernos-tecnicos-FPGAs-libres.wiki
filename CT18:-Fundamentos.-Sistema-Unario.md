@@ -425,6 +425,7 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/bwigpRzrRms/0.jpg)](https://www.youtube.com/watch?v=bwigpRzrRms)  
 
+## Control por tiempo
 
 TODO
 # Contadores unarios módulo M
