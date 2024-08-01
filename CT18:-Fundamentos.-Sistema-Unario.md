@@ -429,6 +429,13 @@ En este **video de Youtube** se muestra su funcionamiento:
 ## Control por tiempo
 
 TODO
+
+El control por tiempo es una extensión de los eventos. En el caso del tiempo los eventos son de tiempo: Ej. un tic cuando pasa un segundo... Por tanto todo lo aprendido anteriormente se aplica ahora....
+
+Nota: Para contar tiempo, antes tenemos que saber "contar" cualquier cosa
+
+Ej. 17: Disparar acción al transcurrir 8 segundos
+
 # Contadores unarios módulo M
 TODO
 
