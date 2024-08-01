@@ -358,6 +358,8 @@ En este video de Youtube se muestra su funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/GHxcvpzE4Yg/0.jpg)](https://www.youtube.com/watch?v=GHxcvpzE4Yg)  
 
+# Controladores
+
 TODO
 
 # Activando circuitos
