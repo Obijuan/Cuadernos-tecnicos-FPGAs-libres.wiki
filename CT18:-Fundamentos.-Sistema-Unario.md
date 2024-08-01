@@ -369,7 +369,7 @@ TODO
 
 TODO
 
-Los contadores unarios nos permiten contar **eventos** y generar señales para activar otros circuitos cuando hayan ocurrido un determinado número de estos eventos. Por ejemplo para saber cuándo se ha recibido el último bit de una transmisión serie, o cuándo se ha terminado de transmitir, o realizar alguna acción cuando se está transmitiendo/recibiendo el bit n-esimo
+Los contadores unarios nos permiten contar **eventos** y generar señales para activar otros circuitos cuando hayan ocurrido un determinado número de estos eventos. Por ejemplo para saber cuándo se ha recibido el último bit de una transmisión serie, o cuándo se ha completado la transmitir, o realizar alguna acción cuando se está transmitiendo/recibiendo el bit n-esimo
 
 Los eventos que se cuentan pueden ser de tiempo, lo que nos abre las puertas a la construcción de temporizadores: realizar una acción transcurrido un cierto tiempo (medido en eventos de tiempo), como por ejemplo activar un circuito transcurridos 4 segundos
 
