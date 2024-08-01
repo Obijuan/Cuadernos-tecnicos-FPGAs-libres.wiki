@@ -27,6 +27,7 @@
   * [Ejemplo 12: Dos contadores unarios de 4 marcas con alineación izquierda y derecha](#ejemplo-12-dos-contadores-unarios-de-4-marcas-con-alineaci%C3%B3n-izquierda-y-derecha)  
 * [Controladores](#controladores)  
   * [Ejemplo 13: Acción a disparar: Coche fantástico](#ejemplo-13-acci%C3%B3n-a-disparar-coche-fant%C3%A1stico)  
+  * [Control por eventos](#control-por-eventos)  
 
 # Introducción
 
