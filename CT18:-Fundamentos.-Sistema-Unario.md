@@ -360,28 +360,20 @@ En este video de Youtube se muestra su funcionamiento:
 
 # Controladores
 
-Los **controladores** son la parte de los circuitos que genera las **micro-órdenes** (señales de control) para gobernar **el comportamiento** del circuito. Por ejemplo, si estamos diseñando un **transmisor serie**, necesitamos un controlador que **lleve la cuenta** de cuántos bits se han transmitido para saber cuándo se ha completado la transmisión, y detenerse. O en el caso de un **receptor serie**, es el controlador el que **cuenta** los bits recibios para determinar cuándo se ha recibido el dato completo, y devolverlo por su salida
+Los **controladores** son la parte de los circuitos que genera las **micro-órdenes** (señales de control) para gobernar **el comportamiento** del circuito. Por ejemplo, si estamos diseñando un **transmisor serie**, necesitamos un controlador que **lleve la cuenta** de cuántos bits se han transmitido para saber cuándo se ha completado la transmisión, y detenerse. O en el caso de un **receptor serie**, es el controlador el que **cuenta** los bits recibidos para determinar cuándo se ha recibido el dato completo, y devolverlo por su salida
 
-
+En general, los **controladores** los divimos en **dos tipos**, según **cuándo se realiza la acción de control**:
+* **Control por eventos**: La acción se realiza cuando ocurren `n` eventos. Por ejemplo la recepción de `n` bits. O cuando se ha pulsado el botón `n` veces
+* **Control por tiempo**: La acción se realiza transcurrido un cierto tiempo: `n` ciclos o `n` unidades de tiempo. Por ejemplo encender una alarma transcurridos 4 segundos
 
 TODO
 
-
-TODO
-
-Los contadores unarios nos permiten contar **eventos** y generar señales para activar otros circuitos cuando hayan ocurrido un determinado número de estos eventos. Por ejemplo para saber cuándo se ha recibido el último bit de una transmisión serie, o cuándo se ha completado la transmitir, o realizar alguna acción cuando se está transmitiendo/recibiendo el bit n-esimo
-
-Los eventos que se cuentan pueden ser de tiempo, lo que nos abre las puertas a la construcción de temporizadores: realizar una acción transcurrido un cierto tiempo (medido en eventos de tiempo), como por ejemplo activar un circuito transcurridos 4 segundos
+* Hacer cosas cuando hayan ocurrido x eventos
 
 # Contadores unarios módulo M
 TODO
 
 * Contador unario módulo 4
-
-# Activando circuitos
-
-* Por evento,
-* Por tiempo...
 
 -------------------
 # Borrador. Ideas preliminares
@@ -392,7 +384,7 @@ TODO
 
 ## Circuitos
 
-* Hacer cosas cuando hayan ocurrido x eventos
+
 * Ábaco
 * LED parpadeante sgún llegan eventos
 * LED parpadeante usando ciclos del sistema
