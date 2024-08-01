@@ -387,7 +387,7 @@ En este **video de Youtube** se muestra su funcionamiento:
 TODO
 En estos controladores se dispara una acción cuándo se han ocurrido `n` eventos. Para nosotros los eventos son **tics** en una señal. En los ejemplos la acción a disparar es la **secuencia del coche fantástico**(Knight rider) en los LEDs
 
-## Ejemplo 13: 
+## Ejemplo 14: 
 
 TODO
 * Control por eventos
