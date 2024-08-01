@@ -30,6 +30,7 @@
   * [Control por eventos](#control-por-eventos)  
     * [Ejemplo 14: Disparar acción al apretar el pulsador](#ejemplo-14-disparar-acci%C3%B3n-al-apretar-el-pulsador)  
     * [Ejemplo 15: Disparar acción al apretar el pulsador dos veces](#ejemplo-15-disparar-acci%C3%B3n-al-apretar-el-pulsador-2-veces)  
+    * [Ejemplo 16: Disparar acción al apretar el pulsador cuatro veces](#ejemplo-16-disparar-acci%C3%B3n-al-apretar-el-pulsador-4-veces)  
 
 # Introducción
 
