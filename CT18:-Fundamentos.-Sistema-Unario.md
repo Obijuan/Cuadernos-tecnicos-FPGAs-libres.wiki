@@ -414,9 +414,15 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/EfJY5WJ_Skk/0.jpg)](https://www.youtube.com/watch?v=EfJY5WJ_Skk)  
 
+### Ejemplo 16: Disparar acción al apretar el pulsador 4 veces
+
 TODO
 
-* Ej-16: Secuencia al apretar el pulsador 4 veces
+(Circuito)  
+
+En este **video de Youtube** se muestra su funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
 # Contadores unarios módulo M
 TODO
