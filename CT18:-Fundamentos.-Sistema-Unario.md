@@ -399,8 +399,11 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/r1vJgZ6evWA/0.jpg)](https://www.youtube.com/watch?v=r1vJgZ6evWA)  
 
+### Ejemplo 15: Disparar acción al apretar el pulsador 2 veces
 
 TODO
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Controlador-03-Ej-15-cto.png)  
 
 # Contadores unarios módulo M
 TODO
