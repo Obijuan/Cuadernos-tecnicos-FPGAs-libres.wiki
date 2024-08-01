@@ -374,6 +374,8 @@ Ambos tipos de controladores se realizan muy fácilmente usando los **contadores
 
 En los ejemplos de las siguientes secciones, la **acción a disparar** es la **secuencia del coche fantástico** (Knight Rider) en los LEDs
 
+(TODO): Dibujo o animación mostrando la idea: Contador + disparo
+
 ## Ejemplo 13: Acción a disparar: Coche fantástico
 
 En este ejemplo se reproduce la secuencia del coche fantástico en los LEDs, sin esperar tiempo ni eventos. Al arrancar el circuito empieza la secuencia
@@ -402,9 +404,17 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 ### Ejemplo 15: Disparar acción al apretar el pulsador 2 veces
 
-TODO
+Ahora queremos disparar la acción al apretar el pulsador 2 veces. El ejemplo es igual que el 14, pero ponemos **un contador unario de 2 marcas**. La secuencia del coche fantástico se reproduce al cabo de dos pulsaciones
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Controlador-03-Ej-15-cto.png)  
+
+En este **video de Youtube** se muestra su funcionamiento:
+
+TODO
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
+TODO
 
 # Contadores unarios módulo M
 TODO
