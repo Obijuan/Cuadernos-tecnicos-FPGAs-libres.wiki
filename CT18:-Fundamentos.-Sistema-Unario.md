@@ -416,6 +416,8 @@ TODO
 
 TODO
 
+* Ej-16: Secuencia al apretar el pulsador 4 veces
+
 # Contadores unarios módulo M
 TODO
 
