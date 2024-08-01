@@ -368,9 +368,23 @@ En general, los **controladores** los divimos en **dos tipos**, según **cuándo
 
 Ambos tipos de controladores se realizan muy fácilmente usando los **contadores unarios** que ya conocemos
 
-En los ejemplos de las siguientes secciones, la acción a disparar es la **secuencia del coche fantástico** (Knight Rider) en los LEDs
+En los ejemplos de las siguientes secciones, la **acción a disparar** es la **secuencia del coche fantástico** (Knight Rider) en los LEDs
 
-TODO: Ejemplo 13: Ejmplo del coche fantáscito: Acción a disparar. Está activa desde el comienzo... (no se espera ni tiempo ni eventos)  
+## Ejemplo 13: Acción a disparar: Coche fantástico
+
+En este ejemplo se reproduce la secuencia del coche fantástico en los LEDs, sin esperar tiempo ni eventos. Al arrancar el circuito empieza la secuencia
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Controlador-01-Ej-13-cto.png)  
+
+
+TODO
+
+En este video de Youtube se muestra su funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
+
+TODO
 
 ## Control por eventos
 
