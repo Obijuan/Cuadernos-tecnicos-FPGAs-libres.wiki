@@ -366,6 +366,10 @@ En general, los **controladores** los divimos en **dos tipos**, según **cuándo
 * **Control por eventos**: La acción se realiza cuando ocurren `n` eventos. Por ejemplo la recepción de `n` bits. O cuando se ha pulsado el botón `n` veces
 * **Control por tiempo**: La acción se realiza transcurrido un cierto tiempo: `n` ciclos o `n` unidades de tiempo. Por ejemplo encender una alarma transcurridos 4 segundos
 
+Ambos tipos de controladores se realizan muy fácilmente usando los **contadores unarios** que ya conocemos
+
+## Ejemplo 13: 
+
 TODO
 
 * Hacer cosas cuando hayan ocurrido x eventos
