@@ -412,9 +412,7 @@ En los **LEDs verdes** se muestra la cuenta interna del controlador: el número 
 
 En este **video de Youtube** se muestra su funcionamiento:
 
-TODO
-
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/EfJY5WJ_Skk/0.jpg)](https://www.youtube.com/watch?v=EfJY5WJ_Skk)  
 
 TODO
 
