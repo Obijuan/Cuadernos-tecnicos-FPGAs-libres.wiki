@@ -368,9 +368,19 @@ En general, los **controladores** los divimos en **dos tipos**, según **cuándo
 
 Ambos tipos de controladores se realizan muy fácilmente usando los **contadores unarios** que ya conocemos
 
+En los ejemplos de las siguientes secciones, la acción a disparar es la **secuencia del coche fantástico** (Knight Rider) en los LEDs
+
+TODO: Ejemplo 13: Ejmplo del coche fantáscito: Acción a disparar. Está activa desde el comienzo... (no se espera ni tiempo ni eventos)  
+
+## Control por eventos
+
+TODO
+En estos controladores se dispara una acción cuándo se han ocurrido `n` eventos. Para nosotros los eventos son **tics** en una señal. En los ejemplos la acción a disparar es la **secuencia del coche fantástico**(Knight rider) en los LEDs
+
 ## Ejemplo 13: 
 
 TODO
+* Control por eventos
 
 * Hacer cosas cuando hayan ocurrido x eventos
 
