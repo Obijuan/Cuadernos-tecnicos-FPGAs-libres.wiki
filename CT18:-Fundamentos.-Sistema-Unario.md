@@ -391,10 +391,18 @@ Estos controladores los implementaremos utilizando un **contador unario de `n` m
 
 ### Ejemplo 14: Disparar acción al apretar el pulsador
 
-TODO
-* Control por eventos
+En este ejemplo se ejecuta la secuencia del coche fantáscico cuando se aprieta el pulsador `SW1` una vez. Para que el controlador lleva la cuenta utilizamos un **contador unario de 1 marca**: Un biestable D con su entrada de datos conectada a `1`. La salida de este biestable es la señal que **arranca** la secuencia en los LEDs
 
-* Hacer cosas cuando hayan ocurrido x eventos
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Controlador-02-Ej-14-cto.png)  
+
+En este **video de Youtube** se muestra su funcionamiento:
+
+TODO
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
+
+TODO
 
 # Contadores unarios módulo M
 TODO
