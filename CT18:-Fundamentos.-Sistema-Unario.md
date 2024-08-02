@@ -38,6 +38,7 @@
   * [Ejemplo 19: Contador de 2 marcas con reset automático](#ejemplo-19-contador-de-2-marcas-con-reset-autom%C3%A1tico)  
   * [Ejemplo 20: Segundero de 4 marcas con reinicio automático](#ejemplo-20-segundero-de-4-marcas-con-reinicio-autom%C3%A1tico)  
   * [Ejemplo 21: Cambio de estado de un LED cada 3 pulsaciones](#ejemplo-21-cambio-de-estado-de-un-led-cada-3-pulsaciones)  
+  * [Ejemplo 22: Cambio de estado de un LED cada 3 segundos](#ejemplo-22-cambio-de-estado-de-un-led-cada-3-segundos)  
 
 # Introducción
 
