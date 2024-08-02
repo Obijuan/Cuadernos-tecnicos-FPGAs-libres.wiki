@@ -511,6 +511,15 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 ### Ejemplo 22: Cambio de estado de un led cada 3 segundos
 
+Este ejemplo es similar al anterior, pero ahora el evento es de **tiempo** (un tic cada segundo). Por ello, cada 3 segundos el LED cambia de estado
+
+TODO
+
+![]()  
+
+En este **video de Youtube** se muestra su funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
 TODO
 # Contadores unarios módulo M
