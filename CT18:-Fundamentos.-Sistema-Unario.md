@@ -496,15 +496,13 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 ### Ejemplo 21: Cambio de estado de un led cada 3 pulsaciones
 
-TODO
+Los **contadores unarios** con **reset** son **cíclicos**: empiezan en **0** (sin marca), llegan a su **valor máximo** y vuelven a empezar. Cada vez que vuelven 0 decimos que han realizado **un ciclo**. La **señal de reset** que se genera indica que **el ciclo ha finalizado**. Por eso utilizamos esta señal como **acción**
 
-Los contadores unarios con reset realizan ciclos: empiezan en 0, llegan a su valor máximo y vuelven a empezar. Cada vez que vuelven 0 decimos que han realizado un ciclo. La señal de reset que se genera indica que el ciclo ha finalizado. Por eso utilizamos esta señal como acción
+En este ejemplo la **acción a realizar** es **cambiar el LED de estado** cada 3 pulsaciones. Utilizamos un **contador de 2 marcas**, que puede estar en tres estados diferentes: 0 (sin marcas), `1` y `11`, y vuelve a comenzar el ciclo
 
-En este ejemplo la acción a realizar es cambiar el LED de estado cada 3 pulsaciones. Utilizamos un contador de 2 marcas, que puede estar en tres estados diferentes: 0 (sin marcas), `1` y `11`, y vuelve a comenzar el ciclo
+El resultado es que cada 3 eventos (pulsación botón) se genera la señal `rst`(tic), repetidamente. Así el LED permanece **encendido durante 3 eventos**, y **apagado durante otros 3**
 
-El resultado es que cada 3 eventos (pulsación botón) se genera la señal `rst`(tic), repetidamente. Así el led permanece encendido durante 3 eventos, y apagado durante otros 3. Estos eventos no tiene que ser periódicos
-
-(Dibujo?)  
+(TODO Dibujo?)  
 
 TODO
 ![]()  
