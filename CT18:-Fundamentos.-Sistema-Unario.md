@@ -463,6 +463,16 @@ TODO: Hacer un esquema y/o animación de esta idea de reset
 
 ### Ejemplo 18: Contador unario de 1 marca y reset manual
 
+Empezamos por el ejemplo más sencillo posible: un contador unario de 1 marca, conectado al LED 7. Con el pulsador `SW1` se incrementa el contador. Cuando llega a `1` ya no se incrementa más, aunque pulsemos `SW1`. Con el pulsador `SW2` lo reseteamos, para poder así volver a contar manualmente
+
+
+TODO
+
+(Circuito) 
+
+En este **video de Youtube** se muestra su funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
 TODO
 
