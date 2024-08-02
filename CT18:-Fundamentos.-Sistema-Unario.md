@@ -542,7 +542,6 @@ TODO
 
 
 * Ábaco
-* LED parpadeante sgún llegan eventos
 * LED parpadeante usando ciclos del sistema
 * Conversión Unario-binario
 * Conversión Binario-unario
