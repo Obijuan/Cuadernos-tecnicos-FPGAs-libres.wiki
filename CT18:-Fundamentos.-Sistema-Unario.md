@@ -485,9 +485,9 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 ### Ejemplo 20: Segundero de 4 marcas, con reinicio automático
 
-TODO
+Haremos ahora un contador unario de 4 marcas que se incrementa cada segundo. Pero esta acción se repite indefinidamente. Cuando alcanza su valor máximo `1111` vuelve a comenzar
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Repeticion-03-Ej-20-cont-4-mark.png)  
 
 En este **video de Youtube** se muestra su funcionamiento:
 
