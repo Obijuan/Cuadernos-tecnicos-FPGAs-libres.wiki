@@ -34,6 +34,7 @@
   * [Control por tiempo](#control-por-tiempo)  
     * [Ejemplo 17: Disparar acciones al transcurrir 8 segundos](#ejemplo-17-disparar-acci%C3%B3n-al-transcurrir-8-segundos)  
 * [Repeticiones](#repeticiones)  
+  * [Ejemplo 18: Contador unario de 1 marca y reset manual](#ejemplo-18-contador-unario-de-1-marca-y-reset-manual)   
 
 # Introducción
 
