@@ -482,6 +482,9 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/QUTqCRtes8c/0.jpg)](https://www.youtube.com/watch?v=QUTqCRtes8c)  
 
+### Ejemplo 20: Segundero de 4 marcas, con reinicio automático
+
+
 
 # Contadores unarios módulo M
 TODO
