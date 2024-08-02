@@ -465,10 +465,9 @@ TODO: Hacer un esquema y/o animación de esta idea de reset
 
 Empezamos por el ejemplo más sencillo posible: un contador unario de 1 marca, conectado al LED 7. Con el pulsador `SW1` se incrementa el contador. Cuando llega a `1` ya no se incrementa más, aunque pulsemos `SW1`. Con el pulsador `SW2` lo reseteamos, para poder así volver a contar manualmente
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Repeticion-01-Ej-18-cont-1-mark.png)  
 
 TODO
-
-(Circuito) 
 
 En este **video de Youtube** se muestra su funcionamiento:
 
