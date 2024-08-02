@@ -538,11 +538,11 @@ Según la aplicación, utilizaremos contadores unarios empezando en 0 ó en 1
 
 En realidad lo que hemos hecho en el apartado anterior de **Repeticiones** son Contadores módulo M, y por tanto ya los conocemos, pero aprovecharemos para hacer un par de ejemplos utilizando esta nueva terminología
 
-### Ejemplo 23: Contador unario módulo 4 (I)
+### Ejemplo 23: Contador unario módulo 4 de 3 marcas
 
 TODO
 
-* Contador unario módulo 4
+* Contador unario módulo 4 de 4 marcas
 
 * Ej 22: Señales periódicas: LED parpadeante con Frecuencia 2Hz
 * Ej 23: Led flahsea cada 3 seg
