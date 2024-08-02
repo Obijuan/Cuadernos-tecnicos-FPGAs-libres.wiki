@@ -428,13 +428,19 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 ## Control por tiempo
 
+En estos controladores la **acción** se dispara cuando **transcurre un cierto tiempo**. Para ello el controlador debe llevar la **cuenta del tiempo** transcurrido. En readlidad, estos controladores son exactamente iguales que los controlados por eventos. La diferencia es que los eventos que se cuentan representan tiempo.
+
+Por ejemplo, si queremos disparar una acción transcurridos 4 segundos, necesitamos un componente que genere eventos de tiempo (tics) cada segundo, y usamos un contador unario de 4 marcas para contar estos segundos
+
+Por ello, todo lo aprendido hasta ahora nos sirve para construir **controladores por tiempo**
+
+### Ejemplo 17: Disparar acción al transcurrir 8 segundos
+
 TODO
 
-El control por tiempo es una extensión de los eventos. En el caso del tiempo los eventos son de tiempo: Ej. un tic cuando pasa un segundo... Por tanto todo lo aprendido anteriormente se aplica ahora....
-
-Nota: Para contar tiempo, antes tenemos que saber "contar" cualquier cosa
-
-Ej. 17: Disparar acción al transcurrir 8 segundos
+TODO
+# Repeticiones
+TODO
 
 # Contadores unarios módulo M
 TODO
@@ -457,6 +463,8 @@ TODO
 * Conversión Unario-binario
 * Conversión Binario-unario
 * Codificación one-hot
+
+Nota: Para contar tiempo, antes tenemos que saber "contar" cualquier cosa
 
 ## Almacen
 
