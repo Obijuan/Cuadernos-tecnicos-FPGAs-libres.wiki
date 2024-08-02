@@ -522,6 +522,23 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 # Contadores unarios módulo M
 
+Los **contadores cíclicos** que sólo pueden estar en **M estados** se denominan **contadores módulo M**. En nuestro caso estamos trabajando con contadores unarios módulo M. Así, un contador **módulo 4** sólo puede tener **4 valores diferentes**. Nos da igual dónde empieza el ciclo y la cantidad de marcas. 
+
+Los siguientes **ejemplos** son contadores **módulo 4**:
+
+* Contador de 4 marcas que cuenta `1`, `11`, `111`, `1111` y vuelve a empezar
+* Contador de 8 marcas que cuenta `111`, `1111`, `11111`, 111111` y vuelve a empezar
+* Contador de 3 marcas que cuenta 0 (sin marcas), `1`, `11` y `111`
+
+El convenio que hemos utilizado hasta ahora para los números unarios es que **cuentan a partir de 0** (sin marca). En estos caso, el **número de estados posibles** siempre es el **número de marcas + 1**. Así, un contador unario de 4 marcas, tiene 5 estados: 0, `1`, `11`, `111` y `1111`
+
+Pero si NO tenemos en cuenta el 0, y siempre **empezamos a contador a partir de 1**, entonces **un contador de `n` marcas tiene `n` estados**  
+Según la aplicación, utilizaremos contadores unarios empezando en 0 ó en 1
+
+En realidad lo que hemos hecho en el apartado anterior de **Repeticiones** son Contadores módulo M, y por tanto ya los conocemos, pero aprovecharemos para hacer un par de ejemplos utilizando esta nueva terminología
+
+### Ejemplo 23: Contador unario módulo 4 (I)
+
 TODO
 
 * Contador unario módulo 4
