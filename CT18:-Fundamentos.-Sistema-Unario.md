@@ -519,9 +519,8 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/WFtH5R2Wg-Y/0.jpg)](https://www.youtube.com/watch?v=WFtH5R2Wg-Y)  
 
-
-TODO
 # Contadores unarios módulo M
+
 TODO
 
 * Contador unario módulo 4
