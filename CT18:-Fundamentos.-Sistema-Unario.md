@@ -493,12 +493,15 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/fJUevilpggM/0.jpg)](https://www.youtube.com/watch?v=fJUevilpggM)  
 
+### Ejemplo 21: Cambio de estado de un led cada 3 pulsaciones
+
+TODO
+
 # Contadores unarios módulo M
 TODO
 
 * Contador unario módulo 4
 
-* Ej 21: Cambio de estado de un LED cad 3 pulsaciones
 * Ej 22: Señales periódicas: LED parpadeante con Frecuencia 2Hz
 * Ej 23: Led flahsea cada 3 seg
 * PWM: 50%, 25: 5%?
