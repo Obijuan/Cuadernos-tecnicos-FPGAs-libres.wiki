@@ -548,11 +548,12 @@ Como tenemos en cuenta el 0, **sólo necesitamos 3 marcas** para que sea **módu
 
 En este **video de Youtube** se muestra su funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/ilH-Wk8r65Y/0.jpg)](https://www.youtube.com/watch?v=ilH-Wk8r65Y)  
+
+### Ejemplo 24: Contador unario módulo 4 de 4 marcas
 
 TODO
 
-* Ejemplo 24: Contador unario módulo 4 de 4 marcas
 * Ej 25: Señales periódicas: LED parpadeante con Frecuencia 2Hz
 * Ej 26: Led flahsea cada 3 seg
 * PWM: 50%, 25: 5%?
