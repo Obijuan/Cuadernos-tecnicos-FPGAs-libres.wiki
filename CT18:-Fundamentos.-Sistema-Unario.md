@@ -458,6 +458,8 @@ La inicialización a 0 lo hacemos utilizando una **puerta and** conectada a la e
 
 Vamos a ver esta idea con ejemplos sencillos
 
+TODO: Hacer un esquema y/o animación de esta idea de reset
+
 ### Ejemplo 18: Contador unario de 1 marca y reset manual
 
 
