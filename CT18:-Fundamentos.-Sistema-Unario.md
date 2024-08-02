@@ -437,9 +437,17 @@ Por ello, todo lo aprendido hasta ahora nos sirve para construir **controladores
 
 ### Ejemplo 17: Disparar acción al transcurrir 8 segundos
 
-TODO
+La animación del coche fantástico se reproduce en los LEDs transcuridos 8 segundos de la inicialización del circuito. El controlador lo compone un **contador unario de 8 marcas** que cuenta los segundos, hasta 8. El componente corazón emite un **tic** cada segundo. La cuenta unaria se muestra también en los LEDs verdes de la Alhambra II
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Controlador-05-Ej-17-cto.png)  
+
+En este **video de Youtube** se muestra su funcionamiento:
 
 TODO
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
+
 # Repeticiones
 TODO
 
