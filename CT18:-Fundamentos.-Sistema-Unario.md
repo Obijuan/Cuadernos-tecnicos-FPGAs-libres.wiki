@@ -41,6 +41,7 @@
   * [Ejemplo 22: Cambio de estado de un LED cada 3 segundos](#ejemplo-22-cambio-de-estado-de-un-led-cada-3-segundos)  
 * [Contadores unarios módulo M](#contadores-unarios-m%C3%B3dulo-m)  
   * [Ejemplo 23: Contador unario módulo 4 de 3 marcas](#ejemplo-23-contador-unario-m%C3%B3dulo-4-de-3-marcas)  
+  * [Ejemplo 24: Contador unario módulo 4 de 4 marcas](#ejemplo-24-contador-unario-m%C3%B3dulo-4-de-4-marcas)  
 
 # Introducción
 
