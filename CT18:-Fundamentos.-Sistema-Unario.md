@@ -32,6 +32,7 @@
     * [Ejemplo 15: Disparar acción al apretar el pulsador dos veces](#ejemplo-15-disparar-acci%C3%B3n-al-apretar-el-pulsador-2-veces)  
     * [Ejemplo 16: Disparar acción al apretar el pulsador cuatro veces](#ejemplo-16-disparar-acci%C3%B3n-al-apretar-el-pulsador-4-veces)  
   * [Control por tiempo](#control-por-tiempo)  
+    * [Ejemplo 17: Disparar acciones al transcurrir 8 segundos](#ejemplo-17-disparar-acci%C3%B3n-al-transcurrir-8-segundos)  
 
 # Introducción
 
