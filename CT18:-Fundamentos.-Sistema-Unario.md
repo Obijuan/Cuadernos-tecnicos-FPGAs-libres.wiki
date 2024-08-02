@@ -474,7 +474,16 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 ### Ejemplo 19: Contador de 2 marcas con reset automático  
 
-TODO
+En este **contador de 2 marcas** el reset se realiza **automáticamente** cuando llega a su valor máximo y se ha apretado el botón `SW1` de contar. El resultado es que es un **contador que nunca para**, contando 0 ,`1` y `11` de manera cíclica, con cada pulsación de `SW1`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Repeticion-02-Ej-19-cont-2-mark.png)  
+
+TODO 
+
+En este **video de Youtube** se muestra su funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
 
 # Contadores unarios módulo M
 TODO
