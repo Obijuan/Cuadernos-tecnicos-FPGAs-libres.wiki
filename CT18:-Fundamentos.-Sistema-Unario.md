@@ -552,10 +552,9 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 TODO
 
-* Contador unario módulo 4 de 4 marcas
-
-* Ej 22: Señales periódicas: LED parpadeante con Frecuencia 2Hz
-* Ej 23: Led flahsea cada 3 seg
+* Ejemplo 24: Contador unario módulo 4 de 4 marcas
+* Ej 25: Señales periódicas: LED parpadeante con Frecuencia 2Hz
+* Ej 26: Led flahsea cada 3 seg
 * PWM: 50%, 25: 5%?
 * Divisores?
 
