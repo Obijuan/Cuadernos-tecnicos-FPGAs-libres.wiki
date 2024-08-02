@@ -35,6 +35,7 @@
     * [Ejemplo 17: Disparar acciones al transcurrir 8 segundos](#ejemplo-17-disparar-acci%C3%B3n-al-transcurrir-8-segundos)  
 * [Repeticiones](#repeticiones)  
   * [Ejemplo 18: Contador unario de 1 marca y reset manual](#ejemplo-18-contador-unario-de-1-marca-y-reset-manual)   
+  * [Ejemplo 19: Contador de 2 marcas con reset automático](#ejemplo-19-contador-de-2-marcas-con-reset-autom%C3%A1tico)  
 
 # Introducción
 
