@@ -443,12 +443,12 @@ La animación del coche fantástico se reproduce en los LEDs transcuridos 8 segu
 
 En este **video de Youtube** se muestra su funcionamiento:
 
-TODO
+![](https://www.youtube.com/watch?v=1C1DpUgj5yg)  
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
-
 # Repeticiones
+
 TODO
 
 # Contadores unarios módulo M
