@@ -498,6 +498,12 @@ TODO
 
 * Contador unario módulo 4
 
+* Ej 21: Cambio de estado de un LED cad 3 pulsaciones
+* Ej 22: Señales periódicas: LED parpadeante con Frecuencia 2Hz
+* Ej 23: Led flahsea cada 3 seg
+* PWM: 50%, 25: 5%?
+* Divisores?
+
 -------------------
 # Borrador. Ideas preliminares
 
