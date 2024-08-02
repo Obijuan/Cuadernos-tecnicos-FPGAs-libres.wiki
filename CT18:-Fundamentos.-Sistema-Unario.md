@@ -36,6 +36,7 @@
 * [Repeticiones](#repeticiones)  
   * [Ejemplo 18: Contador unario de 1 marca y reset manual](#ejemplo-18-contador-unario-de-1-marca-y-reset-manual)   
   * [Ejemplo 19: Contador de 2 marcas con reset automático](#ejemplo-19-contador-de-2-marcas-con-reset-autom%C3%A1tico)  
+  * [Ejemplo 20: Segundero de 4 marcas con reinicio automático](#ejemplo-20-segundero-de-4-marcas-con-reinicio-autom%C3%A1tico)  
 
 # Introducción
 
