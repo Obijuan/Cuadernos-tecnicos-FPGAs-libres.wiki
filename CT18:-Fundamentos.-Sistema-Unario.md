@@ -478,11 +478,9 @@ En este **contador de 2 marcas** el reset se realiza **automáticamente** cuando
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Repeticion-02-Ej-19-cont-2-mark.png)  
 
-TODO 
-
 En este **video de Youtube** se muestra su funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/QUTqCRtes8c/0.jpg)](https://www.youtube.com/watch?v=QUTqCRtes8c)  
 
 
 # Contadores unarios módulo M
