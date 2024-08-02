@@ -540,6 +540,16 @@ En realidad lo que hemos hecho en el apartado anterior de **Repeticiones** son C
 
 ### Ejemplo 23: Contador unario módulo 4 de 3 marcas
 
+En este ejemplo se muestra un contador módulo 4 de 3 marcas en los LEDs, que realiza la cuenta 0 (sin marca), `1`,  `11`, `111` y vuelve a comenzar. Cambia de estado cad segundo
+
+Como tenemos en cuenta el 0, **sólo necesitamos 3 marcas** para que sea **módulo 4**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Contador-M-01-Ej-23.png)  
+
+En este **video de Youtube** se muestra su funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
 TODO
 
 * Contador unario módulo 4 de 4 marcas
