@@ -471,6 +471,7 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/kHfgLhE80Ho/0.jpg)](https://www.youtube.com/watch?v=kHfgLhE80Ho)  
 
+### Ejemplo 19: Contador de 2 marcas con reset automático  
 
 TODO
 
