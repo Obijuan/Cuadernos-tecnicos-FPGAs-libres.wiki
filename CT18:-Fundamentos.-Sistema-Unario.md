@@ -506,10 +506,10 @@ El resultado es que cada 3 eventos (pulsación botón) se genera la señal `rst`
 
 En este **video de Youtube** se muestra su funcionamiento:
 
+[![Click to see the youtube video](http://img.youtube.com/vi/DAAcxDdfVRs/0.jpg)](https://www.youtube.com/watch?v=DAAcxDdfVRs)  
+
+
 TODO
-
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
-
 # Contadores unarios módulo M
 TODO
 
