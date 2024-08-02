@@ -448,6 +448,11 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 # Repeticiones
 
+La conexión en cadena de **biestables D** nos da la capacidad de **contar en unario**. Con esta capacidad podemos **crear controladores** que **disparen acciones** al cabo de `n` eventos o de cierto tiempo. Sin embargo son controladores **muy limitados**, ya que **sólo funcionan 1 vez**. Cuando la cuenta llega al máximo, permanece ahí
+
+Si por ejemplo estamos diseñando el controlador para un circuito de transmisión de datos, sólo podríamos enviar un dato, y....
+
+
 TODO
 
 # Contadores unarios módulo M
