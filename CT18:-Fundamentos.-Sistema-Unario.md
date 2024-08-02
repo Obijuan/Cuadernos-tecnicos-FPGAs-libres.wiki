@@ -517,9 +517,8 @@ Este ejemplo es similar al anterior, pero ahora el evento es de **tiempo** (un t
 
 En este **video de Youtube** se muestra su funcionamiento:
 
-TODO
+[![Click to see the youtube video](http://img.youtube.com/vi/WFtH5R2Wg-Y/0.jpg)](https://www.youtube.com/watch?v=WFtH5R2Wg-Y)  
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
 TODO
 # Contadores unarios módulo M
