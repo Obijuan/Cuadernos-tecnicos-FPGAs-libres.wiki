@@ -467,11 +467,10 @@ Empezamos por el ejemplo más sencillo posible: un contador unario de 1 marca, c
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Repeticion-01-Ej-18-cont-1-mark.png)  
 
-TODO
-
 En este **video de Youtube** se muestra su funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/kHfgLhE80Ho/0.jpg)](https://www.youtube.com/watch?v=kHfgLhE80Ho)  
+
 
 TODO
 
