@@ -444,9 +444,7 @@ La animación del coche fantástico se reproduce en los LEDs transcuridos 8 segu
 
 En este **video de Youtube** se muestra su funcionamiento:
 
-![](https://www.youtube.com/watch?v=1C1DpUgj5yg)  
-
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/1C1DpUgj5yg/0.jpg)](https://www.youtube.com/watch?v=1C1DpUgj5yg)  
 
 # Repeticiones
 
