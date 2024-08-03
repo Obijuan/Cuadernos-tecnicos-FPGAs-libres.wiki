@@ -565,7 +565,9 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/R15qsdUiQIQ/0.jpg)](https://www.youtube.com/watch?v=R15qsdUiQIQ)  
 
+Observamos cómo la primera marca, la de la izquierda, siempre está presente en toda la secuencia. Por ello el LED de la izquierda siempre está encendido
 
+TODO
 * Ej 25: Señales periódicas: LED parpadeante con Frecuencia 2Hz
 * Ej 26: Led flahsea cada 3 seg
 * PWM: 50%, 25: 5%?
