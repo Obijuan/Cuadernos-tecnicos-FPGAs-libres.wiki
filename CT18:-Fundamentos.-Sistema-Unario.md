@@ -594,10 +594,16 @@ Para visualizar esta señal periódica usamos el **LEDOscopio de 8 bits**, que m
 
 ## Ejemplo 26: Señal de periodo T=2 ciclos(II)  
 
+En este ejemplo se genera la misma señal que el ejemplo 25: Un señal periódica de periodo T=2 ciclos, pero usando un contador unario del sistema módulo 2 de 2 marcas. Por ello tiene que inicializarse con el valor `'b10`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Periodica-04-T2-cto.png)  
+
+La señal que se obtiene es exactamente la misma que en el ejemplo 25
+
+## Ejemplo 27: Señal de periodo T=4 ciclos  
+
 TODO
-* Ej. Señales periódicas: LED parpadeante con Frecuencia 2Hz
-* Ej. Led flahsea cada 3 seg
-* PWM: 50%, 25: 5%?
+* LED parpadeante usando ciclos del sistema
 * Divisores?
 
 -------------------
@@ -611,7 +617,6 @@ TODO
 
 
 * Ábaco
-* LED parpadeante usando ciclos del sistema
 * Conversión Unario-binario
 * Conversión Binario-unario
 * Codificación one-hot
