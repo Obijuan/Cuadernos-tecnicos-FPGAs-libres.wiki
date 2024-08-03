@@ -605,8 +605,7 @@ La señal que se obtiene es exactamente la misma que en el ejemplo 25
 
 Para consolidar esta parte de generación de señales periódicas, vamos a obtener una de periodo T=4, utilizando un contador unario del sistema módulo 4, de 4 marcas
 
-
-(Dibujo de la señal)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Periodica-05-T4-senal.svg)  
 
 TODO
 
