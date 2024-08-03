@@ -619,18 +619,13 @@ Y esto es lo que se obtiene en el LEDOscopio:
 # Limitaciones del sistema unario
 
 TODO
+* El inconveniente de los sistemas unarios es que son poco eficientes para números altos. Por ejemplo, para poner el número 2000 hay que colocar dos mil marcas! Por eso usamos sistemas de codificación más eficientes... Pero no es una limitación conceptual
+* Generar una señañ de 1Hz: dividir entre 12 millones.... 12 millones de marcas!!!!! IMPOSIBLE!
+
 * LED parpadeante usando ciclos del sistema
 * Divisores?
 
--------------------
-# Borrador. Ideas preliminares
-
-
-* Todas las operaciones aritméticas se pueden hacer en Unario. Esto nos permite comprender fácilmente la naturaleza de los cálculos
-* El inconveniente de los sistemas unarios es que son poco eficientes para números altos. Por ejemplo, para poner el número 2000 hay que colocar dos mil marcas! Por eso usamos sistemas de codificación más eficientes... Pero no es una limitación conceptual
-
 ## Circuitos
-
 
 * Ábaco
 * Conversión Unario-binario
