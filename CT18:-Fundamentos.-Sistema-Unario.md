@@ -607,11 +607,13 @@ Para consolidar esta parte de generación de señales periódicas, vamos a obten
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Periodica-05-T4-senal.svg)  
 
+Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Periodica-06-T4-cto.png)  
+
+Y esto es lo que se obtiene en el LEDOscopio:
+
 TODO
-
-(Circuito)  
-
-(LEDOscopio)  
 
 TODO
 * LED parpadeante usando ciclos del sistema
