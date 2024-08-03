@@ -553,7 +553,17 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 ### Ejemplo 24: Contador unario módulo 4 de 4 marcas
 
+Ahora usamos un contador unario módulo 4 pero de 4 marcas. No se usa el 0. La secuencia que realiza el contador es: `1`, `11`, `111`, y `1111`. Al llegar a la última vuelve a comenzar
+
+Como ahora NO tenemos en cuenta el 0, para que sea un contador módulo 4 necesitamos **4 marcas**
+
 TODO
+
+![]()  
+
+En este **video de Youtube** se muestra su funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
 * Ej 25: Señales periódicas: LED parpadeante con Frecuencia 2Hz
 * Ej 26: Led flahsea cada 3 seg
