@@ -613,7 +613,9 @@ Este es el circuito:
 
 Y esto es lo que se obtiene en el LEDOscopio:
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Periodica-07-T4-escenario.svg)  
+
+# Limitaciones del sistema unario
 
 TODO
 * LED parpadeante usando ciclos del sistema
