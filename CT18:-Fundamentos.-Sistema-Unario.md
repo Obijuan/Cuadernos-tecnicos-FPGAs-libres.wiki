@@ -587,6 +587,12 @@ Este es el circuito:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Periodica-02-T2-cto.png)  
 
+Para visualizar esta señal periódica usamos el **LEDOscopio de 8 bits**, que mostramos en los LEDs de la placa **AP-LED8**. El LED de la izquierd (D7) representa el ciclo 0, y el de la derecha (D0) el ciclo 7:
+
+TODO
+
+(Dibujo)  
+
 
 TODO
 * Ej. Señales periódicas: LED parpadeante con Frecuencia 2Hz
