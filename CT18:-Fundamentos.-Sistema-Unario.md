@@ -567,6 +567,8 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 Observamos cómo la primera marca, la de la izquierda, siempre está presente en toda la secuencia. Por ello el LED de la izquierda siempre está encendido
 
+# Señales periódicas  
+
 TODO
 * Ej 25: Señales periódicas: LED parpadeante con Frecuencia 2Hz
 * Ej 26: Led flahsea cada 3 seg
