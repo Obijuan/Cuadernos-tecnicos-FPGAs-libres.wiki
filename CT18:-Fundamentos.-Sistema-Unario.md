@@ -44,6 +44,7 @@
   * [Ejemplo 24: Contador unario módulo 4 de 4 marcas](#ejemplo-24-contador-unario-m%C3%B3dulo-4-de-4-marcas)  
 * [Señales periódicas](#se%C3%B1ales-peri%C3%B3dicas)  
   * [Ejemplo 25: Señal de periodo T=2 ciclos](#ejemplo-25-se%C3%B1al-de-periodo-t2-ciclos)  
+  * [Ejemplo 26: Señal de periodo T=2 ciclos (II)](#ejemplo-26-se%C3%B1al-de-periodo-t2-ciclosii)  
 
 # Introducción
 
