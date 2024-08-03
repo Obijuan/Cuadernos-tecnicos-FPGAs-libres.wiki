@@ -563,9 +563,8 @@ Para la implementación del contador unario de 4 marcas se utiliza un registo de
 
 En este **video de Youtube** se muestra su funcionamiento:
 
-TODO
+[![Click to see the youtube video](http://img.youtube.com/vi/R15qsdUiQIQ/0.jpg)](https://www.youtube.com/watch?v=R15qsdUiQIQ)  
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
 * Ej 25: Señales periódicas: LED parpadeante con Frecuencia 2Hz
 * Ej 26: Led flahsea cada 3 seg
