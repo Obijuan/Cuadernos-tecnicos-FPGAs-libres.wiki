@@ -45,6 +45,7 @@
 * [Señales periódicas](#se%C3%B1ales-peri%C3%B3dicas)  
   * [Ejemplo 25: Señal de periodo T=2 ciclos](#ejemplo-25-se%C3%B1al-de-periodo-t2-ciclos)  
   * [Ejemplo 26: Señal de periodo T=2 ciclos (II)](#ejemplo-26-se%C3%B1al-de-periodo-t2-ciclosii)  
+  * [Ejemplo 27: Señal de periodo T=4 ciclos](#ejemplo-27-se%C3%B1al-de-periodo-t4-ciclos)  
 
 # Introducción
 
