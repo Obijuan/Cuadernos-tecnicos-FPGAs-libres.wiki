@@ -570,9 +570,26 @@ Observamos cómo la primera marca, la de la izquierda, siempre está presente en
 
 # Señales periódicas  
 
+En el [Cuaderno técnico 13: Señales periódicas y temporización] se trató en profundidad el tema de la generación de las señales periódicas, y se definió la terminología. En este apartado nos centraremos en los **fundamentos** para ver cómo todo nace del sistema unario
+
+## Ejemplo 25: Señal de periodo T=2 ciclos
+
+Empezamos por generar la señal más rápida posible: una que tiene de **periodo 2 ciclos de reloj del sistema**. Por ello necesitamos un contador módulo 2 (unario), que tiene 2 estados. La salida de biestable de la derecha es la señal a generar
+
+La señal generada es como se muestra en esta figura
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Periodica-01-T2.svg)  
+
+El **periodo** de esta señal es de **2 ciclos**, o lo que es lo mismo, su frecuencia es **la mitad** (F/2) de la del sistema: 12Mhz/2 = **6Mhz**
+
+Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Periodica-02-T2-cto.png)  
+
+
 TODO
-* Ej 25: Señales periódicas: LED parpadeante con Frecuencia 2Hz
-* Ej 26: Led flahsea cada 3 seg
+* Ej. Señales periódicas: LED parpadeante con Frecuencia 2Hz
+* Ej. Led flahsea cada 3 seg
 * PWM: 50%, 25: 5%?
 * Divisores?
 
