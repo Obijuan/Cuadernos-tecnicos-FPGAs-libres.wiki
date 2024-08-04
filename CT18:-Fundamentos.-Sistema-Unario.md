@@ -670,6 +670,14 @@ En estos ábacos vemos que hay algunos números que se pueden **representar** de
 
 Cuando se usan estos ábacos físicos, cada vez que hay 10 cuentas de unidades en la izquierda, se llevan a la derecha y se incrementan las decenas. De manera que el **número 10**, lo **representaremos siempre** con **0 unidades** y **1 decena**. El 20 con 0 unidades y 2 decenas. Más adelante eliminaremos esta redundancia para crear ábacos más optimizados y que sean más fáciles de implementar electrónicamente
 
+## Ábaco decimal optimizado
+
+Antes de seguir construyendo el ábaco, aprovechamos para **optimizarlo**. Hemos visto que hay **números redundantes**: se pueden representar mediante 2 configuraciones de cuentas diferentes. Esto NO representa un problema cuando estamos usando el ábaco físico, PERO si eliminamos esta redundancia los circuios se simplifican
+
+En el **ábaco decimal optimizado** utilizamos en cada fila **9 cuentas**. El sistema sigue siendo decimal (base 10), ya que en total en cada fila hay 10 estados: el 0 (ninguna marca) hasta el 9 (9 marcas en la izquierda)
+
+En esta figura se muestra la cuenta xxxxx
+
 
 TODO
 * LED parpadeante usando ciclos del sistema
