@@ -634,7 +634,20 @@ Necesitamos otra manera **más potente** de **codificar los números**, que prec
 
 # Ábaco
 
-Para solventar las limitaciones, el siguiente paso es **agrupar las marcas** en grupos que tengan diferenets valores. Con las marcas que hemos trabajado ahora tiene todas una **unidad** de valor. Por tanto, para representar el número 2000 necesitamos dos mil marcas!!
+En el **sistema unario** todas las marcas **valen la unidad**, por lo que si queremos representar por ejemplo el número 2000, ¡¡necesitamos colocar dos mil marcas!!
+
+Para solventar las **limitaciones**, el siguiente paso es **agrupar las marcas** en grupos que tengan diferentes valores. Estos valores pueden ser los que nosotros queramos, pero típicamente usamos el **sistema decimal**, por lo que agrupamos en **grupos de 10** (decenas, centenas, unidades de millar...). Así es como se disponen en los dispositivos mecánicos denominados **ábacos**
+
+## Ábaco decimal
+
+Estos son los ábacos típicos. Constan de varias filas. En cada fila hay 10 cuentas. La primera fila son las **unidades**, la segunda las **decenas**, la tercera las **centenas**...
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-00.jpg)  
+
+TODO
+
+
+Con las marcas que hemos trabajado ahora tiene todas una **unidad** de valor. Por tanto, para representar el número 2000 necesitamos dos mil marcas!!
 
 Estas primeras 10 marcas las situamos en una fila, como hasta ahora. Esto nos permite contar desde el 0 hasta el 10. Utilizaremos la alineación a la izquierda. En esta imagen se muestran la cuenta desde 0 hasta 10:
 
