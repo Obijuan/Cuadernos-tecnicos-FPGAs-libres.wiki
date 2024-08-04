@@ -49,6 +49,7 @@
 * [Limitaciones del sistema Unario](#limitaciones-del-sistema-unario)  
 * [Ábaco](#%C3%A1baco)  
   * [Ábaco decimal](#%C3%A1baco-decimal)  
+    * [Ábaco de unidades](#%C3%A1baco-de-unidades)  
   
 
 # Introducción
