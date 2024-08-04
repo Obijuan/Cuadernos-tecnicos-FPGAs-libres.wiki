@@ -662,11 +662,7 @@ Observamos que en total hay **11 valores**, del 0 al 10. Esto lo utilizaremos m�
 
 ### Ábaco de unidades y decenas
 
-TODO
-
-Ahora añadimos a nuestro ábaco una **segunda fila**, con **10 cuentas**, pero el peso de cada una de estas marcas es de 10: es decir, ahora representan las **decenas**. Cada marca de la segunda fila vale 10 unidades
-
-En esta figura se muestra la cuenta desde 10 hasta 20:
+Ahora añadimos a nuestro ábaco una **segunda fila**, con **10 cuentas**, donde cada cuenta vale 10: es decir, representan las **decenas**. En esta figura se muestra la cuenta desde 10 hasta 20:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-02.svg)  
 
