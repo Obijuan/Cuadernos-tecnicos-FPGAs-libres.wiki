@@ -695,6 +695,7 @@ El **valor máximo** de este ábaco es de **99**. Pero como se incluye el 0, en 
 TODO
 
 * Ejemplo 29: Contador módulo 100. Cuenta de 10 segundos
+* Reto del número 2000
 * LED parpadeante usando ciclos del sistema
 * Conversión Unario-binario
 * Conversión Binario-unario
