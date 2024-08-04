@@ -50,6 +50,7 @@
 * [Ábaco](#%C3%A1baco)  
   * [Ábaco decimal](#%C3%A1baco-decimal)  
     * [Ábaco de unidades](#%C3%A1baco-de-unidades)  
+    * [Ábaco de unidades y decenas](#%C3%A1baco-de-unidades-y-decenas)  
   
 
 # Introducción
