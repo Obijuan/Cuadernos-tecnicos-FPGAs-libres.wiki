@@ -47,6 +47,7 @@
   * [Ejemplo 26: Señal de periodo T=2 ciclos (II)](#ejemplo-26-se%C3%B1al-de-periodo-t2-ciclosii)  
   * [Ejemplo 27: Señal de periodo T=4 ciclos](#ejemplo-27-se%C3%B1al-de-periodo-t4-ciclos)  
 * [Limitaciones del sistema Unario](#limitaciones-del-sistema-unario)  
+* [Ábaco](#%C3%A1baco)  
 
 # Introducción
 
