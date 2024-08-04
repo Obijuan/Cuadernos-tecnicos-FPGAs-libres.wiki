@@ -639,22 +639,25 @@ En el **sistema unario** todas las marcas **valen la unidad**, por lo que si que
 
 Para solventar las **limitaciones**, el siguiente paso es **agrupar las marcas** en grupos que tengan diferentes valores. Estos valores pueden ser los que nosotros queramos, pero típicamente usamos el **sistema decimal**, por lo que agrupamos en **grupos de 10** (decenas, centenas, unidades de millar...). Así es como se disponen en los dispositivos mecánicos denominados **ábacos**
 
+Estudiaremos el funcionamiento de estos ábacos, paso a paso, para **replicar su comportamiento electrónicamente**
+
 ## Ábaco decimal
 
 Estos son los ábacos típicos. Constan de varias filas. En cada fila hay 10 cuentas. La primera fila son las **unidades**, la segunda las **decenas**, la tercera las **centenas**...
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-00.jpg)  
 
-TODO
+Utilizaremos el sistema unario con **alineación a la izquierda**. Las cuentas que están en la derecha es como si NO existiesen. Para entender su funcionamiento iremos construyéndolo poco a poco
 
+### Ábaco de unidades
 
-Con las marcas que hemos trabajado ahora tiene todas una **unidad** de valor. Por tanto, para representar el número 2000 necesitamos dos mil marcas!!
-
-Estas primeras 10 marcas las situamos en una fila, como hasta ahora. Esto nos permite contar desde el 0 hasta el 10. Utilizaremos la alineación a la izquierda. En esta imagen se muestran la cuenta desde 0 hasta 10:
+Comenzamos con un **ábaco decimal de unidades**. Está formado por **una única fila** que tiene **10 cuentas**, lo que nos permite contar desde el 0 hasta el 10. En nuestros diagramas estas cuentas las dibujaremos en color verde (🟢️): 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-01.svg)  
 
-Observamo que en total hay 11 valores, del 0 al 10
+Observamos que en total hay **11 valores**, del 0 al 10. Esto lo utilizaremos más adelante para construir el **ábaco optimizado** y luego implementarlo mediante circuitos
+
+TODO
 
 Ahora añadimos a nuestro ábaco una **segunda fila**, con **10 cuentas**, pero el peso de cada una de estas marcas es de 10: es decir, ahora representan las **decenas**. Cada marca de la segunda fila vale 10 unidades
 
