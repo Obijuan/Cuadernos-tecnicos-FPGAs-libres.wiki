@@ -48,6 +48,7 @@
   * [Ejemplo 27: Señal de periodo T=4 ciclos](#ejemplo-27-se%C3%B1al-de-periodo-t4-ciclos)  
 * [Limitaciones del sistema Unario](#limitaciones-del-sistema-unario)  
 * [Ábaco](#%C3%A1baco)  
+  * [Ábaco decimal](#%C3%A1baco-decimal)  
 
 # Introducción
 
