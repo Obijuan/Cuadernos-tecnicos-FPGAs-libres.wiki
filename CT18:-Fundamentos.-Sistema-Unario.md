@@ -618,9 +618,20 @@ Y esto es lo que se obtiene en el LEDOscopio:
 
 # Limitaciones del sistema unario
 
+El **sistema uniario** es **muy intuitivo** y **muy sencillo** de entender. Y con él se pueden realizar todas las operaciones aritméticas básicas. Sin embargo tiene una **liminación**: funciona muy bien para números bajos, pero es **muy poco eficiente para números altos**
+
+Si por ejemplo queremos representar el número 2000.... ¡Necesitmos escribir dos mil marcas!!  Esto es algo inviable. Y si lo queremos almacenar en nuestros circuitos, necesitamos un registro de 2000 biestables!!!
+
+También, por ejemplo, si partimos de una señal de reloj del sistema de 12Mhz, y queremos obtener a partir de ella una **señal de 1Hz**, tenemos que construir un divisor de 12.000.000, de forma que 12Mhz / 12.000.000 = 1Hz. Para construir este divisor necesitamos un contador Módulo 12 millones... para lo que necesitamos almacenar 12 millones de marcas... es decir.... **necesitamos ¡¡12 millones de biestables!!**
+
+Recopilamos estos dos problemas en forma de **retos**:
+
+* **Reto 1**: ¿Cómo almacenar el número 2000 en unario?
+* **Reto 2**: ¿Cómo generar una señal de 1Hz en unario? (Divisor entre 12 millones)
+
+Necesitamos otra manera **más potente** de **codificar los números**, que se precise de muchísimos menos biestables D
+
 TODO
-* El inconveniente de los sistemas unarios es que son poco eficientes para números altos. Por ejemplo, para poner el número 2000 hay que colocar dos mil marcas! Por eso usamos sistemas de codificación más eficientes... Pero no es una limitación conceptual
-* Generar una señañ de 1Hz: dividir entre 12 millones.... 12 millones de marcas!!!!! IMPOSIBLE!
 * Abaco
 * LED parpadeante usando ciclos del sistema
 
