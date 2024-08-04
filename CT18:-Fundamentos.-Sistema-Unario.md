@@ -689,9 +689,10 @@ El **valor máximo** de este ábaco es de **99**. Pero como se incluye el 0, en 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-05.svg)  
 
+### Ejemplo 28: Contador manual módulo 10
+
 TODO
 
-* Ejemplo 28: Contador manual módulo 10 
 * Ejemplo 29: Contador módulo 100
 * LED parpadeante usando ciclos del sistema
 * Conversión Unario-binario
