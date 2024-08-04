@@ -657,6 +657,8 @@ Comenzamos con un **ábaco decimal de unidades**. Está formado por **una única
 
 Observamos que en total hay **11 valores**, del 0 al 10. Esto lo utilizaremos más adelante para construir el **ábaco optimizado** y luego implementarlo mediante circuitos
 
+### Ábaco de unidades y decenas
+
 TODO
 
 Ahora añadimos a nuestro ábaco una **segunda fila**, con **10 cuentas**, pero el peso de cada una de estas marcas es de 10: es decir, ahora representan las **decenas**. Cada marca de la segunda fila vale 10 unidades
