@@ -666,8 +666,10 @@ Ahora añadimos a nuestro ábaco una **segunda fila**, con **10 cuentas**, donde
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-02.svg)  
 
-TODO
-* Hay REDUNDANCIA!!!  
+En estos ábacos vemos que hay algunos números que se pueden **representar** de **dos formas diferentes**. Decimos que hay **redundancia**. Por ejemplo el número 20 lo podemos representar con 10 unidades y 1 decena. Pero también con 2 decenas. El número 10 también es redundante: lo podemos representar medaite 10 unidades, ó medinte una decena
+
+Cuando se usan estos ábacos físicos, cada vez que hay 10 cuentas de unidades en la izquierda, se llevan a la derecha y se incrementan las decenas. De manera que el **número 10**, lo **representaremos siempre** con **0 unidades** y **1 decena**. El 20 con 0 unidades y 2 decenas. Más adelante eliminaremos esta redundancia para crear ábacos más optimizados y que sean más fáciles de implementar electrónicamente
+
 
 TODO
 * LED parpadeante usando ciclos del sistema
