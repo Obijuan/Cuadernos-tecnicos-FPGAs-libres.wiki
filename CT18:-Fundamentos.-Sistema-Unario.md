@@ -636,7 +636,13 @@ Necesitamos otra manera **más potente** de **codificar los números**, que prec
 
 Para solventar las limitaciones, el siguiente paso es **agrupar las marcas** en grupos que tengan diferenets valores. Con las marcas que hemos trabajado ahora tiene todas una **unidad** de valor. Por tanto, para representar el número 2000 necesitamos dos mil marcas!!
 
-Estas primeras 10 marcas las situamos en una fila, como hasta ahora. Esto nos permite contar desde el 0 hasta el 10. Utiliz En aremos la alineación a la izquierda. En esta imagen se muestran varios números usando este sistema:
+Estas primeras 10 marcas las situamos en una fila, como hasta ahora. Esto nos permite contar desde el 0 hasta el 10. Utilizaremos la alineación a la izquierda. En esta imagen se muestran la cuenta desde 0 hasta 10:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-01.svg)  
+
+Observamo que en total hay 11 valores, del 0 al 10
+
+Ahora añadimos a nuestro ábaco una **segunda fila**, con **10 cuentas**, pero el peso de cada una de estas marcas es de 10: es decir, ahora representan las **decenas**. Cada marca de la segunda fila vale 10 unidades
 
 (Dibujo)  
 
