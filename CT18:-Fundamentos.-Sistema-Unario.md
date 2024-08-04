@@ -688,6 +688,9 @@ En esta otra figura se muestra la cuenta desde el 10 hasta el 20, y comprobamos 
 El **valor máximo** de este ábaco es de **99**. Aquí es donde vemos cómo las limitaciones se han reducido. Antes necesitaríamos 99 marcas para representar este número en Unario. Con el ábaco optimizado sólo necesitamos 18. ¡Nos hemos ahorrado 81 marcas!
 
 TODO
+
+(Dibujo del numero máximo)  
+
 * LED parpadeante usando ciclos del sistema
 * Conversión Unario-binario
 * Conversión Binario-unario
