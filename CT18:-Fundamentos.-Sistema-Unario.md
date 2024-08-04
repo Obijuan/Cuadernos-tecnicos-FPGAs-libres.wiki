@@ -644,7 +644,12 @@ Observamo que en total hay 11 valores, del 0 al 10
 
 Ahora añadimos a nuestro ábaco una **segunda fila**, con **10 cuentas**, pero el peso de cada una de estas marcas es de 10: es decir, ahora representan las **decenas**. Cada marca de la segunda fila vale 10 unidades
 
-(Dibujo)  
+En esta figura se muestra la cuenta desde 10 hasta 20:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-02.svg)  
+
+TODO
+* Hay REDUNDANCIA!!!  
 
 TODO
 * LED parpadeante usando ciclos del sistema
