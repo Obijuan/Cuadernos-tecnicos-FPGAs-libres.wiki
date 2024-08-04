@@ -629,10 +629,11 @@ Recopilamos estos dos problemas en forma de **retos**:
 * **Reto 1**: ¿Cómo almacenar el número 2000 en unario?
 * **Reto 2**: ¿Cómo generar una señal de 1Hz en unario? (Divisor entre 12 millones)
 
-Necesitamos otra manera **más potente** de **codificar los números**, que se precise de muchísimos menos biestables D
+Necesitamos otra manera **más potente** de **codificar los números**, que precise de muchísimos menos biestables D
+
+# Ábaco
 
 TODO
-* Abaco
 * LED parpadeante usando ciclos del sistema
 
 ## Circuitos
