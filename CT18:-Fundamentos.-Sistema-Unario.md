@@ -677,7 +677,9 @@ Antes de seguir construyendo el ábaco, aprovechamos para **optimizarlo**. Hemos
 
 En el **ábaco decimal optimizado** utilizamos en cada fila **9 cuentas**. El sistema sigue siendo decimal (base 10), ya que en total en cada fila hay 10 estados: el 0 (ninguna marca) hasta el 9 (9 marcas en la izquierda)
 
-En esta figura se muestra la cuenta xxxxx
+En esta figura se muestra la cuenta desde el 0 hasta el 10, y se puede ver cómo el 10 sólo se representa de una única manera
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-03.svg)  
 
 
 TODO
