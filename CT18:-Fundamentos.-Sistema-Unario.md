@@ -768,6 +768,8 @@ Observamos que efectivamente la señal `fila1` **dura 12 ciclos de reloj**, que 
 ### Ejemplo 31: Señal de 100Khz
 
 TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-15-Ej-31-cto.png)  
+
 * LED parpadeante usando ciclos del sistema
 * Conversión Unario-binario
 * Conversión Binario-unario
