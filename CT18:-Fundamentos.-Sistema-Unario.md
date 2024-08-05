@@ -692,6 +692,10 @@ El **valor máximo** de este ábaco es de **99**. Pero como se incluye el 0, en 
 
 ### Ejemplo 28: Contador manual módulo 10
 
+Comenzamos implementando la **primera fila** del ábaco decimal optimizado: **las unidades**. Colocamos **9 Biestables** y construimos un **contador unario módulo 10**, que se incrementa cada vez que apretamos el pulsador `SW1`. El resultado se muestra en **9 LEDs**, conectados a los pines de D8 a D0
+
+
+
 TODO
 
 * Ejemplo 29: Contador módulo 100. Cuenta de 10 segundos
