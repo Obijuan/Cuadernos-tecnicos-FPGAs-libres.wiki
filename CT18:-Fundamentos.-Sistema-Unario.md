@@ -712,9 +712,7 @@ Una nueva pulsación (la décima) hace que el contador se reinicie a 0, por lo q
 
 En este **vídeo de Youtube** vemos el funcionamiento:
 
-TODO
-
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/FAxzU4hi5qE/0.jpg)](https://www.youtube.com/watch?v=FAxzU4hi5qE)  
  
 
 TODO
