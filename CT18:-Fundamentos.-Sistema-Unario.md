@@ -694,7 +694,11 @@ El **valor máximo** de este ábaco es de **99**. Pero como se incluye el 0, en 
 
 Comenzamos implementando la **primera fila** del ábaco decimal optimizado: **las unidades**. Colocamos **9 Biestables** y construimos un **contador unario módulo 10**, que se incrementa cada vez que apretamos el pulsador `SW1`. El resultado se muestra en **9 LEDs**, conectados a los pines de D8 a D0
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-06-Ej-28-cont-M10.png)  
 
+Este es el escenario. Colocamos la **placa AP-LED8**. Pero como sólo tiene 8 LEDs (y necesitamos nueve) conectamos **otra placa de 6 LEDs** en los pines D13-D8. El contador se muestra en los 9 LEDs empezando desde la derecha
+
+(Foto escenario)  
 
 TODO
 
