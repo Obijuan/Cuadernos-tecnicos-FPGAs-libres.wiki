@@ -53,6 +53,7 @@
     * [Ábaco de unidades y decenas](#%C3%A1baco-de-unidades-y-decenas)  
   * [Ábaco decimal optimizado](#%C3%A1baco-decimal-optimizado)  
     * [Ejemplo 28: Contador manual módulo 10](#ejemplo-28-contador-manual-m%C3%B3dulo-10)  
+    * [Ejemplo 29: Contador módulo 100. Cuenta de 10 segundos](#ejemplo-29-contador-m%C3%B3dulo-100-cuenta-de-10-segundos)  
   
 
 # Introducción
