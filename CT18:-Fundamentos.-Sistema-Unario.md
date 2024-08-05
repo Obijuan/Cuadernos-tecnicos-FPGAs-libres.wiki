@@ -698,7 +698,24 @@ Comenzamos implementando la **primera fila** del ábaco decimal optimizado: **la
 
 Este es el escenario. Colocamos la **placa AP-LED8**. Pero como sólo tiene 8 LEDs (y necesitamos nueve) conectamos **otra placa de 6 LEDs** en los pines D13-D8. El contador se muestra en los 9 LEDs empezando desde la derecha
 
-(Foto escenario)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-07-Ej-28-escenario.svg)  
+
+La primera vez que se aprieta el pulsador SW1 el contador **vale 1**, y se enciende el **LED de la izquierda**:
+
+TODO
+
+(Foto)  
+
+Sucesivas pulsaciones incrementan las unidades hasta llegar al valor máximo de 9:
+
+(Foto)
+
+Una nueva pulsación (la décima) hace que el contador se reinicie a 0, por lo que todos los LEDs se apagan
+
+En este **vídeo de Youtube** vemos el funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+ 
 
 TODO
 
