@@ -714,10 +714,11 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/FAxzU4hi5qE/0.jpg)](https://www.youtube.com/watch?v=FAxzU4hi5qE)  
  
+### Ejemplo 29: Contador módulo 100. Cuenta de 10 segundos
+
+
 
 TODO
-
-* Ejemplo 29: Contador módulo 100. Cuenta de 10 segundos
 * Reto del número 2000
 * LED parpadeante usando ciclos del sistema
 * Conversión Unario-binario
