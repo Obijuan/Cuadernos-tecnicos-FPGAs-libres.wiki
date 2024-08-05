@@ -736,15 +736,7 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 Ya estamos listos para responder al reto planteado en los apartado anteriores... En el sistema Unario, **¿Cómo podemos representar el número 2000?**. Si usamos el sistema unario puro, necesitamos 2000 marcas (2000 biestables). Esto es totalmente inviable. Por ello hay que utilizar el sistema del ábaco. Necesitamos **4 filas de 9 marcas**: **unidades** (x1), **decenas** (x10), **centenas** (x100) y **unidades de millar** (x1000)
 
-TODO
-
-(Dibujo abaco)  
-
-unidades
-decenas
-centenas
-unidades de millas
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-12-filas-4.svg)  
 
 TODO
 * LED parpadeante usando ciclos del sistema
