@@ -760,10 +760,9 @@ El divisor entre 12 lo implementamos con un **contador unario módulo 12**. Pero
 
 La señal `fila1` es la que se activa cuando se ha completado la fila 1 del ábaco, que es de 11 marcas. Es esta señal la que utilizamos para resetear el contador. Y es la señal que divide entre 12 la del reloj, por lo que debe durar **12 ciclos de reloj**. La **medimos** con el **Analizador lógico**. Estos con los resultados:
 
-TODO  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-14-Ej-30-medidas.png)  
 
-(Medición)  
-
+Observamos que efectivamente la señal `fila1` **dura 12 ciclos de reloj**, que se corresponde con una señal de **frecuencia 1Mhz** (Periodo de 1µs)
 
 TODO
 * LED parpadeante usando ciclos del sistema
