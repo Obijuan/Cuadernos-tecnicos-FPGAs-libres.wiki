@@ -57,6 +57,7 @@
   * [Reto del número 2000](#reto-del-n%C3%BAmero-2000)  
   * [Reto de la señal de 1 Hz](#reto-de-la-se%C3%B1al-de-1hz)  
     * [Ejemplo 30: Señal de 1Mhz](#ejemplo-30-se%C3%B1al-de-1mhz)  
+    * [Ejemplo 31: Señal de 100Khz](#ejemplo-31-se%C3%B1al-de-100khz)  
   
 
 # Introducción
