@@ -764,6 +764,8 @@ La señal `fila1` es la que se activa cuando se ha completado la fila 1 del ába
 
 Observamos que efectivamente la señal `fila1` **dura 12 ciclos de reloj**, que se corresponde con una señal de **frecuencia 1Mhz** (Periodo de 1µs)
 
+### Ejemplo 31: Señal de 100Khz
+
 TODO
 * LED parpadeante usando ciclos del sistema
 * Conversión Unario-binario
