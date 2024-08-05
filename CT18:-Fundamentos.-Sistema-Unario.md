@@ -756,9 +756,11 @@ Empezamos generando una señal de 1Mhz. Para ello basta con construir un divisor
 
 El divisor entre 12 lo implementamos con un **contador unario módulo 12**. Pero utilizaremos un **ábaco optimizado**, por lo que sólo necesitamos **11 marcas** (11 marcas + 0 = 12 estados). Este es el circuito:
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-13-Ej-30-cto.png)  
 
-(Circuito)  
+La señal `fila1` es la que se activa cuando se ha completado la fila 1 del ábaco, que es de 11 marcas. Es esta señal la que utilizamos para resetear el contador. Y es la señal que divide entre 12 la del reloj, por lo que debe durar **12 ciclos de reloj**. La **medimos** con el **Analizador lógico**. Estos con los resultados:
+
+TODO  
 
 (Medición)  
 
