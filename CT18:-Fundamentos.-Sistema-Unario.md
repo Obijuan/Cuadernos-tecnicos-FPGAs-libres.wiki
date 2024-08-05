@@ -731,9 +731,11 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/poKl-eUTEDw/0.jpg)](https://www.youtube.com/watch?v=poKl-eUTEDw)  
 
+## Reto del número 2000
+
+
 
 TODO
-* Reto del número 2000
 * LED parpadeante usando ciclos del sistema
 * Conversión Unario-binario
 * Conversión Binario-unario
