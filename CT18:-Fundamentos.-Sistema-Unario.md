@@ -752,7 +752,15 @@ Iremos resolviendo el reto paso a paso, usando varios circuitos intermedios, par
 
 ### Ejemplo 30: Señal de 1Mhz
 
+Empezamos generando una señal de 1Mhz. Para ello basta con construir un divisor entre 12. Dado que la señal de reloj del sistema es de 12Mhz, al dividirlo entre 12 obtenemos una señal de 1Mhz
 
+El divisor entre 12 lo implementamos con un **contador unario módulo 12**. Pero utilizaremos un **ábaco optimizado**, por lo que sólo necesitamos **11 marcas** (11 marcas + 0 = 12 estados). Este es el circuito:
+
+TODO
+
+(Circuito)  
+
+(Medición)  
 
 
 TODO
