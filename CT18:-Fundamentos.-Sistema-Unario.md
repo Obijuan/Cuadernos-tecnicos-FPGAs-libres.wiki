@@ -702,11 +702,11 @@ Este es el escenario. Colocamos la **placa AP-LED8**. Pero como sólo tiene 8 LE
 
 La primera vez que se aprieta el pulsador SW1 el contador **vale 1**, y se enciende el **LED de la izquierda**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-08-Ej-28-escenario2.png)  
+
+Sucesivas pulsaciones incrementan las unidades hasta llegar al **valor máximo de 9**:
+
 TODO
-
-(Foto)  
-
-Sucesivas pulsaciones incrementan las unidades hasta llegar al valor máximo de 9:
 
 (Foto)
 
