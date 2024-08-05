@@ -729,7 +729,8 @@ El escenario es el mismo que el del ejemplo anterior. Ahora el LED D13 se usamo 
 
 En este **vídeo de Youtube** vemos el funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/poKl-eUTEDw/0.jpg)](https://www.youtube.com/watch?v=poKl-eUTEDw)  
+
 
 TODO
 * Reto del número 2000
