@@ -811,6 +811,8 @@ Lo medimos con el analizador lógico **icerok**:
 
 ### Cálculo para obtener la señal de 1Hz
 
+Podríamos seguir haciendo ejemplo para generar el resto de señales y medilar....
+
 TODO
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-21-Ej-34-calculo.svg)  
