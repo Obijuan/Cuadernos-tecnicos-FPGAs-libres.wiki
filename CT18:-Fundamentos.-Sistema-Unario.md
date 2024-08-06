@@ -767,8 +767,26 @@ Observamos que efectivamente la señal `fila1` **dura 12 ciclos de reloj**, que 
 
 ### Ejemplo 31: Señal de 100Khz
 
-TODO
+Seguimos con nuestro viaje a la generación de la señal de 1 Hz. Ya tenemos una de 1Mhz. El siguiente paso es **dividirlo** entre 10 para obtener una señal de 100Khz. Así, lo que tenemos son **dos divisores encadenados**. Partimos de una señal de 12Mhz  y la dividimos entre 12 y luego entre 10. Matemáticamente escribimos: F/12/10 = F * 1/12 * 1/10 = F * 1 / 120. Es decir, que al encadenar los divisores obtenemos un nuevo divisor que realiza una división igual al producto de las divisiones. En nuestro caso es una división entre **120**
+
+Para este segundo divisor usamos un **contador unario optimizado de 9 marcas**
+
+En nuestro "abaco" tenemos ahora dos filas. La `fila1` de 11 marcas, para dividir entre 12. La `fila2` de 9 marcas, para dividir entre 10
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-15-Ej-31-cto.png)  
+
+
+
+TODO
+
+Utilizamos dos divisores encadenados para dividir la señal de reloj entre 12 y luego entre 10 (División total de 120), lo que  
+nos genera una señal final de 100Khz. Con la primera división obtenemos una señal de 1Mhz. Y con la segunda 1Mhz/10 = 100Khz
+
+Para el segundo divisor usamos un contador unario optimizado de 9 marcas.
+Comprobaremos que la señal es correcta midiéndola con el Analizador interno **iceRok**
+
+TODO
+
 
 * LED parpadeante usando ciclos del sistema
 * Conversión Unario-binario
