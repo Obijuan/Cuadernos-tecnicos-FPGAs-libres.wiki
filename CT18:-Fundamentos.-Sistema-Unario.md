@@ -800,9 +800,13 @@ Y comprobamos que efectivamente la señal es de 10Khz
 
 ### Ejemplo 33: Señal de 1Khz
 
+Añadimos la **fila 4**, con 9 marcas para dividir entre 10 la señal de 10Khz de la fila anterior, obteniendo la señal de 1Khz. La fila 4 es similar a la 3 (copy & paste), cambiando los nombres de las etiquetas
 
-TODO
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-19-Ej-33-cto.png)  
+
+Lo medimos con el analizador lógico **icerok**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-20-Ej-33-medicion.png)  
 
 TODO
 * LED parpadeante usando ciclos del sistema
