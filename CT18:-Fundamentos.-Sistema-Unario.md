@@ -808,6 +808,14 @@ Lo medimos con el analizador lógico **icerok**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-20-Ej-33-medicion.png)  
 
+### Cálculo para obtener la señal de 1Hz
+
+TODO
+
+### Ejemplo 34: Señal de 1Hz
+
+Ya
+
 TODO
 * LED parpadeante usando ciclos del sistema
 * Conversión Unario-binario
