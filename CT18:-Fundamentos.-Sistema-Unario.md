@@ -784,7 +784,12 @@ Esta señal es la que medimos con el analizador lógico **icerok**
 
 Vemos que efectivamente la señal obtenida es de **100Khz**, y cada periodo dura 120 ciclos (es el divisor)
 
+### Ejemplo 32: Señal de 10Khz
+
 TODO
+
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-17-Ej-32-cto.png)  
 
 * LED parpadeante usando ciclos del sistema
 * Conversión Unario-binario
