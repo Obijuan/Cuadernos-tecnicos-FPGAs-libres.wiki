@@ -775,18 +775,16 @@ En nuestro "abaco" tenemos ahora dos filas. La `fila1` de 11 marcas, para dividi
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-15-Ej-31-cto.png)  
 
+Este segundo divisor lo denominamos de "decenas" (aunque el valor de cada marca es de 12). Se incrementa cuando llega un tic por la señal de 
+`fila1`, a diferencia del primer divisor que se incrementa con cada ciclo del sistema. Cuando se completa la fila 2 Y también la `fila1` es cuando el segundo contador da la vuelta (y se activa `fila2`)
 
+Esta señal es la que medimos con el analizador lógico **icerok**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-16-Ej-31-medicion.png)  
+
+Vemos que efectivamente la señal obtenida es de **100Khz**, y cada periodo dura 120 ciclos (es el divisor)
 
 TODO
-
-Utilizamos dos divisores encadenados para dividir la señal de reloj entre 12 y luego entre 10 (División total de 120), lo que  
-nos genera una señal final de 100Khz. Con la primera división obtenemos una señal de 1Mhz. Y con la segunda 1Mhz/10 = 100Khz
-
-Para el segundo divisor usamos un contador unario optimizado de 9 marcas.
-Comprobaremos que la señal es correcta midiéndola con el Analizador interno **iceRok**
-
-TODO
-
 
 * LED parpadeante usando ciclos del sistema
 * Conversión Unario-binario
