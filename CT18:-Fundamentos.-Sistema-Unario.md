@@ -802,6 +802,9 @@ Y comprobamos que efectivamente la señal es de 10Khz
 
 
 TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-19-Ej-33-cto.png)  
+
+TODO
 * LED parpadeante usando ciclos del sistema
 * Conversión Unario-binario
 * Conversión Binario-unario
