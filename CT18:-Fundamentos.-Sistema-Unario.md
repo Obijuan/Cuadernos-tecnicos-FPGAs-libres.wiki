@@ -59,6 +59,7 @@
     * [Ejemplo 30: Señal de 1Mhz](#ejemplo-30-se%C3%B1al-de-1mhz)  
     * [Ejemplo 31: Señal de 100Khz](#ejemplo-31-se%C3%B1al-de-100khz)  
     * [Ejemplo 32: Señal de 10Khz](#ejemplo-32-se%C3%B1al-de-10khz)  
+    * [Ejemplo 33: Señal de 1Khz](#ejemplo-33-se%C3%B1al-de-1khz)  
   
 
 # Introducción
