@@ -787,13 +787,20 @@ Vemos que efectivamente la señal obtenida es de **100Khz**, y cada periodo dura
 
 ### Ejemplo 32: Señal de 10Khz
 
-TODO
-
+Añadimos una nueva fila en el ábaco (`fila 3`), con 9 marcas para dividir entre 10 la señal de 100Khz de la fila anterior, obteniendo la señal de 10Khz. La fila 3 es similar a la 2 (copy & paste), cambiando los nombres de las etiquetas
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-17-Ej-32-cto.png)  
 
+Lo medimos con el analizador lógico **icerok**:
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-18-Ej-32-medicion.png)  
 
+Y comprobamos que efectivamente la señal es de 10Khz
+
+### Ejemplo 33: Señal de 1Khz
+
+
+TODO
 * LED parpadeante usando ciclos del sistema
 * Conversión Unario-binario
 * Conversión Binario-unario
