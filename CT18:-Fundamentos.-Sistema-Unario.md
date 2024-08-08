@@ -855,12 +855,63 @@ TODO
 * Decodifican de Binario a Unario
 
 TODO
-* Codificación one-hot
+# Codificación one-hot
 
-Nota: Para contar tiempo, antes tenemos que saber "contar" cualquier cosa
+TODO
+* Supongamos un sistema unario de 4 marcas, con la restricción de que al menos tiene que haber una marca... es decir, que el número "sin ninguna" marca no sea válido. En ese caso tenemos la siguiente cuenta:
+* 🟢️
+* 🟢️🟢️
+* 🟢️🟢️🟢️
+* 🟢️🟢️🟢️🟢️
+
+En total representamos 4 números. Ahora supongamos que con este sistema queremos usar el 0. Usamos el primero número. Es decir, cuando hay sólo 1 marca, tenemos el 0, con 2 marcas el 1, con 3 marcas el 2 y con 4 marcas el 3. Los números que representamos con del 0 al 3:
+* 0: 🟢️
+* 1: 🟢️🟢️
+* 2: 🟢️🟢️🟢️
+* 3: 🟢️🟢️🟢️🟢️
+
+Ahora "simplificamos" este sistema y nos quedamos sólo con la marca final, de más a la derecha. Las marcas de la izquierda las sustituimos por espacios:
+
+* 0: 🟢️
+* 1:  🟢️
+* 2:   🟢️
+* 3*    🟢️
+
+El número queda representado por la posición de la marca derecha. El aspecto es un poco raro, pero al fin y al cabo es un sistema unario, con las mismas propiedades
+
+ESta codificación unaria se llama one-hot. Recibe ese nombre porque sólo hay una marca en cada número. Típicamente la marca activa (on-hot) la ponemos con un 1, y la ausencia de marcas la describimos con un 0:
+
+* 0: 1000
+* 1: 0100
+* 2: 0010
+* 3: 0001
+
+Los números aquí representados están alineados a la izquierda. PERO típicamente, con la codificación one-hot usamos alineación derecha:
+
+* 0: 0001
+* 1: 0010
+* 2: 0100
+* 3: 1000
+
+Aquí vemos una propiedad muy interesante: El número que representa es realidad es ¡La posición de la marca! (Comenzando por 0)
+
+|Num/Posicion| 3 | 2 | 1 | 0 |
+|------------|---|---|---|---|
+|  0         | 0 | 0 | 0 | 1 |
+|  1         | 0 | 0 | 1 | 0 |
+|  2         | 0 | 1 | 0 | 1 |
+|  3         | 1 | 0 | 0 | 0 |
+
+La codificación one-hot se utiliza MUCHÍSIMO. Se usa en los circuitos donde en un momento determinado SÓLO puede haber una única cosa activa a la vez. Por ejemplo para representar el estado de un autómata (sólo hay un estado activo cada vez). O la posición de una partícula moviéndose por pocos leds...
+
+
+# Otros:
+* Unario: Contador incremento/decremento manual (para subir y bajar volumen por ejemplo)
+* Unario: Acceso al bus... (tal vez con 1-hot?)
+
 
 ## Almacen
-
+Nota: Para contar tiempo, antes tenemos que saber "contar" cualquier cosa
 * Marca:  🟩️
 
 # Enlaces
