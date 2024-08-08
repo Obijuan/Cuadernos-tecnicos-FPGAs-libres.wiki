@@ -828,15 +828,17 @@ Implementamos el ábaco mostrado en la sección anterior. Las filas de la **2** 
 
 El analizador lógico interno **icerok** del sistema toma muestras de las señales a la **velocidad de 12Mhz**. Como la memoria máxima interna en la Alhambra II es de 16Kb, sólo nos da para almacenar hasta **1.3ms**. Señales con duraciones mayores a ese tiempo **NO SE PUEDEN MEDIR**
 
-Para solucionar este probelma hay dos opciones:
+Para solucionar este probelma hay **dos opciones**:
 * **1)** Utilizar un analizador lógico externo
 * **2)** Comparar la señal con otra de referencia que previamente haya sido medida
 
-Es este circuito utilizamos la **opción 2**. Usamos un **corazón de 1Hz**, que ha sido diseñado en el xxx y medido. La señal final `fila 7` se cada por el D0, y la del corazón por D1. Visualmente comprobamos que **laten** a la misma frecuencia
+Es este circuito utilizamos la **opción 2**. Usamos un **corazón de 1Hz**, que ha sido diseñado en el **Cuaderno técnico**: [CT13: Señales periódicas y temporización](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT13:-Se%C3%B1ales-peri%C3%B3dicas-y-temporizaci%C3%B3n) y medido. La señal final `fila 7` se cada por el **D0**, y la del corazón por **D1**. Visualmente comprobamos que **laten** a la misma frecuencia
 
 En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
+
 
 
 TODO
