@@ -906,8 +906,9 @@ La codificación one-hot se utiliza MUCHÍSIMO. Se usa en los circuitos donde en
 
 
 # Otros:
+* Unario: Acceso al bus (tablas? Mux?)...
 * Unario: Contador incremento/decremento manual (para subir y bajar volumen por ejemplo)
-* Unario: Acceso al bus... (tal vez con 1-hot?)
+
 
 
 ## Almacen
