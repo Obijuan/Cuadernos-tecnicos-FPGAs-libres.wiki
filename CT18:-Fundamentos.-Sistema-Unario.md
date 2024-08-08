@@ -61,6 +61,7 @@
     * [Ejemplo 32: Señal de 10Khz](#ejemplo-32-se%C3%B1al-de-10khz)  
     * [Ejemplo 33: Señal de 1Khz](#ejemplo-33-se%C3%B1al-de-1khz)  
     * [Cálculo para obtener la señal de 1Hz](#c%C3%A1lculo-para-obtener-la-se%C3%B1al-de-1hz)  
+    * [Ejemplo 34: Señal de 1Hz](#ejemplo-34-se%C3%B1al-de-1hz)  
   
 
 # Introducción
