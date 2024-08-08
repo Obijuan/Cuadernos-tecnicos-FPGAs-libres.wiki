@@ -822,7 +822,7 @@ Se cumple que `6_000_000 = 12 * 10 * 10 * 10 * 10 * 10 * 5`
 
 ### Ejemplo 34: Señal de 1Hz
 
-Implementamos el ábaco mostrado en la sección anterior. Las filas de la **2** a la **6** son iguales (copy & paste): Son **divisores entre 10**, para lo que se usan **registro de desplazamiento a la derecha** con reset de **9 bits**. La `fila 1 es un **divisor entre 12**, implementado con **registros de desplazamiento del sistema**. La `fila 7 es un **divisor entre 5** (en vez de 10) para obtener la señal final de 2Hz. Se trata de una **señal periódica normalizada**, que la pasamos por un **biestble T** para obtener la **señal final de 1Hz**: `fila7`
+Implementamos el ábaco mostrado en la sección anterior. Las filas de la **2** a la **6** son iguales (copy & paste): Son **divisores entre 10**, para lo que se usan **registro de desplazamiento a la derecha** con reset de **9 bits**. La `fila 1` es un **divisor entre 12**, implementado con **registros de desplazamiento del sistema**. La `fila 7 es un **divisor entre 5** (en vez de 10) para obtener la señal final de 2Hz. Se trata de una **señal periódica normalizada**, que la pasamos por un **biestble T** para obtener la **señal final de 1Hz**: `fila7`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-22-Ej-35-cto.png)  
 
