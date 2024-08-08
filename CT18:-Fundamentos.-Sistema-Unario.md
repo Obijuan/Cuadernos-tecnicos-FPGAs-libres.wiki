@@ -842,8 +842,18 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 # Conversiones entre Unario y Binario
 
 TODO
-* Conversión Unario-binario
-* Conversión Binario-unario
+* Descripción general
+* Dibujos de los codificadores y decodificaciones
+
+## Codificador unario
+
+* Codifican de Unario a binario
+
+## Decodificador unario
+
+* Decodifican de Binario a Unario
+
+TODO
 * Codificación one-hot
 
 Nota: Para contar tiempo, antes tenemos que saber "contar" cualquier cosa
