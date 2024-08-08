@@ -838,6 +838,7 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/3zEZ0ObcIcI/0.jpg)](https://www.youtube.com/watch?v=3zEZ0ObcIcI)  
 
+# Conversiones entre Unario y Binario
 
 TODO
 * Conversión Unario-binario
