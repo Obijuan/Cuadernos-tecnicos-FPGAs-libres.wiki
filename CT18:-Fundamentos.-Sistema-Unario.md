@@ -844,6 +844,7 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 TODO
 * Descripción general
 * Dibujos de los codificadores y decodificaciones
+* Ahorro de bits. Con 2 marcas son equivalentes... A partir de 3 marcas ya hay ahorro de bits en la representación binaria. El ahorro Crece exponencialmente
 
 ## Codificador unario
 
