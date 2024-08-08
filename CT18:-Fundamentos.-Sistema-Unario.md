@@ -811,7 +811,7 @@ Lo medimos con el analizador lógico **icerok**:
 
 ### Cálculo para obtener la señal de 1Hz
 
-Podríamos seguir haciendo ejemplo para generar el resto de señales y medilar....
+Podríamos seguir haciendo ejemplo para generar el resto de señales y medirlas....
 
 TODO
 
