@@ -839,6 +839,14 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/3zEZ0ObcIcI/0.jpg)](https://www.youtube.com/watch?v=3zEZ0ObcIcI)  
 
+# Tablas
+
+TODO
+* Unario: Acceso al bus (tablas? Mux?)...  
+
+# Operaciones de incremento y decremento
+TODO
+
 # Conversiones entre Unario y Binario
 
 TODO
@@ -906,7 +914,7 @@ La codificación one-hot se utiliza MUCHÍSIMO. Se usa en los circuitos donde en
 
 
 # Otros:
-* Unario: Acceso al bus (tablas? Mux?)...
+
 * Unario: Contador incremento/decremento manual (para subir y bajar volumen por ejemplo)
 
 
