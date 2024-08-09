@@ -892,6 +892,11 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 [![Click to see the youtube video](http://img.youtube.com/vi/cIF-fhc09Fg/0.jpg)](https://www.youtube.com/watch?v=cIF-fhc09Fg)  
 
+## Ejemplo 38: Tabla de cinco filas
+
+
+TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Tablas-05-Ej38-cto.png)  
 
 TODO
 * Tabla de 5 (contador de 4 marcas)  
