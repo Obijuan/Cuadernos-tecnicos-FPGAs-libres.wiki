@@ -905,10 +905,12 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 [![Click to see the youtube video](http://img.youtube.com/vi/lUm-BANW2d8/0.jpg)](https://www.youtube.com/watch?v=lUm-BANW2d8)  
 
 
+# Operaciones Aritméticas: Incremento y Decremento
 TODO
 
-# Operaciones de incremento y decremento
-TODO
+# Otros:
+
+* Unario: Contador incremento/decremento manual (para subir y bajar volumen por ejemplo)
 
 # Conversiones entre Unario y Binario
 
@@ -976,9 +978,7 @@ Aquí vemos una propiedad muy interesante: El número que representa es realidad
 La codificación one-hot se utiliza MUCHÍSIMO. Se usa en los circuitos donde en un momento determinado SÓLO puede haber una única cosa activa a la vez. Por ejemplo para representar el estado de un autómata (sólo hay un estado activo cada vez). O la posición de una partícula moviéndose por pocos leds...
 
 
-# Otros:
 
-* Unario: Contador incremento/decremento manual (para subir y bajar volumen por ejemplo)
 
 
 
