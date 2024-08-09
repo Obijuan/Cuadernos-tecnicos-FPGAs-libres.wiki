@@ -66,6 +66,7 @@
   * [Ejemplo 35: Tabla de una única fila](#ejemplo-35-tabla-de-una-%C3%BAnica-fila)  
   * [Ejemplo 36: Tabla de dos filas](#ejemplo-36-tabla-de-dos-filas)  
   * [Ejemplo 37: Tabla de tres filas](#ejemplo-37-tabla-de-tres-filas)  
+  * [Ejemplo 38: Tabla de cinco filas](#ejemplo-38-tabla-de-cinco-filas)  
 * [Conversiones entre Unario y Binario](#conversiones-entre-unario-y-binario)  
 
   
