@@ -874,7 +874,8 @@ Como la tabla tiene sólo dos filas, usamos un **número unario de 1 marca** par
 
 En este **vídeo de Youtube** lo vemos en funcionamiento. Por defecto se muestra en los LEDs el número de la fila 0, que es 🟢️🟢️🟢️ (alineado a la derecha). Al apretar el pulsador `SW1` se muestra el de la fila 1: 🟢️🟢️🟢️🟢️🟢️🟢️
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/r9H7kkXpbtg/0.jpg)](https://www.youtube.com/watch?v=r9H7kkXpbtg)  
+
 
 TODO
 * Unario: Acceso al bus (tablas? Mux?)...  
