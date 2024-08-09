@@ -63,6 +63,7 @@
     * [Cálculo para obtener la señal de 1Hz](#c%C3%A1lculo-para-obtener-la-se%C3%B1al-de-1hz)  
     * [Ejemplo 34: Señal de 1Hz](#ejemplo-34-se%C3%B1al-de-1hz)  
 * [Tablas](#tablas)  
+  * [Ejemplo 35: Tabla de una única fila](#ejemplo-35-tabla-de-una-%C3%BAnica-fila)  
 * [Conversiones entre Unario y Binario](#conversiones-entre-unario-y-binario)  
   
 
