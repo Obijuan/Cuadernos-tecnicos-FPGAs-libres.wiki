@@ -863,7 +863,7 @@ Y este es el resultado. El número está alineado a la derecha:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Tablas-02-Ej35-escenario.png)  
 
-
+## Ejemplo 36: Tabla de dos filas
 
 TODO
 * Unario: Acceso al bus (tablas? Mux?)...  
