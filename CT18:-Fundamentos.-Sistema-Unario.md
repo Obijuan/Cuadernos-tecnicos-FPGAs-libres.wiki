@@ -842,6 +842,24 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 # Tablas
 
+Las tablas nos sirven para almacenar **números constantes**, y seleccionar en cada momento qué valor queremos leer. Para ello hay que referenciar la fila de la tabla. Vamos a ver cómo podemos hacer esto usando **únicamente números unarios**
+
+Los **valores almacenados** en la tabla pueden ser **cualesquiera**, en la codificación que queramos. Pero, ya que este cuaderno técnico es sobre el sistma unario, lo que almacenaremos serán también números uarios
+
+## Ejemplo 35: Tabla de una única fila
+
+Empezamos por la tabla más sencilla: una que sólo tiene una única fila. La denotaremos como **la fila 0**
+
+| Fila | Valor |
+|------|-------|
+|  0   | 🟢️🟢️🟢️ |
+
+Esta tabla es en realidad una única constante, y ya sabríamos cómo mostrarla en los leds, usando el bloque ku. 
+
+(TODO.. Hacer??)
+
+
+
 TODO
 * Unario: Acceso al bus (tablas? Mux?)...  
 
