@@ -890,7 +890,8 @@ La tabla ahora la estamos direccionando con un **contador unario Módulo 3**, qu
 
 En este **vídeo de Youtube** lo vemos en funcionamiento
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/cIF-fhc09Fg/0.jpg)](https://www.youtube.com/watch?v=cIF-fhc09Fg)  
+
 
 TODO
 * Tabla de 5 (contador de 4 marcas)  
