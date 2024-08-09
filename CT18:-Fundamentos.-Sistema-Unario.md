@@ -845,7 +845,7 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 Las tablas nos sirven para almacenar **números constantes**, y seleccionar en cada momento qué valor queremos leer. Para ello hay que referenciar la fila de la tabla. Vamos a ver cómo podemos hacer esto usando **únicamente números unarios**
 
-Los **valores almacenados** en la tabla pueden ser **cualesquiera**, en la codificación que queramos. Pero, ya que este cuaderno técnico es sobre el sistma unario, lo que almacenaremos serán también números uarios
+Los **valores almacenados** en la tabla pueden ser **cualesquiera**, en la codificación que queramos. Pero, ya que este cuaderno técnico es sobre el sistma unario, lo que almacenaremos serán también números uarios. Y en los **ejemplos** usaremos **números unarios de 8 marcas**
 
 ## Ejemplo 35: Tabla de una única fila
 
@@ -855,9 +855,13 @@ Empezamos por la tabla más sencilla: una que sólo tiene una única fila. La de
 |------|-------|
 |  0   | 🟢️🟢️🟢️ |
 
-Esta tabla es en realidad una única constante, y ya sabríamos cómo mostrarla en los leds, usando el bloque ku. 
+Esta tabla es en realidad **una única constante**, y ya sabríamos cómo mostrarla en los leds, usando el bloque **ku**. Este es el circuito que almacena el valor "111" y lo muestra en los LEDs 
 
-(TODO.. Hacer??)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Tablas-01-Ej35-cto.png)  
+
+Y este es el resultado. El número está alineado a la derecha:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Tablas-02-Ej35-escenario.png)  
 
 
 
