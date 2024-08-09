@@ -64,6 +64,7 @@
     * [Ejemplo 34: Señal de 1Hz](#ejemplo-34-se%C3%B1al-de-1hz)  
 * [Tablas](#tablas)  
   * [Ejemplo 35: Tabla de una única fila](#ejemplo-35-tabla-de-una-%C3%BAnica-fila)  
+  * [Ejemplo 36: Tabla de dos filas](#ejemplo-36-tabla-de-dos-filas)  
 * [Conversiones entre Unario y Binario](#conversiones-entre-unario-y-binario)  
   
 
