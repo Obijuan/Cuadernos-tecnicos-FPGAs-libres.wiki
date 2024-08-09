@@ -876,9 +876,22 @@ En este **vídeo de Youtube** lo vemos en funcionamiento. Por defecto se muestra
 
 [![Click to see the youtube video](http://img.youtube.com/vi/r9H7kkXpbtg/0.jpg)](https://www.youtube.com/watch?v=r9H7kkXpbtg)  
 
+## Ejemplo 37: Tabla de tres filas
+
+Usamos ahora un **número unario de 2 marcas** para direccionar una **tabla de 3 filas**. No podemos usar un multiplexor 4-1 porque por su entrada hay que introducir un número binario de 2 bits... que es diferente al unario de 2 marcas. La manera de **implementar tablas de más de 2 filas** es usando **multiplexores 2-1 en cascada**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Tablas-04-Ej37-cto.png)  
+
+En estas estructuras la prioridad siempre está en la derecha. A medida que el número unario crece, se van sacando por los LEDs la constante de más a la derecha
+
+La tabla ahora la estamos direccionando con un **contador unario Módulo 3**, que tiene 2 marcas. Este contador lo incrementamos con un pulsador, y en los LEDs se ve la secuencia almacenada: 0,  🟢️🟢️🟢️ y 🟢️🟢️🟢️🟢️🟢️🟢️
+
+En este **vídeo de Youtube** lo vemos en funcionamiento
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
 TODO
-* Unario: Acceso al bus (tablas? Mux?)...  
+* Tabla de 5 (contador de 4 marcas)  
 
 # Operaciones de incremento y decremento
 TODO
