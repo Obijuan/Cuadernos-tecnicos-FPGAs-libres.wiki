@@ -907,7 +907,27 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 
 # Operaciones Aritméticas: Incremento y Decremento
-TODO
+
+El sistema unario es **muy básic** PERO tiene la misma potencia que el sistema decimal. Es decir, que con él podemos realizar CUALQUIER OPERACIÓN ARITMÉTICA. Hemos visto que tiene limitaciones para trabajar con números grandes, pero aquí estamos interesados en los fundamentos
+
+De todas las operaciones, sólo veremos las dos más básicas: **Incrementos** y **decrementos** en la cantidad de **1 unidad**. Es decir, veremos las operaciones de **sumar 1** y **restar 1**. El resto de operaciones lo dejamos para futuros cuadernos técnicos sobre los fundamentos de la electróncia
+
+Si sabemos **sumar 1**, basta con **repetir esta operación** para sumar cantidades mayores. No importa ahora si esto es poco eficiente
+
+En el sistema unario, la **operación de incremento** se realiza **añadiendo una marca** (bien a la izquierda o a la derecha, según la alineación utilizada). Esto se realiza mediante una **operación de desplazamiento de bits**
+
+De igual forma, la **operación de decremento** se realiza **eliminando una marca**. Esto también lo conseguimos utilizando **operaciones de desplazamiento de bits**
+
+Las operaciones de desplazamiento las podemos realizar de varias formas: usando **circuitos combinacionales** o **secuenciales**. Veremos ejemplos de ambos tipos
+
+## Incremento/decremento combinacional
+
+## Incremento/decremento secuencial
+
+* Usando registro + desplazamiento combinacional
+* Usando registros de desplazamiento
+
+## Ejemplo xx: Contador con incremento/decremento manual
 
 # Otros:
 
