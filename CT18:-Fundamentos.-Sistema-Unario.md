@@ -963,6 +963,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 [![Click to see the youtube video](http://img.youtube.com/vi/0Bv45WAjh0c/0.jpg)](https://www.youtube.com/watch?v=0Bv45WAjh0c)  
 
+### Registros de desplazamiento
 
 TODO
 
