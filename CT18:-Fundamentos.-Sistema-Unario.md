@@ -982,6 +982,16 @@ El funcionamiento es exactamente el mismo que el apartado anterior. El vídeo es
 
 #### Ejemplo 42: Contador con incremento/decremento manual
 
+En este ejemplo implementamos un contador unario de 14 marcas, con incremento/decremento manual usando los botones `SW1` y `SW2`. Lo que se simula es un controlador de volumen (o una barra de progreso), que se controla con los pulsadores
+
+Se utiliza un **registro de desplazamiento derecha-izquierda** para implementar las operaciones de incremento/decremento
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Inc-Dec-06-Ej-42-cto.png)    
+
+En este **vídeo de Youtube** lo vemos en funcionamiento
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
 # Otros:
 
 
