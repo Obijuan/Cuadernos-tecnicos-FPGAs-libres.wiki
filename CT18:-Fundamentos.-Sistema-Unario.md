@@ -936,12 +936,10 @@ Partimos del número unario 🟢️🟢️🟢️️️ almacenado en un registr
 
 En los 4 LEDs conectados en **D3-D0** se muestra el número incrementado, que será 🟢️🟢️🟢️️️🟢️. En los 4 LEDs conectados en **D11-D8** se muestra el número decrementado: 🟢️🟢️. En los **LEDs del 0 al 4** se muestra el número original: 🟢️🟢️🟢️️️
 
-Este es el resultado:
+Este es el **resultado**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Inc-Dec-03-Ej-39-cto.svg)  
 
-
-
-TODO
 ## Incremento/decremento secuencial
 
 
