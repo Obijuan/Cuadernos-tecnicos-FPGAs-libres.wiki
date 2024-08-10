@@ -930,7 +930,21 @@ Estas operaciones las realizamos con los bloques de desplazamiento combinaciones
 
 ### Ejemplo 39: Incremento/decremento de un numero de 4 marcas
 
+Partimos del número unario 🟢️🟢️🟢️️️ almacenado en un registro de 4 marcas (hemos usado notación binaria). El número está **alineado a la derecha**. Por un lado se incrementa añadiendo una marca por la izquierda (usando un desplazador a la izquierda), y por el otro se elimina una marca introduciendo un `0` por la izquierda y desplazando a la derecha
+
+(Imagen)
+
+En los 4 LEDs conectados en D3-D0 se muestra el número incrementado, que será 🟢️🟢️🟢️️️🟢️. En los 4 LEDs conectados en D11-D8 se muestra el número decrementado: 🟢️🟢️. En los LEDs del 0 al 4 se muestra el número original: 🟢️🟢️🟢️️️
+
+Este es el resultado:
+
+
+
+
+TODO
 ## Incremento/decremento secuencial
+
+
 
 * Usando registro + desplazamiento combinacional
 * Usando registros de desplazamiento
