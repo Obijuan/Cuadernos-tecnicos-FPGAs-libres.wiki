@@ -74,6 +74,7 @@
   * [Registro + desplazamiento combinacional](#registro--desplazamiento-combinacional)  
     * [Ejemplo 40: Contadores ascendente y descente](#ejemplo-40-contadores-ascendente-y-descendente)  
   * [Registros de desplazamiento](#registros-de-desplazamiento)  
+    * [Ejemplo 41: Contadores ascendente y descendente](#ejemplo-41-contadores-ascendente-y-descendente)  
 * [Conversiones entre Unario y Binario](#conversiones-entre-unario-y-binario)  
 
   
@@ -972,7 +973,7 @@ Otro opción para implementar las operaciones de incremento y decremento es util
 
 TODO
 
-## Ejemplo 42: Contador con incremento/decremento manual
+#### Ejemplo 42: Contador con incremento/decremento manual
 
 # Otros:
 
