@@ -69,6 +69,7 @@
   * [Ejemplo 38: Tabla de cinco filas](#ejemplo-38-tabla-de-cinco-filas)  
 * [Operaciones aritméticas: Incremento y Decremento](#operaciones-aritm%C3%A9ticas-incremento-y-decremento)  
   * [Incremento/decremento combinacional](#incrementodecremento-combinacional)  
+    * [Ejemplo 39: Incremento/decremento de un número de 4 marcas](#ejemplo-39-incrementodecremento-de-un-numero-de-4-marcas)  
 * [Conversiones entre Unario y Binario](#conversiones-entre-unario-y-binario)  
 
   
