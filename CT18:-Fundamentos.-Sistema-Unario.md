@@ -71,6 +71,7 @@
   * [Incremento/decremento combinacional](#incrementodecremento-combinacional)  
     * [Ejemplo 39: Incremento/decremento de un número de 4 marcas](#ejemplo-39-incrementodecremento-de-un-numero-de-4-marcas)  
 * [Incremento/Decremento secuencial](#incrementodecremento-secuencial)  
+  * [Registro + desplazamiento combinacional](#registro--desplazamiento-combinacional)  
 * [Conversiones entre Unario y Binario](#conversiones-entre-unario-y-binario)  
 
   
