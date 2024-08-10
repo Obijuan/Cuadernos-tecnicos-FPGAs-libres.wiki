@@ -75,6 +75,7 @@
     * [Ejemplo 40: Contadores ascendente y descente](#ejemplo-40-contadores-ascendente-y-descendente)  
   * [Registros de desplazamiento](#registros-de-desplazamiento)  
     * [Ejemplo 41: Contadores ascendente y descendente](#ejemplo-41-contadores-ascendente-y-descendente)  
+    * [Ejemplo 42: Contador con incremento/decremento manual](#ejemplo-42-contador-con-incrementodecremento-manual)  
 * [Conversiones entre Unario y Binario](#conversiones-entre-unario-y-binario)  
 
   
@@ -982,6 +983,8 @@ El funcionamiento es exactamente el mismo que el apartado anterior. El vídeo es
 #### Ejemplo 42: Contador con incremento/decremento manual
 
 # Otros:
+
+
 
 * Unario: Contador incremento/decremento manual (para subir y bajar volumen por ejemplo)
 
