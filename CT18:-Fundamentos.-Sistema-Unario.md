@@ -994,10 +994,35 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 # Conversiones entre Unario y Binario
 
-TODO
-* Descripción general
-* Dibujos de los codificadores y decodificaciones
-* Ahorro de bits. Con 2 marcas son equivalentes... A partir de 3 marcas ya hay ahorro de bits en la representación binaria. El ahorro Crece exponencialmente
+El **sistema unario** es muy útil para entender los fundamentos de la electrónica digitial, y así poder diseñar circuitos sin tener muchos conocimientos. ¡El sistema unario es muy intuitivo!
+
+Pero como vimos en la parte de limitaciones, **SOLO** nos vale para números relativamente pequeños. Si queremos trabajar con números más grandes, o hacer circuito más óptimizados, lo que se usa es el **sistema binario natural**
+
+Muchas veces podemos tener **lo mejor de ambos mundos**. Usar el **sistema unario** en contraladores, para que sean más sencillos de hacer y mantener, pero usar el **sistema binario** en otras partes del circuito. Por ello necesitamos realizar conversiones entre ambos. La **conversión de unario a binario** la denominamos **codificación**, mientras que el proceso inverso, de **binario a unario**, lo llamamos **decodificación**
+ 
+Cuando usamos números unarios de 1 ó 2 marcas, no hay ahorro si usamos el sistema binario: necesitamos los mismos bits (bit = marcar en este caso). Pero a partir de **3 marcas** empieza **el ahorro** de bits al usar binario. Y este ahorro además **crece exponencialmente** con el tamaño del número
+
+| Numero | Marcas unario | bits binario | Ahorro (bits)|
+|--------|---------------|--------------|--------------|
+| 3      |  3            | 2            | 1            |
+| 4-7    |  4-7          | 3            | 1-4          |
+| 8-15   |  8-15         | 4            | 4-11         |
+| 16-31  |  16-31        | 5            | 11-26        |
+| 32-63  |  32-63        | 6            | 26-57        |
+| 64     |  64-127       | 7            | 57-120       |
+| 128    |  128-255      | 8            | 120-247      |
+| 256    |  256-511      | 9            | 247-502      |
+| 512    |  512-1023     | 10           | 502-1013     |
+| 1024   |  1024-2047    | 11           | 1013-2036    |
+| 2048   |  2048-2095    | 12           | 2036-2083    |
+| 4096   |  4096-8191    | 13           | 2083-8178    |
+| 8192   |  8192-16383   | 14           | 8178-16369   |
+| 16384  |  16384-32767  | 15           | 16369-32752  |
+| 32768  |  32768-65535  | 16           | 32752-65519  |
+
+Dado que usamos biestables para implementar las marcas y los bits, la columna de ahorra nos da intuición sobre los recursos que nos ahorramos usando un sistema u otro. Hasta el 15 el ahorro es limitado. Es mejor el binario pero tampoco se consumen tantos recursos. Pero por ejemplo para el número 1024 el ahorro es aproximadamente de 1000 biestables!!! En este caso No es que ahorremos, es que 1000 biestables son demasiados...
+
+Para realizar las conversiones vamos a utilizar los bloques **encoder-u** y **decoder-u** de la [colección iceUnary](https://github.com/FPGAwars/iceUnary)  
 
 ## Codificador unario
 
