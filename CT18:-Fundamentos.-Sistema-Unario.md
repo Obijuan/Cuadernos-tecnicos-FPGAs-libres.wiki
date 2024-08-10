@@ -1025,6 +1025,8 @@ Dado que usamos biestables para implementar las marcas y los bits, la columna de
 
 Para realizar las conversiones vamos a utilizar los bloques **encoder-u** y **decoder-u** de la [colección iceUnary](https://github.com/FPGAwars/iceUnary)  
 
+TODO: Captura de pantalla de los codificaciones y decoficadores unarios
+
 ## Codificador unario
 
 * Codifican de Unario a binario
