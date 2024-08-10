@@ -73,6 +73,7 @@
 * [Incremento/Decremento secuencial](#incrementodecremento-secuencial)  
   * [Registro + desplazamiento combinacional](#registro--desplazamiento-combinacional)  
     * [Ejemplo 40: Contadores ascendente y descente](#ejemplo-40-contadores-ascendente-y-descendente)  
+  * [Registros de desplazamiento](#registros-de-desplazamiento)  
 * [Conversiones entre Unario y Binario](#conversiones-entre-unario-y-binario)  
 
   
