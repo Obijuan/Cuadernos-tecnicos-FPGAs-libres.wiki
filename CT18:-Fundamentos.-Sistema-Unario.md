@@ -948,8 +948,11 @@ Las operaciones de incremento y decremento también se pueden realizar utilizand
 
 ### Registro + desplazamiento combinacional
 
+Esta es la estructura **clásica** para implementar **contadores** y en general cualquier circuito secuencial que tiene que realizar alguna operación. Por un lado se utiliza un **registro** que almacena el número (el estado), al que se le conecta a su salida el **circuito combinacional** que realiza la operación en cuestión. El nuevo valor se coloca a la entrada del registro y se actualiza en el siguiente ciclo
 
+En el caso de incremento/decremento unario, colocamos un **registro** para almacenar el **número unario de n marcas**. A su salida conectamos un **circuito combinacional de desplazamiento** (hacia la izquierda o derecha) e introducimos el resultado por la entrada del registro
 
+#### Ejemplo 40: Contadores ascendente y descendente  
 
 TODO
 * Usando registro + desplazamiento combinacional
