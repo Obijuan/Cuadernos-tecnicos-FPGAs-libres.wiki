@@ -971,7 +971,13 @@ Otro opción para implementar las operaciones de incremento y decremento es util
 
 #### Ejemplo 41: Contadores ascendente y descendente  
 
-TODO
+Repetimos el ejemplo anterior (40): dos contadores independientes, uno ascendente y otro descendente, pero usando registros de desplazamiento
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Inc-Dec-05-Ej-41-cto.png)  
+
+El funcionamiento es exactamente el mismo que el apartado anterior. El vídeo es el mismo:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/0Bv45WAjh0c/0.jpg)](https://www.youtube.com/watch?v=0Bv45WAjh0c)  
 
 #### Ejemplo 42: Contador con incremento/decremento manual
 
