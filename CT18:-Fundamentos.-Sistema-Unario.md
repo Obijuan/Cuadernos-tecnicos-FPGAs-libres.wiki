@@ -990,13 +990,7 @@ Se utiliza un **registro de desplazamiento derecha-izquierda** para implementar 
 
 En este **vídeo de Youtube** lo vemos en funcionamiento
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
-
-# Otros:
-
-
-
-* Unario: Contador incremento/decremento manual (para subir y bajar volumen por ejemplo)
+[![Click to see the youtube video](http://img.youtube.com/vi/NvXXrmjcuok/0.jpg)](https://www.youtube.com/watch?v=NvXXrmjcuok)  
 
 # Conversiones entre Unario y Binario
 
