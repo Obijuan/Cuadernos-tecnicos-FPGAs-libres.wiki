@@ -77,6 +77,7 @@
     * [Ejemplo 41: Contadores ascendente y descendente](#ejemplo-41-contadores-ascendente-y-descendente)  
     * [Ejemplo 42: Contador con incremento/decremento manual](#ejemplo-42-contador-con-incrementodecremento-manual)  
 * [Conversiones entre Unario y Binario](#conversiones-entre-unario-y-binario)  
+  * [Codificador unario](#codificador-unario)  
 
   
 
