@@ -72,6 +72,7 @@
     * [Ejemplo 39: Incremento/decremento de un número de 4 marcas](#ejemplo-39-incrementodecremento-de-un-numero-de-4-marcas)  
 * [Incremento/Decremento secuencial](#incrementodecremento-secuencial)  
   * [Registro + desplazamiento combinacional](#registro--desplazamiento-combinacional)  
+    * [Ejemplo 40: Contadores ascendente y descente](#ejemplo-40-contadores-ascendente-y-descendente)  
 * [Conversiones entre Unario y Binario](#conversiones-entre-unario-y-binario)  
 
   
