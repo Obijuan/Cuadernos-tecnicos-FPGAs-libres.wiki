@@ -1028,8 +1028,6 @@ Dado que usamos biestables para implementar las marcas y los bits, la columna de
 
 Para realizar las conversiones vamos a utilizar los bloques **encoder-u** y **decoder-u** de la [colección iceUnary](https://github.com/FPGAwars/iceUnary)  
 
-TODO: Captura de pantalla de los codificaciones y decoficadores unarios
-
 ## Codificador unario
 
 El **codificador unario** recibe por su entrada un **número unario** de `n` marcas y genera por su salida un **número binario** de `m` bits. Es un codificador porque **reduce** el número de bits de la entrada (o en el caso peor los iguala). Pasa de más bits a menos bits, pero el número es el mismo
@@ -1064,7 +1062,24 @@ Este es el aspecto del bloque:
 
 ### Ejemplo 44: Decodificador unario de 4 bits
 
+En este ejemplo se utiliza un **contador unario** de **7 marcas** que se incrementa al apretar el pulsador `SW1`. Su salida se muestra por los LEDs D6-D0. El valor unario se **codifica** en **binario** y se muestra por los LEDs 2-0. Se utiliza alineación derecha
+
+Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Decoder-02-Ej-44-cto.png)  
+
+En esta imagen los vemos en acción. En los LEDs Verdes vemos el número binario `1010` (Alineación derecha) y en los LEDs rojos vemos el número unario: `1111111111`. Es el número 10 en decimal
+
 TODO
+
+![]()  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
+
+
 # Codificación one-hot
 
 TODO
