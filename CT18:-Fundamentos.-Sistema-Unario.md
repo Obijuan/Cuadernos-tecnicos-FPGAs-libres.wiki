@@ -1059,9 +1059,7 @@ El **decodificador unario** recibe por su entrada un **número binario** de `n` 
 
 Este es el aspecto del bloque:
 
-TODO
-
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Decoder-01-block.svg)  
 
 ### Ejemplo 44: Decodificador unario de 4 bits
 
