@@ -1070,9 +1070,7 @@ Este es el circuito:
 
 En esta imagen los vemos en acción. En los LEDs Verdes vemos el número binario `1010` (Alineación derecha) y en los LEDs rojos vemos el número unario: `1111111111`. Es el número 10 en decimal
 
-TODO
-
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Decoder-03-Ej-44-escenario.svg)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento
 
