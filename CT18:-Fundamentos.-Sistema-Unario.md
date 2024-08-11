@@ -78,6 +78,7 @@
     * [Ejemplo 42: Contador con incremento/decremento manual](#ejemplo-42-contador-con-incrementodecremento-manual)  
 * [Conversiones entre Unario y Binario](#conversiones-entre-unario-y-binario)  
   * [Codificador unario](#codificador-unario)  
+    * [Ejemplo 43: Codificador Unario de 7 marcas](#ejemplo-43-codificador-unario-de-7-marcas)  
 
   
 
