@@ -1038,7 +1038,7 @@ Este es el aspecto del bloque:
 
 ### Ejemplo 43: Codificador unario de 7 marcas
 
-En este ejemplo se utiliza un contador unario de 7 marcas que se incrementa al apretar el pulsador `SW1`. Su salida se muestra por los LEDs D6-D0. El valor unario se codifica en binario y se muestra por los LEDs 2-0. Se utiliza alineación derecha
+En este ejemplo se utiliza un **contador unario** de **7 marcas** que se incrementa al apretar el pulsador `SW1`. Su salida se muestra por los LEDs D6-D0. El valor unario se **codifica** en **binario** y se muestra por los LEDs 2-0. Se utiliza alineación derecha
 
 Este es el circuito:
 
