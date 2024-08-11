@@ -80,6 +80,7 @@
   * [Codificador unario](#codificador-unario)  
     * [Ejemplo 43: Codificador Unario de 7 marcas](#ejemplo-43-codificador-unario-de-7-marcas)  
   * [Decodificador unario](#decodificador-unario)  
+    * [Ejemplo 44: Decodificador unario de 4 bits](#ejemplo-44-decodificador-unario-de-4-bits)  
 
   
 
