@@ -1127,7 +1127,12 @@ Aquí vemos una propiedad muy interesante: El número que representa es realidad
 La codificación one-hot se utiliza MUCHÍSIMO. Se usa en los circuitos donde en un momento determinado SÓLO puede haber una única cosa activa a la vez. Por ejemplo para representar el estado de un autómata (sólo hay un estado activo cada vez). O la posición de una partícula moviéndose por pocos leds...
 
 
-
+TODO
+* Ejemplo 45: Desplazamiento de un LED en los LEDs  
+* Ejemplo 46: Movimiento izquierda-derecha manual de un LED  
+* Bucles espacionales --> contador modulo M -> Generación señales perióridicas
+* Abaco one-hot
+* one-hot: Activación de cosas de manera secuencial
 
 
 
