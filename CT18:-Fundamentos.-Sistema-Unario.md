@@ -1055,7 +1055,15 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 ## Decodificador unario
 
-* Decodifican de Binario a Unario
+El **decodificador unario** recibe por su entrada un **número binario** de `n` bits y genera por su salida un **número unario** de `m` marcas. Es un decodificador porque **aumenta** el número de bits de la entrada (o en el caso peor los iguala). Pasa de menos bits a más bits, pero el número es el mismo
+
+Este es el aspecto del bloque:
+
+TODO
+
+![]()  
+
+### Ejemplo 44: Decodificador unario de 4 bits
 
 TODO
 # Codificación one-hot
