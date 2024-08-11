@@ -1029,7 +1029,27 @@ TODO: Captura de pantalla de los codificaciones y decoficadores unarios
 
 ## Codificador unario
 
-* Codifican de Unario a binario
+El **codificador unario** recibe por su entrada un **número unario** de `n` marcas y genera por su salida un **número binario** de `m` bits. Es un codificador porque **reduce** el número de bits de la entrada (o en el caso peor los iguala). Pasa de más bits a menos bits, pero el número es el mismo
+
+Este es el aspecto del bloque:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Encoder-01-block.svg)  
+
+### Ejemplo 43: Codificador unario de 7 marcas
+
+En este ejemplo se utiliza un contador unario de 7 marcas que se incrementa al apretar el pulsador `SW1`. Su salida se muestra por los LEDs D6-D0. El valor unario se codifica en binario y se muestra por los LEDs 2-0. Se utiliza alineación derecha
+
+Este es el circuito:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Encoder-02-Ej-43-cto.png)  
+
+En esta imagen los vemos en acción. En los LEDs de la derecha (rojos) vemos el número `11111` (Alineación derecha) y en los LEDs verdes vemos el número binario: `101`. Es el número 5 en decimal
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Encoder-03-Ej-43-escenario.svg)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento
+
+[![Click to see the youtube video](http://img.youtube.com/vi/VT44u2sro4E/0.jpg)](https://www.youtube.com/watch?v=VT44u2sro4E)  
 
 ## Decodificador unario
 
