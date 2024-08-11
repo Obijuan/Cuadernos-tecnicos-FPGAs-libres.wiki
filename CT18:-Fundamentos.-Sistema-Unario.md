@@ -1074,9 +1074,7 @@ En esta imagen los vemos en acción. En los LEDs Verdes vemos el número binario
 
 En este **vídeo de Youtube** lo vemos en funcionamiento
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
-
-
+[![Click to see the youtube video](http://img.youtube.com/vi/CovKQyU_nIA/0.jpg)](https://www.youtube.com/watch?v=CovKQyU_nIA)  
 
 # Codificación one-hot
 
