@@ -1092,7 +1092,7 @@ Partimos de un **sistema unario de 4 marcas**. Añadimos una restricción: **SIE
 * 🟢️🟢️🟢️🟢️
 ```
 
-En total podemos representamos **4 números**. Ahora supongamos que con este sistema **queremos usar el 0**. Usamos el primero número. Es decir, cuando hay sólo 1 marca, tenemos el 0, con 2 marcas el 1, con 3 marcas el 2 y con 4 marcas el 3. Los números que representamos van del 0 al 3:
+En total podemos representamos **4 números**. Ahora supongamos que con este sistema **queremos representar el 0**. Usamos el primero número. Es decir, cuando hay sólo 1 marca, tenemos el 0, con 2 marcas el 1, con 3 marcas el 2 y con 4 marcas el 3. Los números que representamos van del 0 al 3:
 
 ```
 * 0: 🟢️
