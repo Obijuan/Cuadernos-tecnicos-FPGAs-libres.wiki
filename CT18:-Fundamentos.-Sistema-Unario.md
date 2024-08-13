@@ -83,6 +83,7 @@
     * [Ejemplo 44: Decodificador unario de 4 bits](#ejemplo-44-decodificador-unario-de-4-bits)  
 * [Codificación one-hot](#codificaci%C3%B3n-one-hot)  
   * [Movimiento de una partícula en los LEDs](#movimiento-de-una-part%C3%ADcula-en-los-leds)  
+    * [Ejemplo 45: Desplazamiento de un LED de izquierda a derecha](#ejemplo-45-desplazamiento-de-un-led-de-izquierda-a-derecha)  
 
   
 
