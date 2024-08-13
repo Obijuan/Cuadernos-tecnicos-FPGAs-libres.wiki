@@ -1167,7 +1167,7 @@ Una **partícula moviéndose de izquierda a derecha** la representamos así:
 * ...
 * Instante t7: `10000000`
 
-El `1` representa a la partícula, y el `0` al resto de posiciones del espacio no ocupadas por la partícula
+El `1` representa a la partícula, y el `0` al resto de posiciones del espacio no ocupadas por la partícula. Basta con mostrar este número directamente en unos **LEDs** para **dibujar la partícula** (no hay que hacer ningún cálculo adicional). Por eso esta codificación es muy interesante para desplazar partículas por LEDs
 
 ### Ejemplo 45: Desplazamiento de un LED de izquierda a derecha
 
