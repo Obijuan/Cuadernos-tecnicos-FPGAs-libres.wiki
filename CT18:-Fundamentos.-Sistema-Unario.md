@@ -1110,7 +1110,7 @@ Ahora "simplificamos" este sistema y **dibujamos sólo la marca final**, de más
 * 3*    🟢️
 ```
 
-El número queda representado por la posición de la marca derecha. El aspecto es un poco raro, pero al fin y al cabo es un sistema unario, con las mismas propiedades
+El número queda ahora **representado por la posición de la marca derecha**. El aspecto es un poco raro, pero al fin y al cabo es un sistema unario, con las mismas propiedades
 
 Ahora cambiamos la **alineación a la derecha**, ya que es lo estándar para la codificación one-hot (pero sería válido también usar la alineación izquierda). Al ser un sistema unario ambas representaciones son equivalentes (las marcas valen siempre la unidad)
 
