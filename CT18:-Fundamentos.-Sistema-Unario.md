@@ -1148,10 +1148,9 @@ Aquí vemos una **propiedad muy interesante**: El número que representa es en r
 |  2         | 0 | 1 | 0 | 1 |
 |  3         | 1 | 0 | 0 | 0 |
 
-TODO
+Esta es la codificación que utilizaremos para construir **máquinas de estado**, **mapear periféricos en la memoria** o representar la **posición de una partícula** moviéndose por los LEDs... entre otras cosas
 
-La codificación one-hot se utiliza MUCHÍSIMO. Se usa en los circuitos donde en un momento determinado SÓLO puede haber una única cosa activa a la vez. Por ejemplo para representar el estado de un autómata (sólo hay un estado activo cada vez). O la posición de una partícula moviéndose por pocos leds...
-
+Como la codificación one-hot es un **sistema unario**, tiene **sus mismas limitaciones**. Sus usos están limitados a números pequeños. Para **números grandes es poco eficiente**
 
 TODO
 * Ejemplo 45: Desplazamiento de un LED en los LEDs  
