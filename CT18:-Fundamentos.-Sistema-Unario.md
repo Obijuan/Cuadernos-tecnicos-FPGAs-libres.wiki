@@ -1172,6 +1172,15 @@ El `1` representa a la partícula, y el `0` al resto de posiciones del espacio n
 
 ### Ejemplo 45: Desplazamiento de un LED de izquierda a derecha
 
+Utilizamos un **registro de desplazamiento de 8 bits**, inicializado con la posición de origen del LED: `00000001`. Cada **segundo** el registro se desplaza a la izquierda, generando el siguiente número (one-hot) y mostrándolo en los LEDs. El efecto es que "vemos" el LED moviéndose
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-01-Ej-45-cto.png)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
+Para que la partícula se vuelva a mover hay que apretar el **botón de reset**
 
 
 TODO
