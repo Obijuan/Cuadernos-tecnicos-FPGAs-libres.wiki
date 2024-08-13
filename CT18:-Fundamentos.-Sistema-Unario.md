@@ -1139,7 +1139,7 @@ Así es como nos queda la **codificación one-hot definitiva**:
 |  2     | 0  |  1 |  0 | 0  | 0100    |
 |  3     | 1  |  0 |  0 | 0  | 1000    |
 
-Aquí vemos una **propiedad muy interesante**: El número que representa es realidad es **¡La posición de la marca!** (Comenzando por 0)
+Aquí vemos una **propiedad muy interesante**: El número que representa es en realidad **¡La posición de la marca!** (Comenzando por 0)
 
 |Num/Posicion| 3 | 2 | 1 | 0 |
 |------------|---|---|---|---|
