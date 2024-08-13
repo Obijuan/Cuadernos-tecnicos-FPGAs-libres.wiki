@@ -1155,8 +1155,25 @@ Como la codificación one-hot es un **sistema unario**, tiene **sus mismas limit
 
 ## Movimiento de una partícula en los LEDs
 
+Una **partícula física** tiene la propiedad de que en un instante de tiempo está en una posición (x). Supongamos ahora una partícula que se mueve por un eje horizontal en 8 posiciones discretas, desde x=0 hasta x=7. Su posición inicial la representamos en codificación one-hot como `00000001` (Vemos que el `1` está a la derecha). En otro instante de tiempo, el que sea, la partícula estará en otra posición. Por ejemplo: `00010000`
+
+El `1` representa la partícula. Como en la codifiación one-hot sólo puede haber un único `1`, esto cuadra perfectamente con el comportamiento de la partícula
+
+Una **partícula moviéndose de izquierda a derecha** la representamos así: 
+
+* Instante t0: `00000001`
+* Instante t1: `00000010`
+* Instante t2: `00000100`
+* ...
+* Instante t7: `10000000`
+
+El `1` representa a la partícula, y el `0` al resto de posiciones del espacio no ocupadas por la partícula
+
+### Ejemplo 45: Desplazamiento de un LED de izquierda a derecha
+
+
+
 TODO
-* Ejemplo 45: Desplazamiento de un LED en los LEDs  
 * Ejemplo 46: Movimiento izquierda-derecha manual de un LED  
 * Bucles espacionales --> contador modulo M -> Generación señales perióridicas
 * Abaco one-hot
