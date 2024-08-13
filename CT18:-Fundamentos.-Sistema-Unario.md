@@ -1178,13 +1178,13 @@ Utilizamos un **registro de desplazamiento de 8 bits**, inicializado con la posi
 
 En este **vídeo de Youtube** lo vemos en funcionamiento
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/ZM3KNqj24sY/0.jpg)](https://www.youtube.com/watch?v=ZM3KNqj24sY)  
 
 Para que la partícula se vuelva a mover hay que apretar el **botón de reset**
 
+### Ejemplo 46: Movimiento izquierda-derecha manual de un LED  
 
 TODO
-* Ejemplo 46: Movimiento izquierda-derecha manual de un LED  
 * Bucles espacionales --> contador modulo M -> Generación señales perióridicas
 * Abaco one-hot
 * one-hot: Activación de cosas de manera secuencial
