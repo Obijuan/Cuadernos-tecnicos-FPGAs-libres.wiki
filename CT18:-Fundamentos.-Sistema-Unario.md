@@ -1101,12 +1101,14 @@ En total podemos representamos **4 números**. Ahora supongamos que con este sis
 * 3: 🟢️🟢️🟢️🟢️
 ```
 
-Ahora "simplificamos" este sistema y nos quedamos sólo con la marca final, de más a la derecha. Las marcas de la izquierda las sustituimos por espacios:
+Ahora "simplificamos" este sistema y **dibujamos sólo con la marca final**, de más a la derecha. Las marcas de la izquierda las sustituimos por espacios:
 
+```
 * 0: 🟢️
 * 1:  🟢️
 * 2:   🟢️
 * 3*    🟢️
+```
 
 El número queda representado por la posición de la marca derecha. El aspecto es un poco raro, pero al fin y al cabo es un sistema unario, con las mismas propiedades
 
