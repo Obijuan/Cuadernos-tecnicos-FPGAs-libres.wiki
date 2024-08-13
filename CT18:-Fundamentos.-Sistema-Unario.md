@@ -1121,7 +1121,16 @@ Ahora cambiamos la **alineación a la derecha**, ya que es lo estándar para la 
 * 3: 🟢️
 ```
 
-La marca activa (one-hot) la representamos con el símbolo `1` y la ausencia de marca por el símbolo `0`. Así es como nos queda la **codificación one-hot definitiva**:
+La marca activa (one-hot) la representamos con el símbolo `1` y la ausencia de marca por el símbolo `0`. 
+
+```
+* 0: 0001
+* 1: 0010
+* 2: 0100
+* 3: 1000
+```
+
+Así es como nos queda la **codificación one-hot definitiva**:
 
 | Numero | d3 | d2 | d1 | d0 | one-hot |
 |--------|----|----|----|----|---------|
@@ -1130,23 +1139,7 @@ La marca activa (one-hot) la representamos con el símbolo `1` y la ausencia de 
 |  2     | 0  |  1 |  0 | 0  | 0100    |
 |  3     | 1  |  0 |  0 | 0  | 1000    |
 
-TODO
-
-ESta codificación unaria se llama one-hot. Recibe ese nombre porque sólo hay una marca en cada número. Típicamente la marca activa (on-hot) la ponemos con un 1, y la ausencia de marcas la describimos con un 0:
-
-* 0: 1000
-* 1: 0100
-* 2: 0010
-* 3: 0001
-
-Los números aquí representados están alineados a la izquierda. PERO típicamente, con la codificación one-hot usamos alineación derecha:
-
-* 0: 0001
-* 1: 0010
-* 2: 0100
-* 3: 1000
-
-Aquí vemos una propiedad muy interesante: El número que representa es realidad es ¡La posición de la marca! (Comenzando por 0)
+Aquí vemos una **propiedad muy interesante**: El número que representa es realidad es **¡La posición de la marca!** (Comenzando por 0)
 
 |Num/Posicion| 3 | 2 | 1 | 0 |
 |------------|---|---|---|---|
@@ -1154,6 +1147,8 @@ Aquí vemos una propiedad muy interesante: El número que representa es realidad
 |  1         | 0 | 0 | 1 | 0 |
 |  2         | 0 | 1 | 0 | 1 |
 |  3         | 1 | 0 | 0 | 0 |
+
+TODO
 
 La codificación one-hot se utiliza MUCHÍSIMO. Se usa en los circuitos donde en un momento determinado SÓLO puede haber una única cosa activa a la vez. Por ejemplo para representar el estado de un autómata (sólo hay un estado activo cada vez). O la posición de una partícula moviéndose por pocos leds...
 
