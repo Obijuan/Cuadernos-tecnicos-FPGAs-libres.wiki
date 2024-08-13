@@ -1079,18 +1079,27 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 # Codificación one-hot
 
-TODO
-* Supongamos un sistema unario de 4 marcas, con la restricción de que al menos tiene que haber una marca... es decir, que el número "sin ninguna" marca no sea válido. En ese caso tenemos la siguiente cuenta:
+La [codificación one-hot](https://es.wikipedia.org/wiki/One-hot) es **extremadamente útil**, y se utiliza muchísimo en los circuitos digitales. Lo utilizamos cuándo queremos que un momento determinado haya **una única parte activa**, y el resto desactivadas. Nos permite expresar la idea de **secuencialidad**: Primero activa esto, luego esto, luego esto otro, etc.
+
+Para entenderla mejor vamos a partir del **sistema unario** que ya conocemos, y lo vamos a ir modificando hasta llegar a la codificación one-hot. La idea importante es que **la codificación one-hot es** en realidad **un tipo de sistema unario**
+
+Partimos de un **sistema unario de 4 marcas**. Añadimos una restricción: **SIEMPRE tiene que haber al menos una marca**. Es decir, que el número "sin marcas", que en el unario normal lo interpretamos como el 0, ahora no existe. Esta es la cuenta que nos queda:
+
+```
 * 🟢️
 * 🟢️🟢️
 * 🟢️🟢️🟢️
 * 🟢️🟢️🟢️🟢️
+```
 
-En total representamos 4 números. Ahora supongamos que con este sistema queremos usar el 0. Usamos el primero número. Es decir, cuando hay sólo 1 marca, tenemos el 0, con 2 marcas el 1, con 3 marcas el 2 y con 4 marcas el 3. Los números que representamos con del 0 al 3:
+En total podemos representamos **4 números**. Ahora supongamos que con este sistema **queremos usar el 0**. Usamos el primero número. Es decir, cuando hay sólo 1 marca, tenemos el 0, con 2 marcas el 1, con 3 marcas el 2 y con 4 marcas el 3. Los números que representamos van del 0 al 3:
+
+```
 * 0: 🟢️
 * 1: 🟢️🟢️
 * 2: 🟢️🟢️🟢️
 * 3: 🟢️🟢️🟢️🟢️
+```
 
 Ahora "simplificamos" este sistema y nos quedamos sólo con la marca final, de más a la derecha. Las marcas de la izquierda las sustituimos por espacios:
 
