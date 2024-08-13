@@ -1152,6 +1152,8 @@ Esta es la codificación que utilizaremos para construir **máquinas de estado**
 
 Como la codificación one-hot es un **sistema unario**, tiene **sus mismas limitaciones**. Sus usos están limitados a números pequeños. Para **números grandes es poco eficiente**
 
+## Movimiento de una partícula en los LEDs
+
 TODO
 * Ejemplo 45: Desplazamiento de un LED en los LEDs  
 * Ejemplo 46: Movimiento izquierda-derecha manual de un LED  
