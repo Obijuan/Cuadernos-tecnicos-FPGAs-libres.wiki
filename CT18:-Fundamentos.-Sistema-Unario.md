@@ -1101,7 +1101,7 @@ En total podemos representamos **4 números**. Ahora supongamos que con este sis
 * 3: 🟢️🟢️🟢️🟢️
 ```
 
-Ahora "simplificamos" este sistema y **dibujamos sólo con la marca final**, de más a la derecha. Las marcas de la izquierda las sustituimos por espacios:
+Ahora "simplificamos" este sistema y **dibujamos sólo la marca final**, de más a la derecha. Las marcas de la izquierda las sustituimos por espacios:
 
 ```
 * 0: 🟢️
