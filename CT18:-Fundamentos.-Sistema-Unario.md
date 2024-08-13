@@ -1112,6 +1112,26 @@ Ahora "simplificamos" este sistema y **dibujamos sólo con la marca final**, de 
 
 El número queda representado por la posición de la marca derecha. El aspecto es un poco raro, pero al fin y al cabo es un sistema unario, con las mismas propiedades
 
+Ahora cambiamos la **alineación a la derecha**, ya que es lo estándar para la codificación one-hot (pero sería válido también usar la alineación izquierda). Al ser un sistema unario ambas representaciones son equivalentes (las marcas valen siempre la unidad)
+
+```
+* 0:    🟢️
+* 1:   🟢️
+* 2:  🟢️
+* 3: 🟢️
+```
+
+La marca activa (one-hot) la representamos con el símbolo `1` y la ausencia de marca por el símbolo `0`. Así es como nos queda la **codificación one-hot definitiva**:
+
+| Numero | d3 | d2 | d1 | d0 | one-hot |
+|--------|----|----|----|----|---------|
+|  0     | 0  |  0 |  0 | 1  | 0001    |
+|  1     | 0  |  0 |  1 | 0  | 0010    |
+|  2     | 0  |  1 |  0 | 0  | 0100    |
+|  3     | 1  |  0 |  0 | 0  | 1000    |
+
+TODO
+
 ESta codificación unaria se llama one-hot. Recibe ese nombre porque sólo hay una marca en cada número. Típicamente la marca activa (on-hot) la ponemos con un 1, y la ausencia de marcas la describimos con un 0:
 
 * 0: 1000
