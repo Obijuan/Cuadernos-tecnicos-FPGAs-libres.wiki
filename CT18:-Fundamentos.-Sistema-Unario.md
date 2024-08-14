@@ -1082,7 +1082,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 # Codificación one-hot
 
-La [codificación one-hot](https://es.wikipedia.org/wiki/One-hot) es **extremadamente útil**, y se utiliza muchísimo en los circuitos digitales. Lo utilizamos cuándo queremos que un momento determinado haya **una única parte activa**, y el resto desactivadas. Nos permite expresar la idea de **secuencialidad**: Primero activa esto, luego esto, luego esto otro, etc.
+La [codificación one-hot](https://es.wikipedia.org/wiki/One-hot) es **extremadamente útil**, y se utiliza muchísimo en los circuitos digitales. Lo utilizamos cuándo queremos que un momento determinado haya **una única parte activa**, y el resto desactivadas. Nos permite expresar la idea de **secuencialidad**: Primero activa esto, luego esto, luego esto otro, etc. Esta idea se representa mediante una ficha que se mueve por un tablero de juego. Las casillas son biestables y sólo hay 1 partícula
 
 Para entenderla mejor vamos a partir del **sistema unario** que ya conocemos, y lo vamos a ir modificando hasta llegar a la codificación one-hot. La idea importante es que **la codificación one-hot es** en realidad **un tipo de sistema unario**
 
@@ -1196,6 +1196,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 [![Click to see the youtube video](http://img.youtube.com/vi/zg-Q2GvEXyo/0.jpg)](https://www.youtube.com/watch?v=zg-Q2GvEXyo)  
 
 Si la partícula sale fuera de los LEDs, se pierde. En ese caso hay que apretar el pulsador de Reset para volver al estado inicial
+
+### Tablero de juego y bucles espaciales
 
 TODO
 * Bucles espacionales --> contador modulo M -> Generación señales perióridicas
