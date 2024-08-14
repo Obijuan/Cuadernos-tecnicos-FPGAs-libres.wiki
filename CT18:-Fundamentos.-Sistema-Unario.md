@@ -1224,7 +1224,7 @@ Modificamos el ejemplo 47, donde el LED se mueve de derecha a izquierda, para qu
 
 En este **vídeo de Youtube** lo vemos en funcionamiento
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/6Fl3O2zjFJg/0.jpg)](https://www.youtube.com/watch?v=6Fl3O2zjFJg)  
 
 
 TODO
