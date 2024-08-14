@@ -1200,7 +1200,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 Si la partícula sale fuera de los LEDs, se pierde. En ese caso hay que apretar el pulsador de Reset para volver al estado inicial
 
-### Tablero de juego y bucles espaciales
+## Tablero de juego y bucles espaciales
 
 Imaginemos que tenemos un **tablero de juego** muy sencillo, en el que sólo hay **8 casillas** situadas horizontalmente. En el juego sólo hay **un jugador**, que tiene sólo **una ficha**. Esta ficha, en un momento dado, sólo puede estar en una de las casillas. Este tipo de situaciones se codifican fácilmente usando one-hot 
 
@@ -1219,10 +1219,19 @@ En realidad sería más adecuado representarlo como una **tablero circular**, en
 ### Ejemplo 47: Desplazamiento circular de un LED
 
 TODO
-* Ejemplo: partícula desplazándose indefinidamente por 4 LEDs
-* contador modulo M -> Generación señales perióridicas
-* Abaco one-hot
-* one-hot: Activación de cosas de manera secuencial
+(Circuito)
+
+En este **vídeo de Youtube** lo vemos en funcionamiento
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
+## Contador módulo M y señales periódicas
+
+TODO
+
+## Ábaco one-hot
+
+TODO
 
 
 
