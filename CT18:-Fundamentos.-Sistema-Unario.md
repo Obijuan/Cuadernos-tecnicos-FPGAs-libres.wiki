@@ -1229,8 +1229,11 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 ## Contador módulo M y señales periódicas
 
-TODO
-https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT13:-Se%C3%B1ales-peri%C3%B3dicas-y-temporizaci%C3%B3n#se%C3%B1ales-peri%C3%B3dicas-para-temporizaci%C3%B3n
+Los **contadores módulo M** se implementan muy fácilmente con la codificación one-hot: Sólo hay que realizar un **bucle espacial**, conectando su salida serie con la entrada serie, como hemos visto en el apartado anterior. Y ya está.
+
+Un **contador módulo M** se implementa en one-hot con un **registro de desplazamiento de M bits**
+
+Una vez que disponemos de un contador módulo M, ya podemos **generar señales periódicas**. Esto se desarrolló más extensamente en el [Cuaderno ténico 13: Señales periódicas y temporización](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT13:-Se%C3%B1ales-peri%C3%B3dicas-y-temporizaci%C3%B3n#se%C3%B1ales-peri%C3%B3dicas-para-temporizaci%C3%B3n)
 
 ## Ábaco one-hot
 
