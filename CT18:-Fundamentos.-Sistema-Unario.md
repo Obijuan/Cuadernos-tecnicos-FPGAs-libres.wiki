@@ -1187,6 +1187,16 @@ Para que la partícula se vuelva a mover hay que apretar el **botón de reset**
 
 ### Ejemplo 46: Movimiento izquierda-derecha manual de un LED  
 
+En este ejemplo se desplaza el LED manualmente al apretar las teclas `SW1` o `SW2`. Se utiliza un registro de desplazamiento izquierda-derecha inicializado con el valor one-hot `00010000`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-02-Ej-46-cto.png)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento
+
+[![Click to see the youtube video](http://img.youtube.com/vi/zg-Q2GvEXyo/0.jpg)](https://www.youtube.com/watch?v=zg-Q2GvEXyo)  
+
+Si la partícula sale fuera de los LEDs, se pierde. En ese caso hay que apretar el pulsador de Reset para volver al estado inicial
+
 TODO
 * Bucles espacionales --> contador modulo M -> Generación señales perióridicas
 * Abaco one-hot
