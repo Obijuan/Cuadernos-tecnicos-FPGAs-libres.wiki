@@ -88,6 +88,7 @@
   * [Tablero de juego y bucles espaciales](#ejemplo-46-movimiento-izquierda-derecha-manual-de-un-led)  
     * [Ejemplo 47: Desplazamiento circular de un LED](#ejemplo-47-desplazamiento-circular-de-un-led)  
   * [Contador módulo M y señales periódicas](#contador-m%C3%B3dulo-m-y-se%C3%B1ales-peri%C3%B3dicas)  
+  * [Ábaco one-hot](#%C3%A1baco-one-hot)  
     
 
   
