@@ -1212,7 +1212,9 @@ Las casillas del tablero se implementan con **biestables D** conectados en **cas
 
 En realidad sería más adecuado representarlo como una **tablero circular**, en vez de lineal. La ficha da vueltas indefinidamente en este bucle espacial...
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-05-bucle-espacial.svg)  
+
+### Ejemplo 47: Desplazamiento circular de un LED
 
 TODO
 * Ejemplo: partícula desplazándose indefinidamente por 4 LEDs
