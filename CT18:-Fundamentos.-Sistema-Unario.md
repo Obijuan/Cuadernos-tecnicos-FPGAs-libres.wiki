@@ -1218,13 +1218,16 @@ En realidad sería más adecuado representarlo como una **tablero circular**, en
 
 ### Ejemplo 47: Desplazamiento circular de un LED
 
-TODO
-(Circuito)
+Modificamos el ejemplo 47, donde el LED se mueve de derecha a izquierda, para que ahora lo haga indefinidmente, en un movimiento circular. Sólo hay que conectar la salida `so` del registro con la entrada `si`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-06-Ej-47-led-circular.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
+
+TODO
 ## Contador módulo M y señales periódicas
 
 TODO
