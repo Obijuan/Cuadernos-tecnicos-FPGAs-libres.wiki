@@ -1259,6 +1259,15 @@ Añadimos una fila nueva, que representa las **decenas**. Ahora necesitamos **2 
 Al llegar al 10, la **ficha verde** se lleva a la **posición 0** y se mueve la **ficha azul** una casilla a la izquierda
 
 TODO
+### Reto numero 2000
+
+### Señal de 1Mhz
+
+### Señal de 100Khz
+
+### Señal 1Hz
+
+TODO
 ## Almacen
 Nota: Para contar tiempo, antes tenemos que saber "contar" cualquier cosa
 * Marca:  🟩️
