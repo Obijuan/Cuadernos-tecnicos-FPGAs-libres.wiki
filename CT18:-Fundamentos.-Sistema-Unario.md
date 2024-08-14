@@ -1259,14 +1259,19 @@ Añadimos una fila nueva, que representa las **decenas**. Ahora necesitamos **2 
 
 Al llegar al 10, la **ficha verde** se lleva a la **posición 0** y se mueve la **ficha azul** una casilla a la izquierda
 
-TODO
 ### Reto numero 2000
 
-### Señal de 1Mhz
+TODO
 
-### Señal de 100Khz
+### Ejemplo 48: Señal de 1Mhz
 
-### Señal 1Hz
+TODO
+
+### Ejemplo 49: Señal de 100Khz
+
+TODO
+
+### Ejemplo 50: Señal 1Hz
 
 TODO
 ## Almacen
