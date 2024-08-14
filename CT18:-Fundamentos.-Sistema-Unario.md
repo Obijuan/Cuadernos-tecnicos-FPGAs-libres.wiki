@@ -1228,6 +1228,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 ## Contador módulo M y señales periódicas
 
 TODO
+https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT13:-Se%C3%B1ales-peri%C3%B3dicas-y-temporizaci%C3%B3n#se%C3%B1ales-peri%C3%B3dicas-para-temporizaci%C3%B3n
 
 ## Ábaco one-hot
 
