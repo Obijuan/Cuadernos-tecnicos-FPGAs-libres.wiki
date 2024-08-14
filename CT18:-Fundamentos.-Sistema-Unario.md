@@ -1249,8 +1249,10 @@ Empezamos por lo más sencillo. Un único ábaco que **sólo tiene una fila**, q
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-07-Abaco-unidades.svg)  
 
-TODO
+### Ábaco decimal de unidades y decenas
 
+TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-08-Abaco-unidades-decenas.svg)  
 
 
 ## Almacen
