@@ -1236,7 +1236,11 @@ Un **contador módulo M** se implementa en one-hot con un **registro de desplaza
 
 Una vez que disponemos de un contador módulo M, ya podemos **generar señales periódicas**. Esto se desarrolló más extensamente en el [Cuaderno ténico 13: Señales periódicas y temporización](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT13:-Se%C3%B1ales-peri%C3%B3dicas-y-temporizaci%C3%B3n#se%C3%B1ales-peri%C3%B3dicas-para-temporizaci%C3%B3n)
 
+Pero ahora ya conocemos los **fundamentos**. Sabemos desde donde arranca todo: del sistema unario
+
 ## Ábaco one-hot
+
+Si queremos **representar números más grandes con one-hot**, igual que hicimos con el sistema unario natural, utilizamos un ábaco. Cada fila es un número one-hot, y cada fila tiene un peso. Estos ábacos hay que representarlos con las **casillas de un tablero de juego** (en vez de cuentas en una barra). En cada fila sólo puede haber una ficha
 
 TODO
 
