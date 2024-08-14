@@ -1252,10 +1252,13 @@ Empezamos por lo más sencillo. Un único ábaco que **sólo tiene una fila**, q
 
 ### Ábaco decimal de unidades y decenas
 
-TODO
+Añadimos una fila nueva, que representa las **decenas**. Ahora necesitamos **2 fichas**: una para las unidades y otra para las decenas. En esta figura se muestra la cuenta del 0 al 19
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-08-Abaco-unidades-decenas.svg)  
 
+Al llegar al 10, la **ficha verde** se lleva a la **posición 0** y se mueve la **ficha azul** una casilla a la izquierda
 
+TODO
 ## Almacen
 Nota: Para contar tiempo, antes tenemos que saber "contar" cualquier cosa
 * Marca:  🟩️
