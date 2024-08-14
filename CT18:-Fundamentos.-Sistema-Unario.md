@@ -1227,8 +1227,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 [![Click to see the youtube video](http://img.youtube.com/vi/6Fl3O2zjFJg/0.jpg)](https://www.youtube.com/watch?v=6Fl3O2zjFJg)  
 
-
-TODO
 ## Contador módulo M y señales periódicas
 
 TODO
