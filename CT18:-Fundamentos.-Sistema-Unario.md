@@ -1291,11 +1291,18 @@ Construimos un ábaco que tiene **12 biestables** en las unidades y **10** en la
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-11-Ej-49-cto.png)  
 
+Hay que conectar los dos contadores módulo M en serie. Al usar one-hot, la construcción del ábaco es más sencilla. No hay que usar registros de desplazamiento con reset ni ninguna puerta lógica
+
 Lo medimos y obtenemos el mismo resultado que con el ábaco unario, como era de esperar (Ejemplo 31)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-16-Ej-31-medicion.png)  
 
 ### Ejemplo 50: Señal 1Hz
+
+
+TODO
+Para obtener una señal de 1Hz a partir de la de 12Mhz utilizamos divisores encadenados. Vamos a generar una señal del doble de frecuencia la mitad de frecuencia: 2Hz, y luego la pasamos por un biestable T para obtener la final
+
 
 TODO
 ## Almacen
