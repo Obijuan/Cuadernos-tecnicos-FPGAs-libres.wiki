@@ -1278,7 +1278,7 @@ El divisor entre 12 lo construimos con un **contador módulo 12**, para lo que n
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-10-Ej-48-cto.png)  
 
-Lo medimos y obtenemos el mismo resultao que con el ábaco unario, como era de esperar (Ejemplo 30)
+Lo medimos y obtenemos el mismo resultado que con el ábaco unario, como era de esperar (Ejemplo 30)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-14-Ej-30-medidas.png)  
 
