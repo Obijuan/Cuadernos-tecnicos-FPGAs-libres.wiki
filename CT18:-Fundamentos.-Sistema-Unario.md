@@ -1272,6 +1272,13 @@ En total, para representar el número 2000 necesitamos 4x10 = **40 Biestables**.
 
 ### Ejemplo 48: Señal de 1Mhz
 
+Como partimos de una señal del sistema de 12Mhz, para obtener una **señal de 1Mhz** necesitamos construir un **divisor entre 12**:  12Mhz / 12 = 1Mhz
+
+El divisor entre 12 lo construimos con un **contador módulo 12**, para lo que necesitamos **12 Biestables**. Usamos un registro de desplazamiento a la izquierda de 12 bits, conectado formando un **bucle espacial**
+
+(Circuito)  
+
+
 TODO
 
 ### Ejemplo 49: Señal de 100Khz
