@@ -1299,10 +1299,27 @@ Lo medimos y obtenemos el mismo resultado que con el ábaco unario, como era de 
 
 ### Ejemplo 50: Señal 1Hz
 
+Para obtener una **señal de 1Hz** a partir de la de **12Mhz** utilizamos **divisores encadenados**. Vamos a generar una **señal de 2Hz** y luego la pasamos por un **biestable T** para obtener la final de 1Hz con un ciclo de trabajo del 50% (0.5 segundo a `1` y 0.5 segundos a `0`). Descomponemos la señal de 12Mhz en sus **factores**:  
 
-TODO
-Para obtener una señal de 1Hz a partir de la de 12Mhz utilizamos divisores encadenados. Vamos a generar una señal del doble de frecuencia la mitad de frecuencia: 2Hz, y luego la pasamos por un biestable T para obtener la final
+12Mhz = 12 * 10 * 10 * 10 * 10 * 10 * 5 * 2 Hz
 
+Necesitamos un total de **7 contadores módulo M**. El primero es módulo 12, los siguientes cinco son de módulo 10 y el último de módulo 5. Este es el **ábaco** para realizar el ćalculo:
+
+(Dibujo)  
+
+Y este es el circuito en el que están todos los contadores módulo M encadenados:
+
+(Dibujo)  
+
+El resultado es el mismo que el obtendio con el ábaco unario, del ejemplo 34
+
+(Dibujo)
+
+Para comprobar el funcionamiento, igual que hicimos en el ejemplo 34, comparamos la señal obtenida con una de referencia que sabemos que es exactamente de 1Hz
+
+En este **vídeo de Youtube** vemos el funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/3zEZ0ObcIcI/0.jpg)](https://www.youtube.com/watch?v=3zEZ0ObcIcI)  
 
 TODO
 ## Almacen
