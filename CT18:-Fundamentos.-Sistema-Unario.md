@@ -1259,7 +1259,13 @@ Añadimos una fila nueva, que representa las **decenas**. Ahora necesitamos **2 
 
 Al llegar al 10, la **ficha verde** se lleva a la **posición 0** y se mueve la **ficha azul** una casilla a la izquierda
 
+Con este ábaco podemos contar desde 0 a 99. En total necesitamos 20 Biestables!! (Frente a los 99 que necesitaríamos si no usamos el ábaco)
+
 ### Reto numero 2000
+
+¿Cómo representamos el número 2000 en one-hot? Necesitaríamos un total de 2001 Biestables. Esto es inviable. Por eso hay que usar un ábaco decimal con 4 filas: Unidades, decenas, centenas y unidades de millar: 
+
+(Dibujo)..
 
 TODO
 
