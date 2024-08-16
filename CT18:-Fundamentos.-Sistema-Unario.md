@@ -92,6 +92,7 @@
     * [Ábaco decimal de unidades](#%C3%A1baco-decimal-de-unidades)  
     * [Ábaco decimal de unidades y decenas](#%C3%A1baco-decimal-de-unidades-y-decenas)  
     * [Reto número 2000](#reto-numero-2000)  
+    * [Ejemplo 48: Señal de 1 Mhz](#ejemplo-48-se%C3%B1al-de-1mhz)  
     
 
   
