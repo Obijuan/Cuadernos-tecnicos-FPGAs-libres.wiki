@@ -1285,7 +1285,14 @@ Lo medimos y obtenemos el mismo resultado que con el ábaco unario, como era de 
 
 ### Ejemplo 49: Señal de 100Khz
 
-TODO
+Para generar una **señal de 100Khz** a partir de 12Mhz hay que dividir entre 12 y 10. El cálculo es el siguiente: 12Mhz = 12 * 10 * 100Khz  
+Construimos un ábaco que tiene **12 biestables** en las unidades y **10** en las "decenas"
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-11-Ej-49-cto.png)  
+
+Lo medimos y obtenemos el mismo resultado que con el ábaco unario, como era de esperar (Ejemplo 31)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-16-Ej-31-medicion.png)  
 
 ### Ejemplo 50: Señal 1Hz
 
