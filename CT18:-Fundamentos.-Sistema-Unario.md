@@ -337,7 +337,7 @@ Aunque se pueden crear registros específicos en unario, nosotros utilizaremos l
 
 (DEBUG)  
 
-Se usa un registro de 4 bits para almacenar un número unario de 4 marcas. Inicialmente está almacenado el número 0 (ninguna marca). Al apretar el pulsador `sw1` se captura el número unario `111` en el registro. Este número proviene del bloque constante ku, por lo que está **alineado a la derecha**. La salida del registro se muestra en los 4 LEDs de menor peso de la placa **AP-LED8**
+Se usa un **registro de 4 bits** para almacenar un **número unario de 4 marcas**. Inicialmente está almacenado el número 0 (ninguna marca). Al apretar el pulsador `sw1` se captura el número unario `111` en el registro. Este número proviene del bloque constante ku, por lo que está **alineado a la derecha**. La salida del registro se muestra en los 4 LEDs de menor peso de la placa **AP-LED8**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-01-Ej-5-cto.png)  
 
