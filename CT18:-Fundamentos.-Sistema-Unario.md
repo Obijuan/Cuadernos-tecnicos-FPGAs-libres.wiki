@@ -164,8 +164,6 @@ Por último, una curiosidad. El sistema de numeración **Romano** NO es UNARIO, 
 
 # Otros usos del sistema unario  
 
-(DEBUG)  
-
 El **sistema Unario** lo utilizamos más de lo que creemos. Está entre nosotros, pero no nos damos cuenta, o no nos hemos parado a reflexionar sobre ello
 
 Pensemos en el ejemplo de **contar pasajeros sentados en un avión**. Para contarlos y dejar un **registro**, podríamos tener una hoja en la que vayamos poniendo una marca (cruz, check, raya...) por cada pasajero. Esto sería una cuenta en Unario. En vez de eso, en muchas líneas aéreas utilizan **contadores mecánicos**. La azafata se va desplazando por el pasillo y va pulsando un botón por cada pasajero. Así, la marca es el **click** que hace el aparato
@@ -177,6 +175,8 @@ El resultado de la cuenta, obviamente, NO se muestra en Unario, sino en decimal.
 El sistema unario tiene **una propiedad** muy interesante: Su **longitud crece** con el número. Es decir, que cada número **es más largo** que el anterior. Esto es debido a que todas las marcas valen lo mismo: la unidad. Y esta propiedad hace que sea muy fácil **comparar los números unarios** y determinar cuál es mayor: el más largo. Esto se aprovecha para expresar cosas como la **capacidad de la batería** de nuestro **teléfono móvil**. Cada rectángulo representa una marca
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-02-bateria.svg)  
+
+(DEBUG)  
 
 Esta misma idea también la vemos para expresar la **cobertura** de la **wifi** y de los **datos**, también en los teléfonos móviles. En estos casos, además de las marcas, que se muestran en color más oscuro, también se muestran los huecos donde estarán las siguientes marcas. De esta forma se puede saber cuántas marcas forman el total (Expresión del tanto por ciento en sistema Unario). En el caso de los **datos** el valor máximo son **5 marcas**, mientas que para la **wifi** sólo **4**
 
