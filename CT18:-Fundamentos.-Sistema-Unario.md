@@ -176,15 +176,15 @@ El sistema unario tiene **una propiedad** muy interesante: Su **longitud crece**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-02-bateria.svg)  
 
-(DEBUG)  
-
 Esta misma idea también la vemos para expresar la **cobertura** de la **wifi** y de los **datos**, también en los teléfonos móviles. En estos casos, además de las **marcas**, que se muestran en color más oscuro, también se muestran los **huecos** donde estarán las siguientes marcas. De esta forma se puede saber cuántas marcas forman el total (Expresión del tanto por ciento en sistema Unario). En el caso de los **datos** el valor máximo, típicamente, son **5 marcas**, mientas que para la **wifi** sólo **4**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-03-wifi.svg)  
 
-Los **vúmetros** son dispositivos que indican **el nivel de una señal de audio** en unidades de volumen. También se conocen como **indicadores de volumen**. Los vúmetros digitales expresan el volumen en el **sistema UNARIO**. En este dibujo se muestra un vúmetro que tiene 12 canales. Por cada canal se usan 14 marcas para expresar el nivel de volúmen
+Los **vúmetros** son dispositivos que indican **el nivel de una señal de audio** en unidades de volumen. También se conocen como **indicadores de volumen**. Los vúmetros digitales expresan el volumen en el **sistema UNARIO**. En este dibujo se muestra un vúmetro que tiene 12 canales. Por cada canal se usan **14 marcas** para expresar el nivel de volúmen
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-04-vumetro.svg)  
+
+(DEBUG)  
 
 Las **barras de progreso** tienen su base también en el sistema unario. Crecen hacia la derecha añadiendo marcas verticales muy juntas. La diferencia es que hay muchas marcas, que son muy estrechas, dando una sensación de continuidad en el crecimiento de la barra
 
