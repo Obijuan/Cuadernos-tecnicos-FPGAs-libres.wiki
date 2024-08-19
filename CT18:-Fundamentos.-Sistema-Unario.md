@@ -292,8 +292,6 @@ El **inconveniente** de usar **bloques k** es que **la notación es ambigua**: n
 
 ### Bloques ku
 
-(DEBUG)  
-
 La otra forma es utilizar los **bloques ku** de la colección [iceUnary](https://github.com/FPGAwars/iceUnary). El **número unario** a expresar hay que meterlo **entre comillas** (`""`), ya que en verilog no hay una manera explícita para indicar notación unaria. Por ejemplo, para expresar el número `111` hay que ponerlo de esta manera: `"111"`
 
 El número obtenido en el bus está **alineado a la derecha**: La primera marca es la situada en la derecha (posición `d0`)
@@ -303,6 +301,8 @@ La **ventaja** de este bloque es que se indica explícitamente que el número es
 Ambos bloques **consumen** exactamente **los mismos recursos**
 
 ## Ejemplo 3: Número constante. Bloque Ku
+
+(DEBUG)  
 
 Se muestra el número unario `111` de tamaño de **4 marcas** en los LEDs de menor peso de la placa AP-LED8, alineado a la derecha, utilizando el bloque **ku**
 
