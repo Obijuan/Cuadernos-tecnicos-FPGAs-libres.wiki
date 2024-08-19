@@ -228,9 +228,9 @@ En esta figura se muestra el **número 3** usando **4 bits** (Su tamaño es 4 bi
 
 Cada bit ocupa una **posición**. Estas posiciones se numeran desde **la derecha** comenzando por 0. Así, el dígito **d0** es el que está más a la derecha, y en este ejemplo, el dígito **d3** el que está más a la izquierda
 
-(DEBUG)  
-
 El sistema binario es **posicional**. Esto significa que los bits tienen un valor diferente, según la posición que ocupan. En el ejemplo del número 3, el bit **d0** tiene un peso de 1, el bit **d1** un peso de 2. Por eso, si añadimos 0s en la derecha, **el número cambia** (No se puede hacer). Si añadimos ceros por la izquierda, el valor no cambia. Esto nos lleva al concepto de **alineación**. En el sistema binario diremos que los bits están **alineados a la derecha**. Indicando que el bit **d0** está SIEMPRE en la derecha, con un peso de 1
+
+(DEBUG)  
 
 Ahora veremos estos conceptos para **el sistema Unario**. El **tamaño** nos indica **la cantidad máxima de marcas** que tiene el número. Recordamos que sólo hay una marca: **1**. Pero, como el sistema unario lo vamos a utilizar en circuitos digitales, donde todo se implementa mediante bits (0s y 1s), usaremos el **0** para indicar **ausencia de marca**. Así, lo siguiente son números de 4 marcas: **0000**, **1000**, **1100**, **1111**...
 
