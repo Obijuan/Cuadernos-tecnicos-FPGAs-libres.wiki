@@ -341,8 +341,6 @@ Se usa un **registro de 4 bits** para almacenar un **número unario de 4 marcas*
 ([Ej-05-reg.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-05-reg.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-01-Ej-5-cto.png)  
 
-(DEBUG)  
-
 El resultado es que inicialmente los LEDs están apagados, y al apretar el pulsador se muestra el número `111` en los LEDs. El registro ha cambiado de `0000` a `0111`. ¡Ya tenemos nuestro primero número unario variable!
 
 En este **vídeo de Youtube** vemos el funcionamiento:
@@ -350,6 +348,8 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/4y9bcoM9kEg/0.jpg)](https://www.youtube.com/watch?v=4y9bcoM9kEg)  
 
 ## Ejemplo 6: Secuencia de dos números de 4 marcas
+
+(DEBUG)  
 
 En un registro de 4 bits se almacenan, alternativamente, los valores unarios `11` y `1111`, y se muestran en los LEDs. El resultado es que se muestra una secuencia de dos valores en los LEDs, que cambian cada segundo. Los números unarios están alineados a la derecha
 
