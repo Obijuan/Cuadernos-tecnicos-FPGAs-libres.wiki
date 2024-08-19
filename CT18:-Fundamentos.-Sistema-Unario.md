@@ -327,8 +327,6 @@ Este es el **resultado**:
 
 # Números variables
 
-(DEBUG)  
-
 Los **números unarios** que hemos visto hasta ahora son **fijos**: Es decir, no cambian con el tiempo. **Siempre tienen el mismo valor**. Esto es interesante para aprender sobre el sistema unario
 
 El siguiente paso es utilizar **números en unario variables**, es decir, con la capacidad de cambiar con el tiempo. En electrónica digital esto lo realizamos con **registros**. Da igual si el número está expresado en unario o binario, lo que necesitamos es un **elemento que permita almacenarlo**, y que este valor almacenado **se pueda sustituir por otro**
@@ -336,6 +334,8 @@ El siguiente paso es utilizar **números en unario variables**, es decir, con la
 Aunque se pueden crear registros específicos en unario, nosotros utilizaremos los **registros estándar** de la colección [iceRegs](https://github.com/FPGAwars/iceRegs/wiki). Para **almacenar** un **número unario de tamaño `n` marcas**, necesitamos un **registro de `n` bits**
 
 ## Ejemplo 5: Almacenando un número de 4 marcas
+
+(DEBUG)  
 
 Se usa un registro de 4 bits para almacenar un número unario de 4 marcas. Inicialmente está almacenado el número 0 (ninguna marca). Al apretar el pulsador `sw1` se captura el número unario `111` en el registro. Este número proviene del bloque constante ku, por lo que está **alineado a la derecha**. La salida del registro se muestra en los 4 LEDs de menor peso de la placa **AP-LED8**
 
