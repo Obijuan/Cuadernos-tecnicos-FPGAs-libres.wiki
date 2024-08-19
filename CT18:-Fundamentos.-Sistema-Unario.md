@@ -213,7 +213,8 @@ Penrose primero describe la codificación de los números, y más adelante nos e
 
 Más adelante indica que: *"Por supuesto, la representación del número n simplemente como n puntos resulta muy poco eficaz cuando intervienen números muy grandes, razón por la que normalmente utilizamos una notación más compata como lo es la notación estándar (decimal). Sin embargo aquí no estamos demasiado interesados por la eficacia de las operaciones o las notaciones"*
 
-Más adelante trataremos este tema
+Más adelante trataremos este tema, en el apartado [Limitaciones del sistema unario](#limitaciones-del-sistema-unario)  
+
 
 # Definiciones
 
