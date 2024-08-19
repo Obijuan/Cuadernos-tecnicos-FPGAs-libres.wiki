@@ -140,13 +140,13 @@ Ahora **establecemos una correspondencia uno-uno** entre el **objeto físico** y
 
 Esto representa un **salto en la abstracción**. En vez de caramelos físicos, el niño ahora tiene unas marcas para representarlos. Esto le permite **anotarlo** en su cuaderno, o en un lugar físico diferente de donde están los caramelos. Pero esta abstracción es aún **más potente**, porque las marcas ya no sólo representan estos caramelos, sino que pueden representar **cualquier otro objeto físico**
 
-(DEBUG)  
-
 Si además de los caramelos, el niño quiere contar **las monedas** que tiene en su hucha, usará también esas marcas. Esos **números unarios**, con sus marcas, pueden representar infinitas cosas. El **sistema de numeración unario**, que nace de lo físico, pasa a ser algo **más potente** y **abstracto** que permite **contar** cualquier otra cosa
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-07.svg)  
 
-Por ejemplo, el **sistema Unario** todos lo hemos usado en el colegio para la elección de delegados. Se anotan en una pizarra los nombres de los candidatos y se van colocando **barras verticales** (Marcas) por cada uno de los **votos**. El que más marcas tenga es el que más votos tienen y por tanto será nombrado delegado
+(DEBUG)  
+
+Pensemos en otro ejemplo. El **sistema Unario** todos lo hemos usado en el colegio para la elección de delegados. Se anotan en una pizarra los nombres de los candidatos y se van colocando **barras verticales** (Marcas) por cada uno de los **votos**. El que más marcas tenga es el que más votos tienen y por tanto será nombrado delegado
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-08.svg)  
 
