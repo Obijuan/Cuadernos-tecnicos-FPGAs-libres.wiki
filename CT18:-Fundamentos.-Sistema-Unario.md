@@ -144,8 +144,6 @@ Si además de los caramelos, el niño quiere contar **las monedas** que tiene en
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-07.svg)  
 
-(DEBUG)  
-
 Pensemos en otro ejemplo. El **sistema Unario** todos lo hemos usado en el colegio para la elección de delegados. Se anotan en una pizarra los nombres de los candidatos y se van colocando **barras verticales** (Marcas) por cada uno de los **votos**. El que más marcas tenga es el que más votos tienen y por tanto será nombrado delegado
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-08.svg)  
@@ -153,6 +151,8 @@ Pensemos en otro ejemplo. El **sistema Unario** todos lo hemos usado en el coleg
 Otro uso muy típico, que se ve en el cine, es la **cuenta de los días** de un preso en la cárcel, o de un **naúfrago** en la pared de una gruta en una isla desierta (Robinson Crusoe)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-09.svg)  
+
+(DEBUG)  
 
 En estas cuetas es habitual **agrupar las marcas en grupos de 5**, de las cuales una de las marcas se pone **en diagonal** para indicar que ese grupo de 5 días está completo. Da igual si las marcas son diferentes, ya que todas tienen **el mismo peso**: valen lo mismo: **la unidad**. Es indiferente si unas se escriben con orientaciones diferentes. Sigue siendo un **sistema unario**
 
