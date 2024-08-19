@@ -343,7 +343,7 @@ Se usa un **registro de 4 bits** para almacenar un **número unario de 4 marcas*
 
 (DEBUG)  
 
-El resultado es que inicialmente los LEDs están apagado, y al apretar el pulsador se muestra el número `111` en los LEDs. El registro ha cambiado de `0000` a `0111`. ¡Ya tenemos nuestro primero número unario variable!
+El resultado es que inicialmente los LEDs están apagados, y al apretar el pulsador se muestra el número `111` en los LEDs. El registro ha cambiado de `0000` a `0111`. ¡Ya tenemos nuestro primero número unario variable!
 
 En este **vídeo de Youtube** vemos el funcionamiento:
 
