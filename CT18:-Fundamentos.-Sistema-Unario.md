@@ -168,7 +168,7 @@ Por último, una curiosidad. El sistema de numeración **Romano** NO es UNARIO, 
 
 El **sistema Unario** lo utilizamos más de lo que creemos. Está entre nosotros, pero no nos damos cuenta, o no nos hemos parado a reflexionar sobre ello
 
-Vamos a pensar en el ejemplo de **contar pasajeros de un avión**, que ya están sentados. Para contarlos y dejar un **registro**, podríamos tener una hoja en la que vayamos poniendo una marca (cruz, check, raya...) por cada pasajero. Esto sería una cuenta en Unario. En vez de eso, en muchas líneas aéreas utilizan **contadores mecánicos**. La azafata se va desplazando por el pasillo y va pulsando un botón por cada pasajero. Así, la marca es el **click** que hace el aparato
+Pensemos en el ejemplo de **contar pasajeros sentados en un avión**. Para contarlos y dejar un **registro**, podríamos tener una hoja en la que vayamos poniendo una marca (cruz, check, raya...) por cada pasajero. Esto sería una cuenta en Unario. En vez de eso, en muchas líneas aéreas utilizan **contadores mecánicos**. La azafata se va desplazando por el pasillo y va pulsando un botón por cada pasajero. Así, la marca es el **click** que hace el aparato
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-01-cont-mecanico.svg)  
 
