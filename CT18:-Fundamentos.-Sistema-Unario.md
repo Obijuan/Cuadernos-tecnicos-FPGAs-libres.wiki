@@ -378,6 +378,7 @@ El **biestable D** representa **una marca unaria**, que inicialmente está a 0 (
 
 Este es el circuito:
 
+([Ej-07-cont-1-mark.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-07-cont-1-mark.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-03-Ej-7-cto.png)  
 
 Al arrancar el circuito no hay ninguna marca, por lo que el LED 7 (de la izquierda) está apagado. Al apretar el pulsador este LED se enciende: Hemos contado de 0 a 1. Como estamos usando un número usario de tamaño 1, al volver a apretar el pulsador **ya NO cuenta más**, porque el contador a llegado a su **valor máximo** `1`
