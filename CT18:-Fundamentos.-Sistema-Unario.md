@@ -284,9 +284,9 @@ Tenemos dos formas de expresar constantes unarias: usando **bloques k** o **bloq
 
 ### Bloques k
 
-(DEBUG)  
+La primera forma es usando las **constantes genéricas** (bloques k) de la colección [iceK](https://github.com/FPGAwars/iceK/wiki#generic-constants). En Verilog NO hay una manera de expresar números en Unario explícitamente, por lo que hay que utilizar la **notación binaria**: `'b`. Por ejemplo, para expresar el número unario `111` de tamaño 4 marcas hay que usar esta notación: `'b111`. También se puede expresar el tamaño como prefijo: `4'b111`
 
-La primera forma es usando las **constantes genéricas** (bloques k) de la colección [iceK](https://github.com/FPGAwars/iceK/wiki#generic-constants). En Verilog NO hay una manera de expresar números en Unario explícitamente, por lo que hay que utilizar la **notación binaria**: `'b`. Por ejemplo, para expresar el número unario `111` de tamaño 4 marcas hay que usar esta notación: `'b111`. También se puede expresar el tamaño como prefijo: `4'b111`**
+(DEBUG)  
 
 El número obtenido en el bus está **alineado a la derecha**: La primera marca es la situada en la derecha (posición `d0`)
 
