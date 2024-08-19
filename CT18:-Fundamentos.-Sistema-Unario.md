@@ -235,7 +235,7 @@ Ahora veremos estos conceptos para **el sistema Unario**. El **tamaño** nos ind
 (DEBUG)  
 
 Un **número de n marcas** puede representar en total **n+1 valores**, desde el **0** hasta el **n** (el 0 es la ausencia de marcas).
-En esta figura se muestra un ejemplo de representanción del número 3, usando un sistema unario de tamaño 4 marcas  
+En esta figura se muestra un ejemplo de representanción del número 3, usando un **sistema unario** de **tamaño 4 marcas**  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/definiciones-2.svg)  
 
