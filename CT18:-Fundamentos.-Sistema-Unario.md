@@ -320,13 +320,14 @@ El número obtenido del bloque constante **ku** está alineado a la derecha. Par
 ([Ej-04-cte.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-04-cte.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-08-Ej-04-cto.png)  
 
-(DEBUG)  
-
 Este es el **resultado**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-09-Ej-04-escenario.svg)  
 
+
 # Números variables
+
+(DEBUG)  
 
 Los **números unarios** que hemos visto hasta ahora son **fijos**: Es decir, no cambian con el tiempo. **Siempre tienen el mismo valor**. Esto es interesante para aprender sobre el sistema unario
 
