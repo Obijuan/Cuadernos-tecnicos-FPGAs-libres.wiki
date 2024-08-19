@@ -1319,13 +1319,34 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/3zEZ0ObcIcI/0.jpg)](https://www.youtube.com/watch?v=3zEZ0ObcIcI)  
 
+# Conclusiones
+
 TODO
-## Almacen
-Nota: Para contar tiempo, antes tenemos que saber "contar" cualquier cosa
-* Marca:  🟩️
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/CC_BY-SA_icon.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
 
 # Enlaces
 
 * Imagen de los caramelos. De Emoji One, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=37427761
 * Imagen del Euro. By frankes (Openclipart - worksheet 1 euro coloured, CC0, https://commons.wikimedia.org/w/index.php?curid=127251514
+* [Tarjeta Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki)  
+* [Tarjeta AP-LED8-THT](https://github.com/FPGAwars/AP-LED8-THT)  
+* [FPGAwars](https://fpgawars.github.io/)  
+
+
+----
+
+TODO
+## Almacen
+Nota: Para contar tiempo, antes tenemos que saber "contar" cualquier cosa
+* Marca:  🟩️
+
+
+
 
