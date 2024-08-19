@@ -130,8 +130,6 @@ El sistema unario es **la forma más básica de contar**. Y también es la más 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-04.svg)  
 
-(DEBUG)  
-
 Cada caramelo es una marca. Para contarlos basta con cogerlos uno a uno y colocarlos en una **línea horizontal**. Esa línea es su representación en el **sistema unario**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-05.svg)  
@@ -140,7 +138,9 @@ Ahora **establecemos una correspondencia uno-uno** entre el **objeto físico** y
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-06.svg)  
 
-Esto representa un **salto en la abstracción**. En vez de caramelos físicos, el niño ahora tiene unas marcas para representarlos. Esto le permite anotarlo en su cuaderno, o en un lugar físico diferente de donde están los caramelos. Pero esta abstracción es más potenten, porque las marcas ya no sólo representan estos caramelos, sino que pueden representar **cualquier otro objeto físico**
+(DEBUG)  
+
+Esto representa un **salto en la abstracción**. En vez de caramelos físicos, el niño ahora tiene unas marcas para representarlos. Esto le permite **anotarlo** en su cuaderno, o en un lugar físico diferente de donde están los caramelos. Pero esta abstracción es más potenten, porque las marcas ya no sólo representan estos caramelos, sino que pueden representar **cualquier otro objeto físico**
 
 Si además de los caramelos, ahora quiere contar **las monedas** que tiene en su hucha, usará también esas marcas. Esos **números unarios**, con sus marcas, pueden representar infinitas cosas. El **sistema de numeración unario**, que nace de lo físico, pasa a ser algo **más potente** y **abstracto** que permite **contar** cualquier otra cosa
 
