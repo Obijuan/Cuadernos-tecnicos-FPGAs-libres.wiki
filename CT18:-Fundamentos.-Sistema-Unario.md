@@ -265,8 +265,6 @@ El resultado lo vemos en este **escenario**:
 
 ## Ejemplo 2: Número constante. Alineación izquierda. Bus
 
-(DEBUG)  
-
 Se muestra el número 2, usando un tamaño de 4 marcas y alineación izquierda. La diferencia con el ejemplo anterior es que se usa un **BUS** para llevar el número a los LEDs. La marca de la posición `d0` se lleva por el bit de menos peso del bus, y la posición `d3` por el bit de mayor peso. **Siempre** que trabajemos con buses **se usará esta disposición**
 
 ([Ej-02-cte.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-02-cte.ice))  
@@ -277,6 +275,8 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-04-Ej-02-escenario.svg)  
 
 ## Bloques constantes
+
+(DEBUG)  
 
 Para trabajar con constantes unarias **es más cómodo** utilizar **bloques constantes**, que nos sacan directamente un **BUS** con la constante en cuestión, en vez de tener que construirlo nosotros usando bloques Join, como hemos visto en el ejemplo 2
 
