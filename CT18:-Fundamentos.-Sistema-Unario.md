@@ -152,8 +152,6 @@ Otro uso muy típico, que se ve en el cine, es la **cuenta de los días** de un 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-09.svg)  
 
-(DEBUG)  
-
 En estas cuetas es habitual **agrupar las marcas en grupos de 5**, de las cuales una de las marcas se pone **en diagonal** para indicar que ese grupo de 5 días está completo. Da igual si las marcas son diferentes, ya que todas tienen **el mismo peso**: valen lo mismo: **la unidad**. Es indiferente si unas se escriben con orientaciones distintas. Sigue siendo un **sistema unario**
 
 Otro ejemplo de uso del **sistema Unario**, que hemos usado todos alguna vez, es **contar con los dedos**. En este caso los dedos son las **marcas** de nuestro sistema unario. En esta imagen se muestra una mano que cuenta hasta 3. Al final tiene 3 dedos estirados. Representa el número unario 🟢️🟢️🟢️
@@ -165,6 +163,8 @@ Como tenemos 10 dedos, con este sistema podemos contar fácilmente hasta 10
 Por último, una curiosidad. El sistema de numeración **Romano** NO es UNARIO, pero sí es una evolución a partir de él. La representación de los números 1, 2 y 3 se hace en UNARIO, usando el símbolo **I**: I, II, III. ¡Es una cuenta unaria!
 
 # Otros usos del sistema unario  
+
+(DEBUG)  
 
 El **sistema Unario** lo utilizamos más de lo que creemos. Está entre nosotros, pero no nos damos cuenta, o no nos hemos parado a pensar sobre ello
 
