@@ -184,11 +184,11 @@ Los **vúmetros** son dispositivos que indican **el nivel de una señal de audio
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-04-vumetro.svg)  
 
-(DEBUG)  
-
 Las **barras de progreso** tienen su base también en el sistema unario. Crecen hacia la derecha añadiendo marcas verticales muy juntas. La diferencia es que hay **muchas marcas**, que son muy estrechas, dando una sensación de continuidad en el crecimiento de la barra
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-05-barra-progreso.svg)  
+
+(DEBUG)  
 
 Un uso peculiar del **sistema unario** es el empleado en el **mensaje para comunicarnos con inteligencias extraterrestres**, publicado en el artículo científico: ["A Beacon in the Galaxy: Updated Arecibo Message for Potential FAST and SETI Projects"](https://arxiv.org/abs/2203.04288)
 
