@@ -239,8 +239,6 @@ En esta figura se muestra un ejemplo de representanción del número 3, usando u
 
 Las **posiciones** de las marcas las numeramos **igual que en el sistema binario**: La marca de la derecha es la **d0**, mientras que la de la izquierda (en el ejemplo de tamaño 4) es la **d3**. Sin embargo, en el sistema unario TODAS LAS MARCAS valen 1, por lo que es indiferente si añadimos ceros por la izquierda o por la derecha: **el número NO cambia**
 
-(DEBUG)  
-
 Esto hace que tengamos **dos posibilidades** para **representar los números unarios**: comenzar por la **izquierda** o comenzar por la **derecha**. Típicamente, cuando escribimos los Unarios en un papel o una pizarra, lo hacemos comenzando por la izquierda (Decimos que el número está alineado a la izquierda). Pero Lo podríamos hacer empezando por la derecha, igual que en el sistema binario
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/definiciones-3.svg)  
@@ -249,6 +247,8 @@ En este ejemplo de 5 marcas vemos que los números alineados a la izquierda tien
 
 
 # Números constantes
+
+(DEBUG)  
 
 Construiremos circuitos para trabajar con **números unarios** desde lo más básico: con **números constantes de tamaño fijo**
 
