@@ -191,13 +191,13 @@ Las **barras de progreso** tienen su base también en el sistema unario. Crecen 
 
 Un uso peculiar del **sistema unario** es el empleado en el **mensaje para comunicarnos con inteligencias extraterrestres**, publicado en el artículo científico: ["A Beacon in the Galaxy: Updated Arecibo Message for Potential FAST and SETI Projects"](https://arxiv.org/abs/2203.04288)
 
-(DEBUG)  
-
 Este es el aspecto de la primera página del **mensaje** que proponen enviar para comunicarnos con los extraterrestres que pudiera haber en nuestra galaxia:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-06-seti.svg)  
 
-Se **definen unos símbolos** para codificar números en el sistema decimal, y con ellos expresar **números primeros** y operaciones matemáticas  
+(DEBUG)  
+
+Se **definen unos símbolos** para codificar números en el sistema decimal, y con ellos expresar **números primos** y operaciones matemáticas  
 Para introducir estos símbolos se utiliza el **sistema unario**. Las **marcas** son **cuadrados pequeños**, que se apilan formando dos líneas de 5 cuadros, en una matriz de 5x2 cuadrados
 
 En esta imagen se muestran todos los símbolos (Como curiosidd se muestra también el símbolo igual, que aparece mucho en el mensaje original)
