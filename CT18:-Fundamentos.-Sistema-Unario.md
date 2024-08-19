@@ -239,7 +239,7 @@ En esta figura se muestra un ejemplo de representanción del número 3, usando u
 
 (DEBUG)  
 
-Las **posiciones** de las marcas las numeramos **igual que en el sistema binario**: La marca de la dercha es la **d0**, mientras que la de la izquierda (en el ejemplo de tamaño 4) es la **d3**. Sin embargo, en el sistema unario TODAS LAS MARCAS valen 0, por lo que es indiferente si añadimos ceros por la izquierda o por la derecha: el número NO cambia
+Las **posiciones** de las marcas las numeramos **igual que en el sistema binario**: La marca de la derecha es la **d0**, mientras que la de la izquierda (en el ejemplo de tamaño 4) es la **d3**. Sin embargo, en el sistema unario TODAS LAS MARCAS valen 0, por lo que es indiferente si añadimos ceros por la izquierda o por la derecha: el número NO cambia
 
 Esto hace que tengamos **dos posibilidades** para representar los números unarios: comenzar por la **izquierda** o comenzar por la **derecha**. Típicamente, cuando escribimos los Unarios en un papel o una pizarra, lo hacemos comenzando por la izquierda (Decimos que el número está alineado a la izquierda). Pero Lo podríamos hacer empezando por la derecha, igual que en el sistema binario
 
