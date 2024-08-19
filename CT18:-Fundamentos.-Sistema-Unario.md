@@ -216,8 +216,6 @@ Más adelante trataremos este tema, en el apartado [Limitaciones del sistema una
 
 # Definiciones
 
-(DEBUG)  
-
 Hay tres conceptos que nos interesa conocer: **Tamaño**, **Posición** y **Alineamiento**
 
 Primero los veremos para el **sistema binario** porque lo conocemos muy bien, y luego lo aplicaremos al unario
@@ -227,6 +225,8 @@ El **tamaño** de los números binarios se define en **bits**. Cada bit es uno d
 En esta figura se muestra el **número 3** usando **4 bits** (Su tamaño es 4 bits)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/definiciones-1.svg)  
+
+(DEBUG)  
 
 Cada bit ocupa una **posición**. Estas posiciones se numeran desde **la derecha** comenzando por 0. Así, el dígito **d0** es el que está más a la derecha, y en este ejemplo, el dígito **d3** el que está más a la izquierda
 
