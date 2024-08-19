@@ -178,7 +178,7 @@ El sistema unario tiene **una propiedad** muy interesante: Su **longitud crece**
 
 (DEBUG)  
 
-Esta misma idea también la vemos para expresar la **cobertura** de la **wifi** y de los **datos**, también en los teléfonos móviles. En estos casos, además de las **marcas**, que se muestran en color más oscuro, también se muestran los **huecos** donde estarán las siguientes marcas. De esta forma se puede saber cuántas marcas forman el total (Expresión del tanto por ciento en sistema Unario). En el caso de los **datos** el valor máximo son **5 marcas**, mientas que para la **wifi** sólo **4**
+Esta misma idea también la vemos para expresar la **cobertura** de la **wifi** y de los **datos**, también en los teléfonos móviles. En estos casos, además de las **marcas**, que se muestran en color más oscuro, también se muestran los **huecos** donde estarán las siguientes marcas. De esta forma se puede saber cuántas marcas forman el total (Expresión del tanto por ciento en sistema Unario). En el caso de los **datos** el valor máximo, típicamente, son **5 marcas**, mientas que para la **wifi** sólo **4**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-03-wifi.svg)  
 
