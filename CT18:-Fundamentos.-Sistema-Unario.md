@@ -197,8 +197,7 @@ Este es el aspecto de la primera página del **mensaje** que proponen enviar par
 
 (DEBUG)  
 
-Se **definen unos símbolos** para codificar números en el sistema decimal, y con ellos expresar **números primos** y operaciones matemáticas  
-Para introducir estos símbolos se utiliza el **sistema unario**. Las **marcas** son **cuadrados pequeños**, que se apilan formando dos líneas de 5 cuadros, en una matriz de 5x2 cuadrados
+Se **definen unos símbolos** para codificar números en el sistema decimal, y con ellos expresar **números primos** y operaciones matemáticas. Para introducir estos símbolos se utiliza el **sistema unario**. Las **marcas** son **cuadrados pequeños**, que se apilan formando dos líneas de 5 cuadros, en una matriz de 5x2 cuadrados
 
 En esta imagen se muestran todos los símbolos (Como curiosidd se muestra también el símbolo igual, que aparece mucho en el mensaje original)
 
