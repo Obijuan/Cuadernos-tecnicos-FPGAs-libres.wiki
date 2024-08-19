@@ -193,7 +193,7 @@ Un uso peculiar del **sistema unario** es el empleado en el **mensaje para comun
 
 (DEBUG)  
 
-Este es el aspecto del mensaje que propone enviar para comunicarnos con los extraterrestres que pudiera haber en nuestra galaxia:
+Este es el aspecto de la primera página del **mensaje** que proponen enviar para comunicarnos con los extraterrestres que pudiera haber en nuestra galaxia:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-06-seti.svg)  
 
