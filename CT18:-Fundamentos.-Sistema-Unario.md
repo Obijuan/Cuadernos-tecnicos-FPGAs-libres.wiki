@@ -120,8 +120,6 @@ PERO se puede utilizar cualquier otra marca: **raya vertical**, **cuadrado**, el
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-03.svg)  
 
 
-(DEBUG)  
-
 Todas las marcas tienen el **mismo peso**, es decir, **valen lo mismo** con independencia de la posición en la que se encuentren. Su valor representa SIEMPRE **una unidad**. Por ejemplo, en el número unario 🟢️🟢️🟢️🟢️, la primera marca vale 1 (la de la izquierda), lo mismo que la última marca (la de la derecha) y lo mismo que el resto de marcas
 
 Los números unarios típicamente se escriben en **horizontal**, de **izquierda a derecha**, igual que los números en decimal, pero como las marcas tienen el mismo peso en realidad se pueden escribir al revés. Son **simétricos**. También se podrían escribir en vertical, de arriba a abajo o de abajo a arriba. O en cualquier otra disposición
@@ -132,7 +130,9 @@ El sistema unario es **la forma más básica de contar**. Y también es la más 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-04.svg)  
 
-Cada caramelo es una marca. Para contarlos basta con cogerlos uno a uno y colocarlos en una línea horizontal. Esa línea es su representación en el sistema unario
+(DEBUG)  
+
+Cada caramelo es una marca. Para contarlos basta con cogerlos uno a uno y colocarlos en una **línea horizontal**. Esa línea es su representación en el **sistema unario**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-05.svg)  
 
