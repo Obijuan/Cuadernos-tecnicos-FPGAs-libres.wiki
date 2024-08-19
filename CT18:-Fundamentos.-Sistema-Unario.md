@@ -111,8 +111,6 @@ La **electrónica digital** se entiende muy bien si descendemos a los **fundamen
 
 Los **circuitos digitales** trabajan con **números**. Con la tecnología actual, estos números se representan en el **sitema binario**, donde tenemos dígitos que toman sólo 2 valores: **0** y **1**.  PERO existe un **sistema de representación** todavía más fundamental. Más básico. Es el **sistema unario**. En este sistema sólo se utiliza **un único símbolo**, que denominamos **marca**
 
-(DEBUG)
-
 En esta figura se muestra la cuenta del 1 al 5 en **Decimal** y en **Unario**, usando como marca un **círculo verde** 🟢️
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-02.svg)  
@@ -121,7 +119,10 @@ PERO se puede utilizar cualquier otra marca: **raya vertical**, **cuadrado**, el
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-03.svg)  
 
-Todas las marcas tienen el **mismo peso**, es decir, valen lo mismo con independencia de la posición en la que se encuentren. Su valor representa SIEMPRE **una unidad**. Por ejemplo, en el número unario 🟢️🟢️🟢️🟢️, la primera marca vale 1 (la de la izquierda), lo mismo que la última marca (la de la derecha) y lo mismo que el resto de marcas
+
+(DEBUG)  
+
+Todas las marcas tienen el **mismo peso**, es decir, **valen lo mismo** con independencia de la posición en la que se encuentren. Su valor representa SIEMPRE **una unidad**. Por ejemplo, en el número unario 🟢️🟢️🟢️🟢️, la primera marca vale 1 (la de la izquierda), lo mismo que la última marca (la de la derecha) y lo mismo que el resto de marcas
 
 Los números unarios típicamente se escriben en **horizontal**, de **izquierda a derecha**, igual que los números en decimal, pero como las marcas tienen el mismo peso en realidad se pueden escribir al revés. Son **simétricos**. También se podrían escribir en vertical, de arriba a abajo o de abajo a arriba. O en cualquier otra disposición
 
