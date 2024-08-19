@@ -307,13 +307,13 @@ Se muestra el número unario `111` de tamaño de **4 marcas** en los LEDs de men
 ([Ej-03-cte.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-03-cte.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-06-Ej-03-cto.png)  
 
-(DEBUG)  
-
 Y este es el **resultado**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-07-Ej-03-escenario.svg)  
 
 ## Ejemplo 4: Dos Número constantes
+
+(DEBUG)  
 
 Se muestra el número unario `111` de 4 marcas de tamaño, dos veces. En los 4 LEDs de la derecha se muestra el número **alineado a la derecha**, y en los 4 LEDs de mayor peso se muestra **alineado a la izquierda**
 
