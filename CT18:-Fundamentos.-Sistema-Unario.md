@@ -354,13 +354,13 @@ En un registro de 4 bits se almacenan, alternativamente, los valores unarios `11
 ([Ej-06-reg.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-06-reg.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-02-Ej-6-cto.png)  
 
-(DEBUG)  
-
 En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/VXU_qeAYu1c/0.jpg)](https://www.youtube.com/watch?v=VXU_qeAYu1c)  
 
 # Contando
+
+(DEBUG)  
 
 En la base de los circuitos digitales está la **propiedad de contar**. Esto nos permite **contar eventos discretos**,como la pulsación de botones, activaciones de sensores, número de repeticiones (bucles) a realizar... Y también nos permite **contar eventos de tiempo**, con los que adquirimos la capacidad de medir el tiempo (cronometrar)
 
