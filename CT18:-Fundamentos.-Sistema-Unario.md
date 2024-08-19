@@ -302,11 +302,12 @@ Ambos bloques **consumen** exactamente **los mismos recursos**
 
 ## Ejemplo 3: Número constante. Bloque Ku
 
-(DEBUG)  
-
 Se muestra el número unario `111` de tamaño de **4 marcas** en los LEDs de menor peso de la placa AP-LED8, alineado a la derecha, utilizando el bloque **ku**
 
+([Ej-03-cte.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-03-cte.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Constantes-06-Ej-03-cto.png)  
+
+(DEBUG)  
 
 Y este es el **resultado**:
 
