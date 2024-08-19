@@ -241,7 +241,7 @@ Las **posiciones** de las marcas las numeramos **igual que en el sistema binario
 
 (DEBUG)  
 
-Esto hace que tengamos **dos posibilidades** para representar los números unarios: comenzar por la **izquierda** o comenzar por la **derecha**. Típicamente, cuando escribimos los Unarios en un papel o una pizarra, lo hacemos comenzando por la izquierda (Decimos que el número está alineado a la izquierda). Pero Lo podríamos hacer empezando por la derecha, igual que en el sistema binario
+Esto hace que tengamos **dos posibilidades** para **representar los números unarios**: comenzar por la **izquierda** o comenzar por la **derecha**. Típicamente, cuando escribimos los Unarios en un papel o una pizarra, lo hacemos comenzando por la izquierda (Decimos que el número está alineado a la izquierda). Pero Lo podríamos hacer empezando por la derecha, igual que en el sistema binario
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/definiciones-3.svg)  
 
