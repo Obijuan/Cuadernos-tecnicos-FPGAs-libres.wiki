@@ -232,12 +232,12 @@ El sistema binario es **posicional**. Esto significa que los bits tienen un valo
 
 Ahora veremos estos conceptos para **el sistema Unario**. El **tamaño** nos indica **la cantidad máxima de marcas** que tiene el número. Recordamos que sólo hay una marca: **1**. Pero, como el sistema unario lo vamos a utilizar en circuitos digitales, donde todo se implementa mediante bits (0s y 1s), usaremos el **0** para indicar **ausencia de marca**. Así, lo siguientes son números de 4 marcas: **0000**, **1000**, **1100**, **1111**...
 
-(DEBUG)  
-
 Un **número de n marcas** puede representar en total **n+1 valores**, desde el **0** hasta el **n** (el 0 es la ausencia de marcas).
 En esta figura se muestra un ejemplo de representanción del número 3, usando un **sistema unario** de **tamaño 4 marcas**  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/definiciones-2.svg)  
+
+(DEBUG)  
 
 Las **posiciones** de las marcas las numeramos **igual que en el sistema binario**: La marca de la dercha es la **d0**, mientras que la de la izquierda (en el ejemplo de tamaño 4) es la **d3**. Sin embargo, en el sistema unario TODAS LAS MARCAS valen 0, por lo que es indiferente si añadimos ceros por la izquierda o por la derecha: el número NO cambia
 
