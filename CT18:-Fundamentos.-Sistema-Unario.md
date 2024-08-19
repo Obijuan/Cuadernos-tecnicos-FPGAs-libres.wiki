@@ -248,11 +248,11 @@ En este ejemplo de 5 marcas vemos que los números alineados a la izquierda tien
 
 # Números constantes
 
-(DEBUG)  
-
 Construiremos circuitos para trabajar con **números unarios** desde lo más básico: con **números constantes de tamaño fijo**
 
 ## Ejemplo 1: Número constante. Alineación izquierda
+
+(DEBUG)  
 
 En este ejemplo se muestra el **número 3**, usando un **sistema unario de 4 marcas**, con **alineación a la izquierda**, en los LEDs de la placa AP-LED8
 
