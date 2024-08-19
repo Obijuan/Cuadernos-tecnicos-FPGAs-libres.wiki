@@ -188,9 +188,10 @@ Las **barras de progreso** tienen su base también en el sistema unario. Crecen 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-05-barra-progreso.svg)  
 
-(DEBUG)  
 
 Un uso peculiar del **sistema unario** es el empleado en el **mensaje para comunicarnos con inteligencias extraterrestres**, publicado en el artículo científico: ["A Beacon in the Galaxy: Updated Arecibo Message for Potential FAST and SETI Projects"](https://arxiv.org/abs/2203.04288)
+
+(DEBUG)  
 
 Este es el aspecto del mensaje que propone enviar para comunicarnos con los extraterrestres que pudiera haber en nuestra galaxia:
 
