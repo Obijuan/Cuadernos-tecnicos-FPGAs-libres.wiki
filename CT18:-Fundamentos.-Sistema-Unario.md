@@ -393,6 +393,7 @@ Ampliamos el contador anterior para utilizar un número unario de 2 marcas. El c
 
 Si nos fijamos en cómo se hace la cuenta unaria, esta **operación de incremento** en una unidad no es más que poner a `1` el siguiente biestable. Es decir, que basta con **añadir un biestable D** por la derecha al contador de 1 marca, conectado al biestable anterior. Un **contador de 2 marcas** lo constuimos conectando **en cascada** 2 biestables D. El biestable de la izquierda lo conectamos a la marca constante `1`
 
+([Ej-08-cont-2-marks.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-08-cont-2-marks.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-04-Ej-8-cto.png)  
 
 Parimos del estado inicial, en el que los LEDs están apagados. Al apretar el pulsador una vez el contador pasa a valer `1`. Con la segunda pulsación cambia a `11`. Sucesivas pulsaciones no tienen efecto, ya que se ha alcanzado el valor máximo
