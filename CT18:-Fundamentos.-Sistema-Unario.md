@@ -1309,11 +1309,9 @@ Necesitamos un total de **7 contadores módulo M**. El primero es módulo 12, lo
 
 Y este es el circuito en el que están todos los **contadores módulo M encadenados**:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-13-Ej-50-cto.png)  
 
 El resultado es el mismo que el obtendio con el ábaco unario, del ejemplo 34
-
-(Dibujo)
 
 Para comprobar el funcionamiento, igual que hicimos en el ejemplo 34, comparamos la señal obtenida con una de referencia que sabemos que es exactamente de 1Hz
 
