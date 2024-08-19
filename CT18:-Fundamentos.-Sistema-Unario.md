@@ -201,11 +201,11 @@ En esta imagen se muestran todos los símbolos (Como curiosidd se muestra tambi�
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-07-seti-2.svg)  
 
-(DEBUG)  
-
 El **sistema unario** lo utiliza el matemático **Roger Penrose** en su famoso libro **La nueva mente del emperador** para explicarnos los **fundamentos de la computación** y las **máquinas de Turing** (Capítulo 2: Algoritmos y máquinas de Turing. Pag. 56). Utiliza el ejemplo de una máquina de Turing que es capaz de calcular el máximo común divisor de dos números, usando el algoritmo de Euclides. Esta máquina sólo usa los símbolos **1** y **0** para la cinta. Los números se introducen en el **sistema Unario**, usando como marcas el símbolo **1**. El símbolo **0** se utiliza como separador entre ambos números (Y su significado es: no hay marca)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-08-turing.svg)  
+
+(DEBUG)  
 
 Tras finalizar la máquina, se obtiene el resultado en la cinta también en Unario. El resultado es 2, por lo que aparece codificado en Unario en la cinta como **11**
 
