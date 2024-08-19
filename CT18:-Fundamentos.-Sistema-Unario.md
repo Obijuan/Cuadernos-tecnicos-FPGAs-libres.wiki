@@ -154,7 +154,7 @@ Otro uso muy típico, que se ve en el cine, es la **cuenta de los días** de un 
 
 (DEBUG)  
 
-En estas cuetas es habitual **agrupar las marcas en grupos de 5**, de las cuales una de las marcas se pone **en diagonal** para indicar que ese grupo de 5 días está completo. Da igual si las marcas son diferentes, ya que todas tienen **el mismo peso**: valen lo mismo: **la unidad**. Es indiferente si unas se escriben con orientaciones diferentes. Sigue siendo un **sistema unario**
+En estas cuetas es habitual **agrupar las marcas en grupos de 5**, de las cuales una de las marcas se pone **en diagonal** para indicar que ese grupo de 5 días está completo. Da igual si las marcas son diferentes, ya que todas tienen **el mismo peso**: valen lo mismo: **la unidad**. Es indiferente si unas se escriben con orientaciones distintas. Sigue siendo un **sistema unario**
 
 Otro ejemplo de uso del **sistema Unario**, que hemos usado todos alguna vez, es **contar con los dedos**. En este caso los dedos son las **marcas** de nuestro sistema unario. En esta imagen se muestra una mano que cuenta hasta 3. Al final tiene 3 dedos estirados. Representa el número unario 🟢️🟢️🟢️
 
