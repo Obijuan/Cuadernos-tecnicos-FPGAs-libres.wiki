@@ -205,8 +205,6 @@ El **sistema unario** lo utiliza el matemático **Roger Penrose** en su famoso l
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-08-turing.svg)  
 
-(DEBUG)  
-
 Tras finalizar la máquina, se obtiene el resultado en la cinta también en Unario. El resultado es 2, por lo que aparece codificado en Unario en la cinta como **11**
 
 Penrose primero describe la codificación de los números, y más adelante nos explica que "*Este primitivo sistema de numeración se llama sistema unario*". El objetivo es profundizar en los fundamentos de la computación. Justifica el utilizar el sistema unario de la siguiente manera: "*...estamos interesados en la cuestión de acerca  de qué operaciones pueden realizarse en principio algorítmicamente. Lo que es algorítmico si utilizamos una notación para los números es también algorítmico si utilizamos las otra. La única diferenia reside en el detalle y la complicación de los casos*". Es decir, que el usar un sistema unario o decimal, **NO afecta** a la parte algorítmica
@@ -217,6 +215,8 @@ Más adelante trataremos este tema, en el apartado [Limitaciones del sistema una
 
 
 # Definiciones
+
+(DEBUG)  
 
 Hay tres conceptos que nos interesa conocer: **Tamaño**, **Posición** y **Alineamiento**
 
