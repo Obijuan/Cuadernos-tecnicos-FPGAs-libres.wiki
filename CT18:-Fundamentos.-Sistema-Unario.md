@@ -186,7 +186,7 @@ Los **vúmetros** son dispositivos que indican **el nivel de una señal de audio
 
 (DEBUG)  
 
-Las **barras de progreso** tienen su base también en el sistema unario. Crecen hacia la derecha añadiendo marcas verticales muy juntas. La diferencia es que hay muchas marcas, que son muy estrechas, dando una sensación de continuidad en el crecimiento de la barra
+Las **barras de progreso** tienen su base también en el sistema unario. Crecen hacia la derecha añadiendo marcas verticales muy juntas. La diferencia es que hay **muchas marcas**, que son muy estrechas, dando una sensación de continuidad en el crecimiento de la barra
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Intro-II-05-barra-progreso.svg)  
 
