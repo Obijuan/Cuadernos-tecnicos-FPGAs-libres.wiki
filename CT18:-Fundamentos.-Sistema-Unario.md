@@ -1352,7 +1352,7 @@ Como partimos de una señal del sistema de 12Mhz, para obtener una **señal de 1
 
 El **divisor entre 12** lo construimos con un **contador módulo 12**, para lo que necesitamos **12 Biestables**. Usamos un registro de desplazamiento a la izquierda de 12 bits, conectado formando un **bucle espacial**
 
-([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-48-one-hot-1Mhz.ice))  
+([Ej-48-one-hot-1Mhz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-48-one-hot-1Mhz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-10-Ej-48-cto.png)  
 
 Lo medimos y obtenemos el mismo resultado que con el ábaco unario, como era de esperar (Ejemplo 30)
