@@ -615,7 +615,7 @@ Los **contadores cíclicos** que sólo pueden estar en **M estados** se denomina
 Los siguientes **ejemplos** son contadores **módulo 4**:
 
 * Contador de 4 marcas que cuenta `1`, `11`, `111`, `1111` y vuelve a empezar
-* Contador de 8 marcas que cuenta `111`, `1111`, `11111`, 111111` y vuelve a empezar
+* Contador de 8 marcas que cuenta `111`, `1111`, `11111`, `111111` y vuelve a empezar
 * Contador de 3 marcas que cuenta 0 (sin marcas), `1`, `11` y `111`
 
 El convenio que hemos utilizado hasta ahora para los números unarios es que **cuentan a partir de 0** (sin marca). En estos caso, el **número de estados posibles** siempre es el **número de marcas + 1**. Así, un contador unario de 4 marcas, tiene 5 estados: 0, `1`, `11`, `111` y `1111`
