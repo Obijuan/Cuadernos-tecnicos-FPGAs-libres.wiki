@@ -997,13 +997,13 @@ Si sabemos **sumar 1**, basta con **repetir esta operación** para sumar cantida
 
 En el sistema unario, la **operación de incremento** se realiza **añadiendo una marca** (bien a la izquierda o a la derecha, según la alineación utilizada). Esto se implementa mediante una **operación de desplazamiento de bits**
 
-(DEBUG)  
-
 De igual forma, la **operación de decremento** se realiza **eliminando una marca**. Esto también lo conseguimos utilizando **operaciones de desplazamiento de bits**
 
 Las operaciones de desplazamiento las podemos realizar de varias formas: usando **circuitos combinacionales** o **secuenciales**. Veremos ejemplos de ambos tipos
 
 ## Incremento/decremento combinacional
+
+(DEBUG)  
 
 Estas operaciones las realizamos con los bloques de desplazamiento combinaciones **SL1** y **SR1** de la [colección iceWires](https://github.com/FPGAwars/iceWires/wiki#shift-blocks). Por ejemplo, si estamos trabajando con **números de 4 marcas**, usamos estos bloques:
 
