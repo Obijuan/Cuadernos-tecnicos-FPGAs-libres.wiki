@@ -564,13 +564,13 @@ En este **contador de 2 marcas** el reset se realiza **automáticamente** cuando
 ([Ej-19-cont-rst-2-mark.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-19-cont-rst-2-mark.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Repeticion-02-Ej-19-cont-2-mark.png)  
 
-(DEBUG)  
-
 En este **video de Youtube** se muestra su funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/QUTqCRtes8c/0.jpg)](https://www.youtube.com/watch?v=QUTqCRtes8c)  
 
 ### Ejemplo 20: Segundero de 4 marcas, con reinicio automático
+
+(DEBUG)  
 
 Haremos ahora un contador unario de 4 marcas que se incrementa cada segundo. Pero esta acción se repite indefinidamente. Cuando alcanza su valor máximo `1111` vuelve a comenzar
 
