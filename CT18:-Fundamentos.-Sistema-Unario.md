@@ -99,9 +99,8 @@ Utilización del **sistema unario** para entender los **fundamentos de la electr
     * [Reto número 2000](#reto-numero-2000)  
     * [Ejemplo 48: Señal de 1 Mhz](#ejemplo-48-se%C3%B1al-de-1mhz)  
     * [Ejemplo 50: Señal 1Hz](#ejemplo-50-se%C3%B1al-1hz)  
-    
+* [Conclusiones](#conclusiones)  
 
-  
 
 # Introducción
 
