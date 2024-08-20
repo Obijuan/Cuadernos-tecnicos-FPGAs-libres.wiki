@@ -493,8 +493,6 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 ### Ejemplo 15: Disparar acción al apretar el pulsador 2 veces
 
-(DEBUG)  
-
 Ahora queremos disparar la acción al apretar el pulsador **2 veces**. El ejemplo es igual que el 14, pero ponemos **un contador unario de 2 marcas**. La secuencia del coche fantástico se reproduce al cabo de **dos pulsaciones**
 
 En los **LEDs verdes** se muestra la cuenta interna del controlador: el número de veces que se ha apretado el pulsador
@@ -507,6 +505,8 @@ En este **video de Youtube** se muestra su funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/EfJY5WJ_Skk/0.jpg)](https://www.youtube.com/watch?v=EfJY5WJ_Skk)  
 
 ### Ejemplo 16: Disparar acción al apretar el pulsador 4 veces
+
+(DEBUG)  
 
 Se dispara la acción al apretar el pulsador **4 veces**. El ejemplo es igual que los anteriores, pero usando ahora un **contador unario de 4 marcas**
 
