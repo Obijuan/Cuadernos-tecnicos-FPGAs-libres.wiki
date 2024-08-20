@@ -761,7 +761,7 @@ Cuando se usan estos ábacos físicos, cada vez que hay 10 cuentas de unidades e
 
 (DEBUG)  
 
-Antes de seguir construyendo el ábaco, aprovechamos para **optimizarlo**. Hemos visto que hay **números redundantes**: se pueden representar mediante 2 configuraciones de cuentas diferentes. Esto NO representa un problema cuando estamos usando el ábaco físico, PERO si eliminamos esta redundancia los circuios se simplifican
+Antes de seguir construyendo el ábaco, aprovechamos para **optimizarlo**. Hemos visto que hay **números redundantes**: se pueden representar mediante 2 configuraciones de cuentas diferentes. Esto NO representa un problema cuando estamos usando el ábaco físico, PERO si eliminamos esta redundancia **los circuios se simplifican**
 
 En el **ábaco decimal optimizado** utilizamos en cada fila **9 cuentas**. El sistema sigue siendo decimal (base 10), ya que en total en cada fila hay 10 estados: el 0 (ninguna marca) hasta el 9 (9 marcas en la izquierda)
 
