@@ -1011,7 +1011,7 @@ Estas operaciones las realizamos con los bloques de desplazamiento combinaciones
 
 (DEBUG)  
 
-Partimos del número unario 🟢️🟢️🟢️️️ almacenado en un registro de 4 marcas (hemos usado notación binaria). El número está **alineado a la derecha**. Por un lado se **incrementa** añadiendo un `1` por la izquierda (usando un desplazador a la izquierda), y por el otro se **decrementa**  introduciendo un `0` por la izquierda y desplazando a la derecha
+Partimos del número unario 🟢️🟢️🟢️️️ almacenado en un **registro de 4 marcas** (hemos usado notación binaria). El número está **alineado a la derecha**. Por un lado se **incrementa** añadiendo un `1` por la izquierda (usando un desplazador a la izquierda), y por el otro se **decrementa**  introduciendo un `0` por la izquierda y desplazando a la derecha
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Inc-Dec-02-Ej-39-SL1-SR1.png)  
 
