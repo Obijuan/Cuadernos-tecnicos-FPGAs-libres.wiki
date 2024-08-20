@@ -1032,8 +1032,6 @@ En el caso de incremento/decremento unario, colocamos un **registro** para almac
 
 #### Ejemplo 40: Contadores ascendente y descendente  
 
-(DEBUG)  
-
 Lo vemos mejor con un ejemplo. Implementamos **dos contadores independientes**, uno ascendente y otro descendente, de **6 marcas**. El ascendente se muestra en los LEDs de la derecha **D5-D0**, y el descendente en los de la izquierda: **D13-D8**. Con el pulsador `SW2` se incrementa el contador ascendente, y con `SW1` se actualiza el descendente
 
 ([Ej-40-incdec-seq1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-40-incdec-seq1.ice))  
@@ -1044,6 +1042,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 [![Click to see the youtube video](http://img.youtube.com/vi/0Bv45WAjh0c/0.jpg)](https://www.youtube.com/watch?v=0Bv45WAjh0c)  
 
 ### Registros de desplazamiento
+
+(DEBUG)  
 
 Otro opción para implementar las operaciones de incremento y decremento es utilizar **registros de desplazamiento** a izquierda y derecha, de la [colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki). Es la opción que hemos utilizado hasta ahora, y es la más cómoda y sencilla
 
