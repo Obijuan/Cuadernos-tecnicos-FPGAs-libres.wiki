@@ -519,16 +519,17 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 En estos controladores la **acción** se dispara cuando **transcurre un cierto tiempo**. Para ello el controlador debe llevar la **cuenta del tiempo** transcurrido. En readlidad, estos controladores son exactamente iguales que los controlados por eventos. La diferencia es que los eventos que se cuentan representan tiempo.
 
-(DEBUG)  
-
 Por ejemplo, si queremos disparar una acción transcurridos 4 segundos, necesitamos un componente que genere eventos de tiempo (tics) cada segundo, y usamos un **contador unario de 4 marcas** para contar estos segundos
 
 Por ello, todo lo aprendido hasta ahora nos sirve para construir **controladores por tiempo**
 
 ### Ejemplo 17: Disparar acción al transcurrir 8 segundos
 
+(DEBUG)  
+
 La animación del coche fantástico se reproduce en los LEDs transcuridos 8 segundos de la inicialización del circuito. El controlador lo compone un **contador unario de 8 marcas** que cuenta los segundos, hasta 8. El componente corazón emite un **tic** cada segundo. La cuenta unaria se muestra también en los LEDs verdes de la Alhambra II
 
+([Ej-17-active-4-seg.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-17-active-4-seg.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Controlador-05-Ej-17-cto.png)  
 
 En este **video de Youtube** se muestra su funcionamiento:
