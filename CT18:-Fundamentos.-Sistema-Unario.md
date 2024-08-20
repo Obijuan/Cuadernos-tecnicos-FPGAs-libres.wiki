@@ -964,7 +964,6 @@ Usamos ahora un **número unario de 2 marcas** para direccionar una **tabla de 3
 ([Ej-37-tabla-filasx3.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-37-tabla-filasx3.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Tablas-04-Ej37-cto.png)  
 
-(DEBUG)  
 
 En estas estructuras la prioridad siempre está en la derecha. A medida que el número unario crece, se van sacando por los LEDs la constante de más a la derecha
 
@@ -975,6 +974,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 [![Click to see the youtube video](http://img.youtube.com/vi/cIF-fhc09Fg/0.jpg)](https://www.youtube.com/watch?v=cIF-fhc09Fg)  
 
 ## Ejemplo 38: Tabla de cinco filas
+
+(DEBUG)  
 
 Ahora implementamos una **tabla de cinco filas**, con 5 valores unarios de 8 marcas: 0, 🟢️🟢️🟢️️️,  🟢️🟢️🟢️️️🟢️🟢️, 🟢️🟢️🟢️️️🟢️🟢️🟢️️️, 🟢️🟢️🟢️🟢️🟢️️️🟢️🟢️🟢️️️  
 Se utiliza un **contador unario módulo 5**, que tiene **4 marcas**. Este contador se incrementa automáticamente cada segundo. Su valor se muestra en los LEDs verdes y se usa para **direccionar la tabla**
