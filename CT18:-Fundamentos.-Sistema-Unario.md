@@ -1128,8 +1128,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 ## Decodificador unario
 
-(DEBUG)  
-
 El **decodificador unario** recibe por su entrada un **número binario** de `n` bits y genera por su salida un **número unario** de `m` marcas. Es un decodificador porque **aumenta** el número de bits de la entrada (o en el caso peor los iguala). Pasa de menos bits a más bits, pero el número es el mismo
 
 Este es el aspecto del bloque:
@@ -1137,6 +1135,8 @@ Este es el aspecto del bloque:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Decoder-01-block.svg)  
 
 ### Ejemplo 44: Decodificador unario de 4 bits
+
+(DEBUG)  
 
 En este ejemplo se utiliza un **contador unario** de **7 marcas** que se incrementa al apretar el pulsador `SW1`. Su salida se muestra por los LEDs D6-D0. El valor unario se **codifica** en **binario** y se muestra por los LEDs 2-0. Se utiliza alineación derecha
 
