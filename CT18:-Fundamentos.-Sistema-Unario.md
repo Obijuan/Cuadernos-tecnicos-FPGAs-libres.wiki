@@ -1300,8 +1300,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 ## Contador módulo M y señales periódicas
 
-(DEBUG)  
-
 Los **contadores módulo M** se implementan muy fácilmente con la codificación one-hot: Sólo hay que realizar un **bucle espacial**, conectando su salida serie con la entrada serie, como hemos visto en el apartado anterior. Y ya está.
 
 Un **contador módulo M** se implementa en one-hot con un **registro de desplazamiento de M bits**
@@ -1311,6 +1309,8 @@ Una vez que disponemos de un contador módulo M, ya podemos **generar señales p
 Pero ahora ya conocemos los **fundamentos**. Sabemos desde donde arranca todo: del sistema unario
 
 ## Ábaco one-hot
+
+(DEBUG)  
 
 Si queremos **representar números más grandes con one-hot**, igual que hicimos con el sistema unario natural, utilizamos un ábaco. Cada fila es un número one-hot, y cada fila tiene un peso. Estos ábacos hay que representarlos con las **casillas de un tablero de juego** (en vez de cuentas en una barra). En cada fila sólo puede haber una ficha
 
