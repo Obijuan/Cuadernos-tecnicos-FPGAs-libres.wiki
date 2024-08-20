@@ -470,13 +470,13 @@ En este ejemplo se reproduce la secuencia del coche fantástico en los LEDs, sin
 ([Ej-13-active.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-13-active.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Controlador-01-Ej-13-cto.png)  
 
-(DEBUG)  
-
 En este **video de Youtube** se muestra su funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/U9yguabxeoI/0.jpg)](https://www.youtube.com/watch?v=U9yguabxeoI)  
 
 ## Control por eventos
+
+(DEBUG)  
 
 En estos controladores **se dispara una acción** cuando han ocurrido `n` eventos. Para nosotros los eventos son **tics** en una señal. En los ejemplos utilizaremos el evento: **"Pulsación de un botón"**
 
