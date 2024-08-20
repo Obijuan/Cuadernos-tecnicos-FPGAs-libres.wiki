@@ -951,8 +951,6 @@ Vamos a implementar ahora una **tabla de 2 elementos**, situados en la **fila 0*
 ([Ej-36-tabla-filasx2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-36-tabla-filasx2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Tablas-03-Ej36-cto.png)  
 
-(DEBUG)  
-
 Como la tabla tiene sólo dos filas, usamos un **número unario de 1 marca** para su selección. Este número es equivalente en binario, por lo que el circuito en realidad no es exclusivo de la numeración unaria
 
 En este **vídeo de Youtube** lo vemos en funcionamiento. Por defecto se muestra en los LEDs el número de la fila 0, que es 🟢️🟢️🟢️ (alineado a la derecha). Al apretar el pulsador `SW1` se muestra el de la fila 1: 🟢️🟢️🟢️🟢️🟢️🟢️
@@ -960,6 +958,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento. Por defecto se muestra
 [![Click to see the youtube video](http://img.youtube.com/vi/r9H7kkXpbtg/0.jpg)](https://www.youtube.com/watch?v=r9H7kkXpbtg)  
 
 ## Ejemplo 37: Tabla de tres filas
+
+(DEBUG)  
 
 Usamos ahora un **número unario de 2 marcas** para direccionar una **tabla de 3 filas**. No podemos usar un multiplexor 4-1 porque por su entrada hay que introducir un número binario de 2 bits... que es diferente al unario de 2 marcas. La manera de **implementar tablas de más de 2 filas** es usando **multiplexores 2-1 en cascada**
 
