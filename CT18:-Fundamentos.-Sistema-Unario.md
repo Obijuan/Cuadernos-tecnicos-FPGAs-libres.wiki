@@ -733,8 +733,6 @@ Utilizaremos el sistema unario con **alineación a la izquierda**. Las cuentas q
 
 ### Ábaco de unidades
 
-(DEBUG)  
-
 Comenzamos con un **ábaco decimal de unidades**. Está formado por **una única fila** que tiene **10 cuentas**, lo que nos permite contar desde el 0 hasta el 10. En nuestros diagramas estas cuentas las dibujaremos en color verde (🟢️): 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-01-2.svg)  
@@ -746,6 +744,8 @@ En esta figura se muestra cómo se realiza la **cuenta desde el 0 hasta el 10**:
 Observamos que en total hay **11 valores**, del 0 al 10. Esto lo utilizaremos más adelante para construir el **ábaco optimizado** y luego implementarlo mediante circuitos
 
 ### Ábaco de unidades y decenas
+
+(DEBUG)  
 
 Ahora añadimos a nuestro ábaco una **segunda fila**, con **10 cuentas**, donde cada cuenta vale 10: es decir, representan las **decenas**. En esta figura se muestra la cuenta desde 10 hasta 20:
 
