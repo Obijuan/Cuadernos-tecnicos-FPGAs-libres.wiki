@@ -536,11 +536,11 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 # Repeticiones
 
-(DEBUG)  
-
 La conexión en cadena de **biestables D** nos da la capacidad de **contar en unario**. Con esta capacidad podemos **crear controladores** que **disparen acciones** al cabo de `n` eventos o de cierto tiempo. Sin embargo son controladores **muy limitados**, ya que **sólo funcionan 1 vez**. Cuando la cuenta llega al máximo, permanece ahí
 
-Si por ejemplo estamos diseñando el controlador para un circuito de transmisión de datos, sólo podríamos enviar un dato. El contador llegaría a su valor máximo y ya no se incrementaría más. Para que sea un controlador funcional necesitamos que esta operación de contador se pueda **repetir**
+Si por ejemplo estamos diseñando el controlador para un circuito de transmisión de datos, sólo podríamos enviar un dato. El contador llegaría a su valor máximo y ya no se incrementaría más. Para que sea un controlador funcional necesitamos que esta **operación de contador** se pueda **repetir**
+
+(DEBUG)  
 
 Para lograr **repeticiones** hay que **inicializar** el contador unario. Se lleva a su estado inicial (0, sin marcas) y puede volver a contar de nuevo. Para lograr esto basta con utilizar **Biestables D con entrada de reset** y actuar adecuadamente sobre esta nueva entrada
 
