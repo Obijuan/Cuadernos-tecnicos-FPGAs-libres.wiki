@@ -420,13 +420,13 @@ Para tener un contador unario **alineado a la derecha**, una opción es utilizar
 ([Ej-10-cont-3-marks.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-10-cont-3-marks.ice))
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-06-Ej-10-cto.png)  
 
-(DEBUG)  
-
 En este vídeo de Youtube se muestra el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/1VrFWBwxAJQ/0.jpg)](https://www.youtube.com/watch?v=1VrFWBwxAJQ)  
 
 ## Ejemplo 11: Contador unario de 4 marcas. Segundero  
+
+(DEBUG)  
 
 En este ejemplo se muestra un **contador unario de 4 marcas**, que cuenta de 0 a `1111`, y que **se incrementa cada segundo**. Es decir, evoluciona automáticamente, por tiempo, y no por la ocurrencia de un evento, como en el ejemplo anterior
 
