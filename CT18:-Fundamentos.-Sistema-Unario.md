@@ -1246,8 +1246,6 @@ El `1` representa a la partícula, y el `0` al resto de posiciones del espacio n
 
 ### Ejemplo 45: Desplazamiento de un LED de izquierda a derecha
 
-(DEBUG)  
-
 Utilizamos un **registro de desplazamiento de 8 bits**, inicializado con la posición de origen del LED: `00000001`. Cada **segundo** el registro se desplaza a la izquierda, generando el siguiente número (one-hot) y mostrándolo en los LEDs. El efecto es que "vemos" el LED moviéndose
 
 ([Ej-45-one-hot-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-45-one-hot-LEDs.ice))  
@@ -1260,6 +1258,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 Para que la partícula se vuelva a mover hay que apretar el **botón de reset**
 
 ### Ejemplo 46: Movimiento izquierda-derecha manual de un LED  
+
+(DEBUG)  
 
 En este ejemplo se desplaza el LED manualmente al apretar las teclas `SW1` o `SW2`. Se utiliza un registro de desplazamiento izquierda-derecha inicializado con el valor one-hot `00010000`
 
