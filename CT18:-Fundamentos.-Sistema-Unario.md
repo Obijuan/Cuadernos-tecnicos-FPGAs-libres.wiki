@@ -859,8 +859,6 @@ En nuestro "abaco" tenemos ahora **dos filas**. La `fila1` de 11 marcas, para di
 ([Ej-31-senal-100Khz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-31-senal-100Khz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-15-Ej-31-cto.png)  
 
-(DEBUG)  
-
 Este segundo divisor lo denominamos de "decenas" (aunque el valor de cada marca es de 12). Se incrementa cuando llega un tic por la señal de 
 `fila1`, a diferencia del primer divisor que se incrementa con cada ciclo del sistema. Cuando se completa la fila 2 Y también la `fila1` es cuando el segundo contador da la vuelta (y se activa `fila2`)
 
@@ -871,6 +869,8 @@ Esta señal es la que medimos con el analizador lógico **icerok**
 Vemos que efectivamente la señal obtenida es de **100Khz**, y cada periodo dura 120 ciclos (es el divisor)
 
 ### Ejemplo 32: Señal de 10Khz
+
+(DEBUG)  
 
 Añadimos una nueva fila en el ábaco (`fila 3`), con 9 marcas para dividir entre 10 la señal de 100Khz de la fila anterior, obteniendo la señal de 10Khz. La fila 3 es similar a la 2 (copy & paste), cambiando los nombres de las etiquetas
 
