@@ -645,8 +645,6 @@ Como ahora NO tenemos en cuenta el 0, para que sea un contador módulo 4 necesit
 ([Ej-24-cont-modulo-4.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-24-cont-modulo-4.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Contador-M-02-Ej-24.png)  
 
-(DEBUG)  
-
 Para la implementación del contador unario de 4 marcas se utiliza un **registo de desplazamiento a la derecha**, pero **inicializado** con el valor `1`. Como estamos usando un unario con alineación a la izquierda, el valor para la inicialización es: `'b1000`
 
 En este **video de Youtube** se muestra su funcionamiento:
@@ -656,6 +654,8 @@ En este **video de Youtube** se muestra su funcionamiento:
 Observamos cómo la primera marca, la de la izquierda, siempre está presente en toda la secuencia. Por ello el LED de la izquierda siempre está encendido
 
 # Señales periódicas  
+
+(DEBUG)  
 
 En el [Cuaderno técnico 13: Señales periódicas y temporización] se trató en profundidad el tema de la generación de las señales periódicas, y se definió la terminología. En este apartado nos centraremos en los **fundamentos** para ver cómo todo nace del sistema unario
 
