@@ -852,7 +852,7 @@ Observamos que efectivamente la señal `fila1` **dura 12 ciclos de reloj**, que 
 
 (DEBUG)  
 
-Seguimos con nuestro viaje a la generación de la señal de 1 Hz. Ya tenemos una de 1Mhz. El siguiente paso es **dividirlo** entre 10 para obtener una señal de 100Khz. Así, lo que tenemos son **dos divisores encadenados**. Partimos de una señal de 12Mhz  y la dividimos entre 12 y luego entre 10. Matemáticamente escribimos: F/12/10 = F * 1/12 * 1/10 = F * 1 / 120. Es decir, que al encadenar los divisores obtenemos un nuevo divisor que realiza una división igual al producto de las divisiones. En nuestro caso es una división entre **120**
+Seguimos con nuestro viaje a la generación de la señal de 1 Hz. Ya tenemos una de **1Mhz**. El siguiente paso es **dividirlo** entre 10 para obtener una señal de 100Khz. Así, lo que tenemos son **dos divisores encadenados**. Partimos de una señal de 12Mhz  y la dividimos entre 12 y luego entre 10. Matemáticamente escribimos: F/12/10 = F * 1/12 * 1/10 = F * 1 / 120. Es decir, que al encadenar los divisores obtenemos un nuevo divisor que realiza una división igual al producto de las divisiones. En nuestro caso es una división entre **120**
 
 Para este segundo divisor usamos un **contador unario optimizado de 9 marcas**
 
