@@ -1043,11 +1043,11 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 ### Registros de desplazamiento
 
-(DEBUG)  
-
-Otro opción para implementar las operaciones de incremento y decremento es utilizar **registros de desplazamiento** a izquierda y derecha, de la [colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki). Es la opción que hemos utilizado hasta ahora, y es la más cómoda y sencilla
+Otro opción para implementar las operaciones de incremento y decremento es utilizar **registros de desplazamiento** a izquierda y derecha, de la [colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki). Es la opción que hemos utilizado hasta ahora, y es la más **cómoda** y **sencilla**
 
 #### Ejemplo 41: Contadores ascendente y descendente  
+
+(DEBUG)  
 
 Repetimos el ejemplo anterior (40): dos contadores independientes, uno ascendente y otro descendente, pero usando registros de desplazamiento
 
