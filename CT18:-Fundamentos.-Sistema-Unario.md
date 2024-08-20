@@ -850,15 +850,16 @@ Observamos que efectivamente la señal `fila1` **dura 12 ciclos de reloj**, que 
 
 ### Ejemplo 31: Señal de 100Khz
 
-(DEBUG)  
-
 Seguimos con nuestro viaje a la generación de la señal de 1 Hz. Ya tenemos una de **1Mhz**. El siguiente paso es **dividirlo** entre 10 para obtener una **señal de 100Khz**. Así, lo que tenemos son **dos divisores encadenados**. Partimos de una señal de 12Mhz  y la dividimos entre 12 y luego entre 10. Matemáticamente escribimos: F/12/10 = F * 1/12 * 1/10 = F * 1 / 120. Es decir, que al encadenar los divisores obtenemos un nuevo divisor que realiza una división igual al producto de las divisiones. En nuestro caso es una división entre **120**
 
 Para este segundo divisor usamos un **contador unario optimizado de 9 marcas**
 
-En nuestro "abaco" tenemos ahora dos filas. La `fila1` de 11 marcas, para dividir entre 12. La `fila2` de 9 marcas, para dividir entre 10
+En nuestro "abaco" tenemos ahora **dos filas**. La `fila1` de 11 marcas, para dividir entre 12. La `fila2` de 9 marcas, para dividir entre 10
 
+([Ej-31-senal-100Khz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-31-senal-100Khz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-15-Ej-31-cto.png)  
+
+(DEBUG)  
 
 Este segundo divisor lo denominamos de "decenas" (aunque el valor de cada marca es de 12). Se incrementa cuando llega un tic por la señal de 
 `fila1`, a diferencia del primer divisor que se incrementa con cada ciclo del sistema. Cuando se completa la fila 2 Y también la `fila1` es cuando el segundo contador da la vuelta (y se activa `fila2`)
