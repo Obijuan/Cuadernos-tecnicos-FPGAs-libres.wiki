@@ -1058,8 +1058,6 @@ El funcionamiento es exactamente el mismo que el apartado anterior. El vídeo es
 
 #### Ejemplo 42: Contador con incremento/decremento manual
 
-(DEBUG)  
-
 En este ejemplo implementamos un **contador unario de 14 marcas**, con incremento/decremento manual usando los botones `SW1` y `SW2`. Lo que se simula es un **controlador de volumen** (o una barra de progreso), que se controla con los pulsadores
 
 Se utiliza un **registro de desplazamiento derecha-izquierda** para implementar las operaciones de incremento/decremento
@@ -1072,6 +1070,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 [![Click to see the youtube video](http://img.youtube.com/vi/NvXXrmjcuok/0.jpg)](https://www.youtube.com/watch?v=NvXXrmjcuok)  
 
 # Conversiones entre Unario y Binario
+
+(DEBUG)  
 
 El **sistema unario** es muy útil para entender los fundamentos de la electrónica digitial, y así poder diseñar circuitos sin tener muchos conocimientos. ¡El sistema unario es muy intuitivo!
 
