@@ -1259,8 +1259,6 @@ Para que la partícula se vuelva a mover hay que apretar el **botón de reset**
 
 ### Ejemplo 46: Movimiento izquierda-derecha manual de un LED  
 
-(DEBUG)  
-
 En este ejemplo se desplaza el LED manualmente al apretar las teclas `SW1` o `SW2`. Se utiliza un registro de desplazamiento izquierda-derecha inicializado con el valor one-hot `00010000`
 
 ([Ej-46-one-hot-LEDs-manual.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-46-one-hot-LEDs-manual.ice))  
@@ -1273,6 +1271,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 Si la partícula sale fuera de los LEDs, se pierde. En ese caso hay que apretar el pulsador de Reset para volver al estado inicial
 
 ## Tablero de juego y bucles espaciales
+
+(DEBUG)  
 
 Imaginemos que tenemos un **tablero de juego** muy sencillo, en el que sólo hay **8 casillas** situadas horizontalmente. En el juego sólo hay **un jugador**, que tiene sólo **una ficha**. Esta ficha, en un momento dado, sólo puede estar en una de las casillas. Este tipo de situaciones se codifican fácilmente usando one-hot 
 
