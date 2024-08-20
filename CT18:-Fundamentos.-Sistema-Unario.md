@@ -1051,7 +1051,7 @@ Otro opción para implementar las operaciones de incremento y decremento es util
 
 Repetimos el ejemplo anterior (40): dos contadores independientes, uno ascendente y otro descendente, pero usando registros de desplazamiento
 
-([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-41-incdec-seq2.ice))  
+([Ej-41-incdec-seq2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-41-incdec-seq2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Inc-Dec-05-Ej-41-cto.png)  
 
 El funcionamiento es exactamente el mismo que el apartado anterior. El vídeo es el mismo:
