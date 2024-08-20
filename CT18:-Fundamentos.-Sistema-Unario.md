@@ -975,8 +975,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 ## Ejemplo 38: Tabla de cinco filas
 
-(DEBUG)  
-
 Ahora implementamos una **tabla de cinco filas**, con 5 valores unarios de 8 marcas: 0, 🟢️🟢️🟢️️️,  🟢️🟢️🟢️️️🟢️🟢️, 🟢️🟢️🟢️️️🟢️🟢️🟢️️️, 🟢️🟢️🟢️🟢️🟢️️️🟢️🟢️🟢️️️  
 Se utiliza un **contador unario módulo 5**, que tiene **4 marcas**. Este contador se incrementa automáticamente cada segundo. Su valor se muestra en los LEDs verdes y se usa para **direccionar la tabla**
 
@@ -989,6 +987,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 
 # Operaciones Aritméticas: Incremento y Decremento
+
+(DEBUG)  
 
 El sistema unario es **muy básic** PERO tiene la misma potencia que el sistema decimal. Es decir, que con él podemos realizar CUALQUIER OPERACIÓN ARITMÉTICA. Hemos visto que tiene limitaciones para trabajar con números grandes, pero aquí estamos interesados en los fundamentos
 
