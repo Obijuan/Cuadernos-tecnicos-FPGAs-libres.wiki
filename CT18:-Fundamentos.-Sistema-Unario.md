@@ -1024,7 +1024,7 @@ Este es el **resultado**:
 
 (DEBUG)  
 
-Las operaciones de incremento y decremento también se pueden realizar utilizando **circuitos secuenciales**. Tenemos **dos** maneras de hacerlo: utilizando **registros junto a los circuitos combinacionales de desplazamiento** visto en el apartado anterior, o bien usando **registros de desplazamiento** (como hemos visto al crear contadores)
+Las **operaciones de incremento** y **decremento** también se pueden realizar utilizando **circuitos secuenciales**. Tenemos **dos** maneras de hacerlo: utilizando **registros junto a los circuitos combinacionales de desplazamiento** visto en el apartado anterior, o bien usando **registros de desplazamiento** (como hemos visto al crear contadores)
 
 ### Registro + desplazamiento combinacional
 
