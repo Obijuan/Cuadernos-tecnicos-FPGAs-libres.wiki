@@ -1136,8 +1136,6 @@ Este es el aspecto del bloque:
 
 ### Ejemplo 44: Decodificador unario de 4 bits
 
-(DEBUG)  
-
 En este ejemplo se utiliza un **contador unario** de **7 marcas** que se incrementa al apretar el pulsador `SW1`. Su salida se muestra por los LEDs D6-D0. El valor unario se **codifica** en **binario** y se muestra por los LEDs 2-0. Se utiliza alineación derecha
 
 Este es el circuito:
@@ -1154,6 +1152,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 [![Click to see the youtube video](http://img.youtube.com/vi/CovKQyU_nIA/0.jpg)](https://www.youtube.com/watch?v=CovKQyU_nIA)  
 
 # Codificación one-hot
+
+(DEBUG)  
 
 La [codificación one-hot](https://es.wikipedia.org/wiki/One-hot) es **extremadamente útil**, y se utiliza muchísimo en los circuitos digitales. Lo utilizamos cuándo queremos que un momento determinado haya **una única parte activa**, y el resto desactivadas. Nos permite expresar la idea de **secuencialidad**: Primero activa esto, luego esto, luego esto otro, etc. Esta idea se representa mediante una ficha que se mueve por un tablero de juego. Las casillas son biestables y sólo hay 1 partícula
 
