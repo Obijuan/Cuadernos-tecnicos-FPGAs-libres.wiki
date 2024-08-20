@@ -1338,8 +1338,6 @@ Con este ábaco podemos contar desde 0 a 99. En total necesitamos **20 Biestable
 
 ### Reto numero 2000
 
-(DEBUG)  
-
 ¿Cómo representamos el **número 2000** en one-hot? Necesitaríamos un total de 2001 Biestables. Esto es inviable. Por eso hay que usar un **ábaco decimal con 4 filas**: Unidades, decenas, centenas y unidades de millar
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-09-Abaco-2000.svg)  
@@ -1347,6 +1345,8 @@ Con este ábaco podemos contar desde 0 a 99. En total necesitamos **20 Biestable
 En total, para representar el número 2000 necesitamos 4x10 = **40 Biestables**. Aunque se podrían usar sólo 3 casillas para las unidades de millar, quedando un total de 3 x 10  +  3 = **33 Biestables**
 
 ### Ejemplo 48: Señal de 1Mhz
+
+(DEBUG)  
 
 Como partimos de una señal del sistema de 12Mhz, para obtener una **señal de 1Mhz** necesitamos construir un **divisor entre 12**:  12Mhz / 12 = 1Mhz
 
