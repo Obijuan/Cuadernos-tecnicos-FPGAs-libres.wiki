@@ -747,7 +747,11 @@ Observamos que en total hay **11 valores**, del 0 al 10. Esto lo utilizaremos m�
 
 (DEBUG)  
 
-Ahora añadimos a nuestro ábaco una **segunda fila**, con **10 cuentas**, donde cada cuenta vale 10: es decir, representan las **decenas**. En esta figura se muestra la cuenta desde 10 hasta 20:
+Ahora añadimos a nuestro ábaco una **segunda fila**, con **10 cuentas**, donde cada cuenta vale 10: es decir, representan las **decenas**.
+
+[](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-02-2.svg)  
+
+En esta figura se muestra la **cuenta desde 10 hasta 20**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-02.svg)  
 
