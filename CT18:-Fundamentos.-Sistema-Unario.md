@@ -678,15 +678,16 @@ Para visualizar esta señal periódica usamos el **LEDOscopio de 8 bits**, que m
 
 ## Ejemplo 26: Señal de periodo T=2 ciclos(II)  
 
-(DEBUG)  
+En este ejemplo se genera la misma señal que el ejemplo 25: Un señal periódica de periodo T=2 ciclos, pero usando un **contador unario del sistema módulo 2** de 2 marcas. Por ello tiene que inicializarse con el valor `'b10`
 
-En este ejemplo se genera la misma señal que el ejemplo 25: Un señal periódica de periodo T=2 ciclos, pero usando un contador unario del sistema módulo 2 de 2 marcas. Por ello tiene que inicializarse con el valor `'b10`
-
+([Ej-26-periodica-T2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-26-periodica-T2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Periodica-04-T2-cto.png)  
 
 La señal que se obtiene es exactamente la misma que en el ejemplo 25
 
 ## Ejemplo 27: Señal de periodo T=4 ciclos  
+
+(DEBUG)  
 
 Para consolidar esta parte de generación de señales periódicas, vamos a obtener una de periodo T=4, utilizando un contador unario del sistema módulo 4, de 4 marcas
 
