@@ -570,9 +570,7 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 ### Ejemplo 20: Segundero de 4 marcas, con reinicio automático
 
-(DEBUG)  
-
-Haremos ahora un **contador unario de 4 marcas** que se incrementa cada segundo. Pero esta acción se repite indefinidamente. Cuando alcanza su valor máximo `1111` vuelve a comenzar
+Haremos ahora un **contador unario de 4 marcas** que se incrementa cada segundo. Pero esta acción se repite indefinidamente. Cuando alcanza su valor máximo `1111`, vuelve a comenzar
 
 ([Ej-20-cont-rst-4-mark.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-20-cont-rst-4-mark.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Repeticion-03-Ej-20-cont-4-mark.png)  
@@ -582,6 +580,8 @@ En este **video de Youtube** se muestra su funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/fJUevilpggM/0.jpg)](https://www.youtube.com/watch?v=fJUevilpggM)  
 
 ### Ejemplo 21: Cambio de estado de un led cada 3 pulsaciones
+
+(DEBUG)  
 
 Los **contadores unarios** con **reset** son **cíclicos**: empiezan en **0** (sin marca), llegan a su **valor máximo** y vuelven a empezar. Cada vez que vuelven 0 decimos que han realizado **un ciclo**. La **señal de reset** que se genera indica que **el ciclo ha finalizado**. Por eso utilizamos esta señal como **acción**
 
