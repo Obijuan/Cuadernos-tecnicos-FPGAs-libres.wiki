@@ -939,6 +939,7 @@ Empezamos por la tabla más sencilla: una que sólo tiene una única fila. La de
 
 Esta tabla es en realidad **una única constante**, y ya sabríamos cómo mostrarla en los leds, usando el bloque **ku**. Este es el circuito que almacena el valor "111" y lo muestra en los LEDs 
 
+([Ej-35-tabla-filasx1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-35-tabla-filasx1.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Tablas-01-Ej35-cto.png)  
 
 Y este es el resultado. El número está alineado a la derecha:
