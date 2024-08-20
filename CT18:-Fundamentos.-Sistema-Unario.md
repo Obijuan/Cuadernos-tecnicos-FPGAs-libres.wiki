@@ -583,7 +583,7 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 (DEBUG)  
 
-Los **contadores unarios** con **reset** son **cíclicos**: empiezan en **0** (sin marca), llegan a su **valor máximo** y vuelven a empezar. Cada vez que vuelven 0 decimos que han realizado **un ciclo**. La **señal de reset** que se genera indica que **el ciclo ha finalizado**. Por eso utilizamos esta señal como **acción**
+Los **contadores unarios** con **reset** son **cíclicos**: empiezan en **0** (sin marca), llegan a su **valor máximo** y vuelven a empezar. Cada vez que vuelven a 0 decimos que han realizado **un ciclo**. La **señal de reset** que se genera indica que **el ciclo ha finalizado**. Por eso utilizamos esta señal como **acción**
 
 En este ejemplo la **acción a realizar** es **cambiar el LED de estado** cada 3 pulsaciones. Utilizamos un **contador de 2 marcas**, que puede estar en tres estados diferentes: 0 (sin marcas), `1` y `11`, y vuelve a comenzar el ciclo
 
