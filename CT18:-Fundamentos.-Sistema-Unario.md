@@ -1387,8 +1387,6 @@ Y este es el circuito en el que están todos los **contadores módulo M encadena
 ([Ej-50-one-hot-1hz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-50-one-hot-1hz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-13-Ej-50-cto.png)  
 
-(DEBUG)  
-
 El resultado es el mismo que el obtenido con el ábaco unario, del ejemplo 34
 
 Para comprobar el funcionamiento, igual que hicimos en el ejemplo 34, comparamos la señal obtenida con una de referencia que sabemos que es exactamente de 1Hz
