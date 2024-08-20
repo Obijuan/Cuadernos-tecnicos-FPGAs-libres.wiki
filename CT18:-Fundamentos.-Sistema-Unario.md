@@ -687,10 +687,9 @@ La señal que se obtiene es exactamente la misma que en el ejemplo 25
 
 ## Ejemplo 27: Señal de periodo T=4 ciclos  
 
-(DEBUG)  
+Para consolidar esta parte de **generación de señales periódicas**, vamos a obtener una de periodo T=4, utilizando un **contador unario del sistema módulo 4**, de 4 marcas
 
-Para consolidar esta parte de generación de señales periódicas, vamos a obtener una de periodo T=4, utilizando un contador unario del sistema módulo 4, de 4 marcas
-
+([Ej-27-periodica-T4.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-27-periodica-T4.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Periodica-05-T4-senal.svg)  
 
 Este es el circuito:
@@ -702,6 +701,8 @@ Y esto es lo que se obtiene en el LEDOscopio:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Periodica-07-T4-escenario.svg)  
 
 # Limitaciones del sistema unario
+
+(DEBUG)  
 
 El **sistema uniario** es **muy intuitivo** y **muy sencillo** de entender. Y con él se pueden realizar todas las operaciones aritméticas básicas. Sin embargo tiene una **liminación**: funciona muy bien para números bajos, pero es **muy poco eficiente para números altos**
 
