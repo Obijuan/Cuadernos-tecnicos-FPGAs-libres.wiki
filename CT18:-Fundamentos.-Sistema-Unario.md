@@ -631,6 +631,7 @@ En este ejemplo se muestra un **contador módulo 4 de 3 marcas** en los LEDs, qu
 
 Como tenemos en cuenta el 0, **sólo necesitamos 3 marcas** para que sea **módulo 4**
 
+([Ej-23-cont-modulo-4.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-23-cont-modulo-4.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Contador-M-01-Ej-23.png)  
 
 En este **video de Youtube** se muestra su funcionamiento:
