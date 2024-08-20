@@ -1374,8 +1374,6 @@ Lo medimos y obtenemos el mismo resultado que con el ábaco unario, como era de 
 
 ### Ejemplo 50: Señal 1Hz
 
-(DEBUG)  
-
 Para obtener una **señal de 1Hz** a partir de la de **12Mhz** utilizamos **divisores encadenados**. Vamos a generar una **señal de 2Hz** y luego la pasamos por un **biestable T** para obtener la final de 1Hz con un ciclo de trabajo del 50% (0.5 segundo a `1` y 0.5 segundos a `0`). Descomponemos la señal de 12Mhz en sus **factores**:  
 
 12Mhz = 12 * 10 * 10 * 10 * 10 * 10 * 5 * 2 Hz
@@ -1389,7 +1387,9 @@ Y este es el circuito en el que están todos los **contadores módulo M encadena
 ([Ej-50-one-hot-1hz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-50-one-hot-1hz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-13-Ej-50-cto.png)  
 
-El resultado es el mismo que el obtendio con el ábaco unario, del ejemplo 34
+(DEBUG)  
+
+El resultado es el mismo que el obtenido con el ábaco unario, del ejemplo 34
 
 Para comprobar el funcionamiento, igual que hicimos en el ejemplo 34, comparamos la señal obtenida con una de referencia que sabemos que es exactamente de 1Hz
 
