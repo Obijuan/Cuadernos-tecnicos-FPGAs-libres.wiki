@@ -904,8 +904,6 @@ Se cumple que `6_000_000 = 12 * 10 * 10 * 10 * 10 * 10 * 5`
 
 ### Ejemplo 34: Señal de 1Hz
 
-(DEBUG)  
-
 Implementamos el ábaco mostrado en la sección anterior. Las filas de la **2** a la **6** son iguales (copy & paste): Son **divisores entre 10**, para lo que se usan **registro de desplazamiento a la derecha** con reset de **9 bits**. La `fila 1` es un **divisor entre 12**, implementado con **registros de desplazamiento del sistema**. La `fila 7` es un **divisor entre 5** (en vez de 10) para obtener la señal final de 2Hz. Se trata de una **señal periódica normalizada**, que la pasamos por un **biestble T** para obtener la **señal final de 1Hz**: `fila7`
 
 ([Ej-34-senal-1Hz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-34-senal-1Hz.ice))  
@@ -924,6 +922,8 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/3zEZ0ObcIcI/0.jpg)](https://www.youtube.com/watch?v=3zEZ0ObcIcI)  
 
 # Tablas
+
+(DEBUG)  
 
 Las tablas nos sirven para almacenar **números constantes**, y seleccionar en cada momento qué valor queremos leer. Para ello hay que referenciar la fila de la tabla. Vamos a ver cómo podemos hacer esto usando **únicamente números unarios**
 
