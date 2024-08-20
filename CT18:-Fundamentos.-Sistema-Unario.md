@@ -544,16 +544,15 @@ Para lograr **repeticiones** hay que **inicializar** el contador unario. Se llev
 
 La inicialización a 0 lo hacemos utilizando una **puerta and** conectada a la entrada **rst** de los biestables D. La **condición de inicialización** es que **el contador esté en su cuenta máxima** (marca de la derecha debe estar activada) y que **llegue un evento**. Esto provoca que se inicialicen los biestables, y que todo vuelva a comenzar
 
-(DEBUG)  
-
 Vamos a ver esta idea con ejemplos sencillos
-
-TODO: Hacer un esquema y/o animación de esta idea de reset
 
 ### Ejemplo 18: Contador unario de 1 marca y reset manual
 
-Empezamos por el ejemplo más sencillo posible: un contador unario de 1 marca, conectado al LED 7. Con el pulsador `SW1` se incrementa el contador. Cuando llega a `1` ya no se incrementa más, aunque pulsemos `SW1`. Con el pulsador `SW2` lo reseteamos, para poder así volver a contar manualmente
+(DEBUG)  
 
+Empezamos por el ejemplo más sencillo posible: un contador unario de 1 marca, conectado al LED 7. Con el pulsador `SW1` se incrementa el contador. Cuando llega a `1` ya no se incrementa más, aunque pulsemos `SW1`. Con el pulsador `SW2` lo reseteamos, para poder así volver a contar manualmente  
+
+([Ej-18-cont-rst-1-mark.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-18-cont-rst-1-mark.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Repeticion-01-Ej-18-cont-1-mark.png)  
 
 En este **video de Youtube** se muestra su funcionamiento:
