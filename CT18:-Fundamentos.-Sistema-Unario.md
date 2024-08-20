@@ -1034,7 +1034,7 @@ En el caso de incremento/decremento unario, colocamos un **registro** para almac
 
 (DEBUG)  
 
-Lo vemos mejor con un ejemplo. Implementamos **dos contadores independientes**, uno ascendente y otro descendente, de 6 marcas. El ascendente se muestra en los LEDs de la derecha **D5-D0**, y el descendente en los de la izquierda: **D13-D8**. Con el pulsador `SW2` se incrementa el contador ascendente, y con `SW1` se actualiza el descendente
+Lo vemos mejor con un ejemplo. Implementamos **dos contadores independientes**, uno ascendente y otro descendente, de **6 marcas**. El ascendente se muestra en los LEDs de la derecha **D5-D0**, y el descendente en los de la izquierda: **D13-D8**. Con el pulsador `SW2` se incrementa el contador ascendente, y con `SW1` se actualiza el descendente
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Inc-Dec-04-Ej-40-cto.png)  
 
