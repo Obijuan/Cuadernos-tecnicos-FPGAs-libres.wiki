@@ -946,11 +946,12 @@ Y este es el resultado. El número está alineado a la derecha:
 
 ## Ejemplo 36: Tabla de dos filas
 
-(DEBUG)  
-
 Vamos a implementar ahora una **tabla de 2 elementos**, situados en la **fila 0** y la **fila 1**. Almacenamos los números unarios 🟢️🟢️🟢️ y 🟢️🟢️🟢️🟢️🟢️🟢️, de 8 marcas. Utilizamos un **Multiplexor 2-1** de 8 bits. Por cada una de sus entradas se introducen las constantes a almacenar. Podríamos usar el bloque ku como en el ejemplo anterior, pero en este caso vamos a utilizar la constante genérica de 8 bits (para enfatizar la idea de que esta tabla puede contener cualquier tipo de número, y no sólo unarios)
 
+([Ej-36-tabla-filasx2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-36-tabla-filasx2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Tablas-03-Ej36-cto.png)  
+
+(DEBUG)  
 
 Como la tabla tiene sólo dos filas, usamos un **número unario de 1 marca** para su selección. Este número es equivalente en binario, por lo que el circuito en realidad no es exclusivo de la numeración unaria
 
