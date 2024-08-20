@@ -610,7 +610,7 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 (DEBUG)  
 
-Los **contadores cíclicos** que sólo pueden estar en **M estados** se denominan **contadores módulo M**. En nuestro caso estamos trabajando con contadores unarios módulo M. Así, un contador **módulo 4** sólo puede tener **4 valores diferentes**. Nos da igual dónde empieza el ciclo y la cantidad de marcas. 
+Los **contadores cíclicos** que sólo pueden estar en **M estados** se denominan **contadores módulo M**. En nuestro caso estamos trabajando con **contadores unarios módulo M**. Así, un contador **módulo 4** sólo puede tener **4 valores diferentes**. Nos da igual dónde empieza el ciclo y la cantidad de marcas. 
 
 Los siguientes **ejemplos** son contadores **módulo 4**:
 
