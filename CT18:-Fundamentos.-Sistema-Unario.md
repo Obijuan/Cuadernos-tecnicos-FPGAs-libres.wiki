@@ -476,13 +476,13 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 ## Control por eventos
 
-(DEBUG)  
-
 En estos controladores **se dispara una acción** cuando han ocurrido `n` eventos. Para nosotros los eventos son **tics** en una señal. En los ejemplos utilizaremos el evento: **"Pulsación de un botón"**
 
 Estos controladores los implementaremos utilizando un **contador unario de `n` marcas**
 
 ### Ejemplo 14: Disparar acción al apretar el pulsador
+
+(DEBUG)  
 
 En este ejemplo se ejecuta la secuencia del coche fantáscico cuando se aprieta el pulsador `SW1` una vez. Para que el controlador lleva la cuenta utilizamos un **contador unario de 1 marca**: Un biestable D con su entrada de datos conectada a `1`. La salida de este biestable es la señal que **arranca** la secuencia en los LEDs
 
