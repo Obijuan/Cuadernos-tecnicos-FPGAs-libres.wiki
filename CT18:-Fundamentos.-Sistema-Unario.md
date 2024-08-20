@@ -597,8 +597,6 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 ### Ejemplo 22: Cambio de estado de un led cada 3 segundos
 
-(DEBUG)  
-
 Este ejemplo es similar al anterior, pero ahora el evento es de **tiempo** (un tic cada segundo). Por ello, cada 3 segundos el LED cambia de estado
 
 ([Ej-22-cont-3-toggle-led-time.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-22-cont-3-toggle-led-time.ice))  
@@ -609,6 +607,8 @@ En este **video de Youtube** se muestra su funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/WFtH5R2Wg-Y/0.jpg)](https://www.youtube.com/watch?v=WFtH5R2Wg-Y)  
 
 # Contadores unarios módulo M
+
+(DEBUG)  
 
 Los **contadores cíclicos** que sólo pueden estar en **M estados** se denominan **contadores módulo M**. En nuestro caso estamos trabajando con contadores unarios módulo M. Así, un contador **módulo 4** sólo puede tener **4 valores diferentes**. Nos da igual dónde empieza el ciclo y la cantidad de marcas. 
 
