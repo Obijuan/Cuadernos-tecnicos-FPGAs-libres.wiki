@@ -1009,8 +1009,6 @@ Estas operaciones las realizamos con los bloques de desplazamiento combinaciones
 
 ### Ejemplo 39: Incremento/decremento de un numero de 4 marcas
 
-(DEBUG)  
-
 Partimos del número unario 🟢️🟢️🟢️️️ almacenado en un **registro de 4 marcas** (hemos usado notación binaria). El número está **alineado a la derecha**. Por un lado se **incrementa** añadiendo un `1` por la izquierda (usando un desplazador a la izquierda), y por el otro se **decrementa**  introduciendo un `0` por la izquierda y desplazando a la derecha
 
 ([Ej-39-incdec-comb.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-39-incdec-comb.ice))  
@@ -1023,6 +1021,8 @@ Este es el **resultado**:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Inc-Dec-03-Ej-39-cto.svg)  
 
 ## Incremento/decremento secuencial
+
+(DEBUG)  
 
 Las operaciones de incremento y decremento también se pueden realizar utilizando **circuitos secuenciales**. Tenemos **dos** maneras de hacerlo: utilizando **registros junto a los circuitos combinacionales de desplazamiento** visto en el apartado anterior, o bien usando **registros de desplazamiento** (como hemos visto al crear contadores)
 
