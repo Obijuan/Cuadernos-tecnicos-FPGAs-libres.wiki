@@ -618,14 +618,14 @@ Los siguientes **ejemplos** son contadores **módulo 4**:
 
 El convenio que hemos utilizado hasta ahora para los números unarios es que **cuentan a partir de 0** (sin marca). En estos caso, el **número de estados posibles** siempre es el **número de marcas + 1**. Así, un contador unario de 4 marcas, tiene 5 estados: 0, `1`, `11`, `111` y `1111`
 
-(DEBUG)  
-
 Pero si **NO** tenemos en cuenta el 0, y siempre **empezamos a contar a partir de 1**, entonces **un contador de `n` marcas tiene `n` estados**  
 Según la aplicación, utilizaremos contadores unarios empezando en 0 ó en 1
 
 En realidad lo que hemos hecho en el apartado anterior de **Repeticiones** son Contadores módulo M, y por tanto ya los conocemos, pero aprovecharemos para hacer un par de ejemplos utilizando esta nueva terminología
 
 ### Ejemplo 23: Contador unario módulo 4 de 3 marcas
+
+(DEBUG)  
 
 En este ejemplo se muestra un contador módulo 4 de 3 marcas en los LEDs, que realiza la cuenta 0 (sin marca), `1`,  `11`, `111` y vuelve a comenzar. Cambia de estado cad segundo
 
