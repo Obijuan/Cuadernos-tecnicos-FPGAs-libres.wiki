@@ -559,11 +559,12 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 ### Ejemplo 19: Contador de 2 marcas con reset automático  
 
-(DEBUG)  
+En este **contador de 2 marcas** el reset se realiza **automáticamente** cuando llega a su valor máximo y se ha apretado el botón `SW1` de contar. El resultado es que el **contador que nunca para**, contando 0 ,`1` y `11` de manera cíclica, con cada pulsación de `SW1`
 
-En este **contador de 2 marcas** el reset se realiza **automáticamente** cuando llega a su valor máximo y se ha apretado el botón `SW1` de contar. El resultado es que es un **contador que nunca para**, contando 0 ,`1` y `11` de manera cíclica, con cada pulsación de `SW1`
-
+([Ej-19-cont-rst-2-mark.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-19-cont-rst-2-mark.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Repeticion-02-Ej-19-cont-2-mark.png)  
+
+(DEBUG)  
 
 En este **video de Youtube** se muestra su funcionamiento:
 
