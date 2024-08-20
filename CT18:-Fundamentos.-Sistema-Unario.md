@@ -1013,6 +1013,7 @@ Estas operaciones las realizamos con los bloques de desplazamiento combinaciones
 
 Partimos del número unario 🟢️🟢️🟢️️️ almacenado en un **registro de 4 marcas** (hemos usado notación binaria). El número está **alineado a la derecha**. Por un lado se **incrementa** añadiendo un `1` por la izquierda (usando un desplazador a la izquierda), y por el otro se **decrementa**  introduciendo un `0` por la izquierda y desplazando a la derecha
 
+([Ej-39-incdec-comb.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-39-incdec-comb.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Inc-Dec-02-Ej-39-SL1-SR1.png)  
 
 En los 4 LEDs conectados en **D3-D0** se muestra el número incrementado, que será 🟢️🟢️🟢️️️🟢️. En los 4 LEDs conectados en **D11-D8** se muestra el número decrementado: 🟢️🟢️. En los **LEDs del 0 al 4** se muestra el número original: 🟢️🟢️🟢️️️
