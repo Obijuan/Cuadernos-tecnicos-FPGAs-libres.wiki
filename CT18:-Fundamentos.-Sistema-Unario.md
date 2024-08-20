@@ -1326,7 +1326,11 @@ Para contar movemos la ficha con la mano, a la posición deseada. En esta figura
 
 (DEBUG)  
 
-Añadimos una fila nueva, que representa las **decenas**. Ahora necesitamos **2 fichas**: una para las unidades y otra para las decenas. En esta figura se muestra la cuenta del 0 al 19
+Añadimos una fila nueva, que representa las **decenas**. Ahora necesitamos **2 fichas**: una para las unidades y otra para las decenas.
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-08-1-Abaco-unidades-decenas.svg)  
+
+En esta figura se muestra la cuenta del 0 al 19:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-08-Abaco-unidades-decenas.svg)  
 
