@@ -540,11 +540,11 @@ La conexión en cadena de **biestables D** nos da la capacidad de **contar en un
 
 Si por ejemplo estamos diseñando el controlador para un circuito de transmisión de datos, sólo podríamos enviar un dato. El contador llegaría a su valor máximo y ya no se incrementaría más. Para que sea un controlador funcional necesitamos que esta **operación de contador** se pueda **repetir**
 
-(DEBUG)  
-
 Para lograr **repeticiones** hay que **inicializar** el contador unario. Se lleva a su estado inicial (0, sin marcas) para que pueda volver a **contar de nuevo**. Para lograr esto basta con utilizar **Biestables D con entrada de reset** y actuar adecuadamente sobre esta nueva entrada
 
-La inicialización a 0 lo hacemos utilizando una **puerta and** conectada a la entrada **rst** de los biestables D. La **condición de inicialización** es que **el contador esté en su cuenta máxima** (marca de la derecha debe estar activada) y que llegue un evento. Esto provoca que se inicialicen los biestables, y que todo vuelva a conectar
+La inicialización a 0 lo hacemos utilizando una **puerta and** conectada a la entrada **rst** de los biestables D. La **condición de inicialización** es que **el contador esté en su cuenta máxima** (marca de la derecha debe estar activada) y que **llegue un evento**. Esto provoca que se inicialicen los biestables, y que todo vuelva a comenzar
+
+(DEBUG)  
 
 Vamos a ver esta idea con ejemplos sencillos
 
