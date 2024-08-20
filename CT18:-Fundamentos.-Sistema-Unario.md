@@ -625,8 +625,6 @@ En realidad lo que hemos hecho en el apartado anterior de **Repeticiones** son C
 
 ### Ejemplo 23: Contador unario módulo 4 de 3 marcas
 
-(DEBUG)  
-
 En este ejemplo se muestra un **contador módulo 4 de 3 marcas** en los LEDs, que realiza la cuenta 0 (sin marca), `1`,  `11`, `111` y vuelve a comenzar. Cambia de estado cada segundo
 
 Como tenemos en cuenta el 0, **sólo necesitamos 3 marcas** para que sea **módulo 4**
@@ -639,6 +637,8 @@ En este **video de Youtube** se muestra su funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/ilH-Wk8r65Y/0.jpg)](https://www.youtube.com/watch?v=ilH-Wk8r65Y)  
 
 ### Ejemplo 24: Contador unario módulo 4 de 4 marcas
+
+(DEBUG)  
 
 Ahora usamos un contador unario módulo 4 pero de 4 marcas. No se usa el 0. La secuencia que realiza el contador es: `1`, `11`, `111`, y `1111`. Al llegar a la última vuelve a comenzar
 
