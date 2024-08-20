@@ -620,7 +620,7 @@ El convenio que hemos utilizado hasta ahora para los números unarios es que **c
 
 (DEBUG)  
 
-Pero si NO tenemos en cuenta el 0, y siempre **empezamos a contar a partir de 1**, entonces **un contador de `n` marcas tiene `n` estados**  
+Pero si **NO** tenemos en cuenta el 0, y siempre **empezamos a contar a partir de 1**, entonces **un contador de `n` marcas tiene `n` estados**  
 Según la aplicación, utilizaremos contadores unarios empezando en 0 ó en 1
 
 En realidad lo que hemos hecho en el apartado anterior de **Repeticiones** son Contadores módulo M, y por tanto ya los conocemos, pero aprovecharemos para hacer un par de ejemplos utilizando esta nueva terminología
