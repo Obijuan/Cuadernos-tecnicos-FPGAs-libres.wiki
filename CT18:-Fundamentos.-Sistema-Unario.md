@@ -1386,6 +1386,7 @@ Necesitamos un total de **7 contadores módulo M**. El primero es **módulo 12**
 
 Y este es el circuito en el que están todos los **contadores módulo M encadenados**:
 
+([Ej-50-one-hot-1hz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-50-one-hot-1hz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-13-Ej-50-cto.png)  
 
 El resultado es el mismo que el obtendio con el ábaco unario, del ejemplo 34
