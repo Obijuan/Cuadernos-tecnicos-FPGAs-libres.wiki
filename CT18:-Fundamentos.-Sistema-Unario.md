@@ -1234,8 +1234,6 @@ Una **partícula física** tiene la propiedad de que en un instante de tiempo es
 
 El `1` representa la partícula. Como en la codifiación one-hot sólo puede haber un único `1`, esto **cuadra perfectamente con el comportamiento de la partícula**
 
-(DEBUG)  
-
 Una **partícula moviéndose de izquierda a derecha** la representamos así: 
 
 * Instante t0: `00000001`
@@ -1247,6 +1245,8 @@ Una **partícula moviéndose de izquierda a derecha** la representamos así:
 El `1` representa a la partícula, y el `0` al resto de posiciones del espacio no ocupadas por la partícula. Basta con mostrar este número directamente en unos **LEDs** para **dibujar la partícula** (no hay que hacer ningún cálculo adicional). Por eso esta codificación es muy interesante para desplazar partículas por LEDs
 
 ### Ejemplo 45: Desplazamiento de un LED de izquierda a derecha
+
+(DEBUG)  
 
 Utilizamos un **registro de desplazamiento de 8 bits**, inicializado con la posición de origen del LED: `00000001`. Cada **segundo** el registro se desplaza a la izquierda, generando el siguiente número (one-hot) y mostrándolo en los LEDs. El efecto es que "vemos" el LED moviéndose
 
