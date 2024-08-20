@@ -482,8 +482,6 @@ Estos controladores los implementaremos utilizando un **contador unario de `n` m
 
 ### Ejemplo 14: Disparar acción al apretar el pulsador
 
-(DEBUG)  
-
 En este ejemplo se ejecuta la secuencia del coche fantáscico cuando se aprieta el pulsador `SW1` **una vez**. Para que el controlador lleve la cuenta utilizamos un **contador unario de 1 marca**: Un biestable D con su entrada de datos conectada a `1`. La salida de este biestable es la señal que **arranca** la secuencia en los LEDs
 
 ([Ej-14-active-1-pulsacion.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-14-active-1-pulsacion.ice))  
@@ -494,6 +492,8 @@ En este **video de Youtube** se muestra su funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/r1vJgZ6evWA/0.jpg)](https://www.youtube.com/watch?v=r1vJgZ6evWA)  
 
 ### Ejemplo 15: Disparar acción al apretar el pulsador 2 veces
+
+(DEBUG)  
 
 Ahora queremos disparar la acción al apretar el pulsador 2 veces. El ejemplo es igual que el 14, pero ponemos **un contador unario de 2 marcas**. La secuencia del coche fantástico se reproduce al cabo de dos pulsaciones
 
