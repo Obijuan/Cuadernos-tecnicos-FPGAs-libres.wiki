@@ -927,7 +927,7 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 Las tablas nos sirven para almacenar **números constantes**, y seleccionar en cada momento qué valor queremos leer. Para ello hay que referenciar la fila de la tabla. Vamos a ver cómo podemos hacer esto usando **únicamente números unarios**
 
-Los **valores almacenados** en la tabla pueden ser **cualesquiera**, en la codificación que queramos. Pero, ya que este cuaderno técnico es sobre el sistma unario, lo que almacenaremos serán también números uarios. Y en los **ejemplos** usaremos **números unarios de 8 marcas**
+Los **valores almacenados** en la tabla pueden ser **cualesquiera**, en la codificación que queramos. Pero, ya que este cuaderno técnico es sobre el sistema unario, lo que almacenaremos serán también números uarios. Y en los **ejemplos** usaremos **números unarios de 8 marcas**
 
 ## Ejemplo 35: Tabla de una única fila
 
