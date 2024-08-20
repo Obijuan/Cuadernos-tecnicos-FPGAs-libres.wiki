@@ -1250,6 +1250,7 @@ El `1` representa a la partícula, y el `0` al resto de posiciones del espacio n
 
 Utilizamos un **registro de desplazamiento de 8 bits**, inicializado con la posición de origen del LED: `00000001`. Cada **segundo** el registro se desplaza a la izquierda, generando el siguiente número (one-hot) y mostrándolo en los LEDs. El efecto es que "vemos" el LED moviéndose
 
+([Ej-45-one-hot-LEDs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-45-one-hot-LEDs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-01-Ej-45-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento
