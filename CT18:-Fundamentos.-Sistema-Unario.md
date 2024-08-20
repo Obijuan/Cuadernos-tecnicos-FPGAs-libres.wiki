@@ -655,11 +655,11 @@ Observamos cómo la primera marca, la de la izquierda, siempre está presente en
 
 # Señales periódicas  
 
-(DEBUG)  
-
-En el [Cuaderno técnico 13: Señales periódicas y temporización](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT13:-Se%C3%B1ales-peri%C3%B3dicas-y-temporizaci%C3%B3n) se trató en profundidad el tema de la generación de las señales periódicas, y se definió la terminología. En este apartado nos centraremos en los **fundamentos** para ver cómo todo nace del sistema unario
+En el [Cuaderno técnico 13: Señales periódicas y temporización](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT13:-Se%C3%B1ales-peri%C3%B3dicas-y-temporizaci%C3%B3n) se trató en profundidad el tema de la generación de las señales periódicas, y se definió la terminología. En este apartado nos centraremos en los **fundamentos** para ver como **todo nace del sistema unario**
 
 ## Ejemplo 25: Señal de periodo T=2 ciclos
+
+(DEBUG)  
 
 Empezamos por generar la señal más rápida posible: una que tiene de **periodo 2 ciclos de reloj del sistema**. Por ello necesitamos un contador módulo 2 (unario), que tiene 2 estados. La salida de biestable de la derecha es la señal a generar
 
