@@ -542,7 +542,7 @@ Si por ejemplo estamos diseñando el controlador para un circuito de transmisió
 
 (DEBUG)  
 
-Para lograr **repeticiones** hay que **inicializar** el contador unario. Se lleva a su estado inicial (0, sin marcas) y puede volver a contar de nuevo. Para lograr esto basta con utilizar **Biestables D con entrada de reset** y actuar adecuadamente sobre esta nueva entrada
+Para lograr **repeticiones** hay que **inicializar** el contador unario. Se lleva a su estado inicial (0, sin marcas) y puede volver a **contar de nuevo**. Para lograr esto basta con utilizar **Biestables D con entrada de reset** y actuar adecuadamente sobre esta nueva entrada
 
 La inicialización a 0 lo hacemos utilizando una **puerta and** conectada a la entrada **rst** de los biestables D. La **condición de inicialización** es que **el contador esté en su cuenta máxima** (marca de la derecha debe estar activada) y que llegue un evento. Esto provoca que se inicialicen los biestables, y que todo vuelva a conectar
 
