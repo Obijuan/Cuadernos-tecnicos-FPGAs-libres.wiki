@@ -1263,6 +1263,7 @@ Para que la partícula se vuelva a mover hay que apretar el **botón de reset**
 
 En este ejemplo se desplaza el LED manualmente al apretar las teclas `SW1` o `SW2`. Se utiliza un registro de desplazamiento izquierda-derecha inicializado con el valor one-hot `00010000`
 
+([Ej-46-one-hot-LEDs-manual.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-46-one-hot-LEDs-manual.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-02-Ej-46-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento
