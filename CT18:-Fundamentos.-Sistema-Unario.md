@@ -1064,6 +1064,7 @@ En este ejemplo implementamos un **contador unario de 14 marcas**, con increment
 
 Se utiliza un **registro de desplazamiento derecha-izquierda** para implementar las operaciones de incremento/decremento
 
+([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-42-incdec-volumen.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Inc-Dec-06-Ej-42-cto.png)    
 
 En este **vídeo de Youtube** lo vemos en funcionamiento
