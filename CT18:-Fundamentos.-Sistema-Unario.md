@@ -900,7 +900,7 @@ Podríamos seguir haciendo ejemplos para generar el resto de señales y medirlas
 
 Para obtener esta señal final utilizamos estos divisores: **12**, **5x10** y **5**. Los ponemos en forma de **ábaco**. Usamos un **ábaco optimizado**, con diferentes números de cuentas. Por ello estas cantidades son **11**, **5x9** y **4**
 
-([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-34-senal-1Hz.ice))  
+([Ej-34-senal-1Hz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-34-senal-1Hz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-21-Ej-34-calculo.svg)  
 
 Se cumple que `6_000_000 = 12 * 10 * 10 * 10 * 10 * 10 * 5`
