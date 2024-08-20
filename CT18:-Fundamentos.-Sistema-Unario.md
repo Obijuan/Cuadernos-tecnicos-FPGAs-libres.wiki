@@ -1003,13 +1003,13 @@ Las operaciones de desplazamiento las podemos realizar de varias formas: usando 
 
 ## Incremento/decremento combinacional
 
-(DEBUG)  
-
 Estas operaciones las realizamos con los bloques de desplazamiento combinaciones **SL1** y **SR1** de la [colección iceWires](https://github.com/FPGAwars/iceWires/wiki#shift-blocks). Por ejemplo, si estamos trabajando con **números de 4 marcas**, usamos estos bloques:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Inc-Dec-01-SL-SR.png)  
 
 ### Ejemplo 39: Incremento/decremento de un numero de 4 marcas
+
+(DEBUG)  
 
 Partimos del número unario 🟢️🟢️🟢️️️ almacenado en un registro de 4 marcas (hemos usado notación binaria). El número está **alineado a la derecha**. Por un lado se **incrementa** añadiendo un `1` por la izquierda (usando un desplazador a la izquierda), y por el otro se **decrementa**  introduciendo un `0` por la izquierda y desplazando a la derecha
 
