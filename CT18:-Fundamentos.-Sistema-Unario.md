@@ -1279,8 +1279,6 @@ Imaginemos que tenemos un **tablero de juego** muy sencillo, en el que sólo hay
 
 De hecho, esto es equivalente a la posición de la partícula que hemos visto en el apartado anterior
 
-(DEBUG)  
-
 Las casillas del tablero se implementan con **biestables D** conectados en **cascada**, y la ficha es un `1` que se desplaza por estos biestables-casillas. Nada nos impide conectar la casilla de la izquierda con la de la derecha, formando un **bucle espacial**. La consecuencia de esto es que la ficha o partícula ahora se desplazará **indefinidamente** por este tablero. Al llegar a la izquierda vuelve a aparecer por la derecha
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-04-bucle-espacial.svg)  
@@ -1290,6 +1288,8 @@ En realidad sería más adecuado representarlo como una **tablero circular**, en
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-05-bucle-espacial.svg)  
 
 ### Ejemplo 47: Desplazamiento circular de un LED
+
+(DEBUG)  
 
 Modificamos el ejemplo 47, donde el LED se mueve de derecha a izquierda, para que ahora lo haga indefinidmente, en un movimiento circular. Sólo hay que conectar la salida `so` del registro con la entrada `si`
 
