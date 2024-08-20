@@ -581,7 +581,6 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 ### Ejemplo 21: Cambio de estado de un led cada 3 pulsaciones
 
-(DEBUG)  
 
 Los **contadores unarios** con **reset** son **cíclicos**: empiezan en **0** (sin marca), llegan a su **valor máximo** y vuelven a empezar. Cada vez que vuelven a 0 decimos que han completado **un ciclo**. La **señal de reset** que se genera indica que **el ciclo ha finalizado**. Por eso utilizamos esta señal como **acción**
 
@@ -589,6 +588,7 @@ En este ejemplo la **acción a realizar** es **cambiar el LED de estado** cada 3
 
 El resultado es que cada 3 eventos (pulsación botón) se genera la señal `rst`(tic), repetidamente. Así el LED permanece **encendido durante 3 eventos**, y **apagado durante otros 3**
 
+([Ej-21-cont-3-toggle-led.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-21-cont-3-toggle-led.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Repeticion-04-Ej-21-toggle-led.png)  
 
 En este **video de Youtube** se muestra su funcionamiento:
@@ -596,6 +596,8 @@ En este **video de Youtube** se muestra su funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/DAAcxDdfVRs/0.jpg)](https://www.youtube.com/watch?v=DAAcxDdfVRs)  
 
 ### Ejemplo 22: Cambio de estado de un led cada 3 segundos
+
+(DEBUG)  
 
 Este ejemplo es similar al anterior, pero ahora el evento es de **tiempo** (un tic cada segundo). Por ello, cada 3 segundos el LED cambia de estado
 
