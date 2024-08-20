@@ -808,6 +808,7 @@ Ahora implementamos **las decenas**. Utilizamos un **registro de desplazamiento 
 
 En vez de manualmente, las unidades se incrementan cada 100ms, por lo que las decenas se activan cada 10x100ms = 1 segundo. Este es el circuito:
 
+([Ej-29-abaco-cont-M100.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-29-abaco-cont-M100.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-10-Ej-2-cto.png)  
 
 El escenario es el mismo que el del ejemplo anterior. Ahora el LED D13 se usamo como LED d8 de las Decenas
