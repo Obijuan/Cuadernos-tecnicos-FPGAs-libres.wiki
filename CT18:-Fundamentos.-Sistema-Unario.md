@@ -506,10 +506,9 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 ### Ejemplo 16: Disparar acción al apretar el pulsador 4 veces
 
-(DEBUG)  
-
 Se dispara la acción al apretar el pulsador **4 veces**. El ejemplo es igual que los anteriores, pero usando ahora un **contador unario de 4 marcas**
 
+([Ej-16-active-4-pulsacion.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-16-active-4-pulsacion.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Controlador-04-Ej-16-cto.png)  
 
 En este **video de Youtube** se muestra su funcionamiento:
@@ -517,6 +516,8 @@ En este **video de Youtube** se muestra su funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/bwigpRzrRms/0.jpg)](https://www.youtube.com/watch?v=bwigpRzrRms)  
 
 ## Control por tiempo
+
+(DEBUG)  
 
 En estos controladores la **acción** se dispara cuando **transcurre un cierto tiempo**. Para ello el controlador debe llevar la **cuenta del tiempo** transcurrido. En readlidad, estos controladores son exactamente iguales que los controlados por eventos. La diferencia es que los eventos que se cuentan representan tiempo.
 
