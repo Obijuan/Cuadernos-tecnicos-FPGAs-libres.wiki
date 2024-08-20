@@ -1316,7 +1316,11 @@ Si queremos **representar números más grandes con one-hot**, igual que hicimos
 
 (DEBUG)  
 
-Empezamos por lo más sencillo. Un único ábaco que **sólo tiene una fila**, que representa las unidades, pero en codificación one-hot. La ficha la vamos moviendo con la mano, a la posición deseada. En esta figura se muestra la cuenta hasta 9, empezando por el 0
+Empezamos por lo más sencillo. Un único ábaco que **sólo tiene una fila**, que representa las unidades, pero en codificación one-hot. 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-07-1-Abaco-unidades.svg)  
+
+Para contar movemos la ficha con la mano, a la posición deseada. En esta figura se muestra la cuenta hasta 9, empezando por el 0
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-07-Abaco-unidades.svg)  
 
