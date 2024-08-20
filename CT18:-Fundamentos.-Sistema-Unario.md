@@ -659,8 +659,6 @@ En el [Cuaderno técnico 13: Señales periódicas y temporización](https://gith
 
 ## Ejemplo 25: Señal de periodo T=2 ciclos
 
-(DEBUG)  
-
 Empezamos por generar **la señal más rápida posible**: una que tiene de **periodo 2 ciclos de reloj del sistema**. Por ello necesitamos un **contador módulo 2** (unario), que tiene 2 estados. La salida del biestable de la derecha es la señal a generar
 
 La **señal generada** es como se muestra en esta figura
@@ -679,6 +677,8 @@ Para visualizar esta señal periódica usamos el **LEDOscopio de 8 bits**, que m
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Periodica-03-T2-escenario.svg)  
 
 ## Ejemplo 26: Señal de periodo T=2 ciclos(II)  
+
+(DEBUG)  
 
 En este ejemplo se genera la misma señal que el ejemplo 25: Un señal periódica de periodo T=2 ciclos, pero usando un contador unario del sistema módulo 2 de 2 marcas. Por ello tiene que inicializarse con el valor `'b10`
 
