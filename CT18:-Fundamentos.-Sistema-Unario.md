@@ -704,7 +704,7 @@ Y esto es lo que se obtiene en el LEDOscopio:
 
 (DEBUG)  
 
-El **sistema uniario** es **muy intuitivo** y **muy sencillo** de entender. Y con él se pueden realizar todas las operaciones aritméticas básicas. Sin embargo tiene una **liminación**: funciona muy bien para números bajos, pero es **muy poco eficiente para números altos**
+El **sistema uniario** es **muy intuitivo** y **muy sencillo** de entender. Y con él se pueden realizar todas las operaciones aritméticas básicas. Sin embargo tiene una **liminación**: funciona muy bien para **números bajos**, pero es **muy poco eficiente para números altos**
 
 Si por ejemplo queremos representar el número 2000.... ¡Necesitmos escribir dos mil marcas!!  Esto es algo inviable. Y si lo queremos almacenar en nuestros circuitos, necesitamos un registro de 2000 biestables!!!
 
