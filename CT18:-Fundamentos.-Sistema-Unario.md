@@ -525,8 +525,6 @@ Por ello, todo lo aprendido hasta ahora nos sirve para construir **controladores
 
 ### Ejemplo 17: Disparar acción al transcurrir 8 segundos
 
-(DEBUG)  
-
 La animación del coche fantástico se reproduce en los LEDs transcuridos 8 segundos de la inicialización del circuito. El controlador lo compone un **contador unario de 8 marcas** que cuenta los segundos, hasta 8. El componente corazón emite un **tic** cada segundo. La cuenta unaria se muestra también en los LEDs verdes de la Alhambra II
 
 ([Ej-17-active-4-seg.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-17-active-4-seg.ice))  
@@ -537,6 +535,8 @@ En este **video de Youtube** se muestra su funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/1C1DpUgj5yg/0.jpg)](https://www.youtube.com/watch?v=1C1DpUgj5yg)  
 
 # Repeticiones
+
+(DEBUG)  
 
 La conexión en cadena de **biestables D** nos da la capacidad de **contar en unario**. Con esta capacidad podemos **crear controladores** que **disparen acciones** al cabo de `n` eventos o de cierto tiempo. Sin embargo son controladores **muy limitados**, ya que **sólo funcionan 1 vez**. Cuando la cuenta llega al máximo, permanece ahí
 
