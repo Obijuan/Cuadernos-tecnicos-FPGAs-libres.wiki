@@ -887,7 +887,7 @@ Y comprobamos que efectivamente la señal es de **10Khz**
 
 Añadimos la **fila 4**, con 9 marcas para **dividir entre 10** la señal de 10Khz de la fila anterior, obteniendo la **señal de 1Khz**. La fila 4 es similar a la 3 (copy & paste), cambiando los nombres de las etiquetas
 
-([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-33-senal-1Khz.ice))  
+([Ej-33-senal-1Khz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-33-senal-1Khz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-19-Ej-33-cto.png)  
 
 Lo medimos con el analizador lógico **icerok**:
