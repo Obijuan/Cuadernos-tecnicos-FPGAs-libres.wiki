@@ -1346,8 +1346,6 @@ En total, para representar el número 2000 necesitamos 4x10 = **40 Biestables**.
 
 ### Ejemplo 48: Señal de 1Mhz
 
-(DEBUG)  
-
 Como partimos de una señal del sistema de 12Mhz, para obtener una **señal de 1Mhz** necesitamos construir un **divisor entre 12**:  12Mhz / 12 = 1Mhz
 
 El **divisor entre 12** lo construimos con un **contador módulo 12**, para lo que necesitamos **12 Biestables**. Usamos un registro de desplazamiento a la izquierda de 12 bits, conectado formando un **bucle espacial**
@@ -1361,6 +1359,8 @@ Lo medimos y obtenemos el mismo resultado que con el ábaco unario, como era de 
 
 
 ### Ejemplo 49: Señal de 100Khz
+
+(DEBUG)  
 
 Para generar una **señal de 100Khz** a partir de 12Mhz hay que dividir entre 12 y 10. El cálculo es el siguiente: 12Mhz = 12 * 10 * 100Khz  
 Construimos un ábaco que tiene **12 biestables** en las unidades y **10** en las "decenas"
