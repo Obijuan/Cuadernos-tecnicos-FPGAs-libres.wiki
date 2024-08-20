@@ -1314,8 +1314,6 @@ Si queremos **representar números más grandes con one-hot**, igual que hicimos
 
 ### Ábaco decimal de unidades
 
-(DEBUG)  
-
 Empezamos por lo más sencillo. Un único ábaco que **sólo tiene una fila**, que representa las unidades, pero en codificación one-hot. 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-07-1-Abaco-unidades.svg)  
@@ -1325,6 +1323,8 @@ Para contar movemos la ficha con la mano, a la posición deseada. En esta figura
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-07-Abaco-unidades.svg)  
 
 ### Ábaco decimal de unidades y decenas
+
+(DEBUG)  
 
 Añadimos una fila nueva, que representa las **decenas**. Ahora necesitamos **2 fichas**: una para las unidades y otra para las decenas. En esta figura se muestra la cuenta del 0 al 19
 
