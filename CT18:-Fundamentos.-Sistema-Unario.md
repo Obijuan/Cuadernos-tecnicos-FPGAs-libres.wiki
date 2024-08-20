@@ -426,12 +426,11 @@ En este vídeo de Youtube se muestra el funcionamiento:
 
 ## Ejemplo 11: Contador unario de 4 marcas. Segundero  
 
-(DEBUG)  
-
 En este ejemplo se muestra un **contador unario de 4 marcas**, que cuenta de 0 a `1111`, y que **se incrementa cada segundo**. Es decir, evoluciona automáticamente, por tiempo, y no por la ocurrencia de un evento, como en el ejemplo anterior
 
 Cuando la cuenta llega a su valor máximo (`1111`), permanece con ese valor
 
+([Ej-11-cont-4-marks.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-11-cont-4-marks.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Contador-01-Ej-11-cto.png)  
 
 Al observar su funcionamiento se aprecia que en realidad es una **barra de progreso**, que crece cada segundo. En este vídeo de youtube se muestra su funcionamiento
@@ -439,6 +438,8 @@ Al observar su funcionamiento se aprecia que en realidad es una **barra de progr
 [![Click to see the youtube video](http://img.youtube.com/vi/31apl1X3BPE/0.jpg)](https://www.youtube.com/watch?v=31apl1X3BPE)  
 
 ## Ejemplo 12: Dos contadores unarios de 4 marcas con alineación izquierda y derecha
+
+(DEBUG)  
 
 En este ejemplo se tiene un **contador de 4 marcas** que se incrementa cada segundo. En los LEDs se muestran dos contadores: uno alineado a la izquierda y otro a la derecha. Para obtener la alineación a la derecha se utiliza el bloque **reversal**
 
