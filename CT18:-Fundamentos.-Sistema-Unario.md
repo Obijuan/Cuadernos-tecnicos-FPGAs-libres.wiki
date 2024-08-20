@@ -465,11 +465,12 @@ En los ejemplos de las siguientes secciones, la **acción a disparar** será la 
 
 ## Ejemplo 13: Acción a disparar: Coche fantástico
 
-(DEBUG)  
-
 En este ejemplo se reproduce la secuencia del coche fantástico en los LEDs, sin esperar tiempo ni eventos. Al arrancar el circuito empieza la secuencia
 
+([Ej-13-active.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-13-active.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Controlador-01-Ej-13-cto.png)  
+
+(DEBUG)  
 
 En este **video de Youtube** se muestra su funcionamiento:
 
