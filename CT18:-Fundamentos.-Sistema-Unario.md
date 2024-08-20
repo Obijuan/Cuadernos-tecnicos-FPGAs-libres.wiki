@@ -1324,8 +1324,6 @@ Para contar movemos la ficha con la mano, a la posición deseada. En esta figura
 
 ### Ábaco decimal de unidades y decenas
 
-(DEBUG)  
-
 Añadimos una fila nueva, que representa las **decenas**. Ahora necesitamos **2 fichas**: una para las unidades y otra para las decenas.
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-08-1-Abaco-unidades-decenas.svg)  
@@ -1339,6 +1337,8 @@ Al llegar al 10, la **ficha verde** se lleva a la **posición 0** y se mueve la 
 Con este ábaco podemos contar desde 0 a 99. En total necesitamos **20 Biestables!!** (Frente a los 99 que necesitaríamos si no usamos el ábaco)
 
 ### Reto numero 2000
+
+(DEBUG)  
 
 ¿Cómo representamos el **número 2000** en one-hot? Necesitaríamos un total de 2001 Biestables. Esto es inviable. Por eso hay que usar un **ábaco decimal con 4 filas**: Unidades, decenas, centenas y unidades de millar
 
