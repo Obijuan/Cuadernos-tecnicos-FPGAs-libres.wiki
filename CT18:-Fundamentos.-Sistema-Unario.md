@@ -1022,8 +1022,6 @@ Este es el **resultado**:
 
 ## Incremento/decremento secuencial
 
-(DEBUG)  
-
 Las **operaciones de incremento** y **decremento** también se pueden realizar utilizando **circuitos secuenciales**. Tenemos **dos** maneras de hacerlo: utilizando **registros junto a los circuitos combinacionales de desplazamiento** visto en el apartado anterior, o bien usando **registros de desplazamiento** (como hemos visto al crear contadores)
 
 ### Registro + desplazamiento combinacional
@@ -1033,6 +1031,8 @@ Esta es la estructura **clásica** para implementar **contadores** y en general 
 En el caso de incremento/decremento unario, colocamos un **registro** para almacenar el **número unario de n marcas**. A su salida conectamos un **circuito combinacional de desplazamiento** (hacia la izquierda o derecha) e introducimos el resultado por la entrada del registro
 
 #### Ejemplo 40: Contadores ascendente y descendente  
+
+(DEBUG)  
 
 Lo vemos mejor con un ejemplo. Implementamos **dos contadores independientes**, uno ascendente y otro descendente, de 6 marcas. El ascendente se muestra en los LEDs de la derecha **D5-D0**, y el descendente en los de la izquierda: **D13-D8**. Con el pulsador `SW2` se incrementa el contador ascendente, y con `SW1` se actualiza el descendente
 
