@@ -657,7 +657,7 @@ Observamos cómo la primera marca, la de la izquierda, siempre está presente en
 
 (DEBUG)  
 
-En el [Cuaderno técnico 13: Señales periódicas y temporización] se trató en profundidad el tema de la generación de las señales periódicas, y se definió la terminología. En este apartado nos centraremos en los **fundamentos** para ver cómo todo nace del sistema unario
+En el [Cuaderno técnico 13: Señales periódicas y temporización](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT13:-Se%C3%B1ales-peri%C3%B3dicas-y-temporizaci%C3%B3n) se trató en profundidad el tema de la generación de las señales periódicas, y se definió la terminología. En este apartado nos centraremos en los **fundamentos** para ver cómo todo nace del sistema unario
 
 ## Ejemplo 25: Señal de periodo T=2 ciclos
 
