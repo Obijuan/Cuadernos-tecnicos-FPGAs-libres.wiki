@@ -988,7 +988,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 # Operaciones Aritméticas: Incremento y Decremento
 
-(DEBUG)  
 
 El sistema unario es **muy básic** PERO tiene la **misma potencia** que el sistema decimal. Es decir, que con él podemos realizar **CUALQUIER OPERACIÓN ARITMÉTICA**. Hemos visto que tiene limitaciones para trabajar con números grandes, pero aquí estamos interesados en los fundamentos
 
@@ -996,7 +995,9 @@ De todas las operaciones, sólo veremos las dos más básicas: **Incrementos** y
 
 Si sabemos **sumar 1**, basta con **repetir esta operación** para sumar cantidades mayores. No importa ahora si esto es poco eficiente
 
-En el sistema unario, la **operación de incremento** se realiza **añadiendo una marca** (bien a la izquierda o a la derecha, según la alineación utilizada). Esto se realiza mediante una **operación de desplazamiento de bits**
+En el sistema unario, la **operación de incremento** se realiza **añadiendo una marca** (bien a la izquierda o a la derecha, según la alineación utilizada). Esto se implementa mediante una **operación de desplazamiento de bits**
+
+(DEBUG)  
 
 De igual forma, la **operación de decremento** se realiza **eliminando una marca**. Esto también lo conseguimos utilizando **operaciones de desplazamiento de bits**
 
