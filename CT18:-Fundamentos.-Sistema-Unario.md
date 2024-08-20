@@ -1289,8 +1289,6 @@ En realidad sería más adecuado representarlo como una **tablero circular**, en
 
 ### Ejemplo 47: Desplazamiento circular de un LED
 
-(DEBUG)  
-
 Modificamos el ejemplo 47, donde el LED se mueve de derecha a izquierda, para que ahora lo haga indefinidmente, en un movimiento circular. Sólo hay que conectar la salida `so` del registro con la entrada `si`
 
 ([Ej-47-one-hot-LEDs-circular.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-47-one-hot-LEDs-circular.ice))  
@@ -1301,6 +1299,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 [![Click to see the youtube video](http://img.youtube.com/vi/6Fl3O2zjFJg/0.jpg)](https://www.youtube.com/watch?v=6Fl3O2zjFJg)  
 
 ## Contador módulo M y señales periódicas
+
+(DEBUG)  
 
 Los **contadores módulo M** se implementan muy fácilmente con la codificación one-hot: Sólo hay que realizar un **bucle espacial**, conectando su salida serie con la entrada serie, como hemos visto en el apartado anterior. Y ya está.
 
