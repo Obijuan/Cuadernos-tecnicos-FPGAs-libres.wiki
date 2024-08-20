@@ -574,6 +574,7 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 Haremos ahora un contador unario de 4 marcas que se incrementa cada segundo. Pero esta acción se repite indefinidamente. Cuando alcanza su valor máximo `1111` vuelve a comenzar
 
+([Ej-20-cont-rst-4-mark.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-20-cont-rst-4-mark.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Repeticion-03-Ej-20-cont-4-mark.png)  
 
 En este **video de Youtube** se muestra su funcionamiento:
