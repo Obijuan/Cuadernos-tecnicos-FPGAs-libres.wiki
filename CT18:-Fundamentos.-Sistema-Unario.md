@@ -1350,7 +1350,7 @@ En total, para representar el número 2000 necesitamos 4x10 = **40 Biestables**.
 
 Como partimos de una señal del sistema de 12Mhz, para obtener una **señal de 1Mhz** necesitamos construir un **divisor entre 12**:  12Mhz / 12 = 1Mhz
 
-El divisor entre 12 lo construimos con un **contador módulo 12**, para lo que necesitamos **12 Biestables**. Usamos un registro de desplazamiento a la izquierda de 12 bits, conectado formando un **bucle espacial**
+El **divisor entre 12** lo construimos con un **contador módulo 12**, para lo que necesitamos **12 Biestables**. Usamos un registro de desplazamiento a la izquierda de 12 bits, conectado formando un **bucle espacial**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-10-Ej-48-cto.png)  
 
