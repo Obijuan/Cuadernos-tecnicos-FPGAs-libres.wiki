@@ -827,8 +827,6 @@ En total necesitamos 4x9 = **36 marcas**. Es decir, que para representar el núm
 
 ## Reto de la señal de 1Hz
 
-(DEBUG)  
-
 El reto consiste en **generar una señal de 1Hz** para hacer **parpadear un LED**, a partir de la **señal de reloj del sistema**, que es de **12Mhz**. Para lograrlo necesitamos construir un **divisor** entre 12 millones, aplicado a la señal de reloj del sistema. Este divisor lo implementamos con un **contador módulo 12 millones**... para lo cual necesitamos **¡¡12 millones de Biestables D!!**
 
 **Esto es inviable**. Para solucionarlo utilizaremos **marcas con diferentes pesos**, como en el ábaco, e iremos **dividiendo las señales obtenidas**. Directamente podemos utilizar un ábaco decimal, pero usamos **filas con distintos números de marcas**, para hacer divisiones de distintos números
@@ -836,6 +834,8 @@ El reto consiste en **generar una señal de 1Hz** para hacer **parpadear un LED*
 Iremos resolviendo el reto paso a paso, usando varios circuitos intermedios, para medirlos y entender perfectamente lo que está sucediendo
 
 ### Ejemplo 30: Señal de 1Mhz
+
+(DEBUG)  
 
 Empezamos generando una señal de 1Mhz. Para ello basta con construir un divisor entre 12. Dado que la señal de reloj del sistema es de 12Mhz, al dividirlo entre 12 obtenemos una señal de 1Mhz
 
