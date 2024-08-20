@@ -439,10 +439,9 @@ Al observar su funcionamiento se aprecia que en realidad es una **barra de progr
 
 ## Ejemplo 12: Dos contadores unarios de 4 marcas con alineación izquierda y derecha
 
-(DEBUG)  
-
 En este ejemplo se tiene un **contador de 4 marcas** que se incrementa cada segundo. En los LEDs se muestran dos contadores: uno alineado a la izquierda y otro a la derecha. Para obtener la alineación a la derecha se utiliza el bloque **reversal**
 
+([Ej-12-cont-4-marks.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-12-cont-4-marks.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Contador-02-Ej-12-cto.png)  
 
 En este video de Youtube se muestra su funcionamiento:
@@ -450,6 +449,8 @@ En este video de Youtube se muestra su funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/GHxcvpzE4Yg/0.jpg)](https://www.youtube.com/watch?v=GHxcvpzE4Yg)  
 
 # Controladores
+
+(DEBUG)  
 
 Los **controladores** son la parte de los circuitos que genera las **micro-órdenes** (señales de control) para gobernar **el comportamiento** del circuito. Por ejemplo, si estamos diseñando un **transmisor serie**, necesitamos un controlador que **lleve la cuenta** de cuántos bits se han transmitido para saber cuándo se ha completado la transmisión, y detenerse. O en el caso de un **receptor serie**, es el controlador el que **cuenta** los bits recibidos para determinar cuándo se ha recibido el dato completo, y devolverlo por su salida
 
