@@ -1117,6 +1117,7 @@ En este ejemplo se utiliza un **contador unario** de **7 marcas** que se increme
 
 Este es el circuito:
 
+([Ej-43-encoder-7-3.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-43-encoder-7-3.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Encoder-02-Ej-43-cto.png)  
 
 En esta imagen los vemos en acción. En los LEDs de la derecha (rojos) vemos el número `11111` (Alineación derecha) y en los LEDs verdes vemos el número binario: `101`. Es el número 5 en decimal
