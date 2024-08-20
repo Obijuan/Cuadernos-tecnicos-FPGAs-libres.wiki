@@ -1097,13 +1097,13 @@ Cuando usamos números unarios de 1 ó 2 marcas, no hay ahorro si usamos el sist
 | 16384  |  16384-32767  | 15           | 16369-32752  |
 | 32768  |  32768-65535  | 16           | 32752-65519  |
 
-(DEBUG)  
-
 Dado que usamos **biestables** para implementar las marcas y los bits, la columna de ahorra nos da intuición sobre los recursos que nos ahorramos usando un sistema u otro. Hasta el 15 el ahorro es limitado. Es mejor el binario pero tampoco se consumen tantos recursos. Pero por ejemplo para el número 1024 el ahorro es aproximadamente de 1000 biestables!!! En este caso No es que ahorremos, es que 1000 biestables son demasiados...
 
 Para realizar las conversiones vamos a utilizar los bloques **encoder-u** y **decoder-u** de la [colección iceUnary](https://github.com/FPGAwars/iceUnary)  
 
 ## Codificador unario
+
+(DEBUG)  
 
 El **codificador unario** recibe por su entrada un **número unario** de `n` marcas y genera por su salida un **número binario** de `m` bits. Es un codificador porque **reduce** el número de bits de la entrada (o en el caso peor los iguala). Pasa de más bits a menos bits, pero el número es el mismo
 
