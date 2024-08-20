@@ -647,7 +647,7 @@ Como ahora NO tenemos en cuenta el 0, para que sea un contador módulo 4 necesit
 ([Ej-24-cont-modulo-4.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-24-cont-modulo-4.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Contador-M-02-Ej-24.png)  
 
-Para la implementación del contador unario de 4 marcas se utiliza un registo de desplazmiento a la derecha, pero **inicializado** con el valor `1`. Como estamos usando un unario con alineación a la izquierda, el valor para la inicialización es: `'b1000`
+Para la implementación del contador unario de 4 marcas se utiliza un **registo de desplazmiento a la derecha**, pero **inicializado** con el valor `1`. Como estamos usando un unario con alineación a la izquierda, el valor para la inicialización es: `'b1000`
 
 En este **video de Youtube** se muestra su funcionamiento:
 
