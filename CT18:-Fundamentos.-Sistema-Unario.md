@@ -870,8 +870,6 @@ Vemos que efectivamente la señal obtenida es de **100Khz**, y cada periodo dura
 
 ### Ejemplo 32: Señal de 10Khz
 
-(DEBUG)  
-
 Añadimos una nueva fila en el ábaco (`fila 3`), con 9 marcas para **dividir entre 10** la señal de 100Khz de la fila anterior, obteniendo la **señal de 10Khz**. La fila 3 es similar a la 2 (copy & paste), cambiando los nombres de las etiquetas
 
 ([Ej-32-senal-10Khz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-32-senal-10Khz.ice))  
@@ -881,9 +879,11 @@ Lo medimos con el analizador lógico **icerok**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-18-Ej-32-medicion.png)  
 
-Y comprobamos que efectivamente la señal es de 10Khz
+Y comprobamos que efectivamente la señal es de **10Khz**
 
 ### Ejemplo 33: Señal de 1Khz
+
+(DEBUG)  
 
 Añadimos la **fila 4**, con 9 marcas para dividir entre 10 la señal de 10Khz de la fila anterior, obteniendo la señal de 1Khz. La fila 4 es similar a la 3 (copy & paste), cambiando los nombres de las etiquetas
 
