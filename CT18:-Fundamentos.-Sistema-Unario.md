@@ -385,8 +385,6 @@ En este **video de youtube** vemos el funcionamiento:
 
 ## Ejemplo 8: Contador unario de 2 marcas
 
-(DEBUG)  
-
 Ampliamos el contador anterior para utilizar un número unario de **2 marcas**. El contador empieza en 0 y cuenta `1` y `11`. Al llegar a su valor máximo ya no se incrementa más. El evento que contamos es, igual que en el ejemplo anterior, la pulsación del botón `SW1`
 
 Si nos fijamos en cómo se hace la cuenta unaria, esta **operación de incremento** en una unidad no es más que poner a `1` el siguiente biestable. Es decir, que basta con **añadir un biestable D** por la derecha al contador de 1 marca, conectado al biestable anterior. Un **contador de 2 marcas** lo constuimos **conectando en cascada 2 biestables D**. El biestable de la izquierda lo conectamos a la marca constante `1`
@@ -401,6 +399,8 @@ En este vídeo de Youtube lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/C2-Q8XJJUSE/0.jpg)](https://www.youtube.com/watch?v=C2-Q8XJJUSE)  
 
 ## Ejemplo 9: Contador unario de 3 marcas
+
+(DEBUG)  
 
 En vez de utilizar **biestables D discretos encadenados**, los circuitos se simplifican si utilizamos los **registros de desplazamiento** a la derecha (SR) de la colección [iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki)
 
