@@ -771,13 +771,13 @@ En esta otra figura se muestra la cuenta desde el 10 hasta el 20, y comprobamos 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-04.svg)  
 
-(DEBUG)  
-
 El **valor máximo** de este ábaco es de **99**. Pero como se incluye el 0, en total puede representar **100** números (del 0 al 99).  Aquí es donde vemos cómo las limitaciones se han reducido. Antes necesitaríamos 99 marcas para representar este número en Unario. Con el ábaco optimizado **sólo necesitamos 18**. ¡Nos hemos ahorrado 81 marcas!
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-05.svg)  
 
 ### Ejemplo 28: Contador manual módulo 10
+
+(DEBUG)  
 
 Comenzamos implementando la **primera fila** del ábaco decimal optimizado: **las unidades**. Colocamos **9 Biestables** y construimos un **contador unario módulo 10**, que se incrementa cada vez que apretamos el pulsador `SW1`. El resultado se muestra en **9 LEDs**, conectados a los pines de D8 a D0
 
