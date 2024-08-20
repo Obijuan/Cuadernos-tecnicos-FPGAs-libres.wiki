@@ -802,8 +802,6 @@ En este **vídeo de Youtube** vemos el funcionamiento:
  
 ### Ejemplo 29: Contador módulo 100. Cuenta de 10 segundos
 
-(DEBUG)  
-
 Ahora implementamos **las decenas**. Utilizamos un **registro de desplazamiento a la derecha de 9 biestables**, que se desplaza cada vez que se incrementa 10 veces (decenas). La señal `inc10` se usa para incrementar las decenas y para poner a 0 las unidades. Las decenas las mostramos en 9 LEDs: Los LEDs verdes del 0 al 7 y usamos el LED D13 de la placa de 6 LEDs
 
 En vez de manualmente, las unidades se incrementan cada 100ms, por lo que las decenas se activan cada 10x100ms = 1 segundo. Este es el circuito:
@@ -820,6 +818,8 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/poKl-eUTEDw/0.jpg)](https://www.youtube.com/watch?v=poKl-eUTEDw)  
 
 ## Reto del número 2000
+
+(DEBUG)  
 
 Ya estamos listos para responder al reto planteado en los apartado anteriores... En el sistema Unario, **¿Cómo podemos representar el número 2000?**. Si usamos el sistema unario puro, necesitamos 2000 marcas (2000 biestables). Esto es totalmente inviable. Por ello hay que utilizar el sistema del ábaco. Necesitamos **4 filas de 9 marcas**: **unidades** (x1), **decenas** (x10), **centenas** (x100) y **unidades de millar** (x1000)
 
