@@ -777,8 +777,6 @@ El **valor máximo** de este ábaco es de **99**. Pero como se incluye el 0, en 
 
 ### Ejemplo 28: Contador manual módulo 10
 
-(DEBUG)  
-
 Comenzamos implementando la **primera fila** del ábaco decimal optimizado: **las unidades**. Colocamos **9 Biestables** y construimos un **contador unario módulo 10**, que se incrementa cada vez que apretamos el pulsador `SW1`. El resultado se muestra en **9 LEDs**, conectados a los pines de D8 a D0
 
 ([Ej-28-abaco-cont-M10.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-28-abaco-cont-M10.ice))  
@@ -803,6 +801,8 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/FAxzU4hi5qE/0.jpg)](https://www.youtube.com/watch?v=FAxzU4hi5qE)  
  
 ### Ejemplo 29: Contador módulo 100. Cuenta de 10 segundos
+
+(DEBUG)  
 
 Ahora implementamos las decenas. Utilizamos un registro de desplazamiento a la derecha de **9 biestables**, que se desplaza cada vez que se incrementa 10 veces (decenas). La señal `inc10` se usa para incrementar las decenas y para poner a 0 las unidades. Las decenas las mostramos en 9 LEDs: Los LEDs verdes del 0 al 7 y usamos el LED D13 de la placa de 6 LEDs
 
