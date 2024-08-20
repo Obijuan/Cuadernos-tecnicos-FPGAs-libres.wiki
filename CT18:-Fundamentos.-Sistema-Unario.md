@@ -450,8 +450,6 @@ En este video de Youtube se muestra su funcionamiento:
 
 # Controladores
 
-(DEBUG)  
-
 Los **controladores** son la parte de los circuitos que genera las **micro-órdenes** (señales de control) para gobernar **el comportamiento** del circuito. Por ejemplo, si estamos diseñando un **transmisor serie**, necesitamos un controlador que **lleve la cuenta** de cuántos bits se han transmitido para saber cuándo se ha completado la transmisión, y detenerse. O en el caso de un **receptor serie**, es el controlador el que **cuenta** los bits recibidos para determinar cuándo se ha recibido el dato completo, y devolverlo por su salida
 
 En general, los **controladores** los divimos en **dos tipos**, según **cuándo se realiza la acción de control**:
@@ -460,9 +458,13 @@ En general, los **controladores** los divimos en **dos tipos**, según **cuándo
 
 Ambos tipos de controladores se realizan muy fácilmente usando los **contadores unarios** que ya conocemos
 
-En los ejemplos de las siguientes secciones, la **acción a disparar** es la **secuencia del coche fantástico** (Knight Rider) en los LEDs
+(DEBUG)  
 
 (TODO): Dibujo o animación mostrando la idea: Contador + disparo
+
+En los ejemplos de las siguientes secciones, la **acción a disparar** es la **secuencia del coche fantástico** (Knight Rider) en los LEDs
+
+
 
 ## Ejemplo 13: Acción a disparar: Coche fantástico
 
