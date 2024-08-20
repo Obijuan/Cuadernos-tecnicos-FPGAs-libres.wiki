@@ -360,15 +360,13 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 # Contando
 
-(DEBUG)  
-
-En la base de los circuitos digitales está la **propiedad de contar**. Esto nos permite **contar eventos discretos**,como la pulsación de botones, activaciones de sensores, número de repeticiones (bucles) a realizar... Y también nos permite **contar eventos de tiempo**, con los que adquirimos la capacidad de medir el tiempo (cronometrar)
+El **sistema unario** nos permite construir muy fácilmente **contadores**, que dotan a nuestros circuitos digitales de la **propiedad de contar**. Con esta nueva habilidad podemos **contar eventos discretos**, como la pulsación de botones, activaciones de sensores, número de repeticiones (bucles) a realizar... Y también nos permite **contar eventos de tiempo**, con los que adquirimos la capacidad de **medir el tiempo** (cronometrar)
 
 Vamos a construir los circuitos más básicos para contar, utilizando el **sistema unario**
 
-TODO: Fundamentos... explicar cómo se construyen los contadores unarios
-
 ## Ejemplo 7: Contador unario de 1 marca
+
+(DEBUG)  
 
 Empezamos por el **contador mínimo**: uno que sólo cuenta hasta 1. Utilizaremos el pulsador `SW1` para generar el evento discreto de *contar*
 
