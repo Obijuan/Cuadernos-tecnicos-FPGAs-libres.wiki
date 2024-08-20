@@ -894,21 +894,21 @@ Lo medimos con el analizador lógico **icerok**:
 
 ### Cálculo para obtener la señal de 1Hz
 
-(DEBUG)  
-
 Podríamos seguir haciendo ejemplos para generar el resto de señales y medirlas, pero mejor pasamos a la **solución final**. En vez de hacer un divisor entre 12 millones, lo haremos de la mitad: **6 millones**, y esta señal resultalte la pasamos por un **biestable T** para generar la **señal final de 1Hz** con **ciclo de trabajo del 50%**: medio segundo el LED encendido, y medio segundo apagado
 
 Para obtener esta señal final utilizamos estos divisores: **12**, **5x10** y **5**. Los ponemos en forma de **ábaco**. Usamos un **ábaco optimizado**, con diferentes números de cuentas. Por ello estas cantidades son **11**, **5x9** y **4**
 
-([Ej-34-senal-1Hz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-34-senal-1Hz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-21-Ej-34-calculo.svg)  
 
 Se cumple que `6_000_000 = 12 * 10 * 10 * 10 * 10 * 10 * 5`
 
 ### Ejemplo 34: Señal de 1Hz
 
+(DEBUG)  
+
 Implementamos el ábaco mostrado en la sección anterior. Las filas de la **2** a la **6** son iguales (copy & paste): Son **divisores entre 10**, para lo que se usan **registro de desplazamiento a la derecha** con reset de **9 bits**. La `fila 1` es un **divisor entre 12**, implementado con **registros de desplazamiento del sistema**. La `fila 7` es un **divisor entre 5** (en vez de 10) para obtener la señal final de 2Hz. Se trata de una **señal periódica normalizada**, que la pasamos por un **biestble T** para obtener la **señal final de 1Hz**: `fila7`
 
+([Ej-34-senal-1Hz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-34-senal-1Hz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-22-Ej-35-cto.png)  
 
 El analizador lógico interno **icerok** del sistema toma muestras de las señales a la **velocidad de 12Mhz**. Como la memoria máxima interna en la Alhambra II es de 16Kb, sólo nos da para almacenar hasta **1.3ms**. Señales con duraciones mayores a ese tiempo **NO SE PUEDEN MEDIR**
