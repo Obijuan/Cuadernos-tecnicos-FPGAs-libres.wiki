@@ -745,8 +745,6 @@ Observamos que en total hay **11 valores**, del 0 al 10. Esto lo utilizaremos m�
 
 ### Ábaco de unidades y decenas
 
-(DEBUG)  
-
 Ahora añadimos a nuestro ábaco una **segunda fila**, con **10 cuentas**, donde cada cuenta vale 10: es decir, representan las **decenas**.
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-02-2.svg)  
@@ -760,6 +758,8 @@ En estos ábacos vemos que hay algunos números que se pueden **representar** de
 Cuando se usan estos ábacos físicos, cada vez que hay 10 cuentas de unidades en la izquierda, se llevan a la derecha y se incrementan las decenas. De manera que el **número 10**, lo **representaremos siempre** con **0 unidades** y **1 decena**. El 20 con 0 unidades y 2 decenas. Más adelante eliminaremos esta redundancia para crear ábacos más optimizados y que sean más fáciles de implementar electrónicamente
 
 ## Ábaco decimal optimizado
+
+(DEBUG)  
 
 Antes de seguir construyendo el ábaco, aprovechamos para **optimizarlo**. Hemos visto que hay **números redundantes**: se pueden representar mediante 2 configuraciones de cuentas diferentes. Esto NO representa un problema cuando estamos usando el ábaco físico, PERO si eliminamos esta redundancia los circuios se simplifican
 
