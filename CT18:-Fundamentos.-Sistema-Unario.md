@@ -1272,7 +1272,6 @@ Si la partícula sale fuera de los LEDs, se pierde. En ese caso hay que apretar 
 
 ## Tablero de juego y bucles espaciales
 
-(DEBUG)  
 
 Imaginemos que tenemos un **tablero de juego** muy sencillo, en el que sólo hay **8 casillas** situadas horizontalmente. En el juego sólo hay **un jugador**, que tiene sólo **una ficha**. Esta ficha, en un momento dado, sólo puede estar en una de las casillas. Este tipo de situaciones se codifican fácilmente usando one-hot 
 
@@ -1280,7 +1279,9 @@ Imaginemos que tenemos un **tablero de juego** muy sencillo, en el que sólo hay
 
 De hecho, esto es equivalente a la posición de la partícula que hemos visto en el apartado anterior
 
-Las casillas del tablero se implementan con **biestables D** conectados en **cascada**, y la ficha es un `1` que se desplaza por estos biestables-casillas. Nada nos impide conectar la casilla de la izquierda con la de la derecha, formando un **bucle espacial**. La consecuencia de esto es que la ficha o partícula ahora desplazarán **indefinidamente** por este tablero. Al llegar a la izquierda vuelve a aparecer por la derecha
+(DEBUG)  
+
+Las casillas del tablero se implementan con **biestables D** conectados en **cascada**, y la ficha es un `1` que se desplaza por estos biestables-casillas. Nada nos impide conectar la casilla de la izquierda con la de la derecha, formando un **bucle espacial**. La consecuencia de esto es que la ficha o partícula ahora se desplazará **indefinidamente** por este tablero. Al llegar a la izquierda vuelve a aparecer por la derecha
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-04-bucle-espacial.svg)  
 
