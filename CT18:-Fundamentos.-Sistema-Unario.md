@@ -1365,6 +1365,7 @@ Lo medimos y obtenemos el mismo resultado que con el ábaco unario, como era de 
 Para generar una **señal de 100Khz** a partir de 12Mhz hay que dividir entre 12 y 10. El cálculo es el siguiente: 12Mhz = 12 * 10 * 100Khz  
 Construimos un ábaco que tiene **12 biestables** en las unidades y **10** en las "decenas"
 
+([Ej-49-one-hot-100Khz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-49-one-hot-100Khz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-11-Ej-49-cto.png)  
 
 Hay que conectar los dos contadores módulo M en serie. Al usar one-hot, la construcción del ábaco es más sencilla. No hay que usar registros de desplazamiento con reset ni ninguna puerta lógica
