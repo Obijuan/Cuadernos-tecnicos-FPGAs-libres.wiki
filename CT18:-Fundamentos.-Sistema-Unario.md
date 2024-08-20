@@ -663,7 +663,7 @@ En el [Cuaderno técnico 13: Señales periódicas y temporización](https://gith
 
 Empezamos por generar **la señal más rápida posible**: una que tiene de **periodo 2 ciclos de reloj del sistema**. Por ello necesitamos un **contador módulo 2** (unario), que tiene 2 estados. La salida del biestable de la derecha es la señal a generar
 
-La señal generada es como se muestra en esta figura
+La **señal generada** es como se muestra en esta figura
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Periodica-01-T2.svg)  
 
