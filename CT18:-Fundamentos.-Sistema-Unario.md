@@ -835,8 +835,6 @@ Iremos resolviendo el reto paso a paso, usando varios circuitos intermedios, par
 
 ### Ejemplo 30: Señal de 1Mhz
 
-(DEBUG)  
-
 Empezamos generando una **señal de 1Mhz**. Para ello basta con construir un **divisor entre 12**. Dado que la señal de reloj del sistema es de 12Mhz, al dividirlo entre 12 obtenemos una **señal de 1Mhz**
 
 El divisor entre 12 lo implementamos con un **contador unario módulo 12**. Pero utilizaremos un **ábaco optimizado**, por lo que sólo necesitamos **11 marcas** (11 marcas + 0 = 12 estados). Este es el circuito:
@@ -851,6 +849,8 @@ La señal `fila1` es la que se activa cuando se ha completado la fila 1 del ába
 Observamos que efectivamente la señal `fila1` **dura 12 ciclos de reloj**, que se corresponde con una señal de **frecuencia 1Mhz** (Periodo de 1µs)
 
 ### Ejemplo 31: Señal de 100Khz
+
+(DEBUG)  
 
 Seguimos con nuestro viaje a la generación de la señal de 1 Hz. Ya tenemos una de 1Mhz. El siguiente paso es **dividirlo** entre 10 para obtener una señal de 100Khz. Así, lo que tenemos son **dos divisores encadenados**. Partimos de una señal de 12Mhz  y la dividimos entre 12 y luego entre 10. Matemáticamente escribimos: F/12/10 = F * 1/12 * 1/10 = F * 1 / 120. Es decir, que al encadenar los divisores obtenemos un nuevo divisor que realiza una división igual al producto de las divisiones. En nuestro caso es una división entre **120**
 
