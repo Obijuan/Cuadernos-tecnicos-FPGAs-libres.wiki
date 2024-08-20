@@ -1047,8 +1047,6 @@ Otro opción para implementar las operaciones de incremento y decremento es util
 
 #### Ejemplo 41: Contadores ascendente y descendente  
 
-(DEBUG)  
-
 Repetimos el ejemplo anterior (40): dos contadores independientes, uno ascendente y otro descendente, pero usando registros de desplazamiento
 
 ([Ej-41-incdec-seq2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-41-incdec-seq2.ice))  
@@ -1059,6 +1057,8 @@ El funcionamiento es exactamente el mismo que el apartado anterior. El vídeo es
 [![Click to see the youtube video](http://img.youtube.com/vi/0Bv45WAjh0c/0.jpg)](https://www.youtube.com/watch?v=0Bv45WAjh0c)  
 
 #### Ejemplo 42: Contador con incremento/decremento manual
+
+(DEBUG)  
 
 En este ejemplo implementamos un contador unario de 14 marcas, con incremento/decremento manual usando los botones `SW1` y `SW2`. Lo que se simula es un controlador de volumen (o una barra de progreso), que se controla con los pulsadores
 
