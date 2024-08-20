@@ -727,7 +727,7 @@ Estudiaremos el funcionamiento de estos ábacos, paso a paso, para **replicar su
 
 (DEBUG)  
 
-Estos son los ábacos típicos. Constan de varias filas. En cada fila hay **10 cuentas**. La primera fila son las **unidades**, la segunda las **decenas**, la tercera las **centenas**...
+Los **ábacos decimales** son los **típicos**. Constan de varias filas. En cada fila hay **10 cuentas**. La primera fila son las **unidades**, la segunda las **decenas**, la tercera las **centenas**...
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-00.jpg)  
 
