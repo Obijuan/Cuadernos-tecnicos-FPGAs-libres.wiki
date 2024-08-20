@@ -959,11 +959,12 @@ En este **vídeo de Youtube** lo vemos en funcionamiento. Por defecto se muestra
 
 ## Ejemplo 37: Tabla de tres filas
 
-(DEBUG)  
-
 Usamos ahora un **número unario de 2 marcas** para direccionar una **tabla de 3 filas**. No podemos usar un multiplexor 4-1 porque por su entrada hay que introducir un número binario de 2 bits... que es diferente al unario de 2 marcas. La manera de **implementar tablas de más de 2 filas** es usando **multiplexores 2-1 en cascada**
 
+([Ej-37-tabla-filasx3.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-37-tabla-filasx3.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Tablas-04-Ej37-cto.png)  
+
+(DEBUG)  
 
 En estas estructuras la prioridad siempre está en la derecha. A medida que el número unario crece, se van sacando por los LEDs la constante de más a la derecha
 
