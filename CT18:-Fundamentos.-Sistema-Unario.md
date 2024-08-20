@@ -486,6 +486,7 @@ Estos controladores los implementaremos utilizando un **contador unario de `n` m
 
 En este ejemplo se ejecuta la secuencia del coche fantáscico cuando se aprieta el pulsador `SW1` una vez. Para que el controlador lleva la cuenta utilizamos un **contador unario de 1 marca**: Un biestable D con su entrada de datos conectada a `1`. La salida de este biestable es la señal que **arranca** la secuencia en los LEDs
 
+([Ej-14-active-1-pulsacion.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-14-active-1-pulsacion.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Controlador-02-Ej-14-cto.png)  
 
 En este **video de Youtube** se muestra su funcionamiento:
