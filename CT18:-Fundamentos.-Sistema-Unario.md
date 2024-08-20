@@ -627,7 +627,7 @@ En realidad lo que hemos hecho en el apartado anterior de **Repeticiones** son C
 
 (DEBUG)  
 
-En este ejemplo se muestra un **contador módulo 4 de 3 marcas** en los LEDs, que realiza la cuenta 0 (sin marca), `1`,  `11`, `111` y vuelve a comenzar. Cambia de estado cad segundo
+En este ejemplo se muestra un **contador módulo 4 de 3 marcas** en los LEDs, que realiza la cuenta 0 (sin marca), `1`,  `11`, `111` y vuelve a comenzar. Cambia de estado cada segundo
 
 Como tenemos en cuenta el 0, **sólo necesitamos 3 marcas** para que sea **módulo 4**
 
