@@ -898,8 +898,9 @@ Lo medimos con el analizador lógico **icerok**:
 
 Podríamos seguir haciendo ejemplos para generar el resto de señales y medirlas, pero mejor pasamos a la **solución final**. En vez de hacer un divisor entre 12 millones, lo haremos de la mitad: **6 millones**, y esta señal resultalte la pasamos por un **biestable T** para generar la **señal final de 1Hz** con **ciclo de trabajo del 50%**: medio segundo el LED encendido, y medio segundo apagado
 
-Para obtener esta señal final utilizamos estos divisores: **12**, **5x10** y **5**. Los ponemos en forma de **ábaco**. Usamos un **ábaco optimizado**, con diferentes números de cuentas. Por ello estas cantidades son 11, 5*9 y 4
+Para obtener esta señal final utilizamos estos divisores: **12**, **5x10** y **5**. Los ponemos en forma de **ábaco**. Usamos un **ábaco optimizado**, con diferentes números de cuentas. Por ello estas cantidades son **11**, **5x9** y **4**
 
+([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-34-senal-1Hz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-21-Ej-34-calculo.svg)  
 
 Se cumple que `6_000_000 = 12 * 10 * 10 * 10 * 10 * 10 * 5`
