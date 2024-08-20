@@ -990,7 +990,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 (DEBUG)  
 
-El sistema unario es **muy básic** PERO tiene la misma potencia que el sistema decimal. Es decir, que con él podemos realizar CUALQUIER OPERACIÓN ARITMÉTICA. Hemos visto que tiene limitaciones para trabajar con números grandes, pero aquí estamos interesados en los fundamentos
+El sistema unario es **muy básic** PERO tiene la **misma potencia** que el sistema decimal. Es decir, que con él podemos realizar CUALQUIER OPERACIÓN ARITMÉTICA. Hemos visto que tiene limitaciones para trabajar con números grandes, pero aquí estamos interesados en los fundamentos
 
 De todas las operaciones, sólo veremos las dos más básicas: **Incrementos** y **decrementos** en la cantidad de **1 unidad**. Es decir, veremos las operaciones de **sumar 1** y **restar 1**. El resto de operaciones lo dejamos para futuros cuadernos técnicos sobre los fundamentos de la electróncia
 
