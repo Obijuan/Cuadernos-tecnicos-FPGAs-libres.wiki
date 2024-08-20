@@ -819,8 +819,6 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 ## Reto del número 2000
 
-(DEBUG)  
-
 Ya estamos listos para responder al reto planteado en los apartado anteriores... En el sistema Unario, **¿Cómo podemos representar el número 2000?**. Si usamos el sistema unario puro, necesitamos 2000 marcas (2000 biestables). Esto es totalmente inviable. Por ello hay que utilizar el sistema del ábaco. Necesitamos **4 filas de 9 marcas**: **unidades** (x1), **decenas** (x10), **centenas** (x100) y **unidades de millar** (x1000)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-12-filas-4.svg)  
@@ -828,6 +826,8 @@ Ya estamos listos para responder al reto planteado en los apartado anteriores...
 En total necesitamos 4x9 = **36 marcas**. Es decir, que para representar el número 2000 necesitamos **36 Biestables D**. Hemos pasado de 2000 a 36!! Un ahorro muy considerable. Aunque este número todavía se puede obtimizar mucho más, usando el sistema binario natural, ahora ya sí es viable, y se pueden implementar circuitos que manejen estas cantidades
 
 ## Reto de la señal de 1Hz
+
+(DEBUG)  
 
 El reto consiste en **generar una señal de 1Hz** para hacer **parpadear un LED**, a partir de la **señal de reloj del sistema**, que es de **12Mhz**. Para lograrlo necesitamos construir un **divisor** entre 12 millones, aplicado a la señal de reloj del sistema. Este divisor lo implementamos con un **contador módulo 12 millones**... para lo cual necesitamos **¡¡12 millones de Biestables D!!**
 
