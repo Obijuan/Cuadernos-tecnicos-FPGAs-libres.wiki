@@ -725,8 +725,6 @@ Estudiaremos el funcionamiento de estos ábacos, paso a paso, para **replicar su
 
 ## Ábaco decimal
 
-(DEBUG)  
-
 Los **ábacos decimales** son los **típicos**. Constan de varias filas. En cada fila hay **10 cuentas**. La primera fila son las **unidades**, la segunda las **decenas**, la tercera las **centenas**...
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-00.jpg)  
@@ -734,6 +732,8 @@ Los **ábacos decimales** son los **típicos**. Constan de varias filas. En cada
 Utilizaremos el sistema unario con **alineación a la izquierda**. Las cuentas que están en la derecha es como si NO existiesen. Para entender su funcionamiento iremos construyéndolo poco a poco
 
 ### Ábaco de unidades
+
+(DEBUG)  
 
 Comenzamos con un **ábaco decimal de unidades**. Está formado por **una única fila** que tiene **10 cuentas**, lo que nos permite contar desde el 0 hasta el 10. En nuestros diagramas estas cuentas las dibujaremos en color verde (🟢️): 
 
