@@ -717,8 +717,6 @@ Necesitamos otra manera **más potente** de **codificar los números**, que prec
 
 # Ábaco
 
-(DEBUG)  
-
 En el **sistema unario** todas las marcas **valen la unidad**, por lo que si queremos representar por ejemplo el número 2000, ¡¡necesitamos colocar dos mil marcas!!
 
 Para solventar las **limitaciones**, el siguiente paso es **agrupar las marcas** en grupos que tengan diferentes valores. Estos valores pueden ser los que nosotros queramos, pero típicamente usamos el **sistema decimal**, por lo que agrupamos en **grupos de 10** (decenas, centenas, unidades de millar...). Así es como se disponen en los dispositivos mecánicos denominados **ábacos**
@@ -726,6 +724,8 @@ Para solventar las **limitaciones**, el siguiente paso es **agrupar las marcas**
 Estudiaremos el funcionamiento de estos ábacos, paso a paso, para **replicar su comportamiento electrónicamente**
 
 ## Ábaco decimal
+
+(DEBUG)  
 
 Estos son los ábacos típicos. Constan de varias filas. En cada fila hay **10 cuentas**. La primera fila son las **unidades**, la segunda las **decenas**, la tercera las **centenas**...
 
