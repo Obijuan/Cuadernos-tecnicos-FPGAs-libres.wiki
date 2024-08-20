@@ -980,6 +980,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 Ahora implementamos una **tabla de cinco filas**, con 5 valores unarios de 8 marcas: 0, 🟢️🟢️🟢️️️,  🟢️🟢️🟢️️️🟢️🟢️, 🟢️🟢️🟢️️️🟢️🟢️🟢️️️, 🟢️🟢️🟢️🟢️🟢️️️🟢️🟢️🟢️️️  
 Se utiliza un **contador unario módulo 5**, que tiene **4 marcas**. Este contador se incrementa automáticamente cada segundo. Su valor se muestra en los LEDs verdes y se usa para **direccionar la tabla**
 
+([Ej-38-tabla-filasx5.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-38-tabla-filasx5.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Tablas-05-Ej38-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento
