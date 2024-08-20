@@ -759,8 +759,6 @@ Cuando se usan estos ábacos físicos, cada vez que hay 10 cuentas de unidades e
 
 ## Ábaco decimal optimizado
 
-(DEBUG)  
-
 Antes de seguir construyendo el ábaco, aprovechamos para **optimizarlo**. Hemos visto que hay **números redundantes**: se pueden representar mediante 2 configuraciones de cuentas diferentes. Esto NO representa un problema cuando estamos usando el ábaco físico, PERO si eliminamos esta redundancia **los circuios se simplifican**
 
 En el **ábaco decimal optimizado** utilizamos en cada fila **9 cuentas**. El sistema sigue siendo decimal (base 10), ya que en total en cada fila hay 10 estados: el 0 (ninguna marca) hasta el 9 (9 marcas en la izquierda)
@@ -769,7 +767,9 @@ En esta figura se muestra la cuenta desde el 0 hasta el 10, y se puede ver cómo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-03.svg)  
 
-En esta otra figura se muestra la cuenta desde el 10 hasta el 20, y comprobamos también cómo el 20 ya NO es redundante
+En esta otra figura se muestra la cuenta desde el 10 hasta el 20, y comprobamos también cómo el 20 **ya NO es redundante**
+
+(DEBUG)  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-04.svg)  
 
