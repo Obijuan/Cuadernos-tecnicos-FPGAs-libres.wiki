@@ -1142,6 +1142,7 @@ En este ejemplo se utiliza un **contador unario** de **7 marcas** que se increme
 
 Este es el circuito:
 
+([Ej-44-decoder-4-15.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-44-decoder-4-15.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Decoder-02-Ej-44-cto.png)  
 
 En esta imagen los vemos en acción. En los LEDs Verdes vemos el número binario `1010` (Alineación derecha) y en los LEDs rojos vemos el número unario: `1111111111`. Es el número 10 en decimal
