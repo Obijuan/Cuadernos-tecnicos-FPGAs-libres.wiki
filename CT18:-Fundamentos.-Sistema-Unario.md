@@ -366,8 +366,6 @@ Vamos a construir los circuitos más básicos para contar, utilizando el **siste
 
 ## Ejemplo 7: Contador unario de 1 marca
 
-(DEBUG)  
-
 Empezamos por el **contador mínimo**: uno que sólo cuenta hasta 1. Utilizaremos el pulsador `SW1` para generar el evento discreto de *contar*
 
 Este contador lo implementamos en **unario**, usando **una única marca variable**. Por ello utilizamos un registro de 1 bit: el **biestable D**
@@ -386,6 +384,8 @@ En este **video de youtube** vemos el funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/wAhVbtIXtl4/0.jpg)](https://www.youtube.com/watch?v=wAhVbtIXtl4)  
 
 ## Ejemplo 8: Contador unario de 2 marcas
+
+(DEBUG)  
 
 Ampliamos el contador anterior para utilizar un número unario de 2 marcas. El contador empieza en 0 y cuenta `1` y `11`. Al llegar a su valor máximo ya no se incrementa más. El evento que contamos es, igual que en el ejemplo anterior, la pulsación del botón `SW1`
 
