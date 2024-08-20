@@ -929,8 +929,6 @@ Los **valores almacenados** en la tabla pueden ser **cualesquiera**, en la codif
 
 ## Ejemplo 35: Tabla de una única fila
 
-(DEBUG)  
-
 Empezamos por la tabla más sencilla: una que sólo tiene una única fila. La denotaremos como **la fila 0**
 
 | Fila | Valor |
@@ -947,6 +945,8 @@ Y este es el resultado. El número está alineado a la derecha:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Tablas-02-Ej35-escenario.png)  
 
 ## Ejemplo 36: Tabla de dos filas
+
+(DEBUG)  
 
 Vamos a implementar ahora una **tabla de 2 elementos**, situados en la **fila 0** y la **fila 1**. Almacenamos los números unarios 🟢️🟢️🟢️ y 🟢️🟢️🟢️🟢️🟢️🟢️, de 8 marcas. Utilizamos un **Multiplexor 2-1** de 8 bits. Por cada una de sus entradas se introducen las constantes a almacenar. Podríamos usar el bloque ku como en el ejemplo anterior, pero en este caso vamos a utilizar la constante genérica de 8 bits (para enfatizar la idea de que esta tabla puede contener cualquier tipo de número, y no sólo unarios)
 
