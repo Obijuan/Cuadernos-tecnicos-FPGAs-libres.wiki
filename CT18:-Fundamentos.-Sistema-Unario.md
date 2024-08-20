@@ -517,11 +517,11 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 ## Control por tiempo
 
-(DEBUG)  
-
 En estos controladores la **acción** se dispara cuando **transcurre un cierto tiempo**. Para ello el controlador debe llevar la **cuenta del tiempo** transcurrido. En readlidad, estos controladores son exactamente iguales que los controlados por eventos. La diferencia es que los eventos que se cuentan representan tiempo.
 
-Por ejemplo, si queremos disparar una acción transcurridos 4 segundos, necesitamos un componente que genere eventos de tiempo (tics) cada segundo, y usamos un contador unario de 4 marcas para contar estos segundos
+(DEBUG)  
+
+Por ejemplo, si queremos disparar una acción transcurridos 4 segundos, necesitamos un componente que genere eventos de tiempo (tics) cada segundo, y usamos un **contador unario de 4 marcas** para contar estos segundos
 
 Por ello, todo lo aprendido hasta ahora nos sirve para construir **controladores por tiempo**
 
