@@ -1071,15 +1071,15 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 # Conversiones entre Unario y Binario
 
-(DEBUG)  
-
 El **sistema unario** es muy útil para entender los fundamentos de la electrónica digitial, y así poder diseñar circuitos sin tener muchos conocimientos. ¡El sistema unario es muy intuitivo!
 
 Pero como vimos en la parte de limitaciones, **SOLO** nos vale para números relativamente pequeños. Si queremos trabajar con números más grandes, o hacer circuito más óptimizados, lo que se usa es el **sistema binario natural**
 
 Muchas veces podemos tener **lo mejor de ambos mundos**. Usar el **sistema unario** en contraladores, para que sean más sencillos de hacer y mantener, pero usar el **sistema binario** en otras partes del circuito. Por ello necesitamos realizar conversiones entre ambos. La **conversión de unario a binario** la denominamos **codificación**, mientras que el proceso inverso, de **binario a unario**, lo llamamos **decodificación**
  
-Cuando usamos números unarios de 1 ó 2 marcas, no hay ahorro si usamos el sistema binario: necesitamos los mismos bits (bit = marcar en este caso). Pero a partir de **3 marcas** empieza **el ahorro** de bits al usar binario. Y este ahorro además **crece exponencialmente** con el tamaño del número
+(DEBUG)  
+
+Cuando usamos números unarios de 1 ó 2 marcas, no hay ahorro si usamos el sistema binario: necesitamos los mismos bits (bit = marca en este caso). Pero a partir de **3 marcas** empieza **el ahorro** de bits al usar binario. Y este ahorro además **crece exponencialmente** con el tamaño del número
 
 | Numero | Marcas unario | bits binario | Ahorro (bits)|
 |--------|---------------|--------------|--------------|
