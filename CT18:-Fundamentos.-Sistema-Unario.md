@@ -1415,13 +1415,4 @@ TODO
 * [FPGAwars](https://fpgawars.github.io/)  
 
 
-----
-
-TODO
-## Almacen
-Nota: Para contar tiempo, antes tenemos que saber "contar" cualquier cosa
-* Marca:  🟩️
-
-
-
 
