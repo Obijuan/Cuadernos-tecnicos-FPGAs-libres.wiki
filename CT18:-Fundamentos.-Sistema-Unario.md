@@ -1103,8 +1103,6 @@ Para realizar las conversiones vamos a utilizar los bloques **encoder-u** y **de
 
 ## Codificador unario
 
-(DEBUG)  
-
 El **codificador unario** recibe por su entrada un **número unario** de `n` marcas y genera por su salida un **número binario** de `m` bits. Es un codificador porque **reduce** el número de bits de la entrada (o en el caso peor los iguala). Pasa de más bits a menos bits, pero el número es el mismo
 
 Este es el aspecto del bloque:
@@ -1112,6 +1110,8 @@ Este es el aspecto del bloque:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Encoder-01-block.svg)  
 
 ### Ejemplo 43: Codificador unario de 7 marcas
+
+(DEBUG)  
 
 En este ejemplo se utiliza un **contador unario** de **7 marcas** que se incrementa al apretar el pulsador `SW1`. Su salida se muestra por los LEDs D6-D0. El valor unario se **codifica** en **binario** y se muestra por los LEDs 2-0. Se utiliza alineación derecha
 
