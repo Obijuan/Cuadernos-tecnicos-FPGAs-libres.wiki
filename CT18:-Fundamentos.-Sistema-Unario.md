@@ -495,10 +495,11 @@ En este **video de Youtube** se muestra su funcionamiento:
 
 (DEBUG)  
 
-Ahora queremos disparar la acción al apretar el pulsador 2 veces. El ejemplo es igual que el 14, pero ponemos **un contador unario de 2 marcas**. La secuencia del coche fantástico se reproduce al cabo de dos pulsaciones
+Ahora queremos disparar la acción al apretar el pulsador **2 veces**. El ejemplo es igual que el 14, pero ponemos **un contador unario de 2 marcas**. La secuencia del coche fantástico se reproduce al cabo de dos pulsaciones
 
 En los **LEDs verdes** se muestra la cuenta interna del controlador: el número de veces que se ha apretado el pulsador
 
+([Ej-15-active-2-pulsacion.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-15-active-2-pulsacion.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Controlador-03-Ej-15-cto.png)  
 
 En este **video de Youtube** se muestra su funcionamiento:
