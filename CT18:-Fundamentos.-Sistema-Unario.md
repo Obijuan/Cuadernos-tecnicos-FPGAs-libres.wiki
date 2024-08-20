@@ -872,7 +872,7 @@ Vemos que efectivamente la señal obtenida es de **100Khz**, y cada periodo dura
 
 (DEBUG)  
 
-Añadimos una nueva fila en el ábaco (`fila 3`), con 9 marcas para dividir entre 10 la señal de 100Khz de la fila anterior, obteniendo la señal de 10Khz. La fila 3 es similar a la 2 (copy & paste), cambiando los nombres de las etiquetas
+Añadimos una nueva fila en el ábaco (`fila 3`), con 9 marcas para **dividir entre 10** la señal de 100Khz de la fila anterior, obteniendo la **señal de 10Khz**. La fila 3 es similar a la 2 (copy & paste), cambiando los nombres de las etiquetas
 
 ([Ej-32-senal-10Khz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-32-senal-10Khz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-17-Ej-32-cto.png)  
