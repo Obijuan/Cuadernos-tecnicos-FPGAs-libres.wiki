@@ -409,13 +409,13 @@ El pulsador `SW1` lo conectamos a su entrada de `shift`, para realizar el despla
 ([Ej-09-cont-3-marks.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Ejemplos/Ej-09-cont-3-marks.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Reg-05-Ej-9-cto.png)  
 
-(DEBUG)  
-
 El funcionamiento es exactamente el mismo que si usásemos biestables D, y consume los mismos recursos, pero ahora está más simplificado. En este Vídeo de Youtubue se muestra su funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/dDDxDiF3XTI/0.jpg)](https://www.youtube.com/watch?v=dDDxDiF3XTI)  
 
 ## Ejemplo 10: Contador unario de 3 marcas. Alineación derecha
+
+(DEBUG)  
 
 Para tener un contador unario **alineado a la derecha**, una opción es utilizar el bloque **reversal** de la colección icewires, que ya conocemos. Pero otra posibilidad es utilizar **un Registro de desplazamiento a la izquierda**. Este ejemplo es un contador unario de 3 marcas, alineado a la derecha, que se incrementa al apretar el pulsador `SW1`
 
