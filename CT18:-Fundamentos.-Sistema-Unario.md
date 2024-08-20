@@ -1312,7 +1312,7 @@ Pero ahora ya conocemos los **fundamentos**. Sabemos desde donde arranca todo: d
 
 (DEBUG)  
 
-Si queremos **representar números más grandes con one-hot**, igual que hicimos con el sistema unario natural, utilizamos un ábaco. Cada fila es un número one-hot, y cada fila tiene un peso. Estos ábacos hay que representarlos con las **casillas de un tablero de juego** (en vez de cuentas en una barra). En cada fila sólo puede haber una ficha
+Si queremos **representar números más grandes con one-hot**, igual que hicimos con el sistema unario natural, utilizamos **un ábaco**. Cada fila es un número one-hot, y cada fila tiene un peso. Estos ábacos hay que representarlos con las **casillas de un tablero de juego** (en vez de cuentas en una barra). En cada fila sólo puede haber una ficha
 
 ### Ábaco decimal de unidades
 
