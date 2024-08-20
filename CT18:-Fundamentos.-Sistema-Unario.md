@@ -1380,7 +1380,7 @@ Para obtener una **señal de 1Hz** a partir de la de **12Mhz** utilizamos **divi
 
 12Mhz = 12 * 10 * 10 * 10 * 10 * 10 * 5 * 2 Hz
 
-Necesitamos un total de **7 contadores módulo M**. El primero es módulo 12, los siguientes cinco son de módulo 10 y el último de módulo 5. Este es el **ábaco** para realizar el ćalculo:
+Necesitamos un total de **7 contadores módulo M**. El primero es **módulo 12**, los siguientes cinco son de **módulo 10** y el último de **módulo 5**. Este es el **ábaco** para realizar el ćalculo:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/Onehot-12-Ej-50-abaco.svg)  
 
