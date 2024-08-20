@@ -769,11 +769,11 @@ En esta figura se muestra la cuenta desde el 0 hasta el 10, y se puede ver cómo
 
 En esta otra figura se muestra la cuenta desde el 10 hasta el 20, y comprobamos también cómo el 20 **ya NO es redundante**
 
-(DEBUG)  
-
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-04.svg)  
 
-El **valor máximo** de este ábaco es de **99**. Pero como se incluye el 0, en total puede representar **100** números (del 0 al 99).  Aquí es donde vemos cómo las limitaciones se han reducido. Antes necesitaríamos 99 marcas para representar este número en Unario. Con el ábaco optimizado sólo necesitamos 18. ¡Nos hemos ahorrado 81 marcas!
+(DEBUG)  
+
+El **valor máximo** de este ábaco es de **99**. Pero como se incluye el 0, en total puede representar **100** números (del 0 al 99).  Aquí es donde vemos cómo las limitaciones se han reducido. Antes necesitaríamos 99 marcas para representar este número en Unario. Con el ábaco optimizado **sólo necesitamos 18**. ¡Nos hemos ahorrado 81 marcas!
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/abaco-05.svg)  
 
