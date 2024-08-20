@@ -1336,7 +1336,7 @@ En esta figura se muestra la cuenta del 0 al 19:
 
 Al llegar al 10, la **ficha verde** se lleva a la **posición 0** y se mueve la **ficha azul** una casilla a la izquierda
 
-Con este ábaco podemos contar desde 0 a 99. En total necesitamos 20 Biestables!! (Frente a los 99 que necesitaríamos si no usamos el ábaco)
+Con este ábaco podemos contar desde 0 a 99. En total necesitamos **20 Biestables!!** (Frente a los 99 que necesitaríamos si no usamos el ábaco)
 
 ### Reto numero 2000
 
