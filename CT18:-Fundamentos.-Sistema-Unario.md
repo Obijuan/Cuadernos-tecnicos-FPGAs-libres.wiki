@@ -1153,8 +1153,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento
 
 # Codificación one-hot
 
-(DEBUG)  
-
 La [codificación one-hot](https://es.wikipedia.org/wiki/One-hot) es **extremadamente útil**, y se utiliza muchísimo en los circuitos digitales. Lo utilizamos cuándo queremos que un momento determinado haya **una única parte activa**, y el resto desactivadas. Nos permite expresar la idea de **secuencialidad**: Primero activa esto, luego esto, luego esto otro, etc. Esta idea se representa mediante **una ficha** que se mueve por **un tablero de juego**. Las casillas son **biestables** y sólo hay **1 partícula**
 
 Para entender mejor la codificación one-hot, partiremos del **sistema unario** que ya conocemos, y lo vamos a ir modificando hasta llegar a esta codificación. La idea importante es que **la codificación one-hot es** en realidad **un tipo de sistema unario**
@@ -1229,6 +1227,8 @@ Esta es la codificación que utilizaremos para construir **máquinas de estado**
 Como la codificación one-hot es un **sistema unario**, tiene **sus mismas limitaciones**. Sus usos están limitados a números pequeños. Para **números grandes es poco eficiente**
 
 ## Movimiento de una partícula en los LEDs
+
+(DEBUG)  
 
 Una **partícula física** tiene la propiedad de que en un instante de tiempo está en una posición (x). Supongamos ahora una partícula que se mueve por un eje horizontal en 8 posiciones discretas, desde x=0 hasta x=7. Su posición inicial la representamos en codificación one-hot como `00000001` (Vemos que el `1` está a la derecha). En otro instante de tiempo, el que sea, la partícula estará en otra posición. Por ejemplo: `00001000`
 
