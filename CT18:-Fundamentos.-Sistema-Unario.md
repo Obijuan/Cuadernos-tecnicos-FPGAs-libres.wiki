@@ -1432,6 +1432,8 @@ Todavía nos quedan **muchos caminos por explorar**... y muchos otros nuevos que
 * [Tarjeta Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki)  
 * [Tarjeta AP-LED8-THT](https://github.com/FPGAwars/AP-LED8-THT)  
 * [FPGAwars](https://fpgawars.github.io/)  
+* [Sistema de numeración Unario](https://es.wikipedia.org/wiki/Sistema_de_numeraci%C3%B3n_unario)  (Wikipedia)  
+* [Codificación one-hot](https://es.wikipedia.org/wiki/One-hot) (Wikipedia)    
 
 
 
