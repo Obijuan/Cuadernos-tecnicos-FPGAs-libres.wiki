@@ -1408,6 +1408,12 @@ El siguiente paso será pasar al **sistema binario**, donde la eficiencia es muc
 
 Ya tenemos la **base fundamental** para aprender a realizar controladores más complejos, basados en **autómatas finitos**. Al igual que los contadores, estos autómatas se implementan muy fácilmente (y de manera muy intutitiva) usando el sistema unario
 
+Estas ideas están reflejadas en este **mapa mental**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT18-Unario/conclusiones.svg)  
+
+Todavía nos quedan **muchos caminos por explorar**... y muchos otros nuevos que irán apareciendo. Pero eso será en otros cuadernos técnicos
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
