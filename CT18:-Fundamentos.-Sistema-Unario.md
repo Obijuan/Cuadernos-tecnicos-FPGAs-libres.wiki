@@ -1396,7 +1396,17 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 # Conclusiones
 
-TODO
+El **sistema unario** es la forma más básica de **representar números**. Sólo necesitamos un único símbolo, que se repite por la izquierda o por la derecha para generar números mayores. En los circuitos digitales basta con utilizar **biestables D enadenados** para implementar estos números (tanto en unario puro como en codificación one-hot). Realizando **desplazamientos** a la derecha (o izquierda) nos aparece la capacidad de **incrementar** estos números en una unidad. Y así nace la propiedad de **contar**, que nos permite **contar eventos**. Si estos eventos son de tiempo, lo que logramos es **cronometrar**
+
+Estos contadores simples los convertimos en **cíclicos** añadiendo una entrada de **reset** (en sistema unario puro) o **bucle espacial** (en one-hot). Con esto **emergen los contadores módulo M**, que nos dotan de las nuevas capacidades para **repetir** y generar **señales periódicas**
+
+El poder incrementa un número en una unidad nos permite **secuencializar** tareas en el tiempo: primero activa esto, luego esto, luego esto otro... permitiendonos hacer **controladores** de manera muy sencilla e intuitiva
+
+El sistema unario, por ser tan básico y fundamental, está **limitado** a su uso con números pequeños. Para representar números mayores necesitamos colocar varios unarios en paralelo, y dotar de valores mayores a sus marcas, construyendo ábacos
+
+El siguiente paso será pasar al **sistema binario**, donde la eficiencia es mucho mayor. La implementación de contadores y contadores módulo M es más compleja, debido a esta codificación binaria, pero hemos visto que a nivel fundamental estos elementos son muy sencillos en unario
+
+Ya tenemos la **base fundamental** para aprender a realizar controladores más complejos, basados en **autómatas finitos**. Al igual que los contadores, estos autómatas se implementan muy fácilmente (y de manera muy intutitiva) usando el sistema unario
 
 # Autor
 
