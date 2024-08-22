@@ -42,7 +42,11 @@ Aplicando las reglas, obtenemos el circuito. Como tiene **2 estados**, utilizamo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-02-Ej-01-cto.png)  
 
+En este **vídeo de Youtube** vemos el funcionamiento:
 
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
+Efectivamente, al apretar `SW1` se enciende el LED, y ya no hace nada más. El circuito se queda en ese estado indefinidamente, hasta que se reinicie la placa
 
 TODO
 
