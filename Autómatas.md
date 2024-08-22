@@ -44,7 +44,7 @@ Aplicando las reglas, obtenemos el circuito. Como tiene **2 estados**, utilizamo
 
 En este **vídeo de Youtube** vemos el funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/9KtVcKg1JZo/0.jpg)](https://www.youtube.com/watch?v=9KtVcKg1JZo)  
 
 Efectivamente, al apretar `SW1` se enciende el LED, y ya no hace nada más. El circuito se queda en ese estado indefinidamente, hasta que se reinicie la placa
 
