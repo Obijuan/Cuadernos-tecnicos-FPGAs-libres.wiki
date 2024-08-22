@@ -4,6 +4,7 @@
 
 # Contenido
 * [Introducción](#introducci%C3%B3n)  
+* [Diagramas de estado](#diagramas-de-estado)  
 
 # Introducción
 
