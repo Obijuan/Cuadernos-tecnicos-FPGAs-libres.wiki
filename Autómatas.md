@@ -19,6 +19,16 @@ Además de describir el coportamiento de circuitos complejos, **los diagramas de
 
 Pero antes de llegar a ellas, empezaremos practicando con ejemplos sencillos por el camino...
 
+# Diagramas de estado
+
+TODO: 
+  * Describir la nomenclatura
+
+# Autómatas de 2 estados
+
+El **autómata más sencillo** posible es el que tiene al menos **2 estados**. Nos sirve para describir circuitos que puedan estar en **dos estados** diferentes: **Encendido/Apagado**, **Derecha/Izquierda**, **En espera/funcionando**...
+
+
 TODO
 
 
