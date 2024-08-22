@@ -13,7 +13,8 @@ El comportamiento de los circuitos lo podemos **expresar verbalmente**. Por ejem
 
 Sin embargo, este comportamiento se describe de manera muy compacta usando un **diagrama de estados** (también llamado diagrama de transiciones). En el caso del procesador simplez lo encontramos en el apartado **10.4 Modelo procesal de Simplez** (página 285) del libro **Conceptos básicos de arquitectura y sistemas operativos**[2]: 
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/intro-01.svg)  
+
 
 TODO
 
