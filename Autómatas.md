@@ -15,6 +15,9 @@ Sin embargo, este comportamiento se describe de manera muy compacta usando un **
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/intro-01.svg)  
 
+Además de describir el coportamiento de circuitos complejos, **los diagramas de estado** se pueden **convertir directamente en circuitos**, aplicando unas **reglas sencillas** que aprenderemos aquí
+
+Pero antes de llegar a ellas, empezaremos practicando con ejemplos sencillos por el camino...
 
 TODO
 
