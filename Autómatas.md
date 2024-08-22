@@ -28,6 +28,20 @@ TODO:
 
 El **autómata más sencillo** posible es el que tiene al menos **2 estados**. Nos sirve para describir circuitos que puedan estar en **dos estados** diferentes: **Encendido/Apagado**, **Derecha/Izquierda**, **En espera/funcionando**...
 
+## Una transición
+
+Comenzamos por los autómatas de 2 estados con **una única transición**.
+
+### Ejemplo 1: LED on/off
+
+Este es el diagrama de estados que representa el **encendido de un LED**. Inicialmente el **LED está apagado** (Estado E0: OFF). Al apretar el pulsador `sw1` se pasa al **estado de encendido** (E1), y se permanece ahí indefinidamente (Da igual que se apriete el pulsador de nuevo, no tiene efecto). La única manera para inicializar el circuito es apretar el pulsador de **reset**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-01-diagrama.svg)  
+
+Aplicando las reglas, obtenemos el circuito. Como tiene **2 estados**, utilizamos **2 biestables D**, uno para cada estado. El estado `E0` es el inicial y como no tiene ninguna transición que llegue hasta el, nunca se volverá a activar, por lo que por su entrada se pone un `0`
+
+(cto)  
+
 
 TODO
 
