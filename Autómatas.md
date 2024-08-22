@@ -32,7 +32,7 @@ El **autómata más sencillo** posible es el que tiene al menos **2 estados**. N
 
 Comenzamos por los autómatas de 2 estados con **una única transición**.
 
-### Ejemplo 1: LED on/off
+### Ejemplo 1: LED off / on
 
 Este es el diagrama de estados que representa el **encendido de un LED**. Inicialmente el **LED está apagado** (Estado E0: OFF). Al apretar el pulsador `sw1` se pasa al **estado de encendido** (E1), y se permanece ahí indefinidamente (Da igual que se apriete el pulsador de nuevo, no tiene efecto). La única manera para inicializar el circuito es apretar el pulsador de **reset**
 
@@ -47,6 +47,18 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/9KtVcKg1JZo/0.jpg)](https://www.youtube.com/watch?v=9KtVcKg1JZo)  
 
 Efectivamente, al apretar `SW1` se enciende el LED, y ya no hace nada más. El circuito se queda en ese estado indefinidamente, hasta que se reinicie la placa
+
+### Ejemplo 2: Escalón
+
+En este ejemplo se genera la función **escalón**, que está a 0 en el ciclo 0 y luego se pone a 1 indefinidamente. En esta figura se muestra esta señal:
+
+(Dibujo)  
+
+(Diagrama estados)  
+
+(Circuito)  
+
+(Pantallazo resultado)  
 
 TODO
 
