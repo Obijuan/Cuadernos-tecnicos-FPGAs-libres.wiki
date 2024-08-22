@@ -40,7 +40,8 @@ Este es el diagrama de estados que representa el **encendido de un LED**. Inicia
 
 Aplicando las reglas, obtenemos el circuito. Como tiene **2 estados**, utilizamos **2 biestables D**, uno para cada estado. El estado `E0` es el inicial y como no tiene ninguna transición que llegue hasta el, nunca se volverá a activar, por lo que por su entrada se pone un `0`
 
-(cto)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-02-Ej-01-cto.png)  
+
 
 
 TODO
