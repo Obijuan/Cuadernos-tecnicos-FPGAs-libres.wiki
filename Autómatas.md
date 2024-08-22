@@ -5,6 +5,7 @@
 # Contenido
 * [Introducción](#introducci%C3%B3n)  
 * [Diagramas de estado](#diagramas-de-estado)  
+* [Autómatas de dos estados](#aut%C3%B3matas-de-2-estados)  
 
 # Introducción
 
