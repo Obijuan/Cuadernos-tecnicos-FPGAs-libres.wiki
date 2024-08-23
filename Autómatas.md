@@ -96,6 +96,9 @@ Las **transiciones** las identificamos usando la letra `T` seguida del **número
 
 TODO
 
+* Salidas
+* Reglas de implementación de autómatas 
+
 # Autómatas de 2 estados
 
 El **autómata más sencillo** posible es el que tiene al menos **2 estados**. Nos sirve para describir circuitos que puedan estar en **dos estados** diferentes: **Encendido/Apagado**, **Derecha/Izquierda**, **En espera/funcionando**...
