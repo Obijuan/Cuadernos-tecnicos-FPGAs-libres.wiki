@@ -5,6 +5,7 @@
 # Contenido
 * [Introducción](#introducci%C3%B3n)  
 * [Diagramas de estado](#diagramas-de-estado)  
+  * [Estados](#estados)  
 * [Autómatas de dos estados](#aut%C3%B3matas-de-2-estados)  
   * [Una transición](#una-transici%C3%B3n)  
     * [Ejemplo 1: LED off / on](#ejemplo-1-led-off--on)  
