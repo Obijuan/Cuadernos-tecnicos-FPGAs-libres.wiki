@@ -39,7 +39,12 @@ Para describirlos vamos a utilizar este **diagrama de ejemplo**:
 
 ## Estados
 
-Los **estados** representan una **situación concreta** del circuito. Por ejemplo: estar en reposo, esperando a que se active una señal, transmitiendo datos, recibiendo datos, accediendo a memoria... Es importante resaltar la idea de que el circuito **SOLO PUEDE ESTAR en un estado cada vez**. Diremos que es el **estado activo**. Cuando el circuito está en un cierto estado (por ejemplo en reposo), **NO estará** en el resto de estados. Es decir, que el resto de estados están desactivados.  Esta idea es muy obvia, pero muy importante. Si pensamos en un circuito que haga parpadear un LED, lo podemos descomponer en 2 estados: led encendido y led apagado. El circuito bien está en el estado encendido, o bien en el apagado, ¡¡PERO NO EN AMBOS!! (Salvo que se trate de un LED de Schrödinger, que puede estar encendido y apagado a la vez! 🤣️🤣️🤣️) 
+Los **estados** representan una **situación concreta** del circuito. Por ejemplo: estar en reposo, esperando a que se active una señal, transmitiendo datos, recibiendo datos, accediendo a memoria... En un estado habrá ciertas señales activadas y otras no
+
+(Dibujo)  
+
+
+Es importante resaltar la idea de que el circuito **SOLO PUEDE ESTAR en un estado cada vez**. Diremos que es el **estado activo**. Cuando el circuito está en un cierto estado (por ejemplo en reposo), **NO estará** en el resto de estados. Es decir, que el resto de estados están desactivados.  Esta idea es muy obvia, pero muy importante. Si pensamos en un circuito que haga parpadear un LED, lo podemos descomponer en 2 estados: led encendido y led apagado. El circuito bien está en el estado encendido, o bien en el apagado, ¡¡PERO NO EN AMBOS!! (Salvo que se trate de un LED de Schrödinger, que puede estar encendido y apagado a la vez! 🤣️🤣️🤣️) 
 
 (Dibujo... idea de unicidad del estado?)
 
