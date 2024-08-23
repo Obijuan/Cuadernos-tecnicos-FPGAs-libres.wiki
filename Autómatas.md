@@ -39,10 +39,18 @@ Para describirlos vamos a utilizar este **diagrama de ejemplo**:
 
 ## Estados
 
+Los **estados** representan una **situación concreta** del circuito. Por ejemplo: estar en reposo, esperando a que se active una señal, transmitiendo datos, recibiendo datos, accediendo a memoria...
+
+Estos estados **los define el diseñador**. La capacidad para **descomponer** el comportamiento de un circuito en estos **estados discretos** se adquiere con la práctica. Inicialmente uno está muy perdido. Pero a base de ver otros diseños, y cómo otros diseñadores lo han descompuesto en determinados estados, se aprende y se aquiere **intuición** sobre cómo obtener estos estados.
+
+La **descomposición** del comportamiento de un circuito en estados **NO ES UNICA**. Unos diseñadores lo harán de una forma, otros de otra. De todas las descomposiciones unas serán más óptimas, otras más sencillas...
+
+
+
 TODO
 
 
-* **Estados**: Se representan por **círculos**. Se les asigna un **identificador** que en este cuaderno técnico será de la forma `Ex` donde `x` un número. Por ejemplo: `E0`, `E1`, `E2`... Siempre usaremos `E0` para referirnos al **estado inicial**. El **estado** representa una **situación concreta** del circuito. Por ejemplo: en resposo, esperando a que ocurra algo, transmitiendo datos, recibiendo, accediendo a memoria... El estado lo define el **diseñador**. Un mismo circuito se puede descomponer en diferentes estados por diferentes diseñadores, aunque el comportamiento sea el mismo
+* **Estados**: Se representan por **círculos**. Se les asigna un **identificador** que en este cuaderno técnico será de la forma `Ex` donde `x` un número. Por ejemplo: `E0`, `E1`, `E2`... Siempre usaremos `E0` para referirnos al **estado inicial**. 
 * **Transiciones**: Son las **flechas** que van desde un estado origen a un estado destino. Nos indican lo que ocurre si estamos en el estado origen y se activa la entrada indicada en color verde
 
 
