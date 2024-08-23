@@ -30,7 +30,7 @@ Además de describir el coportamiento de circuitos complejos, **los diagramas de
 
 En este apartado nos vamos a centrar en la **descripción de estos diagramas**, mostrando los **diferentes elementos** que lo componen y la **nomenclatura** que usaremos
 
-Hay **4 elementos**: Estados, transiciones, entradas y salidas
+Hay **4** elementos: **Estados**, **transiciones**, **entradas** y **salidas**
 
 Para describirlos vamos a utilizar este **diagrama de ejemplo**:
 
