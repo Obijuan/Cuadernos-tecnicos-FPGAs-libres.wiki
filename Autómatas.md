@@ -41,7 +41,7 @@ Para describirlos vamos a utilizar este **diagrama de ejemplo**:
 
 Los **estados** representan una **situación concreta** del circuito. Por ejemplo: estar en reposo, esperando a que se active una señal, transmitiendo datos, recibiendo datos, accediendo a memoria... En un estado habrá ciertas señales activadas y otras no
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-03-estado-cto.svg)  
 
 
 Es importante resaltar la idea de que el circuito **SOLO PUEDE ESTAR en un estado cada vez**. Diremos que es el **estado activo**. Cuando el circuito está en un cierto estado (por ejemplo en reposo), **NO estará** en el resto de estados. Es decir, que el resto de estados están desactivados.  Esta idea es muy obvia, pero muy importante. Si pensamos en un circuito que haga parpadear un LED, lo podemos descomponer en 2 estados: led encendido y led apagado. El circuito bien está en el estado encendido, o bien en el apagado, ¡¡PERO NO EN AMBOS!! (Salvo que se trate de un LED de Schrödinger, que puede estar encendido y apagado a la vez! 🤣️🤣️🤣️) 
@@ -58,7 +58,7 @@ Los estados se representan mediante **círculos**. El diagrama de estados de eje
 
 Cada estado tiene un **identificador**, que en este cuaderno técnico será de la forma `Ex` donde `x` es un número. En nuestro ejemplo tenemos 3 estados, cuyos identificadores son `E0`, `E1` y `E2`. El estado `E0` será siempre **EL ESTADO INICIAL**: Al arrancar el circuito, el estado inicial es en el que se encuentre nuestro circuito
 
-(Dibujo)  
+
 
 TODO
  Dentro del círculo se escribe su **identificador**, que en nuestro caso será de la forma `Ex`, donde `x` es un número. Por ejemplo, `E0`, `E1`, `E2`...
