@@ -45,7 +45,12 @@ Estos estados **los define el diseñador**. La capacidad para **descomponer** el
 
 La **descomposición** del comportamiento de un circuito en estados **NO ES UNICA**. Unos diseñadores lo harán de una forma, otros de otra. De todas las descomposiciones unas serán más óptimas, otras más sencillas...
 
+Los estados se representan mediante **círculos**. El diagrama de estados de ejemplo de esta sección tiene **3 estados**: por tanto hay **3 círculos**
 
+(Dibujo)
+
+
+ Dentro del círculo se escribe su **identificador**, que en nuestro caso será de la forma `Ex`, donde `x` es un número. Por ejemplo, `E0`, `E1`, `E2`...
 
 TODO
 
