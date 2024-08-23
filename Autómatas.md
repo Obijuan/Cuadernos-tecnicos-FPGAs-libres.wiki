@@ -30,6 +30,23 @@ Además de describir el coportamiento de circuitos complejos, **los diagramas de
 
 En este apartado nos vamos a centrar en la **descripción de estos diagramas**, mostrando los **diferentes elementos** que lo componen y la **nomenclatura** que usaremos
 
+Hay **4 elementos**: Estados, transiciones, entradas y salidas
+
+Para describirlos vamos a utilizar este **diagrama de ejemplo**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-01-ejemplo.svg)  
+
+## Estados
+
+TODO
+
+
+* **Estados**: Se representan por **círculos**. Se les asigna un **identificador** que en este cuaderno técnico será de la forma `Ex` donde `x` un número. Por ejemplo: `E0`, `E1`, `E2`... Siempre usaremos `E0` para referirnos al **estado inicial**. El **estado** representa una **situación concreta** del circuito. Por ejemplo: en resposo, esperando a que ocurra algo, transmitiendo datos, recibiendo, accediendo a memoria... El estado lo define el **diseñador**. Un mismo circuito se puede descomponer en diferentes estados por diferentes diseñadores, aunque el comportamiento sea el mismo
+* **Transiciones**: Son las **flechas** que van desde un estado origen a un estado destino. Nos indican lo que ocurre si estamos en el estado origen y se activa la entrada indicada en color verde
+
+
+
+
 TODO: 
   * Describir la nomenclatura
 
