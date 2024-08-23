@@ -87,17 +87,14 @@ En el **diagrama de ejemplo** hay **4 transiciones**. Dos de ellas provocadas po
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-07-transiciones.svg)  
 
+Las **transiciones** las identificamos usando la letra `T` seguida del **número del estado original** y del **número del estado destigno**. En el ejemplo anterior, las 4 transiciones son:
+
+* **T01**: Transición entre el estado `E0` y el `E1`. Se produce cuando el autómata está en el estado `E0` y se activa la entrada `SW1`
+* **T10**: Transición entre el estado `E1` y el `E0`. Se produce cuando el autómata está en el estado `E1` y se activa la entrada `SW1`
+* **T02**: Transición entre el estado `E0` y el `E2`. Se produce cuando el autómata está en el estado `E0` y se activa la entrada `SW2`
+* **T21**: Transición entre el estado `E2` y el `E1`. Se produce cuando el autómata está en el estado `E2` y transcurre un ciclo de reloj del sistema
 
 TODO
-
-
-* **Transiciones**: Son las **flechas** que van desde un estado origen a un estado destino. Nos indican lo que ocurre si estamos en el estado origen y se activa la entrada indicada en color verde
-
-
-
-
-TODO: 
-  * Describir la nomenclatura
 
 # Autómatas de 2 estados
 
