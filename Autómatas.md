@@ -61,14 +61,17 @@ Cada estado tiene un **identificador**, que en este cuaderno técnico será de l
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-04-estado-identificadores.svg)  
 
+Además del identificador de Estado, a cada estado le ponemos **un nombre** descriptivo, para saber más fácilmente qué significa el que el circuito esté en ese estado. Por ejemplo, en muchos diagramas el estado inicial se denomina **Reposo**, ya que en ese estado el circuito sin hacer nada, a la espera de recibir la señal de arranque
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-05-estado-nombres.svg)  
+
+Es el diseñador que ha creado el diagrama el que define los nombres, ya que es él el que sabe cómo funciona. En el ejemplo anterior tenemos el estado inicial de **Reposo**, y dos estados llamados **LED1** y **LED2**, que se corresponden con la activación de los respectivos LEDs. En el estado **LED1** será el LED1 el que esté encendido, mientras que en el estado **LED2** será el LED2
+
+## Entradas
 
 TODO
- Dentro del círculo se escribe su **identificador**, que en nuestro caso será de la forma `Ex`, donde `x` es un número. Por ejemplo, `E0`, `E1`, `E2`...
-
-TODO
 
 
-* **Estados**: Se representan por **círculos**. Se les asigna un **identificador** que en este cuaderno técnico será de la forma `Ex` donde `x` un número. Por ejemplo: `E0`, `E1`, `E2`... Siempre usaremos `E0` para referirnos al **estado inicial**. 
 * **Transiciones**: Son las **flechas** que van desde un estado origen a un estado destino. Nos indican lo que ocurre si estamos en el estado origen y se activa la entrada indicada en color verde
 
 
