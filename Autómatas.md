@@ -46,7 +46,11 @@ Los **estados** representan una **situación concreta** del circuito. Por ejempl
 
 Es importante resaltar la idea de que el circuito **SOLO PUEDE ESTAR en un estado cada vez**. Diremos que es el **estado activo**. Cuando el circuito está en un cierto estado (por ejemplo en reposo), **NO estará** en el resto de estados. Es decir, que el resto de estados están desactivados.  Esta idea es muy obvia, pero muy importante. Si pensamos en un circuito que haga parpadear un LED, lo podemos descomponer en 2 estados: led encendido y led apagado. El circuito bien está en el estado encendido, o bien en el apagado, ¡¡PERO NO EN AMBOS!! (Salvo que se trate de un LED de Schrödinger, que puede estar encendido y apagado a la vez! 🤣️🤣️🤣️) 
 
-(Dibujo... idea de unicidad del estado?)
+(Nota: Imagen generada con IA)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-03-estado-led-schrodinger.svg)  
+
+
+TODO
 
 Los estados de un circuito **los define el diseñador**. La capacidad para **descomponer** el comportamiento de un circuito en estos **estados discretos** se adquiere con la práctica. Inicialmente uno está muy perdido. Pero a base de ver otros diseños, y cómo otros diseñadores lo han descompuesto en determinados estados, se aprende y se aquiere **intuición** sobre cómo obtener estos estados.
 
@@ -57,6 +61,7 @@ Los estados se representan mediante **círculos**. El diagrama de estados de eje
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-02-estados-bolas.svg)  
 
 Cada estado tiene un **identificador**, que en este cuaderno técnico será de la forma `Ex` donde `x` es un número. En nuestro ejemplo tenemos 3 estados, cuyos identificadores son `E0`, `E1` y `E2`. El estado `E0` será siempre **EL ESTADO INICIAL**: Al arrancar el circuito, el estado inicial es en el que se encuentre nuestro circuito
+
 
 
 
