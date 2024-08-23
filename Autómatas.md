@@ -59,7 +59,7 @@ Los estados se representan mediante **círculos**. El diagrama de estados de eje
 
 Cada estado tiene un **identificador**, que en este cuaderno técnico será de la forma `Ex` donde `x` es un número. En nuestro ejemplo tenemos 3 estados, cuyos identificadores son `E0`, `E1` y `E2`. El estado `E0` será siempre **EL ESTADO INICIAL**: Al arrancar el circuito, el estado inicial es en el que se encuentre nuestro circuito
 
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-04-estado-identificadores.svg)  
 
 
 TODO
