@@ -47,9 +47,9 @@ La **descomposición** del comportamiento de un circuito en estados **NO ES UNIC
 
 Los estados se representan mediante **círculos**. El diagrama de estados de ejemplo de esta sección tiene **3 estados**: por tanto hay **3 círculos**
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-02-estados-bolas.svg)  
 
-
+TODO
  Dentro del círculo se escribe su **identificador**, que en nuestro caso será de la forma `Ex`, donde `x` es un número. Por ejemplo, `E0`, `E1`, `E2`...
 
 TODO
