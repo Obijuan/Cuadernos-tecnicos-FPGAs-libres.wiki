@@ -94,9 +94,11 @@ Las **transiciones** las identificamos usando la letra `T` seguida del **número
 * **T02**: Transición entre el estado `E0` y el `E2`. Se produce cuando el autómata está en el estado `E0` y se activa la entrada `SW2`
 * **T21**: Transición entre el estado `E2` y el `E1`. Se produce cuando el autómata está en el estado `E2` y transcurre un ciclo de reloj del sistema
 
+## Salidas
+
 TODO
 
-* Salidas
+* Automatas como bloques (o controladores)
 * Reglas de implementación de autómatas 
 
 # Autómatas de 2 estados
