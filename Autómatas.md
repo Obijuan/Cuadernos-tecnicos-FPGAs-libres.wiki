@@ -76,6 +76,8 @@ En el diagrama de ejemplo hay en total **2 entradas**: `SW1` y `SW2`, que son ex
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-06-inputs.svg)  
 
+## Transiciones
+
 TODO
 
 
