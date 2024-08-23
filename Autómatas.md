@@ -49,9 +49,6 @@ Es importante resaltar la idea de que el circuito **SOLO PUEDE ESTAR en un estad
 (Nota: Imagen generada con IA)  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-03-estado-led-schrodinger.svg)  
 
-
-TODO
-
 Los estados de un circuito **los define el diseñador**. La capacidad para **descomponer** el comportamiento de un circuito en estos **estados discretos** se adquiere con la práctica. Inicialmente uno está muy perdido. Pero a base de ver otros diseños, y cómo otros diseñadores lo han descompuesto en determinados estados, se aprende y se aquiere **intuición** sobre cómo obtener estos estados.
 
 La **descomposición** del comportamiento de un circuito en estados **NO ES UNICA**. Unos diseñadores lo harán de una forma, otros de otra. De todas las descomposiciones unas serán más óptimas, otras más sencillas...
