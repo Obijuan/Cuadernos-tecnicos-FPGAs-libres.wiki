@@ -79,6 +79,15 @@ En el diagrama de ejemplo hay en total **2 entradas**: `SW1` y `SW2`, que son ex
 
 ## Transiciones
 
+Las transiciones son las **evoluciones** del autómata de un estado al siguiente. Están causadas por la **activación** de alguna de sus **entradas**. O en algunos casos por que ha transcurrido un ciclo del reloj del sistema
+
+En el **diagrama de estados** las transiciones se dibujan como **flechas** que parten de un **estado origen** hacia un **estado destino**. Esta transición se produce cuando **se activa la entrada** indicada en la flecha. Si **NO hay entrada** asociada, significa que la transición se realiza en el **siguiente ciclo de reloj** tras alcanzar el estado origen
+
+En el **diagrama de ejemplo** hay **4 transiciones**. Dos de ellas provocadas por la entrada `SW1`, una por la `SW2` y otra en el siguiente ciclo de reloj
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-07-transiciones.svg)  
+
+
 TODO
 
 
