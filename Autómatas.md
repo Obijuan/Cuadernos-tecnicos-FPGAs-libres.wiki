@@ -20,11 +20,15 @@ Sin embargo, este comportamiento se describe de manera muy compacta usando un **
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/intro-01.svg)  
 
-Además de describir el coportamiento de circuitos complejos, **los diagramas de estado** se pueden **convertir directamente en circuitos**, aplicando unas **reglas sencillas** que aprenderemos aquí
+Además de describir el coportamiento de circuitos complejos, **los diagramas de estado** se pueden **convertir directamente en circuitos**, aplicando unas **reglas sencillas** que aprenderemos en el apartado xxxx (TODO)
 
-Pero antes de llegar a ellas, empezaremos practicando con ejemplos sencillos por el camino...
+¡¡Esto nos da un **enorme poder**!! Los circuitos que diseñemos a partir de estos diagramas son más complejos, y nos permiten hacer más cosas. Pero lo más importante es que quedarán **perfectamente documentados** para que otros los puedan entender y modificar
 
 # Diagramas de estado
+
+**Crear** los **diagramas de estados** que describen el comportamiento de un circuito requiere de un poco de práctica, y es algo que se aprender viendo cómo otros diseñadores los han creado. Y sobre todo, **practicando mucho**
+
+En este apartado nos vamos a centrar en la **descripción de estos diagramas**, mostrando los **diferentes elementos** que lo componen y la **nomenclatura** que usaremos
 
 TODO: 
   * Describir la nomenclatura
