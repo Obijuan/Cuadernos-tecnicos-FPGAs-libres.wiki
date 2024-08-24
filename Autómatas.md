@@ -28,6 +28,14 @@ Además de describir el coportamiento de circuitos complejos, **los diagramas de
 
 ¡¡Esto nos da un **enorme poder**!! Los circuitos que diseñemos a partir de estos diagramas son más complejos, y nos permiten hacer más cosas. Pero lo más importante es que quedarán **perfectamente documentados** para que otros los puedan entender y modificar
 
+# Unidades de control
+
+Cuando hacemos un diseño complejo de un circuito, como por ejemplo un **procesador**, hay una parte conocida como **unidad de control**. Se trata de un sub-circuito encargado de generar todas las **señales de gobierno** de nuestro circuito (salidas) a partir de unas señales de entrada. En el caso de los procesadores la unidad de control, típicamente, recibo como entrada el **código de operación** de la instrucción (qué instrucción hay que ejecutar) y alguna otra señal de estado, y produce como salidas las **micro-órdenes** que gobiernan la ruta de datos
+
+Pero estas unidades de control no son sólo para lo procesadores. Pueden ser para cualquier otro circuito. Los denominamos **controladores**
+
+(Dibujo)  
+
 # Diagramas de estado
 
 **Crear** los **diagramas de estados** que describen el comportamiento de un circuito requiere de un poco de práctica, y es algo que se aprender viendo cómo otros diseñadores los han creado. Y sobre todo, **practicando mucho**
