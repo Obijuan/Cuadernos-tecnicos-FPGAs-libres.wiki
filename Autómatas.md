@@ -41,7 +41,7 @@ Ciertas señales del circuito a **controlador** (entradas) las lee el controlado
 
 # Diagramas de estado
 
-**Crear** los **diagramas de estados** que describen el comportamiento de un circuito requiere de un poco de práctica, y es algo que se aprender viendo cómo otros diseñadores los han creado. Y sobre todo, **practicando mucho**
+**Crear** los **diagramas de estados** que describen el comportamiento de un controlador requiere de un poco de práctica, y es algo que se aprender viendo cómo otros diseñadores los han creado. Y sobre todo, **practicando mucho**
 
 En este apartado nos vamos a centrar en la **descripción de estos diagramas**, mostrando los **diferentes elementos** que lo componen y la **nomenclatura** que usaremos
 
