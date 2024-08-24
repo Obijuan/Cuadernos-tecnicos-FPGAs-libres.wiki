@@ -95,8 +95,11 @@ Las **transiciones** las identificamos usando la letra `T` seguida del **número
 * **T02**: Transición entre el estado `E0` y el `E2`. Se produce cuando el autómata está en el estado `E0` y se activa la entrada `SW2`
 * **T21**: Transición entre el estado `E2` y el `E1`. Se produce cuando el autómata está en el estado `E2` y transcurre un ciclo de reloj del sistema
 
-TODO
-* Dibujo de las transciones con sus nombres??
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-08-transiciones-id.svg)  
+
+Al hablar de una transición hay en realidad **dos aspectos** a tener en cuenta:
+1. **El camino de la transición**: Desde qué estado se parte, y cuál es el estado destino. Cuando nos referimos sólo al camino usamos la notación `Exy`, donde `x` es el número de estado origenl e `y` el número de estado destino. Así por ejemplo, la transición `T01p , el camino lo describimos como `E01`  
+2. **La condición que provoca la transición**. Por ejemplo, cuando escribimos `T01` nos referimos a la condición de transición que nos dice que "Si estamos en el estado `E0` y se activa la entrada correspondiente, entonces la transición se produce, siguiendo el camino `E01`"
 
 ## Salidas
 
