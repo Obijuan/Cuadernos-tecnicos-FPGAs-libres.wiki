@@ -129,6 +129,8 @@ El **diagrama de estado** del ejemplo representa un **autómata de Moore**. Las 
 
 A partir de un **diagrama de estados** aprenderemos a **construir** el **controlador** siguiendo unas **reglas sencillas**. Estos controladores **NO ESTÁN OPTIMIZADOS**. Esto significa que la implementación **NO** es la que utiliza menos recursos (biestables). PERO por contra su **implementación es MUY SENCILLA**
 
+(TODO: Dibujo)  
+
 Crear controladores de manera sencilla, aunque no sean los más óptimos, a partir de su diagrama de estado nos permite **desarrollar la intución** y aprender más rápido. Una vez que se tiene un controlador diseñado y funcionando, la siguiente fase será optimizarlo para que haga lo mismo consumiendo menos recursos. Pero eso NO lo veremos en este cuaderno técnico. Vamos a centrarnos en **aprender**, **practicar** y **desarrollar la intuición**
 
 Las **reglas de diseño** son las siguientes:
