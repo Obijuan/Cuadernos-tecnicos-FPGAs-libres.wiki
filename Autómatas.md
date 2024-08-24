@@ -4,6 +4,7 @@
 
 # Contenido
 * [Introducción](#introducci%C3%B3n)  
+* [Unidades de control](#unidades-de-control)   
 * [Diagramas de estado](#diagramas-de-estado)  
   * [Estados](#estados)  
   * [Entradas](#entradas)  
