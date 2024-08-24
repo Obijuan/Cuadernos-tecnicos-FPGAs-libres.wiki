@@ -52,6 +52,10 @@ Para describirlos vamos a utilizar este **diagrama de ejemplo**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-01-ejemplo.svg)  
 
+Que describe el funcionamiento de **este controlador**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-01-ejemplo-2.svg)  
+
 ## Estados
 
 Los **estados** representan una **situación concreta** del controlador. Por ejemplo: estar en reposo, esperando a que se active una señal, transmitiendo datos, recibiendo datos, accediendo a memoria... En un estado habrá ciertas señales activadas y otras no
