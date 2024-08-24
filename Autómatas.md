@@ -114,10 +114,16 @@ Al hablar de una transición hay en realidad **dos aspectos** a tener en cuenta:
 
 ## Salidas
 
+Las **salidas del autómata** son las que se usan para **actuar** sobre el resto de circuitos (ruta de datos). Se obtienen a partir de los estados, o de los estados y las entradas. En algunos diagramas, en los que la salida sólo depende del estado, su valor se escribe dentro del propio círculo de estado. En otros autómatas, se escriben en la transición, si depedenden del estado y de la entrada
+
+Los autómatas que tienen salidas que sólo depeden del estado se denominan **autómatas de Moore**, mientras que los que generan las salidas a partir del estado y la entrada se llaman **autómatas de Mealy**. En este cuaderno técnico no entraremos en esos detalles. Nos centraremos en aplicar la **intución**
+
+El **diagrama de estado** del ejemplo representa un **autómata de Moore**. Las salidas NO se indican explícitamente, pero por el contexto sabemos que **hay 2**: una para cada LED. En el restado de **reposo** ambos LEDs están apagados. En el estado `E1` se activa la salida del LED1 y el LED2 apagado. En el estado `E2` se enciende el LED2 y se apaga el LED1
+
+# Reglas de implementación de autómatas
+
 TODO
 
-* Automatas como bloques (o controladores)
-* Reglas de implementación de autómatas 
 
 # Autómatas de 2 estados
 
