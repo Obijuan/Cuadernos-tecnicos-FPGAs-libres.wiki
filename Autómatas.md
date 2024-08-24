@@ -53,7 +53,7 @@ Para describirlos vamos a utilizar este **diagrama de ejemplo**:
 
 ## Estados
 
-Los **estados** representan una **situación concreta** del circuito. Por ejemplo: estar en reposo, esperando a que se active una señal, transmitiendo datos, recibiendo datos, accediendo a memoria... En un estado habrá ciertas señales activadas y otras no
+Los **estados** representan una **situación concreta** del controlador. Por ejemplo: estar en reposo, esperando a que se active una señal, transmitiendo datos, recibiendo datos, accediendo a memoria... En un estado habrá ciertas señales activadas y otras no
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-03-estado-cto.svg)  
 
