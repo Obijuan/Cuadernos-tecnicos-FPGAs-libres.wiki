@@ -135,7 +135,9 @@ Crear controladores de manera sencilla, aunque no sean los más óptimos, a part
 
 Las **reglas de diseño** son las siguientes:
 
-1. **Biestables D**: Utilizamos Biestables D para representar el **estado**. Dado un diagrama de **N** estados, utilizaremos **N** Biestables D. Es decir, **un Biestable para cada estado**
+* **Regla 1**: **Poner un Biestables D con load por cada estado**: Cada uno de los estados se implementa con **un Biestable D** con entrada de LOAD. Si tenemos **N estados**, usaremos en total **N Biestables**.
+
+2. 
 
 
 
