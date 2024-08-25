@@ -141,9 +141,31 @@ Las **reglas de diseño** son las siguientes:
 
 * **Regla 3**: **TODOS los biestables D tiene LA MISMA señal por su entrada LOAD**. Típicamente usaremos la etiqueta `Next` como señal conectada a la entrada LOAD de los biestables. Tener la misma señal garantiza que TODOS los biestables se actualizan a la vez
 
+* **Regla 4**: **Colocar la etiqueta `Ex` a la salida del biestable del estado `x`**. Tendremos una etiqueta para cada estado (biestable): `E0`, `E1`, `E2`...
 
+* **Regla 5**: Si del estado `Ex` parten 2 transiciones, Añadimos a la salida del biestable `Ex` un **demultiplexor** 1 a 2. Por la entrada de selección de este demultiplexor ponemos la condición de la primera transición: `Txy`. Por ambas salidas del demultiplexor ponemos las etiquetas que definen el camino al siguiente estado: `Exy`, `Exz`
 
-TODO
+* **Regla 6**: Si del estado `Ex` salen más de 2 transiciones, ponemos demultiplexores en cascada, y por sus entradas de selección cada una de las transiciones. La última transición no hace falta ponerla, porque si no se han cumplido las anteriores en entonces la que queda es la última
+
+* **Regla 7**: Si al estado `Ex` NO le llega ningúna transición (procedente de otro estado), conectamos su entrada de datos a `0`
+
+* **Regla 8**: Si al estado `Ex` sólo le llega una única transición, procedente del estado `Ey`, conectamos la etiqueta `Ey` a su entrada de datos
+
+* **Regla 9**: Si al estado `Ex` le llega más de una transición, utilizamos un puerta OR para combinar todas las entradas en una, que es la que se conecta a su entrada de datos. Usamos las etiquetas de camino como entrada de esta or. Por ejemplo, si existe la transición del estado y al x usaremos la etiqueta `Eyx`
+
+* **Regla 10**: **Generación de las condiciones de transición**: Si existe la transición `Txy` al activarse la entrada `a`, generamos la etiqueta `Txy` mediante la operación AND entre `Ex` y la señal de entrada `a`
+
+* **Regla 11**: **Generción de las condiciones de transición II**: Si existe la transición `Txy` sin entrada asociada (funciona por ciclo), generamos la etiqueta `Txy` asignándole directamente la etiqueta `Ex` 
+
+* **Regla 12**: **Generación de la señal `next`**: La señal `Next`  que llega a la entrada `load` de todos los biestables se genera aplicando la operación OR a TODAS las condiciones de transicion (`Txy`, `Tzw`...). Habrá una entrada en la OR por cada transición
+
+* **Regla 13**: **Señales de entrada**: Para cada entrada del autómata se usa una etiqueta con su nombre
+
+* **Regla 14**: **Señales de salida**: Las señales de salida se obtienen bien directamente de las señales de estado `Ex` (Autómatas de Moore) o bien aplicando una AND entre el estado `Ex` y una señal de entrada (Autómata de Mealy). ESte AND en realidad ya está calculado al hacer las transiciones, por lo que en este caso se pueden utilizar directamente las etiquetas `Txy` creadas
+
+* **Regla 15**: ¡Comprobar el circuito!. Ya tenemos el circuito listo. Ahora toca probarlo para comprobar que funciona, y depurarlo en caso de no funcionar. ¡Cuidado con los nombres de las etiquetas! Si cambiamos el nombre, por error, no funcionará correctamente
+
+En los siguiente apartados veremos ejemplos de aplicación de estas reglas, partiendo de ejemplos muy sencillos
 
 
 # Autómatas de 2 estados
