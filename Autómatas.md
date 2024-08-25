@@ -137,7 +137,9 @@ Las **reglas de diseño** son las siguientes:
 
 * **Regla 1**: **Poner un Biestables D con load por cada estado**: Cada uno de los estados se implementa con **un Biestable D** con entrada de LOAD. Si tenemos **N estados**, usaremos en total **N Biestables**.
 
-2. 
+* **Regla 2**: **El biestable del estado inicial (E0) se inicializa a 1**. El resto de biestables se inicializan a 0. Se debe cumplir que sólo haya un biestable a `1`, y el resto a `0`
+
+* **Regla 3**: **TODOS los biestables D tiene LA MISMA señal por su entrada LOAD**. Típicamente usaremos la etiqueta `Next` como señal conectada a la entrada LOAD de los biestables. Tener la misma señal garantiza que TODOS los biestables se actualizan a la vez
 
 
 
