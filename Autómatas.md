@@ -190,7 +190,7 @@ Empezamos por **la regla 1**. Como este autómata tiene **2 estados**, utilizamo
 
 Inicializamos los biestables según **la regla 2**. El correspondiente al estado `E0` debe estar activo (`1`) mientras que el resto a `0`. Escribimos el nombre del estado encima del Biestable para identificarlo
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-03-impl-regla-2.svg)  
 
 TODO
 
