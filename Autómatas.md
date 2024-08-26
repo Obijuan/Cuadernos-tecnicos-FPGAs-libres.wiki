@@ -182,7 +182,16 @@ Este es el diagrama de estados que representa el **encendido de un LED**. Inicia
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-01-diagrama.svg)  
 
-Aplicando las reglas, obtenemos el circuito. Como tiene **2 estados**, utilizamos **2 biestables D**, uno para cada estado. El estado `E0` es el inicial y como no tiene ninguna transición que llegue hasta el, nunca se volverá a activar, por lo que por su entrada se pone un `0`
+**Aplicando** las reglas, obtenemos el circuito. Como es el primer ejemplo, vamos a ir construyéndolo **paso a paso**. Eso nos permitirá **asimilar** más fácilmente las reglas
+
+Empezamos por **la regla 1**. Como este autómata tiene **2 estados**, utilizamos **2 Biestables D** con entrada de `load`:  
+
+(Dibujo)  
+
+TODO
+
+
+. Como tiene **2 estados**, utilizamos **2 biestables D**, uno para cada estado. El estado `E0` es el inicial y como no tiene ninguna transición que llegue hasta el, nunca se volverá a activar, por lo que por su entrada se pone un `0`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-02-Ej-01-cto.png)  
 
