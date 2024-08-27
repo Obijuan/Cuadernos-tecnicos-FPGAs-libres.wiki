@@ -249,9 +249,9 @@ En este ejemplo se genera la función **escalón**, que está a `0` en el **cicl
 
 El diagrama de estados es similar al del ejemplo 1, pero la única transición que hay ahora NO está asociada a una entrada, sino que se produce en el **siguiente ciclo** desde que `E0` está activo. Es una transición **automática**
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-12-Ej-02-diagrama.svg)  
 
-Al arrancar, el autómata se encuentra en el estado inicial de reposo (ciclo 0). En el siguiente ciclo se realiza una transición al estado `E1`, lo que hace que se active la **señal de salida** (que en el estado anterior estaba a `0`)
+Al arrancar, el autómata se encuentra en el **estado inicial de reposo** (ciclo 0). En el **siguiente ciclo** se realiza una **transición** al estado `E1`, lo que hace que se active la **señal de salida** (que en el estado anterior estaba a `0`)
 
 
 
