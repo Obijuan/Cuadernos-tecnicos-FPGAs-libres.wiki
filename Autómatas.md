@@ -259,7 +259,7 @@ Implementamos el circuito aplicando las **reglas**. Las **reglas 1-4** hacen ref
 
 Las **reglas 5** y **6** NO aplican. Las **reglas 7** y **8** se aplican exactamente igual que en el ejemplo 1. Al estado `E0` no le llega ninguna transición, por lo que lo conectamos a `0` por su entrada. Al estado `E1` sólo le llega una transición proveniente del estado `E0`
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-14-Ej-02-reglas-7-8.svg)  
 
 TODO
 
