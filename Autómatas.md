@@ -230,7 +230,7 @@ Por último conectamos las salidas. Este circuito tiene una única salida, conec
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-10-impl-regla-14.svg)  
 
-¡Ya tenemos el circuito terminado! Ahora lo pasamos a **Icestudio**
+¡Ya tenemos el circuito terminado! Ahora lo pasamos a **Icestudio**. Como la etiqueta `T01` no la estamos utilizando en otras partes del circuito, la eliminamos. Y conectamos la salida de la transición directamente a `Next`
 
 TODO
 
