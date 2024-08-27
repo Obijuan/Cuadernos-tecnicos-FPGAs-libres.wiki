@@ -206,18 +206,12 @@ Nos fijamos en las transiciones que llegan a cada estado. Al estado `E0` NO LE L
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-06-impl-regla-7.svg)  
 
-Al estado `E1` le llega una única transición, procedente del estado `E0`. Según la **regla 8** hay que conectar por su entrada directamente la salida del biestable del estado `E0`
+Al estado `E1` le llega una única transición, procedente del estado `E0`. Según la **regla 8** hay que conectar por su entrada directamente la salida del biestable del estado `E0`. Esta conexión se puede hacer **mediante etiquetas**, o **directamente tirando un cable**. Uso esa segunda opción
 
-(Dibujo)  
-
-TODO
-
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-07-impl-regla-8.svg)  
 
 TODO
 
-
-El estado `E0` es el inicial y como no tiene ninguna transición que llegue hasta el, nunca se volverá a activar, por lo que por su entrada se pone un `0`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-02-Ej-01-cto.png)  
 
