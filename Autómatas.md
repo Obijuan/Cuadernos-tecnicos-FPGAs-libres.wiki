@@ -321,6 +321,13 @@ Este es el circuito final en Icestudio. Las etiquetas `T01` y `T10` no se usan p
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-24-Ej-03-cto.png)  
 
+En este **vídeo de Youtube** vemos el funcionamiento:
+
+TODO
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
+
 TODO
 
 
