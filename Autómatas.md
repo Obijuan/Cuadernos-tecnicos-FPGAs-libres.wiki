@@ -323,10 +323,13 @@ Este es el circuito final en Icestudio. Las etiquetas `T01` y `T10` no se usan p
 
 En este **vídeo de Youtube** vemos el funcionamiento:
 
+[![Click to see the youtube video](http://img.youtube.com/vi/LY3heHD7qAU/0.jpg)](https://www.youtube.com/watch?v=LY3heHD7qAU)  
+
+### Ejemplo 4: Pulso de 1 ciclo (tic)
+
 TODO
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
-
+### Ejemplo 5: Divisor entre 2: señal de 6Mhz
 
 TODO
 
