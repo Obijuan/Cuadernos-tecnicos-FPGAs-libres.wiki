@@ -283,7 +283,7 @@ Este es el resultado. Observamos en el **LEDOSCOPIO** que efectivamente la seña
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-18-Ej-02-resultado.svg)  
 
-¡¡El autómata funciona!!
+¡¡El autómata funciona!! (Regla 15)  
 
 ## Dos transiciones  
 
