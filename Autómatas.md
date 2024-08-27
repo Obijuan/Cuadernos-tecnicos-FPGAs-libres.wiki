@@ -317,6 +317,10 @@ Por último añadimos las entradas y las salidas (Reglas 13 y 14):
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-23-Ej-03-regla-13-14.svg)  
 
+Este es el circuito final en Icestudio. Las etiquetas `T01` y `T10` no se usan para generar las salidas, por lo que se podrían sustituir por cables. Sin embargo he preferido en este ejemplo dejarlas
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-24-Ej-03-cto.png)  
+
 TODO
 
 
