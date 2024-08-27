@@ -196,6 +196,10 @@ Con la **regla 3** añadimos la etiqueta `Next` a la entrada `load` de TODOS los
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-04-impl-regla-3.svg)  
 
+Aplicamos la **regla 4**. Colocamos las etiquetas a las salidas de los biestables, para conectarlos más adelante con el resto del circuito
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-05-impl-regla-4.svg)  
+
 TODO
 
 
@@ -214,6 +218,10 @@ Efectivamente, al apretar `SW1` se enciende el LED, y ya no hace nada más. El c
 En este ejemplo se genera la función **escalón**, que está a 0 en el ciclo 0 y luego se pone a 1 indefinidamente. En esta figura se muestra esta señal:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-03-Ej-02-escalon.svg)  
+
+
+
+
 
 TODO
 
