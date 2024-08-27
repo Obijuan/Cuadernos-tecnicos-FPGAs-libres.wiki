@@ -275,9 +275,9 @@ Este circuito NO tiene entradas, por lo que la **regla 13** NO aplica. La señal
 
 Este es el **circuito final**. La etiqueta `T01` se ha eliminado, porque no se usa. La etiqueta `E0` se conecta a `Next`. En **Icestudio 12** no está permitido conectar directamente etiquetas entre sí. Por eso se utiliza el bloque **wire** (de la colección icewires), que representa un cable
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-17-Ej-02-cto.png)  
 
-(Circuito)  
+TODO
 
 (Pantallazo resultado)  
 
