@@ -253,8 +253,9 @@ El diagrama de estados es similar al del ejemplo 1, pero la única transición q
 
 Al arrancar, el autómata se encuentra en el **estado inicial de reposo** (ciclo 0). En el **siguiente ciclo** se realiza una **transición** al estado `E1`, lo que hace que se active la **señal de salida** (que en el estado anterior estaba a `0`)
 
+Implementamos el circuito aplicando las **reglas**. Las **reglas 1-4** hacen referencia al **estado**, y las podemos aplicar todas de golpe fácilmente. Además, al ser un diagrama de **2 estados**, su aplicación es exactamente igual que en el **ejemplo 1**
 
-
+(Dibujo)  
 
 TODO
 
