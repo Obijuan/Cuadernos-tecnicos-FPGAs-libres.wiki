@@ -277,9 +277,12 @@ Este es el **circuito final**. La etiqueta `T01` se ha eliminado, porque no se u
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-17-Ej-02-cto.png)  
 
-TODO
+Este es el resultado. Observamos en el **LEDOSCOPIO** que efectivamente la señal generada es **el escalón**: está a `0` en el **ciclo 0** y se pone a `1`en el resto de ciclos. Por eso vemos el LED0 apagado y el resto de LEDs, 1-7 encendidos
 
-(Pantallazo resultado)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-18-Ej-02-resultado.svg)  
+
+¡¡El autómata funciona!!
+
 
 TODO
 
