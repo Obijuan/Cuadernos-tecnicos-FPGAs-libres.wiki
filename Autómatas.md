@@ -255,7 +255,7 @@ Al arrancar, el autómata se encuentra en el **estado inicial de reposo** (ciclo
 
 Implementamos el circuito aplicando las **reglas**. Las **reglas 1-4** hacen referencia al **estado**, y las podemos aplicar todas de golpe fácilmente. Además, al ser un diagrama de **2 estados**, su aplicación es exactamente igual que en el **ejemplo 1**
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-13-Ej-02-reglas-1-4.svg)  
 
 TODO
 
