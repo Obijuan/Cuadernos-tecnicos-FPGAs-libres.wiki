@@ -297,6 +297,12 @@ Este es el **diagrama de estados**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-19-Ej-03-diagrama.svg)  
 
+Aplicamos directamente las **reglas 1-4**. El resultado es el mismo que en los ejemplos anteriores, ya que es un autómata de 2 estados
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-13-Ej-02-reglas-1-4.svg)  
+
+
+
 TODO
 
 
