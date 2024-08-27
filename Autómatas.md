@@ -15,6 +15,7 @@
   * [Una transición](#una-transici%C3%B3n)  
     * [Ejemplo 1: LED off / on](#ejemplo-1-led-off--on)  
     * [Ejemplo 2: Escalón](#ejemplo-2-escal%C3%B3n)  
+  * [Dos transiciones](#dos-transiciones)  
 
 # Introducción
 
