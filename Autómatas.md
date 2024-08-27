@@ -261,6 +261,10 @@ Las **reglas 5** y **6** NO aplican. Las **reglas 7** y **8** se aplican exactam
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-14-Ej-02-reglas-7-8.svg)  
 
+La **regla 9** NO aplica, porque sólo hay 1 transición. La **regla 10** tampoco porque la transición NO está asociada a una entrada. Aplicamos la **regla 11** ya que es una transición de 1 ciclo
+
+(Dibujo)  
+
 TODO
 
 (Circuito)  
