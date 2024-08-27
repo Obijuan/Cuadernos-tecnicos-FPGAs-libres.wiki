@@ -222,6 +222,12 @@ Ahora aplicamos la **regla 12**. Nos dice que la generación de la señal `Next`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-08-impl-regla-12.svg)  
 
+Ya sólo nos falta conectar las entradas y las salidas. La **regla 13** nos dice que conectemos las entradas. En este ejemplo sólo tenemos una, la `SW1` que viene el pulsador `SW1` de la placa Alhambra II:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-09-impl-regla-13.svg)  
+
+Por último conectamos las salidas. Este circuito tiene una única salida, conectada al LED
+
 TODO
 
 
