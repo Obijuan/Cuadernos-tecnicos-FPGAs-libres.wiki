@@ -216,6 +216,12 @@ Ya tenemos la parte de los biestables completada. Llega el turno a las **transic
 
 La lectura de este circuito es: "Si el autómata está en el estado `E0` y se activa la entrada `SW1`, se activa la transición `T01`"
 
+La **regla 11** NO aplica porque NO tenemos transiciones asociadas a ciclos. La única que hay está asociada al pulsador `SW1`
+
+Ahora aplicamos la **regla 12**. Nos dice que la generación de la señal `Next` se debe hacer mediante una operación **OR** de todas las transiciones que haya. Como en este caso sólo hay 1 transición, no hace falta poner la OR. Se conecta la señal `Next` directamente a la señal `T01`
+
+(Dibujo)  
+
 TODO
 
 
