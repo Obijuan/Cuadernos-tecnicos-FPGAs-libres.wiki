@@ -192,6 +192,10 @@ Inicializamos los biestables según **la regla 2**. El correspondiente al estado
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-03-impl-regla-2.svg)  
 
+Con la **regla 3** añadimos la etiqueta `Next` a la entrada `load` de TODOS los Biestables D, para garantizar que todos cambian a la vez. Aprovechamos para añadir la conexión del **reloj del sistema** (que en Icestudio se hace automáticamente). Este reloj SIEMPRE llega a todos los elementos secuenciales de nuestros diseños
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-04-impl-regla-3.svg)  
+
 TODO
 
 
