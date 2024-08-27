@@ -220,7 +220,7 @@ La **regla 11** NO aplica porque NO tenemos transiciones asociadas a ciclos. La 
 
 Ahora aplicamos la **regla 12**. Nos dice que la generación de la señal `Next` se debe hacer mediante una operación **OR** de todas las transiciones que haya. Como en este caso sólo hay 1 transición, no hace falta poner la OR. Se conecta la señal `Next` directamente a la señal `T01`
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-08-impl-regla-12.svg)  
 
 TODO
 
