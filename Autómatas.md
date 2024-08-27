@@ -305,6 +305,10 @@ A cada estado sólo le llega una única transición. Por tanto, al aplicar las *
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-20-Ej-03-regla-8.svg)  
 
+Con la **regla 10** generamos las condiciones de las transiciones: etiquetas `T01` y `T10`. Como hay **2 transiciones**, necesitamos **2 puertas ANDs**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-21-Ej-03-regla-10.svg)  
+
 TODO
 
 
