@@ -286,6 +286,12 @@ Este es el resultado. Observamos en el **LEDOSCOPIO** que efectivamente la seña
 
 ## Dos transiciones  
 
+Seguimos con ejemplos sencillos de **2 estados**. Añadimos una transición más. Ahora tenemos autómatas con **2 estados** y **2 transiciones**
+
+### Ejemplo 3: LED on / off
+
+
+
 TODO
 
 
