@@ -17,6 +17,7 @@
     * [Ejemplo 2: Escalón](#ejemplo-2-escal%C3%B3n)  
   * [Dos transiciones](#dos-transiciones)  
     * [Ejemplo 3: LED on / off](#ejemplo-3-led-on--off)  
+    * [Ejemplo 4: Pulso de 1 ciclo (tic)](#ejemplo-4-pulso-de-1-ciclo-tic)  
 
 # Introducción
 
@@ -328,6 +329,8 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 ### Ejemplo 4: Pulso de 1 ciclo (tic)
 
 TODO
+
+* Generar un tic al apretar un pulsador
 
 ### Ejemplo 5: Divisor entre 2: señal de 6Mhz
 
