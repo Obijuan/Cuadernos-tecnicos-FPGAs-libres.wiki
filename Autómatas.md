@@ -283,6 +283,7 @@ Este es el resultado. Observamos en el **LEDOSCOPIO** que efectivamente la seña
 
 ¡¡El autómata funciona!!
 
+## Dos transiciones  
 
 TODO
 
