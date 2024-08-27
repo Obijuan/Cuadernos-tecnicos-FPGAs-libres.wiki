@@ -291,7 +291,9 @@ Seguimos con ejemplos sencillos de **2 estados**. Añadimos una transición más
 
 ### Ejemplo 3: LED on / off
 
+TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-19-Ej-03-diagrama.svg)  
 
 TODO
 
