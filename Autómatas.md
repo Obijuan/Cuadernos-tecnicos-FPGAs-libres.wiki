@@ -245,7 +245,8 @@ Efectivamente, al apretar `SW1` se enciende el LED, y ya no hace nada más. El c
 
 En este ejemplo se genera la función **escalón**, que está a `0` en el **ciclo 0** y luego se pone a `1` indefinidamente. En esta figura se muestra la señal escalón a **generar**:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-03-Ej-02-escalon.svg)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-11-Ej-02-escalon.svg)  
+
 
 
 
