@@ -226,7 +226,11 @@ Ya sólo nos falta conectar las entradas y las salidas. La **regla 13** nos dice
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-09-impl-regla-13.svg)  
 
-Por último conectamos las salidas. Este circuito tiene una única salida, conectada al LED
+Por último conectamos las salidas. Este circuito tiene una única salida, conectada al **LED D0**. El estado del LED lo determina el **estado E1**. En cuanto se activa `E1` hay que encender el LED. Por ello conectamos la etiqueta `E1` al LED (Es un autómata de Moore)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-10-impl-regla-14.svg)  
+
+¡Ya tenemos el circuito terminado! Ahora lo pasamos a **Icestudio**
 
 TODO
 
