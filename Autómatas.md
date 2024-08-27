@@ -200,6 +200,16 @@ Aplicamos la **regla 4**. Colocamos las etiquetas a las salidas de los biestable
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-05-impl-regla-4.svg)  
 
+Ahora nos fijamos en las salidas de los estados, en el diagrama. Del estado `E0` sale **una transición**. Del estado `E1` **No sale ninguna transición**. Por ello las **reglas 5** y **6** NO aplican
+
+Nos fijamos en las transiciones que llegan a cada estado. Al estado `E0` NO LE LLEGA ninguna transición, por lo que su entrada la ponemos a `0`, según la **regla 7**
+
+(Dibujo)  
+
+TODO
+
+ Al estado `E1` le llega una única transición
+
 TODO
 
 
