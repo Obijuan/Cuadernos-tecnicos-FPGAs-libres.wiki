@@ -309,6 +309,10 @@ Con la **regla 10** generamos las condiciones de las transiciones: etiquetas `T0
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-21-Ej-03-regla-10.svg)  
 
+Aplicamos la **regla 12** para generar la señal `Next`. Como hay **2 transiciones**, se necesita una **puerta OR**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-22-Ej-03-regla-12.svg)  
+
 TODO
 
 
