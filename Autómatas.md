@@ -336,6 +336,9 @@ TODO
 
 TODO
 
+### Ejemplo 6: Coche fantástico (Knight Rider)  
+
+TODO
 
 ------
 
