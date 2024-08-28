@@ -24,6 +24,7 @@
   * [Ejemplo 7: LED0 ó LED1](#ejemplo-7-led0-%C3%B3-led1)  
   * [Ejemplo 8: LED0 ó LED1 (II)](#ejemplo-8-led0-%C3%B3-led1-ii)  
   * [Ejemplo 9: LED0 y LED1](#ejemplo-9-led0-y-led1)  
+* [Esquema general de implementación de los estados](#esquema-general-de-implementaci%C3%B3n-de-los-estados)  
 
 # Introducción
 
