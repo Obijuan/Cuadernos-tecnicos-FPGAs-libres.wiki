@@ -19,7 +19,7 @@
     * [Ejemplo 3: LED on / off](#ejemplo-3-led-on--off)  
     * [Ejemplo 4: Pulso de 1 ciclo (tic)](#ejemplo-4-pulso-de-1-ciclo-tic)  
     * [Ejemplo 5: Divisor entre 2. Señal de 6Mhz](#ejemplo-5-divisor-entre-2-se%C3%B1al-de-6mhz)  
-    * [Ejemplo 6: Coche fantástico (Knight Rider](#ejemplo-6-coche-fant%C3%A1stico-knight-rider)  
+    * [Ejemplo 6: Coche fantástico (Knight Rider)](#ejemplo-6-coche-fant%C3%A1stico-knight-rider)  
 
 # Introducción
 
