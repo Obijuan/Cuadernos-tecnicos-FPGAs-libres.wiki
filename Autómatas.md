@@ -363,11 +363,13 @@ Las dos transiciones son **automáticas**: ambas se realizan en el ciclo siguien
 
 Este es el circuito en Icestudio:
 
-(circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-31-Ej-05-cto.png)  
 
-TODO
+Para comprobar el funcionamiento medimos la señal con el **analizador lógico icerok**. Este es el resultado
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-32-Ej-05-resultado.png)  
 
+Efectivamente, ¡Tenemos una señal de 6Mhz! 😃
 
 ### Ejemplo 6: Coche fantástico (Knight Rider)  
 
