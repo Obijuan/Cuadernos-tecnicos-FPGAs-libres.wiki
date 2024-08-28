@@ -466,7 +466,8 @@ Al estado E0 llegan 2 transiciones, por lo que por la **regla 9** hay que añadi
 
 Hacemos lo mismo con el resto de estados, ya que se comportan igual: de todos ellos salen 2 transiciones y llegan 2 transiciones: su estructura es la misma
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej09-03.svg)  
+
 
 TODO
 
