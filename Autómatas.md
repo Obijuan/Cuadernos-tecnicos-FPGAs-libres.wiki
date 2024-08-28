@@ -437,6 +437,18 @@ Modificamos el ejemplo 7 para añadir una nueva transición, desde el estado `E1
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej08-01-diagrama.svg)  
 
+Ahora la **regla 9** Sí aplica porque al estado `E2` le llegan dos transiciones. Por ello hay que añadir una **puerta OR** a la entrada del biestable del estado `E2`. El resto de los biestables se quedan iguales 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej08-02-reglas-1-7.svg)  
+
+Además, al haber una transición más, del estado `E1` al estado `E2` hay que añadir una condición nueva (etiqueta `T12`). Este es el **circuito en Icestudio**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej08-03-cto.png)  
+
+En este **vídeo de Youtube** vemos el funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
+
 TODO
 
 
