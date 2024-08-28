@@ -336,9 +336,9 @@ Inicialmente el autómata está en el **estado de reposo** (IDLE). Al activar la
 
 Este es el circuito de las transiciones y de la generación de la señal `Next` (Reglas 10, 11 y 12)
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-26-Ej-04-reglas-10-12.svg)  
 
-(Dibujo)
+TODO
 
 ### Ejemplo 5: Divisor entre 2: señal de 6Mhz
 
