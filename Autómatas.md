@@ -482,7 +482,11 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 # Esquema general de implementación de los estados
 
-En la siguiente figura se resume la implementación de un estado genérico `Ex` del que **salen 3 transiciones** hacia los estados `Ea`, `Eb` y `Ec`, y al que **entran 3 transiciones** procedentes de los estados `E1`, `E2` y `E3`.  Pero es válido para N transiciones de salida y M de entrada
+En la siguiente figura se muestra un fragmento de un **diagrama de estado genérico** en el que se ve el estado `Ex`, del que **salen 3 transiciones** hacia los estados `Ea`, `Eb` y `Ec`, y al que **entran 3 transiciones** procedentes de los estados `E1`, `E2` y `E3`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Esquema-estado-01.svg)  
+
+Las transiciones de entrada se agrupan mediante **puertas OR** (Regla 9). Para las de salida hay que colocar **demultiplexores 1-2 en cascada** (Regla 6). El estado `Ex` se implementa, de forma genérica como se muestra en esta figura:
 
 (Dibujo)  
 
