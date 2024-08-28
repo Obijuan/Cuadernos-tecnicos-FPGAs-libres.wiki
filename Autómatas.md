@@ -392,7 +392,7 @@ El circuito está compuesto de las dos partes típicas:  **La ruta de datos** y 
 
 En este **vídeo de Youtube** vemos el funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
+[![Click to see the youtube video](http://img.youtube.com/vi/aUMz1n3D9wo/0.jpg)](https://www.youtube.com/watch?v=aUMz1n3D9wo) 
 
 ¡¡El LED sigue perfectamente la secuencia!!
 
