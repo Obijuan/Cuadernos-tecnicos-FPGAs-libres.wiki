@@ -416,7 +416,11 @@ Vamos a **implementarlo** siguiendo las reglas. Primero aplicamos las reglas **1
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej07-02-reglas-1-4.svg)  
 
-Por la **regla 7** conectamos un `0` a la entrada del biestable `E0`.
+Del estado `E0` salen **2 transiciones**, por ello hay que aplicar la **regla 5**. Añadimos un **demultiplexor** de 1 a 2 a la salida del estado `E0`. Por su entrada de **selección** ponemos la entrada `SW1`, que es la que activa la transición `T01`. Este elemento es el que hace que haya una **bifurcación**. Desde el estado `E0` bien al `E1` o bien al `E2`
+
+Como no hay 2 transiciones que lleguen al mismo estado, la **regla 6** NO aplica
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej07-03-reglas-5-7.svg)  
 
 TODO
 
