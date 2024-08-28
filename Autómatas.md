@@ -328,12 +328,17 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 ### Ejemplo 4: Pulso de 1 ciclo (tic)
 
-TODO
+En este ejemplo se genera un **pulso de 1 ciclo** de anchura (lo llamamos tic) cuándo se aprieta el pulsador `SW1`. Este es el **diagrama de estados**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-25-Ej-04-diagrama.svg)  
 
+Inicialmente el autómata está en el **estado de reposo** (IDLE). Al activar la entrada `SW1` el autómata transita al estado **PULSO** donde pone a `1`la señal de salida. En el siguiente ciclo de reloj vuelve al estado inicial de reposo
 
-* Generar un tic al apretar un pulsador
+Este es el circuito de las transiciones y de la generación de la señal `Next` (Reglas 10, 11 y 12)
+
+TODO
+
+(Dibujo)
 
 ### Ejemplo 5: Divisor entre 2: señal de 6Mhz
 
