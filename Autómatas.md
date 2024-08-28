@@ -500,6 +500,7 @@ Las etiquetas `Exy` representan los cables que conectan el biestable que dalen d
 
 TODO
 
+* Ej. del autómata de simplez
 
 ------
 
