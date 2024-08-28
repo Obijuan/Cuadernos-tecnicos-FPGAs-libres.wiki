@@ -435,7 +435,7 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 Modificamos el ejemplo 7 para añadir una nueva transición, desde el estado `E1` al `E2`. Ahora el LED1 se puede encender mediante dos acciones. Bien pulsador `SW2` o bien pulsando `SW1` dos veces. Ahora al estado `E2` se puede llegar por dos sitios diferentes: tiene 2 transiciones de entrada
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej08-01-diagrama.svg)  
 
 TODO
 
