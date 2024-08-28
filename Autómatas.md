@@ -386,7 +386,15 @@ Observamos que este autómata es **exactamente igual** que el del ejemplo 3, par
 
 Este es el **circuito en Icestudio**:  
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-34-Ej-06-cto.png)  
+
+El circuito está compuesto de las dos partes típicas:  **La ruta de datos** y el **controlador**. La ruta de datos es el registro de desplazamiento a izquierda y direcha, por donde se desplaza el LED. El controlador es el que **decide** cuándo desplazar hacia una lado o hacia el otro, en función de la situación actual del LED
+
+En este **vídeo de Youtube** vemos el funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
+
+¡¡El LED sigue perfectamente la secuencia!!
 
 
 TODO
