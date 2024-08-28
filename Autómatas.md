@@ -470,6 +470,8 @@ Hacemos lo mismo con el resto de estados, ya que se comportan igual: de todos el
 
 Como hay **6 transiciones**, en total hay 6 Puertas AND, que luego se combinan mediante **puertas OR** para obtener la senal `Next`  (Reglas 10-12)
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej09-04.svg)  
+
 TODO
 
 
