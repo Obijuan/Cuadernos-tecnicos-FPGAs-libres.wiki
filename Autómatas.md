@@ -375,6 +375,7 @@ Efectivamente, ¡Tenemos una señal de 6Mhz! 😃
 ### Ejemplo 6: Coche fantástico (Knight Rider)  
 
 TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-33-Ej-06-diagrama.svg)  
 
 ------
 
