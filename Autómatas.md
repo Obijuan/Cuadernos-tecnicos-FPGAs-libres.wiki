@@ -458,8 +458,15 @@ Este es un ejemplo de un autómata de **3 estados** y **6 transiciones**. Desde 
 
 Hay dos pulsadores, `SW1` y `SW2` que controlan los LEDs 0 y 1 respectivamente. Cada pulsador cambia el estado de su led correspondiente, pero garantizando que nunca estén los dos LEDs encendidos a la vez
 
-Vamos a fijarnos en un único estado: el `E0`. Salen dos transiciones: `T01` (hacia el estado E1) y `T02` (hacia el estado E2). Si se pulsa el botón `SW1` se activa la transición `T01`. Situamos un **demultiplexor 2 a 1** a su salida (Regla 5) con la señal `SW1` por su entrada de selección
+Vamos a fijarnos en un único estado: el `E0`. Salen dos transiciones: `T01` (hacia el estado E1) y `T02` (hacia el estado E2). Si se pulsa el botón `SW1` se activa la transición `T01`. Situamos un **demultiplexor 2 a 1** a su salida (Regla 5) con la señal `SW1` por su entrada de selección. Usamos las etiquetas `E01` y `E02`
 
+Al estado E0 llegan 2 transiciones, por lo que por la **regla 9** hay que añadir una **puerta OR**. Las transiciones llegan de los estados E1 y E2, por lo que usamos las etiquetas `E10` y `E20`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej09-02.svg)  
+
+Hacemos lo mismo con el resto de estados, ya que se comportan igual: de todos ellos salen 2 transiciones y llegan 2 transiciones: su estructura es la misma
+
+(Dibujo)  
 
 TODO
 
