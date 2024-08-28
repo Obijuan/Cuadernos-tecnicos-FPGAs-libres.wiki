@@ -422,7 +422,7 @@ Como no hay 2 transiciones que lleguen al mismo estado, la **regla 6** NO aplica
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej07-03-reglas-5-7.svg)  
 
-Aplicamos el resto de reglas como ya conocemos. Este es el **circuito en Icestudio**
+Aplicamos el resto de reglas como ya conocemos. Este es el **circuito en Icestudio**. Las etiquetas `E01` y `E02` se han sustituido por su cables correspondientes
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej07-04-cto.png)  
 
