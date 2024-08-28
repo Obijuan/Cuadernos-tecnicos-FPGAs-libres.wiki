@@ -338,6 +338,14 @@ Este es el circuito de las transiciones y de la generación de la señal `Next` 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-26-Ej-04-reglas-10-12.svg)  
 
+Este es el circuito final. La etiqueta **T10** se ha sustituido por un cable. La señal de salida es la del estado **PULSO** (`E1`). Para resaltar que es una salida se saca por la etiqueta `Pulso`. La medición se realiza con el **Analizador lógico iceRok**
+
+TODO
+
+(Circuito)  
+
+(Resultado)  
+
 TODO
 
 ### Ejemplo 5: Divisor entre 2: señal de 6Mhz
