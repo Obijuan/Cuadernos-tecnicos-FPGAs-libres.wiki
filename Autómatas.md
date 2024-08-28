@@ -374,8 +374,23 @@ Efectivamente, ¡Tenemos una señal de 6Mhz! 😃
 
 ### Ejemplo 6: Coche fantástico (Knight Rider)  
 
-TODO
+Vamos a generar la secuencia del **coche fantástico** (Knight Rider) en los LEDs, utilizando un autómata. Este es el **diagrama de estados** del autómata
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-33-Ej-06-diagrama.svg)  
+
+Los estados se denominan **Derecha** e **izquierda**. Cuando el autómata está en el estado **Derecha** (`E0`), significa que el LED se está desplazando hacia la derecha. Cuando se encuentra en el estado **Izquierda** (`E1`) el LED se mueve hacia la izquierda
+
+Lo que hace cambiar de un estado a otro son las señales `EndR` y `EndL`. La señal `EndR` se activa cuando LED ha alcanzdo el **extremo derecho**. La señal `EndL` se activa cuando el LED ha alcanzado el **extremo izquierdo**. En ambos casos hay que transitar al otro estado
+
+Observamos que este autómata es **exactamente igual** que el del ejemplo 3, para encender/apagar el LED con los pulsadores `SW1` y `SW2`. Lo que cambia es la semántica
+
+Este es el **circuito en Icestudio**:  
+
+(Dibujo)  
+
+
+TODO
+
 
 ------
 
