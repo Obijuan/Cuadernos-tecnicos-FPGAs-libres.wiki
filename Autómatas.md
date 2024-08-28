@@ -21,6 +21,7 @@
     * [Ejemplo 5: Divisor entre 2. Señal de 6Mhz](#ejemplo-5-divisor-entre-2-se%C3%B1al-de-6mhz)  
     * [Ejemplo 6: Coche fantástico (Knight Rider)](#ejemplo-6-coche-fant%C3%A1stico-knight-rider)  
 * [Autómatas de 3 estados](#aut%C3%B3matas-de-3-estados)  
+  * [Ejemplo 7: LED0 ó LED1](#ejemplo-7-led0-%C3%B3-led1)  
 
 # Introducción
 
