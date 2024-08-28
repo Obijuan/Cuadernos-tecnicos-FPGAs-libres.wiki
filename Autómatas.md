@@ -430,6 +430,11 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/3yZHBBNJu6s/0.jpg)](https://www.youtube.com/watch?v=3yZHBBNJu6s) 
 
+## Ejemplo 8: LED0 ó LED1 (II)
+
+Modificamos el ejemplo 7 para añadir una nueva transición, desde el estado `E1` al `E2`. Ahora el LED1 se puede encender mediante dos acciones. Bien pulsador `SW2` o bien pulsando `SW1` dos veces. Ahora al estado `E2` se puede llegar por dos sitios diferentes: tiene 2 transiciones de entrada
+
+(Dibujo)  
 
 TODO
 
