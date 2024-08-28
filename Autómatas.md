@@ -399,6 +399,14 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 # Autómatas de 3 estados
 
+El siguiente nivel en complejidad es tener **autómatas con 3 estados**. Ahora ya es posible que desde un mismo estado origen salgan 2 transiciones, hacia estados diferentes. Y también desde estados diferentes se puede llegar a un mismo estado. Veremos ejemplos muy sencillos para entender cómo se gestionan estos casos, **aplicando las reglas** correspondientes
+
+## Ejemplo 7: LED0 ó Led1
+
+TODO
+
+El **autómata más sencillo** posible es el que tiene al menos **2 estados**. Nos sirve para describir circuitos que puedan estar en **dos estados** diferentes: **Encendido/Apagado**, **Derecha/Izquierda**, **En espera/funcionando**...
+
 TODO
 
 
