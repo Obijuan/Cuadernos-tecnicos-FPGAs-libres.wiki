@@ -353,6 +353,8 @@ Comprobamos que efectivamente se ha generado la señal **Pulso**, que tiene 1 ci
 
 TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-29-Ej-05-diagrama.svg)  
+
 ### Ejemplo 6: Coche fantástico (Knight Rider)  
 
 TODO
