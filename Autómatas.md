@@ -416,6 +416,8 @@ Vamos a **implementarlo** siguiendo las reglas. Primero aplicamos las reglas **1
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej07-02-reglas-1-4.svg)  
 
+Por la **regla 7** conectamos un `0` a la entrada del biestable `E0`.
+
 TODO
 
 
