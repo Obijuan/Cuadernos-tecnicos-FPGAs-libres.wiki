@@ -452,10 +452,9 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 ## Ejemplo 9: LED0 y LED1
 
-
-
 TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej09-01-diagrama.svg)  
 
 ------
 
