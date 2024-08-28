@@ -396,6 +396,7 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 ¡¡El LED sigue perfectamente la secuencia!!
 
+# Autómatas de 3 estados
 
 TODO
 
