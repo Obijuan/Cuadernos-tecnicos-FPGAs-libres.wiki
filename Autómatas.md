@@ -330,6 +330,9 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-25-Ej-04-diagrama.svg)  
+
+
 * Generar un tic al apretar un pulsador
 
 ### Ejemplo 5: Divisor entre 2: señal de 6Mhz
