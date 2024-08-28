@@ -480,6 +480,11 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/fmUqdLBDkbk/0.jpg)](https://www.youtube.com/watch?v=fmUqdLBDkbk) 
 
+# Esquema general de implementación de los estados
+
+En la siguiente figura se resume la implementación de un estado genérico `Ex` del que **salen 3 transiciones** hacia los estados `Ea`, `Eb` y `Ec`, y al que **entran 3 transiciones** procedentes de los estados `E1`, `E2` y `E3`.  Pero es válido para N transiciones de salida y M de entrada
+
+(Dibujo)  
 
 TODO
 
