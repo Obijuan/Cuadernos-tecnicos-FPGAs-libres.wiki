@@ -428,7 +428,8 @@ Aplicamos el resto de reglas como ya conocemos. Este es el **circuito en Icestud
 
 En este **vídeo de Youtube** vemos el funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
+[![Click to see the youtube video](http://img.youtube.com/vi/3yZHBBNJu6s/0.jpg)](https://www.youtube.com/watch?v=3yZHBBNJu6s) 
+
 
 TODO
 
