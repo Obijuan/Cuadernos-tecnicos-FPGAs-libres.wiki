@@ -545,6 +545,14 @@ Vemos el patrón perfectamente en el cronograma. Siempre se se hacen dos transic
 
 # Tablero de juego
 
+Los autómatas son pequeños "cerebros" que gobiernas otros circuitos. Los describimos mediante un **diagrama de estado**. Y como hemos visto, a partir de esta descripción gráfica **implementamos** el circuito, siguiendo las reglas dadas
+
+Estos diagramas son **Nuestros tableros de juego**, por donde se mueve **una ficha** de casilla en casilla, siguiendo las instrucciones de las **transiciones** y las **entradas**, que determina la casilla destino
+
+Estos tableros también los podemos ver como **escenarios** por donde se mueve **una partícula**
+
+(Dibujo: Animación de una ficha por un autómata)  
+
 TODO
 
 
