@@ -528,7 +528,11 @@ Otro enfoque es el de **generar** directamente valores para las entradas `a` y `
 
 Vamos a generar 3 valores para `a` y 3 para `b`, para simular como si hubiese 3 instrucciones en total: 2 de tipo `a` (cortas) y una de tipo `b` (larga)
 
-Esta generación la hacemos encadenando biestables, y conectándolos en **bucle**, para que se repita el patrón 
+Esta generación la hacemos **encadenando biestables**, y conectándolos en **bucle**, para que **se repita el patrón** 
+
+(Circuito)  
+
+(Pruebas)  
 
 TODO
 
