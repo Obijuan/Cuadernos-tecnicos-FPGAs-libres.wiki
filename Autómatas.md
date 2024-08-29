@@ -589,7 +589,7 @@ Next = (E0 + E1) * inc + E2 * rst
 
 Y este es el nuevo circuto, un poquito **más simplificado**:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-05-ej11-cto-transiciones2.svg)  
 
 
 TODO
