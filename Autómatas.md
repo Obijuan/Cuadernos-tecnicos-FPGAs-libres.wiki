@@ -26,6 +26,7 @@
   * [Ejemplo 9: LED0 y LED1](#ejemplo-9-led0-y-led1)  
 * [Esquema general de implementación de los estados](#esquema-general-de-implementaci%C3%B3n-de-los-estados)  
 * [Ejemplo 10: Autómata del controlador de Símplez](#ejemplo-10-aut%C3%B3mata-del-controlador-de-simplez)  
+* [Tablero de juego](#tablero-de-juego)  
 
 # Introducción
 
