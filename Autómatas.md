@@ -572,7 +572,7 @@ Este es el **circuito de estado** con los **biestables D**. Es la típica conexi
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-03-ej11-cto-estado.svg)  
 
-Para las **transiciones** aplicamos las reglas que ya conocemos, y obtenemos este circuito:
+Para las **transiciones** aplicamos las reglas que ya conocemos, y obtenemos este circuito. En total hay **3 transiciones** por lo que usamos **3 puertas AND**, que luego las combinamos con **puertas OR** para obtener la señal `Next`
 
 (Dibujo)  
 
