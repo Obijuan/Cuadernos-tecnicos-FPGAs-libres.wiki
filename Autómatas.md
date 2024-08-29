@@ -560,6 +560,7 @@ También veremos cómo **combinar varios autómatas** independientes para crear 
 
 ## Ejemplo 11: Contador de 2 eventos con reset
 
+En el []()  cuaderno técnico xxx vimos cómo construir contadores de eventos, utilizando codificación one-hot. PERO estos contadores, en realidad, son un caso particular de un autómata. Así que lo diseñaremos como un autómata, a partir de su diagrama de estado, y luego aplicaremos simplificaciones
 
 
 TODO
