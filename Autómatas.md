@@ -27,6 +27,7 @@
 * [Esquema general de implementación de los estados](#esquema-general-de-implementaci%C3%B3n-de-los-estados)  
 * [Ejemplo 10: Autómata del controlador de Símplez](#ejemplo-10-aut%C3%B3mata-del-controlador-de-simplez)  
 * [Tablero de juego](#tablero-de-juego)  
+  * [Ejemplo 11: Contador de 2 eventos con reset](#ejemplo-11-contador-de-2-eventos-con-reset)  
 
 # Introducción
 
