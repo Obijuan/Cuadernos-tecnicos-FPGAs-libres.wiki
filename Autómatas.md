@@ -574,7 +574,23 @@ Este es el **circuito de estado** con los **biestables D**. Es la típica conexi
 
 Para las **transiciones** aplicamos las reglas que ya conocemos, y obtenemos este circuito. En total hay **3 transiciones** por lo que usamos **3 puertas AND**, que luego las combinamos con **puertas OR** para obtener la señal `Next`
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-04-ej11-cto-transiciones.svg)  
+
+PERO este circuito se puede simplicar dado que las transiciones del estado `E0` y `E1` se activan con la misma señal `inc`. Por ello se puede sacar "factor común" la señal `inc`. De forma algebraica, el circuito actual de transición que tenemos está definido por esta ecuación:
+
+```
+Next = E0 * inc + E1 * inc + E2 * rst
+```
+Sacando factor cómun la señal `inc` nos queda esta ecuación:
+
+```
+Next = (E0 + E1) * inc + E2 * rst
+```
+
+Y este es el nuevo circuto, un poquito **más simplificado**:
+
 (Dibujo)  
+
 
 TODO
 
