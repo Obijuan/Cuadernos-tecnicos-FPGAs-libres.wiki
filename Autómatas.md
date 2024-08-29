@@ -516,6 +516,12 @@ Aplicando las **reglas** que ya conocemos, implementamos este autómata. Vamos a
 
 He dejado **cables** para todas las transiciones, para enfatizar su parecido con el diagrama de estados original. Pero se podrían usar etiquetas, sobre todo para los cables que van de derecha a izquierda
 
+Con los cables que ve claramente que en este circuito hay **2 bucles**. Uno que va del estado `E0` al `E1` y de nuevo al `E0`. Y otro que recorre todos los estados hasta llegar al inicial de nuevo: `E0`➡️`E1`➡️`E2`➡️`E3`➡️`E0`
+
+En total hay 5 transiciones, que se generan con este circuito:
+
+(Dibujo)  
+
 TODO
 
 
