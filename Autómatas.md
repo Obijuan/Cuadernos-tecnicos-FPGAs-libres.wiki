@@ -536,6 +536,12 @@ Vemos el resultado en analizador lógico. La captura se realiza al apretar el pu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Simplez-05-resultado.png)  
 
+El estado `E0` es temporal. Siempre que se alcanza se pasa directamente al `E1` en el ciclo siguiente. Esto lo observamos en el cronograma. El estado `E1` es donde se comprueba la entrada recibida `a` o `b`, y en función de esa entrada transita a `E0` ó a `E1`. Las **lineas verticales amarillas** marcan el ciclo donde se lee la entrada. Vemos que cuando es `a`, el siguiente estado siempre es `E0`. Pero cuando es `b` el siguiente es `E2`. El estado `E2` también es transitorio y pasa directamente a `E3`. Y desde este último lo mismo: se pasa directamente al inicial `E0`.
+
+Vemos el patrón perfectamente en el cronograma. Siempre se se hacen dos transiciones de tipo `a` y a la tercera se hace de tipo `b`
+
+**¡Nuestro controlador funciona!**
+
 TODO
 
 
