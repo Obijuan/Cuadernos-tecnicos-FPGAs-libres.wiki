@@ -553,6 +553,11 @@ Estos tableros también los podemos ver como **escenarios** por donde se mueve *
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-01-intro.gif)  
 
+Sabemos que cada **tablero de juego** es en realidad **un controlador**, que hará una tarea específica. PERO en esta sección vamos a ver ejemplos centrándonos en el **movimiento de la ficha**, con independencia de su utilidad. Los circuitos de ejemplo lo que harán será **mover LEDS** por diferentes casillas. La ventaja de esto es que es muy visual, y fácil de comprobar su funcionamiento
+
+## Ejemplo 11: Contador de 2 eventos con reset
+
+
 
 TODO
 
