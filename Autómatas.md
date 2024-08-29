@@ -510,7 +510,9 @@ Vamos a reescribir el **diagrama de estados** utilizando la nomenclatura que hem
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Simplez-01-diagrama.svg)  
 
+Aplicando las **reglas** que ya conocemos, implementamos este autómata. Vamos a ver primero la pinta que tiene el circuito del estado:
 
+(Dibujo)  
 
 
 TODO
