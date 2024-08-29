@@ -522,6 +522,13 @@ En total hay **5 transiciones**, que se generan con este circuito:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Simplez-03-cto-transiciones.svg)  
 
+Antes de implementar el autómata, hay que pensar **cómo probarlo!**. ¿Cómo sabemos si este controlador funciona? Una forma sería construir un Simplez completo, y probarlo con diferentes programas. Pero esto es bastante arduo y fuera del contexto de este cuaderno técnico
+
+Otro enfoque es el de **generar** directamente valores para las entradas `a` y `b`, y utilizar el **analizador lógico** para ver la evolución de los estados
+
+Vamos a generar 3 valores para `a` y 3 para `b`, para simular como si hubiese 3 instrucciones en total: 2 de tipo `a` (cortas) y una de tipo `b` (larga)
+
+Esta generación la hacemos encadenando biestables, y conectándolos en **bucle**, para que se repita el patrón 
 
 TODO
 
