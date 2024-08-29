@@ -528,9 +528,11 @@ Otro enfoque es el de **generar** directamente valores para las entradas `a` y `
 
 Vamos a generar 3 valores para `a` y 3 para `b`, para simular como si hubiese 3 instrucciones en total: 2 de tipo `a` (cortas) y una de tipo `b` (larga)
 
-Esta generación la hacemos **encadenando biestables**, y conectándolos en **bucle**, para que **se repita el patrón** 
+Esta generación la hacemos **encadenando biestables**, y conectándolos en **bucle**, para que **se repita el patrón**. Cada vez que el autómata entra en el estado `E1` se aprovecha para desplazar los biestables, generando el siguiente valor para `a` y `b` 
 
-(Circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Simplez-04-cto.png)  
+
+Vemos el resultado en analizador lógico. La captura se realiza al apretar el pulsador `SW1`. Cuando el autómata alcanza el estado `E0` y si el pulsador `SW1` se había apretado, se hace la captura:
 
 (Pruebas)  
 
