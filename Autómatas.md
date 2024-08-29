@@ -506,16 +506,15 @@ Por tanto, este autómata tiene **2 entradas**: Una correspondiente a las instru
 
 La **salidas** del autómata están asociadas a sus estados (es un autómata de Moore), y su detalle no nos interesa. Habrá una salida correspondiente al estado `E0`, otra para el `E1`, etc...
 
-Vamos a reescribir el **diagrama de estados**, utilizando esta nueva nomeclatura:
+Vamos a reescribir el **diagrama de estados** utilizando la nomenclatura que hemos usado en este cuaderno técnico y sustituyendo las instrucciones por las nuevas entradas `a` y `b`
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Simplez-01-diagrama.svg)  
 
 
 
 
 TODO
 
-* Ej. del autómata de simplez
 
 ------
 
