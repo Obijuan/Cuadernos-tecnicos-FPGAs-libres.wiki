@@ -568,7 +568,13 @@ En este ejemplo diseñaremos un contador de eventos, que cuenta hasta 2 eventos,
 
 La entrada de `rst` sólo es **sensible** cuando el contador ha alcanzado su **valor máximo**. Si se activa cuando está en el estado `E1` no hace nada. El comportamiento típico de reset es poner a cero cuando se activa, con independencia del valor del propio contador. Pero eso es lo bueno de definir el contador con **nuestro propio autómata**: podemos definir el comportamiento que queramos
 
+Este es el **circuito de estado** con los **biestables D**. Es la típica conexión **en cadena**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-03-ej11-cto-estado.svg)  
+
+Para las **transiciones** aplicamos las reglas que ya conocemos, y obtenemos este circuito:
+
+(Dibujo)  
 
 TODO
 
