@@ -542,6 +542,8 @@ Vemos el patrón perfectamente en el cronograma. Siempre se se hacen dos transic
 
 **¡Nuestro controlador funciona!**
 
+# Tablero de juego
+
 TODO
 
 
