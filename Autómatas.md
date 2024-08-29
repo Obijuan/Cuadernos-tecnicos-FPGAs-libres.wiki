@@ -512,8 +512,9 @@ Vamos a reescribir el **diagrama de estados** utilizando la nomenclatura que hem
 
 Aplicando las **reglas** que ya conocemos, implementamos este autómata. Vamos a ver primero la pinta que tiene el circuito del estado:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Simplez-02-cto-estado.svg)  
 
+He dejado **cables** para todas las transiciones, para enfatizar su parecido con el diagrama de estados original. Pero se podrían usar etiquetas, sobre todo para los cables que van de derecha a izquierda
 
 TODO
 
