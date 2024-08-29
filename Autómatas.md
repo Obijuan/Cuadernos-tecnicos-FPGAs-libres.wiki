@@ -494,7 +494,22 @@ Las transiciones de entrada se agrupan mediante **puertas OR** (Regla 9). Para l
 
 Las etiquetas `Exy` representan los cables que conectan el biestable que dalen del estado `Ex` y llegan al estado `Ey`
 
-# Autómatas de más estados  
+# Ejemplo 10: Autómata del controlador de Simplez
+
+Ahora que ya sabemos cómo implementar los autómatas a partir de su diagrama de estados, vamos a practicarlo con el **controlador** del procesador Símplez presentado al comienzo del cuaderno técnico:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/intro-01.svg)  
+
+Es un autómata de **4 estados** y **5 transiciones**. De estas transiciones, 3 son incodicionales: llevan al autómata al siguiente estado, y las 2 restantes dependen de la instrucción decodificada.
+
+Por tanto, este autómata tiene **2 entradas**: Una correspondiente a las instrucciones CLR, DEC, BR y BZ, y otra a las instrucciones de acceso a memoria: LD, ST y ADD
+
+La **salidas** del autómata están asociadas a sus estados (es un autómata de Moore), y su detalle no nos interesa. Habrá una salida correspondiente al estado `E0`, otra para el `E1`, etc...
+
+Vamos a reescribir el **diagrama de estados**, utilizando esta nueva nomeclatura:
+
+(Dibujo)  
+
 
 
 
