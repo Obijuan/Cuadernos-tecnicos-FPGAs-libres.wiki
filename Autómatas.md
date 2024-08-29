@@ -551,7 +551,8 @@ Estos diagramas son **Nuestros tableros de juego**, por donde se mueve **una fic
 
 Estos tableros también los podemos ver como **escenarios** por donde se mueve **una partícula**
 
-(Dibujo: Animación de una ficha por un autómata)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-01-intro.gif)  
+
 
 TODO
 
