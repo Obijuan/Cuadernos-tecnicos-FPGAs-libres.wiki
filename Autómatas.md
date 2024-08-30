@@ -696,7 +696,7 @@ Este es el **circuito en Icestudio**:
 
 En este **vídeo de Youtube** vemos el funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/RvbTKf14eJk/0.jpg)](https://www.youtube.com/watch?v=RvbTKf14eJk)  
 
 Con el pulsador `SW1` determinamos qué recorrido debe seguir el LED. **¡Funciona!**
 
