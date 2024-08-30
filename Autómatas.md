@@ -734,6 +734,9 @@ TODO
   * Generación seleccionable entre dos señales (2 divisores)
 * Fin!
   
+# Enlaces
+
+* Semáforo, By Tomas 21:45, 19 January 2007 (UTC) - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=1763139
 
 ------
 
