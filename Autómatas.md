@@ -668,6 +668,23 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 ## Ejemplo 13: Bifurcación manual  
 
+Supongamos ahora que tenemos un **tablero** que representa un escenario por el que se mueve nuestra **partícula**. Este tablero está dividido en **2 tramos**: que llamamos **tramo 1** y **tramo 2**. Cada tramo es de 3 casillas (3 LEDs). Entre ambos tramos hay **una bifurcación**, que permite que la partícula avance hacia el tramo 2 ó bien repita el tramo 1. 
+
+(Dibujo tablero)  
+
+
+Esta bifurcación es una especie de **cambio de agujas**, que podemos configurar como queramos con la entrada `cambio`. Si `cambio` está activado (vale `1`) entonces se avanza hacia el tramo 2, pero si vale `0` entonces se **repite** el tramo 1
+
+
+(Animación)  
+
+(Dibujo diagrama de estados)  
+
+(Implementación circuito)  
+
+(Video funcionamiento)  
+
+
 TODO
 
 
