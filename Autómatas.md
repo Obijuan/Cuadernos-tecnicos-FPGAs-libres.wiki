@@ -657,11 +657,11 @@ Este es el **circuito en Icestudio**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-12-ej12-cto.png)  
 
-TODO
+En este **vídeo de Youtube** vemos el funcionamiento:
 
-(Vídeo del funcionamiento)  
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
-(Dibujo)  
+**El circuito funciona**. Vemos cómo el **LED de desplaza** hacia la derecha, periódicamente
 
 TODO
 
