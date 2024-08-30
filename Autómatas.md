@@ -623,6 +623,10 @@ La ficha (estado activo) representa el LED encendido. Como la señal `time` se p
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-08-ej12-animacion.gif)  
 
+Ahora pasamos a su implementación. El **circuito de estado** es el mismo que el del Ejemplo 11: tres biestables encadenados. Siguiendo las reglas, creamos el **circuito de las transiciones**
+
+
+
 (Implementación circuito)  
 
 (Circuito final)  
