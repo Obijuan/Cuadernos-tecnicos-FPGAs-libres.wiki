@@ -680,7 +680,7 @@ La ficha recorre 2 veces el tramo 1, y luego pasa al tramo 2, para volver a come
 
 El **diagrama de estado** asociado a este **tablero** es el siguiente:
 
-(Dibujo diagrama de estados)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-15-ej13-diagrama.svg)  
 
 (Implementación circuito)  
 
