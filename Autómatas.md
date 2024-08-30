@@ -674,8 +674,11 @@ Supongamos ahora que tenemos un **tablero** que representa un escenario por el q
 
 Esta bifurcación es una especie de **cambio de agujas**, que podemos configurar como queramos con la entrada `cambio`. Si `cambio` está activado (vale `1`) entonces se avanza hacia el tramo 2, pero si vale `0` entonces se **repite** el tramo 1. En esta animación vemos cómo se mueve, por diferentes recorridos según el valor de `cambio`
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-15-ej13-animacion.gif)  
 
-(Animación)  
+La ficha recorre 2 veces el tramo 1, y luego pasa al tramo 2, para volver a comenzar la secuencia de movimiento desde el inicio. Modificando la variable `cambio` se consiguen otras secuencias
+
+El **diagrama de estado** asociado a este **tablero** es el siguiente:
 
 (Dibujo diagrama de estados)  
 
