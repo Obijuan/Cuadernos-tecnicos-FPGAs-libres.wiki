@@ -707,6 +707,8 @@ En este ejemplo nuestra **partícula** se mueve hacia la **derecha** por un tabl
 
 Este es nuestro **tablero** de juego:
 
+
+TODO
 (Dibujo tablero)  
 
 (animación)  
@@ -719,7 +721,19 @@ Este es nuestro **tablero** de juego:
 
 
 TODO
+## Ejemplo 15: contador de vueltas  
 
+TODO
+
+## Ejemplo 16: Recorrido automatizado
+
+TODO
+
+* Automatas del sistema
+  * Generador on/off
+  * Generación seleccionable entre dos señales (2 divisores)
+* Fin!
+  
 
 ------
 
