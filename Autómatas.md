@@ -608,6 +608,8 @@ Cuando el autómata está en el estado E1 (Led D6 encendido), la tecla `SW2` NO 
 
 **Nuestro contador especial funciona** tal como lo habíamos diseñado
 
+## Ejemplo 12: Movimiento de un LED en 3 posiciones  
+
 TODO
 
 
