@@ -598,6 +598,15 @@ Así queda el circuito en Icestudio:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-06-ej11-cto.png)  
 
+En este **vídeo de Youtube** vemos el funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
+El estado del autómata se muestra en los LEDs D7-D5 (alineación izquierda), en codificación **one-hot**. Inicialmente está encendido el LED D7, indicando que el contador está a 0 (en reposo). Al apretar `SW1` se desplaza una posición a la derecha. Y al volver a apretarlo otra más. Sucesivas pulsaciones no provocan más incrementos. Para volver al estado inicial hay que pulsar `SW2` 
+
+Cuando el autómata está en el estado E1 (Led D6 encendido), la tecla `SW2` NO está activa: no se hace reset
+
+Nuestro contador especial funciona tal como lo habíamos diseñado
 
 TODO
 
