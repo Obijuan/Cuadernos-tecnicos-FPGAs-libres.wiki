@@ -625,6 +625,16 @@ La ficha (estado activo) representa el LED encendido. Como la señal `time` se p
 
 Ahora pasamos a su implementación. El **circuito de estado** es el mismo que el del Ejemplo 11: tres biestables encadenados. Siguiendo las reglas, creamos el **circuito de las transiciones**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-09-ej12-cto-transiciones.svg)  
+
+Debido a que la señal `time` se usa en TODAS las transiciones, se puede sacar "factor común". Verbalmente se diría así: Si estamos en el estado `E0` **O** en el `E1`  **O** en el `E2` **Y** se activa `time`, entonces hay que activar la señal `next` para capturar el nuevo estado. De forma algebraica, lo expresamos así:
+
+```
+Next = E0 * time + E1 * time + E2 * time = (E0 + E1 + E2) * time
+```
+
+El circuito queda así:
+
 
 
 (Implementación circuito)  
