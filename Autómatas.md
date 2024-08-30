@@ -591,6 +591,12 @@ Y este es el nuevo circuto, un poquito **más simplificado**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-05-ej11-cto-transiciones2.svg)  
 
+> [!NOTE]  
+> Usar el circuito simplificado nos permite verlo mejor en Icestudio, ya que ocupa menos espacio en pantalla. SIN EMBARGO, ambos cirucitos **ocupan los MISMOS recursos en la FPGA**, ya que al realizar la síntesis todos los circuitos SE SIMPLIFICAN INTERNAMENTE
+
+Así queda el circuito en Icestudio:
+
+(Dibujo)  
 
 TODO
 
