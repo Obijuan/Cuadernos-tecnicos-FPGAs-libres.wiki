@@ -703,6 +703,21 @@ Con el pulsador `SW1` determinamos qué recorrido debe seguir el LED. **¡Funcio
 
 ## Ejemplo 14: Semáforo  
 
+En este ejemplo nuestra **partícula** se mueve hacia la **derecha** por un tablero de **6 casillas**. En la tercera casilla hay un semáforo que podemos controlar con el pulsador `SW1`. Si el semáforo está **verde** (`1`) la partícula sigue avanzando, pero si está en **rojo** ('0') se parará en esta tercera casilla
+
+Este es nuestro **tablero** de juego:
+
+(Dibujo tablero)  
+
+(animación)  
+
+(Diagrama de estado)  
+
+(Implementación circuito)  
+
+(Vídeo)  
+
+
 TODO
 
 
