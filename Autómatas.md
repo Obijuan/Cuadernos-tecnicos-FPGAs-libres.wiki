@@ -657,12 +657,15 @@ Este es el **circuito en Icestudio**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-12-ej12-cto.png)  
 
+En realidad es un registro de desplazamiento a la derecha, inicializado con el valor `100` binario. Es el mismo circuito que ya conocíamos del cuaderno técnico anterior. Pero ahora lo hemos enlazado todo. ¡Los contadores son autómatas simplificados!. Sabiendo diseñar bien los autómatas, ¡Podemos hacer muchísimas cosas!
+
 En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/B-0ohJm1nkc/0.jpg)](https://www.youtube.com/watch?v=B-0ohJm1nkc)  
 
 **El circuito funciona**. Vemos cómo el **LED de desplaza** hacia la derecha, periódicamente
 
+## Ejemplo 13: Bifurcaciones manuales  
 
 TODO
 
