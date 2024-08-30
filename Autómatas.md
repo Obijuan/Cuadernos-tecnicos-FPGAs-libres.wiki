@@ -707,9 +707,11 @@ En este ejemplo nuestra **partícula** se mueve hacia la **derecha** por un tabl
 
 Este es nuestro **tablero** de juego:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-18-ej14-tablero.svg)  
+
+En esta **animación** vemos el funcionamiento
 
 TODO
-(Dibujo tablero)  
 
 (animación)  
 
