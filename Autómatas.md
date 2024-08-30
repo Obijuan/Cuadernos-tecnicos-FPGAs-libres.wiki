@@ -682,7 +682,7 @@ El **diagrama de estado** asociado a este **tablero** es el siguiente:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-15-ej13-diagrama.svg)  
 
-La bifurcación se produce en el estado `E2`. La transición al **tramo 2** (Estado 'E3`) se produce si está activada la variable `cambio` y llega el tic de tiempo. Si no se activa `cambio`, al llegar `time` se vuelve al estado `E0`, para repetir el tramo 1
+La bifurcación se produce en el estado `E2`. La transición al **tramo 2** (Estado `E3`) se produce si está activada la variable `cambio` y llega el tic de tiempo. Si no se activa `cambio`, al llegar `time` se vuelve al estado `E0`, para repetir el tramo 1
 
 
 
