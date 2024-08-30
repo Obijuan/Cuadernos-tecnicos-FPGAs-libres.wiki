@@ -665,7 +665,7 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 **El circuito funciona**. Vemos cómo el **LED de desplaza** hacia la derecha, periódicamente
 
-## Ejemplo 13: Bifurcaciones manuales  
+## Ejemplo 13: Bifurcación manual  
 
 TODO
 
