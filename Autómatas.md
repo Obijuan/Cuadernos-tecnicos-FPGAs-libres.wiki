@@ -615,13 +615,13 @@ En este ejemplo se **desplaza un LED** hacia la derecha 3 posiciones, y vuelve a
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-07-ej12-diagrama.svg)  
 
-**Hay 3 estados**, cado uno correspondiente al encendido del LED en cada posición. **Hay 3 transiciones**, todas generadas con la misma entrada: la señal `time`. Es la que indica que ha transcurrido el tiempo establecido (200ms) para permanecer en cada estado
+**Hay 3 estados**, cado uno correspondiente al encendido del LED en cada posición. **Hay 3 transiciones**, todas generadas con la misma entrada: la señal `time`. Es la que indica que ha transcurrido el tiempo establecido (500ms) para permanecer en cada estado
 
 La estructura es la que ya conocemos de un **contador módulo 3**, en **codificación one-hot**, pero ahora lo vemos como un **autómata**
 
 La ficha (estado activo) representa el LED encendido. Como la señal `time` se produce periódicamente lo que tenemos es nuestro **tablero de juego** evoluciona como se muestra en esta **animación**
 
-(Animación)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-08-ej12-animacion.gif)  
 
 (Implementación circuito)  
 
