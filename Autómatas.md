@@ -659,9 +659,10 @@ Este es el **circuito en Icestudio**
 
 En este **vídeo de Youtube** vemos el funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/B-0ohJm1nkc/0.jpg)](https://www.youtube.com/watch?v=B-0ohJm1nkc)  
 
 **El circuito funciona**. Vemos cómo el **LED de desplaza** hacia la derecha, periódicamente
+
 
 TODO
 
