@@ -613,6 +613,22 @@ Cuando el autómata está en el estado E1 (Led D6 encendido), la tecla `SW2` NO 
 
 En este ejemplo se **desplaza un LED** hacia la derecha 3 posiciones, y vuelve al comienzo. Este desplazamiento se hace **automáticamente**, estando **200ms** en cada estado. Este es su **diagrama de estado**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-07-ej12-diagrama.svg)  
+
+**Hay 3 estados**, cado uno correspondiente al encendido del LED en cada posición. **Hay 3 transiciones**, todas generadas con la misma entrada: la señal `time`. Es la que indica que ha transcurrido el tiempo establecido (200ms) para permanecer en cada estado
+
+La estructura es la que ya conocemos de un **contador módulo 3**, en **codificación one-hot**, pero ahora lo vemos como un **autómata**
+
+La ficha (estado activo) representa el LED encendido. Como la señal `time` se produce periódicamente lo que tenemos es nuestro **tablero de juego** evoluciona como se muestra en esta **animación**
+
+(Animación)  
+
+(Implementación circuito)  
+
+(Circuito final)  
+
+(Vídeo del funcionamiento)  
+
 (Dibujo)  
 
 TODO
