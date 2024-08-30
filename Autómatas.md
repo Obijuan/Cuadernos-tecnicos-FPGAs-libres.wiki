@@ -28,6 +28,7 @@
 * [Ejemplo 10: Autómata del controlador de Símplez](#ejemplo-10-aut%C3%B3mata-del-controlador-de-simplez)  
 * [Tablero de juego](#tablero-de-juego)  
   * [Ejemplo 11: Contador de 2 eventos con reset](#ejemplo-11-contador-de-2-eventos-con-reset)  
+  * [Ejemplo 12: Movimiento de un LED en 3 posiciones](#ejemplo-12-movimiento-de-un-led-en-3-posiciones)  
 
 # Introducción
 
