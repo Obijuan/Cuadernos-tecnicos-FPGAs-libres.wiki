@@ -655,9 +655,9 @@ El circuito de las transiciones queda ahora así de simple:
 
 Este es el **circuito en Icestudio**
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-12-ej12-cto.png)  
 
-(Circuito final)  
+TODO
 
 (Vídeo del funcionamiento)  
 
