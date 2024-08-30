@@ -611,6 +611,10 @@ Cuando el autómata está en el estado E1 (Led D6 encendido), la tecla `SW2` NO 
 
 ## Ejemplo 12: Movimiento de un LED en 3 posiciones  
 
+En este ejemplo se **desplaza un LED** hacia la derecha 3 posiciones, y vuelve al comienzo. Este desplazamiento se hace **automáticamente**, estando **200ms** en cada estado. Este es su **diagrama de estado**:
+
+(Dibujo)  
+
 TODO
 
 
