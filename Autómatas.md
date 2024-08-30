@@ -635,9 +635,10 @@ Next = E0 * time + E1 * time + E2 * time = (E0 + E1 + E2) * time
 
 El circuito queda así:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-10-ej12-cto-transiciones2.svg)  
 
 
-(Implementación circuito)  
+TODO
 
 (Circuito final)  
 
