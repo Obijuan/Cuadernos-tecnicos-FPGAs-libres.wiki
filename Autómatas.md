@@ -774,13 +774,18 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 En este ejemplo se **combina** el autómata del **ejemplo 13** (Bifurcación manual) con el del **ejemplo 11** (Contador de 2 eventos con reset) para generar un **recorrido automatizado** para el LED: Da **dos vueltas** por el **tramo 1** y se cambia automáticamente la bifurcación para saltar al **tramo 2**, se reinicia el contador y se **repite la secuencia**. La diferencia con el ejemplo 13 es que la **bifurcación cambia automáticamente**, frente al cambio manual
 
-En esta **animación** vemos el tablero y la ficha moviéndose por el recorrido
+En esta **animación** vemos el tablero y la ficha moviéndose por el recorrido. Por cada vuelta completada se incrementa el contador, que al llegar a su extremo derecho cambia la bifurcación
 
-(Animación)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-27-ej16-animacion.gif)  
 
 TODO
 
-* Combinación del ejemplo 13 (Bifurcación manual) con el ejemplo 11 (Contador de 2 eventos con reset)  
+(Diagrama estado)  
+
+(Circuito)  
+
+(Vídeo)  
+
 
 # Automatas del sistema
   * Generador on/off
