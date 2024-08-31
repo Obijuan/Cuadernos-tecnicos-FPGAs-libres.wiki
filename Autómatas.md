@@ -733,12 +733,17 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 El **LED rojo D0** se usa para indicar que el semáforo está en rojo. Al apretar `SW1` el semáforo se pone verde, por lo que se enciede el **LED0 verde** y se apaga D0. Vemos cómo efectivamente el LED en movimiento se para en la **tercera posición** (Led D5) cuando el semáforo está rojo, y vuelve a desplazarse cuando se pone verde
 
+## Combinación de autómatas
 
-## Ejemplo 15: contador de vueltas  
+Los autómatas los podemos **combinar** entre ellos para crear **circuitos más complejos**. Esto lo podemos hacer gracias a que en hardware podemos poner **circuitos en paralelo**. Así tendremos funcionando varios autómatas en paralelo, y utilizar las salidas de uno para controlar al otro
+
+Veremos algunos ejemplos sencillos de estas combinaciones
+
+### Ejemplo 15: contador de vueltas  
 
 TODO
 
-## Ejemplo 16: Recorrido automatizado
+### Ejemplo 16: Recorrido automatizado
 
 TODO
 
