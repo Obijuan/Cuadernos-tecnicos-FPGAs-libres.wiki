@@ -719,11 +719,14 @@ El tablero lo convertimos al **diagrama de estado**. Vemos que es muy parecido a
 
 Implementamos el circuito. El **circuito de estado** es muy parecido al del ejemplo 13. Está formado por **6 Biestables D** conectados en cascada, con una **bifurcación** en el biestable del **estado E2**. PERO esta bifurcación es hacia el propio estado `E2`.  Al estado `E0` ahora sólo se llega desde el `E5`, por lo que la **puerta OR** se desplaza a la entrada del **estado E2**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-21-ej14-cto-estado.svg)  
+
+Lo siguiente es el **circuito de transición**. Lo podemos implementar como ya sabemos... PERO, igual que vimos en el ejemplo anterior, TODAS las transiciones se producen al activar `time`. Por ello lo podemos simplificar y conectar directamente `Next` con `time`
+
+Este es el **circuito completo en Icestudio**:
+
+
 TODO
-
-(Implementación circuito)  
-
-Implementamos el circuito. Empezamos por el circuito de estado, que en este caso está compuesto por 6 Biestables D, conectados en cascada, pero con una bifurcación en el biestable del estado E2. Salida de E2 se lleva bien a E3 o bien a E0 según el valor de cambio. Usamos un demultiplexor para implementar esta bifurcación
 
 (Vídeo)  
 
