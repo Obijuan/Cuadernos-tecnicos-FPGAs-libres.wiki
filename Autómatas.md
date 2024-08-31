@@ -729,11 +729,11 @@ Este es el **circuito completo en Icestudio**:
 
 En este **vídeo de Youtube** vemos el funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/OvzSlnNQdT8/0.jpg)](https://www.youtube.com/watch?v=OvzSlnNQdT8)  
 
-TODO
+El **LED rojo D0** se usa para indicar que el semáforo está en rojo. Al apretar `SW1` el semáforo se pone verde, por lo que se enciede el **LED0 verde** y se apaga D0. Vemos cómo efectivamente el LED en movimiento se para en la **tercera posición** (Led D5) cuando el semáforo está rojo, y vuelve a desplazarse cuando se pone verde
 
-TODO
+
 ## Ejemplo 15: contador de vueltas  
 
 TODO
