@@ -764,6 +764,9 @@ La señal `vuelta` es una **salida del autómata 1**, asociada a la transición 
 
 TODO
 
+* (Circuito icestudio)  
+* (Video)  
+
 
 ### Ejemplo 16: Recorrido automatizado
 
