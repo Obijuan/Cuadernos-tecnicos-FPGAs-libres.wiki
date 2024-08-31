@@ -725,11 +725,13 @@ Lo siguiente es el **circuito de transición**. Lo podemos implementar como ya s
 
 Este es el **circuito completo en Icestudio**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-22-ej14-cto-icestudio.png)  
+
+En este **vídeo de Youtube** vemos el funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
 TODO
-
-(Vídeo)  
-
 
 TODO
 ## Ejemplo 15: contador de vueltas  
