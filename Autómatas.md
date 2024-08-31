@@ -772,6 +772,12 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 ### Ejemplo 16: Recorrido automatizado
 
+En este ejemplo se **combina** el autómata del **ejemplo 13** (Bifurcación manual) con el del **ejemplo 11** (Contador de 2 eventos con reset) para generar un **recorrido automatizado** para el LED: Da **dos vueltas** por el **tramo 1** y a la tercera salta al **tramo 2**, y se **repite la secuencia**
+
+En esta **animación** vemos el tablero y la ficha moviéndose por el recorrido
+
+(Animación)  
+
 TODO
 
 * Combinación del ejemplo 13 (Bifurcación manual) con el ejemplo 11 (Contador de 2 eventos con reset)  
