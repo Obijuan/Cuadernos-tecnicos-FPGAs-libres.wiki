@@ -774,7 +774,9 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 TODO
 
-* Automatas del sistema
+* Combinación del ejemplo 13 (Bifurcación manual) con el ejemplo 11 (Contador de 2 eventos con reset)  
+
+# Automatas del sistema
   * Generador on/off
   * Generación seleccionable entre dos señales (2 divisores)
 * Fin!
