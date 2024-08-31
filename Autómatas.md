@@ -788,10 +788,12 @@ Este es el **circuito en Icestudio**:
 
 En este **vídeo de Youtube** vemos el funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/BUxFkvPiVhY/0.jpg)](https://www.youtube.com/watch?v=BUxFkvPiVhY)  
 
 
 # Automatas del sistema
+
+TODO
   * Generador on/off
   * Generación seleccionable entre dos señales (2 divisores)
 * Fin!
