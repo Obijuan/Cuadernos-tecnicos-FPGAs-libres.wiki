@@ -743,9 +743,19 @@ Veremos algunos ejemplos sencillos de estas combinaciones
 
 ### Ejemplo 15: contador de vueltas  
 
-TODO
+Tenemos un **escenario** (Tablero 1) en el que **se mueve una fichera** hacia la derecha, y cuando llega al extremo vuelve a empezar por la izquierda. En total tenemos **4 casillas**. Esta ficha se mueve en un bucle espacial infinito: Nunca para
+
+PERO queremos llevar la cuenta de la cantidad de vueltas que da. Utilizamos **un segundo tablero** para llevar la cuenta. Como es un ejemplo sencillo, sólo vamos a poner **3 casillas** en este segundo tablero. Cuando este tablero contador llega a su valor máximo (han transcurrido dos vueltas), se queda en ese estado
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-23-ej15-tablero.svg)  
+
+En esta **animación** lo vemos en funcionamiento. Cuando la ficha verde llega a la tercera casilla, ya no se pueden contar más vueltas. La ficha roja sigue desplazándose de manera infinita. En la animación hemos parado cuando las dos fichas están en sus extremos derechos (Y luego la animación comienza de nuevo desde el principio). Pero en realidad la ficha roja seguirá su movimiento
+
+TODO
+
+(Animación)  
+
+Ábaco one-hot!!!!
 
 ### Ejemplo 16: Recorrido automatizado
 
