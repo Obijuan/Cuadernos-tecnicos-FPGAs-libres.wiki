@@ -782,11 +782,15 @@ Estos son los **diagramas de estado**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-28-ej16-diagrama.svg)  
 
+Este es el **circuito en Icestudio**:
+
 TODO
 
 (Circuito)  
 
-(Vídeo)  
+En este **vídeo de Youtube** vemos el funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
 
 # Automatas del sistema
