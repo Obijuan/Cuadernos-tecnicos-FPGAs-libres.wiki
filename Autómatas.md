@@ -713,9 +713,9 @@ En esta **animación** vemos el funcionamiento
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-19-ej14-animacion.gif)  
 
-TODO
+El tablero lo convertimos al **diagrama de estado**. Vemos que es muy parecido al del ejemplo 13, pero ahora la bifurcación en vez de volver al estado `E0` se lleva al propio estado `E2`, haciendo que la ficha permanezca en el mismo estado, hasta que se ponga el semáforo en verde (y que haya transcurrido el tiempo indicado por `time`)
 
-(Diagrama de estado)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-20-ej14-diagrama.svg)  
 
 (Implementación circuito)  
 
