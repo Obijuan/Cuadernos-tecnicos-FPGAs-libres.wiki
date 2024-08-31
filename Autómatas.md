@@ -749,9 +749,15 @@ PERO queremos llevar la cuenta de la cantidad de vueltas que da. Utilizamos **un
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-23-ej15-tablero.svg)  
 
-En esta **animación** lo vemos en funcionamiento. Cuando la ficha verde llega a la tercera casilla, ya no se pueden contar más vueltas. La ficha roja sigue desplazándose de manera infinita. En la animación hemos parado cuando las dos fichas están en sus extremos derechos (Y luego la animación comienza de nuevo desde el principio). Pero en realidad la ficha roja seguirá su movimiento
+En esta **animación** lo vemos en funcionamiento. Cuando la **ficha verde** llega a la tercera casilla, ya no se pueden contar más vueltas. La **ficha roja** sigue desplazándose de manera infinita. En la animación hemos parado cuando las dos fichas están en sus extremos derechos (Y luego la animación comienza de nuevo desde el principio). Pero en realidad la ficha roja seguirá su movimiento
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-24-ej15-animacion.gif)  
+
+Estos dos tableros nos suenen, ¿no?. En realidad es un **ábaco one-hot**, que ya conocemos del [Cuaderno técnico 18: Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario). PERO ahora los vemos desde la perspectiva de los autómatas. Este ábaco en realidad es una composición de dos autómatas
+
+Estos son los **diagramas de estado**:
+
+(Dibujo)  
 
 TODO
 
