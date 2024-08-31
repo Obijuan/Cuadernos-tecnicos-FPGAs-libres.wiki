@@ -32,6 +32,7 @@
   * [Ejemplo 13: Bifurcación manual](#ejemplo-13-bifurcaci%C3%B3n-manual)  
   * [Ejemplo 14: Semáforo](#ejemplo-14-sem%C3%A1foro)  
   * [Combinación de Autómatas](#combinaci%C3%B3n-de-aut%C3%B3matas)  
+    * [Ejemplo 15: Contador de vueltas](#ejemplo-15-contador-de-vueltas)  
 
 # Introducción
 
