@@ -761,11 +761,13 @@ Estos son los **diagramas de estado**:
 
 La señal `vuelta` es una **salida del autómata 1**, asociada a la transición `T30`, que va desde el estado `E3` al `E0`. Esta señal se usa como **entrada** del autómata 2, y provoca que el autómata transite a los estados `S1` y `S2`
 
+Este es el **circuito en Icestudio**
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-26-ej15-diagrama.png)  
 
-* (Circuito icestudio)  
-* (Video)  
+En este **vídeo de Youtube** vemos el funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
 
 ### Ejemplo 16: Recorrido automatizado
