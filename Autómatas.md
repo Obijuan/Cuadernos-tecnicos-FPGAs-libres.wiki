@@ -751,9 +751,9 @@ PERO queremos llevar la cuenta de la cantidad de vueltas que da. Utilizamos **un
 
 En esta **animación** lo vemos en funcionamiento. Cuando la ficha verde llega a la tercera casilla, ya no se pueden contar más vueltas. La ficha roja sigue desplazándose de manera infinita. En la animación hemos parado cuando las dos fichas están en sus extremos derechos (Y luego la animación comienza de nuevo desde el principio). Pero en realidad la ficha roja seguirá su movimiento
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-24-ej15-animacion.gif)  
 
-(Animación)  
+TODO
 
 Ábaco one-hot!!!!
 
