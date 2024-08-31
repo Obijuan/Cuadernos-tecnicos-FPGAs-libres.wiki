@@ -745,6 +745,8 @@ Veremos algunos ejemplos sencillos de estas combinaciones
 
 TODO
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-23-ej15-tablero.svg)  
+
 ### Ejemplo 16: Recorrido automatizado
 
 TODO
