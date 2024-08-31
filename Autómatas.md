@@ -757,11 +757,13 @@ Estos dos tableros nos suenen, ¿no?. En realidad es un **ábaco one-hot**, que 
 
 Estos son los **diagramas de estado**:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-25-ej15-diagrama.svg)  
+
+La señal `vuelta` es una **salida del autómata 1**, asociada a la transición `T30`, que va desde el estado `E3` al `E0`. Esta señal se usa como **entrada** del autómata 2, y provoca que el autómata transite a los estados `S1` y `S2`
+
 
 TODO
 
-Ábaco one-hot!!!!
 
 ### Ejemplo 16: Recorrido automatizado
 
