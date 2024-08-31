@@ -31,6 +31,7 @@
   * [Ejemplo 12: Movimiento de un LED en 3 posiciones](#ejemplo-12-movimiento-de-un-led-en-3-posiciones)  
   * [Ejemplo 13: Bifurcación manual](#ejemplo-13-bifurcaci%C3%B3n-manual)  
   * [Ejemplo 14: Semáforo](#ejemplo-14-sem%C3%A1foro)  
+  * [Combinación de Autómatas](#combinaci%C3%B3n-de-aut%C3%B3matas)  
 
 # Introducción
 
