@@ -778,9 +778,11 @@ En esta **animación** vemos el tablero y la ficha moviéndose por el recorrido.
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-27-ej16-animacion.gif)  
 
-TODO
+Estos son los **diagramas de estado**:
 
-(Diagrama estado)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-28-ej16-diagrama.svg)  
+
+TODO
 
 (Circuito)  
 
