@@ -34,6 +34,7 @@
   * [Combinación de Autómatas](#combinaci%C3%B3n-de-aut%C3%B3matas)  
     * [Ejemplo 15: Contador de vueltas](#ejemplo-15-contador-de-vueltas)  
     * [Ejemplo 16: Recorrido automatizado](#ejemplo-16-recorrido-automatizado)  
+* [Autómatas del sistema](#automatas-del-sistema)   
 
 # Introducción
 
