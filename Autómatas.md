@@ -711,9 +711,9 @@ Este es nuestro **tablero** de juego:
 
 En esta **animación** vemos el funcionamiento
 
-TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-19-ej14-animacion.gif)  
 
-(animación)  
+TODO
 
 (Diagrama de estado)  
 
