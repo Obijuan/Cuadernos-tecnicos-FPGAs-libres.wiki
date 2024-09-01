@@ -827,11 +827,14 @@ Este es el resultado. En los LEDs vemos la señal de 6Mhz (un ciclo a off y otro
 
 ## Ejemplo 18: Divisor entre 3. Señal de 4Mhz
 
-Si ahora queremos hacer un **divisor entre 3**, tenemos que añadir un estado adicional, pero la estructura es la misma: 3 estados encadenados, pasando de uno a otro en cada ciclo. Este es el **diagrama de estado**
+Si ahora queremos hacer un **divisor entre 3**, tenemos que añadir un estado adicional, pero la estructura es la misma: **3 estados encadenados**, pasando de uno a otro en cada ciclo. Este es el **diagrama de estado**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-04-Ej18-diagrama.svg)  
+
+Este es el **circuito en Icestudio**
 
 (Dibujo)  
 
-TODO
 
 ## Ejemplo 19: Divisor configurable: 6Mhz/4Mhz
 
