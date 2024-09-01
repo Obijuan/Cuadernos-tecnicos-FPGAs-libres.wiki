@@ -811,7 +811,7 @@ Este autómata cambia de estado en cada ciclo de reloj. Lo podemos implementar d
 
 El **circuito de estado** es el siguiente:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-01-Ej17-cto-estado.svg)  
 
 TODO
 
