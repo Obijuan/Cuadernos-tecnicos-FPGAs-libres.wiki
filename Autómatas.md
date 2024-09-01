@@ -873,6 +873,20 @@ Inicialmente se ve la señal de 6 Mhz (división entre 2). Al apretar el pulsado
 
 ## Ejemplo 20: Generador de 6Mhz con encendido/apagado
 
+En este ejemplo se implementa un generador de una **señal de 6 Mhz** (división entre 2) con control de ON/OFF. Inicialmente la señal está apagada ('0'). Al apretar el pulsador `SW1` se genera la señal. Al apretar de nuevo `SW1` se deja de emitirla
+
+¿Cómo se puede hacer esto?. Utilizando también **bifurcaciones**, pero esta vez **al propio estado**. Esto hace que haya **un camino que te lleva al propio estado**, por lo que no hay evolución (y siempre permanece en ese estado), a pesar de que son biestables del Sistema y capturan datos en cada ciclo
+
+Este es el **diagrama de estado**  
+
+(Diagrama)  
+
+(Circuito de estado)  
+
+(Circuito en Icestudio)  
+
+(Vídeo de Youtube)  
+
 TODO
 
 * Fin!
