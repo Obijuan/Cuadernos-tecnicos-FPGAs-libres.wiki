@@ -35,7 +35,7 @@
     * [Ejemplo 15: Contador de vueltas](#ejemplo-15-contador-de-vueltas)  
     * [Ejemplo 16: Recorrido automatizado](#ejemplo-16-recorrido-automatizado)  
 * [Autómatas del sistema](#automatas-del-sistema)   
-  * [Ejemplo 17: Divisor entre 2: Señal de 6 Mhz](#ejemplo-17-divisor-entre-2-se%C3%B1al-6-mhz)   
+  * [Ejemplo 17: Divisor entre 2: Señal de 6 Mhz](#ejemplo-17-divisor-entre-2-se%C3%B1al-de-6-mhz)   
 
 # Introducción
 
