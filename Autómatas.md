@@ -817,7 +817,9 @@ Nos hemos ahorrado la lógica de generación de las transiciones
 
 En el **circuito en Icestudio** la señal de salida la medimos esta vez con el **LEDOscopio**
 
-(Circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-02-Ej17-cto.png)  
+
+TODO
 
 (Resultado)  
 
