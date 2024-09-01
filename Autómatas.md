@@ -843,6 +843,14 @@ Medimos con el **LEDOscopio** y comprobamos que se obtiene la señal correcta: D
 
 ## Ejemplo 19: Divisor configurable: 6Mhz/4Mhz
 
+Sabemos hacer un circuito que divide entre 2, para generar una señal de 6Mhz, y también sabemos hacer otro para dividir entre 3, generando una señal de 4Mhz... PERO... ¿Cómo hacemos un circuito que pueda **dividir entre 2 ó 3** según el estado de un pulsador? Es decir, ¿Cómo podemos hacer un **generador de señal configurable** que saque una señal bien 6Mhz o bien de 4Mhz?
+
+La clave está en **combinar** ambos **diagramas de estado** usando **bifurcaciones**. Según el estado de la entrada `div3` saltamos a un estado u a otro en el siguiente ciclo. Si `div3` está a '1' significa que queremos **dividir entre 3**. Es decir, que hay que añadir un estado adicional. Por ello transitamos a `E2`. Pero si `div3` está a '0', saltamos a `E0` para continuar **dividiendo entre 2**
+
+(Dibujo)  
+
+De esta forma tenemos **2 recorridos en bucle**: Uno que consta de 3 estados (divisor entre 3) y otro que tiene sólo 2 (divisor entre 2). La clave está en cambiar de uno a otro según el **estado del pulsador**
+
 TODO
 
 ## Ejemplo 20: Generador de 6Mhz con encendido/apagado
