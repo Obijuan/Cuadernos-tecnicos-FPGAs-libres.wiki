@@ -813,6 +813,14 @@ El **circuito de estado** es el siguiente:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-01-Ej17-cto-estado.svg)  
 
+Nos hemos ahorrado la lógica de generación de las transiciones
+
+En el **circuito en Icestudio** la señal de salida la medimos esta vez con el **LEDOscopio**
+
+(Circuito)  
+
+(Resultado)  
+
 TODO
 
 ## Ejemplo 18: Divisor entre 2. Señal de 4Mhz
