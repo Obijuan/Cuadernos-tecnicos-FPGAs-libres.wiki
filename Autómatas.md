@@ -853,6 +853,22 @@ De esta forma tenemos **2 recorridos en bucle**: Uno que consta de 3 estados (di
 
 Este es el **circuito de estado**:  
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-08-Ej18-cto-estado.svg)  
+
+Y como es un **autómata del sistema** no hay que implementar el **circuito de transiciones**
+
+Este es el **circuito en Icestudio**. Inicialmente la señal `div3` está a `0` (viene del pulsador) por lo que se divide entre 2 para generar la señal de 6 Mhz. Al apretar el pulsador se activa la bifurcación y se divide entre 3, para generar la señal de 4 Mhz
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-09-Ej18-cto.png)  
+
+Para comprobar el funcionamiento, cada vez que se aprieta el pulsador se hace una **captura** con el **LEDOSCOPIO**. La captura no se hace de manera asíncrona, sino que se espera a que el autómata llegue al estado `E0` y ahí es cuando se captura. Esto garantiza que la señal siempre comienza en el mismo luegar, y aparece en los LEDs siempre igual (si no unas veces se captura antes y otras despues, aparenciendo con diferentes fases)
+
+En este **vídeo de Youtube** vemos el funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
+Inicialmente se ve la señal de 6 Mhz (división entre 2). Al apretar el pulsador `sw1` se genera la de 4 Mhz (división entre 3) y se muestra en los LEDs. Si se aprieta de nuevo el pulsador se cambia de nuevo a la división entre 2
+
 TODO
 
 ## Ejemplo 20: Generador de 6Mhz con encendido/apagado
