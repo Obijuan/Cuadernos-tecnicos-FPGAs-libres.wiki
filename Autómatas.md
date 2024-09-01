@@ -819,11 +819,10 @@ En el **circuito en Icestudio** la señal de salida la medimos esta vez con el *
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-02-Ej17-cto.png)  
 
-TODO
+Este es el resultado. En los LEDs vemos la señal de 6Mhz (un ciclo a off y otro a on)  
 
-(Resultado)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-03-Ej17-resultado.png)  
 
-TODO
 
 ## Ejemplo 18: Divisor entre 2. Señal de 4Mhz
 
