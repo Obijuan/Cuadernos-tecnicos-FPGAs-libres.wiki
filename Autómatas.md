@@ -847,7 +847,7 @@ Sabemos hacer un circuito que divide entre 2, para generar una señal de 6Mhz, y
 
 La clave está en **combinar** ambos **diagramas de estado** usando **bifurcaciones**. Según el estado de la entrada `div3` saltamos a un estado u a otro en el siguiente ciclo. Si `div3` está a '1' significa que queremos **dividir entre 3**. Es decir, que hay que añadir un estado adicional. Por ello transitamos a `E2`. Pero si `div3` está a '0', saltamos a `E0` para continuar **dividiendo entre 2**
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-07-Ej18-diagrama.svg)  
 
 De esta forma tenemos **2 recorridos en bucle**: Uno que consta de 3 estados (divisor entre 3) y otro que tiene sólo 2 (divisor entre 2). La clave está en cambiar de uno a otro según el **estado del pulsador**
 
