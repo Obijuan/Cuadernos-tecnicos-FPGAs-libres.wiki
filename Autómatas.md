@@ -833,7 +833,11 @@ Si ahora queremos hacer un **divisor entre 3**, tenemos que añadir un estado ad
 
 Este es el **circuito en Icestudio**
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-05-Ej18-cto.png) 
+
+Medimos con el **LEDOscopio** y comprobamos que se obtiene la señal correcta: Dos ciclos a `0` y uno a `1`
+
+(Foto)  
 
 
 ## Ejemplo 19: Divisor configurable: 6Mhz/4Mhz
