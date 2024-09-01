@@ -803,7 +803,7 @@ Cualquier autómata del sistema lo podemos implementar como un autómata normal,
 
 Comenzamos con un ejemplo que ya hemos resuelto utilizando un **autómata** ([Ejemplo 5](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Aut%C3%B3matas#ejemplo-5-divisor-entre-2-se%C3%B1al-de-6mhz)). Se trata de un **divisor de frecuencia entre 2**, que genera una **señal de 6Mhz** a partir de la señal de reloj del sistema que es de 12Mhz
 
-El diagrama de estados ya lo conocemos:
+El **diagrama de estados** ya lo conocemos:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-29-Ej-05-diagrama.svg)  
 
