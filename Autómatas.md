@@ -807,9 +807,11 @@ El diagrama de estados ya lo conocemos:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-29-Ej-05-diagrama.svg)  
 
-Este autómata cambia de estado en cada ciclo de reloj
+Este autómata cambia de estado en cada ciclo de reloj. Lo podemos implementar directamente con **Biestables D del sistema**, sin necesidad de entrada `load` ni de la generación de la señal `Next`. Usamos las mismas reglas que conocemos
 
+El **circuito de estado** es el siguiente:
 
+(Dibujo)  
 
 TODO
 
