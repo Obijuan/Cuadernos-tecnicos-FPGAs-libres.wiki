@@ -799,8 +799,23 @@ Los **autómtas del sistema** son un **caso partícular** de los autómatas en e
 Cualquier autómata del sistema lo podemos implementar como un autómata normal, con las reglas que ya conocemos. Sin embargo, si los implementamos directametne como autómatas del sistema **la implementación se simplifica**, y se requiere menos lógica
 
 TODO
-  * Generador on/off
-  * Generación seleccionable entre dos señales (2 divisores)
+
+## Ejemplo 17: Divisor entre 2. Señal 6 Mhz
+
+TODO
+
+## Ejemplo 18: Divisor entre 2. Señal de 4Mhz
+
+TODO
+
+## Ejemplo 19: Divisor configurable: 6Mhz/4Mhz
+
+TODO
+
+## Ejemplo 20: Generador de 6Mhz con encendido/apagado
+
+TODO
+
 * Fin!
   
 # Enlaces
