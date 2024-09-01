@@ -851,6 +851,8 @@ La clave está en **combinar** ambos **diagramas de estado** usando **bifurcacio
 
 De esta forma tenemos **2 recorridos en bucle**: Uno que consta de 3 estados (divisor entre 3) y otro que tiene sólo 2 (divisor entre 2). La clave está en cambiar de uno a otro según el **estado del pulsador**
 
+Este es el **circuito de estado**:  
+
 TODO
 
 ## Ejemplo 20: Generador de 6Mhz con encendido/apagado
