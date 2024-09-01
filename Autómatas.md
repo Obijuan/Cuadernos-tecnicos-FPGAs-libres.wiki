@@ -799,8 +799,6 @@ Los **autómtas del sistema** son un **caso partícular** de los autómatas en e
 
 Cualquier autómata del sistema lo podemos implementar como un autómata normal, con las reglas que ya conocemos. Sin embargo, si los implementamos directametne como autómatas del sistema **la implementación se simplifica**, y se requiere menos lógica
 
-TODO
-
 ## Ejemplo 17: Divisor entre 2. Señal 6 Mhz
 
 TODO
