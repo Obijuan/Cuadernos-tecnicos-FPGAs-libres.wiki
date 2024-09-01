@@ -825,7 +825,7 @@ Este es el resultado. En los LEDs vemos la señal de 6Mhz (un ciclo a off y otro
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-03-Ej17-resultado.png)  
 
 
-## Ejemplo 18: Divisor entre 2. Señal de 4Mhz
+## Ejemplo 18: Divisor entre 3. Señal de 4Mhz
 
 TODO
 
