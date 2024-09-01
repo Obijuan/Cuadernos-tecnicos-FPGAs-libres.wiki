@@ -837,7 +837,7 @@ Este es el **circuito en Icestudio**
 
 Medimos con el **LEDOscopio** y comprobamos que se obtiene la señal correcta: Dos ciclos a `0` y uno a `1`
 
-(Foto)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-06-Ej18-resultado.png)  
 
 
 ## Ejemplo 19: Divisor configurable: 6Mhz/4Mhz
