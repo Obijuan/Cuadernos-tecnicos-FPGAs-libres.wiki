@@ -37,6 +37,7 @@
 * [Autómatas del sistema](#automatas-del-sistema)   
   * [Ejemplo 17: Divisor entre 2: Señal de 6 Mhz](#ejemplo-17-divisor-entre-2-se%C3%B1al-de-6-mhz)   
   * [Ejemplo 18: Divisor entre 3: Señal de 4 Mhz](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Aut%C3%B3matas#ejemplo-18-divisor-entre-3-se%C3%B1al-de-4mhz)  
+  * [Ejemplo 19: Divisor configurable: 6Mhz / 4Mhz](#ejemplo-19-divisor-configurable-6mhz4mhz)  
 
 # Introducción
 
