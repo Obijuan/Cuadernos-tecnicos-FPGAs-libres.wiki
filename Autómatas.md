@@ -48,7 +48,7 @@ Implementación de **autómatas** a partir de su **diagrama de estado**, siguien
 
 # Introducción
 
-El comportamiento de los circuitos lo podemos **expresar verbalmente**. Por ejemplo, el funcionamiento de la **unidad de control** del procesador **Símplez**[1][Ref1], diseñado por el **profesor Gregorio Férnández**, se puede describir así: 
+El comportamiento de los circuitos lo podemos **expresar verbalmente**. Por ejemplo, el funcionamiento de la **unidad de control** del procesador **Símplez** [1], diseñado por el **profesor Gregorio Férnández**, se puede describir así: 
 
 *"Inicialmente se accede a memoria para leer la instrucción. En el siguiente ciclo se decodifica. Si se trata de las instrucciones CLR, DEC, BR o BZ, se ejecutan y se vuelve al estado inicial, para leer la siguiente instrucción. Si es la instrucción HALT, se queda en este estado, para que todo se pare. Si es alguna de las instrucciones LD, ST, o ADD entonces hay que acceder de nuevo a memoria para completar su ejecución. En el siguiente ciclo se prepara este acceso a memoria y en el siguiente se completa la operación. Por último se vuelve al estado inicial"*
 
@@ -909,6 +909,6 @@ Inicialmente los LEDs están apagados, ya que la señal está a `0`(no hay seña
 
 * Semáforo, By Tomas 21:45, 19 January 2007 (UTC) - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=1763139
 
-------
+# Referencias
 
-[Ref1]: http://example.com/  "Optional Title Here"  
+* [1]: "bla bla"  
