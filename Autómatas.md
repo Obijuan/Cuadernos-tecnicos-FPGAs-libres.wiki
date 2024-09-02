@@ -206,7 +206,7 @@ Colocar la **etiqueta** `Ex` a la **salida del biestable** del estado `x`. Tendr
 
 En nuestro circuito puede ocurrir que no se utilicen todas las etiquetas.  Sin embargo es una buena práctica colocarlas, para que sirva de documentación
 
-## Regla 5: Demultiplexores 1-2  
+## Regla 5: Transiciones de salida
 
 Si del estado `Ex` salen más de una transición, entonces hay que añadir a la salida **demultiplexores 1-2** en cascada. En la figura se muestra el **esquema general**, en la que hay **N transiciones**. Por lo que se necesitarán **N-1 demultiplexores 1-2** conectados en cascada
 
@@ -223,7 +223,9 @@ En esta figura se muestra otro caso particula de **2 transiciones**, por lo que 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-07-regla-05-3.svg)  
 
 (DEBUG)  
-## Regla 6: xxxx
+## Regla 6: Transiciones de entrada
+
+* Transiciones de entrada
 
 ## TODO
 
