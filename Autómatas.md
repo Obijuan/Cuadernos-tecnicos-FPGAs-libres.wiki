@@ -82,15 +82,13 @@ Para describirlos vamos a utilizar este **diagrama de ejemplo**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-01-ejemplo.svg)  
 
-Este controlador de ejemplo es un circuito (a implementar) que 
-
-(DEBUG)  
-
-Que describe el funcionamiento de **este controlador**:
+Este **controlador de ejemplo** es un circuito (a implementar) que tiene **2 entradas** (además del reloj) y **2 salidas**. Su comportamiento está descrito por su diagrama de estados
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-01-ejemplo-2.svg)  
 
 ## Estados
+
+(DEBUG)  
 
 Los **estados** representan una **situación concreta** del controlador. Por ejemplo: estar en reposo, esperando a que se active una señal, transmitiendo datos, recibiendo datos, accediendo a memoria... En un estado habrá ciertas señales activadas y otras no
 
