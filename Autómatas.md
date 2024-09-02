@@ -199,7 +199,7 @@ Como sólo hay un biestable a `1` y el resto a `0`, en realidad lo que estamos h
 
 ## Regla 4: Etiquetar los estados
 
-Colocar la **etiqueta** `Ex` a la **salida del biestable** del estado `x`**. Tendremos una etiqueta para cada estado (biestable): `E0`, `E1`, `E2`... Esto nos permitirá **referenciar los estados** en otras partes del circuito. Recuerda que las **etiquetas** son en realidad **cables**
+Colocar la **etiqueta** `Ex` a la **salida del biestable** del estado `x`. Tendremos una etiqueta para cada estado (biestable): `E0`, `E1`, `E2`... Esto nos permitirá **referenciar los estados** en otras partes del circuito. Recuerda que las **etiquetas** son en realidad **cables**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-05-regla-04.svg)
 
