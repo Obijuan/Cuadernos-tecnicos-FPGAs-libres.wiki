@@ -103,7 +103,7 @@ Los **estados** de un circuito **los define el diseñador**. La capacidad para *
 
 La **descomposición** del comportamiento de un circuito en estados **NO ES UNICA**. Unos diseñadores lo harán de una forma, otros de otra. De todas las descomposiciones unas serán más óptimas, otras más sencillas...
 
-Los estados se representan mediante **círculos**. El diagrama de estados de ejemplo de esta sección tiene **3 estados**: por tanto hay **3 círculos**
+Los **estados** se representan mediante **círculos**. El diagrama de estados de ejemplo de esta sección tiene **3 estados**: por tanto hay **3 círculos**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-02-estados-bolas.svg)  
 
