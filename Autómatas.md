@@ -2,12 +2,10 @@
 
 # Descripción
 
-TODO
-
-Utilización del **sistema unario** para entender los **fundamentos de la electrónica digital** y comprender, con ejemplos de circuitos reales, cómo **emergen** características de mayor abstracción. Viajaremos al **centro de los fundamentos**
+Implementación de **autómatas** a partir de su **diagrama de estado**, siguiendo unas sencillas **reglas**. Estudiamos su **funcionamiento**, sus **fundamentos** y su **implementación**
 
 * **Icestudio**: Todos los ejemplos se han probado con **Icestudio-0.12**. Usa esta versión o superior  
-* **Ejemplos**: Todos los **ejemplos** de este cuaderno técnico están accesibles en [su repositorio en github](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT18-Unario/Ejemplos) 
+* **Ejemplos**: Todos los **ejemplos** de este cuaderno técnico están accesibles en [su repositorio en github](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT19-Automatas/Ejemplos) 
 
 
 # Contenido
