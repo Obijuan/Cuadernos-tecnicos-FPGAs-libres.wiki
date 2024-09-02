@@ -227,19 +227,19 @@ En esta figura se muestra otro caso particula de **2 transiciones**, por lo que 
 (DEBUG)  
 ## Regla 6: Transiciones de entrada
 
-Esta regla se usa para **conectar las entradas** de los **Biestables D**
+Esta regla se usa para **conectar la entrada** de datos de los **Biestables D**
 
-* Si al estado `Ex` NO le llega **ningúna transición**, conectamos su entrada de datos a `0`
+* Si al estado `Ex` NO le llega **ningúna transición**, conectamos su entrada a `0`
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-08-regla-06-1.svg)  
 
-* Transiciones de entrada
+* Si al estado `Ex` sólo le llega **una única transición**, procedente del estado `Ey`, conectamos la etiqueta `Ey` a su entrada de datos
+
+(Dibujo)  
 
 ## TODO
 
-
-* **Regla 6**: Si al estado `Ex` NO le llega ningúna transición (procedente de otro estado), conectamos su entrada de datos a `0`
-
-* **Regla 7**: Si al estado `Ex` sólo le llega una única transición, procedente del estado `Ey`, conectamos la etiqueta `Ey` a su entrada de datos
+* **Regla 7**: 
 
 * **Regla 8**: Si al estado `Ex` le llega más de una transición, utilizamos un puerta OR para combinar todas las entradas en una, que es la que se conecta a su entrada de datos. Usamos las etiquetas de camino como entrada de esta or. Por ejemplo, si existe la transición del estado y al x usaremos la etiqueta `Eyx`
 
