@@ -189,11 +189,15 @@ El biestable del **estado inicial** (E0) se inicializa a **1**. El **resto** de 
 
 Como sólo hay un biestable a `1` y el resto a `0`, en realidad lo que estamos haciendo es **¡¡Utilizar codificación one-hot!!** para implementar los autómatas
 
+## Regla 3: Next ➡️ Load
+
+TODOS los biestables D tiene LA MISMA señal por su entrada `LOAD`. Típicamente usaremos la etiqueta `Next` como señal conectada a la entrada LOAD de los biestables. Tener la misma señal garantiza que TODOS los biestables se actualizan a la vez
+
 (DEBUG)  
 
 ## TODO
 
-* **Regla 3**: **TODOS los biestables D tiene LA MISMA señal por su entrada LOAD**. Típicamente usaremos la etiqueta `Next` como señal conectada a la entrada LOAD de los biestables. Tener la misma señal garantiza que TODOS los biestables se actualizan a la vez
+
 
 * **Regla 4**: **Colocar la etiqueta `Ex` a la salida del biestable del estado `x`**. Tendremos una etiqueta para cada estado (biestable): `E0`, `E1`, `E2`... Esto nos permitirá **referenciar los estados** en otras partes del circuito. Recuerda que las **etiquetas** son en realidad **cables**
 
