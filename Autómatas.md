@@ -245,21 +245,17 @@ Alternativamente se podrían conectar **N-1 puertas OR** de 2 entradas. Sería t
 
 ## TODO
 
-* **Regla 7**: 
+* **Regla 7**: **Generación de las condiciones de transición**: Si existe la transición `Txy` al activarse la entrada `a`, generamos la etiqueta `Txy` mediante la operación AND entre `Ex` y la señal de entrada `a`
 
-* **Regla 8**: 
+* **Regla 8**: **Generción de las condiciones de transición II**: Si existe la transición `Txy` sin entrada asociada (funciona por ciclo), generamos la etiqueta `Txy` asignándole directamente la etiqueta `Ex` 
 
-* **Regla 9**: **Generación de las condiciones de transición**: Si existe la transición `Txy` al activarse la entrada `a`, generamos la etiqueta `Txy` mediante la operación AND entre `Ex` y la señal de entrada `a`
+* **Regla 9**: **Generación de la señal `next`**: La señal `Next`  que llega a la entrada `load` de todos los biestables se genera aplicando la operación OR a TODAS las condiciones de transicion (`Txy`, `Tzw`...). Habrá una entrada en la OR por cada transición
 
-* **Regla 10**: **Generción de las condiciones de transición II**: Si existe la transición `Txy` sin entrada asociada (funciona por ciclo), generamos la etiqueta `Txy` asignándole directamente la etiqueta `Ex` 
+* **Regla 10**: **Señales de entrada**: Para cada entrada del autómata se usa una etiqueta con su nombre
 
-* **Regla 11**: **Generación de la señal `next`**: La señal `Next`  que llega a la entrada `load` de todos los biestables se genera aplicando la operación OR a TODAS las condiciones de transicion (`Txy`, `Tzw`...). Habrá una entrada en la OR por cada transición
+* **Regla 11**: **Señales de salida**: Las señales de salida se obtienen bien directamente de las señales de estado `Ex` (Autómatas de Moore) o bien aplicando una AND entre el estado `Ex` y una señal de entrada (Autómata de Mealy). ESte AND en realidad ya está calculado al hacer las transiciones, por lo que en este caso se pueden utilizar directamente las etiquetas `Txy` creadas
 
-* **Regla 12**: **Señales de entrada**: Para cada entrada del autómata se usa una etiqueta con su nombre
-
-* **Regla 13**: **Señales de salida**: Las señales de salida se obtienen bien directamente de las señales de estado `Ex` (Autómatas de Moore) o bien aplicando una AND entre el estado `Ex` y una señal de entrada (Autómata de Mealy). ESte AND en realidad ya está calculado al hacer las transiciones, por lo que en este caso se pueden utilizar directamente las etiquetas `Txy` creadas
-
-* **Regla 14**: ¡Comprobar el circuito!. Ya tenemos el circuito listo. Ahora toca probarlo para comprobar que funciona, y depurarlo en caso de no funcionar. ¡Cuidado con los nombres de las etiquetas! Si cambiamos el nombre, por error, no funcionará correctamente
+* **Regla 12**: ¡Comprobar el circuito!. Ya tenemos el circuito listo. Ahora toca probarlo para comprobar que funciona, y depurarlo en caso de no funcionar. ¡Cuidado con los nombres de las etiquetas! Si cambiamos el nombre, por error, no funcionará correctamente
 
 En los siguiente apartados veremos ejemplos de aplicación de estas reglas, partiendo de ejemplos muy sencillos
 
