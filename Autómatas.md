@@ -109,8 +109,6 @@ Cada estado tiene un **identificador**, que en este cuaderno técnico será de l
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-04-estado-identificadores.svg)  
 
-(DEBUG)  
-
 Además del identificador de Estado, a cada estado le ponemos **un nombre** descriptivo, para saber más fácilmente qué significa el que el circuito esté en ese estado. Por ejemplo, en muchos diagramas el estado inicial se denomina **Reposo**, ya que en ese estado el circuito está sin hacer nada, a la espera de recibir la señal de arranque
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-05-estado-nombres.svg)  
@@ -118,6 +116,8 @@ Además del identificador de Estado, a cada estado le ponemos **un nombre** desc
 Es el diseñador que ha creado el diagrama el que define los nombres, ya que es él el que sabe cómo funciona. En el ejemplo anterior tenemos el estado inicial de **Reposo**, y dos estados llamados **LED1** y **LED2**, que se corresponden con la activación de los respectivos LEDs. En el estado **LED1** será el LED1 el que esté encendido, mientras que en el estado **LED2** será el LED2
 
 ## Entradas
+
+(DEBUG)  
 
 Las **entradas del autómata** son las señales a las que el circuito **es sensible**. Cuando se activan sus entradas, el autómata puede evolucionar (cambiar de estado). Estas entradas NO tienen por qué ser entradas externas, sino cualquier señal otra señal internal proveniente de otra parte del circuito
 
