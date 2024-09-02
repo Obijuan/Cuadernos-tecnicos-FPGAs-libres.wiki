@@ -165,8 +165,6 @@ A partir de un **diagrama de estados** aprenderemos a **construir** el **control
 
 Crear controladores de manera sencilla a partir de su diagrama de estado nos permite **desarrollar la intución** y aprender más rápido. Una vez que se tiene un controlador diseñado y funcionando, la siguiente fase será **optimizarlo** para que haga lo mismo consumiendo menos recursos. Pero eso **NO** lo veremos en este cuaderno técnico. Vamos a centrarnos en **aprender**, **practicar** y **desarrollar la intuición**
 
-(DEBUG)  
-
 El proceso de **implementación del diagrama de estados** se ha dividido en **15 reglas**. PERO ¡no hay que asustarse!. Puede que parezcan muchas, pero con la práctica y los ejemplos veremos que son **muy intutitivas** y que no hace falta memorizarlas. Al final se pueden resumir en muy pocos casos
 
 Las **reglas de diseño** son las siguientes. Para aprenderlas puedes pasar directamente al siguiente apartado, si quieres, donde se aplican a ejemplos sencillos. Aquí las enumero para luego referenciarlas en los ejemplos
@@ -177,7 +175,9 @@ Las **reglas de diseño** son las siguientes. Para aprenderlas puedes pasar dire
 
 * **Regla 3**: **TODOS los biestables D tiene LA MISMA señal por su entrada LOAD**. Típicamente usaremos la etiqueta `Next` como señal conectada a la entrada LOAD de los biestables. Tener la misma señal garantiza que TODOS los biestables se actualizan a la vez
 
-* **Regla 4**: **Colocar la etiqueta `Ex` a la salida del biestable del estado `x`**. Tendremos una etiqueta para cada estado (biestable): `E0`, `E1`, `E2`...
+(DEBUG)  
+
+* **Regla 4**: **Colocar la etiqueta `Ex` a la salida del biestable del estado `x`**. Tendremos una etiqueta para cada estado (biestable): `E0`, `E1`, `E2`... Esto nos permite referncias los estados en otras partes del circuito
 
 * **Regla 5**: Si del estado `Ex` parten 2 transiciones, Añadimos a la salida del biestable `Ex` un **demultiplexor** 1 a 2. Por la entrada de selección de este demultiplexor ponemos la condición de la primera transición: `Txy`. Por ambas salidas del demultiplexor ponemos las etiquetas que definen el camino al siguiente estado: `Exy`, `Exz`
 
