@@ -178,6 +178,12 @@ Cada uno de los **estados** se implementa con **un Biestable D** con entrada de 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-02-regla-01.svg)  
 
+Aquí es donde vemos que el autómata generado **NO está optimizado**. Si por ejemplo tuviésemos un autómata con 32 estados, necesitaríamos 32 biestables, uno por cada estado. En una implementación optimizada ¡¡sólo necesitaríamos 5 Biestables¡¡
+
+Pero para autómatas con pocos estados, hay poco ahorro y se gana mucho en simplicidad
+
+## Regla 2: Inicialización de Biestables (one-hot!)  
+
 * **Regla 2**: **El biestable del estado inicial (E0) se inicializa a 1**. El resto de biestables se inicializan a 0. Se debe cumplir que sólo haya un biestable a `1`, y el resto a `0`
 
 * **Regla 3**: **TODOS los biestables D tiene LA MISMA señal por su entrada LOAD**. Típicamente usaremos la etiqueta `Next` como señal conectada a la entrada LOAD de los biestables. Tener la misma señal garantiza que TODOS los biestables se actualizan a la vez
