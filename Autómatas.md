@@ -97,8 +97,6 @@ Es importante resaltar la idea de que el circuito **SOLO PUEDE ESTAR en un estad
 (Nota: Imagen generada con IA)  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-03-estado-led-schrodinger.svg)  
 
-(DEBUG)  
-
 Los **estados** de un circuito **los define el diseñador**. La capacidad para **descomponer** el comportamiento de un circuito en estos **estados discretos** se adquiere con la práctica. Inicialmente uno está muy perdido. Pero a base de ver otros diseños, y cómo otros diseñadores lo han descompuesto en determinados estados, se aprende y se aquiere **intuición** sobre cómo obtener estos estados.
 
 La **descomposición** del comportamiento de un circuito en estados **NO ES UNICA**. Unos diseñadores lo harán de una forma, otros de otra. De todas las descomposiciones unas serán más óptimas, otras más sencillas...
@@ -111,7 +109,9 @@ Cada estado tiene un **identificador**, que en este cuaderno técnico será de l
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-04-estado-identificadores.svg)  
 
-Además del identificador de Estado, a cada estado le ponemos **un nombre** descriptivo, para saber más fácilmente qué significa el que el circuito esté en ese estado. Por ejemplo, en muchos diagramas el estado inicial se denomina **Reposo**, ya que en ese estado el circuito sin hacer nada, a la espera de recibir la señal de arranque
+(DEBUG)  
+
+Además del identificador de Estado, a cada estado le ponemos **un nombre** descriptivo, para saber más fácilmente qué significa el que el circuito esté en ese estado. Por ejemplo, en muchos diagramas el estado inicial se denomina **Reposo**, ya que en ese estado el circuito está sin hacer nada, a la espera de recibir la señal de arranque
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-05-estado-nombres.svg)  
 
