@@ -119,7 +119,7 @@ Es el diseñador que ha creado el diagrama el que define los nombres, ya que es 
 
 (DEBUG)  
 
-Las **entradas del autómata** son las señales a las que el circuito **es sensible**. Cuando se activan sus entradas, el autómata puede evolucionar (cambiar de estado). Estas entradas NO tienen por qué ser entradas externas, sino cualquier señal otra señal internal proveniente de otra parte del circuito
+Las **entradas del autómata** son las señales a las que el circuito **es sensible**. Cuando se activan sus entradas, el autómata puede evolucionar (cambiar de estado). Estas entradas NO tienen por qué ser sólo **entradas externas**, sino cualquier señal otra **señal internal** proveniente de otra parte del circuito
 
 En el diagrama de ejemplo hay en total **2 entradas**: `SW1` y `SW2`, que son externas (los pulsadores). Una de ellas, `SW1`, se utiliza dos veces
 
