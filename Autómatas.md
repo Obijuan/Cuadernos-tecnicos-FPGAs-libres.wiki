@@ -144,7 +144,7 @@ Las **transiciones** las identificamos usando la letra `T` seguida del **número
 
 (DEBUG) 
 
-Al hablar de una transición hay en realidad **dos aspectos** a tener en cuenta:
+Al hablar de una **transición** hay en realidad **dos aspectos** a tener en cuenta:
 
 1. **El camino de la transición**: Desde qué estado se parte, y cuál es el estado destino. Cuando nos referimos sólo al camino usamos la notación `Exy`, donde `x` es el número de estado origenl e `y` el número de estado destino. Así por ejemplo, en camino de la transición lo denotamos como `E01`. Este será el identificador que usaremos para las conexiones en caso de usar **etiquetas** en nuestro circuito
   
