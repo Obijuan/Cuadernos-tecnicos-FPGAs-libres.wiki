@@ -214,19 +214,16 @@ Si del estado `Ex` salen más de una transición, entonces hay que añadir a la 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-06-regla-05.svg)  
 
-En esta figura se muestra un caso particular de **3 transiciones**, por lo que se necesitan **2 demultiplexores**:
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-07-regla-05-2.svg)  
-
-Observa que sólo se usan **2 entradas**, `a` y `b` que van a la selección de los multiplexores. La entrada `c` NO hay que añadirla porque es la que se produce si no se han activado ni `a` ni `b` (las transiciones son mutuamente excluyentes)
+En esta figura se muestra un caso particular de **3 transiciones**, por lo que se necesitan **2 demultiplexores**. Sólo se usan **2 entradas**, `a` y `b` que van a la selección de los multiplexores. La entrada `c` NO hay que añadirla porque es la que se produce si no se han activado ni `a` ni `b` (las transiciones son mutuamente excluyentes)
 
 Por las salidas de los demultiplexores ponemos las **etiquetas** que definen el **camino** al siguiente estado: `Exa`, `Exb` y `Exc`
 
-En esta figura se muestra otro caso particula de **2 transiciones**, por lo que se necesita sólo **1 demultiplexor**
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-07-regla-05-2.svg)  
+
+En esta figura se muestra otro caso particula de **2 transiciones**, por lo que se necesita sólo **1 demultiplexor**. Ahora sólo se conecta `a` a la entrada de selección del demultiplexor, y las **etiquetas** de los **caminos** a los siguientes estados `Exa` y `Exb`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-07-regla-05-3.svg)  
 
-Ahora sólo se conecta `a` a la entrada de selección del demultiplexor, y las **etiquetas** de los **caminos** a los siguientes estados `Exa` y `Exb`
 
 ## Regla 6: xxxx
 
