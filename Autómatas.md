@@ -178,9 +178,9 @@ Cada uno de los **estados** se implementa con **un Biestable D** con entrada de 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-02-regla-01.svg)  
 
-Aquí es donde vemos que el autómata generado **NO está optimizado**. Si por ejemplo tuviésemos un autómata con 32 estados, necesitaríamos 32 biestables, uno por cada estado. En una implementación optimizada ¡¡sólo necesitaríamos 5 Biestables¡¡
+Aquí es donde vemos que el autómata generado **NO está optimizado**. Si por ejemplo tuviésemos un autómata con 32 estados, necesitaríamos 32 biestables, uno por cada estado. En una implementación optimizada ¡¡sólo necesitaríamos 5 Biestables!!
 
-Pero para autómatas con pocos estados, hay poco ahorro y se gana mucho en simplicidad
+Pero para autómatas con **pocos estados**, hay poco ahorro y se gana mucho en **simplicidad**
 
 ## Regla 2: Inicialización de Biestables (one-hot!)  
 
