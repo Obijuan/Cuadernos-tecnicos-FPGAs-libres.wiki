@@ -210,6 +210,8 @@ En nuestro circuito puede ocurrir que no se utilicen todas las etiquetas.  Sin e
 
 ## Regla 5: Demultiplexores 1-2  
 
+Si del estado `Ex` salen más de una transición, entonces hay que añadir a la salida **demultiplexores 1-2**.
+
 ## TODO
 
 
