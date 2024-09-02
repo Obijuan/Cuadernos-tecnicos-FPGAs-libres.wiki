@@ -18,6 +18,7 @@ Implementación de **autómatas** a partir de su **diagrama de estado**, siguien
   * [Salidas](#salidas)  
 * [Reglas de implementación de autómatas](#reglas-de-implementaci%C3%B3n-de-aut%C3%B3matas)  
   * [Regla 1: Estado ➡️ Biestable D](#regla-1-estado-%EF%B8%8F-biestable-d)  
+  * [Regla 2: Inicialización de Biestables (one hot!!)](#regla-2-inicializaci%C3%B3n-de-biestables-one-hot)  
 * [Autómatas de dos estados](#aut%C3%B3matas-de-2-estados)  
   * [Una transición](#una-transici%C3%B3n)  
     * [Ejemplo 1: LED off / on](#ejemplo-1-led-off--on)  
