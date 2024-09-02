@@ -239,9 +239,9 @@ Esta regla se usa para **conectar la entrada** de datos de los **Biestables D**
 
 * Si al estado `Ex` le llegan dos o más transiciones (N), procedentes de los estados E1, E2...EN, utilizamos una **puerta OR** de **N entradas** para combinar todas las entradas en una, que es la que se conecta a su entrada de datos. Usamos las etiquetas de camino como entrada de esta or (E1x, E2x...ENx)
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-10-regla-06-3.svg)  
 
-Alternativamente se podrían conectar N-1 puertas OR de 2 entradas. Sería totalmente equivalente
+Alternativamente se podrían conectar **N-1 puertas OR** de 2 entradas. Sería totalmente equivalente
 
 ## TODO
 
