@@ -82,7 +82,7 @@ Para describirlos vamos a utilizar este **diagrama de ejemplo**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-01-ejemplo.svg)  
 
-Este **controlador de ejemplo** es un circuito (a implementar) que tiene **2 entradas** (además del reloj) y **2 salidas**. Su comportamiento está descrito por su diagrama de estados
+Este **diagrama de estados** describe el comportamiento de este **controlador de ejemplo**, que tiene **2 entradas** (además del reloj) y **2 salidas**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-01-ejemplo-2.svg)  
 
