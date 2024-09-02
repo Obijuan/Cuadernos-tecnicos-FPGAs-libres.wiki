@@ -910,7 +910,5 @@ Inicialmente los LEDs están apagados, ya que la señal está a `0`(no hay seña
 * Semáforo, By Tomas 21:45, 19 January 2007 (UTC) - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=1763139
 
 ------
-[2]: 
 
-[nombre que quieres darle a tu enlace][nombre de tu referencia]
-[Ref1]: http:www.tuenlace.com
+[Ref1]: http://example.com/  "Optional Title Here"  
