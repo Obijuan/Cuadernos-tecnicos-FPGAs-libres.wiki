@@ -192,7 +192,7 @@ Como sólo hay un biestable a `1` y el resto a `0`, en realidad lo que estamos h
 
 ## Regla 3: Next ➡️ Load
 
-TODOS los biestables D tiene LA MISMA señal por su entrada `LOAD`. Típicamente usaremos la etiqueta `Next` como señal conectada a la entrada LOAD de los biestables. Tener la misma señal garantiza que TODOS los biestables se actualizan a la vez
+**TODOS** los **biestables D** tiene **LA MISMA señal** por su entrada `LOAD`. Típicamente usaremos la etiqueta `Next` como señal conectada a la entrada LOAD de los biestables. Tener la misma señal garantiza que TODOS los biestables se actualizan a la vez
 
 (DEBUG)  
 
