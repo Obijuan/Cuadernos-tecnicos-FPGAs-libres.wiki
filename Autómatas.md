@@ -208,6 +208,8 @@ En nuestro circuito puede ocurrir que no se utilicen todas las etiquetas.  Sin e
 
 ## Regla 5: Transiciones de salida
 
+Esta regla se usa para **conectar las salidas** de los **Biestables D**
+
 Si del estado `Ex` salen más de una transición, entonces hay que añadir a la salida **demultiplexores 1-2** en cascada. En la figura se muestra el **esquema general**, en la que hay **N transiciones**. Por lo que se necesitarán **N-1 demultiplexores 1-2** conectados en cascada
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-06-regla-05.svg)  
@@ -224,6 +226,11 @@ En esta figura se muestra otro caso particula de **2 transiciones**, por lo que 
 
 (DEBUG)  
 ## Regla 6: Transiciones de entrada
+
+Esta regla se usa para **conectar las entradas** de los **Biestables D**
+
+* Si al estado `Ex` NO le llega **ningúna transición**, conectamos su entrada de datos a `0`
+
 
 * Transiciones de entrada
 
