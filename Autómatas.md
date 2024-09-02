@@ -210,7 +210,13 @@ En nuestro circuito puede ocurrir que no se utilicen todas las etiquetas.  Sin e
 
 ## Regla 5: Demultiplexores 1-2  
 
-Si del estado `Ex` salen más de una transición, entonces hay que añadir a la salida **demultiplexores 1-2**.
+Si del estado `Ex` salen más de una transición, entonces hay que añadir a la salida **demultiplexores 1-2** en cascada
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-06-regla-05.svg)  
+
+En la figura se muestra el **esquema general**, en la que hay **N transiciones**. Por lo que se necesitarán **N-1 demultiplexores 1-2** conectados en cascada
+
+(Dibujo)  
 
 ## TODO
 
