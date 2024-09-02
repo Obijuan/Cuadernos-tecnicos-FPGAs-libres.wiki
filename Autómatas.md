@@ -170,8 +170,6 @@ El proceso de **implementación del diagrama de estados** se ha dividido en **15
 
 Las **reglas de diseño** son las siguientes. Para aprenderlas puedes pasar directamente a los apartados [Autómatas de 2 estados](#aut%C3%B3matas-de-2-estados) y [Autómatas de 3 estado](#aut%C3%B3matas-de-3-estados), si quieres, donde se aplican a ejemplos sencillos
 
-(DEBUG)  
-
 ## Regla 1: Estado ➡️ Biestable D
 
 Cada uno de los **estados** se implementa con **un Biestable D** con entrada de `LOAD`. Si tenemos **N estados**, usaremos en total **N Biestables**
@@ -182,13 +180,15 @@ Aquí es donde vemos que el autómata generado **NO está optimizado**. Si por e
 
 Pero para autómatas con **pocos estados**, hay poco ahorro y se gana mucho en **simplicidad**
 
+(DEBUG)  
+
 ## Regla 2: Inicialización de Biestables (one-hot!)  
 
-* **Regla 2**: **El biestable del estado inicial (E0) se inicializa a 1**. El resto de biestables se inicializan a 0. Se debe cumplir que sólo haya un biestable a `1`, y el resto a `0`
-
+El biestable del **estado inicial** (E0) se inicializa a **1**. El **resto** de biestables se inicializan a **0**. Es muy importante que se cumpla que **sólo haya un biestable a 1 y el resto a 0**. Esto es por la propia definición de autómata: Sólo pueden estar en **un único estado** en cada instante de tiempo (Y NO en dos o más, porque no son autómatas de SChrödinger)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-03-regla-02.svg)  
 
+## TODO
 
 * **Regla 3**: **TODOS los biestables D tiene LA MISMA señal por su entrada LOAD**. Típicamente usaremos la etiqueta `Next` como señal conectada a la entrada LOAD de los biestables. Tener la misma señal garantiza que TODOS los biestables se actualizan a la vez
 
