@@ -165,7 +165,7 @@ A partir de un **diagrama de estados** aprenderemos a **construir** el **control
 
 (DEBUG) 
 
-Crear controladores de manera sencilla a partir de su diagrama de estado nos permite **desarrollar la intución** y aprender más rápido. Una vez que se tiene un controlador diseñado y funcionando, la siguiente fase será optimizarlo para que haga lo mismo consumiendo menos recursos. Pero eso NO lo veremos en este cuaderno técnico. Vamos a centrarnos en **aprender**, **practicar** y **desarrollar la intuición**
+Crear controladores de manera sencilla a partir de su diagrama de estado nos permite **desarrollar la intución** y aprender más rápido. Una vez que se tiene un controlador diseñado y funcionando, la siguiente fase será **optimizarlo** para que haga lo mismo consumiendo menos recursos. Pero eso **NO** lo veremos en este cuaderno técnico. Vamos a centrarnos en **aprender**, **practicar** y **desarrollar la intuición**
 
 Las **reglas de diseño** son las siguientes:
 
