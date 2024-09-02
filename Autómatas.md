@@ -88,19 +88,18 @@ Este **diagrama de estados** describe el comportamiento de este **controlador de
 
 ## Estados
 
-(DEBUG)  
-
 Los **estados** representan una **situación concreta** del controlador. Por ejemplo: estar en reposo, esperando a que se active una señal, transmitiendo datos, recibiendo datos, accediendo a memoria... En un estado habrá ciertas señales activadas y otras no
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-03-estado-cto.svg)  
-
 
 Es importante resaltar la idea de que el circuito **SOLO PUEDE ESTAR en un estado cada vez**. Diremos que es el **estado activo**. Cuando el circuito está en un cierto estado (por ejemplo en reposo), **NO estará** en el resto de estados. Es decir, que el resto de estados están **desactivados**.  Esta idea es muy obvia, pero muy importante. Si pensamos en un circuito que haga parpadear un LED, lo podemos descomponer en 2 estados: led encendido y led apagado. El circuito bien está en el estado encendido, o bien en el apagado, ¡¡PERO NO EN AMBOS!! (Salvo que se trate de un LED de Schrödinger, que puede estar encendido y apagado a la vez! 🤣️🤣️🤣️) 
 
 (Nota: Imagen generada con IA)  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-03-estado-led-schrodinger.svg)  
 
-Los estados de un circuito **los define el diseñador**. La capacidad para **descomponer** el comportamiento de un circuito en estos **estados discretos** se adquiere con la práctica. Inicialmente uno está muy perdido. Pero a base de ver otros diseños, y cómo otros diseñadores lo han descompuesto en determinados estados, se aprende y se aquiere **intuición** sobre cómo obtener estos estados.
+(DEBUG)  
+
+Los **estados** de un circuito **los define el diseñador**. La capacidad para **descomponer** el comportamiento de un circuito en estos **estados discretos** se adquiere con la práctica. Inicialmente uno está muy perdido. Pero a base de ver otros diseños, y cómo otros diseñadores lo han descompuesto en determinados estados, se aprende y se aquiere **intuición** sobre cómo obtener estos estados.
 
 La **descomposición** del comportamiento de un circuito en estados **NO ES UNICA**. Unos diseñadores lo harán de una forma, otros de otra. De todas las descomposiciones unas serán más óptimas, otras más sencillas...
 
