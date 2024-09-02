@@ -235,13 +235,17 @@ Esta regla se usa para **conectar la entrada** de datos de los **Biestables D**
 
 * Si al estado `Ex` sólo le llega **una única transición**, procedente del estado `Ey`, conectamos la etiqueta `Ey` a su entrada de datos
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-09-regla-06-2.svg)  
+
+* Si al estado `Ex` le llegan dos o más transiciones (N), procedentes de los estados E1, E2...EN, utilizamos una **puerta OR** de N entradas para combinar todas las entradas en una, que es la que se conecta a su entrada de datos. Usamos las etiquetas de camino como entrada de esta or (E1x, E2x...ENx)
+
 (Dibujo)  
 
 ## TODO
 
 * **Regla 7**: 
 
-* **Regla 8**: Si al estado `Ex` le llega más de una transición, utilizamos un puerta OR para combinar todas las entradas en una, que es la que se conecta a su entrada de datos. Usamos las etiquetas de camino como entrada de esta or. Por ejemplo, si existe la transición del estado y al x usaremos la etiqueta `Eyx`
+* **Regla 8**: 
 
 * **Regla 9**: **Generación de las condiciones de transición**: Si existe la transición `Txy` al activarse la entrada `a`, generamos la etiqueta `Txy` mediante la operación AND entre `Ex` y la señal de entrada `a`
 
