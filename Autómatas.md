@@ -246,9 +246,13 @@ Alternativamente se podrían conectar **N-1 puertas OR** de 2 entradas. Sería t
 
 ## Regla 7: Condiciones de transición 
 
+Esta regla se usa para **generar las condiciones de transición** entre los estados, que usaremos en la siguiente regla para generar la señal `Next` que hacer que los Biestables cambien de estado
+
 (DEBUG)  
 
-* Si existe la transición `Txy` al activarse la entrada `a`, generamos la etiqueta `Txy` mediante la operación AND entre `Ex` y la señal de entrada `a`
+* Si existe la transición `Txy` al activarse la entrada `a`, generamos la etiqueta `Txy` mediante la operación AND entre `Ex` y la señal de entrada `a`. Esto lo hacemos para **TODAS** las transiciones asociadas a una entrada:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-11-regla-07-1.svg)  
 
 ## TODO
 
