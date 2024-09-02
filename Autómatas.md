@@ -125,8 +125,6 @@ En el diagrama de ejemplo hay en total **2 entradas**: `SW1` y `SW2`, que son ex
 
 ## Transiciones
 
-(DEBUG)  
-
 Las transiciones son las **evoluciones** del autómata de un estado al **siguiente**. Están causadas bien por la **activación** de alguna de sus **entradas**, o bien por que ha **transcurrido un ciclo** del reloj del sistema en otros casos
 
 En el **diagrama de estados** las transiciones se dibujan como **flechas** que parten de un **estado origen** hacia un **estado destino**. Esta transición se produce cuando **se activa la entrada** indicada en la flecha. Si **NO hay entrada** asociada, significa que la transición se realiza en el **siguiente ciclo de reloj** tras alcanzar el estado origen
@@ -145,7 +143,9 @@ Las **transiciones** las identificamos usando la letra `T` seguida del **número
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-08-transiciones-id.svg)  
 
 Al hablar de una transición hay en realidad **dos aspectos** a tener en cuenta:
-1. **El camino de la transición**: Desde qué estado se parte, y cuál es el estado destino. Cuando nos referimos sólo al camino usamos la notación `Exy`, donde `x` es el número de estado origenl e `y` el número de estado destino. Así por ejemplo, la transición `T01p , el camino lo describimos como `E01`  
+
+1. **El camino de la transición**: Desde qué estado se parte, y cuál es el estado destino. Cuando nos referimos sólo al camino usamos la notación `Exy`, donde `x` es el número de estado origenl e `y` el número de estado destino. Así por ejemplo, en camino de la transición lo denotamos como `E01`. Este será el identificador que usaremos para las conexiones en caso de usar **etiquetas** en nuestro circuito
+  
 2. **La condición que provoca la transición**. Por ejemplo, cuando escribimos `T01` nos referimos a la condición de transición que nos dice que "Si estamos en el estado `E0` y se activa la entrada correspondiente, entonces la transición se produce, siguiendo el camino `E01`"
 
 ## Salidas
