@@ -152,7 +152,7 @@ Al hablar de una **transición** hay en realidad **dos aspectos** a tener en cue
 
 (DEBUG) 
 
-Las **salidas del autómata** son las que se usan para **actuar** sobre el resto de circuitos (ruta de datos). Se obtienen a partir de los estados, o de los estados y las entradas. En algunos diagramas, en los que la salida **sólo depende del estado**, su valor se escribe dentro del propio círculo de estado. En otros autómatas, se escriben en la transición, si **depedenden del estado y de la entrada**
+Las **salidas del autómata** son las que se usan para **actuar** sobre el resto de circuitos (ruta de datos). Se obtienen a partir de los estados, o de los estados y las entradas. En algunos diagramas, en los que la salida **sólo depende del estado**, su valor se escribe dentro del propio círculo de estado. En otros autómatas se escriben en la transición si **depedenden del estado y de la entrada**
 
 Los autómatas que tienen salidas que sólo depeden del estado se denominan **autómatas de Moore**, mientras que los que generan las salidas a partir del estado y la entrada se llaman **autómatas de Mealy**. En este cuaderno técnico no entraremos en esos detalles. Nos centraremos en aplicar la **intución**
 
