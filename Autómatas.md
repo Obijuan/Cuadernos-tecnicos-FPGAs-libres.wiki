@@ -171,7 +171,11 @@ Las **reglas de diseño** son las siguientes. Para aprenderlas puedes pasar dire
 
 (DEBUG)  
 
-* **Regla 1**: **Poner un Biestables D con load por cada estado**: Cada uno de los estados se implementa con **un Biestable D** con entrada de LOAD. Si tenemos **N estados**, usaremos en total **N Biestables**.
+## Regla 1: estado ➡️ Biestable D
+
+Cada uno de los **estados** se implementa con **un Biestable D** con entrada de `LOAD`. Si tenemos **N estados**, usaremos en total **N Biestables**
+
+(Dibujo)  
 
 * **Regla 2**: **El biestable del estado inicial (E0) se inicializa a 1**. El resto de biestables se inicializan a 0. Se debe cumplir que sólo haya un biestable a `1`, y el resto a `0`
 
