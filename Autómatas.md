@@ -167,7 +167,7 @@ Crear controladores de manera sencilla a partir de su diagrama de estado nos per
 
 El proceso de **implementación del diagrama de estados** se ha dividido en **15 reglas**. PERO ¡no hay que asustarse!. Puede que parezcan muchas, pero con la práctica y los ejemplos veremos que son **muy intutitivas** y que no hace falta memorizarlas. Al final se pueden resumir en muy pocos casos
 
-Las **reglas de diseño** son las siguientes. Para aprenderlas puedes pasar directamente a los apartado [Autómatas de 2 estados](#aut%C3%B3matas-de-2-estados) y [Autómatas de 3 estado](#aut%C3%B3matas-de-3-estados), si quieres, donde se aplican a ejemplos sencillos
+Las **reglas de diseño** son las siguientes. Para aprenderlas puedes pasar directamente a los apartados [Autómatas de 2 estados](#aut%C3%B3matas-de-2-estados) y [Autómatas de 3 estado](#aut%C3%B3matas-de-3-estados), si quieres, donde se aplican a ejemplos sencillos
 
 (DEBUG)  
 
