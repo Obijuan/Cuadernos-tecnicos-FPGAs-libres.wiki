@@ -171,7 +171,7 @@ Las **reglas de diseño** son las siguientes. Para aprenderlas puedes pasar dire
 
 (DEBUG)  
 
-## Regla 1: estado ➡️ Biestable D
+## Regla 1: Estado ➡️ Biestable D
 
 Cada uno de los **estados** se implementa con **un Biestable D** con entrada de `LOAD`. Si tenemos **N estados**, usaremos en total **N Biestables**
 
