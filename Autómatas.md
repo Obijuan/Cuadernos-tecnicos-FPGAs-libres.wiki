@@ -72,8 +72,6 @@ Ciertas señales del circuito a **controlador** (entradas) las lee el controlado
 
 # Diagramas de estado
 
-(DEBUG)  
-
 **Crear** los **diagramas de estados** que describen el comportamiento de un controlador requiere de un poco de práctica, y es algo que se aprender viendo cómo otros diseñadores los han creado. Y sobre todo, **practicando mucho**. En este cuaderno técnico nos centramos en cómo se **implementan los controladores**, suponiendo que alguién ya ha diseño los diagramas de estado
 
 En este apartado nos vamos a centrar en la **descripción de estos diagramas**, mostrando los **diferentes elementos** que lo componen y la **nomenclatura** que usaremos
@@ -83,6 +81,10 @@ Hay **4** elementos: **Estados**, **transiciones**, **entradas** y **salidas**
 Para describirlos vamos a utilizar este **diagrama de ejemplo**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Diagrama-01-ejemplo.svg)  
+
+Este controlador de ejemplo es un circuito (a implementar) que 
+
+(DEBUG)  
 
 Que describe el funcionamiento de **este controlador**:
 
