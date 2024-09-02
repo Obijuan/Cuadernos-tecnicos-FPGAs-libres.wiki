@@ -885,7 +885,7 @@ Cuando la señal `on` está a `0`, se realiza una transición al propio estado `
 
 Esta es la pinta del **circuito de estado**:
 
-(Circuito de estado)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-11-Ej20-cto-estado.svg)  
 
 (Circuito en Icestudio)  
 
