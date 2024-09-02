@@ -163,9 +163,11 @@ A partir de un **diagrama de estados** aprenderemos a **construir** el **control
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-01-ejemplo.svg)  
 
-(DEBUG) 
-
 Crear controladores de manera sencilla a partir de su diagrama de estado nos permite **desarrollar la intución** y aprender más rápido. Una vez que se tiene un controlador diseñado y funcionando, la siguiente fase será **optimizarlo** para que haga lo mismo consumiendo menos recursos. Pero eso **NO** lo veremos en este cuaderno técnico. Vamos a centrarnos en **aprender**, **practicar** y **desarrollar la intuición**
+
+(DEBUG)  
+
+El proceso de implementación del diagrama de estados se ha dividido en **15 reglas**. PERO ¡no hay que asustarse!. Puede que parezcan muchas, pero con la práctica y los ejemplos veremos que son **muy intutitivas** y que no hace falta memorizarlas. Al final se pueden resumir en muy pocos casos
 
 Las **reglas de diseño** son las siguientes:
 
