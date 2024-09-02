@@ -1,4 +1,4 @@
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Portada/Portada.png)  
 
 # Descripción
 
