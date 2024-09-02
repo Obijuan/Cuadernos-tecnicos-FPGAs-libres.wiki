@@ -224,7 +224,6 @@ En esta figura se muestra otro caso particula de **2 transiciones**, por lo que 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-07-regla-05-3.svg)  
 
-(DEBUG)  
 ## Regla 6: Transiciones de entrada
 
 Esta regla se usa para **conectar la entrada** de datos de los **Biestables D**
@@ -243,9 +242,13 @@ Esta regla se usa para **conectar la entrada** de datos de los **Biestables D**
 
 Alternativamente se podrían conectar **N-1 puertas OR** de 2 entradas. Sería totalmente equivalente
 
-## TODO
+## Regla 7: Condiciones de transición 
 
-* **Regla 7**: **Generación de las condiciones de transición**: Si existe la transición `Txy` al activarse la entrada `a`, generamos la etiqueta `Txy` mediante la operación AND entre `Ex` y la señal de entrada `a`
+(DEBUG)  
+
+* Si existe la transición `Txy` al activarse la entrada `a`, generamos la etiqueta `Txy` mediante la operación AND entre `Ex` y la señal de entrada `a`
+
+## TODO
 
 * **Regla 8**: **Generción de las condiciones de transición II**: Si existe la transición `Txy` sin entrada asociada (funciona por ciclo), generamos la etiqueta `Txy` asignándole directamente la etiqueta `Ex` 
 
