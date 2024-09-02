@@ -905,10 +905,12 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 Inicialmente los LEDs están apagados, ya que la señal está a `0`(no hay señal). Cuando se aprieta el pulsador `sw1` se genera la señal y se captura con el LEDOSCOPIO, mostrándose en los LEDs
   
+# Referencias
+
+* [1] Libro: "Curso de ordenadores : conceptos básicos de arquitectura y sistemas operativos". Ed. ETS Ingenieros Telecomunicaciones, UPM. 2005. Madrid. ISBN: 9788474023121
+
 # Enlaces
 
 * Semáforo, By Tomas 21:45, 19 January 2007 (UTC) - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=1763139
 
-# Referencias
 
-* [1]: "bla bla"  
