@@ -879,7 +879,11 @@ En este ejemplo se implementa un generador de una **señal de 6 Mhz** (división
 
 Este es el **diagrama de estado**  
 
-(Diagrama)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-10-Ej20-diagrama.svg)  
+
+Cuando la señal `on` está a `0`, se realiza una transición al propio estado `E0`, por lo que permanece ahí hasta que `on` se pone a `1`. En ese momento se transita a `E1` y a partir de ahí se genera la señal de 6 Mhz
+
+Esta es la pinta del **circuito de estado**:
 
 (Circuito de estado)  
 
