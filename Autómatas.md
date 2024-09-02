@@ -181,8 +181,6 @@ Aquí es donde vemos que el autómata generado **NO está optimizado**. Si por e
 
 Pero para autómatas con **pocos estados**, hay poco ahorro y se gana mucho en **simplicidad**
 
-(DEBUG)  
-
 ## Regla 2: Inicialización de Biestables (one-hot!)  
 
 El biestable del **estado inicial** (E0) se inicializa a **1**. El **resto** de biestables se inicializan a **0**. Es muy importante que se cumpla que **sólo haya un biestable a 1 y el resto a 0**. Esto es por la propia definición de autómata: Sólo pueden estar en **un único estado** en cada instante de tiempo (Y NO en dos o más, porque no son autómatas de SChrödinger)
@@ -190,6 +188,8 @@ El biestable del **estado inicial** (E0) se inicializa a **1**. El **resto** de 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-03-regla-02.svg)  
 
 Como sólo hay un biestable a `1` y el resto a `0`, en realidad lo que estamos haciendo es **¡¡Utilizar codificación one-hot!!** para implementar los autómatas
+
+(DEBUG)  
 
 ## TODO
 
