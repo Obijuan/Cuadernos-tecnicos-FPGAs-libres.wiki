@@ -887,13 +887,17 @@ Esta es la pinta del **circuito de estado**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-11-Ej20-cto-estado.svg)  
 
-(Circuito en Icestudio)  
+Este es el **circuito en icestudio**
 
-(Vídeo de Youtube)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-12-Ej20-cto.png)  
 
-TODO
+La señal generada se muestra en el LEDOSCOPIO
 
-* Fin!
+En este **vídeo de Youtube** vemos el funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/GzdSRyX3h0s/0.jpg)](https://www.youtube.com/watch?v=GzdSRyX3h0s)  
+
+Inicialmente los LEDs están apagados, ya que la señal está a `0`(no hay señal). Cuando se aprieta el pulsador `sw1` se genera la señal y se captura con el LEDOSCOPIO, mostrándose en los LEDs
   
 # Enlaces
 
