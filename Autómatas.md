@@ -175,9 +175,9 @@ Las **reglas de diseño** son las siguientes. Para aprenderlas puedes pasar dire
 
 * **Regla 3**: **TODOS los biestables D tiene LA MISMA señal por su entrada LOAD**. Típicamente usaremos la etiqueta `Next` como señal conectada a la entrada LOAD de los biestables. Tener la misma señal garantiza que TODOS los biestables se actualizan a la vez
 
-(DEBUG)  
-
 * **Regla 4**: **Colocar la etiqueta `Ex` a la salida del biestable del estado `x`**. Tendremos una etiqueta para cada estado (biestable): `E0`, `E1`, `E2`... Esto nos permitirá **referenciar los estados** en otras partes del circuito. Recuerda que las **etiquetas** son en realidad **cables**
+
+(DEBUG)  
 
 * **Regla 5**: Si del estado `Ex` parten 2 transiciones, Añadimos a la salida del biestable `Ex` un **demultiplexor** 1 a 2. Por la entrada de selección de este demultiplexor ponemos la condición de la primera transición: `Txy`. Por ambas salidas del demultiplexor ponemos las etiquetas que definen el camino al siguiente estado: `Exy`, `Exz`
 
