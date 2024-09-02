@@ -68,7 +68,7 @@ Pero estas unidades de control no son sólo para lo procesadores. Pueden ser par
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Unidad-control-01.svg)  
 
-Ciertas señales del circuito a **controlador** las lee el controlador por sus entradas. Esto hace que el autómata **evoluciona** entre los estados y **genera** unas señales de salida que actúan sobre el **circuito a controlar** (típicamente llamado la ruta de datos)
+Ciertas señales del circuito a **controlador** las lee el controlador por sus **entradas**. Esto hace que el autómata **evolucione** entre los estados y **genere** unas señales de **salida** que actúan sobre el **circuito a controlar** (típicamente llamado la ruta de datos)
 
 # Diagramas de estado
 
