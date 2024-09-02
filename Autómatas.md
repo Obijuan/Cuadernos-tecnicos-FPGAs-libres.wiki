@@ -205,9 +205,13 @@ Colocar la **etiqueta** `Ex` a la **salida del biestable** del estado `x`. Tendr
 
 En nuestro circuito puede ocurrir que no se utilicen todas las etiquetas.  Sin embargo es una buena práctica colocarlas, para que sirva de documentación
 
+(DEBUG)  
+
+## Regla 5: Demultiplexor 1-2  
+
 ## TODO
 
-(DEBUG)  
+
 
 * **Regla 5**: Si del estado `Ex` parten 2 transiciones, Añadimos a la salida del biestable `Ex` un **demultiplexor** 1 a 2. Por la entrada de selección de este demultiplexor ponemos la condición de la primera transición: `Txy`. Por ambas salidas del demultiplexor ponemos las etiquetas que definen el camino al siguiente estado: `Exy`, `Exz`
 
