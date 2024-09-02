@@ -22,6 +22,7 @@ Implementación de **autómatas** a partir de su **diagrama de estado**, siguien
   * [Regla 3: Next ➡️ Load](#regla-3-next-%EF%B8%8F-load)  
   * [Regla 4: Etiquetar los estados](#regla-4-etiquetar-los-estados)  
   * [Regla 5: Transiciones de salida](#regla-5-transiciones-de-salida)  
+  * [Regla 6: Transiciones de entrada](#regla-6-transiciones-de-entrada)  
 * [Autómatas de dos estados](#aut%C3%B3matas-de-2-estados)  
   * [Una transición](#una-transici%C3%B3n)  
     * [Ejemplo 1: LED off / on](#ejemplo-1-led-off--on)  
