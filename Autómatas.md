@@ -274,6 +274,8 @@ TODO
 
 Las señales de salida se obtienen bien directamente de las señales de estado `Ex` (Autómatas de Moore) o bien aplicando una AND entre el estado `Ex` y una señal de entrada (Autómata de Mealy). ESte AND en realidad ya está calculado al hacer las transiciones, por lo que en este caso se pueden utilizar directamente las etiquetas `Txy` creadas
 
+Circuito de estado y circuito de transiciones
+
 ## TODO
 
 * **Regla 10**: ¡Comprobar el circuito!. Ya tenemos el circuito listo. Ahora toca probarlo para comprobar que funciona, y depurarlo en caso de no funcionar. ¡Cuidado con los nombres de las etiquetas! Si cambiamos el nombre, por error, no funcionará correctamente
