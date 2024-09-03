@@ -396,8 +396,6 @@ Este es el resultado. Observamos en el **LEDOSCOPIO** que efectivamente la seña
 
 Seguimos con ejemplos sencillos de **2 estados**. Añadimos una transición más. Ahora tenemos autómatas con **2 estados** y **2 transiciones**
 
-(DEBUG)  
-
 ### Ejemplo 3: LED on / off
 
 En este ejemplo se controla un LED con los pulsadores `SW1` y `SW2`. Con el pulsador `SW1` se enciende el LED. Con el pulsador `SW2` se apaga. El LED sólo se enciende si antes estaba apagado. Es decir, que si ya está encendido y se aprieta el pulsador `SW1` el autómata permanece en el mismo estado. Lo mismo al apagarlo. Si el LED ya está apagado, y se pulsa `SW2`, se queda en el mismo estado
@@ -405,6 +403,8 @@ En este ejemplo se controla un LED con los pulsadores `SW1` y `SW2`. Con el puls
 Este es el **diagrama de estados**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-19-Ej-03-diagrama.svg)  
+
+(DEBUG)  
 
 Aplicamos directamente las **reglas 1-4**. El resultado es el mismo que en los ejemplos anteriores, ya que es un autómata de 2 estados
 
