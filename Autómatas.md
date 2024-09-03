@@ -448,13 +448,13 @@ Este es el circuito final. La etiqueta **T10** se ha sustituido por un cable. La
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-27-Ej-04-cto.png)  
 
-(DEBUG)  
-
 Esta es la salida que obtenemos. Se visualiza con el **PulseView**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-28-Ej-04-resultado.png)  
 
 Comprobamos que efectivamente se ha generado la señal **Pulso**, que tiene 1 ciclo de anchura
+
+(DEBUG)  
 
 ### Ejemplo 5: Divisor entre 2: señal de 6Mhz
 
