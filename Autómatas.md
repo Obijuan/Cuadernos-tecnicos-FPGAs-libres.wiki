@@ -440,7 +440,7 @@ En este ejemplo se genera un **pulso de 1 ciclo** de anchura (lo llamamos tic) c
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-25-Ej-04-diagrama.svg)  
 
-Inicialmente el autómata está en el **estado de reposo** (IDLE). Al activar la entrada `SW1` el autómata transita al estado **PULSO** donde pone a `1`la señal de salida. En el s**iguiente ciclo de reloj** vuelve al estado inicial de reposo
+Inicialmente el autómata está en el **estado de reposo** (IDLE). Al activar la entrada `SW1` el autómata transita al estado **PULSO** donde pone a `1`la señal de salida. En el **siguiente ciclo de reloj** vuelve al estado inicial de reposo
 
 Este es el circuito de las transiciones y de la generación de la señal `Next` (Reglas 10, 11 y 12)
 
