@@ -254,7 +254,9 @@ Esta regla se usa para **generar las condiciones de transición** entre los esta
 
 (DEBUG)  
 
-* **Generción de las condiciones de transición II**: Si existe la transición `Txy` sin entrada asociada (funciona por ciclo), generamos la etiqueta `Txy` asignándole directamente la etiqueta `Ex` 
+* Si existe la transición `Txy` sin entrada asociada (funciona por ciclo), generamos la etiqueta `Txy` asignándole directamente la etiqueta `Ex` 
+
+(Dibujo)  
 
 ## TODO
 
