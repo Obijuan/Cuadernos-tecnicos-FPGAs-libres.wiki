@@ -553,13 +553,13 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/zzVsHNS2eOQ/0.jpg)](https://www.youtube.com/watch?v=zzVsHNS2eOQ) 
 
-(DEBUG)  
-
 ## Ejemplo 9: LED0 y LED1
 
 Este es un ejemplo de un autómata de **3 estados** y **6 transiciones**. Desde cada estado parten 2 transiciones, y llegan otras dos transiciones 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej09-01-diagrama.svg)  
+
+(DEBUG)  
 
 Hay dos pulsadores, `SW1` y `SW2` que controlan los LEDs 0 y 1 respectivamente. Cada pulsador cambia el estado de su led correspondiente, pero garantizando que nunca estén los dos LEDs encendidos a la vez
 
