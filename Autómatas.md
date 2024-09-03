@@ -370,15 +370,15 @@ La **regla 5** ya se cumple. La **reglas 6** se aplica exactamente igual que en 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-14-Ej-02-reglas-7-8.svg)  
 
-(DEBUG)  
-
 Aplicamos la **regla 7** para la condición de transición
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-15-Ej-02-regla-11.svg)  
 
 La etiqueta `T01` se genera directametne conectándola a la `E0`
 
-Aplicamos la **regla 12** para generar la señal `Next`. La conectamos también directamente a la `E0`
+(DEBUG)  
+
+Aplicamos la **regla 8** para generar la señal `Next`. La conectamos también directamente a la `E0`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-16-Ej-02-regla-12.svg)  
 
