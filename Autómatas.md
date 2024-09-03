@@ -376,11 +376,11 @@ Aplicamos la **regla 7** para la condición de transición
 
 La etiqueta `T01` se genera directametne conectándola a la `E0`
 
-(DEBUG)  
-
 Aplicamos la **regla 8** para generar la señal `Next`. La conectamos también directamente a la `E0`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-16-Ej-02-regla-12.svg)  
+
+(DEBUG)  
 
 Este circuito NO tiene entradas, por lo que la **regla 13** NO aplica. La señal de salida se obtiene de `E1`, pero ahora no se lleva a un LED (aunque se podría, por supuesto). Es mejor llevarla al LEDOSCOPIO para medirla y comprobar que es efectivamente una función escalón
 
