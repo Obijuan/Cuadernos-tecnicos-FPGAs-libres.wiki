@@ -524,7 +524,7 @@ Del estado `E0` salen **2 transiciones**, por ello hay que aplicar la **regla 5*
 
 (DEBUG)  
 
-Como no hay 2 transiciones que lleguen al mismo estado, no hay que poner puerta OR al aplicar la **regla 6**
+Como no hay 2 transiciones que lleguen al mismo estado, **NO** hay que poner puerta OR al aplicar la **regla 6**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej07-03-reglas-5-7.svg)  
 
