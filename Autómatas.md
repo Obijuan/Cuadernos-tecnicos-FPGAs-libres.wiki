@@ -494,7 +494,7 @@ Este es el **circuito en Icestudio**:
 
 (DEBUG)  
 
-El circuito está compuesto de las dos partes típicas:  **La ruta de datos** y el **controlador**. La ruta de datos es el registro de desplazamiento a izquierda y derecha, por donde se desplaza el LED. El controlador es el que **decide** cuándo desplazar hacia una lado o hacia el otro, en función de la situación actual del LED
+El circuito está compuesto de las dos partes típicas:  **La ruta de datos** y el **controlador**. La ruta de datos es el registro de desplazamiento a izquierda y derecha, por donde se desplaza el LED. El controlador es el que **decide** cuándo desplazar hacia un lado o hacia el otro, en función de la situación actual del LED
 
 En este **vídeo de Youtube** vemos el funcionamiento:
 
