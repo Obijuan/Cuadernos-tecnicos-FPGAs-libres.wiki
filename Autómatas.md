@@ -273,11 +273,9 @@ Las **señales de salida** se pueden obtener bien del **estado** (Autómatas de 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-14-regla-09.svg)  
 
-(DEBUG)  
-
 ## Regla 10: ¡Comprobación!
 
-¡Ya tenemos el circuito Listo! Ahora toca probarlo para comprobar que funciona, y depurarlo en caso de no funcionar. ¡Cuidado con los nombres de las etiquetas! Si cambiamos el nombre, por error, no funcionará correctamente
+**¡Ya tenemos el circuito Listo!** Ahora toca **probarlo** para comprobar que funciona, y depurarlo en caso de no funcionar. ¡Cuidado con los nombres de las etiquetas! Si cambiamos el nombre por error, no funcionará correctamente
 
 El circuito está formado por **dos partes**:
 
@@ -286,6 +284,7 @@ El circuito está formado por **dos partes**:
 
 En los siguiente apartados veremos ejemplos de aplicación de estas reglas, partiendo de ejemplos muy sencillos
 
+(DEBUG)  
 
 # Autómatas de 2 estados
 
