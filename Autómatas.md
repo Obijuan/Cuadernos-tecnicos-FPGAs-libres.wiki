@@ -318,11 +318,11 @@ Aplicamos la **regla 4**. Colocamos las etiquetas a las salidas de los biestable
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-05-impl-regla-4.svg)  
 
-(DEBUG)  
-
 Ahora nos fijamos en las salidas de los estados, en el diagrama. Del estado `E0` sale **una transición**. Del estado `E1` **No sale ninguna transición**. Según la **regla 5** No hay nada que conectar (Con 1 transición la regla 5 NO aplica)
 
-Nos fijamos en las transiciones que llegan a cada estado. Al estado `E0` NO LE LLEGA ninguna transición, por lo que su entrada la ponemos a `0`, según la **regla 7**
+(DEBUG)  
+
+Vamos a por la **regla 6**. Nos fijamos en las transiciones que **llegan** a cada estado. Al estado `E0` NO LE LLEGA ninguna transición, por lo que su entrada la ponemos a `0`. Al estado `E1` le llega una transición proveniente del `E0`, por lo que su entrada la conectamos a `E0` (bien usando la etiqueta o bien tirando un cable directamente)  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-06-impl-regla-7.svg)  
 
