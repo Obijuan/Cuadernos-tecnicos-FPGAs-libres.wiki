@@ -268,6 +268,7 @@ La señal `Next`  que llega a la entrada `load` de todos los biestables se gener
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-13-regla-08.svg)  
 
+Si sólo hay 1 transición, se conecta directamente a la señal `Next`
 
 ## Regla 9: Señales de salida
 
@@ -332,9 +333,7 @@ La lectura de este circuito es: "Si el autómata está en el estado `E0` y se ac
 
 (DEBUG)  
 
-La **regla 11** NO aplica porque NO tenemos transiciones asociadas a ciclos. La única que hay está asociada al pulsador `SW1`
-
-Ahora aplicamos la **regla 12**. Nos dice que la generación de la señal `Next` se debe hacer mediante una operación **OR** de todas las transiciones que haya. Como en este caso sólo hay 1 transición, no hace falta poner la OR. Se conecta la señal `Next` directamente a la señal `T01`
+Ahora aplicamos la **regla 8**. Nos dice que la generación de la señal `Next` se debe hacer mediante una operación **OR** de todas las transiciones que haya. Como en este caso sólo hay 1 transición, no hace falta poner la OR. Se conecta la señal `Next` directamente a la señal `T01`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-08-impl-regla-12.svg)  
 
