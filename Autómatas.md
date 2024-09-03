@@ -335,8 +335,6 @@ Ahora aplicamos la **regla 8**. Nos dice que la generación de la señal `Next` 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-08-impl-regla-12.svg)  
 
-(DEBUG)  
-
 Aplicamos la **regla 9**: obtener las salidas. Este circuito tiene una única salida, conectada al **LED D0**. El estado del LED lo determina el **estado E1**. En cuanto se activa `E1` hay que encender el LED. Por ello conectamos la etiqueta `E1` al LED (Es un autómata de Moore)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-10-impl-regla-14.svg)  
@@ -351,6 +349,8 @@ Nos falta lo más importante: **la regla 10**. ¡Es necesario probarlo y comprob
 [![Click to see the youtube video](http://img.youtube.com/vi/9KtVcKg1JZo/0.jpg)](https://www.youtube.com/watch?v=9KtVcKg1JZo)  
 
 Efectivamente, al apretar `SW1` se enciende el LED, y ya no hace nada más. El circuito se queda en ese estado indefinidamente, hasta que se reinicie la placa
+
+(DEBUG)  
 
 ### Ejemplo 2: Escalón
 
