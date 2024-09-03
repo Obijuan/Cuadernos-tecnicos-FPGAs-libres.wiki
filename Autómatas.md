@@ -526,8 +526,6 @@ Como no hay 2 transiciones que lleguen al mismo estado, **NO** hay que poner pue
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej07-03-reglas-5-7.svg)  
 
-(DEBUG)  
-
 Aplicamos el resto de reglas como ya conocemos. Este es el **circuito en Icestudio**. Las etiquetas `E01` y `E02` se han sustituido por su cables correspondientes
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej07-04-cto.png)  
@@ -535,6 +533,8 @@ Aplicamos el resto de reglas como ya conocemos. Este es el **circuito en Icestud
 En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/3yZHBBNJu6s/0.jpg)](https://www.youtube.com/watch?v=3yZHBBNJu6s) 
+
+(DEBUG)  
 
 ## Ejemplo 8: LED0 ó LED1 (II)
 
