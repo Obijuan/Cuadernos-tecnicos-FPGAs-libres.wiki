@@ -366,11 +366,11 @@ Implementamos el circuito aplicando las **reglas**. Las **reglas 1-4** hacen ref
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-13-Ej-02-reglas-1-4.svg)  
 
-(DEBUG)  
-
 La **reglas 5** se aplica exactamente igual que en el ejemplo 1. Al estado `E0` no le llega ninguna transición, por lo que lo conectamos a `0` por su entrada. Al estado `E1` sólo le llega una transición proveniente del estado `E0`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-14-Ej-02-reglas-7-8.svg)  
+
+(DEBUG)  
 
 La **regla 9** NO aplica, porque sólo hay 1 transición. La **regla 10** tampoco porque la transición NO está asociada a una entrada. Aplicamos la **regla 11** ya que es una transición de 1 ciclo
 
