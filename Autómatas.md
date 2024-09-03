@@ -392,11 +392,11 @@ Este es el resultado. Observamos en el **LEDOSCOPIO** que efectivamente la seña
 
 ¡¡El autómata funciona!! (Regla 10)  
 
-(DEBUG)  
-
 ## Dos transiciones  
 
 Seguimos con ejemplos sencillos de **2 estados**. Añadimos una transición más. Ahora tenemos autómatas con **2 estados** y **2 transiciones**
+
+(DEBUG)  
 
 ### Ejemplo 3: LED on / off
 
