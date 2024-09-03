@@ -331,11 +331,11 @@ Ya tenemos **el circuito de estado terminado**. Llega el turno de las **transici
 
 La lectura de este circuito es: "Si el autómata está en el estado `E0` y se activa la entrada `SW1`, se activa la transición `T01`"
 
-(DEBUG)  
-
 Ahora aplicamos la **regla 8**. Nos dice que la generación de la señal `Next` se debe hacer mediante una operación **OR** de todas las transiciones que haya. Como en este caso sólo hay 1 transición, no hace falta poner la OR. Se conecta la señal `Next` directamente a la señal `T01`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-08-impl-regla-12.svg)  
+
+(DEBUG)  
 
 Ya sólo nos falta conectar las entradas y las salidas. La **regla 13** nos dice que conectemos las entradas. En este ejemplo sólo tenemos una, la `SW1` que viene el pulsador `SW1` de la placa Alhambra II:
 
