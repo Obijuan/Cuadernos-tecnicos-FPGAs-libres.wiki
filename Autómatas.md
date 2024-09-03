@@ -541,11 +541,11 @@ Modificamos el ejemplo 7 para añadir una nueva transición, desde el estado `E1
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej08-01-diagrama.svg)  
 
-(DEBUG)  
-
 Al estado `E2` le llegan dos transiciones por lo que hay que añadir una **puerta OR** a la entrada del biestable del estado `E2` al aplicar la **regla 6**. El resto de los biestables se quedan iguales 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej08-02-reglas-1-7.svg)  
+
+(DEBUG)  
 
 Además, al haber una transición más, del estado `E1` al estado `E2` hay que añadir una condición nueva (etiqueta `T12`). Este es el **circuito en Icestudio**
 
