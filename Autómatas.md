@@ -322,11 +322,7 @@ Ahora nos fijamos en las salidas de los estados, en el diagrama. Del estado `E0`
 
 (DEBUG)  
 
-Vamos a por la **regla 6**. Nos fijamos en las transiciones que **llegan** a cada estado. Al estado `E0` NO LE LLEGA ninguna transición, por lo que su entrada la ponemos a `0`. Al estado `E1` le llega una transición proveniente del `E0`, por lo que su entrada la conectamos a `E0` (bien usando la etiqueta o bien tirando un cable directamente)  
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-06-impl-regla-7.svg)  
-
-Al estado `E1` le llega una única transición, procedente del estado `E0`. Según la **regla 8** hay que conectar por su entrada directamente la salida del biestable del estado `E0`. Esta conexión se puede hacer **mediante etiquetas**, o **directamente tirando un cable**. Uso esa segunda opción. La **regla 9 NO aplica** (porque sólo hay una transición hacia E1)
+Vamos a por la **regla 6**. Nos fijamos en las transiciones que **llegan** a cada estado. Al estado `E0` NO LE LLEGA ninguna transición, por lo que su entrada la ponemos a `0`. Al estado `E1` le llega una transición proveniente del `E0`, por lo que su entrada la conectamos a `E0`.  Esta conexión se puede hacer **mediante etiquetas**, o **directamente tirando un cable**. Uso esa segunda opción
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-07-impl-regla-8.svg)  
 
