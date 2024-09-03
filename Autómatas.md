@@ -252,16 +252,19 @@ Esta regla se usa para **generar las condiciones de transición** entre los esta
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-11-regla-07-1.svg)  
 
-(DEBUG)  
-
 * Si existe la transición `Txy` sin entrada asociada (funciona por ciclo), generamos la etiqueta `Txy` asignándole directamente la etiqueta `Ex` 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-12-regla-07-2.svg)  
 
+## Regla 8: Generación de la señal Next 
+
+La señal `Next`  que llega a la entrada `load` de todos los biestables se genera aplicando la **operación OR** a **TODAS las condiciones de transicion** (`Txy`, `Tzw`...). Habrá una entrada en la OR por cada transición (o se colocan N-1 puertas OR en cascada si hay N transiciones)
+
+(DEBUG)  
 
 ## TODO
 
-* **Regla 8**: **Generación de la señal `next`**: La señal `Next`  que llega a la entrada `load` de todos los biestables se genera aplicando la operación OR a TODAS las condiciones de transicion (`Txy`, `Tzw`...). Habrá una entrada en la OR por cada transición
+* **Regla 8**: 
 
 * **Regla 9**: **Señales de entrada**: Para cada entrada del autómata se usa una etiqueta con su nombre
 
