@@ -486,13 +486,13 @@ Los estados se denominan **Derecha** e **izquierda**. Cuando el autómata está 
 
 Lo que hace cambiar de un estado a otro son las señales `EndR` y `EndL`. La señal `EndR` se activa cuando el LED ha alcanzado el **extremo derecho**. La señal `EndL` se activa cuando el LED ha alcanzado el **extremo izquierdo**. En ambos casos hay que transitar al otro estado
 
-(DEBUG)  
-
 Observamos que este autómata es **exactamente igual** que el del ejemplo 3, para encender/apagar el LED con los pulsadores `SW1` y `SW2`. Lo que cambia es la semántica
 
 Este es el **circuito en Icestudio**:  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-34-Ej-06-cto.png)  
+
+(DEBUG)  
 
 El circuito está compuesto de las dos partes típicas:  **La ruta de datos** y el **controlador**. La ruta de datos es el registro de desplazamiento a izquierda y direcha, por donde se desplaza el LED. El controlador es el que **decide** cuándo desplazar hacia una lado o hacia el otro, en función de la situación actual del LED
 
