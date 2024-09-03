@@ -412,11 +412,11 @@ A cada estado sólo le llega una única transición. Por tanto, al aplicar la **
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-20-Ej-03-regla-8.svg)  
 
-(DEBUG)  
-
 Con la **regla 7** generamos las condiciones de las transiciones: etiquetas `T01` y `T10`. Como hay **2 transiciones**, necesitamos **2 puertas AND**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-21-Ej-03-regla-10.svg)  
+
+(DEBUG)  
 
 Aplicamos la **regla 12** para generar la señal `Next`. Como hay **2 transiciones**, se necesita una **puerta OR**
 
