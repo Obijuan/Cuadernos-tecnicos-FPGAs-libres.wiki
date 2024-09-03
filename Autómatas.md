@@ -500,11 +500,11 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 ¡¡El LED sigue perfectamente la secuencia!!
 
-(DEBUG)  
-
 # Autómatas de 3 estados
 
 El siguiente nivel en complejidad es tener **autómatas con 3 estados**. Ahora ya es posible que desde un mismo estado origen salgan 2 transiciones, hacia estados diferentes. Y también desde estados diferentes se puede llegar a un mismo estado. Veremos ejemplos muy sencillos para entender cómo se gestionan estos casos, **aplicando las reglas** correspondientes
+
+(DEBUG)  
 
 ## Ejemplo 7: LED0 ó Led1
 
