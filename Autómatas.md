@@ -504,8 +504,6 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 El siguiente nivel en complejidad es tener **autómatas con 3 estados**. Ahora ya es posible que desde un mismo estado origen salgan 2 transiciones, hacia estados diferentes. Y también desde estados diferentes se puede llegar a un mismo estado. Veremos ejemplos muy sencillos para entender cómo se gestionan estos casos, **aplicando las reglas** correspondientes
 
-(DEBUG)  
-
 ## Ejemplo 7: LED0 ó Led1
 
 Empezamos con un ejemplo de un circuito de 3 estados muy sencillos: Encender dos LEDs, de manera excluyente. O se enciende uno o el otro. Este ejemplo nos permitirá comprober el concepto de **bifurcación**, y cómo implementarlo en los circuitos
@@ -513,6 +511,8 @@ Empezamos con un ejemplo de un circuito de 3 estados muy sencillos: Encender dos
 Este es el **diagrama de estados**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej07-diagrama.svg)  
+
+(DEBUG)  
 
 Inicialmente los dos LEDs están apagados. Si se aprieta `SW1` se enciende el LED0, y permanecerá así todo el rato. No se puede volver al estado inicial, salvo pulsando el botón de **reset**. Si desde el estado inicial se aprieta `SW2` se encenderá el LED2. Y se permanece ahí todo el rato
 
