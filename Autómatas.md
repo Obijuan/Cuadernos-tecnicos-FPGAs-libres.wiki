@@ -257,7 +257,6 @@ Esta regla se usa para **generar las condiciones de transición** entre los esta
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-12-regla-07-2.svg)  
 
-(DEBUG)  
 
 ## Regla 8: Generación de la señal Next 
 
@@ -265,13 +264,18 @@ La señal `Next`  que llega a la entrada `load` de todos los biestables se gener
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-13-regla-08.svg)  
 
+(DEBUG)  
+
+## Regla 9: Señales de salida
+
+
+TODO
+
+Las señales de salida se obtienen bien directamente de las señales de estado `Ex` (Autómatas de Moore) o bien aplicando una AND entre el estado `Ex` y una señal de entrada (Autómata de Mealy). ESte AND en realidad ya está calculado al hacer las transiciones, por lo que en este caso se pueden utilizar directamente las etiquetas `Txy` creadas
+
 ## TODO
 
-* **Regla 9**: **Señales de entrada**: Para cada entrada del autómata se usa una etiqueta con su nombre
-
-* **Regla 10**: **Señales de salida**: Las señales de salida se obtienen bien directamente de las señales de estado `Ex` (Autómatas de Moore) o bien aplicando una AND entre el estado `Ex` y una señal de entrada (Autómata de Mealy). ESte AND en realidad ya está calculado al hacer las transiciones, por lo que en este caso se pueden utilizar directamente las etiquetas `Txy` creadas
-
-* **Regla 11**: ¡Comprobar el circuito!. Ya tenemos el circuito listo. Ahora toca probarlo para comprobar que funciona, y depurarlo en caso de no funcionar. ¡Cuidado con los nombres de las etiquetas! Si cambiamos el nombre, por error, no funcionará correctamente
+* **Regla 10**: ¡Comprobar el circuito!. Ya tenemos el circuito listo. Ahora toca probarlo para comprobar que funciona, y depurarlo en caso de no funcionar. ¡Cuidado con los nombres de las etiquetas! Si cambiamos el nombre, por error, no funcionará correctamente
 
 En los siguiente apartados veremos ejemplos de aplicación de estas reglas, partiendo de ejemplos muy sencillos
 
