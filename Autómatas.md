@@ -372,7 +372,7 @@ La **regla 5** ya se cumple. La **reglas 6** se aplica exactamente igual que en 
 
 (DEBUG)  
 
-La **regla 9** NO aplica, porque sólo hay 1 transición. La **regla 10** tampoco porque la transición NO está asociada a una entrada. Aplicamos la **regla 11** ya que es una transición de 1 ciclo
+Aplicamos la **regla 7** para la condición de transición
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-15-Ej-02-regla-11.svg)  
 
