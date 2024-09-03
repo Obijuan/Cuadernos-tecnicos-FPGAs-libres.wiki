@@ -534,13 +534,14 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/3yZHBBNJu6s/0.jpg)](https://www.youtube.com/watch?v=3yZHBBNJu6s) 
 
-(DEBUG)  
 
 ## Ejemplo 8: LED0 ó LED1 (II)
 
 Modificamos el ejemplo 7 para añadir una nueva transición, desde el estado `E1` al `E2`. Ahora el LED1 se puede encender mediante dos acciones. Bien pulsador `SW2` o bien pulsando `SW1` dos veces. Ahora al estado `E2` se puede llegar por dos sitios diferentes: tiene 2 transiciones de entrada
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej08-01-diagrama.svg)  
+
+(DEBUG)  
 
 Ahora la **regla 9** Sí aplica porque al estado `E2` le llegan dos transiciones. Por ello hay que añadir una **puerta OR** a la entrada del biestable del estado `E2`. El resto de los biestables se quedan iguales 
 
