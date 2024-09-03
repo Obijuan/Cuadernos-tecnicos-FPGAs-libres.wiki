@@ -545,8 +545,6 @@ Al estado `E2` le llegan dos transiciones por lo que hay que añadir una **puert
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej08-02-reglas-1-7.svg)  
 
-(DEBUG)  
-
 Además, al haber una transición más, del estado `E1` al estado `E2` hay que añadir una condición nueva (etiqueta `T12`). Este es el **circuito en Icestudio**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej08-03-cto.png)  
@@ -554,6 +552,8 @@ Además, al haber una transición más, del estado `E1` al estado `E2` hay que a
 En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/zzVsHNS2eOQ/0.jpg)](https://www.youtube.com/watch?v=zzVsHNS2eOQ) 
+
+(DEBUG)  
 
 ## Ejemplo 9: LED0 y LED1
 
