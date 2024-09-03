@@ -442,7 +442,7 @@ Inicialmente el autómata está en el **estado de reposo** (IDLE). Al activar la
 
 (DEBUG)  
 
-Este es el circuito de las transiciones y de la generación de la señal `Next` (Reglas 10, 11 y 12)
+Este es el circuito de las transiciones y de la generación de la señal `Next` (Reglas 7 y 8)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-26-Ej-04-reglas-10-12.svg)  
 
