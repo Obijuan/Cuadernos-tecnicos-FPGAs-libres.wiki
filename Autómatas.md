@@ -382,7 +382,7 @@ Aplicamos la **regla 8** para generar la señal `Next`. La conectamos también d
 
 (DEBUG)  
 
-Este circuito NO tiene entradas, por lo que la **regla 13** NO aplica. La señal de salida se obtiene de `E1`, pero ahora no se lleva a un LED (aunque se podría, por supuesto). Es mejor llevarla al LEDOSCOPIO para medirla y comprobar que es efectivamente una función escalón
+La **señal de salida** se obtiene de `E1` (**Regla 9**), pero ahora no se lleva a un LED (aunque se podría, por supuesto). Es mejor llevarla al LEDOSCOPIO para medirla y comprobar que es efectivamente una función escalón
 
 Este es el **circuito final**. La etiqueta `T01` se ha eliminado, porque no se usa. La etiqueta `E0` se conecta a `Next`. En **Icestudio 0.12** no está permitido conectar directamente etiquetas entre sí. Por eso se utiliza el bloque **wire** (de la colección icewires), que representa un cable
 
