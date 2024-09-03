@@ -440,8 +440,6 @@ En este ejemplo se genera un **pulso de 1 ciclo** de anchura (lo llamamos tic) c
 
 Inicialmente el autómata está en el **estado de reposo** (IDLE). Al activar la entrada `SW1` el autómata transita al estado **PULSO** donde pone a `1` la señal de salida. En el **siguiente ciclo de reloj** vuelve al estado inicial de reposo
 
-(DEBUG)  
-
 Este es el **circuito de las transiciones** y de la generación de la señal `Next` (Reglas 7 y 8)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-26-Ej-04-reglas-10-12.svg)  
@@ -449,6 +447,8 @@ Este es el **circuito de las transiciones** y de la generación de la señal `Ne
 Este es el circuito final. La etiqueta **T10** se ha sustituido por un cable. La señal de salida es la del estado **PULSO** (`E1`). Para resaltar que es una salida se saca por la etiqueta `Pulso`. La medición se realiza con el **Analizador lógico iceRok**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-27-Ej-04-cto.png)  
+
+(DEBUG)  
 
 Esta es la salida que obtenemos. Se visualiza con el **PulseView**:
 
