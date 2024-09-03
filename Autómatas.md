@@ -350,8 +350,6 @@ Nos falta lo más importante: **la regla 10**. ¡Es necesario probarlo y comprob
 
 Efectivamente, al apretar `SW1` se enciende el LED, y ya no hace nada más. El circuito se queda en ese estado indefinidamente, hasta que se reinicie la placa
 
-(DEBUG)  
-
 ### Ejemplo 2: Escalón
 
 En este ejemplo se genera la función **escalón**, que está a `0` en el **ciclo 0** y luego se pone a `1` indefinidamente. En esta figura se muestra la señal escalón a **generar**:
@@ -367,6 +365,8 @@ Al arrancar, el autómata se encuentra en el **estado inicial de reposo** (ciclo
 Implementamos el circuito aplicando las **reglas**. Las **reglas 1-4** hacen referencia al **estado**, y las podemos aplicar todas de golpe fácilmente. Además, al ser un diagrama de **2 estados**, su aplicación es exactamente igual que en el **ejemplo 1**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-13-Ej-02-reglas-1-4.svg)  
+
+(DEBUG)  
 
 Las **reglas 5** y **6** NO aplican. Las **reglas 7** y **8** se aplican exactamente igual que en el ejemplo 1. Al estado `E0` no le llega ninguna transición, por lo que lo conectamos a `0` por su entrada. Al estado `E1` sólo le llega una transición proveniente del estado `E0`
 
