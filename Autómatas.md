@@ -324,9 +324,9 @@ Vamos a por la **regla 6**. Nos fijamos en las transiciones que **llegan** a cad
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-07-impl-regla-8.svg)  
 
-(DEBUG)  
-
 Ya tenemos **el circuito de estado terminado**. Llega el turno de las **transiciones**. Aplicamos **la regla 7**. Sólo hay una única transición, que va del estado `E0` hacia el `E1`. Esta transición la denotamos como `T01`. Se realiza la operación **AND** entre el estado de origen `E0` y la entrada que genera esa transición `SW1`
+
+(DEBUG)  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-08-impl-regla-10.svg)  
 
