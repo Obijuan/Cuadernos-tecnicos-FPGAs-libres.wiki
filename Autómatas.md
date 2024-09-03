@@ -320,13 +320,13 @@ Aplicamos la **regla 4**. Colocamos las etiquetas a las salidas de los biestable
 
 Ahora nos fijamos en las salidas de los estados, en el diagrama. Del estado `E0` sale **una transición**. Del estado `E1` **No sale ninguna transición**. Según la **regla 5** No hay nada que conectar (Con 1 transición la regla 5 NO aplica)
 
-(DEBUG)  
-
 Vamos a por la **regla 6**. Nos fijamos en las transiciones que **llegan** a cada estado. Al estado `E0` NO LE LLEGA ninguna transición, por lo que su entrada la ponemos a `0`. Al estado `E1` le llega una transición proveniente del `E0`, por lo que su entrada la conectamos a `E0`.  Esta conexión se puede hacer **mediante etiquetas**, o **directamente tirando un cable**. Uso esa segunda opción
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-07-impl-regla-8.svg)  
 
-Ya tenemos la parte de los biestables completada. Llega el turno a las **transiciones**. Aplicamos **la regla 10**. Sólo hay una única transición, que va del estado `E0` hacia el `E1`. Esta transición la denotamos como `T01`. Se realiza la operación **AND** entre el estado de origen `E0` y la entrada que genera esa transición `SW1`
+(DEBUG)  
+
+Ya tenemos **el circuito de estado terminado**. Llega el turno de las **transiciones**. Aplicamos **la regla 10**. Sólo hay una única transición, que va del estado `E0` hacia el `E1`. Esta transición la denotamos como `T01`. Se realiza la operación **AND** entre el estado de origen `E0` y la entrada que genera esa transición `SW1`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-08-impl-regla-10.svg)  
 
