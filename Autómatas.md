@@ -420,8 +420,6 @@ Aplicamos la **regla 8** para generar la señal `Next`. Como hay **2 transicione
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-22-Ej-03-regla-12.svg)  
 
-(DEBUG)  
-
 Por último añadimos las salidas (Regla 9):
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-23-Ej-03-regla-13-14.svg)  
@@ -433,6 +431,8 @@ Este es el circuito final en Icestudio. Las etiquetas `T01` y `T10` no se usan p
 En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/LY3heHD7qAU/0.jpg)](https://www.youtube.com/watch?v=LY3heHD7qAU)  
+
+(DEBUG)  
 
 ### Ejemplo 4: Pulso de 1 ciclo (tic)
 
