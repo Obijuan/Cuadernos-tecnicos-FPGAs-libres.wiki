@@ -492,8 +492,6 @@ Este es el **circuito en Icestudio**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-34-Ej-06-cto.png)  
 
-(DEBUG)  
-
 El circuito está compuesto de las dos partes típicas:  **La ruta de datos** y el **controlador**. La ruta de datos es el registro de desplazamiento a izquierda y derecha, por donde se desplaza el LED. El controlador es el que **decide** cuándo desplazar hacia un lado o hacia el otro, en función de la situación actual del LED
 
 En este **vídeo de Youtube** vemos el funcionamiento:
@@ -501,6 +499,8 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/aUMz1n3D9wo/0.jpg)](https://www.youtube.com/watch?v=aUMz1n3D9wo) 
 
 ¡¡El LED sigue perfectamente la secuencia!!
+
+(DEBUG)  
 
 # Autómatas de 3 estados
 
