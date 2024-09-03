@@ -337,11 +337,7 @@ Ahora aplicamos la **regla 8**. Nos dice que la generación de la señal `Next` 
 
 (DEBUG)  
 
-Ya sólo nos falta conectar las entradas y las salidas. La **regla 13** nos dice que conectemos las entradas. En este ejemplo sólo tenemos una, la `SW1` que viene el pulsador `SW1` de la placa Alhambra II:
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-09-impl-regla-13.svg)  
-
-Por último conectamos las salidas. Este circuito tiene una única salida, conectada al **LED D0**. El estado del LED lo determina el **estado E1**. En cuanto se activa `E1` hay que encender el LED. Por ello conectamos la etiqueta `E1` al LED (Es un autómata de Moore)
+Aplicamos la **regla 9**: obtener las salidas. Este circuito tiene una única salida, conectada al **LED D0**. El estado del LED lo determina el **estado E1**. En cuanto se activa `E1` hay que encender el LED. Por ello conectamos la etiqueta `E1` al LED (Es un autómata de Moore)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-10-impl-regla-14.svg)  
 
@@ -350,7 +346,7 @@ Por último conectamos las salidas. Este circuito tiene una única salida, conec
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-02-Ej-01-cto.png)  
 
-Nos falta lo más importante: **la regla 15**. ¡Es necesario probarlo y comprobar que funciona!. En caso de no funcionar, hay que repasar los nombres de las etiquetas, por si hay alguna errata. En este **vídeo de Youtube** vemos el funcionamiento:
+Nos falta lo más importante: **la regla 10**. ¡Es necesario probarlo y comprobar que funciona!. En caso de no funcionar, hay que repasar los nombres de las etiquetas, por si hay alguna errata. En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/9KtVcKg1JZo/0.jpg)](https://www.youtube.com/watch?v=9KtVcKg1JZo)  
 
