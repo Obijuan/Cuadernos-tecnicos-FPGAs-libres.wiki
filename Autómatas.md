@@ -454,8 +454,6 @@ Esta es la salida que obtenemos. Se visualiza con el **PulseView**:
 
 Comprobamos que efectivamente se ha generado la señal **Pulso**, que tiene 1 ciclo de anchura
 
-(DEBUG)  
-
 ### Ejemplo 5: Divisor entre 2: señal de 6Mhz
 
 Ya hemos visto en otros cuadernos técnicos cómo hacer un **divisor entre 2**, para obtener una **señal de 6Mhz** (ya que la señal del sistema de la Alhambra-II es de 12Mhz). En este ejemplo veremos cómo crear uno basado en un autómata, para aprender a convertirlo a un circuito
@@ -463,6 +461,8 @@ Ya hemos visto en otros cuadernos técnicos cómo hacer un **divisor entre 2**, 
 El autómata tiene **2 estados alternantes**: ciclo 0 y ciclo 1. En el primero la señal se pone a `0` y en el segundo a `1`. La señal generada tiene 2 ciclos de periodo, el doble de la señal del sistema. O lo que es lo mismo, la mitad de la frecuencia
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-29-Ej-05-diagrama.svg)  
+
+(DEBUG)  
 
 Las dos transiciones son **automáticas**: ambas se realizan en el ciclo siguiente al llegar a cada estado. Por ello, aplicando la **regla 11** las transiciones se obtienen directamente a partir de las etiquetas `E0` y `E1`. La señal `Next` se obtiene mediante la **OR** de ambas
 
