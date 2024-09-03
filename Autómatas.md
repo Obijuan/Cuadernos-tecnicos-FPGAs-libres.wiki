@@ -384,7 +384,7 @@ Aplicamos la **regla 8** para generar la señal `Next`. La conectamos también d
 
 La **señal de salida** se obtiene de `E1` (**Regla 9**), pero ahora no se lleva a un LED (aunque se podría, por supuesto). Es mejor llevarla al LEDOSCOPIO para medirla y comprobar que es efectivamente una función escalón
 
-Este es el **circuito final**. La etiqueta `T01` se ha eliminado, porque no se usa. La etiqueta `E0` se conecta a `Next`. En **Icestudio 0.12** no está permitido conectar directamente etiquetas entre sí. Por eso se utiliza el bloque **wire** (de la colección icewires), que representa un cable
+Este es el **circuito final**. La etiqueta `T01` se ha eliminado, porque no se usa. La etiqueta `E0` se conecta a `Next`. En **Icestudio 0.12** no está permitido conectar directamente etiquetas entre sí. Por eso se utiliza el bloque **wire** (de la colección [icewires](https://github.com/FPGAwars/iceWires/wiki)), que representa un cable
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-17-Ej-02-cto.png)  
 
