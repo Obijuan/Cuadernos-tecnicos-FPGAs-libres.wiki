@@ -464,7 +464,7 @@ El autómata tiene **2 estados alternantes**: ciclo 0 y ciclo 1. En el primero l
 
 (DEBUG)  
 
-Las dos transiciones son **automáticas**: ambas se realizan en el ciclo siguiente al llegar a cada estado. Por ello, aplicando la **regla 11** las transiciones se obtienen directamente a partir de las etiquetas `E0` y `E1`. La señal `Next` se obtiene mediante la **OR** de ambas
+Las dos transiciones son **automáticas**: ambas se realizan en el ciclo siguiente al llegar a cada estado. Por ello, aplicando la **regla 7** las transiciones se obtienen directamente a partir de las etiquetas `E0` y `E1`. La señal `Next` se obtiene mediante la **OR** de ambas (**Regla 8**)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-30-Ej-05-reglas-10-12.svg)  
 
