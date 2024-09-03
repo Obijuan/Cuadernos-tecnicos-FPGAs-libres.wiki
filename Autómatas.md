@@ -484,9 +484,9 @@ Vamos a generar la secuencia del **coche fantástico** (Knight Rider) en los LED
 
 Los estados se denominan **Derecha** e **izquierda**. Cuando el autómata está en el estado **Derecha** (`E0`), significa que el LED se está desplazando hacia la derecha. Cuando se encuentra en el estado **Izquierda** (`E1`) el LED se mueve hacia la izquierda
 
-(DEBUG)  
-
 Lo que hace cambiar de un estado a otro son las señales `EndR` y `EndL`. La señal `EndR` se activa cuando el LED ha alcanzado el **extremo derecho**. La señal `EndL` se activa cuando el LED ha alcanzado el **extremo izquierdo**. En ambos casos hay que transitar al otro estado
+
+(DEBUG)  
 
 Observamos que este autómata es **exactamente igual** que el del ejemplo 3, para encender/apagar el LED con los pulsadores `SW1` y `SW2`. Lo que cambia es la semántica
 
