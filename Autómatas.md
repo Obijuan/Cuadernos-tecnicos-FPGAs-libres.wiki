@@ -410,7 +410,7 @@ Aplicamos directamente las **reglas 1-4**. El resultado es el mismo que en los e
 
 (DEBUG)  
 
-A cada estado sólo le llega una única transición. Por tanto, al aplicar las **reglas 7-8** tenemos que `E1` entra en el primer biestable y `E0` en el segundo. Podemos usar **cables** o **etiquetas**. En este ejemplo uso un cable para conectar del biestable primero al segundo, y una etiqueta para conectar el segundo con el primer
+A cada estado sólo le llega una única transición. Por tanto, al aplicar la **regla 6** tenemos que `E1` entra en el primer biestable y `E0` en el segundo. Podemos usar **cables** o **etiquetas**. En este ejemplo uso un cable para conectar del biestable primero al segundo, y una etiqueta para conectar el segundo con el primer
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-20-Ej-03-regla-8.svg)  
 
