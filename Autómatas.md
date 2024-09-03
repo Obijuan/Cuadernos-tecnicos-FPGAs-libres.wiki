@@ -256,7 +256,8 @@ Esta regla se usa para **generar las condiciones de transición** entre los esta
 
 * Si existe la transición `Txy` sin entrada asociada (funciona por ciclo), generamos la etiqueta `Txy` asignándole directamente la etiqueta `Ex` 
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-12-regla-07-2.svg)  
+
 
 ## TODO
 
