@@ -328,9 +328,9 @@ Ya tenemos **el circuito de estado terminado**. Llega el turno de las **transici
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-08-impl-regla-10.svg)  
 
-(DEBUG)  
-
 La lectura de este circuito es: "Si el autómata está en el estado `E0` y se activa la entrada `SW1`, se activa la transición `T01`"
+
+(DEBUG)  
 
 La **regla 11** NO aplica porque NO tenemos transiciones asociadas a ciclos. La única que hay está asociada al pulsador `SW1`
 
