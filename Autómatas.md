@@ -229,6 +229,8 @@ En esta figura se muestra otro caso particula de **2 transiciones**, por lo que 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-07-regla-05-3.svg)  
 
+Por último el caso más sencillo: **una única transición**. Si del estado `Ex` sale una única transición al estado `Ey`, NO HAY QUE HACER NADA, ya que ya tenemos la salida del biestable D conectada a la etiqueta `Ex`
+
 ## Regla 6: Transiciones de entrada
 
 Esta regla se usa para **conectar la entrada** de datos de los **Biestables D**
@@ -284,8 +286,6 @@ El circuito está formado por **dos partes**:
 
 En los siguiente apartados veremos ejemplos de aplicación de estas reglas, partiendo de ejemplos muy sencillos
 
-(DEBUG)  
-
 # Autómatas de 2 estados
 
 El **autómata más sencillo** posible es el que tiene al menos **2 estados**. Nos sirve para describir circuitos que puedan estar en **dos estados** diferentes: **Encendido/Apagado**, **Derecha/Izquierda**, **En espera/funcionando**...
@@ -318,7 +318,9 @@ Aplicamos la **regla 4**. Colocamos las etiquetas a las salidas de los biestable
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-05-impl-regla-4.svg)  
 
-Ahora nos fijamos en las salidas de los estados, en el diagrama. Del estado `E0` sale **una transición**. Del estado `E1` **No sale ninguna transición**. Por ello las **reglas 5** y **6** NO aplican
+(DEBUG)  
+
+Ahora nos fijamos en las salidas de los estados, en el diagrama. Del estado `E0` sale **una transición**. Del estado `E1` **No sale ninguna transición**. Según la **regla 5** No hay nada que conectar (Con 1 transición la regla 5 NO aplica)
 
 Nos fijamos en las transiciones que llegan a cada estado. Al estado `E0` NO LE LLEGA ninguna transición, por lo que su entrada la ponemos a `0`, según la **regla 7**
 
