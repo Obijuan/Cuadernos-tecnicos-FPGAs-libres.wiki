@@ -486,7 +486,7 @@ Los estados se denominan **Derecha** e **izquierda**. Cuando el autómata está 
 
 (DEBUG)  
 
-Lo que hace cambiar de un estado a otro son las señales `EndR` y `EndL`. La señal `EndR` se activa cuando LED ha alcanzdo el **extremo derecho**. La señal `EndL` se activa cuando el LED ha alcanzado el **extremo izquierdo**. En ambos casos hay que transitar al otro estado
+Lo que hace cambiar de un estado a otro son las señales `EndR` y `EndL`. La señal `EndR` se activa cuando el LED ha alcanzdo el **extremo derecho**. La señal `EndL` se activa cuando el LED ha alcanzado el **extremo izquierdo**. En ambos casos hay que transitar al otro estado
 
 Observamos que este autómata es **exactamente igual** que el del ejemplo 3, para encender/apagar el LED con los pulsadores `SW1` y `SW2`. Lo que cambia es la semántica
 
