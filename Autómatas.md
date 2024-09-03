@@ -269,6 +269,9 @@ La señal `Next`  que llega a la entrada `load` de todos los biestables se gener
 
 ## Regla 9: Señales de salida
 
+Las señales de salida se pueden obtener bien del **estado** (Autómatas de Moore) o bien de las **transiciones** (Autómatas de Mealy)
+
+(Dibujo)  
 
 TODO
 
