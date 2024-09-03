@@ -266,7 +266,6 @@ La señal `Next`  que llega a la entrada `load` de todos los biestables se gener
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-13-regla-08.svg)  
 
-(DEBUG)  
 
 ## Regla 9: Señales de salida
 
@@ -274,19 +273,18 @@ Las **señales de salida** se pueden obtener bien del **estado** (Autómatas de 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Reglas-14-regla-09.svg)  
 
+(DEBUG)  
+
 ## Regla 10: ¡Comprobación!
 
-* **Regla 10**: ¡Comprobar el circuito!. Ya tenemos el circuito listo. Ahora toca probarlo para comprobar que funciona, y depurarlo en caso de no funcionar. ¡Cuidado con los nombres de las etiquetas! Si cambiamos el nombre, por error, no funcionará correctamente
+¡Ya tenemos el circuito Listo! Ahora toca probarlo para comprobar que funciona, y depurarlo en caso de no funcionar. ¡Cuidado con los nombres de las etiquetas! Si cambiamos el nombre, por error, no funcionará correctamente
+
+El circuito está formado por **dos partes**:
+
+* **Circuito de estado**: Es el que tiene los Biestables D interconectados
+* **Circuito de transiciones**: Es el que calcula las condiciones de las transiciones y genera la señal `Next`
 
 En los siguiente apartados veremos ejemplos de aplicación de estas reglas, partiendo de ejemplos muy sencillos
-
-
-TODO
-
-Circuito de estado y circuito de transiciones
-
-## TODO
-
 
 
 # Autómatas de 2 estados
