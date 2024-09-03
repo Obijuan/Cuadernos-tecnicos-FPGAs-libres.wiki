@@ -512,9 +512,9 @@ Este es el **diagrama de estados**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej07-diagrama.svg)  
 
-(DEBUG)  
-
 Inicialmente los dos LEDs están apagados. Si se aprieta `SW1` se enciende el LED0, y permanecerá así todo el rato. No se puede volver al estado inicial, salvo pulsando el botón de **reset**. Si desde el estado inicial se aprieta `SW2` se encenderá el LED2. Y se permanece ahí todo el rato
+
+(DEBUG)  
 
 Vamos a **implementarlo** siguiendo las reglas. Primero aplicamos las reglas **1-4**. Ponemos 3 Biestables D. Uno de ellos, el del estado `E0` inicializado a `1` y el resto a `0`. La señal `Next` llega a la entrada de `load` de los tres
 
