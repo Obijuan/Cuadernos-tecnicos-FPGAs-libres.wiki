@@ -851,7 +851,7 @@ En esta **animación** lo vemos en funcionamiento. Cuando la **ficha verde** lle
 
 (DEBUG)  
 
-Estos dos tableros nos suenen, ¿no?. En realidad es un **ábaco one-hot**, que ya conocemos del [Cuaderno técnico 18: Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario). PERO ahora los vemos desde la perspectiva de los autómatas. Este ábaco en realidad es una composición de dos autómatas
+Estos dos tableros nos suenen, ¿no?. En realidad es un **ábaco one-hot**, que ya conocemos del [Cuaderno técnico 18: Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario). PERO ahora los vemos desde la perspectiva de los autómatas. Este ábaco en realidad es una **composición de dos autómatas**
 
 Estos son los **diagramas de estado**:
 
