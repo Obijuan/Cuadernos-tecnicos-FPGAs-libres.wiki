@@ -676,8 +676,6 @@ Para las **transiciones** aplicamos las reglas que ya conocemos, y obtenemos est
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-04-ej11-cto-transiciones.svg)  
 
-(DEBUG)  
-
 PERO este circuito se puede simplicar dado que las transiciones del estado `E0` y `E1` se activan con la misma señal `inc`. Por ello se puede sacar "factor común" la señal `inc`. De forma algebraica, el circuito actual de transición que tenemos está definido por esta ecuación:
 
 ```
@@ -689,7 +687,9 @@ Sacando factor cómun la señal `inc` nos queda esta ecuación:
 Next = (E0 + E1) * inc + E2 * rst
 ```
 
-Y este es el nuevo circuto, un poquito **más simplificado**:
+Y este es el nuevo circuito, un poquito **más simplificado**:
+
+(DEBUG)  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-05-ej11-cto-transiciones2.svg)  
 
