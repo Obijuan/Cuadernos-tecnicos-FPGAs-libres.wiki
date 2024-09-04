@@ -384,7 +384,6 @@ La **señal de salida** se obtiene de `E1` (**Regla 9**), pero ahora no se lleva
 
 Este es el **circuito final**. La etiqueta `T01` se ha eliminado, porque no se usa. La etiqueta `E0` se conecta a `Next`. En **Icestudio 0.12** no está permitido conectar directamente etiquetas entre sí. Por eso se utiliza el bloque **wire** (de la colección [icewires](https://github.com/FPGAwars/iceWires/wiki)), que representa un cable
 
-(DEBUG)  
 ([Ej2-escalon.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej2-escalon.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-17-Ej-02-cto.png)  
 
@@ -426,8 +425,10 @@ Por último añadimos las salidas (Regla 9):
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-23-Ej-03-regla-13-14.svg)  
 
-Este es el circuito final en Icestudio. Las etiquetas `T01` y `T10` no se usan para generar las salidas, por lo que se podrían sustituir por cables. Sin embargo he preferido en este ejemplo dejarlas
+Este es el circuito final en Icestudio. Las etiquetas `T01` y `T10` no se usan para generar las salidas, por lo que se podrían sustituir por cables. Sin embargo he preferido en este ejemplo dejarlas  
 
+(DEBUG)  
+([Ej3-LED-on-off.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej3-LED-on-off.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-24-Ej-03-cto.png)  
 
 En este **vídeo de Youtube** vemos el funcionamiento:
