@@ -583,8 +583,6 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/fmUqdLBDkbk/0.jpg)](https://www.youtube.com/watch?v=fmUqdLBDkbk) 
 
-(DEBUG)  
-
 # Esquema general de implementación de los estados
 
 En la siguiente figura se muestra un fragmento de un **diagrama de estado genérico** en el que se ve el estado `Ex`, del que **salen 3 transiciones** hacia los estados `Ea`, `Eb` y `Ec`, y al que **entran 3 transiciones** procedentes de los estados `E1`, `E2` y `E3`
@@ -596,6 +594,8 @@ Las transiciones de entrada se agrupan mediante **puertas OR** (Regla 6). Para l
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Esquema-estado-02.svg)  
 
 Las etiquetas `Exy` representan los cables que conectan el biestable que dalen del estado `Ex` y llegan al estado `Ey`
+
+(DEBUG)  
 
 # Ejemplo 10: Autómata del controlador de Simplez
 
