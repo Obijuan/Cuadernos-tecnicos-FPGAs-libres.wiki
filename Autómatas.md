@@ -575,8 +575,6 @@ Como hay **6 transiciones**, en total hay que colocar **6 Puertas AND**, que lue
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej09-04.svg)  
 
-(DEBUG)  
-
 Este es el **circuito completo en Icestudio**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej09-05-cto.png)  
@@ -584,6 +582,8 @@ Este es el **circuito completo en Icestudio**
 En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/fmUqdLBDkbk/0.jpg)](https://www.youtube.com/watch?v=fmUqdLBDkbk) 
+
+(DEBUG)  
 
 # Esquema general de implementación de los estados
 
