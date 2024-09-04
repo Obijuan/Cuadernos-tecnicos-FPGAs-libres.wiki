@@ -957,7 +957,7 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/2u8zv8yDwSI/0.jpg)](https://www.youtube.com/watch?v=2u8zv8yDwSI)  
 
-Inicialmente se ve la señal de 6 Mhz (división entre 2). Al apretar el pulsador `sw1` se genera la de 4 Mhz (división entre 3) y se muestra en los LEDs. Si se aprieta de nuevo el pulsador se cambia de nuevo a la división entre 2
+Inicialmente se ve la señal de 6 Mhz (división entre 2). Al apretar el pulsador `sw1` se genera la de 4 Mhz (división entre 3) y se muestra en los LEDs. Si se aprieta otra vez el pulsador, se cambia de nuevo a la división entre 2
 
 
 ## Ejemplo 20: Generador de 6Mhz con encendido/apagado
