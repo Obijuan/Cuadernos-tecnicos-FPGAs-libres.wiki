@@ -689,8 +689,6 @@ Next = (E0 + E1) * inc + E2 * rst
 
 Y este es el nuevo circuito, un poquito **más simplificado**:
 
-(DEBUG)  
-
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-05-ej11-cto-transiciones2.svg)  
 
 > [!NOTE]  
@@ -703,6 +701,8 @@ Así queda el circuito en Icestudio:
 En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/SsBhu8bD_aA/0.jpg)](https://www.youtube.com/watch?v=SsBhu8bD_aA)  
+
+(DEBUG)  
 
 El estado del autómata se muestra en los **LEDs D7-D5** (alineación izquierda), en codificación **one-hot**. Inicialmente está encendido el LED D7, indicando que el contador está a 0 (en reposo). Al apretar `SW1` se desplaza una posición a la derecha. Y al volver a apretarlo otra más. Sucesivas pulsaciones no provocan más incrementos. Para volver al estado inicial hay que pulsar `SW2` 
 
