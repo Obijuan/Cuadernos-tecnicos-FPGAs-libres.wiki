@@ -341,7 +341,6 @@ Aplicamos la **regla 9**: obtener las salidas. Este circuito tiene una única sa
 
 ¡Ya tenemos el circuito terminado! Ahora lo pasamos a **Icestudio**. Como la etiqueta `T01` no la estamos utilizando en otras partes del circuito, la eliminamos. Y conectamos la salida de la transición directamente a `Next`
 
-(DEBUG)
 ([Ej1-LED-off-on.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej1-LED-off-on.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-02-Ej-01-cto.png)  
 
@@ -385,6 +384,8 @@ La **señal de salida** se obtiene de `E1` (**Regla 9**), pero ahora no se lleva
 
 Este es el **circuito final**. La etiqueta `T01` se ha eliminado, porque no se usa. La etiqueta `E0` se conecta a `Next`. En **Icestudio 0.12** no está permitido conectar directamente etiquetas entre sí. Por eso se utiliza el bloque **wire** (de la colección [icewires](https://github.com/FPGAwars/iceWires/wiki)), que representa un cable
 
+(DEBUG)  
+([Ej2-escalon.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej2-escalon.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-17-Ej-02-cto.png)  
 
 Este es el resultado. Observamos en el **LEDOSCOPIO** que efectivamente la señal generada es **el escalón**: está a `0` en el **ciclo 0** y se pone a `1`en el resto de ciclos. Por eso vemos el LED0 apagado y el resto de LEDs, 1-7 encendidos
