@@ -610,11 +610,11 @@ La **salidas** del autómata están asociadas a sus estados (es un autómata de 
 
 Vamos a reescribir el **diagrama de estados** utilizando la nomenclatura que hemos usado en este cuaderno técnico y sustituyendo las instrucciones por las nuevas entradas `a` y `b`
 
-(DEBUG)  
-
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Simplez-01-diagrama.svg)  
 
-Aplicando las **reglas** que ya conocemos, implementamos este autómata. Vamos a ver primero la pinta que tiene el circuito del estado:
+Aplicando las **reglas** que ya conocemos, implementamos este autómata. Vamos a ver primero la pinta que tiene el **circuito del estado**:
+
+(DEBUG)  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Simplez-02-cto-estado.svg)  
 
