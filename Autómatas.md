@@ -783,8 +783,6 @@ El **diagrama de estado** asociado a este **tablero** es el siguiente:
 
 La bifurcación se produce en el estado `E2`. La transición al **tramo 2** (Estado `E3`) se produce si está activada la variable `cambio` y llega el tic de tiempo. Si no se activa `cambio`, al llegar `time` se vuelve al estado `E0`, para repetir el tramo 1
 
-(DEBUG)  
-
 Implementamos el circuito. Empezamos por el **circuito de estado**, que en este caso está compuesto por **6 Biestables D**, conectados en cascada, pero con una **bifurcación** en el biestable del estado `E2`. La salida de `E2` se lleva bien a `E3` o bien a `E0` según el valor de `cambio`. Usamos un **demultiplexor** para implementar esta **bifurcación**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-16-ej13-cto-estado.svg)  
@@ -801,6 +799,7 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 Con el pulsador `SW1` determinamos qué recorrido debe seguir el LED. **¡Funciona!**
 
+(DEBUG)  
 ## Ejemplo 14: Semáforo  
 
 En este ejemplo nuestra **partícula** se mueve hacia la **derecha** por un tablero de **6 casillas**. En la tercera casilla hay un semáforo que podemos controlar con el pulsador `SW1`. Si el semáforo está **verde** (`1`) la partícula sigue avanzando, pero si está en **rojo** ('0') se parará en esta tercera casilla
