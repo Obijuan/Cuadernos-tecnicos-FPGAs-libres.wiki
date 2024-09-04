@@ -849,8 +849,6 @@ En esta **animación** lo vemos en funcionamiento. Cuando la **ficha verde** lle
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-24-ej15-animacion.gif)  
 
-(DEBUG)  
-
 Estos dos tableros nos suenen, ¿no?. En realidad es un **ábaco one-hot**, que ya conocemos del [Cuaderno técnico 18: Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario). PERO ahora los vemos desde la perspectiva de los autómatas. Este ábaco en realidad es una **composición de dos autómatas**
 
 Estos son los **diagramas de estado**:
@@ -867,6 +865,7 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/9iek4KJ9--E/0.jpg)](https://www.youtube.com/watch?v=9iek4KJ9--E)  
 
+(DEBUG)  
 ### Ejemplo 16: Recorrido automatizado
 
 En este ejemplo se **combina** el autómata del **ejemplo 13** (Bifurcación manual) con el del **ejemplo 11** (Contador de 2 eventos con reset) para generar un **recorrido automatizado** para el LED: Da **dos vueltas** por el **tramo 1** y se cambia automáticamente la bifurcación para saltar al **tramo 2**, se reinicia el contador y se **repite la secuencia**. La diferencia con el ejemplo 13 es que la **bifurcación cambia automáticamente**, frente al cambio manual
