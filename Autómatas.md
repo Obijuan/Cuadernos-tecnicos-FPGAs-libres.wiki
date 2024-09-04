@@ -949,8 +949,6 @@ Este es el **circuito en Icestudio**. Inicialmente la señal `div3` está a `0` 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-09-Ej18-cto.png)  
 
-(DEBUG)  
-
 Para comprobar el funcionamiento, cada vez que se aprieta el pulsador se hace una **captura** con el **LEDOSCOPIO**. La captura no se hace de manera asíncrona, sino que se espera a que el autómata llegue al estado `E0` y ahí es cuando se captura. Esto garantiza que la señal siempre comienza en el mismo luegar, y aparece en los LEDs siempre igual (si no unas veces se captura antes y otras despues, aparenciendo con diferentes fases)
 
 En este **vídeo de Youtube** vemos el funcionamiento:
@@ -959,7 +957,7 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 Inicialmente se ve la señal de 6 Mhz (división entre 2). Al apretar el pulsador `sw1` se genera la de 4 Mhz (división entre 3) y se muestra en los LEDs. Si se aprieta otra vez el pulsador, se cambia de nuevo a la división entre 2
 
-
+(DEBUG)  
 ## Ejemplo 20: Generador de 6Mhz con encendido/apagado
 
 En este ejemplo se implementa un generador de una **señal de 6 Mhz** (división entre 2) con control de ON/OFF. Inicialmente la señal está apagada ('0'). Al apretar el pulsador `SW1` se genera la señal. Al apretar de nuevo `SW1` se deja de emitirla
