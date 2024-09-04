@@ -644,8 +644,6 @@ Vemos el patrón perfectamente en el cronograma. Siempre se hacen dos transicion
 
 **¡Nuestro controlador funciona!**
 
-(DEBUG)  
-
 # Tablero de juego
 
 Los autómatas son pequeños **"cerebros"** que gobiernas otros circuitos. Los describimos mediante un **diagrama de estado**. Y como hemos visto, a partir de esta descripción gráfica **implementamos** el circuito, siguiendo las reglas dadas
@@ -655,6 +653,8 @@ Estos diagramas son **Nuestros tableros de juego**, por donde se mueve **una fic
 Estos tableros también los podemos ver como **escenarios** por donde se mueve **una partícula**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-01-intro.gif)  
+
+(DEBUG)  
 
 Sabemos que cada **tablero de juego** es en realidad **un controlador**, que hará una tarea específica. PERO en esta sección vamos a ver ejemplos centrándonos en el **movimiento de la ficha**, con independencia de su utilidad. Los circuitos de ejemplo lo que harán será **mover LEDS** por diferentes casillas. La ventaja de esto es que es muy visual, y fácil de comprobar su funcionamiento
 
