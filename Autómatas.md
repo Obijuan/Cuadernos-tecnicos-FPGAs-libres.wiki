@@ -737,8 +737,6 @@ El circuito queda así:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-10-ej12-cto-transiciones2.svg)  
 
-(DEBUG)  
-
 PERO hay que recordar una propiedad de los autómatas: **siempre hay un estado activo**. Esto siginifica que o bien `E0` está activa, o bien `E1` o bien `E2`. Es decir, que es una condición que SIEMPRE SE CUMPLE, y por tanto su valor es `1` SIEMPRE!
 
 Esto algebraicamente lo expresamos así: `E0 + E1 + E2 = 1`. Esta es también una propiedad de los números codificados en **one-hot**: sólo puede estar a `1` uno de los dígitos. El número con todos sus dígitos a `0` NO EXISTE en one-hot
@@ -758,6 +756,8 @@ El circuito de las transiciones queda ahora así de simple:
 Este es el **circuito en Icestudio**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-12-ej12-cto.png)  
+
+(DEBUG)  
 
 En realidad es un registro de desplazamiento a la derecha, inicializado con el valor `100` binario. Es el mismo circuito que ya conocíamos del cuaderno técnico anterior. Pero ahora lo hemos enlazado todo. ¡Los contadores son autómatas simplificados!. Sabiendo diseñar bien los autómatas, ¡Podemos hacer muchísimas cosas!
 
