@@ -664,7 +664,7 @@ En el [Cuaderno técnico 18: Fundamentos. Sistema Unario](https://github.com/Obi
 
 (DEBUG)  
 
-En este ejemplo diseñaremos un contador de eventos, que cuenta hasta 2 eventos, provenientes por la señal `inc`. Cuando llega a su valor máximo (2) ya no cuenta más. Para ponerlo a 0 hay que activar la señal `rst`
+En este ejemplo diseñaremos un **contador de eventos**, que cuenta hasta **2 eventos**, provenientes por la señal `inc`. Cuando llega a su valor máximo (2) ya no cuenta más. Para ponerlo a 0 hay que activar la señal `rst`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-02-ej11-diagrama-contador.svg)  
 
