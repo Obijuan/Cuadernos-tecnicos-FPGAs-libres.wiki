@@ -891,7 +891,6 @@ Los **autómatas del sistema** son un **caso partícular** de los autómatas en 
 
 Cualquier autómata del sistema lo podemos implementar como un autómata normal, con las reglas que ya conocemos. Sin embargo, si los implementamos directamente como autómatas del sistema **la implementación se simplifica**, y se requiere menos lógica
 
-(DEBUG)  
 ## Ejemplo 17: Divisor entre 2. Señal de 6 Mhz
 
 Comenzamos con un ejemplo que ya hemos resuelto utilizando un **autómata** ([Ejemplo 5](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Aut%C3%B3matas#ejemplo-5-divisor-entre-2-se%C3%B1al-de-6mhz)). Se trata de un **divisor de frecuencia entre 2**, que genera una **señal de 6Mhz** a partir de la señal de reloj del sistema que es de 12Mhz
@@ -916,7 +915,7 @@ Este es el resultado. En los LEDs vemos la señal de 6Mhz (un ciclo a off y otro
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-03-Ej17-resultado.png)  
 
-
+(DEBUG)  
 ## Ejemplo 18: Divisor entre 3. Señal de 4Mhz
 
 Si ahora queremos hacer un **divisor entre 3**, tenemos que añadir un estado adicional, pero la estructura es la misma: **3 estados encadenados**, pasando de uno a otro en cada ciclo. Este es el **diagrama de estado**
