@@ -865,7 +865,6 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/9iek4KJ9--E/0.jpg)](https://www.youtube.com/watch?v=9iek4KJ9--E)  
 
-(DEBUG)  
 ### Ejemplo 16: Recorrido automatizado
 
 En este ejemplo se **combina** el autómata del **ejemplo 13** (Bifurcación manual) con el del **ejemplo 11** (Contador de 2 eventos con reset) para generar un **recorrido automatizado** para el LED: Da **dos vueltas** por el **tramo 1** y se cambia automáticamente la bifurcación para saltar al **tramo 2**, se reinicia el contador y se **repite la secuencia**. La diferencia con el ejemplo 13 es que la **bifurcación cambia automáticamente**, frente al cambio manual
@@ -886,7 +885,7 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/BUxFkvPiVhY/0.jpg)](https://www.youtube.com/watch?v=BUxFkvPiVhY)  
 
-
+(DEBUG)  
 # Automatas del sistema
 
 Los **autómtas del sistema** son un **caso partícular** de los autómatas en el que **TODAS las transiciones** se realizan en cada ciclo, a la velocidad del reloj del sistema. Se implementan con Biestables D del sistema y por tanto NO hay que generar la señal de transición `Next` (Ya que los biestables NO tienen entrada de `load`)
