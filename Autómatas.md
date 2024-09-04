@@ -785,7 +785,7 @@ La bifurcación se produce en el estado `E2`. La transición al **tramo 2** (Est
 
 (DEBUG)  
 
-Implementamos el circuito. Empezamos por el **circuito de estado**, que en este caso está compuesto por **6 Biestables D**, conectados en cascada, pero con una **bifurcación** en el biestable del estado `E2`. Salida de `E2` se lleva bien a `E3` o bien a `E0` según el valor de `cambio`. Usamos un **demultiplexor** para implementar esta **bifurcación**
+Implementamos el circuito. Empezamos por el **circuito de estado**, que en este caso está compuesto por **6 Biestables D**, conectados en cascada, pero con una **bifurcación** en el biestable del estado `E2`. La salida de `E2` se lleva bien a `E3` o bien a `E0` según el valor de `cambio`. Usamos un **demultiplexor** para implementar esta **bifurcación**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-16-ej13-cto-estado.svg)  
 
