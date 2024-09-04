@@ -819,8 +819,6 @@ Implementamos el circuito. El **circuito de estado** es muy parecido al del ejem
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-21-ej14-cto-estado.svg)  
 
-(DEBUG)  
-
 Lo siguiente es el **circuito de transición**. Lo podemos implementar como ya sabemos... PERO, igual que vimos en el ejemplo anterior, TODAS las transiciones se producen al activar `time`. Por ello lo podemos simplificar y conectar directamente `Next` con `time`
 
 Este es el **circuito completo en Icestudio**:
@@ -833,6 +831,7 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 El **LED rojo D0** se usa para indicar que el semáforo está en rojo. Al apretar `SW1` el semáforo se pone verde, por lo que se enciede el **LED0 verde** y se apaga D0. Vemos cómo efectivamente el LED en movimiento se para en la **tercera posición** (Led D5) cuando el semáforo está rojo, y vuelve a desplazarse cuando se pone verde
 
+(DEBUG)  
 ## Combinación de autómatas
 
 Los autómatas los podemos **combinar** entre ellos para crear **circuitos más complejos**. Esto lo podemos hacer gracias a que en hardware podemos poner **circuitos en paralelo**. Así tendremos funcionando varios autómatas en paralelo, y utilizar las salidas de uno para controlar al otro
