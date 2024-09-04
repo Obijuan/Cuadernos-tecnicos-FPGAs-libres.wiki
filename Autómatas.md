@@ -624,8 +624,6 @@ En total hay **5 transiciones**, que se generan con este circuito:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Simplez-03-cto-transiciones.svg)  
 
-(DEBUG)  
-
 Antes de implementar el autómata, hay que pensar **cómo probarlo!**. ¿Cómo sabemos si este controlador funciona? Una forma sería construir un **Simplez completo**, y probarlo con diferentes programas. Pero esto es bastante arduo y fuera del contexto de este cuaderno técnico
 
 Otro enfoque es el de **generar** directamente valores para las entradas `a` y `b`, y utilizar el **analizador lógico** para ver la evolución de los estados
@@ -635,6 +633,8 @@ Vamos a generar 3 valores para `a` y 3 para `b`, para simular como si hubiese 3 
 Esta generación la hacemos **encadenando biestables**, y conectándolos en **bucle**, para que **se repita el patrón**. Cada vez que el autómata entra en el estado `E1` se aprovecha para desplazar los biestables, generando el siguiente valor para `a` y `b` 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Simplez-04-cto.png)  
+
+(DEBUG)  
 
 Vemos el resultado en analizador lógico. La captura se realiza al apretar el pulsador `SW1`. Cuando el autómata alcanza el estado `E0` y si el pulsador `SW1` se había apretado, se hace la captura:
 
