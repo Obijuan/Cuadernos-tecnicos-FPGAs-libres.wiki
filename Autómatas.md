@@ -915,7 +915,6 @@ Este es el resultado. En los LEDs vemos la señal de 6Mhz (un ciclo a off y otro
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-03-Ej17-resultado.png)  
 
-(DEBUG)  
 ## Ejemplo 18: Divisor entre 3. Señal de 4Mhz
 
 Si ahora queremos hacer un **divisor entre 3**, tenemos que añadir un estado adicional, pero la estructura es la misma: **3 estados encadenados**, pasando de uno a otro en cada ciclo. Este es el **diagrama de estado**
@@ -930,7 +929,7 @@ Medimos con el **LEDOscopio** y comprobamos que se obtiene la señal correcta: D
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-06-Ej18-resultado.png)  
 
-
+(DEBUG)  
 ## Ejemplo 19: Divisor configurable: 6Mhz/4Mhz
 
 Sabemos hacer un circuito que divide entre 2, para generar una señal de 6Mhz, y también sabemos hacer otro para dividir entre 3, generando una señal de 4Mhz... PERO... ¿Cómo hacemos un circuito que pueda **dividir entre 2 ó 3** según el estado de un pulsador? Es decir, ¿Cómo podemos hacer un **generador de señal configurable** que saque una señal bien 6Mhz o bien de 4Mhz?
