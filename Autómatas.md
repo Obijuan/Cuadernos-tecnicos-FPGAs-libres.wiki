@@ -890,7 +890,7 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 Los **autómatas del sistema** son un **caso partícular** de los autómatas en el que **TODAS las transiciones** se realizan en cada ciclo, a la velocidad del reloj del sistema. Se implementan con **Biestables D del sistema** y por tanto NO hay que generar la señal de transición `Next` (Ya que los biestables NO tienen entrada de `load`)
 
-Cualquier autómata del sistema lo podemos implementar como un autómata normal, con las reglas que ya conocemos. Sin embargo, si los implementamos directametne como autómatas del sistema **la implementación se simplifica**, y se requiere menos lógica
+Cualquier autómata del sistema lo podemos implementar como un autómata normal, con las reglas que ya conocemos. Sin embargo, si los implementamos directamente como autómatas del sistema **la implementación se simplifica**, y se requiere menos lógica
 
 ## Ejemplo 17: Divisor entre 2. Señal de 6 Mhz
 
