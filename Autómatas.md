@@ -427,7 +427,6 @@ Por último añadimos las salidas (Regla 9):
 
 Este es el circuito final en Icestudio. Las etiquetas `T01` y `T10` no se usan para generar las salidas, por lo que se podrían sustituir por cables. Sin embargo he preferido en este ejemplo dejarlas  
 
-(DEBUG)  
 ([Ej3-LED-on-off.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej3-LED-on-off.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-24-Ej-03-cto.png)  
 
@@ -449,6 +448,8 @@ Este es el **circuito de las transiciones** y de la generación de la señal `Ne
 
 Este es el circuito final. La etiqueta **T10** se ha sustituido por un cable. La señal de salida es la del estado **PULSO** (`E1`). Para resaltar que es una salida se saca por la etiqueta `Pulso`. La medición se realiza con el **Analizador lógico iceRok**
 
+(DEBUG)  
+([Ej4-Pulso-tic.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej4-Pulso-tic.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-27-Ej-04-cto.png)  
 
 Esta es la salida que obtenemos. Se visualiza con el **PulseView**:
