@@ -957,7 +957,6 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 Inicialmente se ve la señal de 6 Mhz (división entre 2). Al apretar el pulsador `sw1` se genera la de 4 Mhz (división entre 3) y se muestra en los LEDs. Si se aprieta otra vez el pulsador, se cambia de nuevo a la división entre 2
 
-(DEBUG)  
 ## Ejemplo 20: Generador de 6Mhz con encendido/apagado
 
 En este ejemplo se implementa un generador de una **señal de 6 Mhz** (división entre 2) con control de ON/OFF. Inicialmente la señal está apagada (`0`). Al apretar el pulsador `SW1` se genera la señal. Al apretar de nuevo `SW1` se deja de emitirla
