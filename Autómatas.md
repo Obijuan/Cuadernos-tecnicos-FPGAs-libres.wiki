@@ -658,11 +658,11 @@ Sabemos que cada **tablero de juego** es en realidad **un controlador**, que har
 
 También veremos cómo **combinar varios autómatas** independientes para crear **circuitos más complejos**
 
-(DEBUG)  
-
 ## Ejemplo 11: Contador de 2 eventos con reset
 
-En el [Cuaderno técnico 18: Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario) vimos cómo construir **contadores de eventos**, utilizando **codificación one-hot**. PERO estos contadores, en realidad, son un **caso particular de un autómata**. Así que lo diseñaremos como un **autómata**, a partir de su **diagrama de estado**, y luego aplicaremos simplificaciones
+En el [Cuaderno técnico 18: Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario) vimos cómo construir **contadores de eventos**, utilizando **codificación one-hot**. PERO estos contadores, en realidad, son un **caso particular de un autómata**. Así que lo diseñaremos como un **autómata**, a partir de su **diagrama de estado**, y luego aplicaremos **simplificaciones**
+
+(DEBUG)  
 
 En este ejemplo diseñaremos un contador de eventos, que cuenta hasta 2 eventos, provenientes por la señal `inc`. Cuando llega a su valor máximo (2) ya no cuenta más. Para ponerlo a 0 hay que activar la señal `rst`
 
