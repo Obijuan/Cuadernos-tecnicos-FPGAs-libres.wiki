@@ -634,8 +634,6 @@ Esta generación la hacemos **encadenando biestables**, y conectándolos en **bu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Simplez-04-cto.png)  
 
-(DEBUG)  
-
 Vemos el resultado en el **analizador lógico**. La captura se realiza al apretar el pulsador `SW1`. Cuando el autómata alcanza el estado `E0` y si el pulsador `SW1` se había apretado, se hace la captura:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Simplez-05-resultado.png)  
@@ -645,6 +643,8 @@ El estado `E0` es temporal. Siempre que se alcanza se pasa directamente al `E1` 
 Vemos el patrón perfectamente en el cronograma. Siempre se hacen dos transiciones de tipo `a` y a la tercera se hace de tipo `b`
 
 **¡Nuestro controlador funciona!**
+
+(DEBUG)  
 
 # Tablero de juego
 
