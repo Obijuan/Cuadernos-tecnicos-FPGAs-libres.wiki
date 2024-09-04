@@ -799,7 +799,6 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 Con el pulsador `SW1` determinamos qué recorrido debe seguir el LED. **¡Funciona!**
 
-(DEBUG)  
 ## Ejemplo 14: Semáforo  
 
 En este ejemplo nuestra **partícula** se mueve hacia la **derecha** por un tablero de **6 casillas**. En la tercera casilla hay un semáforo que podemos controlar con el pulsador `SW1`. Si el semáforo está **verde** (`1`) la partícula sigue avanzando, pero si está en **rojo** ('0') se parará en esta tercera casilla
@@ -815,6 +814,8 @@ En esta **animación** vemos el funcionamiento
 El tablero lo convertimos al **diagrama de estado**. Vemos que es muy parecido al del ejemplo 13, pero ahora la bifurcación en vez de volver al estado `E0` se lleva al propio estado `E2`, haciendo que la ficha permanezca en el mismo estado, hasta que se ponga el semáforo en verde (y que haya transcurrido el tiempo indicado por `time`)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-20-ej14-diagrama.svg)  
+
+(DEBUG)  
 
 Implementamos el circuito. El **circuito de estado** es muy parecido al del ejemplo 13. Está formado por **6 Biestables D** conectados en cascada, con una **bifurcación** en el biestable del **estado E2**. PERO esta bifurcación es hacia el propio estado `E2`.  Al estado `E0` ahora sólo se llega desde el `E5`, por lo que la **puerta OR** se desplaza a la entrada del **estado E2**
 
