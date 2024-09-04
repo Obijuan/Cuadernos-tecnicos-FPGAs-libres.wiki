@@ -721,7 +721,7 @@ La estructura es la que ya conocemos de un **contador módulo 3**, en **codifica
 
 (DEBUG)  
 
-La ficha (estado activo) representa el LED encendido. Como la señal `time` se produce periódicamente lo que tenemos es nuestro **tablero de juego** evoluciona como se muestra en esta **animación**
+La ficha (estado activo) representa el LED encendido. Como la señal `time` se produce periódicamente lo que tenemos es que nuestro **tablero de juego** evoluciona como se muestra en esta **animación**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-08-ej12-animacion.gif)  
 
