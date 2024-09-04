@@ -775,8 +775,6 @@ Esta bifurcación es una especie de **cambio de agujas**, que podemos configurar
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-15-ej13-animacion.gif)  
 
-(DEBUG)  
-
 La ficha recorre 2 veces el tramo 1, y luego pasa al tramo 2, para volver a comenzar la secuencia de movimiento desde el inicio. Modificando la variable `cambio` se consiguen otras secuencias
 
 El **diagrama de estado** asociado a este **tablero** es el siguiente:
@@ -785,7 +783,9 @@ El **diagrama de estado** asociado a este **tablero** es el siguiente:
 
 La bifurcación se produce en el estado `E2`. La transición al **tramo 2** (Estado `E3`) se produce si está activada la variable `cambio` y llega el tic de tiempo. Si no se activa `cambio`, al llegar `time` se vuelve al estado `E0`, para repetir el tramo 1
 
-Implementamos el circuito. Empezamos por el **circuito de estado**, que en este caso está compuesto por **6 Biestables D**, conectados en cascada, pero con una bifurcación en el biestable del estado `E2`. Salida de `E2` se lleva bien a `E3` o bien a `E0` según el valor de `cambio`. Usamos un **demultiplexor** para implementar esta **bifurcación**
+(DEBUG)  
+
+Implementamos el circuito. Empezamos por el **circuito de estado**, que en este caso está compuesto por **6 Biestables D**, conectados en cascada, pero con una **bifurcación** en el biestable del estado `E2`. Salida de `E2` se lleva bien a `E3` o bien a `E0` según el valor de `cambio`. Usamos un **demultiplexor** para implementar esta **bifurcación**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-16-ej13-cto-estado.svg)  
 
