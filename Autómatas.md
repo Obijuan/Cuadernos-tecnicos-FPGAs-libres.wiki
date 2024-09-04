@@ -571,11 +571,11 @@ Hacemos lo mismo con el resto de estados, ya que se comportan igual: de todos el
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej09-03.svg)  
 
-(DEBUG)  
-
-Como hay **6 transiciones**, en total hay 6 Puertas AND, que luego se combinan mediante **puertas OR** para obtener la senal `Next`  (Reglas 10-12)
+Como hay **6 transiciones**, en total hay que colocar **6 Puertas AND**, que luego se combinan mediante **puertas OR** para obtener la senal `Next`  (Reglas 7 y 8)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej09-04.svg)  
+
+(DEBUG)  
 
 Este es el **circuito completo en Icestudio**
 
