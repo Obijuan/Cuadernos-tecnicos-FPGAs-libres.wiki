@@ -626,7 +626,7 @@ En total hay **5 transiciones**, que se generan con este circuito:
 
 (DEBUG)  
 
-Antes de implementar el autómata, hay que pensar **cómo probarlo!**. ¿Cómo sabemos si este controlador funciona? Una forma sería construir un Simplez completo, y probarlo con diferentes programas. Pero esto es bastante arduo y fuera del contexto de este cuaderno técnico
+Antes de implementar el autómata, hay que pensar **cómo probarlo!**. ¿Cómo sabemos si este controlador funciona? Una forma sería construir un **Simplez completo**, y probarlo con diferentes programas. Pero esto es bastante arduo y fuera del contexto de este cuaderno técnico
 
 Otro enfoque es el de **generar** directamente valores para las entradas `a` y `b`, y utilizar el **analizador lógico** para ver la evolución de los estados
 
