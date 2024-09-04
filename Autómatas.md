@@ -563,8 +563,6 @@ Hay dos pulsadores, `SW1` y `SW2` que controlan los LEDs 0 y 1 respectivamente. 
 
 Vamos a fijarnos en un único estado: el `E0`. Salen dos transiciones: `T01` (hacia el estado E1) y `T02` (hacia el estado E2). Si se pulsa el botón `SW1` se activa la transición `T01`. Situamos un **demultiplexor 2 a 1** a su salida (Regla 5) con la señal `SW1` por su entrada de selección. Usamos las etiquetas `E01` y `E02`
 
-(DEBUG)  
-
 Al estado `E0` llegan 2 transiciones, por lo que por la **regla 6** hay que añadir una **puerta OR**. Las transiciones llegan de los estados E1 y E2, por lo que usamos las etiquetas `E10` y `E20`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej09-02.svg)  
@@ -572,6 +570,8 @@ Al estado `E0` llegan 2 transiciones, por lo que por la **regla 6** hay que aña
 Hacemos lo mismo con el resto de estados, ya que se comportan igual: de todos ellos salen 2 transiciones y llegan 2 transiciones: su estructura es la misma
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej09-03.svg)  
+
+(DEBUG)  
 
 Como hay **6 transiciones**, en total hay 6 Puertas AND, que luego se combinan mediante **puertas OR** para obtener la senal `Next`  (Reglas 10-12)
 
