@@ -591,7 +591,7 @@ En la siguiente figura se muestra un fragmento de un **diagrama de estado genér
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Esquema-estado-01.svg)  
 
-Las transiciones de entrada se agrupan mediante **puertas OR** (Regla 9). Para las de salida hay que colocar **demultiplexores 1-2 en cascada** (Regla 6). El estado `Ex` se implementa, de forma genérica como se muestra en esta figura:
+Las transiciones de entrada se agrupan mediante **puertas OR** (Regla 6). Para las de salida hay que colocar **demultiplexores 1-2 en cascada** (Regla 5). El estado `Ex` se implementa, de forma genérica como se muestra en esta figura:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Esquema-estado-02.svg)  
 
