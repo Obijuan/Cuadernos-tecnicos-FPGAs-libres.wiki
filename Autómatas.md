@@ -636,7 +636,7 @@ Esta generación la hacemos **encadenando biestables**, y conectándolos en **bu
 
 (DEBUG)  
 
-Vemos el resultado en analizador lógico. La captura se realiza al apretar el pulsador `SW1`. Cuando el autómata alcanza el estado `E0` y si el pulsador `SW1` se había apretado, se hace la captura:
+Vemos el resultado en el **analizador lógico**. La captura se realiza al apretar el pulsador `SW1`. Cuando el autómata alcanza el estado `E0` y si el pulsador `SW1` se había apretado, se hace la captura:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Simplez-05-resultado.png)  
 
