@@ -604,13 +604,13 @@ Ahora que ya sabemos cómo implementar los autómatas a partir de su diagrama de
 
 Es un autómata de **4 estados** y **5 transiciones**. De estas transiciones, **3 son incodicionales**: llevan al autómata al siguiente estado, y las **2 restantes** dependen de la instrucción decodificada.
 
-(DEBUG)  
-
 Por tanto, este autómata tiene **2 entradas**: Una correspondiente a las instrucciones CLR, DEC, BR y BZ, y otra a las instrucciones de acceso a memoria: LD, ST y ADD
 
 La **salidas** del autómata están asociadas a sus estados (es un autómata de Moore), y su detalle no nos interesa. Habrá una salida correspondiente al estado `E0`, otra para el `E1`, etc...
 
 Vamos a reescribir el **diagrama de estados** utilizando la nomenclatura que hemos usado en este cuaderno técnico y sustituyendo las instrucciones por las nuevas entradas `a` y `b`
+
+(DEBUG)  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Simplez-01-diagrama.svg)  
 
