@@ -662,8 +662,6 @@ También veremos cómo **combinar varios autómatas** independientes para crear 
 
 En el [Cuaderno técnico 18: Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario) vimos cómo construir **contadores de eventos**, utilizando **codificación one-hot**. PERO estos contadores, en realidad, son un **caso particular de un autómata**. Así que lo diseñaremos como un **autómata**, a partir de su **diagrama de estado**, y luego aplicaremos **simplificaciones**
 
-(DEBUG)  
-
 En este ejemplo diseñaremos un **contador de eventos**, que cuenta hasta **2 eventos**, provenientes por la señal `inc`. Cuando llega a su valor máximo (2) ya no cuenta más. Para ponerlo a 0 hay que activar la señal `rst`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-02-ej11-diagrama-contador.svg)  
@@ -673,6 +671,8 @@ La entrada de `rst` sólo es **sensible** cuando el contador ha alcanzado su **v
 Este es el **circuito de estado** con los **biestables D**. Es la típica conexión **en cadena**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-03-ej11-cto-estado.svg)  
+
+(DEBUG)  
 
 Para las **transiciones** aplicamos las reglas que ya conocemos, y obtenemos este circuito. En total hay **3 transiciones** por lo que usamos **3 puertas AND**, que luego las combinamos con **puertas OR** para obtener la señal `Next`
 
