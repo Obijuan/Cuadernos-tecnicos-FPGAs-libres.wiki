@@ -341,7 +341,8 @@ Aplicamos la **regla 9**: obtener las salidas. Este circuito tiene una única sa
 
 ¡Ya tenemos el circuito terminado! Ahora lo pasamos a **Icestudio**. Como la etiqueta `T01` no la estamos utilizando en otras partes del circuito, la eliminamos. Y conectamos la salida de la transición directamente a `Next`
 
-
+(DEBUG)
+([Ej1-LED-off-on.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej1-LED-off-on.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-02-Ej-01-cto.png)  
 
 Nos falta lo más importante: **la regla 10**. ¡Es necesario probarlo y comprobar que funciona!. En caso de no funcionar, hay que repasar los nombres de las etiquetas, por si hay alguna errata. En este **vídeo de Youtube** vemos el funcionamiento:
