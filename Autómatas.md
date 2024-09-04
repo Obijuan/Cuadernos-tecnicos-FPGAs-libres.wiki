@@ -929,7 +929,6 @@ Medimos con el **LEDOscopio** y comprobamos que se obtiene la señal correcta: D
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-06-Ej18-resultado.png)  
 
-(DEBUG)  
 ## Ejemplo 19: Divisor configurable: 6Mhz/4Mhz
 
 Sabemos hacer un circuito que divide entre 2, para generar una señal de 6Mhz, y también sabemos hacer otro para dividir entre 3, generando una señal de 4Mhz... PERO... ¿Cómo hacemos un circuito que pueda **dividir entre 2 ó 3** según el estado de un pulsador? Es decir, ¿Cómo podemos hacer un **generador de señal configurable** que saque una señal bien 6Mhz o bien de 4Mhz?
@@ -949,6 +948,8 @@ Y como es un **autómata del sistema** no hay que implementar el **circuito de t
 Este es el **circuito en Icestudio**. Inicialmente la señal `div3` está a `0` (viene del pulsador) por lo que se divide entre 2 para generar la señal de 6 Mhz. Al apretar el pulsador se activa la bifurcación y se divide entre 3, para generar la señal de 4 Mhz
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-09-Ej18-cto.png)  
+
+(DEBUG)  
 
 Para comprobar el funcionamiento, cada vez que se aprieta el pulsador se hace una **captura** con el **LEDOSCOPIO**. La captura no se hace de manera asíncrona, sino que se espera a que el autómata llegue al estado `E0` y ahí es cuando se captura. Esto garantiza que la señal siempre comienza en el mismo luegar, y aparece en los LEDs siempre igual (si no unas veces se captura antes y otras despues, aparenciendo con diferentes fases)
 
