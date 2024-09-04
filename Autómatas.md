@@ -448,7 +448,6 @@ Este es el **circuito de las transiciones** y de la generación de la señal `Ne
 
 Este es el circuito final. La etiqueta **T10** se ha sustituido por un cable. La señal de salida es la del estado **PULSO** (`E1`). Para resaltar que es una salida se saca por la etiqueta `Pulso`. La medición se realiza con el **Analizador lógico iceRok**
 
-(DEBUG)  
 ([Ej4-Pulso-tic.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej4-Pulso-tic.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-27-Ej-04-cto.png)  
 
@@ -472,6 +471,8 @@ Las dos transiciones son **automáticas**: ambas se realizan en el ciclo siguien
 
 Este es el circuito en Icestudio:
 
+(DEBUG)  
+([Ej5-Divisor-2-6Mhz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej5-Divisor-2-6Mhz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-31-Ej-05-cto.png)  
 
 Para comprobar el funcionamiento medimos la señal con el **analizador lógico icerok**. Este es el resultado
