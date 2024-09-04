@@ -757,8 +757,6 @@ Este es el **circuito en Icestudio**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-12-ej12-cto.png)  
 
-(DEBUG)  
-
 En realidad es un registro de desplazamiento a la derecha, inicializado con el valor `100` binario. Es el mismo circuito que ya conocíamos del cuaderno técnico anterior. Pero ahora lo hemos enlazado todo. ¡Los contadores son autómatas simplificados!. Sabiendo diseñar bien los autómatas, ¡Podemos hacer muchísimas cosas!
 
 En este **vídeo de Youtube** vemos el funcionamiento:
@@ -767,6 +765,8 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 **El circuito funciona**. Vemos cómo el **LED de desplaza** hacia la derecha, periódicamente
 
+
+(DEBUG)  
 ## Ejemplo 13: Bifurcación manual  
 
 Supongamos ahora que tenemos un **tablero** que representa un escenario por el que se mueve nuestra **partícula**. Este tablero está dividido en **2 tramos**: que llamamos **tramo 1** y **tramo 2**. Cada tramo es de **3 casillas** (3 LEDs). Entre ambos tramos hay **una bifurcación**, que permite que la partícula avance hacia el tramo 2 ó bien repita el tramo 1. 
