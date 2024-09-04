@@ -471,7 +471,6 @@ Las dos transiciones son **automáticas**: ambas se realizan en el ciclo siguien
 
 Este es el circuito en Icestudio:
 
-(DEBUG)  
 ([Ej5-Divisor-2-6Mhz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej5-Divisor-2-6Mhz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-31-Ej-05-cto.png)  
 
@@ -495,6 +494,8 @@ Observamos que este autómata es **exactamente igual** que el del ejemplo 3, par
 
 Este es el **circuito en Icestudio**:  
 
+(DEBUG)  
+([Ej16-recorrido-automatizado.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej16-recorrido-automatizado.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-34-Ej-06-cto.png)  
 
 El circuito está compuesto de las dos partes típicas:  **La ruta de datos** y el **controlador**. La ruta de datos es el registro de desplazamiento a izquierda y derecha, por donde se desplaza el LED. El controlador es el que **decide** cuándo desplazar hacia un lado o hacia el otro, en función de la situación actual del LED
