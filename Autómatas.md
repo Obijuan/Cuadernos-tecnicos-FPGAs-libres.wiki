@@ -885,13 +885,13 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/BUxFkvPiVhY/0.jpg)](https://www.youtube.com/watch?v=BUxFkvPiVhY)  
 
-(DEBUG)  
 # Automatas del sistema
 
 Los **autómatas del sistema** son un **caso partícular** de los autómatas en el que **TODAS las transiciones** se realizan en cada ciclo, a la velocidad del reloj del sistema. Se implementan con **Biestables D del sistema** y por tanto NO hay que generar la señal de transición `Next` (Ya que los biestables NO tienen entrada de `load`)
 
 Cualquier autómata del sistema lo podemos implementar como un autómata normal, con las reglas que ya conocemos. Sin embargo, si los implementamos directamente como autómatas del sistema **la implementación se simplifica**, y se requiere menos lógica
 
+(DEBUG)  
 ## Ejemplo 17: Divisor entre 2. Señal de 6 Mhz
 
 Comenzamos con un ejemplo que ya hemos resuelto utilizando un **autómata** ([Ejemplo 5](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Aut%C3%B3matas#ejemplo-5-divisor-entre-2-se%C3%B1al-de-6mhz)). Se trata de un **divisor de frecuencia entre 2**, que genera una **señal de 6Mhz** a partir de la señal de reloj del sistema que es de 12Mhz
