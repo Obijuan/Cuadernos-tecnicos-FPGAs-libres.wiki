@@ -565,7 +565,7 @@ Vamos a fijarnos en un único estado: el `E0`. Salen dos transiciones: `T01` (ha
 
 (DEBUG)  
 
-Al estado `E0` llegan 2 transiciones, por lo que por la **regla 9** hay que añadir una **puerta OR**. Las transiciones llegan de los estados E1 y E2, por lo que usamos las etiquetas `E10` y `E20`
+Al estado `E0` llegan 2 transiciones, por lo que por la **regla 6** hay que añadir una **puerta OR**. Las transiciones llegan de los estados E1 y E2, por lo que usamos las etiquetas `E10` y `E20`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej09-02.svg)  
 
