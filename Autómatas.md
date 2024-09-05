@@ -892,7 +892,6 @@ Estos son los **diagramas de estado**:
 
 Este es el **circuito en Icestudio**:
 
-(DEBUG)  
 ([Ej16-recorrido-automatizado.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej16-recorrido-automatizado.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-29-ej16-cto.png)  
 
@@ -924,6 +923,8 @@ Nos hemos ahorrado la lógica de generación de las transiciones
 
 En el **circuito en Icestudio** la señal de salida la medimos esta vez con el **LEDOscopio**
 
+(DEBUG)  
+([Ej17-divisor2-6Mhz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej17-divisor2-6Mhz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-02-Ej17-cto.png)  
 
 Este es el resultado. En los LEDs vemos la señal de 6Mhz (un ciclo a off y otro a on)  
