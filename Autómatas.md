@@ -801,7 +801,6 @@ Lo siguiente es el **circuito de transición**. Lo podemos implementar como ya s
 
 Este es el **circuito en Icestudio**:
 
-(DEBUG)  
 ([Ej13-bifurcacion-manual.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej13-bifurcacion-manual.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-17-ej13-cto.png)  
 
@@ -835,6 +834,8 @@ Lo siguiente es el **circuito de transición**. Lo podemos implementar como ya s
 
 Este es el **circuito completo en Icestudio**:
 
+(DEBUG)  
+([Ej14-semaforo-manual.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej14-semaforo-manual.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-22-ej14-cto-icestudio.png)  
 
 En este **vídeo de Youtube** vemos el funcionamiento:
