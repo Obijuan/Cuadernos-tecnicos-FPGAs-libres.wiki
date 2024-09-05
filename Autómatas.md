@@ -923,7 +923,6 @@ Nos hemos ahorrado la lógica de generación de las transiciones
 
 En el **circuito en Icestudio** la señal de salida la medimos esta vez con el **LEDOscopio**
 
-(DEBUG)  
 ([Ej17-divisor2-6Mhz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej17-divisor2-6Mhz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-02-Ej17-cto.png)  
 
@@ -939,6 +938,8 @@ Si ahora queremos hacer un **divisor entre 3**, tenemos que añadir un estado ad
 
 Este es el **circuito en Icestudio**
 
+(DEBUG)  
+([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej18-divisor3-4Mhz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-05-Ej18-cto.png) 
 
 Medimos con el **LEDOscopio** y comprobamos que se obtiene la señal correcta: Dos ciclos a `0` y uno a `1`
