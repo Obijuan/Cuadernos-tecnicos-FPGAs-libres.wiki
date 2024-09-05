@@ -639,7 +639,6 @@ Vamos a generar 3 valores para `a` y 3 para `b`, para simular como si hubiese 3 
 
 Esta generación la hacemos **encadenando biestables**, y conectándolos en **bucle**, para que **se repita el patrón**. Cada vez que el autómata entra en el estado `E1` se aprovecha para desplazar los biestables, generando el siguiente valor para `a` y `b` 
 
-(DEBUG)  
 ([Ej10-simplez.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej10-simplez.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Simplez-04-cto.png)  
 
@@ -705,6 +704,8 @@ Y este es el nuevo circuito, un poquito **más simplificado**:
 
 Así queda el circuito en Icestudio:
 
+(DEBUG)  
+([Ej11-contador-2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej11-contador-2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-06-ej11-cto.png)  
 
 En este **vídeo de Youtube** vemos el funcionamiento:
