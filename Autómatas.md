@@ -58,8 +58,8 @@ Implementación de **autómatas** a partir de su **diagrama de estado**, siguien
 * [Conclusiones](#conclusiones)  
 * [Autor](#autor)  
 * [Licencia](#licencia)  
+* [Referencias](#referencias)  
 * [Enlaces](#enlaces)  
-* []()  
 
 # Introducción
 
