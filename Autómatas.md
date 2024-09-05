@@ -938,7 +938,6 @@ Si ahora queremos hacer un **divisor entre 3**, tenemos que añadir un estado ad
 
 Este es el **circuito en Icestudio**
 
-(DEBUG)  
 ([Ej18-divisor3-4Mhz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej18-divisor3-4Mhz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-05-Ej18-cto.png) 
 
@@ -964,6 +963,8 @@ Y como es un **autómata del sistema** no hay que implementar el **circuito de t
 
 Este es el **circuito en Icestudio**. Inicialmente la señal `div3` está a `0` (viene del pulsador) por lo que se divide entre 2 para generar la señal de 6 Mhz. Al apretar el pulsador se activa la bifurcación y se divide entre 3, para generar la señal de 4 Mhz
 
+(DEBUG)  
+([Ej19-divisor2-3.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej19-divisor2-3.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-09-Ej18-cto.png)  
 
 Para comprobar el funcionamiento, cada vez que se aprieta el pulsador se hace una **captura** con el **LEDOSCOPIO**. La captura no se hace de manera asíncrona, sino que se espera a que el autómata llegue al estado `E0` y ahí es cuando se captura. Esto garantiza que la señal siempre comienza en el mismo luegar, y aparece en los LEDs siempre igual (si no unas veces se captura antes y otras despues, aparenciendo con diferentes fases)
