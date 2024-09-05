@@ -1010,12 +1010,29 @@ Ahora que ya sabemos **implementar autómatas**, podemos crear circuitos **más 
 
 Ya tenemos una pieza más en nuestro camino hacia la **construcción de nuestros propios microprocesadores**
   
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/CC_BY-SA_icon.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
+
 # Referencias
 
 * [1] Libro: "Curso de ordenadores : conceptos básicos de arquitectura y sistemas operativos". Ed. ETS Ingenieros Telecomunicaciones, UPM. 2005. Madrid. ISBN: 9788474023121
 
 # Enlaces
 
-* Semáforo, By Tomas 21:45, 19 January 2007 (UTC) - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=1763139
+* Imagen del Semáforo, By Tomas 21:45, 19 January 2007 (UTC) - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=1763139
+* [Tarjeta Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki)  
+* [Tarjeta AP-LED8-THT](https://github.com/FPGAwars/AP-LED8-THT)  
+* [FPGAwars](https://fpgawars.github.io/)  
+* [Autómatas Finitos](https://es.wikipedia.org/wiki/Aut%C3%B3mata_finito)  (Wikipedia)  
+
+
+
+
+
 
 
