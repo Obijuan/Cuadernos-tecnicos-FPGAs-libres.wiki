@@ -744,8 +744,6 @@ Next = E0 * time + E1 * time + E2 * time = (E0 + E1 + E2) * time
 
 El circuito queda así:
 
-(DEBUG)  
-([Ej12-desplazamiento3.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej12-desplazamiento3.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-10-ej12-cto-transiciones2.svg)  
 
 PERO hay que recordar una propiedad de los autómatas: **siempre hay un estado activo**. Esto siginifica que o bien `E0` está activa, o bien `E1` o bien `E2`. Es decir, que es una condición que SIEMPRE SE CUMPLE, y por tanto su valor es `1` SIEMPRE!
@@ -766,6 +764,8 @@ El circuito de las transiciones queda ahora así de simple:
 
 Este es el **circuito en Icestudio**
 
+(DEBUG)  
+([Ej12-desplazamiento3.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej12-desplazamiento3.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-12-ej12-cto.png)  
 
 En realidad es un registro de desplazamiento a la derecha, inicializado con el valor `100` binario. Es el mismo circuito que ya conocíamos del cuaderno técnico anterior. Pero ahora lo hemos enlazado todo. ¡Los contadores son autómatas simplificados!. Sabiendo diseñar bien los autómatas, ¡Podemos hacer muchísimas cosas!
