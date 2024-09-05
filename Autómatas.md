@@ -871,7 +871,6 @@ La señal `vuelta` es una **salida del autómata 1**, asociada a la transición 
 
 Este es el **circuito en Icestudio**
 
-(DEBUG)  
 ([Ej15-contador-vueltas.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej15-contador-vueltas.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-26-ej15-diagrama.png)  
 
@@ -893,6 +892,8 @@ Estos son los **diagramas de estado**:
 
 Este es el **circuito en Icestudio**:
 
+(DEBUG)  
+([Ej16-recorrido-automatizado.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej16-recorrido-automatizado.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-29-ej16-cto.png)  
 
 En este **vídeo de Youtube** vemos el funcionamiento:
