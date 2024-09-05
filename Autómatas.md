@@ -1002,6 +1002,12 @@ En este **vídeo de Youtube** vemos el funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/GzdSRyX3h0s/0.jpg)](https://www.youtube.com/watch?v=GzdSRyX3h0s)  
 
 Inicialmente los LEDs están apagados, ya que la señal está a `0`(no hay señal). Cuando se aprieta el pulsador `sw1` se genera la señal y se captura con el LEDOSCOPIO, mostrándose en los LEDs
+
+# Conclusiones
+
+Ahora que ya sabemos **implementar autómatas**, podemos crear circuitos **más complejos**, y más fácilmente. Aunque esta implementación **NO es la más óptima**, sí que es la **más intuitiva**. Se basa en el **pensamiento espacial**, donde hay un **tablero de juego** y unas **fichas** que se mueven por las **casillas**, siguiendo las **transiciones**. Por eso son tan intuitivos y fáciles de entender
+
+Ya tenemos una pieza más en nuestro camino hacia la **construcción de nuestros propios microprocesadores**
   
 # Referencias
 
