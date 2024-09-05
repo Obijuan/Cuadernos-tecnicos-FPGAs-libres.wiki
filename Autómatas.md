@@ -532,7 +532,6 @@ Como no hay 2 transiciones que lleguen al mismo estado, **NO** hay que poner pue
 
 Aplicamos el resto de reglas como ya conocemos. Este es el **circuito en Icestudio**. Las etiquetas `E01` y `E02` se han sustituido por su cables correspondientes
 
-(DEBUG)  
 ([Ej7-LED0-o-LED1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Ejemplos/Ej7-LED0-o-LED1.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej07-04-cto.png)  
 
@@ -583,6 +582,8 @@ Como hay **6 transiciones**, en total hay que colocar **6 Puertas AND**, que lue
 
 Este es el **circuito completo en Icestudio**
 
+(DEBUG)  
+([Ej8-LED0-o-LED1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej8-LED0-o-LED1.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej09-05-cto.png)  
 
 En este **vídeo de Youtube** vemos el funcionamiento:
