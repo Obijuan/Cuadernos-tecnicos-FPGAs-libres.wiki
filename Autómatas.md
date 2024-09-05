@@ -704,7 +704,6 @@ Y este es el nuevo circuito, un poquito **más simplificado**:
 
 Así queda el circuito en Icestudio:
 
-(DEBUG)  
 ([Ej11-contador-2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej11-contador-2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-06-ej11-cto.png)  
 
@@ -745,6 +744,8 @@ Next = E0 * time + E1 * time + E2 * time = (E0 + E1 + E2) * time
 
 El circuito queda así:
 
+(DEBUG)  
+([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej12-desplazamiento3.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-10-ej12-cto-transiciones2.svg)  
 
 PERO hay que recordar una propiedad de los autómatas: **siempre hay un estado activo**. Esto siginifica que o bien `E0` está activa, o bien `E1` o bien `E2`. Es decir, que es una condición que SIEMPRE SE CUMPLE, y por tanto su valor es `1` SIEMPRE!
