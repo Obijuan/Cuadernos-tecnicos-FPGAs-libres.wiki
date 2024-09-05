@@ -552,6 +552,7 @@ Al estado `E2` le llegan dos transiciones por lo que hay que añadir una **puert
 
 Además, al haber una transición más, del estado `E1` al estado `E2` hay que añadir una condición nueva (etiqueta `T12`). Este es el **circuito en Icestudio**
 
+([Ej8-LED0-o-LED1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej8-LED0-o-LED1.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej08-03-cto.png)  
 
 En este **vídeo de Youtube** vemos el funcionamiento:
@@ -582,8 +583,7 @@ Como hay **6 transiciones**, en total hay que colocar **6 Puertas AND**, que lue
 
 Este es el **circuito completo en Icestudio**
 
-(DEBUG)  
-([Ej8-LED0-o-LED1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej8-LED0-o-LED1.ice))  
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej09-05-cto.png)  
 
 En este **vídeo de Youtube** vemos el funcionamiento:
