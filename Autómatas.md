@@ -764,7 +764,6 @@ El circuito de las transiciones queda ahora así de simple:
 
 Este es el **circuito en Icestudio**
 
-(DEBUG)  
 ([Ej12-desplazamiento3.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej12-desplazamiento3.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-12-ej12-cto.png)  
 
@@ -802,6 +801,8 @@ Lo siguiente es el **circuito de transición**. Lo podemos implementar como ya s
 
 Este es el **circuito en Icestudio**:
 
+(DEBUG)  
+([Ej13-bifurcacion-manual.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej13-bifurcacion-manual.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Tablero-17-ej13-cto.png)  
 
 En este **vídeo de Youtube** vemos el funcionamiento:
