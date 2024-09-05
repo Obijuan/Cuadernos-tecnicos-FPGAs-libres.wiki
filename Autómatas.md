@@ -56,6 +56,10 @@ Implementación de **autómatas** a partir de su **diagrama de estado**, siguien
   * [Ejemplo 19: Divisor configurable: 6Mhz / 4Mhz](#ejemplo-19-divisor-configurable-6mhz4mhz)  
   * [Ejemplo 20: Generador de 6Mhz con encendido/apagado](#ejemplo-20-generador-de-6mhz-con-encendidoapagado)  
 * [Conclusiones](#conclusiones)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
+* [Enlaces](#enlaces)  
+* []()  
 
 # Introducción
 
