@@ -494,8 +494,7 @@ Observamos que este autómata es **exactamente igual** que el del ejemplo 3, par
 
 Este es el **circuito en Icestudio**:  
 
-(DEBUG)  
-([Ej16-recorrido-automatizado.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej16-recorrido-automatizado.ice))  
+([Ej6-coche-fantastico.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej6-coche-fantastico.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-2-estados-34-Ej-06-cto.png)  
 
 El circuito está compuesto de las dos partes típicas:  **La ruta de datos** y el **controlador**. La ruta de datos es el registro de desplazamiento a izquierda y derecha, por donde se desplaza el LED. El controlador es el que **decide** cuándo desplazar hacia un lado o hacia el otro, en función de la situación actual del LED
@@ -525,7 +524,6 @@ Vamos a **implementarlo** siguiendo las reglas. Primero aplicamos las reglas **1
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej07-02-reglas-1-4.svg)  
 
 
-
 Del estado `E0` salen **2 transiciones**, por ello hay que aplicar la **regla 5**. Añadimos un **demultiplexor** de 1 a 2 a la salida del estado `E0`. Por su entrada de **selección** ponemos la entrada `SW1`, que es la que activa la transición `T01`. Este elemento es el que hace que haya una **bifurcación**. Desde el estado `E0` bien al `E1` o bien al `E2`
 
 Como no hay 2 transiciones que lleguen al mismo estado, **NO** hay que poner puerta OR al aplicar la **regla 6**
@@ -534,6 +532,8 @@ Como no hay 2 transiciones que lleguen al mismo estado, **NO** hay que poner pue
 
 Aplicamos el resto de reglas como ya conocemos. Este es el **circuito en Icestudio**. Las etiquetas `E01` y `E02` se han sustituido por su cables correspondientes
 
+(DEBUG)  
+([Ejemplos/Ej7-LED0-o-LED1.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Ejemplos/Ej7-LED0-o-LED1.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Automata-3-estados-Ej07-04-cto.png)  
 
 En este **vídeo de Youtube** vemos el funcionamiento:
