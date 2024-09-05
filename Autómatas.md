@@ -963,7 +963,6 @@ Y como es un **autómata del sistema** no hay que implementar el **circuito de t
 
 Este es el **circuito en Icestudio**. Inicialmente la señal `div3` está a `0` (viene del pulsador) por lo que se divide entre 2 para generar la señal de 6 Mhz. Al apretar el pulsador se activa la bifurcación y se divide entre 3, para generar la señal de 4 Mhz
 
-(DEBUG)  
 ([Ej19-divisor2-3.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej19-divisor2-3.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-09-Ej18-cto.png)  
 
@@ -993,6 +992,8 @@ Esta es la pinta del **circuito de estado**:
 
 Este es el **circuito en icestudio**
 
+(DEBUG)  
+([Ej20-generador-on-off.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej20-generador-on-off.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-12-Ej20-cto.png)  
 
 La señal generada se muestra en el LEDOSCOPIO
