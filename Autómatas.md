@@ -992,7 +992,6 @@ Esta es la pinta del **circuito de estado**:
 
 Este es el **circuito en icestudio**
 
-(DEBUG)  
 ([Ej20-generador-on-off.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT19-Automatas/Ejemplos/Ej20-generador-on-off.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT19-Automatas/Aut-sys-12-Ej20-cto.png)  
 
