@@ -251,7 +251,7 @@ Lo siguiente es dividirlo en un registro para la memoria de vídeo y un raster p
 
 Ahora la memoria de video la descomponemos en sus 4 biestables, accesibles de manera independiente
 
-
+La serialización es compleja....
 
 
 
