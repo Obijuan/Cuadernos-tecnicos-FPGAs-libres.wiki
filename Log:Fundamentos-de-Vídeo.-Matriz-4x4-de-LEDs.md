@@ -255,6 +255,8 @@ La serialización es compleja.... Tengo que encontrar una manera más sencilla e
 
 (2024-09-6-Matrix-2x2-Test08-patron.ice)  
 
+He encontrado una un poco más sencilla usando solo multiplexores:
 
+(2024-09-6-Matrix-2x2-Test09-patron.ice)  
 
 
