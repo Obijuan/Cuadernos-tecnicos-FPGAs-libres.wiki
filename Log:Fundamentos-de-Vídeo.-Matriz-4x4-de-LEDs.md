@@ -259,4 +259,12 @@ He encontrado una un poco más sencilla usando solo multiplexores. También es d
 
 (2024-09-6-Matrix-2x2-Test09-patron.ice)  
 
+En este ejemplo se muestra una secuencia en la matriz, de dos estados
+
+(2024-09-6-Matrix-2x2-Test10-patron.ice)  
+
+Y en este se mete un cursor que se mueve arriba y abajo con cx y cy
+
+(2024-09-6-Matrix-2x2-Test11-cursorx.ice)  
+
 
