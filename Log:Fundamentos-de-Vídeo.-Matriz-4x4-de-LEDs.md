@@ -249,7 +249,7 @@ Lo siguiente es dividirlo en un registro para la memoria de vídeo y un raster p
 
 (2024-09-6-Matrix-2x2-Test07-patron.ice)   
 
-
+Ahora la memoria de video la descomponemos en sus 4 biestables, accesibles de manera independiente
 
 
 
