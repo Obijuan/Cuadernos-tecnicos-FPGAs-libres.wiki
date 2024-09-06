@@ -185,4 +185,8 @@ En este otro ejemplo NO están sincronizados, y por eso se ve el dato "Desplazad
 
 (2024-09-6-Disp-1x4-13-controlador-serie)
 
+En este cuaderno técnico tanto el controlador como la pantalla están dentro de la misma FPGA, y no hay que tirar ningún cable serie hacia fuera. Por ello, no hace falta tener 2 rasters... sino que usamos uno para ambas partes del circuito:
+
+(2024-09-6-Disp-1x4-16-controlador-serie)
+
 
