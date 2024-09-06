@@ -48,7 +48,9 @@
 
 * https://en.wikipedia.org/wiki/Raster_scan
 
+# Introducción
 
+* Comentar primero el efecto "persistencia retina humana"
 
 # Display 1x4
 
@@ -141,11 +143,17 @@ EXPERIMENTO: Mirad los LEDs a través de la cámara del móvil..... SÍ QUE SE V
 
 Ahora simos la frecuencia al máximo.... Eso se consigue poniendo un `1` en `Next`: es decir, que en cada ciclo de reloj el raster se desplaza (a 12Mhz!). 
 
-(Ejemplo 9: 2024-09-7-Disp-1x4-09-scanline5)
+(Ejemplo 9: 2024-09-6-Disp-1x4-09-scanline5)
 
 Si ahora usamos el móvil... ¡YA NO VEMOS NINGUN PARPADEO NI MOVIMEINTO! Va tan rápido que ni siquiera la cámara del móvil lo detecta
 
 A partir de ahora vamos a trabajar siempre con la máxima frecuencia...
+
+Lo que tenemos ahora es un controlador de diplay que NO muestra la información en paralelo en los LEDs, sino que lo hace multiplexando los LEDs. Seleccionando sólo 1 led cada vez, usando el raster. Este controlador ahora se comportante EXACTAMENTE IGUAL QUE un Registro, es decir, que el ejemplo 1, PERO consumiendo muchísimo menos. De hecho, su consumo se aproxima al de 1 led encendido (ya que cada vez sólo hay 1 led encendido). NUNCA hay dos leds encendidos a la vez. Tenemos un controlador de bajo consumo!
+
+(Ejemplo 10: 2024-09-6j-1x4-10-controlador)
+
+Este es el mismo ejemplo que el original, pero usando este nuevo controlador LOW cost. Es un controlador **más complejo**, pero consume menos. Y en los casos de displays grandes no sería viable de otra manera. Si directamente ves este controlador, podrías pensar que... "joder, cómo te complicas la vida sólo para ver 4 pixeles. Pon un registro de 4 bits y listo".... Sí, es cierto. Pero esa solución ya sabemos que NO escala. 
 
 
 
