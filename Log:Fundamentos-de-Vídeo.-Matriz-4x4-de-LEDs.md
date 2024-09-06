@@ -239,6 +239,10 @@ En este otro ejemplo inyectamos la señal serie, utilizando puertas AND con las 
 
 Ahora llega el momento de meter un patrón, desde la memoria de vídeo. Por simplicidad utilizamos un registro de desplazamiento de 4 bits
 
+(2024-09-6-Matrix-2x2-Test05-patron-all.ice)  
+
+También se podría dividor en dos registro, uno para la fila 0 y otro para la fila 1
+
 
 
 
