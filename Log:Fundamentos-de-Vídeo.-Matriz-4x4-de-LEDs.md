@@ -137,7 +137,15 @@ A la frecuencia de 10Hz vemos que el led va mucho más rápido. Todavía seguimo
 Si metemos ahora 50*4 = 200Hz, lo que observamos es que.... NO HAY PARPADEO! NO VEMOS EL RASTER! AHORA VEMOS TODOS los LEDS encendidos!!!!!!
 PERO EN REALIDAD, sólo hay 1 cada vez!!!!!!!! Es un efecto nuestro el verlos todos encendidos!! NUESTROS SENTIDOS NOS ENGAÑAN!!!!!
 
+EXPERIMENTO: Mirad los LEDs a través de la cámara del móvil..... SÍ QUE SE VE MOVIMIENTO O PARPADEO!! 
 
+Ahora simos la frecuencia al máximo.... Eso se consigue poniendo un `1` en `Next`: es decir, que en cada ciclo de reloj el raster se desplaza (a 12Mhz!). 
+
+(Ejemplo 9: 2024-09-7-Disp-1x4-09-scanline5)
+
+Si ahora usamos el móvil... ¡YA NO VEMOS NINGUN PARPADEO NI MOVIMEINTO! Va tan rápido que ni siquiera la cámara del móvil lo detecta
+
+A partir de ahora vamos a trabajar siempre con la máxima frecuencia...
 
 
 
