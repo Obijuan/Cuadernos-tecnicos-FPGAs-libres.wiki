@@ -233,6 +233,14 @@ En el siguiente ejemplo colocamos un contador unario módulo 2 para las columnas
 
 Ahora lo hacemos automático, a la velocidad máxima. Todos los leds se encienden (los 4)
 
+En este otro ejemplo inyectamos la señal serie, utilizando puertas AND con las columnas y las filas. Hacemos que se enciendan todos los leds
+
+(2024-09-6-Matrix-2x2-Test04-patron-all.ice)  
+
+Ahora llega el momento de meter un patrón, desde la memoria de vídeo. Por simplicidad utilizamos un registro de desplazamiento de 4 bits
+
+
+
 
 
 
