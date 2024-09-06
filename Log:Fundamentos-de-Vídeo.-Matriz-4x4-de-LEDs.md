@@ -223,7 +223,8 @@ En el caso de una matriz de leds de 2x2 no hay ahorro. Sin embargo vamos a utili
 
 Lo primero es colocar los leds en forma de matriz (explicar el hardware de esto)
 
-Una vez que lo tenemos hacemos la primera prueba. Vamos a encender el primer led: el de la essquina superior izquierda
+Una vez que lo tenemos hacemos la primera prueba. Vamos a encender el primer led: el de la esquina superior izquierda (El LED 0,0)  
+
 
 
 
