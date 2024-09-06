@@ -75,6 +75,23 @@ Tenemos 2 problemas que afectan a la escalabilidad del display. Si tenemos pocos
 * Problema 1: Información en paralelo. No podemos tirar muchos cables... hay que hacerlo con "pocos" cables...
 * Problema 2: Consumo! No podemos encender TODOS los leds a la vez, porque hay muchos píxeles! y el consumo se dispara!
 
+¿Cómo lo solucionamos?
+
+## Imagen rasterizada y refresco
+
+Abordamos primero el problema del consumo. Lo vamos a hacer con el display 1x4, que ya sabemos que en realidad no importa, porque el consumo sigue siendo muy bajo... pero lo utilizamos para presentar la solución que sí escala
+
+El caso peor es el de mayor consumo: TODOS los LEDs encendidos. Si solucionamos este caso peor, entonces tenemos la solución para todos los casos (esta es una estrategia muy típica en ingeniería: encontrar el caso peor y solucionarlo!)
+
+El consumo que tenemos en el caso peor es de 4 u  (4 unidades de consumo). La solución consiste en encender sólo 1 led cada vez. Nunca tener encendidos más de 1 LED a la vez... ¿What?
+
+Para entender vamos a ir poco a poco creando circuitos y haciendo experimentos hasta llegar a la solución
+
+En este primer circuito, en vez de utilizar un registro vamos a descomponerlo en sus biestables. Usamos un biestable D para cada pixel, explícitamente. Añadimos 4 puertas AND de habilitación, una por LED, para tener el control de qué leds queremos que estén encendidos y qué apagados. Para hacer una prueba partimos del circuito anterior y usamos el pulsador SW2 para habilitar la visualización o no de los LEDs
+
+(Ejemplo 2)  
+
+
 
 
 
