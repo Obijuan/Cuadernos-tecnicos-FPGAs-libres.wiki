@@ -165,6 +165,12 @@ El segundo problema lo solucionamos realizando comunicación serie. En vez de ll
 
 Partimos del último ejemplo del apartado anterior y nos llevamos la memoria de vídeo fuera. 
 
+Como ahora hay que transmitir el contenido de la memoria de vídeo en serie, es decir, bit a bit, usamos un registro de desplazamiento a la izquierda de 4 bits, que se desplaza a la misma velocidad que el raster: un bit por cada ciclo de reloj del sistema. Ahora nuestro sistema está formado por dos partes: En la derecha está la pantalla, que recibe como entrada la señal de vídeo (bit a bit). En la izquierda tenemos el controlador, que tiene almacenado el contenido de lo que queremos visualizar, en su memoria de vídeo, y lo envía en serie a la pantalla
 
+El controlador tiene que "serializar" los datos. Y tiene que estar constantemente enviando los 4 bits del frame. Por eso hacemos que el registro está en bucle espacial: lo que se transmite se vuelve a llevar al registro para que el comienzo del siguiente frame se envíe el mísmo patrón. En este caso el patrón que enviamos es '1111': queremos encender todos los leds.
+
+Inicialmente se están todos los leds apagados, y al apretar el pulsador se captura el nuevo valor, y se envía en serie. Todos los leds se encienden
+
+(2024-09-6-Disp-1x4-11-controlador-serie)  
 
 
