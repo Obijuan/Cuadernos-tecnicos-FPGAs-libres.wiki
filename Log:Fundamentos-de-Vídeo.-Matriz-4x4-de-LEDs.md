@@ -243,6 +243,10 @@ Ahora llega el momento de meter un patrón, desde la memoria de vídeo. Por simp
 
 También se podría dividor en dos registro, uno para la fila 0 y otro para la fila 1
 
+(2024-09-6-Matrix-2x2-Test06-patron.ice)  
+
+Lo siguiente es dividirlo en un registro para la memoria de vídeo y un raster para serializar
+
 
 
 
