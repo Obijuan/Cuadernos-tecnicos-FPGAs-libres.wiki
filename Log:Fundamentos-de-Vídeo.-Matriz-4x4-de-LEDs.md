@@ -253,6 +253,8 @@ Ahora la memoria de video la descomponemos en sus 4 biestables, accesibles de ma
 
 La serialización es compleja.... Tengo que encontrar una manera más sencilla e intuitiva...
 
+(2024-09-6-Matrix-2x2-Test08-patron.ice)  
+
 
 
 
