@@ -225,6 +225,14 @@ Lo primero es colocar los leds en forma de matriz (explicar el hardware de esto)
 
 Una vez que lo tenemos hacemos la primera prueba. Vamos a encender el primer led: el de la esquina superior izquierda (El LED 0,0)  
 
+(2024-09-6-Matrix-2x2-Test1-un-led.ice)  
+
+En el siguiente ejemplo colocamos un contador unario módulo 2 para las columnas. Cada vez que este contador llega a su valor máximo y se aprieta de nuevo el pulsador, queremos que se incremente un segundo contador módulo 2 para las filas. De esta forma, apretando SW2 recorremos manualmente la matriz, encendiedo el led correspondiente
+
+(2024-09-6-Matrix-2x2-Test03-raster-automatico-all.ice)  
+
+Ahora lo hacemos automático, a la velocidad máxima. Todos los leds se encienden (los 4)
+
 
 
 
