@@ -189,4 +189,10 @@ En este cuaderno técnico tanto el controlador como la pantalla están dentro de
 
 (2024-09-6-Disp-1x4-16-controlador-serie)
 
+## Usando el controlador
+
+Para comprobar el funcionamiento hacemos una generación de secuencia manual
+
+(2024-09-6-Disp-1x4-15-controlador-serie)
+
 
