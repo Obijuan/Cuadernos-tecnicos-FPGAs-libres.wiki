@@ -173,4 +173,16 @@ Inicialmente se están todos los leds apagados, y al apretar el pulsador se capt
 
 (2024-09-6-Disp-1x4-11-controlador-serie)  
 
+Ahora bien... este diseño funciona (aunque al cargar otros valores se puede desincronizar, como veremos más adelante).... Sin embargo conceptualmente la memoria de vídeo no es algo "móvil". Son registros fijos, que se pueden escribir en cualquier momento. En nuestro caso queremos un registro de 4 bits, donde el MSB se corresponda con el pixel 1, el D2 con el pixel 2, el D1 con el pixel 3 y el D0 con el pixel 3
+
+Así que lo vamos a separar. Por un lado ponemos el registro de memoria de video, y por otro un circuito "serializador", que van enviando los bits uno a uno. Este circuito serializador lo construimos examente igual que el raster que ya tenemos. Ahora tenemos dos raster, uno para selecionar los leds a activar, y otro para escanear los bits a visualizar
+
+(2024-09-6-Disp-1x4-12-controlador-serie)
+
+Este circuito funciona perfectamente. Podemos cargar en la memoria de vídeo lo que queramos en cualquier momento, y se refrescará en los LEDs. PERO siempre y cuando los dos raster estén sincronizados. 
+
+En este otro ejemplo NO están sincronizados, y por eso se ve el dato "Desplazado"
+
+(2024-09-6-Disp-1x4-13-controlador-serie)
+
 
