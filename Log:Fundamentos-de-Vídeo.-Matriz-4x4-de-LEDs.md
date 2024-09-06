@@ -47,6 +47,7 @@
 # Referencias
 
 * https://en.wikipedia.org/wiki/Raster_scan
+* https://www.adobe.com/es/creativecloud/animation/discover/persistence-of-vision.html
 
 # Introducción
 
