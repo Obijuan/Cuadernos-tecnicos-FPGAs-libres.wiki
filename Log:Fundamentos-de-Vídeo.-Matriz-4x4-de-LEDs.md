@@ -53,6 +53,8 @@
 # Introducción
 
 * Comentar primero el efecto "persistencia retina humana" -> Persistencia retiniana -> Persistencia de la visión
+* Ilusión óptica: Persistencia de la visión -> Fenómeno persistencia de la visión. 
+* Si algo transita con la suficiente velocidad, dejamos de percibir esa transición. A partir de 50Hz ya no percibimos la transición
 
 # Display 1x4
 
