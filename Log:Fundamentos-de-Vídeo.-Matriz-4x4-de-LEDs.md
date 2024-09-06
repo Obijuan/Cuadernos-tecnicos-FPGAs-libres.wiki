@@ -87,7 +87,12 @@ El consumo que tenemos en el caso peor es de 4 u  (4 unidades de consumo). La so
 
 Para entender vamos a ir poco a poco creando circuitos y haciendo experimentos hasta llegar a la solución
 
-En este primer circuito, en vez de utilizar un registro vamos a descomponerlo en sus biestables. Usamos un biestable D para cada pixel, explícitamente. Añadimos 4 puertas AND de habilitación, una por LED, para tener el control de qué leds queremos que estén encendidos y qué apagados. Para hacer una prueba partimos del circuito anterior y usamos el pulsador SW2 para habilitar la visualización o no de los LEDs
+En este primer circuito, en vez de utilizar un registro vamos a descomponerlo en sus biestables. Usamos un biestable D para cada pixel, explícitamente. El circuito es equivalente, pero lo mostramos aquí porque le iremos añadiendo cosas:
+
+(Ejemplo 2: 2024-09-6-Disp-1x4-02-disable)  
+
+
+Añadimos 4 puertas AND de habilitación, una por LED, para tener el control de qué leds queremos que estén encendidos y qué apagados. Para hacer una prueba partimos del circuito anterior y usamos el pulsador SW2 para habilitar la visualización o no de los LEDs
 
 (Ejemplo 2)  
 
