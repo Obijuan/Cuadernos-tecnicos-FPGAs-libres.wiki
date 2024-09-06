@@ -44,6 +44,12 @@
 * Aplicación de dibujo
 * Optimización?
 
+# Referencias
+
+* https://en.wikipedia.org/wiki/Raster_scan
+
+
+
 # Display 1x4
 
 Empezamos por un display extremadamente simplificado. Sólo tiene 4 píxeles, que además están en posición horiozontal. Sería una especie de "cutre" pantalla de 4 píxeles de resolución
@@ -107,6 +113,29 @@ Ahora lo que estamos visualizando es sólo 1 de los 4 píxeles. Es como si sólo
 Vémos como el LED "se mueve" de izquierda a derecha. Es por efecto del contador. Este contador que nos indica QUE LED VISUALIZAR (sólo 1 de los 4 cada vez). Nos indica el LED ACTUAL. En el que tenemos puesto el FOCO. Este foco lo movemos con el pulsador SW2
 
 Este contador que indica el LED ACTUAL y que tiene la capacidad de moverse hacia la derecha, lo denominamos raster, porque va "rastreando" cada uno de los leds, los va recorriendo uno a uno y permitiendo que se muestre su valor
+
+La línea formada por LEDs, una vez recorrida entera, se llama scanline
+
+Ahora hacemos que este proceso de escaneado del valor y su visualización en cada led se haga automáticamente. En vez del pulsador sw2 hacemos que se muestre un pixel cada vez, a la velocidad de 1Hz (un pixel/segundo)
+
+(Ejemplo 5: 2024-09-6-Disp-1x4-05-scanline)  
+
+Sabemos que en la línea completa están todos los leds encendidos, pero que debido al raster sólo vemos 1 led cada vez  
+Ahora incrementamos la velcoidad del raster, para que se mueve a la derecha más rápidamente
+
+(Ejemplo 6: 2024-09-6-Disp-1x4-06-scanline2)  
+
+A la frecuencia de 10Hz vemos que el led va mucho más rápido. Todavía seguimos viendo LEDs aislados...Subamos más la frecuencia.... por ejemplo a 20Hz!
+
+(Ejemplo 7: 2024-09-6-Disp-1x4-07-scanline3)  
+
+ Va más rápido, pero se sigue viendo....  Subimos a ....
+
+
+(Ejemplo 8: 2024-09-6-Disp-1x4-08-scanline4)  
+
+Si metemos ahora 50*4 = 200Hz, lo que observamos es que.... NO HAY PARPADEO! NO VEMOS EL RASTER! AHORA VEMOS TODOS los LEDS encendidos!!!!!!
+PERO EN REALIDAD, sólo hay 1 cada vez!!!!!!!! Es un efecto nuestro el verlos todos encendidos!! NUESTROS SENTIDOS NOS ENGAÑAN!!!!!
 
 
 
