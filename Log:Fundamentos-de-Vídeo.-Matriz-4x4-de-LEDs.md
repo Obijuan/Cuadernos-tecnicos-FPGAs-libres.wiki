@@ -48,10 +48,11 @@
 
 * https://en.wikipedia.org/wiki/Raster_scan
 * https://www.adobe.com/es/creativecloud/animation/discover/persistence-of-vision.html
+* https://blogs.ffyh.unc.edu.ar/fotografiacinematografica/2023/09/30/persistencia-retiniana-y-su-valor-en-el-cine/
 
 # Introducción
 
-* Comentar primero el efecto "persistencia retina humana"
+* Comentar primero el efecto "persistencia retina humana" -> Persistencia retiniana -> Persistencia de la visión
 
 # Display 1x4
 
