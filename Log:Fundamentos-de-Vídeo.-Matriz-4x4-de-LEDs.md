@@ -94,7 +94,19 @@ En este primer circuito, en vez de utilizar un registro vamos a descomponerlo en
 
 Añadimos 4 puertas AND de habilitación, una por LED, para tener el control de qué leds queremos que estén encendidos y qué apagados. Para hacer una prueba partimos del circuito anterior y usamos el pulsador SW2 para habilitar la visualización o no de los LEDs
 
-(Ejemplo 2)  
+(Ejemplo 3: 2024-09-6-Disp-1x4-03-disable)  
+
+Con este hemos hecho un enable/disable global del display. Pero ahora vamos a separarlo también, de manera que dada pixel lo podamos habilitar/deshabilitar INDIVIDUALMENTE. Para ello añadimos las etiquetas `ena3`, `ena2`, `ena1` y `ena0`
+
+Usamos un CONTADOR UNIARIO ONE-HOT de 4 bits, Cada biestable lo conectamos a la entrada de habilitación correspondiente. El dato a grabar en la memoria de video lo ponemos a `1111` (ya que queremos encender TODOS los leds). Usamos el pulsador `sw2` para incrementar manualmente el contador unario one-hot, y poder así habilitar cada LED secuencialmente: Primero el LED3, luego el LED2, luego el LED1 y por último el LED0. Despues se vuelve a comenzar. Usamos un bucle espacial (contador módulo 4 unario one-hot)
+
+(Ejemplo 4: 2024-09-6-Disp-1x4-04-disable)  
+
+Ahora lo que estamos visualizando es sólo 1 de los 4 píxeles. Es como si sólo tuviesemos un ojo con capacidad para ver sólo 1 pixel. Al darle al botón SW2 visualizamos el siguiente, y así sucesivamente......
+
+Vémos como el LED "se mueve" de izquierda a derecha. Es por efecto del contador. Este contador que nos indica QUE LED VISUALIZAR (sólo 1 de los 4 cada vez). Nos indica el LED ACTUAL. En el que tenemos puesto el FOCO. Este foco lo movemos con el pulsador SW2
+
+Este contador que indica el LED ACTUAL y que tiene la capacidad de moverse hacia la derecha, lo denominamos raster, porque va "rastreando" cada uno de los leds, los va recorriendo uno a uno y permitiendo que se muestre su valor
 
 
 
