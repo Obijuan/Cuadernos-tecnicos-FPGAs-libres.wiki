@@ -245,7 +245,11 @@ También se podría dividor en dos registro, uno para la fila 0 y otro para la f
 
 (2024-09-6-Matrix-2x2-Test06-patron.ice)  
 
-Lo siguiente es dividirlo en un registro para la memoria de vídeo y un raster para serializar
+Lo siguiente es dividirlo en un registro para la memoria de vídeo y un raster para serializar. Esta memoria de video de momento la implementamos de forma linea, como un registro de 4 bits. Se serializa y se envía a los LEDs
+
+(2024-09-6-Matrix-2x2-Test07-patron.ice)   
+
+
 
 
 
