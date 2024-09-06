@@ -195,4 +195,35 @@ Para comprobar el funcionamiento hacemos una generación de secuencia manual
 
 (2024-09-6-Disp-1x4-15-controlador-serie)
 
+# Matriz 2x2
+
+El display que hemos visto de 1x4 LEDs tiene un total de 4 leds, y están colocados en una linea horizontal. Podríamos construir una placa en la que los dos primeros se pongan en la parte superior, y los dos siguientes en la parte inferior, formando una pantalla cuadrada de 2x2. La manera de enviar información sería exactamente igual que el display 1x4, usando exactamente el mismo controlados. La única salvedad es que ahora los bits no van en linea
+
+Así por ejemplo, para crear esta secuencia de 2 estados:
+
+```
+*
+ *
+```
+
+y 
+
+```
+ *
+*
+```
+
+Habría que meter en el registro los valores: 'b1001` en el primer registro y 'b'0110` en el segundo. Pero la transmisión y funcioamiento del controlador es igual: Hay 4 bits que transmitir
+
+Sin embargo, si tenemos matrices con más leds, por ejemplo una de 4x4, que tiene 16 leds en total, necesitaríamos un raster de 16 biestables, para seleccionar individualmente cada led: Recordemos que hay que tener sólo 1 led encendido cada vez. Ahora, en vez de en línea se ponen en forma matricial, pero el funcionamiento es igual
+
+PERO, si en el circuito agrupamos los recursos de otra manera, nos ahorramos biestables. En vez de un raster de 16 biestables, usamos dos: uno para las filas (coordenada y), de 4 biestables, y otro para las columnas (coordenada x), también de 4 biestables. Según la matriz es cada vez más grande, el ahorro es mayor
+
+En el caso de una matriz de leds de 2x2 no hay ahorro. Sin embargo vamos a utilizar esta técnica de dividir en filas y columnas para que sea escalable. Todo lo aprendido con la matriz de 2x2 nos servirá para la de 4x4, 8x8, etc...
+
+Lo primero es colocar los leds en forma de matriz (explicar el hardware de esto)
+
+Una vez que lo tenemos hacemos la primera prueba. Vamos a encender el primer led: el de la essquina superior izquierda
+
+
 
