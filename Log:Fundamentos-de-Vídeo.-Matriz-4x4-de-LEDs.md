@@ -267,4 +267,6 @@ Y en este se mete un cursor que se mueve arriba y abajo con cx y cy
 
 (2024-09-6-Matrix-2x2-Test11-cursorx.ice)  
 
+El siguiente paso es escribir en la memoria de video un valor referenciado por la posición del cursor... Básicamente tengo que implementar una memoria de lectura/escritura en unario!
+
 
