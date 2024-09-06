@@ -159,6 +159,12 @@ Lo que tenemos ahora es un controlador de diplay que NO muestra la información 
 
 Este es el mismo ejemplo que el original, pero usando este nuevo controlador LOW cost. Es un controlador **más complejo**, pero consume menos. Y en los casos de displays grandes no sería viable de otra manera. Si directamente ves este controlador, podrías pensar que... "joder, cómo te complicas la vida sólo para ver 4 pixeles. Pon un registro de 4 bits y listo".... Sí, es cierto. Pero esa solución ya sabemos que NO escala. 
 
+## Señal de video
+
+El segundo problema lo solucionamos realizando comunicación serie. En vez de llevar todas las señales en paralelo, hay que enviarlas en serie por el mismo cable, un bit a continuación del otro. Según se reciben los bits en la pantalla, se van refrescando en el led correspondiente
+
+Partimos del último ejemplo del apartado anterior y nos llevamos la memoria de vídeo fuera. 
+
 
 
 
