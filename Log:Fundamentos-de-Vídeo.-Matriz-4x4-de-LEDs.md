@@ -19,6 +19,30 @@
 
 ## Pruebas
 
-* Herramienta only para dibujo caracteres 4x4 piexeles: https://es.pixilart.com/draw/add-your-4x4-pattern-62dddd42fd1a485
+* Herramienta  para dibujo caracteres 4x4 piexeles: https://es.pixilart.com/draw/add-your-4x4-pattern-62dddd42fd1a485
 * https://coldrice.itch.io/ultra-tiny-top-down-pixel-art-sprites-4x4  (letras 4x4)
+
+# Display 1x4
+
+* Directo
+* Rasterizado: Señal de vídeo
+
+# Matrix 2x2
+* Lineal
+* 2 filas y 2 columnas (A partir de más leds hay ahorro usando filas y columnas)  
+* Envío serie de información, desde registro de 4 bits
+* Envío serie de información desde 2 registros de 2 bits (uno por fila): Más fácil introducir los datos
+* Raster propio de escritura? Pensar
+* Concpto de cursor
+* hacer animaciones....
+
+# Matrix 3x3
+* Dibujo directo por hacer, usando la posición del raster
+
+# Matriz 4x4
+* Aplicación de dibujo
+* Optimización?
+
+
+
 
