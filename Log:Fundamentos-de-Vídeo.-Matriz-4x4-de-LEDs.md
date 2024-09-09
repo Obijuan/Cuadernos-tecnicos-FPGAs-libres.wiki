@@ -269,4 +269,6 @@ Y en este se mete un cursor que se mueve arriba y abajo con cx y cy
 
 El siguiente paso es escribir en la memoria de video un valor referenciado por la posición del cursor... Básicamente tengo que implementar una memoria de lectura/escritura en unario!
 
+# Lunes, 9-Septiembre-2024
+
 
