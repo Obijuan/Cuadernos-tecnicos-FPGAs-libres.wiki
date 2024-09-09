@@ -11,4 +11,6 @@
 
 # Introducción
 
+Las **pantallas** son dispositivos que usamos para **mostrar información**. 
+
 🚧 TODO
