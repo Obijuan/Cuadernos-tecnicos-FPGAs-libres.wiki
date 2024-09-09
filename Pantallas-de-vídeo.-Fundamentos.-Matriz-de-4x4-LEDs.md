@@ -22,6 +22,8 @@ Las **pantallas electrónicas** se caracterizan porque son **discretas**. Las im
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-02-pantalla-pixeles.svg)  
 
+Las **pantallas de colores** tienen los 3 píxeles básicos de color agrupados: rojo, verde y azul (RGB). Al brillar cada uno con su propia intesidad, se generan todos los colores. Por el contrario las **pantallas monocromo** tienen todos sus píxeles de un único color
+
 🚧 TODO
 
 
