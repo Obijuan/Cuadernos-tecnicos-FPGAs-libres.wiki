@@ -27,4 +27,4 @@ Las **pantallas electrónicas** se caracterizan porque son **discretas**. Las im
 
 # Enlaces
 
-* [1]: Display mecánico. By Ratopi - Own work, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=1311688
+* [1]: [Designed by macrovector / Freepik](http://www.freepik.com)  
