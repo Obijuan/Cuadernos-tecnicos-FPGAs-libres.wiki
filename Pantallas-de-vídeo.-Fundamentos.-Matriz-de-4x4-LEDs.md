@@ -34,6 +34,8 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 * SVGA -> 800 x 600 -> Casi 500 mil píxeles (Medio millón)
 * VGA -> 640 × 480 -> 300 mil pixeles aprox.
 * CGA -> 320 × 200 -> 64 mil pixeles aprox.
+* ZX Spectrum -> 256 x 192 -> 50 mil pixeles aprox.
+* Atari -> 160 x 190 -> 30 mil pixeles aprox.
 
 
 
