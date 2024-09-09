@@ -16,7 +16,7 @@ Las **pantallas** son dispositivos que usamos para **mostrar información**. Ant
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-01-display-mecanico.jpg)  
 (Fuente: wikipedia [1])    
 
-Vamos a ver... probando...  
+Actualmente las Pantallas son **electrónicas**. Son las que nos interesan en este cuaderno técnico. Ejemplos de estas pantallas son: Televisiones, pantalla de móviles, monitores, paneles de LEDs..
 
 🚧 TODO
 
