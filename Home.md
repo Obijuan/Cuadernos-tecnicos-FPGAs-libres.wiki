@@ -36,8 +36,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 
 | Numero  |  Título |
 |---|-----------------------------------------------|   
-| 20| Pantallas de video. Fundamentos. Matrix 4x4 de LEDs |
-|   | [Log:Fundamentos de Vídeo. Matriz 4x4 de LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Log:Fundamentos-de-V%C3%ADdeo.-Matriz-4x4-de-LEDs)  |
+| 20| [Pantallas de video. Fundamentos. Matrix 4x4 de LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Pantallas-de-v%C3%ADdeo.-Fundamentos.-Matriz-de-4x4-LEDs) |
 |    | [Log: Pantalla OLED-SSH1106](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/OLED%E2%80%90ssh1106)  |
 |   | [Transmisión serie](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Transmisi%C3%B3n-serie-(TX)) |  
 |   | [Captura y visualización de señales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Captura-y-visualizaci%C3%B3n-de-se%C3%B1ales)  
@@ -65,3 +64,4 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 |--------|-------------|
 | [Memoria Flash Serie por SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Memoria-Flash-Serie-por-SPI)  | Trabajos preliminares para el cuaderno técnico 15 |  
 | [Memoria RAM serie por SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Memoria-RAM-serie-por-SPI) | Trabajos preliminales para el cuaderno técnico 17 |  
+| [Log:Fundamentos de Vídeo. Matriz 4x4 de LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Log:Fundamentos-de-V%C3%ADdeo.-Matriz-4x4-de-LEDs)  | 🚧 En construcción... | 
