@@ -37,6 +37,7 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 * ZX Spectrum -> 256 x 192 -> 50 mil pixeles aprox.
 * Atari -> 160 x 190 -> 30 mil pixeles aprox.
 * Mini pantalla OLED (ssh1106) -> 128 x 64 -> 8 mil pixeles aprox.
+* Paneles cercanias -> 16 (Car) * 6 (ancho) * 8 (alto) =  768 leds
 
 
 
