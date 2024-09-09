@@ -18,6 +18,8 @@ Las **pantallas** son dispositivos que usamos para **mostrar información**. Ant
 
 Actualmente las Pantallas son **electrónicas**. Son las que nos interesan en este cuaderno técnico. Ejemplos de estas pantallas son: Televisiones, pantalla de móviles, monitores, paneles de LEDs..
 
+Las **pantallas electrónicas** se caracterizan porque son **discretas**. Las imágenes que muestran están formadas por diminutos puntos llamados **píxeles**
+
 🚧 TODO
 
 
