@@ -26,8 +26,18 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 
 🚧 TODO
 
+* 8K -> 8192 x 4320 -> 35 Millones de píxeles aprox.
+* 4K -> 4096 × 3112 -> 12 Millones de píxeles aprox.
+* Full HD -> 1920 × 1080 -> 2 Millones de píxeles
+* HD -> 1280 × 720 -> Casi 1 Millón de píxeles
+* XGA -> 1024 × 768 -> Casi 800 mill píxeles
+* SVGA -> 800 x 600 -> Casi 500 mil píxeles (Medio millón)
+* VGA -> 640 × 480 -> 300 mil pixeles aprox.
+* CGA -> 320 × 200 -> 64 mil pixeles aprox.
+
 
 
 # Enlaces
 
 * [1]: Display mecánico. [Designed by macrovector / Freepik](http://www.freepik.com)  
+* Wikipedia: Resolución de pantalla: https://es.wikipedia.org/wiki/Resoluci%C3%B3n_de_pantalla  
