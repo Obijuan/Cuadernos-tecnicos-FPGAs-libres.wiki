@@ -22,9 +22,10 @@ En la actualidad se usan **Pantallas electrónicas**. Ejemplos típicos de estas
 
 Las **pantallas en color** tienen los 3 píxeles básicos de color agrupados: rojo, verde y azul (RGB). Al brillar cada uno con su propia intesidad, se generan todos los colores. Por el contrario las **pantallas monocromo** tienen todos sus píxeles de un único color
 
-Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imágenes se mostrarán más definidas. 
+Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imágenes se mostrarán más definidas. Encontramos pantallas con **resoluciones** desde unos **pocos píxeles** hasta **millones de ellos**
 
 🚧 TODO
+
 
 
 # Enlaces
