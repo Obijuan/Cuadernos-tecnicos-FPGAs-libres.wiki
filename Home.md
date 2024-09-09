@@ -28,7 +28,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 | 16 | [Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT) |   
 | 17 | [Periféricos PMOD](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT17:-Perif%C3%A9ricos-PMOD)  |  
 | 18 | [Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario) |  
-| 19 | [Autómatas](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Aut%C3%B3matas)  |
+| 19 | [Autómatas](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Aut%C3%B3matas)  |  
 
 ### Pendientes:
 
@@ -36,6 +36,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 
 | Numero  |  Título |
 |---|-----------------------------------------------|   
+| 20| Pantallas de video. Fundamentos. Matrix 4x4 de LEDs |
 |   | [Log:Fundamentos de Vídeo. Matriz 4x4 de LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Log:Fundamentos-de-V%C3%ADdeo.-Matriz-4x4-de-LEDs)  |
 |    | [Log: Pantalla OLED-SSH1106](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/OLED%E2%80%90ssh1106)  |
 |   | [Transmisión serie](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Transmisi%C3%B3n-serie-(TX)) |  
