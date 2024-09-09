@@ -20,6 +20,8 @@ Actualmente las Pantallas son **electrónicas**. Son las que nos interesan en es
 
 Las **pantallas electrónicas** se caracterizan porque son **discretas**. Las imágenes que muestran están formadas por diminutos puntos llamados **píxeles**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-02-pantalla-pixeles.svg)  
+
 🚧 TODO
 
 
