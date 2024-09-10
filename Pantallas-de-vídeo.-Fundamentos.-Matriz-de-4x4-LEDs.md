@@ -67,6 +67,8 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 | Pantalla OLED SSH1106        | 128 x 64    |  8000                      |
 | Pantalla LCD 16x2 caracteres | 80 x 14     |  1000                      |
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-05-pantallas-pequenas.svg)  
+
 🚧 TODO
 
 * Paneles de LEDs
