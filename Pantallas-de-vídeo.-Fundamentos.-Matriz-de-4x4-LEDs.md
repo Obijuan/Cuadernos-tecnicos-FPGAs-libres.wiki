@@ -31,13 +31,17 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 |  8K    |  8192 x 4320 | 35 Millones               |
 |  4K    |  4096 × 3112 | 12 Millones               |
 
+* **Alta definición** (HD)
+
+| Nombre  | Resolucion  | Número de píxeles (aprox) |
+|---------|-------------|---------------------------|
+| Full HD | 1920 × 1080 | 2 Millones                |
+| HD      | 1280 x 720  | 1 Millón                  |
 
 
 🚧 TODO
 
-* 4K -> 4096 × 3112 -> 12 Millones de píxeles aprox.
-* Full HD -> 1920 × 1080 -> 2 Millones de píxeles
-* HD -> 1280 × 720 -> Casi 1 Millón de píxeles
+
 * XGA -> 1024 × 768 -> Casi 800 mill píxeles
 * SVGA -> 800 x 600 -> Casi 500 mil píxeles (Medio millón)
 * VGA -> 640 × 480 -> 300 mil pixeles aprox.
