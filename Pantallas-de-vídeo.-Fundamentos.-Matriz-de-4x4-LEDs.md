@@ -174,7 +174,7 @@ Como en este ejemplo la información que escribimos en la memoria de vídeo es s
 
 (Video con resultado)  
 
-
+Con esto ya tenemos implementando un mini-controaldor, que escribe en el cutre-display. Fácil, no?
 
 * Problema del Cableado (para justificar comunicación serie). 
 * Problema del Consumo: Para justificar la técnica de 1 pixel cada vez...
