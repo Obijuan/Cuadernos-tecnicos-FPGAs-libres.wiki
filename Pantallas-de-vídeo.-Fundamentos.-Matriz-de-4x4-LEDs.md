@@ -125,9 +125,10 @@ Comenzamos por el caso **más sencillo**. Una pantalla formada por **una única 
 
 Este ejemplo de **cutre pantalla** de 4 píxeles (LEDs) nos servirá también para **aprender** la terminología y los conceptos de los **sistemas de visualización de vídeo**
 
-Para implementar los **4 píxeles** de nuestro cutre-display utilizamos **4 LEDs**. Ya sabemos cómo conectarlos a la placa Alhambra-II, como vimos en el [Cuaderno técnico 16: Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT). En los ejemplos vamos a utilizar la placa [AP-LED8-THT](https://github.com/FPGAwars/AP-LED8-THT). Usaremos los **4 LEDs de mayor peso** e ignoramos el resto
+Para implementar los **4 píxeles** de nuestro cutre-display utilizamos **4 LEDs**. Ya sabemos cómo conectarlos a la placa Alhambra-II, como vimos en el [Cuaderno técnico 16: Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT). En los ejemplos vamos a utilizar la placa [AP-LED8-THT](https://github.com/FPGAwars/AP-LED8-THT). Usamos los **4 LEDs de mayor peso** e ignoramos el resto
 
-(Dibujo)    
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Caso-1-Disp1x4-01-APLED.svg)  
+
 
 🚧 TODO
 
