@@ -75,25 +75,17 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 |---------------------------------|-------------|-------------------|
 | Panel de 32 x 32 LEDs           |  32 x 32    |  1024             |
 | Pantalla en Cruz para Farmacias |  32 x 32    |  1024             |
+| Panel cercanias Renfe           |  96 x 8     |  768              |
+| Luz semáforo (circular)         |  círculo    |  171              |
+| Pantalla ascensor               |  12 x 8     |  96               |
+| Arduino UNO R4                  |  12 x 8     |  96               |
+| Matriz de 8 x 8                 |  8 x 8      |  64               |
+| Placa IceFun                    |  8 x 4      |  32               |
+| Placa Microbit                  |  5 x 5      |  25               |
+| Display 7 segmentos             |  ----       |   8               |
 
 
-* Paneles cercanias -> 16 (Car) * 6 (ancho) * 8 (alto) =  768 leds
-* Circulo de los semáforos: 171 leds
-* Display ascensores: 2 * 6 * 8 = 96 LEDs
-* Arduino UNO R4: 12 * 8 = 96 LEDs
-* Displays 8 x 8 LEDs -> 64 leds
-* Display placa Icefun: 8 x 4 = 32 LEDs
-* Display microbit: 5 x 5 = 25 Leds
 * Matriz leds: 4x4 = 16 Leds
-* Display 7 segmentos -> 8 Leds
-
-
-
-
-
-
-
-
 
 
 # Enlaces
