@@ -153,7 +153,7 @@ Las pantallas se usan para **mostrar información**. Esta información está den
 
 En el ejemplo 1 estamos mostrando un patrón constante, que **NO** podemos cambiar. No es realmente un circuito útil. Necesitamos añadir un **elemento de memoria** que se cargue con la información a mostrar en el display. Y al que se le pueda escribir nueva información que modifique la anterior
 
-En el display 1x4 esto lo hacemos **añadiendo un Biestable D** a cada LED. Tendremos por tanto **4 Biestables D**. Cada uno de ellos contine la información que se está visualizando en el display. Y en cualquier otro momento se carga con el siguiente valor a mostrar. Estos Biestables son **la memoria de Vídeo**: Contienen la información que se está mostrando en el display en un instante dado
+En el display 1x4 esto lo hacemos **añadiendo un Biestable D** a cada LED. Tendremos por tanto **4 Biestables D**. Cada uno de ellos contine **la información que se está visualizando** en el display. Y en cualquier otro momento se carga con el siguiente valor a mostrar. Estos Biestables son **la memoria de Vídeo**: Contienen la información que se está mostrando en el display en un instante dado
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Caso-1-Disp1x4-05-mem-video-esquema.svg)  
 
