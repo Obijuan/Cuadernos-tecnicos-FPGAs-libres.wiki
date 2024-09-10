@@ -123,6 +123,9 @@ Por ello utilizaremos las **pantallas de LEDs más básicas**, con resoluciones 
 
 Comenzamos por el caso **más sencillo**. Una pantalla formada por **una única línea de 4 LEDs**. Este caso nos servirá para detectar los **problemas**, y endenter los porqués de la **arquitectura de los controladores** de las pantallas, que veremos en los siguientes apartados
 
+Este ejemplo de **cutre pantalla** de 4 píxeles (LEDs) nos servirá también para **aprender** la terminología y los conceptos de los **sistemas de visualización de vídeo**
+
+Para implementar los **4 píxeles** de nuestro cutre-display utilizamos **4 LEDs**. Ya sabemos cómo conectarlos a la placa Alhambra-II, como vimos en el [https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT](Cuaderno técnico 16: Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT). En los ejemplos vamos a utilizar la placa [AP-LED8-THT](https://github.com/FPGAwars/AP-LED8-THT)
 🚧 TODO
 
 * Conexión de 4 LEDs: Mirar lo que ya había sobre esto en el cuaderno técnico correspondiente
