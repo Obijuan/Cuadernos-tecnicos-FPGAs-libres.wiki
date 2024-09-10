@@ -110,9 +110,10 @@ Una muy común es la **matriz de 8x8 LEDs**, que tiene 64 LEDs en total. Se pued
 
 La **placa IceFUN**, que lleva una FPGA Libre, incorpora una matriz de 8 x 4 LEDs (32 LEDs) para controlarlos mediante un circuito digital. La placa **Microbit BBC** tiene una matriz de 5x5 LEDs
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-07-placas-matriz-leds.svg)  
+
 La pantalla con más baja resolución es el **Display de 7 segmentos**, que está formado por 8 LEDS (los 7 segmentos y el punto). En este caso los LEDs de los segmentos en realidad están alargados. Pero son un único LED, y se controlan igual que si fuesen LEDs
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-07-placas-matriz-leds.svg)  
 
 🚧 TODO
 
