@@ -31,6 +31,8 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 |  8K    |  8192 x 4320 | 35 Millones               |
 |  4K    |  4096 × 3112 | 12 Millones               |
 
+Las pantallas de **Ultra Alta definición** tiene decenas de millones de píxeles. Son las que se utilizan en las televisiones grandes. Ya hay muchos canales que retransmiten en 4K
+
 * **Alta definición** (HD)
 
 | Nombre  | Resolución  | Número de píxeles (aprox) |
@@ -38,7 +40,9 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 | Full HD | 1920 × 1080 | 2 Millones                |
 | HD      | 1280 x 720  | 1 Millón                  |
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-02-monitor-lcd-hd.svg)  
+Las pantallas de HD tienen del orden de **Millones de píxeles**. La resolución Full HD son las que típicamente se usan para los monitores de los ordenadores. Por ejemplo, es la resolución que tengo en la pantalla del portátil con el que escribo este cuaderno técnico
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-02-tv-uhd.svg)  
 
 * **Década de los 80**: Monitores PC
 
