@@ -9,6 +9,7 @@
 # Contenido
 * [Introducción](#introducci%C3%B3n)  
 * [Caso de estudio 1: Display de 1x4 LEDs](#caso-de-estudio-1-display-de-1x4-leds)  
+  * [Ejemplo 1: Puesta en marcha: patrón constante](#ejemplo-1-puesta-en-marcha-patr%C3%B3n-constante)  
 
 # Introducción
 
