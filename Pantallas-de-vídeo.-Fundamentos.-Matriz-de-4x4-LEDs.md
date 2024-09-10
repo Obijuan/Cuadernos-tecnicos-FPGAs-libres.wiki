@@ -146,10 +146,10 @@ Lo cargamos y vemos el **resultado**:
 
 Comprobamos que nuestro cutre-display de 4 píxeles funciona. **¡Ya tenemos el display 1x4 listo!**
 
+## Memoria de Vídeo
+
 🚧 TODO
 
-* Conexión de 4 LEDs: Mirar lo que ya había sobre esto en el cuaderno técnico correspondiente
-* Placa: FreeLEDs
 * Problema del Cableado (para justificar comunicación serie). 
 * Problema del Consumo: Para justificar la técnica de 1 pixel cada vez...
   
