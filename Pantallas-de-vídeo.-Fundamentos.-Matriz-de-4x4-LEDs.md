@@ -49,12 +49,14 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/intro-03-pantallas-retro.svg)  
 
-* **Ordenadores retro**
+* **Ordenadores y consolas retro**
 
 | Nombre      | Resolución  | Número de píxeles (aprox) |
 |-------------|-------------|---------------------------|
 | ZX Spectrum | 256 x 192   | 50 mil                    |
 | Atari 2600  | 160 x 190   | 30 mil                    |
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/intro-04-pantallas-retro.svg)
 
 🚧 TODO
 
