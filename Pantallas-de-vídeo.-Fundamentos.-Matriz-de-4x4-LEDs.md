@@ -86,8 +86,8 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 | Placa Microbit                  |  5 x 5      |  25               |
 | Display 7 segmentos             |  ----       |   8               |
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-06-paneles-leds.svg)  
 
-* Matriz leds: 4x4 = 16 Leds
 
 
 # Enlaces
