@@ -159,10 +159,22 @@ En el display 1x4 esto lo hacemos **añadiendo un Biestable D** a cada LED. Tend
 
 La señal `write` es la que se usa para **mostrar nueva información**. Al activarla se **escribe** en la memoria de Video. Y como la salida de la memoria de vídeo está conectada directamente a los LEDs, se muestra la **nueva información** escrita. En el esquema se están usando números constantes, pero en realidad esta información podría venir de **cualquier otra parte del circuito**
 
+## Ejemplo 2: Escritura en memoria de Vídeo
+
+En esta ejemple mostramos otra vez el patrón `1101` en los LEDs, pero **a través de la memoria de vídeo** del display 1x4. Para mostrar información en el display hay que escribirla en su memoria de vídeo asociada
+
+**Inicialmente** la memoria de vídeo está **limpia** (todos los biestables a `0`) por eso todos los LEDs están **apagados**. Al apretar el pulsador `SW1` se activa la señal de `Write` y se escribe el patrón `1101` en la memoria de vídeo (biestables). Los LEDs del display muestran la nueva información
 
 🚧 TODO
 
-*  Esta información que se visualiza está almacenada en la **memoria de vídeo**. En el ejemplo 1 NO hay memoria de vídeo porque lo hemos cableado a valores constantes, y no se puede mostrar nada más. Para poder mostrar más información necesitamos 
+(Circuito)  
+
+Como en este ejemplo la información que escribimos en la memoria de vídeo es siempre la misma, si volvemos a pulsaro `SW1` no ocurrirá nada. Si apretamos reset, le memoria de vídeo vuelve a su estado inicial con todo ceros y se apagan los LEDs
+
+(Video con resultado)  
+
+
+
 * Problema del Cableado (para justificar comunicación serie). 
 * Problema del Consumo: Para justificar la técnica de 1 pixel cada vez...
   
