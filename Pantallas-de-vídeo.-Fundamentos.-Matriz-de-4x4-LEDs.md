@@ -94,6 +94,8 @@ En el siguiente escalón están las pantallas pequeñas, que tienen **millares d
 | Placa Microbit                  |  5 x 5      |  25               |
 | Display 7 segmentos             |  ----       |   8               |
 
+**Los paneles LED** son las pantallas con resoluciones más bajas. **Cada LED es un pixel**. El panel estándar es uno de **32x32** y tiene 1024 LEDs. Se pueden construir pantallas mucho más grandes mediante su unión. Por ejemplo, en la figura vemos una cruz de una farmacia que está compuesta por 5 paneles de 32x32 
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-06-paneles-leds.svg)  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-07-placas-matriz-leds.svg)  
