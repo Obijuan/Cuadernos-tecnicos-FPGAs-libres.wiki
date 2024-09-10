@@ -96,6 +96,12 @@ En el siguiente escalón están las pantallas pequeñas, que tienen **millares d
 
 **Los paneles LED** son las pantallas con resoluciones más bajas. **Cada LED es un pixel**. El panel estándar es uno de **32x32** y tiene 1024 LEDs. Se pueden construir pantallas mucho más grandes mediante su unión. Por ejemplo, en la figura vemos una cruz de una farmacia que está compuesta por 5 paneles de 32x32 
 
+Los letreros luminosos de muchas estaciones también usan paneles LEDs. Por ejemplo en las estaciones de **Renfe Cercanías de Madrid** hay muchos **paneles de información** con capacidad para mostrar  mensajes de **16 caracteres**. Cada carácter se forma mediante una **matriz de 6x8 LEDs**, lo que en total nos da un total de 768 LEDs
+
+Las **luces** de los **semáforos** actualmente también están formadas por LEDs. En este caso la forma es circular, y cada luz tiene una media de 170 LEDs. Ya vamos por el orden de las centenas
+
+
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-06-paneles-leds.svg)  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-07-placas-matriz-leds.svg)  
