@@ -149,8 +149,15 @@ Comprobamos que nuestro cutre-display de 4 píxeles funciona. **¡Ya tenemos el 
 
 ## Memoria de Vídeo
 
+Las pantallas se usan para **mostrar información**. Esta información está dentro del circuito, almacenada en algún lugar. Y en un momento determinado se muestra en la pantalla
+
+En el ejemplo 1 estamos mostrando un patrón constante, que **NO** podemos cambiar. No es realmente un circuito útil. Necesitamos añadir un **elemento de memoria** que se cargue con la información a mostrar en el display. Y al que se le pueda escribir nueva información que modifique la anterior
+
+En el display 1x4 esto lo hacemos **añadiendo un Biestable D** a cada LED. Tendremos por tanto 4 Biestables D. Cada uno de ellos contine la información que se está visualizando en el display. Y en cualquier otro momento se carga con el siguiente valor a mostrar
+
 🚧 TODO
 
+*  Esta información que se visualiza está almacenada en la **memoria de vídeo**. En el ejemplo 1 NO hay memoria de vídeo porque lo hemos cableado a valores constantes, y no se puede mostrar nada más. Para poder mostrar más información necesitamos 
 * Problema del Cableado (para justificar comunicación serie). 
 * Problema del Consumo: Para justificar la técnica de 1 pixel cada vez...
   
