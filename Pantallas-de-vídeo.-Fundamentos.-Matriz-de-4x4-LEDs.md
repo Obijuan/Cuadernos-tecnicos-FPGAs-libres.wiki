@@ -38,16 +38,24 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 | Full HD | 1920 × 1080 | 2 Millones                |
 | HD      | 1280 x 720  | 1 Millón                  |
 
+* **Década de los 80**: Monitores PC
+
+| Nombre  | Resolucion  | Número de píxeles (aprox) |
+|---------|-------------|---------------------------|
+| XGA     | 1024 x 768  | 800 mil                   |
+| SVGA    | 800 x 600   | 500 mil                   |
+| VGA     | 640 x 480   | 300 mil                   |
+| CGA     | 320 x 200   | 64 mil                    |
+
+* **Ordenadores retro**
+
+| Nombre      | Resolucion  | Número de píxeles (aprox) |
+|-------------|-------------|---------------------------|
+| ZX Spectrum | 256 x 192   | 50 mil                    |
+| Atari 2600  | 160 x 190   | 30 mil                    |
 
 🚧 TODO
 
-
-* XGA -> 1024 × 768 -> Casi 800 mill píxeles
-* SVGA -> 800 x 600 -> Casi 500 mil píxeles (Medio millón)
-* VGA -> 640 × 480 -> 300 mil pixeles aprox.
-* CGA -> 320 × 200 -> 64 mil pixeles aprox.
-* ZX Spectrum -> 256 x 192 -> 50 mil pixeles aprox.
-* Atari -> 160 x 190 -> 30 mil pixeles aprox.
 * Mini pantalla OLED (ssh1106) -> 128 x 64 -> 8 mil pixeles aprox.
 * Display LCD 16 caracteres x 2 lines -> 16 * 2 * 7 * 5 = 1120 píxeles
 * Displays Cruz de farmacias -> 16 paneles de 8 x 8 pixeles -> 1024 píxeles
