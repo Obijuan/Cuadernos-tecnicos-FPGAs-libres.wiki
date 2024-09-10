@@ -11,6 +11,7 @@
 * [Caso de estudio 1: Display de 1x4 LEDs](#caso-de-estudio-1-display-de-1x4-leds)  
   * [Ejemplo 1: Puesta en marcha: patrón constante](#ejemplo-1-puesta-en-marcha-patr%C3%B3n-constante)  
   * [Memoria de Vídeo](#memoria-de-v%C3%ADdeo)  
+  * [Ejemplo 2: Escritura en memoria de vídeo](#ejemplo-2-escritura-en-memoria-de-v%C3%ADdeo)  
 
 # Introducción
 
