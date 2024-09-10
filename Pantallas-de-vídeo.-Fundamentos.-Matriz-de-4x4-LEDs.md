@@ -121,10 +121,14 @@ Por ello utilizaremos las **pantallas de LEDs más básicas**, con resoluciones 
 
 # Caso de estudio 1: Display de 1x4 LEDs
 
+Comenzamos por el caso **más sencillo**. Una pantalla formada por **una única línea de 4 LEDs**. Este caso nos servirá para detectar los **problemas**, y endenter los porqués de la **arquitectura de los controladores** de las pantallas, que veremos en los siguientes apartados
 
 🚧 TODO
 
-* Hay que enunciar los problemas: Cableado (para justificar comunicación serie). Consumo: Para justificar la técnica de 1 pixel cada vez...
+* Conexión de 4 LEDs: Mirar lo que ya había sobre esto en el cuaderno técnico correspondiente
+* Placa: FreeLEDs
+* Problema del Cableado (para justificar comunicación serie). 
+* Problema del Consumo: Para justificar la técnica de 1 pixel cada vez...
   
 
 
