@@ -100,9 +100,17 @@ Los letreros luminosos de muchas estaciones también usan paneles LEDs. Por ejem
 
 Las **luces** de los **semáforos** actualmente también están formadas por LEDs. En este caso la forma es circular, y cada luz tiene una media de 170 LEDs. Ya vamos por el orden de las centenas
 
-
+En Algunos **ascensores** hay pantallas que tienen espacio para 2 caracteres de 6x8. El primero se usa para indicar si el ascensor sube o baja, y el segundo para indicar el piso (del 0 al 9). En total tienen 96 LEDs
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-06-paneles-leds.svg)  
+
+Algunas placas incorporan una matriz de LEDs, para aprender a hacer efectos luminosos. La **placa Arduino UNO R4** tiene una matriz de 12x8 LEDs (96 LEDs en total)
+
+Una muy común es la **matriz de 8x8 LEDs**, que tiene 64 LEDs en total. Se puede combinar con otras para hacer pantallas más grandes. Ya vamos por pantallas que tienen **decenas de LEDs**
+
+La **placa IceFUN**, que lleva una FPGA Libre, incorpora una matriz de 8 x 4 LEDs (32 LEDs) para controlarlos mediante un circuito digital. La placa **Microbit BBC** tiene una matriz de 5x5 LEDs
+
+La pantalla con más baja resolución es el **Display de 7 segmentos**, que está formado por 8 LEDS (los 7 segmentos y el punto). En este caso los LEDs de los segmentos en realidad están alargados. Pero son un único LED, y se controlan igual que si fuesen LEDs
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-07-placas-matriz-leds.svg)  
 
