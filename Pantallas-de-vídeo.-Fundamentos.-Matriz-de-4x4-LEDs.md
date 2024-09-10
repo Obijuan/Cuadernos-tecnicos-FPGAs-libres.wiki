@@ -135,11 +135,17 @@ Vamos primero a mostrar el patrón `1101` en los LEDs, es decir, queremos que se
 
 Con esto comprobamos si las conexiones funcionan, y si todo está ok. Este sería el circuito en Icestudio:
 
+🚧 TODO
+
 (circuito)
 
-Nuestro display funciona. Ya tenemos el display 1x4 preparado para
+Lo cargamos. Este es el resultado:
 
-🚧 TODO
+(Foto)  
+
+Comprobamos que nuestro cutre-display de 4 píxeles funciona. **¡Ya tenemos el display 1x4 listo!**
+
+
 
 * Conexión de 4 LEDs: Mirar lo que ya había sobre esto en el cuaderno técnico correspondiente
 * Placa: FreeLEDs
