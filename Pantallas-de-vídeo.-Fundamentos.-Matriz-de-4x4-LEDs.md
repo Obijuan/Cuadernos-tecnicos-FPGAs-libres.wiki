@@ -124,10 +124,8 @@ Por ello utilizaremos las **pantallas de LEDs más básicas**, con resoluciones 
 
 🚧 TODO
 
-* ¿Cómo llamar al siguiente apartado?
-  * Hay que enunciar los problemas: Cableado (para justificar comunicación serie). Consumo: Para justificar la técnica de 1 pixel cada vez...
-  * Est
-  * Caso de Estudio
+* Hay que enunciar los problemas: Cableado (para justificar comunicación serie). Consumo: Para justificar la técnica de 1 pixel cada vez...
+  
 
 
 # Enlaces
