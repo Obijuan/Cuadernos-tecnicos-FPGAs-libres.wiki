@@ -47,6 +47,8 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 | VGA     | 640 x 480   | 300 mil                   |
 | CGA     | 320 x 200   | 64 mil                    |
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/intro-03-pantallas-retro.svg)  
+
 * **Ordenadores retro**
 
 | Nombre      | Resolución  | Número de píxeles (aprox) |
