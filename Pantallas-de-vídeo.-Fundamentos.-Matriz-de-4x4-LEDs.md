@@ -129,6 +129,8 @@ Para implementar los **4 píxeles** de nuestro cutre-display utilizamos **4 LEDs
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Caso-1-Disp1x4-01-APLED.svg)  
 
+## Ejemplo 1: Puesta en marcha. Patrón constante
+
 Vamos primero a mostrar el patrón `1101` en los LEDs, es decir, queremos que se enciendan los dos de la izquierda (D7 y D6), y el de la derecha (D4). Esto es muy fácil. Basta con hacer un circuito conectando directamente los bits `0` ó  `1` al LED que corresponda. Este sería el esquema:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Caso-1-Disp1x4-02-esquema1.svg)  
