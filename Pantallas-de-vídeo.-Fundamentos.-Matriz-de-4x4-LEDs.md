@@ -64,6 +64,8 @@ Previamente a la alta definición, las pantallas tenían resoluciones estándare
 | ZX Spectrum | 256 x 192   | 50 mil                    |
 | Atari 2600  | 160 x 190   | 30 mil                    |
 
+Muchos ordenadores de 8 bits de finales de los 70 y principios de los 80 tienen en torno a la **Decena de millares de píxeles**. Como son resoluciones bajas, se pueden ver perfectamente los píxeles
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/intro-04-pantallas-retro.svg)
 
 * **Pantallas pequeñas**
@@ -72,6 +74,8 @@ Previamente a la alta definición, las pantallas tenían resoluciones estándare
 |------------------------------|-------------|----------------------------|
 | Pantalla OLED SSH1106        | 128 x 64    |  8000                      |
 | Pantalla LCD 16x2 caracteres | 80 x 14     |  1000                      |
+
+En el siguiente escalón están las pantallas pequeñas, que tienen **millares de pixeles**. Las **pantallas OLED** son muy pequeñas en tamaño, y típicamente tienen una resolución de 128 x 64.  Las **pantallas LCD de caracteres** son más antiguas. Tienen espacio para dos filas de 16 caracteres. Cada carácter es de 5x7 píxeles
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-05-pantallas-pequenas.svg)  
 
