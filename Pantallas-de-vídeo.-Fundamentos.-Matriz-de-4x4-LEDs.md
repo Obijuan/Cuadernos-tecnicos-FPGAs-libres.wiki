@@ -26,21 +26,21 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 
 * **Ultra Alta definición** (UHD)
 
-| Nombre | Resolucion   | Número de píxeles (aprox) |
+| Nombre | Resolución   | Número de píxeles (aprox) |
 |--------|--------------|---------------------------|
 |  8K    |  8192 x 4320 | 35 Millones               |
 |  4K    |  4096 × 3112 | 12 Millones               |
 
 * **Alta definición** (HD)
 
-| Nombre  | Resolucion  | Número de píxeles (aprox) |
+| Nombre  | Resolución  | Número de píxeles (aprox) |
 |---------|-------------|---------------------------|
 | Full HD | 1920 × 1080 | 2 Millones                |
 | HD      | 1280 x 720  | 1 Millón                  |
 
 * **Década de los 80**: Monitores PC
 
-| Nombre  | Resolucion  | Número de píxeles (aprox) |
+| Nombre  | Resolución  | Número de píxeles (aprox) |
 |---------|-------------|---------------------------|
 | XGA     | 1024 x 768  | 800 mil                   |
 | SVGA    | 800 x 600   | 500 mil                   |
@@ -49,7 +49,7 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 
 * **Ordenadores retro**
 
-| Nombre      | Resolucion  | Número de píxeles (aprox) |
+| Nombre      | Resolución  | Número de píxeles (aprox) |
 |-------------|-------------|---------------------------|
 | ZX Spectrum | 256 x 192   | 50 mil                    |
 | Atari 2600  | 160 x 190   | 30 mil                    |
