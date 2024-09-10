@@ -38,6 +38,8 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 | Full HD | 1920 × 1080 | 2 Millones                |
 | HD      | 1280 x 720  | 1 Millón                  |
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-02-monitor-lcd-hd.svg)  
+
 * **Década de los 80**: Monitores PC
 
 | Nombre  | Resolución  | Número de píxeles (aprox) |
