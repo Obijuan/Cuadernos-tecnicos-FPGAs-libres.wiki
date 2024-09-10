@@ -157,7 +157,7 @@ En el display 1x4 esto lo hacemos **añadiendo un Biestable D** a cada LED. Tend
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Caso-1-Disp1x4-05-mem-video-esquema.svg)  
 
-La señal `write` es la que se usa para **mostrar nueva información**. Se escribe en la memoria de Video, que está conectada directamente a los LEDs, y se muestra la información. En el esquema se están usando números constantes, pero en realidad esta información a mostrar podría venir de cualquier otra parte del circuito
+La señal `write` es la que se usa para **mostrar nueva información**. Al activarla se **escribe** en la memoria de Video. Y como la salida de la memoria de vídeo está conectada directamente a los LEDs, se muestra la **nueva información** escrita. En el esquema se están usando números constantes, pero en realidad esta información podría venir de **cualquier otra parte del circuito**
 
 
 🚧 TODO
