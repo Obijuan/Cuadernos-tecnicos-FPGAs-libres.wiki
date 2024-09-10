@@ -8,6 +8,7 @@
 
 # Contenido
 * [Introducción](#introducci%C3%B3n)  
+* [Caso de estudio 1: Display de 1x4 LEDs](#caso-de-estudio-1-display-de-1x4-leds)  
 
 # Introducción
 
