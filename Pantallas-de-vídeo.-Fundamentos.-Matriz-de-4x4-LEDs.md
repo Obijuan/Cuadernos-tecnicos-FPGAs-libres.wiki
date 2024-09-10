@@ -69,8 +69,6 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-05-pantallas-pequenas.svg)  
 
-🚧 TODO
-
 * Paneles de LEDs
 
 | Nombre                          | Resolución  | Número de píxeles |
@@ -88,7 +86,7 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-06-paneles-leds.svg)  
 
-
+🚧 TODO
 
 # Enlaces
 
