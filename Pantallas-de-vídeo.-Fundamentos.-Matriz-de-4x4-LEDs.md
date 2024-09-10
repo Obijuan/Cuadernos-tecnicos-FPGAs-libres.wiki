@@ -58,10 +58,15 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/intro-04-pantallas-retro.svg)
 
+* **Pantallas pequeñas**
+
+| Nombre                       | Resolución  | Número de píxeles (aprox.) |
+|------------------------------|-------------|----------------------------|
+| Pantalla OLED SSH1106        | 128 x 64    |  8000                      |
+| Pantalla LCD 16x2 caracteres | 80 x 14     |  1000                      |
+
 🚧 TODO
 
-* Mini pantalla OLED (ssh1106) -> 128 x 64 -> 8 mil pixeles aprox.
-* Display LCD 16 caracteres x 2 lines -> 16 * 2 * 7 * 5 = 1120 píxeles
 * Displays Cruz de farmacias -> 16 paneles de 8 x 8 pixeles -> 1024 píxeles
 * Panel leds 32 x 32 -> 1024 píxeles
 * Paneles cercanias -> 16 (Car) * 6 (ancho) * 8 (alto) =  768 leds
