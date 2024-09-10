@@ -136,13 +136,13 @@ Vamos primero a mostrar el patrón `1101` en los LEDs, es decir, queremos que se
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Caso-1-Disp1x4-02-esquema1.svg)  
 
-Con esto comprobamos si las conexiones funcionan, y si todo está ok. Este sería el circuito en Icestudio:
+Con esto comprobamos si las conexiones funcionan. Este sería el circuito en Icestudio:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Caso-1-Disp1x4-03-Ej1-cto.png)  
+
+Lo cargamos y vemos el **resultado**:
 
 🚧 TODO
-
-(circuito)
-
-Lo cargamos. Este es el resultado:
 
 (Foto)  
 
