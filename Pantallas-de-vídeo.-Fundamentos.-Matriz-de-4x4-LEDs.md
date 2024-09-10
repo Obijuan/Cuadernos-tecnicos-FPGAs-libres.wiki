@@ -53,6 +53,8 @@ Las pantallas de HD tienen del orden de **Millones de píxeles**. La resolución
 | VGA     | 640 x 480   | 300 mil                   |
 | CGA     | 320 x 200   | 64 mil                    |
 
+Previamente a la alta definición, las pantallas tenían resoluciones estándares del orden del **centenar de millón de pixeles**. La VGA (640x480) era una de las más extendidas. A principios de los 80, con la llegada del IBM PC, la resolución era de 320 x 200. Había monitores en color (CGA) y otros en monocromo, que típicamente eran de color verde
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/intro-03-pantallas-retro.svg)  
 
 * **Ordenadores y consolas retro**
