@@ -24,9 +24,17 @@ Las **pantallas en color** tienen los 3 píxeles básicos de color agrupados: ro
 
 Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imágenes se mostrarán más definidas. Encontramos pantallas con **resoluciones** desde unos **pocos píxeles** hasta **millones de ellos**
 
+* **Ultra Alta definición** (UHD)
+
+| Nombre | Resolucion   | Número de píxeles (aprox) |
+|--------|--------------|---------------------------|
+|  8K    |  8192 x 4320 | 35 Millones               |
+|  4K    |  4096 × 3112 | 12 Millones               |
+
+
+
 🚧 TODO
 
-* 8K -> 8192 x 4320 -> 35 Millones de píxeles aprox.
 * 4K -> 4096 × 3112 -> 12 Millones de píxeles aprox.
 * Full HD -> 1920 × 1080 -> 2 Millones de píxeles
 * HD -> 1280 × 720 -> Casi 1 Millón de píxeles
