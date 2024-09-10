@@ -69,8 +69,14 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 
 🚧 TODO
 
-* Displays Cruz de farmacias -> 16 paneles de 8 x 8 pixeles -> 1024 píxeles
-* Panel leds 32 x 32 -> 1024 píxeles
+* Paneles de LEDs
+
+| Nombre                          | Resolución  | Número de píxeles |
+|---------------------------------|-------------|-------------------|
+| Panel de 32 x 32 LEDs           |  32 x 32    |  1024             |
+| Pantalla en Cruz para Farmacias |  32 x 32    |  1024             |
+
+
 * Paneles cercanias -> 16 (Car) * 6 (ancho) * 8 (alto) =  768 leds
 * Circulo de los semáforos: 171 leds
 * Display ascensores: 2 * 6 * 8 = 96 LEDs
