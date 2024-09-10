@@ -84,3 +84,4 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 * [1]: Display mecánico. [Designed by macrovector / Freepik](http://www.freepik.com)  
 * Wikipedia: Resolución de pantalla: https://es.wikipedia.org/wiki/Resoluci%C3%B3n_de_pantalla  
 * Imagen IBM PC Monocromo. CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=51833
+* Imagen IBM PC-XT: Museo de informática UCM: https://www.fdi.ucm.es/migs/catalogo/ibm_pc_xt/
