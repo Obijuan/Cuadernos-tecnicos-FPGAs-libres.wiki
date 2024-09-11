@@ -181,7 +181,15 @@ Con esto ya tenemos implementando un *mini-controlador* para nuestro *cutre-disp
 
 ## Analizando el controlador del display 1x4
 
+El controlador que hemos diseñado tiene **dos propiedades** con gran repercusión:
+
+1. La **conexión** entre la memoria de vídeo y la pantalla es en **PARALELO**. Se utiliza un cable para cada LED
+
+(dibujo)  
+
 🚧 TODO
+
+2. **El consumo es proporcional** al número de LEDs. A más LEDs, mayor consumo
 
 
 * Problema del Cableado (para justificar comunicación serie). 
