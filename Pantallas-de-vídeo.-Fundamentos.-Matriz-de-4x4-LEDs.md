@@ -185,11 +185,11 @@ El controlador que hemos diseñado tiene **dos propiedades** con gran repercusi�
 
 1. La **conexión** entre la memoria de vídeo y la pantalla es en **PARALELO**. Se utiliza un cable para cada LED
 
-(dibujo)  
-
-🚧 TODO
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Caso-1-Disp1x4-07-analisis.svg)  
 
 2. **El consumo es proporcional** al número de LEDs. A más LEDs, mayor consumo
+
+🚧 TODO
 
 
 * Problema del Cableado (para justificar comunicación serie). 
