@@ -166,9 +166,13 @@ En esta ejemplo mostramos otra vez el patrón `1101` en los LEDs, pero **a trav�
 
 **Inicialmente** la memoria de vídeo está **limpia** (todos los biestables a `0`) por eso todos los LEDs están **apagados**. Al apretar el pulsador `SW1` se activa la señal de `Write` y se escribe el patrón `1101` en la memoria de vídeo (biestables). Los LEDs del display muestran la nueva información
 
-🚧 TODO
+Este es el **circuito en Icestudio**:
 
 (Circuito)  
+
+🚧 TODO
+
+
 
 Como en este ejemplo la información que escribimos en la memoria de vídeo es siempre la misma, si volvemos a pulsaro `SW1` no ocurrirá nada. Si apretamos reset, le memoria de vídeo vuelve a su estado inicial con todo ceros y se apagan los LEDs
 
