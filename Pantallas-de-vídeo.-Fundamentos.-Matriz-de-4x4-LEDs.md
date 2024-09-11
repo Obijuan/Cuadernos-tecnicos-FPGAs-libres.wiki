@@ -12,6 +12,7 @@
   * [Ejemplo 1: Puesta en marcha: patrón constante](#ejemplo-1-puesta-en-marcha-patr%C3%B3n-constante)  
   * [Memoria de Vídeo](#memoria-de-v%C3%ADdeo)  
   * [Ejemplo 2: Escritura en memoria de vídeo](#ejemplo-2-escritura-en-memoria-de-v%C3%ADdeo)  
+  * [Analizando el controlador del Display 1x4](#analizando-el-controlador-del-display-1x4)  
 
 # Introducción
 
