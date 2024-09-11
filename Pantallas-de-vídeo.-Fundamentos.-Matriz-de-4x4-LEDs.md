@@ -174,12 +174,14 @@ Como en este ejemplo la información que escribimos en la memoria de vídeo es s
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+[![Click to see the youtube video](http://img.youtube.com/vi/BtOd1p-FM7U/0.jpg)](https://www.youtube.com/watch?v=BtOd1p-FM7U)   
+
+Con esto ya tenemos implementando un *mini-controlador* para nuestro *cutre-display* de 4 píxeles. Fácil, ¿No?
+
+## Analizando el controlador del display 1x4
 
 🚧 TODO
 
-
-Con esto ya tenemos implementando un mini-controaldor, que escribe en el cutre-display. Fácil, no?
 
 * Problema del Cableado (para justificar comunicación serie). 
 * Problema del Consumo: Para justificar la técnica de 1 pixel cada vez...
