@@ -249,6 +249,8 @@ En realidad **sólo hay un único punto de luz**, moviéndose rápidamente. Nues
 
 ¿**Cuánto de rápido** hay que mover el puntero para que aparezca esta **ilusión óptica**? Esto es algo que se puede cuantizar. Y lo haremos experimentalmente en los siguientes apartados
 
+Esta ilusión óptica es la que usaremos para **solucionar** los dos problemas que tenemos 😎
+
 
 🚧 TODO
 
