@@ -234,7 +234,7 @@ Sin embargo si nos vamos ahora a HD, el **cable gordo** tiene en su interior **�
 
 # Ilusiones ópticas
 
-Nuestro sistema visual es muy complejo. Lo que percibimos no sólo depende de los ojos, sino también del cerebro y de cómo lo interpreta. Debido a eso, **NO percibimos la realidad** exactamente como es. Construimos una realidad diferente, **distorsionada**
+Nuestro **sistema visual** es muy complejo. Lo que percibimos no sólo depende de los ojos, sino también del cerebro y de cómo lo interpreta. Debido a eso, **NO percibimos la realidad** exactamente como es. Construimos una realidad diferente, **distorsionada**
 
 Una de estas ilusiones es la de **Percibir objetos que NO están presentes**
 
