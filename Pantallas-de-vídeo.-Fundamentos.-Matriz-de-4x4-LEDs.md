@@ -187,6 +187,10 @@ El controlador que hemos diseñado tiene **dos propiedades** con gran repercusi�
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Caso-1-Disp1x4-07-analisis.svg)  
 
+El sistema está formado por dos partes. Una es el **controlador de vídeo**, que de momento sólo incluye la **memoria de vídeo**. Y la otra es la **pantalla física**. Para **unir** ambas partes necesitamos tirar **4 cables**. En nuestro ejemplos estos 4 cables son los que van de la **Alhambra-II** hacia la **placa AP-LED8**. Están implementados en los **conectores D7-D4**
+
+(Foto)  
+
 2. **El consumo es proporcional** al número de LEDs. A más LEDs, mayor consumo
 
 🚧 TODO
