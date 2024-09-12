@@ -17,7 +17,8 @@
     * [Problema de consumo](#problema-de-consumo)  
     * [Problema del cable de conexión](#problema-del-cable-de-conexi%C3%B3n)  
 * [Ilusiones ópticas](#ilusiones-%C3%B3pticas)  
-  * [Moviendo un punto por los LEDs](#moviendo-un-punto-por-los-leds)  
+  * [Simulando el puntero láser](#simulando-el-puntero-l%C3%A1ser)  
+
 
 # Introducción
 
