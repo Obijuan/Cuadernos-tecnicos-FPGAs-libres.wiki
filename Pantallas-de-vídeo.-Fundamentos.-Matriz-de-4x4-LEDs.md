@@ -220,7 +220,7 @@ Supongamos que lo queremos usar para **visualizar información** en una pantalla
 
 Si ahora usamos una **pantalla HD**, con resolución de **1280 x 720 LEDs**, tenemos casi ¡un millón de LEDs!. **¡¡El consumo se multiplica por 1 millón!!**. No es viable este controlador. No escala. **Hay que buscar otra arquitectura que escale mejor**
 
-### Problema del cable
+### Problema del cable de conexión
 
 PERO tenemos otro problema. Uno más trivial: El **cable de conexión** entre el **controlador** y **la pantalla**. Si queremos usar la pantalla de 32x32 LEDs, ¡Tendríamos que tirar 1000 cables!. El cable de conexión tendría en su interior 1000 cables, uno para cada LED. Sería un **cable gordo** que tendría una sección de aproximadamente **3cm**. Es gordo, pero todavía es abordable
 
