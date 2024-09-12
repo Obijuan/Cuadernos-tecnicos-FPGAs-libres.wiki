@@ -17,6 +17,7 @@
     * [Problema de consumo](#problema-de-consumo)  
     * [Problema del cable de conexión](#problema-del-cable-de-conexi%C3%B3n)  
 * [Ilusiones ópticas](#ilusiones-%C3%B3pticas)  
+* [Imagen rasterizada y refresco](#imagen-rasterizada-y-refresco)  
 
 # Introducción
 
