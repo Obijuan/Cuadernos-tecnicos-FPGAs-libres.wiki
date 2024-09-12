@@ -1,6 +1,6 @@
 # Ideas previas para CT20: Fundamentos de vídeo. Matrices de 4x4 LEDs
 
-* Fundamentos de video: Raster, refresco, memoria de video
+* Fundamentos de video: Raster, refresco
 * Utilizar el sistema unario para la implementación del raster
 * Circuito aplicación último: Pintar leds con pulsadores: pintar/borrar pixeles manualmente
 * Si matriz de 5x3, se pueden pintar números... tal vez se pueda mostrar... Concepto de memoria ROM de caracteres
@@ -25,7 +25,6 @@
 # Contenido
 ## Display 1x4
 
-* Directo
 * Rasterizado: Señal de vídeo
 
 ## Matrix 2x2
@@ -52,15 +51,9 @@
 
 # Introducción
 
-* Comentar primero el efecto "persistencia retina humana" -> Persistencia retiniana -> Persistencia de la visión
-* Ilusión óptica: Persistencia de la visión -> Fenómeno persistencia de la visión. 
 * Si algo transita con la suficiente velocidad, dejamos de percibir esa transición. A partir de 50Hz ya no percibimos la transición
 
 # Display 1x4
-
-Empezamos por un display extremadamente simplificado. Sólo tiene 4 píxeles, que además están en posición horiozontal. Sería una especie de "cutre" pantalla de 4 píxeles de resolución
-
-Para mostrar información en estos LEDs, necesitamos un elemento que almacene la información que se está visualizando. Es lo que llamamos la memoria de vídeo. Para nuestro cutre-display 1x4 la memoria de vídeo es un registro de 4 bits. Cada bit determina el estado de un pixel
 
 En este ejemplo se simula la visualización de un dato. Este dato se ha calculado previamente por otro circuito. Nosotros simularemos esto introduciendo este dato directamente como una constante. En un momento determinado queremos visualizar esta información. Lo simulamos con el pulsador `SW1`. Al apretarlo, se escribe el dato `1101` en nuestra memoria de vídeo (el registros) y se muestra el resultado en los LEDs
 
