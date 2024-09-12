@@ -288,14 +288,14 @@ Usamos **codificación one-hot**, por lo que **sólo habrá un LED encendido** e
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+[![Click to see the youtube video](http://img.youtube.com/vi/uKosKsNAG9k/0.jpg)](https://www.youtube.com/watch?v=uKosKsNAG9k)   
 
+Ya tenemos nuestro **puntero láser** simulado, a baja velocidad: es un punto rojo que se mueve. Ahora llega el momento de hacer experimentos para ver qué es lo que pasa...
 
+## xxxxxx
 
 🚧 TODO
 
-
-* Pero primero hay que hacer un circuito para mover la párticulo (Y ya lo sabemos hacer el CT anterior... sistema unario!)
 
 # Imagen rasterizada y refresco
 
