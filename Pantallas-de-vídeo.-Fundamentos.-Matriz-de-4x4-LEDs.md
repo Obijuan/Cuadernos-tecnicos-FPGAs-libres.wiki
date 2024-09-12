@@ -293,9 +293,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 Ya tenemos nuestro **puntero láser** simulado, a baja velocidad: es un punto rojo que se mueve. Ahora llega el momento de hacer experimentos para ver qué es lo que pasa...
 
-🚧 TODO
-
 ## Parámetros del movimiento
+
+🚧 TODO
 
 * Dibujo de los 4 leds en círculo... es una partícula que da vueltas
 * Tiempo que tarda en dar una vuelta completa: Tiempo de vuelta
