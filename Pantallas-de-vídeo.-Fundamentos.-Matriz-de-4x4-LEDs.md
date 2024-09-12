@@ -269,12 +269,12 @@ Si movemos el puntero láser **lentamente**, veremos el punto completo. El movim
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-04-laser.gif)  
 
-🚧 TODO
+Ahora sustituimos los **puntos de luz reflejada** del puntero láser por los LEDs, y simulamos el movimiento del punto, encendiendo y apagando los LEDs, como vemos en esta animación
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-05-laser.gif)  
 
 
-
+🚧 TODO
 
 
 * Pero primero hay que hacer un circuito para mover la párticulo (Y ya lo sabemos hacer el CT anterior... sistema unario!)
