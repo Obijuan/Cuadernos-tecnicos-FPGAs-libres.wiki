@@ -252,7 +252,7 @@ En realidad **sólo hay un único punto de luz**, moviéndose rápidamente. Nues
 
 Esta ilusión óptica es la que usaremos para **solucionar** los dos problemas que tenemos 😎
 
-## Moviendo un punto por los LEDs
+## Simulando el puntero láser
 
 🚧 TODO
 
