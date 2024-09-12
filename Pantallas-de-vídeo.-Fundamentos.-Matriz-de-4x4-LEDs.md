@@ -265,9 +265,11 @@ Si no hubiese reflejo, no veríamos el punto.  Este **punto de reflejo de la luz
 
 Si con este **punto reflejado** se produce la **ilusión óptica** al moverlo rápidamente, es razonable pensar que ocurrirá lo mismo con el LED. Vamos a probarlo
 
-Si movemos el puntero láser **lentamente**, veremos el punto completo. El movimiento que hacemos con la mano es continuo, por lo que el punto se mueve también de forma continua. Pero vamos a suponer que se mueve de forma **discreta**, saltando de una posición fija a la siguiente
+Si movemos el puntero láser **lentamente**, veremos el punto completo. El movimiento que hacemos con la mano es continuo, por lo que el punto se mueve también de forma continua. Pero vamos a suponer que se mueve de forma **discreta**, saltando de una posición fija a la siguiente. En total tenemos 4 posiciones, numeradas de la 0 a la 3
 
-(Animación)...
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-04-laser.gif)  
+
+
 
 🚧 TODO
 
