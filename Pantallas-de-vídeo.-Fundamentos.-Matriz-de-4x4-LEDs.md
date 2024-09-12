@@ -189,6 +189,8 @@ El controlador que hemos diseñado tiene **dos propiedades** con gran repercusi�
 
 El sistema está formado por dos partes. Una es el **controlador de vídeo**, que de momento sólo incluye la **memoria de vídeo**. Y la otra es la **pantalla física**. Para **unir** ambas partes necesitamos tirar **4 cables**. En nuestro ejemplos estos 4 cables son los que van de la **Alhambra-II** hacia la **placa AP-LED8**. Están implementados en los **conectores D7-D4**
 
+Si esta **pantalla 1x4** la queremos llevar a más distancia, habría que **unir** ambas partes con los **4 cables de datos** más **1 de GND**
+
 (Foto)  
 
 2. **El consumo es proporcional** al número de LEDs. A más LEDs, mayor consumo
