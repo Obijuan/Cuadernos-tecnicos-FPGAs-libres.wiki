@@ -247,7 +247,7 @@ Esa misma **ilusión** nos ocurre a los **humanos**, sin necesidad de usar una c
 
 En realidad **sólo hay un único punto de luz**, moviéndose rápidamente. Nuestro sistema visual **NOS ESTA ENGAÑANDO**
 
-¿Cuánto de rápido hay que mover el puntero para que aparezca esta **ilusión óptica**? Esto es algo que se puede cuantizar. Y lo haremos experimentalmente en los siguientes apartados
+¿**Cuánto de rápido** hay que mover el puntero para que aparezca esta **ilusión óptica**? Esto es algo que se puede cuantizar. Y lo haremos experimentalmente en los siguientes apartados
 
 
 🚧 TODO
