@@ -241,6 +241,7 @@ Una de estas ilusiones es la de **Percibir objetos que NO están presentes**. Su
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-01-light-painting.png)  
 (Fuente: [Robert Knapp, Wikipedia](https://commons.wikimedia.org/w/index.php?curid=11862559))
 
+Esa misma ilusión nos ocurre a los humanos, sin necesidad de usar una cámara de fotos. Basta con que tengas un puntero láser y lo apuntes contra una pared clara y lisa. Si mueves el puntero lentamente, lo que vemos es **un punto** de luz, en movimiento. Pero si ahora lo empiezas a mover rápidamente en círculos, percibirás la **circunferencia completa**, como si de verdad existiese ese "halo". n realidad sólo hay un único punto de luz, moviéndose rápidamente. Nuestro sistema visual NOS ESTA ENGAÑANDO
 
 
 
@@ -251,7 +252,7 @@ Una de estas ilusiones es la de **Percibir objetos que NO están presentes**. Su
 
 Si un punto de luz se mueve despacio, lo percibimos como un punto aislado en movimiento. Por ejemplo cuando usamos un puntero láser. Si lo apuntas contra una pared blanca y lista, y lo mueves despacio, se ve perfectamente el punto
 
-Si ahora por el contrario lo mueves muy rápido, haciendo círculos o elipses, no vemos el punto, vemos el círculo completo, como si de verdad existiene un halo. Pero nuestro sistema visual NOS ESTA ENGAÑANDO. En realidad sólo hay un único punto de luz, moviéndose rápidamente
+Si ahora por el contrario lo mueves muy rápido, haciendo círculos o elipses, no vemos el punto, vemos el círculo completo, como si de verdad existiene un halo. Pero nuestro sistema visual NOS ESTA ENGAÑANDO. E
 
 
 
