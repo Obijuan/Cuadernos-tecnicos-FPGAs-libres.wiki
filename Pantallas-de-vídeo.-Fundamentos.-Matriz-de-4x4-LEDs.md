@@ -210,7 +210,7 @@ Si encendemos **3 LEDs**, el consumo es de **3 uc**. El **caso peor**, el de may
 
 El **controlador** para la pantalla 1x4 **funciona**. Es muy básico, pero con esta arquitectura podríamos sacar por esa pantalla cualquier cosa: **información fija** o **animaciones**
 
-Sin embargo, si lo queremos usar para controlar pantallas con **mayor resolución**, aparecen **Problemas de escalado**. Vamos a analizar los dos problemas principales: el **consumo** y **el cable de conexión**
+Sin embargo, si lo queremos usar para controlar pantallas con **mayor resolución**, aparecen **Problemas de escalado**. Vamos a analizar los dos problemas principales: el **consumo** y **el cable de conexión**. Debido a estos problemas, hay que elegir **otra arquitectura para los controladores de vídeo**
 
 ### Problema de consumo
 
@@ -218,22 +218,19 @@ En los **controladores paralelos** hemos visto que **el consumo aumenta proporci
 
 Supongamos que lo queremos usar para **visualizar información** en una pantalla con **resolución** de **32 x 32 LEDs**. En total tiene **1024 LEDs**. Su consumo, en el caso peor cuando TODOS los LEDs están encendidos, es de **1024 uc**. Aproximadamente **¡¡¡1000 veces más de consumo que la pantalla 1x4!!!!**. Como los LEDs consumen muy poco, aunque se multiplique por mil todavía el consumo podría ser aceptable... 
 
-Si ahora usamos una pantalla HD, con resolución de **1280 x 720 LEDs**, tenemos casi ¡un millón de LEDs!. **¡¡El consumo se multiplica por 1 millón!!**. Y si nos vamos a resoluciones superiores
+Si ahora usamos una **pantalla HD**, con resolución de **1280 x 720 LEDs**, tenemos casi ¡un millón de LEDs!. **¡¡El consumo se multiplica por 1 millón!!**. No es viable este controlador. No escala. **Hay que buscar otra arquitectura que escale mejor**
+
+### Problema del cable
+
+PERO tenemos otro problema. Uno más trivial: El **cable de conexión** entre el **controlador** y **la pantalla**. Si queremos usar la pantalla de 32x32 LEDs, ¡Tendríamos que tirar 1000 cables!. El cable de conexión tendría en su interior 1000 cables, uno para cada LED. Sería un **cable gordo** que tendría una sección de aproximadamente **3cm**. Es gordo, pero todavía es abordable
+
+Sin embargo si nos vamos ahora a HD, el **cable gordo** tiene en su interior **¡¡casi 1 millón de cables!!**. Tendría un diámetro de aproxamente **¡¡¡1 metro!!!**. Esto es **Inviable**
 
 🚧 TODO
-
-
-Sin embargo...  si ahora queremos controlador una pantalla de **muchísima más resolución**, digamos de **1280 x 720 LEDs** (HD), 
-
-Vemos que tenemos un **problema de ESCALADO**. Para pantallas de poquitos LEDs, este **controlador paralelo** es válido. Sin embargo NO nos sirve para pantallas de mayores resoluciones 
-
-🚧 TODO
-
 
 * Problema del Cableado (para justificar comunicación serie). 
 * Problema del Consumo: Para justificar la técnica de 1 pixel cada vez...
   
-
 
 # Enlaces
 
