@@ -255,13 +255,19 @@ Esta ilusión óptica es la que usaremos para **solucionar** los dos problemas q
 
 ## Simulando el puntero láser
 
-Vamos a **simular el puntero láser**, para provocar la **aparición de la ilusión óptica**, y poder estudiarla.
+Vamos a **simular el puntero láser**, para provocar la **aparición de la ilusión óptica**, y poder estudiarla
+
+Al apretar el botón del puntero láser, se envía el **rayo incidente** que **impacta** en un **punto de la pared**. La Luz se **refleja** en la pared en las diferentes direcciones. Es esta **luz reflejada** la que nos permite **ver** el punto en la pared
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-03-laser.svg)  
+
+Si no hubiese reflejo, no veríamos el punto.  Este **punto de reflejo de la luz** es el que vamos a **modelar con un LED**. Al fin y al cabo ambos son **Emisores de luz**. Uno debido a los **reflejos**. El otro por **emisión directa**
 
 🚧 TODO
 
 
 
-* Vamos a provocar la aparición de la ilusión óptica... Si con un punto proveniente de un puntero láser provocamos esta ilusión óptima... ¿Podremos hacerlo moviendo la luz por los LEDs de la pantalla 1x4? Vamos a intentar reproducirlo... Pero primero hay que hacer un circuito para mover la párticulo (Y ya lo sabemos hacer el CT anterior... sistema unario!)
+* Si con un punto proveniente de un puntero láser provocamos esta ilusión óptima... ¿Podremos hacerlo moviendo la luz por los LEDs de la pantalla 1x4? Vamos a intentar reproducirlo... Pero primero hay que hacer un circuito para mover la párticulo (Y ya lo sabemos hacer el CT anterior... sistema unario!)
 
 # Imagen rasterizada y refresco
 
