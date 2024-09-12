@@ -263,11 +263,17 @@ Al apretar el botón del puntero láser, se envía el **rayo incidente** que **i
 
 Si no hubiese reflejo, no veríamos el punto.  Este **punto de reflejo de la luz** es el que vamos a **modelar con un LED**. Al fin y al cabo ambos son **Emisores de luz**. Uno debido a los **reflejos**. El otro por **emisión directa**
 
+Si con este **punto reflejado** se produce la **ilusión óptica** al moverlo rápidamente, es razonable pensar que ocurrirá lo mismo con el LED. Vamos a probarlo
+
+Si movemos el puntero láser **lentamente**, veremos el punto completo. El movimiento que hacemos con la mano es continuo, por lo que el punto se mueve también de forma continua. Pero vamos a suponer que se mueve de forma **discreta**, saltando de una posición fija a la siguiente
+
+(Animación)...
+
 🚧 TODO
 
 
 
-* Si con un punto proveniente de un puntero láser provocamos esta ilusión óptima... ¿Podremos hacerlo moviendo la luz por los LEDs de la pantalla 1x4? Vamos a intentar reproducirlo... Pero primero hay que hacer un circuito para mover la párticulo (Y ya lo sabemos hacer el CT anterior... sistema unario!)
+* Pero primero hay que hacer un circuito para mover la párticulo (Y ya lo sabemos hacer el CT anterior... sistema unario!)
 
 # Imagen rasterizada y refresco
 
