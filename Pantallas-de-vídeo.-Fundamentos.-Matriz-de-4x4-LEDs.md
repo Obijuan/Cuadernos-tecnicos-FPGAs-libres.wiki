@@ -278,6 +278,14 @@ Ahora sustituimos los **puntos de luz reflejada** del puntero láser por los LED
 
 ## Ejemplo 3: Un LED en movimiento
 
+Ya sabemos cómo hacer un circuito como ese. De hecho ya lo hemos hecho en el [Cuaderno técnico 18: Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario), al implementar contadores cíclicos one-hot
+
+Para lograr ese movimiento sólo hay que conectar **4 Biestables D en serie**, y realizar un **bucle espacial** entre el último y el primero. Utilizamos un **Corazón** para actualizar los LEDs a una frecuencia baja. Por ejemplo **1Hz**
+
+Usamos **codificación one-hot**, por lo que **sólo habrá un LED encendido** en cada momento. Este es el **circuito en Icestudio**:
+
+(Circuito)  
+
 
 
 🚧 TODO
