@@ -214,11 +214,16 @@ Sin embargo, si lo queremos usar para controlar pantallas con **mayor resolució
 
 ### Problema de consumo
 
+En los **controladores paralelos** hemos visto que **el consumo aumenta proporcionalmente al número de LEDs**
+
+Supongamos que lo queremos usar para **visualizar información** en una pantalla con **resolución** de **32 x 32 LEDs**. En total tiene **1024 LEDs**. Su consumo, en el caso peor cuando TODOS los LEDs están encendidos, es de **1024 uc**. Aproximadamente **¡¡¡1000 veces más de consumo que la pantalla 1x4!!!!**. Como los LEDs consumen muy poco, aunque se multiplique por mil todavía el consumo podría ser aceptable... 
+
+Si ahora usamos una pantalla HD, con resolución de **1280 x 720 LEDs**, tenemos casi ¡un millón de LEDs!. **¡¡El consumo se multiplica por 1 millón!!**. Y si nos vamos a resoluciones superiores
+
 🚧 TODO
 
-Ahora bien, supongamos que queremos **reutilizar** este controlador para una pantalla con **mayor resolución**, de **32 x 32 LEDs**. Esta pantalla **tiene 1024 LEDs**. Su consumo, en el caso peor cuando TODOS los LEDs están encendidos, es de **1024 uc**. Aproximadamente **¡¡¡1000 veces más de consumo que la pantalla 1x4!!!!**. Como los LEDs consumen muy poco, aunque se multiplique por mil todavía el consumo podría ser aceptable... 
 
-Sin embargo...  si ahora queremos controlador una pantalla de **muchísima más resolución**, digamos de **1280 x 720 LEDs** (HD), tenemos casi ¡un millón de LEDs!. **¡¡El consumo se multiplica por 1 millón!!**
+Sin embargo...  si ahora queremos controlador una pantalla de **muchísima más resolución**, digamos de **1280 x 720 LEDs** (HD), 
 
 Vemos que tenemos un **problema de ESCALADO**. Para pantallas de poquitos LEDs, este **controlador paralelo** es válido. Sin embargo NO nos sirve para pantallas de mayores resoluciones 
 
