@@ -191,7 +191,9 @@ El sistema está formado por dos partes. Una es el **controlador de vídeo**, qu
 
 Si esta **pantalla 1x4** la queremos llevar a más distancia, habría que **unir** ambas partes con los **4 cables de datos** más **1 de GND**
 
-(Foto)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Caso-1-Disp1x4-08-analisis2.svg)  
+
+Típicamente tenemos por un lado **la pantalla**, que incluye los elementos físicos que hacen de pixeles (LEDs en nuestro caso) y la electrónica. En el display 1x4 la pantalla la componen sólo LEDs. Por otro lado tenemos el **dispositivo** que queremos que muestre información. Ambos elementos se conectan por un **cable**
 
 2. **El consumo es proporcional** al número de LEDs. A más LEDs, mayor consumo
 
