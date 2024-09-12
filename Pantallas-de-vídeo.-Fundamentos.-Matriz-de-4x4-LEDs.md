@@ -252,6 +252,14 @@ En realidad **sólo hay un único punto de luz**, moviéndose rápidamente. Nues
 
 Esta ilusión óptica es la que usaremos para **solucionar** los dos problemas que tenemos 😎
 
+## Moviendo un punto por los LEDs
+
+🚧 TODO
+
+
+
+* "Moviendo un punto": Vamos a provocar la aparición de la ilusión óptica...
+
 # Imagen rasterizada y refresco
 
 
