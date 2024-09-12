@@ -236,12 +236,28 @@ Sin embargo si nos vamos ahora a HD, el **cable gordo** tiene en su interior **�
 
 Nuestro **sistema visual** es muy complejo. Lo que percibimos no sólo depende de los ojos, sino también del cerebro y de cómo lo interpreta. Debido a eso, **NO percibimos la realidad** exactamente como es. Construimos una realidad diferente, **distorsionada**
 
-Una de estas ilusiones es la de **Percibir objetos que NO están presentes**
+Una de estas ilusiones es la de **Percibir objetos que NO están presentes**. Su equivalente en el mundo de la fotografía se llama [Light painting](https://es.wikipedia.org/wiki/Fisiograma). Si el tiempo de exposición es muy alto y movemos una fuente de luz, no se observa un punto de luz sino una línea continua de luz
+
 
 
 
 
 🚧 TODO
+
+
+
+Si un punto de luz se mueve despacio, lo percibimos como un punto aislado en movimiento. Por ejemplo cuando usamos un puntero láser. Si lo apuntas contra una pared blanca y lista, y lo mueves despacio, se ve perfectamente el punto
+
+Si ahora por el contrario lo mueves muy rápido, haciendo círculos o elipses, no vemos el punto, vemos el círculo completo, como si de verdad existiene un halo. Pero nuestro sistema visual NOS ESTA ENGAÑANDO. En realidad sólo hay un único punto de luz, moviéndose rápidamente
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-01-light-painting.png)  
+(Fuente: Wikipedia)
+
+
+
+
+
+
 
 
 * Problema del Cableado (para justificar comunicación serie). 
@@ -259,4 +275,4 @@ Una de estas ilusiones es la de **Percibir objetos que NO están presentes**
 * Imagen IBM PC-XT: Museo de informática UCM: https://www.fdi.ucm.es/migs/catalogo/ibm_pc_xt/
 * Imagen Monitor LCD: De florisla from Mechelen, Belgium - LG L194WT-SF LCD monitor, CC BY-SA 2.0, https://commons.wikimedia.org/w/index.php?curid=3829386
 * Imagen semáforo: De Syafiqshahalam at en.wikipedia - Own Work, Dominio público, https://commons.wikimedia.org/w/index.php?curid=16068082
-
+* Light Paiting: De Robert Knapp Photographer www.modernartphotograph.com - Trabajo propio, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=11862559
