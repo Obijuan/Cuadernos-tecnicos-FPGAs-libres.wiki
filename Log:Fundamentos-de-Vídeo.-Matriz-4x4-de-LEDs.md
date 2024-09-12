@@ -53,35 +53,6 @@
 
 * Si algo transita con la suficiente velocidad, dejamos de percibir esa transición. A partir de 50Hz ya no percibimos la transición
 
-# Display 1x4
-
-En este ejemplo se simula la visualización de un dato. Este dato se ha calculado previamente por otro circuito. Nosotros simularemos esto introduciendo este dato directamente como una constante. En un momento determinado queremos visualizar esta información. Lo simulamos con el pulsador `SW1`. Al apretarlo, se escribe el dato `1101` en nuestra memoria de vídeo (el registros) y se muestra el resultado en los LEDs
-
-(Ejemplo 1: 2024-09-6-Disp-1x4-01-Directo-manual)  
-
-Con esto tenemos implementando nuestro primer display. Fácil, ¿No?
-
-## Analisis display 1x4
-
-La comunicación entre la memoria de video y los LEDs es EN PARALELO: Van todos a la vez. Si quisiéramos que nuestro display esté situado fuera de la FPGA, habría que tirar 4 cables, uno por cada LED
-
-No es mucho, son sólo 4 cables.... PERO.... ¿Y si el display tuviese 1000 píxeles?. ¿Tendríamos que llevar 1000 cables? ¿Uno para el estado de cada LED? La respuesta es clara... NO. Sería IMPOSIBLE!
-
-Otro problema adicional es el consumo. En nuestro cutre display si encendemos los 4 LEDs a la vez el consumo aumenta, pero muy poco, porque cada LED consume muy poco. Al encender 4 consume un poco más, pero muy poco más....
-
-Ahora bien. El consumo crece proporcionalmente con el nmúmero de LEDs. Si el consumo de un led es de 1 unidad. Al tener 4 LEDs el consumo es 4 veces mayor. Como consume muy poquieto, 4 x algo muy pequeño es muy pequeño.... Pero el crecimiento es lineal.....
-
-Esto significa que si tenemos 1000 LEDs... al encenderlos toos el consumo aumenta x 1000!!! Esto es muchísimo!!!! incluso para LEDs pequeños! 
-
-Y no digamos ya si tenemos una pantalla de LEDs con millones de píxeles... el consumo se dispararía! Tanto que sería IMPOSIBLE su implementación....
-
-Tenemos 2 problemas que afectan a la escalabilidad del display. Si tenemos pocos píxeles no hay problema, pero si vamos a pantallas con muchos píxeles sí tenemos un problema:
-
-* Problema 1: Información en paralelo. No podemos tirar muchos cables... hay que hacerlo con "pocos" cables...
-* Problema 2: Consumo! No podemos encender TODOS los leds a la vez, porque hay muchos píxeles! y el consumo se dispara!
-
-¿Cómo lo solucionamos?
-
 ## Imagen rasterizada y refresco
 
 Abordamos primero el problema del consumo. Lo vamos a hacer con el display 1x4, que ya sabemos que en realidad no importa, porque el consumo sigue siendo muy bajo... pero lo utilizamos para presentar la solución que sí escala
