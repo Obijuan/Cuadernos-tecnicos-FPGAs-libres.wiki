@@ -258,7 +258,7 @@ Esta ilusión óptica es la que usaremos para **solucionar** los dos problemas q
 
 
 
-* "Moviendo un punto": Vamos a provocar la aparición de la ilusión óptica...
+* Vamos a provocar la aparición de la ilusión óptica...
 
 # Imagen rasterizada y refresco
 
