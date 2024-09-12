@@ -204,7 +204,7 @@ Ahora **encedemos 2 LEDs**. Como todos los leds **son iguales** (del mismo fabri
 
 Si encendemos **3 LEDs**, el consumo es de **3 uc**. El **caso peor**, el de mayor consumo, es cuando **TODOS los LEDs están encendidos**. En este caso es de **4 uc**
 
-
+## Problemas de escalado del controlador
 
 🚧 TODO
 
