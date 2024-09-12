@@ -251,7 +251,7 @@ Si un punto de luz se mueve despacio, lo percibimos como un punto aislado en mov
 Si ahora por el contrario lo mueves muy rápido, haciendo círculos o elipses, no vemos el punto, vemos el círculo completo, como si de verdad existiene un halo. Pero nuestro sistema visual NOS ESTA ENGAÑANDO. En realidad sólo hay un único punto de luz, moviéndose rápidamente
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-01-light-painting.png)  
-(Fuente: Wikipedia)
+(Fuente: [Robert Knapp, Wikipedia](https://commons.wikimedia.org/w/index.php?curid=11862559))
 
 
 
