@@ -249,22 +249,15 @@ En realidad **sólo hay un único punto de luz**, moviéndose rápidamente. Nues
 
 
 
-
 🚧 TODO
 
 
 
-Si un punto de luz se mueve despacio, lo percibimos como un punto aislado en movimiento. Por ejemplo cuando usamos un puntero láser. Si lo apuntas contra una pared blanca y lista, y lo mueves despacio, se ve perfectamente el punto
-
-Si ahora por el contrario lo mueves muy rápido, haciendo círculos o elipses, no vemos el punto, vemos el círculo completo, como si de verdad existiene un halo. Pero nuestro sistema visual NOS ESTA ENGAÑANDO. E
 
 
 
 
-
-
-
-
+🚧 TODO
 
 * Problema del Cableado (para justificar comunicación serie). 
 * Problema del Consumo: Para justificar la técnica de 1 pixel cada vez...
