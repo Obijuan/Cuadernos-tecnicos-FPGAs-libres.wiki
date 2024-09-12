@@ -18,6 +18,7 @@
     * [Problema del cable de conexión](#problema-del-cable-de-conexi%C3%B3n)  
 * [Ilusiones ópticas](#ilusiones-%C3%B3pticas)  
   * [Simulando el puntero láser](#simulando-el-puntero-l%C3%A1ser)  
+  * [Ejemplo 3: Un LED en movimiento](#ejemplo-3-un-led-en-movimiento)  
 
 
 # Introducción
