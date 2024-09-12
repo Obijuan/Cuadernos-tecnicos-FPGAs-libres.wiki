@@ -209,7 +209,17 @@ Si encendemos **3 LEDs**, el consumo es de **3 uc**. El **caso peor**, el de may
 
 El **controlador** para la pantalla 1x4 **funciona**. Es muy básico, pero con esta arquitectura podríamos sacar por esa pantalla cualquier cosa: **información fija** o **animaciones**
 
-Ahora bien, supongamos que queremos **reutilizar** este controlador para una pantalla con **mayor resolución**, de 32 x 32 LEDs. Esta pantalla **tiene 1024 LEDs**. Su consumo, en el caso peor cuando TODOS los LEDs están encendidos, es de **1024 uc**. Aproximadamente **¡¡¡1000 veces más de consumo que la pantalla 1x4!!!!**. Como los LEDs consumen muy poco, aunque se multiplique por mil todavía el consumo podría ser aceptable... sin embargo...  
+Sin embargo, si lo queremos usar para controlador pantallas con **mayor resolución**, aparecen **Problemas de escalado**. Vamos a analizar los dos problemas principales: el **consumo** y **el cable de conexión**
+
+### Problema de consumo
+
+🚧 TODO
+
+Ahora bien, supongamos que queremos **reutilizar** este controlador para una pantalla con **mayor resolución**, de **32 x 32 LEDs**. Esta pantalla **tiene 1024 LEDs**. Su consumo, en el caso peor cuando TODOS los LEDs están encendidos, es de **1024 uc**. Aproximadamente **¡¡¡1000 veces más de consumo que la pantalla 1x4!!!!**. Como los LEDs consumen muy poco, aunque se multiplique por mil todavía el consumo podría ser aceptable... 
+
+Sin embargo...  si ahora queremos controlador una pantalla de **muchísima más resolución**, digamos de **1280 x 720 LEDs** (HD), tenemos casi ¡un millón de LEDs!. **¡¡El consumo se multiplica por 1 millón!!**
+
+Vemos que tenemos un **problema de ESCALADO**. Para pantallas de poquitos LEDs, este **controlador paralelo** es válido. Sin embargo NO nos sirve para pantallas de mayores resoluciones 
 
 🚧 TODO
 
