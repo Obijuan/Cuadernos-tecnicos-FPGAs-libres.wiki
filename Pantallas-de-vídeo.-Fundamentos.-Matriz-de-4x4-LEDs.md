@@ -258,7 +258,7 @@ Esta ilusión óptica es la que usaremos para **solucionar** los dos problemas q
 
 
 
-* Vamos a provocar la aparición de la ilusión óptica...
+* Vamos a provocar la aparición de la ilusión óptica... Si con un punto proveniente de un puntero láser provocamos esta ilusión óptima... ¿Podremos hacerlo moviendo la luz por los LEDs de la pantalla 1x4? Vamos a intentar reproducirlo... Pero primero hay que hacer un circuito para mover la párticulo (Y ya lo sabemos hacer el CT anterior... sistema unario!)
 
 # Imagen rasterizada y refresco
 
