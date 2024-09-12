@@ -209,7 +209,7 @@ Si encendemos **3 LEDs**, el consumo es de **3 uc**. El **caso peor**, el de may
 
 El **controlador** para la pantalla 1x4 **funciona**. Es muy básico, pero con esta arquitectura podríamos sacar por esa pantalla cualquier cosa: **información fija** o **animaciones**
 
-Sin embargo, si lo queremos usar para controlador pantallas con **mayor resolución**, aparecen **Problemas de escalado**. Vamos a analizar los dos problemas principales: el **consumo** y **el cable de conexión**
+Sin embargo, si lo queremos usar para controlar pantallas con **mayor resolución**, aparecen **Problemas de escalado**. Vamos a analizar los dos problemas principales: el **consumo** y **el cable de conexión**
 
 ### Problema de consumo
 
