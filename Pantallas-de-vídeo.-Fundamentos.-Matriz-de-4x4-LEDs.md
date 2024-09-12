@@ -255,6 +255,8 @@ Esta ilusión óptica es la que usaremos para **solucionar** los dos problemas q
 
 ## Simulando el puntero láser
 
+Vamos a **simular el puntero láser**, para provocar la **aparición de la ilusión óptica**, y poder estudiarla.
+
 🚧 TODO
 
 
