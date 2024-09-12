@@ -273,6 +273,11 @@ Ahora sustituimos los **puntos de luz reflejada** del puntero láser por los LED
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-05-laser.gif)  
 
+¡Tenemos un LED en movimiento! Ahora tenemos que implementarlo en un circuito
+
+## Ejemplo 3: Un LED en movimiento
+
+
 
 🚧 TODO
 
