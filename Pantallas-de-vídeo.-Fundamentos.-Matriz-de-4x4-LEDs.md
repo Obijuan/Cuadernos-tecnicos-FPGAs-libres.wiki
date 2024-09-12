@@ -13,6 +13,7 @@
   * [Memoria de Vídeo](#memoria-de-v%C3%ADdeo)  
   * [Ejemplo 2: Escritura en memoria de vídeo](#ejemplo-2-escritura-en-memoria-de-v%C3%ADdeo)  
   * [Analizando el controlador del Display 1x4](#analizando-el-controlador-del-display-1x4)  
+  * [Problemas de escalado del controlador](#problemas-de-escalado-del-controlador)  
 
 # Introducción
 
