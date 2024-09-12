@@ -207,6 +207,10 @@ Si encendemos **3 LEDs**, el consumo es de **3 uc**. El **caso peor**, el de may
 
 ## Problemas de escalado del controlador
 
+El **controlador** para la pantalla 1x4 **funciona**. Es muy básico, pero con esta arquitectura podríamos sacar por esa pantalla cualquier cosa: **información fija** o **animaciones**
+
+Ahora bien, supongamos que queremos **reutilizar** este controlador para una pantalla con **mayor resolución**, de 32 x 32 LEDs. Esta pantalla **tiene 1024 LEDs**. Su consumo, en el caso peor cuando TODOS los LEDs están encendidos, es de **1024 uc**. Aproximadamente **¡¡¡1000 veces más de consumo que la pantalla 1x4!!!!**. Como los LEDs consumen muy poco, aunque se multiplique por mil todavía el consumo podría ser aceptable... sin embargo...  
+
 🚧 TODO
 
 
