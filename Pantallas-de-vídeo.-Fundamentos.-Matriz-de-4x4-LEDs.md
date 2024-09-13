@@ -315,18 +315,8 @@ El LED vuelve al comienzo al llegar al extremo derecho, debido al bucle espacial
 
 Si por ejemplo `fs` es de 10Hz, significa que el LED recorre 10 pantallas en un segundo, y `Ts` es 1/10 = 100ms. Ed decir, que el LED tarda 100ms en recorrer una pantalla completa
 
-
-
-
-
-
-
-
 🚧 TODO
 
-* Reloj de la pantalla (Screen clock)
-  * Ts --> Tiempo de pantalla
-  * fs  --> Frecuencia de pantalla
 * Relación entre Reloj de pixel y reloj de pantalla (Fórmulas para frecuencia y periodo)
 * Dibujo!!! Que se muestre gráficamente estas relaciones, para el display 1x4
 
