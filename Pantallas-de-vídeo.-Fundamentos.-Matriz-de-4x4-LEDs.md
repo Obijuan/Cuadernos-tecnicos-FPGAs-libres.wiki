@@ -295,6 +295,17 @@ Ya tenemos nuestro **puntero láser** simulado, a baja velocidad: es un punto ro
 
 ## Parámetros del movimiento
 
+Tenemos una **pantalla** formada por una única línea de `N` LEDs (`N`=4 en el ejemplo 3). Estos LEDs son nuestros **píxeles**. Tenemos que uno de los píxeles (LEDs) que se **mueve** hacia la derecha, a **velocidad constante**. Observando el movimiento (ejemplo anterior) vemos que en cada momento **SOLO hay 1 LED encendido** cada vez
+
+Definimos los siguientes **parámetros** y **señales** asociados a este **pixel en movimiento**:
+
+* **Reloj del pixel** (Pixel clock): Es la **señal periódica** que se usa para actualizar la visualización de los píxeles. En el ejemplo 3 la hemos denominado `Next`. Con cada **tic** del pixel clock el pixel avanza una posición a la derecha
+* **Tiempo de pixel**, `Tp`: Es el periodo del **pixel clock**. Nos indica el tiempo que está encendido el pixel (LED)
+* dddd
+
+
+
+
 🚧 TODO
 
 * Reloj del pixel (Pixel Clock)
