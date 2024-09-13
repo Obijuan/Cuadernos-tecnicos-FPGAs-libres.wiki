@@ -300,7 +300,9 @@ Tenemos una **pantalla** formada por una única línea de `N` LEDs (`N`=4 en el 
 Definimos los siguientes **parámetros** y **señales** asociados a este **pixel en movimiento**:
 
 * **Reloj del pixel** (Pixel clock): Es la **señal periódica** que se usa para actualizar la visualización de los píxeles. En el ejemplo 3 la hemos denominado `Next`. Con cada **tic** del pixel clock el pixel avanza una posición a la derecha
+
 * **Tiempo de pixel**, `Tp`: Es el periodo del **pixel clock**. Nos indica el tiempo que está encendido el pixel (LED)
+
 * dddd
 
 
