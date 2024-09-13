@@ -291,7 +291,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/uKosKsNAG9k/0.jpg)](https://www.youtube.com/watch?v=uKosKsNAG9k)   
 
-Ya tenemos nuestro **puntero láser** simulado, a baja velocidad: es un punto rojo que se mueve. Ahora llega el momento de hacer experimentos para ver qué es lo que pasa...
+Ya tenemos nuestro **puntero láser** simulado, a baja velocidad: es un punto rojo que se mueve. Lo siguiente que haremos será caracterizar este movimiento usando parámetros del circuito, para entender bien lo que está sucediendo
 
 ## Parámetros del movimiento
 
@@ -310,6 +310,8 @@ Ya tenemos nuestro **puntero láser** simulado, a baja velocidad: es un punto ro
 
 🚧 TODO
 
+* Tenemos el puntero láser simulado y caracterizado por sus parámetros
+* Ahora llega el momento de hacer experimentos para ver qué es lo que pasa...
 * Tabla con todos los valores
 * Comprobar el efecto en ojo humano y móvil
 * máxima velocidad
