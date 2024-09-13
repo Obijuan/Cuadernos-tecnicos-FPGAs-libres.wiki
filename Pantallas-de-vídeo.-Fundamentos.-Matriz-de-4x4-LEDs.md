@@ -297,30 +297,47 @@ Ya tenemos nuestro **puntero láser** simulado, a baja velocidad: es un punto ro
 
 🚧 TODO
 
-* Dibujo de los 4 leds en círculo... es una partícula que da vueltas
-* Tiempo que tarda en dar una vuelta completa: Tiempo de vuelta
-*  Inversa: Vueltas por segundo (Frecuencia de vuelta)
-* Velocidad del led: Frecuencia: número de posiciones que avanza por segundo (Es el LED clock)
-* Inversa velocidad: Tiempo que está el led encendido (Tled, periodo de LED)
+* Reloj del pixel (Pixel Clock)
+  * Tp -> Tiempo de pixel
+  * fp -> Frecuencia de pixel
+* Reloj de la pantalla (Screen clock)
+  * Ts --> Tiempo de pantalla
+  * fs  --> Frecuencia de pantalla
+* Relación entre Reloj de pixel y reloj de pantalla (Fórmulas para frecuencia y periodo)
+* Dibujo!!! Que se muestre gráficamente estas relaciones, para el display 1x4
 
-
-# Imagen rasterizada y refresco
-
-
-
-🚧 TODO
-
-
-
-
-
-
+## Experimentos: Reproduciendo la ilusión óptica en los LEDs
 
 🚧 TODO
 
-* Problema del Cableado (para justificar comunicación serie). 
-* Problema del Consumo: Para justificar la técnica de 1 pixel cada vez...
-  
+* Tabla con todos los valores
+* Comprobar el efecto en ojo humano y móvil
+* máxima velocidad
+
+# Display 1x4: Version 2
+
+🚧 TODO
+
+## Imagen rasterizada y refresco: Reduciendo consumo
+
+🚧 TODO
+
+* Solución al problema del consumo (meter un ráster) 1 led cada vez...
+
+## Cableado: Vídeo serializado
+
+🚧 TODO
+
+* Solución al problema del cableado (Comunicación serie)
+
+# Arquitectura de los sistemas de vídeo
+
+🚧 TODO
+
+# Display 1x4: Versión 3
+
+🚧 TODO
+
 
 # Enlaces
 
