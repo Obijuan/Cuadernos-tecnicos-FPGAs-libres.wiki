@@ -319,12 +319,13 @@ El LED vuelve al comienzo al llegar al extremo derecho, debido al **bucle espaci
 
 Si por ejemplo `fs` es de 10Hz, significa que el LED recorre 10 pantallas en un segundo, y `Ts` es 1/10 = 100ms. Ed decir, que el LED tarda 100ms en recorrer una pantalla completa
 
+En esta figura se muestra el **screen clock** junto al resto de señales para compararlas, cuando el LED da 2 vueltas (pantalla 0 y pantalla 1)
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-07-parametros.svg)  
 
 🚧 TODO
 
 * Relación entre Reloj de pixel y reloj de pantalla (Fórmulas para frecuencia y periodo)
-* Dibujo!!! Que se muestre gráficamente estas relaciones, para el display 1x4
 
 ## Experimentos: Reproduciendo la ilusión óptica en los LEDs
 
