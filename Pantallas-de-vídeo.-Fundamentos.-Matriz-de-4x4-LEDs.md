@@ -305,11 +305,11 @@ Tenemos una **pantalla** formada por una única línea de `N` LEDs (`N`=4 en el 
 
 * **Frecuencia de pixel**, `fp`: Es la inversa del tiempo de pixel. `fp = 1 / Tp`.  Nos indica la cantidad posiciones que avanza el LED en 1 segundo. Lo medimos en Hz, aunque su significado son **posiciones por segundo**. Así, si el pixel clock tiene una frecuencia de 1 Hz, significa que el LED avanza 1 posición cada segundo. Si su frecuencia es de 2Hz, entonces avanza el doble de rápido: a 2 posiciones por segundo. A mayor frecuencia, mayor velocidad
 
-🚧 TODO
+En esta figura se muestra el **pixel clock**, el parámetro `Tp` y el estado de los 4 LEDs según se propaga el movimiento
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-06-parametros.svg)  
 
-El LED vuelve al comienzo al llegar al extremo derecho, debido al bucle espacial. Hay una repetición. El LED da vueltas y vueltas. Definimos los siguientes parámetros y señales asociados a esta repetición:
+El LED vuelve al comienzo al llegar al extremo derecho, debido al **bucle espacial**. Hay una **repetición**. El LED da vueltas y vueltas. Definimos los siguientes **parámetros** y señales **asociados a esta repetición**:
 
 * **Reloj de pantalla** (Screen clcok): Es la señal periódica que indica con un **tic** cuándo el LED ha vuelto a la posición inicial (el comienzo de la pantalla). La posición 0
 
@@ -318,6 +318,8 @@ El LED vuelve al comienzo al llegar al extremo derecho, debido al bucle espacial
 * **Frecuencia de pantalla**, `fs`: Número de veces que el pixel recorre la pantalla completa en un segundo. Lo medimos en Hz, aunque su significado son **pantallas por segundo**. 
 
 Si por ejemplo `fs` es de 10Hz, significa que el LED recorre 10 pantallas en un segundo, y `Ts` es 1/10 = 100ms. Ed decir, que el LED tarda 100ms en recorrer una pantalla completa
+
+🚧 TODO
 
 🚧 TODO
 
