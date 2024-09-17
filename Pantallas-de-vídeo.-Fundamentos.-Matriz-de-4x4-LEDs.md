@@ -357,7 +357,7 @@ El **parámetro importante** es la **frecuencia de pantalla**. Observamos que pa
 
 A partir de una **frecuencia de pantalla de 50Hz** Ya no se nota absolutamente nada. Esta es la frecuencia usada típicamente en las televisiones y monitores retros. Es nuestra **frecuencia de corte**. En todo sistema de vídeo, tenemos que utilizar una **frecuencia de pantalla mayor o igual a 50Hz** 
 
-> ![Note]
+> ![NOTE]
 > holias.ka dfkj kfjdf
 
 ## Ejemplo 4: Ilusión óptica a máxima frecuencia de pantalla
