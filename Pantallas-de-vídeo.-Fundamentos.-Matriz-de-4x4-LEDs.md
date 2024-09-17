@@ -351,6 +351,7 @@ Partimos del ejemplo 3, en el que se mueve el LED con una frecuencia de pixel de
 |  20Hz | 50ms  | 200ms | 5Hz   | Sin ilusión óptica |
 |  40Hz | 25ms  | 100ms | 10Hz  | Sin ilusión óptica |
 |  80Hz | 12.5ms| 50ms  | 20Hz  | Parpadeo de todos los LEDs a la vez |
+| 100Hz | 10ms  | 40ms  | 25Hz  | Parpadeo de todos los LEDs a la vez |
 
 
 
