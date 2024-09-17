@@ -365,9 +365,15 @@ A partir de una **frecuencia de pantalla de 50Hz** Ya no se nota absolutamente n
 
 🚧 TODO
 
+| $f_p$ | $T_p$  | $T_s$ | $f_s$ | 
+|-------|--------|-------|-------|
+| 12MHz | 83.3ns | 333ns | **3Mhz**  |
+
 🚧 TODO
 
 * máxima velocidad
+* reducción de la intensidad
+* Estudiar el crecimiento con el número de LEDs... en principio la intensidad (energía) transmitida por el LED decae...
 
 > [!NOTE]  
 > Highlights information that users should take into account, even when skimming.
