@@ -374,6 +374,7 @@ A partir de una **frecuencia de pantalla de 50Hz** Ya no se nota absolutamente n
 🚧 TODO
 
 * máxima velocidad
+* La máxima frecuencia de pantalla se consigue con la mayor frecuencia de pixel. En la Alhambra-II la mayor frecuecia la tiene el reloj del sistema, con 12Mhz (fp = 12Mhz)
 * reducción de la intensidad
 * Estudiar el crecimiento con el número de LEDs... en principio la intensidad (energía) transmitida por el LED decae...
 
