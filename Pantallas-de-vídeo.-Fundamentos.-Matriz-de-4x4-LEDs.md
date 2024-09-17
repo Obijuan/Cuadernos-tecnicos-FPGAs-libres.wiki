@@ -20,6 +20,7 @@
   * [Simulando el puntero láser](#simulando-el-puntero-l%C3%A1ser)  
   * [Ejemplo 3: Un LED en movimiento](#ejemplo-3-un-led-en-movimiento)  
   * [Parámetros del movimiento](#par%C3%A1metros-del-movimiento)  
+  * [Experimentos: Reproduciendo la ilusión óptica en los LEDs](#experimentos-reproduciendo-la-ilusi%C3%B3n-%C3%B3ptica-en-los-leds)  
 
 
 # Introducción
