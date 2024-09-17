@@ -323,6 +323,10 @@ En esta figura se muestra el **screen clock** junto al resto de señales para co
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-07-parametros.svg)  
 
+Como vemos en la figura, el **tiempo de pantalla** está relacionado con el **tiempo de pixel**. Las ecuaciones son:
+
+* 
+
 🚧 TODO
 
 * Relación entre Reloj de pixel y reloj de pantalla (Fórmulas para frecuencia y periodo)
