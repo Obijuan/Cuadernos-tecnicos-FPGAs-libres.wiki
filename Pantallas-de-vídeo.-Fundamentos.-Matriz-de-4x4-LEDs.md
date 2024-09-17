@@ -357,20 +357,19 @@ El **parámetro importante** es la **frecuencia de pantalla**. Observamos que pa
 
 A partir de una **frecuencia de pantalla de 50Hz** Ya no se nota absolutamente nada. Esta es la frecuencia usada típicamente en las televisiones y monitores retros. Es nuestra **frecuencia de corte**. En todo sistema de vídeo, tenemos que utilizar una **frecuencia de pantalla mayor o igual a 50Hz** 
 
-> ![NOTE]
-> holias.ka dfkj kfjdf
+> [!NOTE]  
+> Esta frecuencia de corte de 50Hz es para **Los humanos**. Si usamos una cámara para ver la pantalla, sí aparecerá tintineo o parpadeos aleatorios. Cuando mayor sea la frecuencia de pantalla, más estática estará la imagen de la pantalla al verla a través de cámaras
 
-## Ejemplo 4: Ilusión óptica a máxima frecuencia de pantalla
-
-🚧 TODO
+## Ejemplo 4: Máxima frecuencia de pantalla
 
 🚧 TODO
 
-* Tenemos el puntero láser simulado y caracterizado por sus parámetros
-* Ahora llega el momento de hacer experimentos para ver qué es lo que pasa...
-* Tabla con todos los valores
-* Comprobar el efecto en ojo humano y móvil
+🚧 TODO
+
 * máxima velocidad
+
+> [!NOTE]  
+> Highlights information that users should take into account, even when skimming.
 
 # Display 1x4: Version 2
 
