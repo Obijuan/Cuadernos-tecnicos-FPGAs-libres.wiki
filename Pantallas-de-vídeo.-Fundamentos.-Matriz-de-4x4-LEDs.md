@@ -339,7 +339,11 @@ La **frecuencia de pantalla** es siempre **N veces menor** que la de **pixel**
 
 🚧 TODO
 
+Partimos del ejemplo 3, en el que se mueve el LED con una frecuencia de pixel de 1Hz. Como se mueve muy despacio, no hay ilusión óptica. Estos son los valores de todos los parámetros:
 
+| $f_p$ | $T_p$ | $T_s$ | $f_s$ | Resultado |
+|-------|-------|-------|-------|-------------|
+|  1Hz  | 1s    |  4 s  | 0.25Hz| Sin ilusión |   
 
 
 🚧 TODO
