@@ -348,6 +348,9 @@ Partimos del ejemplo 3, en el que se mueve el LED con una frecuencia de pixel de
 |  4Hz  | 250ms | 1s    | 1Hz   | Sin ilusión óptica |
 |  5Hz  | 200ms | 800ms | 1.25Hz| Sin ilusión óptica |
 |  10Hz | 100ms | 400ms | 2.5Hz | Sin ilusión óptica |
+|  20Hz | 50ms  | 200ms | 5Hz   | Sin ilusión óptica |
+|  40Hz | 25ms  | 100ms | 10Hz  | Sin ilusión óptica |
+
 
 
 
