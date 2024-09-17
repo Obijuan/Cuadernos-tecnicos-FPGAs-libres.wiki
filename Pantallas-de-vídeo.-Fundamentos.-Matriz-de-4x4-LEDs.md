@@ -327,18 +327,19 @@ Como vemos en la figura, el **tiempo de pantalla** está relacionado con el **ti
 
 * $T_s=N.T_p$  
 
-Como en la pantalla hay N LEDs y cada LED está encendido un tiempo $T_p$, tardará en total $N.T_p$
+Como en la pantalla hay **N LEDs** y cada LED está encendido un tiempo $T_p$, tardará en total $N.T_p$
 
-* $f_s=f_p/N$
+* $f_s=\frac{f_p}{N}$
 
-La frecuencia de pantalla es siempre N veces menor que la de pixel
+La **frecuencia de pantalla** es siempre **N veces menor** que la de **pixel**
+
+## Experimentos: Reproduciendo la ilusión óptica en los LEDs
 
 
 🚧 TODO
 
-* Relación entre Reloj de pixel y reloj de pantalla (Fórmulas para frecuencia y periodo)
 
-## Experimentos: Reproduciendo la ilusión óptica en los LEDs
+
 
 🚧 TODO
 
