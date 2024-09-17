@@ -359,7 +359,7 @@ El **parámetro importante** es la **frecuencia de pantalla**. Observamos que pa
 A partir de una **frecuencia de pantalla de 50Hz** Ya no se nota absolutamente nada. Esta es la frecuencia usada típicamente en las televisiones y monitores retros. Es nuestra **frecuencia de corte**. En todo sistema de vídeo, tenemos que utilizar una **frecuencia de pantalla mayor o igual a 50Hz** 
 
 > [!NOTE]  
-> Esta frecuencia de corte de 50Hz es para **Los humanos**. Si usamos una cámara para ver la pantalla, sí aparecerá tintineo o parpadeos aleatorios. Cuando mayor sea la frecuencia de pantalla, más estática estará la imagen de la pantalla al verla a través de cámaras
+> Esta **frecuencia de corte** de **50Hz** es para **Los humanos**. Si usamos una cámara para ver la pantalla, sí aparecerá tintineo o parpadeos aleatorios. Cuando mayor sea la frecuencia de pantalla, más estática estará la imagen de la pantalla al verla a través de cámaras
 
 ## Ejemplo 4: Máxima frecuencia de pantalla
 
@@ -377,9 +377,6 @@ A partir de una **frecuencia de pantalla de 50Hz** Ya no se nota absolutamente n
 * La máxima frecuencia de pantalla se consigue con la mayor frecuencia de pixel. En la Alhambra-II la mayor frecuecia la tiene el reloj del sistema, con 12Mhz (fp = 12Mhz)
 * reducción de la intensidad
 * Estudiar el crecimiento con el número de LEDs... en principio la intensidad (energía) transmitida por el LED decae...
-
-> [!NOTE]  
-> Highlights information that users should take into account, even when skimming.
 
 # Display 1x4: Version 2
 
