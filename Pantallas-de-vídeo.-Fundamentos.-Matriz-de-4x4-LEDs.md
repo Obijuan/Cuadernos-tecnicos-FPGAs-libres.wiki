@@ -365,6 +365,8 @@ A partir de una **frecuencia de pantalla de 50Hz** Ya no se nota absolutamente n
 
 🚧 TODO
 
+* Mismo que ejemplo 3, pero con biestables del sistema y usando la nueva nomenclatura: Pixel clock, frecuencia de pantalla...
+
 | $f_p$ | $T_p$  | $T_s$ | $f_s$ | 
 |-------|--------|-------|-------|
 | 12MHz | 83.3ns | 333ns | **3Mhz**  |
