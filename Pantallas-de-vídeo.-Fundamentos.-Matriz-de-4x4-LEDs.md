@@ -325,7 +325,14 @@ En esta figura se muestra el **screen clock** junto al resto de señales para co
 
 Como vemos en la figura, el **tiempo de pantalla** está relacionado con el **tiempo de pixel**. Las ecuaciones son:
 
-* 
+* $T_s=N.T_p$  
+
+Como en la pantalla hay N LEDs y cada LED está encendido un tiempo $T_p$, tardará en total $N.T_p$
+
+* $f_s=f_p/N*
+
+La frecuencia de pantalla es siempre N veces menor que la de pixel
+
 
 🚧 TODO
 
