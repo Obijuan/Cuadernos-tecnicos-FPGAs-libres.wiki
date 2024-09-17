@@ -329,7 +329,7 @@ Como vemos en la figura, el **tiempo de pantalla** está relacionado con el **ti
 
 Como en la pantalla hay N LEDs y cada LED está encendido un tiempo $T_p$, tardará en total $N.T_p$
 
-* $f_s=f_p/N*
+* $f_s=f_p/N$
 
 La frecuencia de pantalla es siempre N veces menor que la de pixel
 
