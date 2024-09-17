@@ -21,7 +21,7 @@
   * [Ejemplo 3: Un LED en movimiento](#ejemplo-3-un-led-en-movimiento)  
   * [Parámetros del movimiento](#par%C3%A1metros-del-movimiento)  
   * [Experimentos: Reproduciendo la ilusión óptica en los LEDs](#experimentos-reproduciendo-la-ilusi%C3%B3n-%C3%B3ptica-en-los-leds)  
-  * [Máxima frecuencia de pantalla](#ejemplo-4-m%C3%A1xima-frecuencia-de-pantalla)  
+  * [Ejemplo 4: Máxima frecuencia de pantalla](#ejemplo-4-m%C3%A1xima-frecuencia-de-pantalla)  
 
 
 # Introducción
