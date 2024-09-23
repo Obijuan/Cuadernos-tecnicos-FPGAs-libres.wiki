@@ -404,11 +404,8 @@ $$D = \frac{T_{on}}{T_{off}} = \frac{T_p}{T_s} = \frac{T_p}{4.T_p} = \frac{1}{4}
 Es decir, el ciclo de trabajo es del 25%
 
 En general, si tenemos una pantalla de **N LEDs**, el tiempo de pantalla será $T_s = N.T_p $, y por tanto, el **ciclo de trabajo** es $\frac{1}{N}$
- 
 
-🚧 TODO
-* reducción de la intensidad
-* Estudiar el crecimiento con el número de LEDs... en principio la intensidad (energía) transmitida por el LED decae...
+El **ciclo de trabajo** nos indica la cantidad de energía transmitida al LED, y nos da una idea del **brillo del LED**. Lo que vemos es que **al aumentar el número de LEDs, la intesidad será menor**
 
 
 🚧 TODO
