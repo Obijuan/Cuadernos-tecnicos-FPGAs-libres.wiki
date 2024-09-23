@@ -23,6 +23,7 @@
   * [Experimentos: Reproduciendo la ilusión óptica en los LEDs](#experimentos-reproduciendo-la-ilusi%C3%B3n-%C3%B3ptica-en-los-leds)  
   * [Ejemplo 4: Máxima frecuencia de pantalla](#ejemplo-4-m%C3%A1xima-frecuencia-de-pantalla)  
   * [Intesidad del LED en movimiento](#intensidad-del-led-en-movimiento)  
+* [Display 1x4: Versión 2](#display-1x4-version-2)  
 
 
 
