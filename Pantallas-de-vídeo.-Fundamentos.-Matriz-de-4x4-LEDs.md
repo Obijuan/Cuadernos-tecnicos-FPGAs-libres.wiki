@@ -419,14 +419,17 @@ Gracias a la **ilusión óptica**, podemos mostrar información en la pantalla *
 
 Ahora tenemos un nuevo elemento: **el ráster** (Rasterizador) que nos **señala** el **pixel activo**. Es el pixel que debe tomar el **valor** correspondiente de **la memoria de vídeo** 
 
-Para comprender bien sus fundamentos, este **ráster** lo implementamos usando el **sistema unario**. Cada pixel de la salida de vídeo lo habilitamos con una puerta AND, activada por los bits del ráster. De esta forma el LED correspondiente se pone a `1` si tiene un `1` en su memoria de vídeo y es el LED activo (está señalado por el ráster)
+Para comprender bien sus fundamentos, este **ráster** lo implementamos usando el **sistema unario**. Cada pixel de la salida de vídeo lo habilitamos con una puerta AND, activada por los bits del ráster. De esta forma el LED correspondiente se pone a `1` si tiene un `1` en su **memoria de vídeo** y es el **LED activo** (está señalado por el ráster)
 
-(Circuito y simulación)  
+Esta es la **arquitectura** del nuevo controlador
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-01-cto.svg)  
+
 
 🚧 TODO
 (DEBUG)
 
-* 
+* Explicar...
 
 ## Cableado: Vídeo serializado
 
