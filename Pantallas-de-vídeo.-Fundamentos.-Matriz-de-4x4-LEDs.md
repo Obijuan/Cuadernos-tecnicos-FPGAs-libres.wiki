@@ -380,15 +380,15 @@ Este es el **circuito en Icestudio**:
 
 Este es el **resultado**:
 
-(Foto)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-09-Ej04-raster-max-result.png)  
 
-Los 4 LEDs están encendidos... pero en realidad... ¡Sólo hay uno moviéndose muy rápido!
+Los ***4 LEDs** están encendidos... pero en realidad... ¡Sólo hay uno moviéndose muy rápido!
 
 
 
 
 🚧 TODO
-
+(DEBUG)
 * reducción de la intensidad
 * Estudiar el crecimiento con el número de LEDs... en principio la intensidad (energía) transmitida por el LED decae...
 
