@@ -395,7 +395,7 @@ Vamos a fijarnos en el **tiempo de LED** y en el **Tiempo de pantalla**, de un �
 
 La señal es un **PWM**, como vimos en el [Cuaderno Técnico 1: Unidad de PWM de frecuencia aproximada](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.1:-Unidad-de-PWM-de-frecuencia-aproximada). El LED está encendido un Tiempo **Ton**, y apagado durante **Toff**. Por tanto, el ciclo de trabajo lo calculamos así:
 
-$$D = T_on / T_off $$
+$$D = T_{on} / T_{off} $$
 
 🚧 TODO
 * reducción de la intensidad
