@@ -24,6 +24,7 @@
   * [Ejemplo 4: Máxima frecuencia de pantalla](#ejemplo-4-m%C3%A1xima-frecuencia-de-pantalla)  
 
 
+
 # Introducción
 
 Las **pantallas** son dispositivos que usamos para **mostrar información**. Antiguamente eran mecánicas, como las que había en los aeropuertos y estaciones de trenes (Y posiblemente todavía las siga habiendo en algunos sitios)
@@ -375,8 +376,13 @@ La frecuencia de pantalla es de **3Mhz**, por tanto la **ilusión óptica** se p
 
 Este es el **circuito en Icestudio**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-08-Ej04-raster-max.png)   
 
+Este es el **resultado**:
 
+(Foto)  
+
+Los 4 LEDs están encendidos... pero en realidad... ¡Sólo hay uno moviéndose muy rápido!
 
 
 
