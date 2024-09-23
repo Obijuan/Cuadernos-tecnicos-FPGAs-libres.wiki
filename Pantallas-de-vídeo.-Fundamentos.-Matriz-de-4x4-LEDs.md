@@ -389,7 +389,9 @@ La frecuencia de pantalla es de **3Mhz**. ¡Es una velocidad altísima!. ¡Recor
 
 ## Intensidad del LED en movimiento
 
-Vamos a fijarnos en el **tiempo de LED** y en el **Tiempo de pantalla**
+Vamos a fijarnos en el **tiempo de LED** y en el **Tiempo de pantalla**, de un único LED, para el display de 1x4 LEDs. Como referencia tomaremos el primer LED (LED 0). La pinta que tiene la **señal** es como se muestra en esta figura:
+
+(Dibujo)  
 
 🚧 TODO
 * reducción de la intensidad
