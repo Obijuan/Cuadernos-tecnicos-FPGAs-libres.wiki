@@ -384,13 +384,16 @@ Este es el **resultado**:
 
 Los ***4 LEDs** están encendidos... pero en realidad... ¡Sólo hay uno moviéndose muy rápido!
 
+## Intensidad del LED en movimiento
 
+🚧 TODO
+* reducción de la intensidad
+* Estudiar el crecimiento con el número de LEDs... en principio la intensidad (energía) transmitida por el LED decae...
 
 
 🚧 TODO
 (DEBUG)
-* reducción de la intensidad
-* Estudiar el crecimiento con el número de LEDs... en principio la intensidad (energía) transmitida por el LED decae...
+
 
 # Display 1x4: Version 2
 
