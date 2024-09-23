@@ -24,6 +24,7 @@
   * [Ejemplo 4: Máxima frecuencia de pantalla](#ejemplo-4-m%C3%A1xima-frecuencia-de-pantalla)  
   * [Intesidad del LED en movimiento](#intensidad-del-led-en-movimiento)  
 * [Display 1x4: Versión 2](#display-1x4-version-2)  
+  * [Reduciendo el consumo: Imagen rasterizada y refresco](#reduciendo-el-consumo-imagen-rasterizada-y-refresco)  
 
 
 
