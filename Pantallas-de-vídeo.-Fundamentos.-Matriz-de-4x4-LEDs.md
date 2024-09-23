@@ -397,6 +397,10 @@ La señal es un **PWM**, como vimos en el [Cuaderno Técnico 1: Unidad de PWM de
 
 $$D = \frac{T_{on}}{T_{off}}  $$
 
+Por otro lado, el tiempo de encendido $T_{on}$ es igual al tiempo de pixel $T_p$, y el tiempo de pantalla $T_s$ es $4.T_p$. Lo que nos da:
+
+$$D = \frac{T_{on}}{T_{off}} = \frac{T_p}{T_s} = \frac{T_p}{4.T_p} = \frac{1}{4}  $$
+
 🚧 TODO
 * reducción de la intensidad
 * Estudiar el crecimiento con el número de LEDs... en principio la intensidad (energía) transmitida por el LED decae...
