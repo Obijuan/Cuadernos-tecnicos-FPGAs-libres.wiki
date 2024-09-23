@@ -385,7 +385,11 @@ Este es el **resultado**:
 
 Los ***4 LEDs** están encendidos... pero en realidad... ¡Sólo hay uno moviéndose muy rápido!
 
+La frecuencia de pantalla es de **3Mhz**. ¡Es una velocidad altísima!. ¡Recorre 3 Millones de pantallas por segundo!
+
 ## Intensidad del LED en movimiento
+
+Vamos a fijarnos en el **tiempo de LED** y en el **Tiempo de pantalla**
 
 🚧 TODO
 * reducción de la intensidad
