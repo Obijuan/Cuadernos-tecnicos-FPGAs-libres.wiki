@@ -407,14 +407,11 @@ En general, si tenemos una pantalla de **N LEDs**, el tiempo de pantalla será $
 
 El **ciclo de trabajo** nos indica la cantidad de energía transmitida al LED, y nos da una idea del **brillo del LED**. Lo que vemos es que **al aumentar el número de LEDs, la intesidad será menor**
 
+# Display 1x4: Version 2
 
 🚧 TODO
 (DEBUG)
 
-
-# Display 1x4: Version 2
-
-🚧 TODO
 
 ## Imagen rasterizada y refresco: Reduciendo consumo
 
