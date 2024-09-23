@@ -391,7 +391,11 @@ La frecuencia de pantalla es de **3Mhz**. ¡Es una velocidad altísima!. ¡Recor
 
 Vamos a fijarnos en el **tiempo de LED** y en el **Tiempo de pantalla**, de un único LED, para el display de 1x4 LEDs. Como referencia tomaremos el primer LED (LED 0). La pinta que tiene la **señal** es como se muestra en esta figura:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-10-intesidad.svg)  
+
+La señal es un **PWM**, como vimos en el [Cuaderno Técnico 1: Unidad de PWM de frecuencia aproximada](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.1:-Unidad-de-PWM-de-frecuencia-aproximada). El LED está encendido un Tiempo **Ton**, y apagado durante **Toff**. Por tanto, el ciclo de trabajo lo calculamos así:
+
+$$D = T_on / T_off $$
 
 🚧 TODO
 * reducción de la intensidad
