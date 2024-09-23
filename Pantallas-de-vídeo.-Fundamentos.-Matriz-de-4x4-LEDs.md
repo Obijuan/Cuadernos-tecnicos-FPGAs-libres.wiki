@@ -363,18 +363,26 @@ A partir de una **frecuencia de pantalla de 50Hz** Ya no se nota absolutamente n
 
 ## Ejemplo 4: Máxima frecuencia de pantalla
 
-🚧 TODO
+En este ejemplo se recorren todos los LEDs **a la máxima velocidad**. Se utilizan **biestables D del sistema**, que se actualizan a la frecuencia de 12Mhz (El pixel clock es de **12Mhz**)
 
-* Mismo que ejemplo 3, pero con biestables del sistema y usando la nueva nomenclatura: Pixel clock, frecuencia de pantalla...
+Estos son los valores de los **parámetros**:
 
 | $f_p$ | $T_p$  | $T_s$ | $f_s$ | 
 |-------|--------|-------|-------|
 | 12MHz | 83.3ns | 333ns | **3Mhz**  |
 
+La frecuencia de pantalla es de **3Mhz**, por tanto la **ilusión óptica** se produce (incluso a través de la cámara del móvil), y se ven todos los LEDs encendidos
+
+Este es el **circuito en Icestudio**:
+
+
+
+
+
+
+
 🚧 TODO
 
-* máxima velocidad
-* La máxima frecuencia de pantalla se consigue con la mayor frecuencia de pixel. En la Alhambra-II la mayor frecuecia la tiene el reloj del sistema, con 12Mhz (fp = 12Mhz)
 * reducción de la intensidad
 * Estudiar el crecimiento con el número de LEDs... en principio la intensidad (energía) transmitida por el LED decae...
 
