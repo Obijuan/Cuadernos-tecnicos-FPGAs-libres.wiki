@@ -429,7 +429,8 @@ Esta es la **arquitectura** del nuevo controlador
 🚧 TODO
 (DEBUG)
 
-* Explicar...
+* Explicar funcionamiento...
+* Animación...
 
 ## Cableado: Vídeo serializado
 
