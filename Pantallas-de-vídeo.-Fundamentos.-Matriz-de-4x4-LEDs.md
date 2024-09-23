@@ -403,7 +403,7 @@ $$D = \frac{T_{on}}{T_{off}} = \frac{T_p}{T_s} = \frac{T_p}{4.T_p} = \frac{1}{4}
 
 Es decir, el ciclo de trabajo es del 25%
 
-En general, si tenemos una pantalla de **N LEDs**, el tiempo de pantalla es $T_s = N.T_p $, y por tanto, el ciclo de trabajo es $ \frac{1}{N} $
+En general, si tenemos una pantalla de **N LEDs**, el tiempo de pantalla es $T_s = N.T_p $, y por tanto, el **ciclo de trabajo** es $\frac{1}{N}$
  
 
 🚧 TODO
