@@ -485,6 +485,7 @@ Para el caso del controlador del **ejemplo 6**, en el que se visualiza el patró
 🚧 TODO
 
 (DEBUG) 
+* Ejemplo 7: Hecho y metido en el repo
 
 * Ejemplo 8: Visualizando la señal de vídeo en el analizador IceRok
 
