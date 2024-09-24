@@ -460,7 +460,11 @@ Este es el **circuito en Icestudio**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-04-cto.png)  
 
+La memoria serie está implementada mediante un **registro de desplazamiento** a la derecha. Cada ciclo de reloj se envía un bit. El patrón de bits serie que se envía es `1101`. Como es un registro de desplazamiento a la derecha, el primer bit que se envía es el de más a la derecha, por lo que hay que inicializarlo con el valor `1011`
 
+Este es el **resultado**. Observamos el valor `1101` en los LEDs
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-05-resultado.png)  
 
 🚧 TODO
 
