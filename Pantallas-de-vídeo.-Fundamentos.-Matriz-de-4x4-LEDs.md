@@ -452,7 +452,9 @@ Dado que ahora **sólo hay un píxel activo** cada vez, ya **NO es necesario** l
 
 Esta es la nueva **arquitectura**
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-03-cables.svg)  
+
+La **memoria envía en serie** los 4 valores para los LEDs. El **ráster** de la pantalla selecciona cíclicamente los LEDs, para determinar el LED activo, y es ese LED activo el que recibe el **bit serie**
 
 
 🚧 TODO
