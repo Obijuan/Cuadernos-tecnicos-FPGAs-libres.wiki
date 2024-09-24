@@ -441,6 +441,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/bfi0FaXNxqk/0.jpg)](https://www.youtube.com/watch?v=bfi0FaXNxqk)   
 
+El comportamiento es igual al del controlador original, PERO se ha solucionado el problema del **consumo**. Para ello hemos tenido que añadir **el ráster**, que indica el LED activo en cada momento. La imagen se dibuja **píxel a píxel**. Por eso se denomina **imagen rasterizada**. El ráster se encarga de recorrer los bits de la memoria de vídeo y de **refrescar** el estado de los LEDs. Por ello hablamos de la **tasa de refresco** de la pantalla, o de la **frecuencia de la pantalla**, medido en **frames por segundo**. En este ejemplo cada frame son 4 LEDs. La tasa de refresco es de **3 Millones de frames por segundo** (3.000.000 fps)
 
 🚧 TODO
 (DEBUG)
