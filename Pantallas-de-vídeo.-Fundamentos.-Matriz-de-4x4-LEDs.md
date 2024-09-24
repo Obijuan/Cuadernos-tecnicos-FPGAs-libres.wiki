@@ -471,6 +471,9 @@ En este nuevo controlador ya está **solucionado el problema del cablead**. Ahor
 
 ## Señal de vídeo
 
+La **señal de vídeo** es una señal **serie** que lleva la información desde la memoria de vídeo a la pantalla. Contiene el valor de cada uno de los píxeles para cada **frame**. En nuestro caso del display de 1x4 LEDs, la señal lleva la información de los píxeles 0,1,2 y 3, para el frame0, luego para el frame1, el 2, etc...
+
+Para el caso del controlador del **ejemplo 
 
 
 🚧 TODO
