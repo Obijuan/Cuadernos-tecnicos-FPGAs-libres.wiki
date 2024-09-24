@@ -458,6 +458,10 @@ La **memoria envía en serie** los 4 valores para los LEDs. El **ráster** de la
 
 Este es el **circuito en Icestudio**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-04-cto.png)  
+
+
+
 🚧 TODO
 
 (DEBUG) 
