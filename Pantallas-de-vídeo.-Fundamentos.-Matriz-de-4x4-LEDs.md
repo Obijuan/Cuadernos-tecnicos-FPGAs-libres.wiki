@@ -476,7 +476,9 @@ En este nuevo controlador ya está **solucionado el problema del cablead**. Ahor
 🚧 TODO
 
 (DEBUG) 
-* Solución al problema del cableado (Comunicación serie)
+## Memoria de vídeo serie
+
+* Otra implementación de la memoria serie
 
 # Arquitectura de los sistemas de vídeo
 
