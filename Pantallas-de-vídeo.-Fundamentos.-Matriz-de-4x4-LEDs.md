@@ -450,6 +450,9 @@ Lo siguiente es solucionar el **problema número 2**: El cableado. En el control
 
 Dado que ahora **sólo hay un píxel activo** cada vez, ya **NO es necesario** llevar esta información en **paralelo**. La podemos llevar **en serie**, usando **un único cable**
 
+Esta es la nueva **arquitectura**
+
+(Dibujo)  
 
 
 🚧 TODO
