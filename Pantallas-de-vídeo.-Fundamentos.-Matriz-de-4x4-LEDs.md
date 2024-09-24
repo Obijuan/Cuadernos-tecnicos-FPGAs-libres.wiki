@@ -477,6 +477,9 @@ Para el caso del controlador del **ejemplo 6**, en el que se visualiza el patró
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-06-senal-video.svg)  
 
+## Ejemplo 7: Visualizando la señal de vídeo en el LEDOSCOPIO
+
+
 
 🚧 TODO
 
