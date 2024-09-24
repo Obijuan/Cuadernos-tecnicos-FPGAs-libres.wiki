@@ -437,6 +437,9 @@ El **raster** recorre todos los LEDs, uno a uno. Gracias a la **AND** se muestra
 🚧 TODO
 (DEBUG)
 
+(Ejemplo 5: Circuito en icestudio) Memoria video a 0. Al apretar pulsador se caraga `1101`  
+(Vídeo: funcionamiento)  
+
 ## Cableado: Vídeo serializado
 
 🚧 TODO
