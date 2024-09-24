@@ -429,14 +429,13 @@ La **memoria de vídeo** contiene el valor `1101` que es el que se quiere **visu
 
 En esta **animación** se muestra el funcionamiento, a **baja velocidad**
 
-(Animacion)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-02-anim.gif)  
+
+El **raster** recorre todos los LEDs, uno a uno. Gracias a la **AND** se muestra en el pixel correspondiente el valor que tiene en la memoria de vídeo. Cuando se muestra a alta velocidad, debido a la ilusión óptica, en la pantalla vemos el valor `1101`
 
 
 🚧 TODO
 (DEBUG)
-
-* Explicar funcionamiento...
-* Animación...
 
 ## Cableado: Vídeo serializado
 
