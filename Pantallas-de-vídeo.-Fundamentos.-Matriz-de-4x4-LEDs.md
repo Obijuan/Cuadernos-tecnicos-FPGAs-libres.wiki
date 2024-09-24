@@ -446,8 +446,15 @@ El comportamiento es igual al del controlador original, PERO se ha solucionado e
 
 ## Cableado: Vídeo serializado
 
+Lo siguiente es solucionar el **problema número 2**: El cableado. En el controlador que tenemos hasta ahora lleva la **información** desde la **memoria de vídeo** hasta **los LEDs** (pantalla) en **paralelo**. Para pocos píxeles está bien, pero NO si tenemos muchos
+
+Dado que ahora **sólo hay un píxel activo** cada vez, ya **NO es necesario** llevar esta información en **paralelo**. La podemos llevar **en serie**, usando **un único cable**
+
+
+
 🚧 TODO
 
+(DEBUG) 
 * Solución al problema del cableado (Comunicación serie)
 
 # Arquitectura de los sistemas de vídeo
