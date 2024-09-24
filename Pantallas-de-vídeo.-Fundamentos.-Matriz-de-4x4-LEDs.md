@@ -456,6 +456,7 @@ Esta es la nueva **arquitectura**
 
 La **memoria envía en serie** los 4 valores para los LEDs. El **ráster** de la pantalla selecciona cíclicamente los LEDs, para determinar el LED activo, y es ese LED activo el que recibe el **bit serie**
 
+Este es el **circuito en Icestudio**:
 
 🚧 TODO
 
