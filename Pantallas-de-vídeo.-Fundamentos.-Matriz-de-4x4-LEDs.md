@@ -439,7 +439,8 @@ Este es el **circuito en Icestudio**
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+[![Click to see the youtube video](http://img.youtube.com/vi/bfi0FaXNxqk/0.jpg)](https://www.youtube.com/watch?v=bfi0FaXNxqk)   
+
 
 🚧 TODO
 (DEBUG)
