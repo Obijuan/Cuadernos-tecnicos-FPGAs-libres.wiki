@@ -26,6 +26,7 @@
 * [Display 1x4: Versión 2](#display-1x4-version-2)  
   * [Reduciendo el consumo: Imagen rasterizada y refresco](#reduciendo-el-consumo-imagen-rasterizada-y-refresco)  
   * [Cableado vídeo serializado](#cableado-v%C3%ADdeo-serializado)  
+  * [Señal de vídeo](#se%C3%B1al-de-v%C3%ADdeo)  
 
 
 
