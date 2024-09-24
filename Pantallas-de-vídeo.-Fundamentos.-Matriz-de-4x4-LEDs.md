@@ -433,12 +433,16 @@ En esta **animación** se muestra el funcionamiento, a **baja velocidad**
 
 El **raster** recorre todos los LEDs, uno a uno. Gracias a la **AND** se muestra en el pixel correspondiente el valor que tiene en la memoria de vídeo. Cuando se muestra a alta velocidad, debido a la ilusión óptica, en la pantalla vemos el valor `1101`
 
+Este es el **circuito en Icestudio**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-03-cto.png)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
 
 🚧 TODO
 (DEBUG)
-
-(Ejemplo 5: Circuito en icestudio) Memoria video a 0. Al apretar pulsador se caraga `1101`  
-(Vídeo: funcionamiento)  
 
 ## Cableado: Vídeo serializado
 
