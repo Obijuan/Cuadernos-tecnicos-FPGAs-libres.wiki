@@ -485,6 +485,9 @@ Para el caso del controlador del **ejemplo 6**, en el que se visualiza el patró
 🚧 TODO
 
 (DEBUG) 
+
+* Ejemplo 8: Visualizando la señal de vídeo en el analizador IceRok
+
 ## Memoria de vídeo serie
 
 * Otra implementación de la memoria serie
