@@ -555,6 +555,10 @@ Ya, por fin, tenemos un controlador final. Incluye todos **los conceptos** que n
 
 ## El problema de la sincronización
 
+En la arquitectura de nuestro controlador tenemos ahora **2 rásters**: Uno para seleccionar **el valor del pixel** de la **memoria de vídeo**, y el otro para indicar **el pixel activo en la pantalla**. Para que se puedan visualizar correctamente patrones en la pantalla, **ambos rásters** tienen que **estar sincronizados**
+
+### Rásters sincronizados
+
 🚧 TODO
 (DEBUG) 
 
