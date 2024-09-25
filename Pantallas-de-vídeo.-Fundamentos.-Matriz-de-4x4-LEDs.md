@@ -560,9 +560,13 @@ En la arquitectura de nuestro controlador tenemos ahora **2 rásters**: Uno para
 
 ### Rásters sincronizados
 
-Cuando los dos rásters están sincronizados, todo funciona correctamente
+Cuando **los dos rásters están sincronizados**, todo **funciona correctamente**. En esta **animación** se han representado los dos rásters mediante **dos flechas**. El ráster de la izquierda es el de **la memoria de vídeo**. Recorre cada uno de los bits almacenados. El ráster de la derecha es la flecha que recorre los LEDs de **la pantalla**
 
-(Animación)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-13-sync.gif)  
+
+Como ambos rásters están sincronizados, el patrón de la memoria de vídeo `1101` se visualiza correctamente en los LEDs de la pantalla
+
+### Ráster NO sincronizados
 
 🚧 TODO
 (DEBUG) 
