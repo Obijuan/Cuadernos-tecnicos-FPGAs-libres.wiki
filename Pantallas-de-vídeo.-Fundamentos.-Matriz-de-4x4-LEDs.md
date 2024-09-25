@@ -28,6 +28,7 @@
   * [Cableado: vídeo serializado](#cableado-v%C3%ADdeo-serializado)  
   * [Señal de vídeo](#se%C3%B1al-de-v%C3%ADdeo)  
     * [Ejemplo 7: Visualizando la señal de vídeo en el LEDOSCOPIO](#ejemplo-7-visualizando-la-se%C3%B1al-de-v%C3%ADdeo-en-el-ledoscopio)  
+    * [Ejemplo 8: Visualizando la señal de vídeo en el analizador IceRok](#ejemplo-8-visualizando-la-se%C3%B1al-de-v%C3%ADdeo-en-el-analizador-icerok)  
 
 
 
