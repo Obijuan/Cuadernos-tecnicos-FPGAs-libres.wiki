@@ -508,6 +508,8 @@ Capturamos ahora **dos señales**: la de `video` y `frame`. Esto es el **resulta
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-09-Ej08-resultado.svg)  
 
+Comprobamos que aparece la señal vídeo esperada. Cada frame tiene el valor `1101`. Y todos los frames son iguales (porque el patrón que se muestra en los LEDs es fijo)  
+
 🚧 TODO
 (DEBUG) 
 
