@@ -566,7 +566,7 @@ Cuando **los dos rásters están sincronizados**, todo **funciona correctamente*
 
 Como ambos rásters están sincronizados, el patrón de la memoria de vídeo `1101` se visualiza correctamente en los LEDs de la pantalla
 
-### Ráster NO sincronizados
+### Rásters NO sincronizados
 
 🚧 TODO
 (DEBUG) 
