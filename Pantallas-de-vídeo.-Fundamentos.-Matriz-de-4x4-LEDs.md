@@ -30,6 +30,7 @@
     * [Ejemplo 7: Visualizando la señal de vídeo en el LEDOSCOPIO](#ejemplo-7-visualizando-la-se%C3%B1al-de-v%C3%ADdeo-en-el-ledoscopio)  
     * [Ejemplo 8: Visualizando la señal de vídeo en el analizador IceRok](#ejemplo-8-visualizando-la-se%C3%B1al-de-v%C3%ADdeo-en-el-analizador-icerok)  
   * [Memoria de vídeo serie](#memoria-de-v%C3%ADdeo-serie)  
+    * [Ejemplo 9: Memoria de vídeo serie con ráster](#ejemplo-9-memoria-de-v%C3%ADdeo-serie-con-r%C3%A1ster)  
 
 
 
