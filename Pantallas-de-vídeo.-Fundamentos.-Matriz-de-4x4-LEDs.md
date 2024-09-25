@@ -498,6 +498,16 @@ La señal de `video` la metemos en el **LEDOSCOPIO** para visualizarla en los LE
 
 ### Ejemplo 8: Visualizando la señal de vídeo en el analizador IceRok
 
+La **señal de vídeo** del display 1x4 tiene frames muy pequeños: de sólo 4 bits (1 bit por pixel). Con el LEDOscopio es suficiente para verlo. Sin embargo, para señales de vídeo con frames mayores, necesitamos otra manera de visualización: El analizador lógico
+
+Para saber cuándo **termina un freme**, y por tanto, saber que en el ciclo siguiente **empieza un frame**, utilizamos el bit de más a la derecha del **ráster**. Lo denominamos `frame`, precisamente porque nos indica el **fin del frame**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-10-Ej08-cto.png)  
+
+Capturamos ahora **dos señales**: la de `video` y `frame`. Esto es el **resultado**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-09-Ej08-resultado.svg)  
+
 🚧 TODO
 (DEBUG) 
 
