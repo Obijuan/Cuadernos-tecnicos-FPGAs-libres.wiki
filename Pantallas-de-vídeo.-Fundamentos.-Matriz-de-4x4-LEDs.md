@@ -480,7 +480,7 @@ Para el caso del controlador del **ejemplo 6**, en el que se visualiza el patró
 
 ### Ejemplo 7: Visualizando la señal de vídeo en el LEDOSCOPIO
 
-La **señal de vídeo** la podemos **visualizar** fácilmente con **el LEDOSCOPIO**. Aprovechamos además para **simplificar** el circuito, utilizando registro de desplazamiento
+La **señal de vídeo** la podemos **visualizar** fácilmente con **el LEDOSCOPIO**. Aprovechamos además para **simplificar** el circuito, utilizando **registros de desplazamiento**
 
 La **pantalla** la simplificamos utiizando una **puerta AND** de habilitación. En vez de usar 4 puertas AND independientes, usamos una de 4 bits con entrada de habilitación. Hace la misma función que el circuito anterior (son equivalente): deja pasar el bit serie al **LED activo**, indicado por el **ráster**
 
@@ -495,8 +495,6 @@ Finalmente la memoria seria se implementa con un **registro de desplazamiento a 
 🚧 TODO
 
 (DEBUG) 
-* Ejemplo 7: Hecho y metido en el repo
-
 * Ejemplo 8: Visualizando la señal de vídeo en el analizador IceRok
 
 ## Memoria de vídeo serie
