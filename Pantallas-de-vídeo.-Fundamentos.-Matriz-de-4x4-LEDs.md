@@ -533,13 +533,15 @@ Ahora la memoria se divide en **3 elementos** independientes:
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+[![Click to see the youtube video](http://img.youtube.com/vi/tHtOnuoHcik/0.jpg)](https://www.youtube.com/watch?v=tHtOnuoHcik)   
+
+Inicialmente el display está apagado. Al apretar el pulsador SW1 se carga el valor `1101` en la memoria de vídeo y se visualiza en la pantalla
+
+Observamos que ahora tenemos **2 Rásters**: uno para **la memoria de vídeo** y otro para **la pantalla**. Su misión es la misma: señalar el elemento activo (usando el sistema unario-one-hot). En el caso del **ráster de memoria** se selecciona el valor del pixel actual. Se empiza por el pixel0, luego el 1, etc... La misión del **ráster de pantalla** es la de seleccionar el **LED activo**. Es el LED al que se le aplica el valor señalado por el ráster de memoria
+
 
 🚧 TODO
 (DEBUG) 
-
-
-* Otra implementación de la memoria serie
 
 # Arquitectura de los sistemas de vídeo
 
