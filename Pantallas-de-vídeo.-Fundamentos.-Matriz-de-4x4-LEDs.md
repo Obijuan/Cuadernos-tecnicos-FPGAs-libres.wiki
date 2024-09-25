@@ -511,11 +511,17 @@ Capturamos ahora **dos señales**: la de `video` y `frame`. Esto es el **resulta
 
 Comprobamos que aparece la señal vídeo esperada. Cada frame tiene el valor `1101`. Y todos los frames son iguales (porque el patrón que se muestra en los LEDs es fijo)  
 
+## Memoria de vídeo serie
+
+En el controlador actual para el display 1x4, hemos implementado la memoria de vídeo mediante un **registro de desplazamiento**, para que el dato se **serialice** y se envíe bit a bit hacia la pantalla
+
+Pero hay un **problema**. El valor almacenado en esta memoria **NO es un valor fijo**, sino que está constantemente desplazándose. ¿Qué biestable se corresponde con el pixel 0? Inicialmente el de la izquierda, pero en el instante siguiente contiene el pixel 1, y luego el 2... Y si ahora queremos meter otro valor en el pixel 0... ¿En qué biestable lo cargamos?
+
+Lo que nos interesa es tener una **memoria de vídeo fija**, que se sepa en todo momento qué biestable está asignado a qué pixel, para podermo modificar cuando queramos. La solución es utilizar un **registro** para almacenar el valor, y un circuito para **serializar** este valor, enviándolo bit a bit hacia la pantalla
+
 🚧 TODO
 (DEBUG) 
 
-
-## Memoria de vídeo serie
 
 * Otra implementación de la memoria serie
 
