@@ -490,6 +490,10 @@ Finalmente la memoria seria se implementa con un **registro de desplazamiento a 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-07-Ej07-Ledoscopio.png)  
 
+El circuito es **equivalente** al **ejemplo 6**, pero mucho más compacto.  
+La señal de `video` la metemos en el **LEDOSCOPIO** para visualizarla en los LEDs. Este es el **resultado**:
+
+(Dibujo)  
 
 
 🚧 TODO
