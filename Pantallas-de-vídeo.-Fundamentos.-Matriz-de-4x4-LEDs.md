@@ -572,11 +572,21 @@ Como ambos rásters están sincronizados, el patrón de la memoria de vídeo `11
 🚧 TODO
 (DEBUG) 
 
-# Arquitectura de los sistemas de vídeo
+* Animación
 
-🚧 TODO
+### Ejemplo 11: Efecto de los rásters NO sincronizados
+
+TODO
+
+### Manteniendo la sincronización
+
+TODO
 
 # Display 1x4: Versión 3
+
+TODO
+
+# Arquitectura de los sistemas de vídeo
 
 🚧 TODO
 
