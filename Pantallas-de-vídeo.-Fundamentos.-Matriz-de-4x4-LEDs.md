@@ -495,11 +495,11 @@ La señal de `video` la metemos en el **LEDOSCOPIO** para visualizarla en los LE
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-08-Ej07-resultado.svg)  
 
+### Ejemplo 8: Visualizando la señal de vídeo en el analizador IceRok
 
 🚧 TODO
-
 (DEBUG) 
-* Ejemplo 8: Visualizando la señal de vídeo en el analizador IceRok
+
 
 ## Memoria de vídeo serie
 
