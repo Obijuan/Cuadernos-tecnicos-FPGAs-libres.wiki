@@ -560,6 +560,10 @@ En la arquitectura de nuestro controlador tenemos ahora **2 rásters**: Uno para
 
 ### Rásters sincronizados
 
+Cuando los dos rásters están sincronizados, todo funciona correctamente
+
+(Animación)  
+
 🚧 TODO
 (DEBUG) 
 
