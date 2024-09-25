@@ -27,7 +27,7 @@
   * [Reduciendo el consumo: Imagen rasterizada y refresco](#reduciendo-el-consumo-imagen-rasterizada-y-refresco)  
   * [Cableado: vídeo serializado](#cableado-v%C3%ADdeo-serializado)  
   * [Señal de vídeo](#se%C3%B1al-de-v%C3%ADdeo)  
-  * [Ejemplo 7: Visualizando la señal de vídeo en el LEDOSCOPIO](#ejemplo-7-visualizando-la-se%C3%B1al-de-v%C3%ADdeo-en-el-ledoscopio)  
+    * [Ejemplo 7: Visualizando la señal de vídeo en el LEDOSCOPIO](#ejemplo-7-visualizando-la-se%C3%B1al-de-v%C3%ADdeo-en-el-ledoscopio)  
 
 
 
@@ -478,7 +478,17 @@ Para el caso del controlador del **ejemplo 6**, en el que se visualiza el patró
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-06-senal-video.svg)  
 
-## Ejemplo 7: Visualizando la señal de vídeo en el LEDOSCOPIO
+### Ejemplo 7: Visualizando la señal de vídeo en el LEDOSCOPIO
+
+La **señal de vídeo** la podemos **visualizar** fácilmente con **el LEDOSCOPIO**. Aprovechamos además para **simplificar** el circuito, utilizando registro de desplazamiento
+
+La **pantalla** la simplificamos utiizando una **puerta AND** de habilitación. En vez de usar 4 puertas AND independientes, usamos una de 4 bits con entrada de habilitación. Hace la misma función que el circuito anterior (son equivalente): deja pasar el bit serie al **LED activo**, indicado por el **ráster**
+
+El ráster es un **registro de desplazamiento a la derecha**, a la velocidad del reloj del sistema, conectado en anillo. Su **salida en paralelo** indica, en **unario** (one-hot), cuál es el **LED activo**
+
+Finalmente la memoria seria se implementa con un **registro de desplazamiento a la izquierda**, a la velocidad del reloj del sistema
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-07-Ej07-Ledoscopio.png)  
 
 
 
