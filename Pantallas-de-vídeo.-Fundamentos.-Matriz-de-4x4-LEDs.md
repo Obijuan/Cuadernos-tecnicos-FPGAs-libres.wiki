@@ -517,7 +517,23 @@ En el controlador actual para el display 1x4, hemos implementado la memoria de v
 
 Pero hay un **problema**. El valor almacenado en esta memoria **NO es un valor fijo**, sino que está constantemente desplazándose. ¿Qué biestable se corresponde con el pixel 0? Inicialmente el de la izquierda, pero en el instante siguiente contiene el pixel 1, y luego el 2... Y si ahora queremos meter otro valor en el pixel 0... ¿En qué biestable lo cargamos?
 
-Lo que nos interesa es tener una **memoria de vídeo fija**, que se sepa en todo momento qué biestable está asignado a qué pixel, para podermo modificar cuando queramos. La solución es utilizar un **registro** para almacenar el valor, y un circuito para **serializar** este valor, enviándolo bit a bit hacia la pantalla
+Lo que nos interesa es tener una **memoria de vídeo fija**, que se sepa en todo momento qué biestable está asignado a qué pixel, para poderlo modificar cuando queramos. La solución es utilizar un **registro** para almacenar el valor, y un circuito para **serializar** este valor, enviándolo bit a bit hacia la pantalla
+
+Este es el **nuevo circuito en Icestudio**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-11-Ej09-cto.png)  
+
+Ahora la memoria se divide en 3 elementos independientes:
+
+* **Un registro** (Implementado mediante 4 Biestables D) que almacena el valor que se quiere visualizar. Este es el registro que hay que **sobreescribir** para dibujar otro patrón en los LEDs del display. En el ejemplo inicialmente el valor es 0, y al apretar el pulsador SW1 se carga con el nuevo patrón: `1101`
+
+* **Un serializador**. Es el elemento que toma el valor del registro y lo envía **bit a bit** por la señal de vídeo serie. Como estamos trabajando en el **sistema unario**, para centrarnos en los fundamentos, este serializador está formado por **4 multiplexores 2-1 en cascada**
+
+* **Ráster de memoria**: Es un contador unario (one-hot) que nos indica qué pixel de la memoria de vídeo es el **pixel actual** que hay que enviar por la señal de vídeo. Primero está seleccionado el pixel 0, luego el 1, luego el 2, etc...
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
 
 🚧 TODO
 (DEBUG) 
