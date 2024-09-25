@@ -519,6 +519,8 @@ Pero hay un **problema**. El valor almacenado en esta memoria **NO es un valor f
 
 Lo que nos interesa es tener una **memoria de vídeo fija**, que se sepa en todo momento qué biestable está asignado a qué pixel, para poderlo modificar cuando queramos. La solución es utilizar un **registro** para almacenar el valor, y un circuito para **serializar** este valor, enviándolo bit a bit hacia la pantalla
 
+### Ejemplo 9: Memoria de vídeo serie con ráster
+
 Este es el **nuevo circuito en Icestudio**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-11-Ej09-cto.png)  
@@ -538,6 +540,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 Inicialmente el display está apagado. Al apretar el pulsador SW1 se carga el valor `1101` en la memoria de vídeo y se visualiza en la pantalla
 
 Observamos que ahora tenemos **2 Rásters**: uno para **la memoria de vídeo** y otro para **la pantalla**. Su misión es la misma: señalar el elemento activo (usando el sistema unario-one-hot). En el caso del **ráster de memoria** se selecciona el valor del pixel actual. Se empiza por el pixel0, luego el 1, etc... La misión del **ráster de pantalla** es la de seleccionar el **LED activo**. Es el LED al que se le aplica el valor señalado por el ráster de memoria
+
+### Ejemplo 10: Memoria de vídeo serie con ráster (Implementación 2)  
 
 
 🚧 TODO
