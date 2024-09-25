@@ -545,6 +545,11 @@ Observamos que ahora tenemos **2 Rásters**: uno para **la memoria de vídeo** y
 
 ### Ejemplo 10: Memoria de vídeo serie con ráster (Implementación 2)  
 
+Este es el mismo ejemplo 9: la memoria de vídeo con ráster, pero implementando usando registros de desplazamiento y un **multiplexor 2-1 unario**. El **raster de memoria** es exactamente igual que el de pantalla: un **registro de desplazamiento del sistema a la derecha**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-12-Ej10-cto.png)  
+
+
 
 🚧 TODO
 (DEBUG) 
