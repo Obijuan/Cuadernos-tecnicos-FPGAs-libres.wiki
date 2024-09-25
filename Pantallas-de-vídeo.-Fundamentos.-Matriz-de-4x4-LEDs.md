@@ -32,8 +32,7 @@
   * [Memoria de vídeo serie](#memoria-de-v%C3%ADdeo-serie)  
     * [Ejemplo 9: Memoria de vídeo serie con ráster](#ejemplo-9-memoria-de-v%C3%ADdeo-serie-con-r%C3%A1ster)  
     * [Ejemplo 10: Memoria de vídeo serie con ráster (Implementación 2)](#ejemplo-10-memoria-de-v%C3%ADdeo-serie-con-r%C3%A1ster-implementaci%C3%B3n-2)  
-* [Arquitectura de los sistemas de vídeo](#arquitectura-de-los-sistemas-de-v%C3%ADdeo)  
-
+  * [El problema de la sincronización](#el-problema-de-la-sincronizaci%C3%B3n)  
 
 
 # Introducción
