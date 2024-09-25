@@ -523,7 +523,7 @@ Este es el **nuevo circuito en Icestudio**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-11-Ej09-cto.png)  
 
-Ahora la memoria se divide en 3 elementos independientes:
+Ahora la memoria se divide en **3 elementos** independientes:
 
 * **Un registro** (Implementado mediante 4 Biestables D) que almacena el valor que se quiere visualizar. Este es el registro que hay que **sobreescribir** para dibujar otro patrón en los LEDs del display. En el ejemplo inicialmente el valor es 0, y al apretar el pulsador SW1 se carga con el nuevo patrón: `1101`
 
