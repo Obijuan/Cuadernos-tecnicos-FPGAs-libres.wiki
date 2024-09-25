@@ -482,7 +482,7 @@ Para el caso del controlador del **ejemplo 6**, en el que se visualiza el patró
 
 La **señal de vídeo** la podemos **visualizar** fácilmente con **el LEDOSCOPIO**. Aprovechamos además para **simplificar** el circuito, utilizando **registros de desplazamiento**
 
-La **pantalla** la simplificamos utiizando una **puerta AND** de habilitación. En vez de usar 4 puertas AND independientes, usamos una de 4 bits con entrada de habilitación. Hace la misma función que el circuito anterior (son equivalentes): deja pasar el bit serie al **LED activo**, indicado por el **ráster**
+La **pantalla** la simplificamos utilizando una **puerta AND** de habilitación. En vez de usar 4 puertas AND independientes, usamos una de 4 bits con entrada de habilitación. Hace la misma función que el circuito anterior (son equivalentes): deja pasar el bit serie al **LED activo**, indicado por el **ráster**
 
 El ráster es un **registro de desplazamiento a la derecha**, a la velocidad del reloj del sistema, conectado en anillo. Su **salida en paralelo** indica, en **unario** (one-hot), cuál es el **LED activo**
 
