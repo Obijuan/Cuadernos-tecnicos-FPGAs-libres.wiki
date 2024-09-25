@@ -34,6 +34,7 @@
     * [Ejemplo 10: Memoria de vídeo serie con ráster (Implementación 2)](#ejemplo-10-memoria-de-v%C3%ADdeo-serie-con-r%C3%A1ster-implementaci%C3%B3n-2)  
   * [El problema de la sincronización](#el-problema-de-la-sincronizaci%C3%B3n)  
     * [Rásters sincronizados](#r%C3%A1sters-sincronizados)  
+    * [Rásters NO sincronizados](#r%C3%A1sters-no-sincronizados)  
 
 
 # Introducción
