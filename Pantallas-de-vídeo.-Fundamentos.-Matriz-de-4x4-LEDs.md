@@ -554,10 +554,14 @@ Ambos circuitos, de los ejemplos 9 y 10, **son equivalentes**, y ocupan los **mi
 
 Ya, por fin, tenemos un controlador final. Incluye todos **los conceptos** que necesitamos para **escalarlo** a pantallas más grandes: **Memoria de vídeo**, **señal de vídeo**, **refresco**, **frame**, **ráster**...
 
-# Arquitectura de los sistemas de vídeo
+## El problema de la sincronización
 
 🚧 TODO
 (DEBUG) 
+
+# Arquitectura de los sistemas de vídeo
+
+🚧 TODO
 
 # Display 1x4: Versión 3
 
