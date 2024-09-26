@@ -610,7 +610,11 @@ El resultado es que **los rásteres se sincronizan**, aunque hay un frame al com
 
 ### Ejemplo 12: Implementación de la sincronización
 
+En este ejemplo se muestra la **implementación de la sincronización**. Inicialente los dos ráster están desincronizados. El ráster 2 se actualiza con el valor correcto cuando se recibe la señal `vsync`. Está implementando mediante un **registro de desplazamiento a la derecha del sistema**, con entrada de `load`. La señal de `vsync` está conectada directamente a `load`
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-19-Ej-12-vsync.png)  
+
+Al ejecutarse efectivamente en los LEDs se ve el valor correcto: 🔴🔴⚫🔴
 
 🚧 TODO
 (DEBUG) 
