@@ -591,6 +591,21 @@ Este es el resultado. Comprobamos que efectivamente el valor que se visualiza es
 
 ### Manteniendo la sincronización
 
+¿Cómo mantener la sincronización entre la memoria de vídeo y la pantalla? Necesitamos enviar una **señal adicional de sincronización**, que llamaremos `vsync` (Syncronización vertical). Esta señal en realidad ya la hemos usado antes: es la que indica cuándo finaliza el frame, y por tanto, que en el siguiente ciclo comienza un **frame nuevo**
+
+Entre la memoria y la pantalla hay 2 hilos, uno con **la señal de vídeo** (`video`) y otra con la **señal de sincronización** (`vsync`)
+
+(Dibujo)  
+
+La **señal de sincronización** es fácil de generar: la tomamos del bit más a la derecha del ráster 1. Cuando la pantalla la recibe, **reinicia el ráster 2** para que apunte al **pixel 0**. A partir de ahí ya los dos rásteres **permanecerán sincronizados**
+
+En esta **animación** se muestra el proceso de sincronización...
+
+(Animación)  
+
+
+
+
 🚧 TODO
 (DEBUG) 
 
