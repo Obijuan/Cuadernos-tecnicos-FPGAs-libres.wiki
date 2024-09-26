@@ -580,6 +580,14 @@ El resultado de esta desincronización es que el patrón de la memoria de vídeo
 
 ### Ejemplo 11: Efecto de los rásters NO sincronizados
 
+Este es el mismo ejemplo que el 10, pero los rásters están **desincronizados** para apreciar el efecto en los LEDs
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-15-Ej-11-no-sync.png)  
+
+Este es el resultado. Comprobamos que efectivamente el valor que se visualiza es 🔴🔴🔴⚫ en vez de 🔴🔴⚫🔴
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-16-Ej-11-result.png)  
+
 🚧 TODO
 (DEBUG) 
 
