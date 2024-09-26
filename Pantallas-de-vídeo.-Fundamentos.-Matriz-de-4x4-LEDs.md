@@ -38,6 +38,7 @@
     * [Ejemplo 11: Efecto de los rásters no sincronizados](#ejemplo-11-efecto-de-los-r%C3%A1sters-no-sincronizados)  
     * [Manteniendo la sincronización](#manteniendo-la-sincronizaci%C3%B3n)  
     * [Ejemplo 12: Implementación de la sincronización](#ejemplo-12-implementaci%C3%B3n-de-la-sincronizaci%C3%B3n)  
+* [Display 1x4: Versión 3](#display-1x4-versi%C3%B3n-3)  
 
 
 # Introducción
