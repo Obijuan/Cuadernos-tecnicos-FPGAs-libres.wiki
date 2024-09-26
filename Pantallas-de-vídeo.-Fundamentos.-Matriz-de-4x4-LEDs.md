@@ -588,16 +588,10 @@ Este es el resultado. Comprobamos que efectivamente el valor que se visualiza es
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-16-Ej-11-result.png)  
 
-🚧 TODO
-(DEBUG) 
-
-
-
-TODO
-
 ### Manteniendo la sincronización
 
-TODO
+🚧 TODO
+(DEBUG) 
 
 # Display 1x4: Versión 3
 
