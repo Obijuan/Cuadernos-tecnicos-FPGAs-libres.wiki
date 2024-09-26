@@ -565,7 +565,7 @@ Cuando **los dos rásters están sincronizados**, todo **funciona correctamente*
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-13-sync.gif)  
 
-Como ambos rásters están sincronizados, el patrón de la memoria de vídeo `1101` se visualiza correctamente en los LEDs de la pantalla
+Como ambos rásters están sincronizados, el patrón de la memoria de vídeo `1101` se visualiza correctamente en los LEDs de la pantalla: 🔴🔴⚫🔴
 
 ### Rásters NO sincronizados
 
