@@ -35,6 +35,7 @@
   * [El problema de la sincronización](#el-problema-de-la-sincronizaci%C3%B3n)  
     * [Rásters sincronizados](#r%C3%A1sters-sincronizados)  
     * [Rásters NO sincronizados](#r%C3%A1sters-no-sincronizados)  
+    * [Ejemplo 11: Efecto de los rásters no sincronizados](#ejemplo-11-efecto-de-los-r%C3%A1sters-no-sincronizados)  
 
 
 # Introducción
