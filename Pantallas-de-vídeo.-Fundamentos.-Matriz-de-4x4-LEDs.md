@@ -595,7 +595,7 @@ Este es el resultado. Comprobamos que efectivamente el valor que se visualiza es
 
 Entre la memoria y la pantalla hay 2 hilos, uno con **la señal de vídeo** (`video`) y otra con la **señal de sincronización** (`vsync`)
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-17-vsync.svg)  
 
 La **señal de sincronización** es fácil de generar: la tomamos del bit más a la derecha del ráster 1. Cuando la pantalla la recibe, **reinicia el ráster 2** para que apunte al **pixel 0**. A partir de ahí ya los dos rásteres **permanecerán sincronizados**
 
