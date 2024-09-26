@@ -605,6 +605,11 @@ En esta **animación** se muestra el proceso de sincronización. Inicialmente el
 
 En la segunda vuelta del ráster 1 ambos rásteres ya están sincronizados, apuntando a los mismos píxeles. Y lo mismo en la tercera vuelta. Ahí es donde se para la animación, y se vuelve a comenzar
 
+El resultado es que **los rásteres se sincronizan**, aunque hay un frame al comienzo que saldrá distinto
+
+### Ejemplo 12: Implementación de la sincronización
+
+
 
 🚧 TODO
 (DEBUG) 
