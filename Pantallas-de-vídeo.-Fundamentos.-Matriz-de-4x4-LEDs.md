@@ -569,12 +569,20 @@ Como ambos rásters están sincronizados, el patrón de la memoria de vídeo `11
 
 ### Rásters NO sincronizados
 
+Sin embargo, si los rásters no están sincronizados, la imagen mostrada en los LEDs NO será la misma que la que se encuentra en la **memoria de vídeo**. ¡El patrón saldrá desplazado!
+
+En esta **animación** vemos lo que ocurre. El ráster 2 está **adelantado** con respecto al ráster 1. Debido a ello, cuando el ráster 1 está "señalando" el dato del pixel 0, el ráster 2 está "apuntando" al pixel 1, por lo que se enciende el LED incorrecto
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-14-no-sync.gif)  
+
+El resultado de esta desincronización es que el patrón de la memoria de vídeo `1101` se visualiza en la pantalla como 🔴🔴🔴⚫
+
+### Ejemplo 11: Efecto de los rásters NO sincronizados
+
 🚧 TODO
 (DEBUG) 
 
-* Animación
 
-### Ejemplo 11: Efecto de los rásters NO sincronizados
 
 TODO
 
