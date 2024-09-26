@@ -599,11 +599,11 @@ Entre la memoria y la pantalla hay 2 hilos, uno con **la señal de vídeo** (`vi
 
 La **señal de sincronización** es fácil de generar: la tomamos del bit más a la derecha del ráster 1. Cuando la pantalla la recibe, **reinicia el ráster 2** para que apunte al **pixel 0**. A partir de ahí ya los dos rásteres **permanecerán sincronizados**
 
-En esta **animación** se muestra el proceso de sincronización...
+En esta **animación** se muestra el proceso de sincronización. Inicialmente el **ráster 1** y el **ráster 2** están **desincronizados** (por 2 píxeles). Cuando el ráster 1 llega al pixel 3, se **activa la señal de sincronización**, y el ráster 2 retorna al pixel 0, por lo que quedan sincronizados
 
-(Animación)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-19-vsync.gif)  
 
-
+En la segunda vuelta del ráster 1 ambos rásteres ya están sincronizados, apuntando a los mismos píxeles. Y lo mismo en la tercera vuelta. Ahí es donde se para la animación, y se vuelve a comenzar
 
 
 🚧 TODO
