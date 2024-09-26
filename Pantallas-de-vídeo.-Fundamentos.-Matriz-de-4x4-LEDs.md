@@ -616,12 +616,10 @@ En este ejemplo se muestra la **implementación de la sincronización**. Inicial
 
 Al ejecutarse efectivamente en los LEDs se ve el valor correcto: 🔴🔴⚫🔴
 
-🚧 TODO
-(DEBUG) 
-
 # Display 1x4: Versión 3
 
-TODO
+🚧 TODO
+(DEBUG) 
 
 # Arquitectura de los sistemas de vídeo
 
