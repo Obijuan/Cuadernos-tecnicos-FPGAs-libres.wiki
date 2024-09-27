@@ -626,8 +626,21 @@ En todos ellos usaremos **un único ráster**, para seleccionar el **LED activo*
 
 ## Componente screen 1x4
 
+Hay un elemento común a todos los controladores: Es el **controlador de pantalla**. Se encarga de **recibir la señal de vídeo**, **demultiplexarla** y **mostrarla en los LEDs**. Es lo que denominamos **el refresco**. Es el circuito que **refresca** la pantalla. Recordamos que la **imagen** que se muestra NO es fija, sino que sólo hay un LED encendido cada vez. Vemos una imagen fija por **la ilusión óptica**
+
+Esta es la pinta que tiene nuestro **controlador de refresco** para la pantalla:
+
 🚧 TODO
 (DEBUG) 
+
+(Dibujo)  
+
+Este controlador está disponible en la colección IceLEDs
+
+### Implementación
+### Ejemplo 13: Lamp-test
+
+
 
 ## Controlador paralelo
 
