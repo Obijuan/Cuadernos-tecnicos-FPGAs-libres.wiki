@@ -622,6 +622,45 @@ Al ejecutarse efectivamente en los LEDs se ve el valor correcto: 🔴🔴⚫🔴
 🚧 TODO
 (DEBUG) 
 
+## Componente screen 1x4
+
+
+## Controlador paralelo
+
+🚧 TODO
+* Escritura directa de valores de 4bits. Ideal para mostrar valores de 4 bits 
+  (Pantalla de "texto"). Pantalla orientada a nibbles
+
+### Implementación 1
+### Implementación 2
+### Ejemplo 13: Secuencia de dos valores en los LEDs
+
+## Controlador 4x1 bits
+
+* Controlador para acceder a los bits independientes de la pantalla
+* Ideal para hacer "dibujos" con píxeles, o mostrar cosas independientes en los LEDs
+
+### Implementación
+
+* Acceso directo (No sincronizacion). Se deja para el controlador de alto nivel
+
+### Ejemplo 14: Animación
+
+* Mostrar una animación... 1000, 1100, 1110, 1111, 0111, 0011, 0001, 0000
+* Sincronización: Ráster de acceso a memoria un ciclo por detrás del ráster de visualización
+
+## Generación directa de la señal de vídeo
+
+## Combinación de señales de vídeo
+
+## Cursor en LEDs
+
+## Ejemplo: Aplicación HWPAINT 1x4!
+
+# Display matricial 2x2
+
+# Display matricial 4x4
+
 # Arquitectura de los sistemas de vídeo
 
 🚧 TODO
