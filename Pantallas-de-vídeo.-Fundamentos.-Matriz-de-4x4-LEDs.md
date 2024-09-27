@@ -39,6 +39,7 @@
     * [Manteniendo la sincronización](#manteniendo-la-sincronizaci%C3%B3n)  
     * [Ejemplo 12: Implementación de la sincronización](#ejemplo-12-implementaci%C3%B3n-de-la-sincronizaci%C3%B3n)  
 * [Display 1x4: Versión 3](#display-1x4-versi%C3%B3n-3)  
+  * [Componente Screen 1x4](#componente-screen-1x4)  
 
 
 # Introducción
@@ -623,11 +624,10 @@ Ya tenemos todos los conocimientos para construir el **controlador de vídeo fin
 
 En todos ellos usaremos **un único ráster**, para seleccionar el **LED activo** de la pantalla, y el determinar el **valor del pixel activo**. De esta forma no tenemos problemas de sincronización. Esto lo podemos hacer porque tanto la **pantalla** como la **memoria de vídeo** están en la misma FPGA (y no hay que tirar cables)
 
-🚧 TODO
-(DEBUG) 
-
 ## Componente screen 1x4
 
+🚧 TODO
+(DEBUG) 
 
 ## Controlador paralelo
 
