@@ -632,14 +632,17 @@ Esta es la pinta que tiene nuestro **circuito de refresco** para la pantalla:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-01-refresh.svg)  
 
+Como entrada recibe la **señal de vídeo**. A la salida se conectan los **LEDs** y sale el ráster (en unario one-hot) así como la señal de `vsync` que indica cuándo acaba el frame
+
+Este controlador está disponible en la [colección IceLEDs](https://github.com/FPGAwars/iceLeds)  
+
+### Implementación
+
 🚧 TODO
 (DEBUG) 
 
-(Dibujo)  
 
-Este controlador está disponible en la colección IceLEDs
 
-### Implementación
 ### Ejemplo 13: Lamp-test
 
 
