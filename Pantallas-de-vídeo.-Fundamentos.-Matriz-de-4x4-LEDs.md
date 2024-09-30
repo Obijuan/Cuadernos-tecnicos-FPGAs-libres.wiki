@@ -660,7 +660,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Controlador paralelo
 
-Este controlador permite mostrar un ***valor de 4 bits** directamente en la pantalla. El valor se introduce por su **entrada de datos** y se muestra en el **display** al activarse la **señal de escritura** `write`
+Este controlador permite mostrar un **valor de 4 bits** directamente en la pantalla. El valor se introduce por su **entrada de datos** y se muestra en el **display** al activarse la **señal de escritura** `write`
 
 (Dibujo)  
 
