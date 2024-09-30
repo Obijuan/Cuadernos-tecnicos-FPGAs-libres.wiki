@@ -648,17 +648,19 @@ El módulo incluye el **ráster** y la **puerta AND** de habilitación para acti
 
 ### Ejemplo 13: Lamp-test
 
-En este ejemplo se **encienden** todos los LEDs, para comprobar que el **circuito de refresh** funciona correctamente
+En este ejemplo se **encienden** todos los LEDs, para comprobar que el **circuito de refresco** funciona correctamente. 
+En paralelo se coloca una pantalla de 4 LEDs sin refresco. Se activa/desactiva con el pulsador `SW1`. De esta forma se puede **comprobar** que efectivamente el **brillo** de la **pantalla de refresco** es menor que **la pantalla sin refresco**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-03-Ej-13-lamp-test.png)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
 
 
 
 🚧 TODO
 (DEBUG) 
-
-
-
-
-
 
 
 ## Controlador paralelo
