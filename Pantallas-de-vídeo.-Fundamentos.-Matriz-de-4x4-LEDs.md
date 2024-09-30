@@ -639,12 +639,20 @@ Este controlador está disponible en la [colección IceLEDs](https://github.com/
 
 ### Implementación
 
+Esta es la implementación del controlador:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-02-refresh-impl.png)  
+
+El módulo incluye el **ráster** y la **puerta AND** de habilitación para activar el LED actual
+
+### Ejemplo 13: Lamp-test
+
 🚧 TODO
 (DEBUG) 
 
 
 
-### Ejemplo 13: Lamp-test
+
 
 
 
