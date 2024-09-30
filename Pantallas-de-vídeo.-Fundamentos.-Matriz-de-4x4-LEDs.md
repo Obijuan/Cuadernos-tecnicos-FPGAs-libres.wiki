@@ -624,11 +624,13 @@ Ya tenemos todos los conocimientos para construir el **controlador de vídeo fin
 
 En todos ellos usaremos **un único ráster**, para seleccionar el **LED activo** de la pantalla, y el determinar el **valor del pixel activo**. De esta forma no tenemos problemas de sincronización. Esto lo podemos hacer porque tanto la **pantalla** como la **memoria de vídeo** están en la misma FPGA (y no hay que tirar cables)
 
-## Componente screen 1x4
+## Componente refresh 1x4
 
-Hay un elemento común a todos los controladores: Es el **controlador de pantalla**. Se encarga de **recibir la señal de vídeo**, **demultiplexarla** y **mostrarla en los LEDs**. Es lo que denominamos **el refresco**. Es el circuito que **refresca** la pantalla. Recordamos que la **imagen** que se muestra NO es fija, sino que sólo hay un LED encendido cada vez. Vemos una imagen fija por **la ilusión óptica**
+Hay un elemento común a todos los controladores: Es el **circuito de refresco de pantalla**. Se encarga de **recibir la señal de vídeo**, **demultiplexarla** y **mostrarla en los LEDs**. Recordamos que la **imagen** que se muestra NO es fija, sino que sólo hay un LED encendido cada vez. Vemos una imagen fija por **la ilusión óptica**
 
-Esta es la pinta que tiene nuestro **controlador de refresco** para la pantalla:
+Esta es la pinta que tiene nuestro **circuito de refresco** para la pantalla:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-01-refresh.svg)  
 
 🚧 TODO
 (DEBUG) 
