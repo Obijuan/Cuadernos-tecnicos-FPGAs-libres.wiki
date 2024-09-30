@@ -648,6 +648,10 @@ El módulo incluye el **ráster** y la **puerta AND** de habilitación para acti
 
 ### Ejemplo 13: Lamp-test
 
+En este ejemplo se **encienden** todos los LEDs, para comprobar que el **circuito de refresh** funciona correctamente
+
+
+
 🚧 TODO
 (DEBUG) 
 
