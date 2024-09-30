@@ -629,13 +629,13 @@ En todos ellos usaremos **un único ráster**, para seleccionar el **LED activo*
 
 ## Componente refresh 1x4
 
-Hay un elemento común a todos los controladores: Es el **circuito de refresco de pantalla**. Se encarga de **recibir la señal de vídeo**, **demultiplexarla** y **mostrarla en los LEDs**. Recordamos que la **imagen** que se muestra NO es fija, sino que sólo hay un LED encendido cada vez. Vemos una imagen fija por **la ilusión óptica**
+Hay un elemento común a **todos los controladores**. Es el **circuito de refresco de pantalla**. Se encarga de **recibir la señal de vídeo**, **demultiplexarla** y **mostrarla en los LEDs**. Recordamos que la **imagen** que se muestra NO es fija, sino que sólo hay un LED encendido cada vez. Vemos una imagen fija por **la ilusión óptica**
 
 Esta es la pinta que tiene nuestro **circuito de refresco** para la pantalla:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-01-refresh.svg)  
 
-Como entrada recibe la **señal de vídeo**. A la salida se conectan los **LEDs** y sale el ráster (en unario one-hot) así como la señal de `vsync` que indica cuándo acaba el frame
+Como entrada recibe la **señal de vídeo**, compuesta por los **frames** de 4 bits. Como salida tiene los LEDs de la pantalla, en los que realiza el **refresco**. Además saca el valor actual del **ráster de pantalla** y la señal `vsync`, para usarlo en el resto de controladores. 
 
 Este controlador está disponible en la [colección IceLEDs](https://github.com/FPGAwars/iceLeds)  
 
@@ -660,10 +660,11 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Controlador paralelo
 
-Este controlador permite mostrar un **valor de 4 bits** directamente en la pantalla. El valor se introduce por su **entrada de datos** y se muestra en el **display** al activarse la **señal de escritura** `write`
+Este controlador ofrece una **interfaz paralela** de acceso a la pantalla, pudiendo escribir un **valor de 4 bits** directamente. Es el controlador más básico y sencillo. Al activarse su señal de escritura `write` se almacena el valor y se muestra en la pantalla
 
 (Dibujo)  
 
+El valor escrito se almacena en una memoria de vídeo 1x4 (Un registro de 4 bits) y se envía a los LEDs por **refresco**, usando un **pixel clock** de 12Mhz, lo que da un **framerate** de 3Mhzs
 
 🚧 TODO
 (DEBUG) 
