@@ -655,17 +655,14 @@ En paralelo se coloca una pantalla de 4 LEDs sin refresco. Se activa/desactiva c
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+[![Click to see the youtube video](http://img.youtube.com/vi/VgfLUK--UVk/0.jpg)](https://www.youtube.com/watch?v=VgfLUK--UVk)   
+
+## Controlador paralelo
 
 
 
 🚧 TODO
 (DEBUG) 
-
-
-## Controlador paralelo
-
-🚧 TODO
 * Escritura directa de valores de 4bits. Ideal para mostrar valores de 4 bits 
   (Pantalla de "texto"). Pantalla orientada a nibbles
 
