@@ -41,6 +41,7 @@
 * [Display 1x4: Versión 3](#display-1x4-versi%C3%B3n-3)  
   * [Componente Refresh 1x4](#componente-refresh-1x4)  
     * [Implementación](#implementaci%C3%B3n)  
+    * [Ejemplo 13: Lamp Test](#ejemplo-13-lamp-test)  
 
 
 # Introducción
