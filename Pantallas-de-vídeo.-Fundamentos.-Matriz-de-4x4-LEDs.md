@@ -660,6 +660,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Controlador paralelo
 
+Este controlador permite mostrar un ***valor de 4 bits** directamente en la pantalla. El valor se introduce por su **entrada de datos** y se muestra en el **display** al activarse la **señal de escritura** `write`
+
+(Dibujo)  
 
 
 🚧 TODO
@@ -669,7 +672,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Implementación 1
 ### Implementación 2
-### Ejemplo 13: Secuencia de dos valores en los LEDs
+### Ejemplo 14: Secuencia de dos valores en los LEDs
+
 
 ## Controlador 4x1 bits
 
