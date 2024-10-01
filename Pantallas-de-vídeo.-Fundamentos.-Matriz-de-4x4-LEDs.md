@@ -721,11 +721,18 @@ Para la implementación se utiliza una **memoria 4x1 dual**, con direcciones **u
 
 ### Ejemplo 15: Animación
 
+En este ejemplo de uso del controlador se genera una secuencia de movimiento en los LEDs, pero escribiéndose los bits de manera independiente. Se utiliza un contador unario para poner a `1` todos los píxeles, secuencialmente. Al terminar se cambia el valor a `0` y se vuelve a recorrer la memoria apagando todos los LEDs. Finalmente se vuelve al comienzo
+
+La secuencia que se genera en los LEDs es: Secuencia: 🔴⚫⚫⚫, 🔴🔴⚫⚫, 🔴🔴🔴⚫, 🔴🔴🔴🔴, ⚫🔴🔴🔴, ⚫⚫🔴🔴, ⚫⚫⚫🔴 y ⚫⚫⚫⚫
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-10-Ej-15-anim.png)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+
 🚧 TODO  
 (DEBUG)  
-
-* Mostrar una animación... 1000, 1100, 1110, 1111, 0111, 0011, 0001, 0000
-* Sincronización: Ráster de acceso a memoria un ciclo por detrás del ráster de visualización
 
 ## Generación directa de la señal de vídeo
 
