@@ -714,11 +714,14 @@ Los controladores de acceso a pixel son los que nos permiten hacer "dibujos". Au
 
 ### Implementación
 
-🚧 TODO  
-(DEBUG)  
+Para la implementación se utiliza una **memoria 4x1 dual**, con direcciones **unarias**. El ráster se utiliza para direccionar esta memoria y refrescar la pantalla
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-09-mem-impl.png)  
 
 ### Ejemplo 15: Animación
+
+🚧 TODO  
+(DEBUG)  
 
 * Mostrar una animación... 1000, 1100, 1110, 1111, 0111, 0011, 0001, 0000
 * Sincronización: Ráster de acceso a memoria un ciclo por detrás del ráster de visualización
