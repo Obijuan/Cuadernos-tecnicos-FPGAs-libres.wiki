@@ -682,12 +682,17 @@ En Displays con muchos LEDs es algo que hay que tener en cuenta para que la imag
 
 ### Implementación 2
 
+En esta segunda implementación la **escritura asíncrona** se realiza en un **registro buffer** intermedio. Cuándo se activa la señal `vsync` el buffer se escribe en la memoria de vídeo. De esta forma siempre se muestra el **frame completo**, con independencia de cuándo se hace la escritura en el controlador
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-06-display-1x4-impl2.png)  
+
+Esta implementación depende del controlador de la implementación 1
+
+### Ejemplo 14: Secuencia de dos valores en los LEDs
+
 
 🚧 TODO  
 (DEBUG) 
-
-
-### Ejemplo 14: Secuencia de dos valores en los LEDs
 
 
 ## Controlador 4x1 bits
