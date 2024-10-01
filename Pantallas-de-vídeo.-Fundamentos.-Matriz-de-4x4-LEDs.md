@@ -707,16 +707,15 @@ En este controlador se acceden a los **pixels** de la pantalla **individualmente
 
 Para trabajar en lo fundamental, usaremos una memoria con direcciones en **unario** (one-hot). En ella, la dirección del primer pixel es `0001`, y los siguientes píxeles están en `0010`, `0100` y `1000`
 
-(Dibujo controlador)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-08-mem.svg)  
 
 Los controladores de acceso a pixel son los que nos permiten hacer "dibujos". Aunque en un display 1x4 apenas se puede hacer nada
+
+### Implementación
 
 🚧 TODO  
 (DEBUG)  
 
-### Implementación
-
-* Acceso directo (No sincronizacion). Se deja para el controlador de alto nivel
 
 ### Ejemplo 15: Animación
 
