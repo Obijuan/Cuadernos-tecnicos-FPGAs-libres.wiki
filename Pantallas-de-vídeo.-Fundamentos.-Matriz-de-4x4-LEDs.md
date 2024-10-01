@@ -45,6 +45,7 @@
   * [Controlador paralelo](#controlador-paralelo)  
     * [Implementación 1](#implementaci%C3%B3n-1)  
     * [Implementación 2](#implementaci%C3%B3n-2)  
+    * [Ejemplo 14: Secuencia de dos valores en los LEDs](#ejemplo-14-secuencia-de-dos-valores-en-los-leds)  
 
 
 # Introducción
