@@ -43,6 +43,7 @@
     * [Implementación](#implementaci%C3%B3n)  
     * [Ejemplo 13: Lamp Test](#ejemplo-13-lamp-test)  
   * [Controlador paralelo](#controlador-paralelo)  
+    * [Implementación 1](#implementaci%C3%B3n-1)  
 
 
 # Introducción
