@@ -741,6 +741,8 @@ Veremos ejemplos de cómo hacerlo, para el display 1x4
 
 ### Ejemplo 16: Señal de vídeo constante: Encender todos los LEDs
 
+Este ejemplo ya lo conocemos, pero lo ponemos como ejemplo de **generación directa** de la señal de vídeo. Si esta señal la dejamos al valor `1` constante, entonces se encienden **todos los LEDs**
+
 (DEBUG)  
 
 * Leds parpadeantes
