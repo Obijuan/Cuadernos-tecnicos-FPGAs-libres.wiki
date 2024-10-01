@@ -48,6 +48,7 @@
     * [Ejemplo 14: Secuencia de dos valores en los LEDs](#ejemplo-14-secuencia-de-dos-valores-en-los-leds)  
   * [Controlador de 4x1 bits](#controlador-de-4x1-bits)  
     * [Implementación](#implementaci%C3%B3n-3)  
+    * [Ejemplo 15: Animación](#ejemplo-15-animaci%C3%B3n)  
 
 
 # Introducción
