@@ -729,12 +729,12 @@ La secuencia que se genera en los LEDs es: Secuencia: 🔴⚫⚫⚫, 🔴🔴⚫
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+[![Click to see the youtube video](http://img.youtube.com/vi/xlxs4OC3u5U/0.jpg)](https://www.youtube.com/watch?v=xlxs4OC3u5U)   
+
+## Generación directa de la señal de vídeo
 
 🚧 TODO  
 (DEBUG)  
-
-## Generación directa de la señal de vídeo
 
 ## Combinación de señales de vídeo
 
