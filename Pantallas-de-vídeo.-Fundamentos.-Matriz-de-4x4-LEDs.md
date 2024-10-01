@@ -697,13 +697,13 @@ En este ejemplo se prueba el **controlador paralelo** con escritura sincronizada
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
-
-🚧 TODO  
-(DEBUG) 
+[![Click to see the youtube video](http://img.youtube.com/vi/-ZgB5e3LSgk/0.jpg)](https://www.youtube.com/watch?v=-ZgB5e3LSgk)   
 
 
 ## Controlador 4x1 bits
+
+🚧 TODO  
+(DEBUG)  
 
 * Controlador para acceder a los bits independientes de la pantalla
 * Ideal para hacer "dibujos" con píxeles, o mostrar cosas independientes en los LEDs
