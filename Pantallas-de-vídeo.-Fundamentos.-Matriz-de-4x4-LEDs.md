@@ -662,14 +662,12 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 Este controlador ofrece una **interfaz paralela** de acceso a la pantalla, pudiendo escribir un **valor de 4 bits** directamente. Es el controlador más básico y sencillo. Al activarse su señal de escritura `write` se almacena el valor y se muestra en la pantalla
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-04-display-1x4.svg)  
 
 El valor escrito se almacena en una memoria de vídeo 1x4 (Un registro de 4 bits) y se envía a los LEDs por **refresco**, usando un **pixel clock** de 12Mhz, lo que da un **framerate** de 3Mhzs
 
 🚧 TODO
 (DEBUG) 
-* Escritura directa de valores de 4bits. Ideal para mostrar valores de 4 bits 
-  (Pantalla de "texto"). Pantalla orientada a nibbles
 
 ### Implementación 1
 ### Implementación 2
