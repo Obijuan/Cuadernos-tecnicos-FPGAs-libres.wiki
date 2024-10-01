@@ -703,11 +703,16 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Controlador de 4x1 bits
 
+En este controlador se acceden a los **pixels** de la pantalla **individualmente**. Cada pixel está mapeado en una dirección (0 - 3). La interfaz con este controlador es la misma que la de una **memoria de 4x1 bits**
+
+Para trabajar en lo fundamental, usaremos una memoria con direcciones en **unario** (one-hot). En ella, la dirección del primer pixel es `0001`, y los siguientes píxeles están en `0010`, `0100` y `1000`
+
+(Dibujo controlador)  
+
+Los controladores de acceso a pixel son los que nos permiten hacer "dibujos". Aunque en un display 1x4 apenas se puede hacer nada
+
 🚧 TODO  
 (DEBUG)  
-
-* Controlador para acceder a los bits independientes de la pantalla
-* Ideal para hacer "dibujos" con píxeles, o mostrar cosas independientes en los LEDs
 
 ### Implementación
 
