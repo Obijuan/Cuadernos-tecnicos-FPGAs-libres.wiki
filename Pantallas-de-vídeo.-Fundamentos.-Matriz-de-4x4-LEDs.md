@@ -734,13 +734,17 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Generación directa de la señal de vídeo
 
-🚧 TODO  
+Los controladores anteriores generan la señal de vídeo a partir de la **memoria de vídeo**, recorriéndola con el ráster. Sin embargo, en otros controladores podemos **generar la señal de vídeo directamente**, utilizando **circuitos combinacionales**
+
+Veremos ejemplos de cómo hacerlo, para el display 1x4
+
+### Ejemplo 16: Señal de vídeo constante: Encender todos los LEDs
+
 (DEBUG)  
 
-* Todos los leds encendidos
+* Leds parpadeantes
 * Un led encendido
 * Dos leds encendidos
-* Leds parpadeantes
 * Dos leds alternantes  
 * Otros casos... probar...
 
