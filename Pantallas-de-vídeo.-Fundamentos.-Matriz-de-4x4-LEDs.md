@@ -666,11 +666,17 @@ Este controlador ofrece una **interfaz paralela** de acceso a la pantalla, pudie
 
 El valor escrito se almacena en una memoria de vídeo 1x4 (Un registro de 4 bits) y se envía a los LEDs por **refresco**, usando un **pixel clock** de 12Mhz, lo que da un **framerate** de 3Mhzs
 
+Veremos **dos implementaciones** de este controlador: una con **escritura directa** y la otra **sincronizada** con vsync
+
+### Implementación 1
+
 🚧 TODO
 (DEBUG) 
 
-### Implementación 1
 ### Implementación 2
+
+
+
 ### Ejemplo 14: Secuencia de dos valores en los LEDs
 
 
