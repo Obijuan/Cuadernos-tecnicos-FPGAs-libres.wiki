@@ -737,9 +737,17 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 🚧 TODO  
 (DEBUG)  
 
-## Combinación de señales de vídeo
+* Todos los leds encendidos
+* Un led encendido
+* Dos leds encendidos
+* Leds parpadeantes
+* Dos leds alternantes  
+* Otros casos... probar...
 
 ## Cursor en LEDs
+
+## Combinación de señales de vídeo
+
 
 ## Ejemplo: Aplicación HWPAINT 1x4!
 
