@@ -700,7 +700,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/-ZgB5e3LSgk/0.jpg)](https://www.youtube.com/watch?v=-ZgB5e3LSgk)   
 
 
-## Controlador 4x1 bits
+## Controlador de 4x1 bits
 
 🚧 TODO  
 (DEBUG)  
