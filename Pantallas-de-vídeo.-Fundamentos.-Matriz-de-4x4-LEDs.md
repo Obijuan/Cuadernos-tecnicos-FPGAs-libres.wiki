@@ -718,7 +718,7 @@ Los controladores de acceso a pixel son los que nos permiten hacer "dibujos". Au
 
 * Acceso directo (No sincronizacion). Se deja para el controlador de alto nivel
 
-### Ejemplo 14: Animación
+### Ejemplo 15: Animación
 
 * Mostrar una animación... 1000, 1100, 1110, 1111, 0111, 0011, 0001, 0000
 * Sincronización: Ráster de acceso a memoria un ciclo por detrás del ráster de visualización
