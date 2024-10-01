@@ -671,11 +671,19 @@ Veremos **dos implementaciones** de este controlador: una con **escritura direct
 
 ### Implementación 1
 
-🚧 TODO  
-(DEBUG) 
+Esta es la implementación directa. Se usa un **registro de 4 bits** como **memoria de vídeo**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-05-display-1x4-impl1.png)  
+
+La escritura en la memoria de vídeo es **asíncrona**: se puede realizar en cualquier momento. El ráster puede estar en cualquier posición. Como esta pantalla es muy pequeña no se nota ningún efecto. Sin embargo, al realizar la escritura el ráster puede estar en mitad del frame, por lo que ese frame tendría un trozo del **frame anterior** y otro del **nuevo**
+
+En Displays con muchos LEDs es algo que hay que tener en cuenta para que la imagen, o las animaciones mostradas, se vean perfectamente
 
 ### Implementación 2
 
+
+🚧 TODO  
+(DEBUG) 
 
 
 ### Ejemplo 14: Secuencia de dos valores en los LEDs
