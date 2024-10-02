@@ -745,12 +745,23 @@ Este ejemplo ya lo conocemos, pero lo ponemos como ejemplo de **generación dire
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-11-Ej-16-direct-all.png)  
 
+El resultado ya lo conocemos: TODOS los LEDs se encienden
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-12-Ej-16-direct-all-result.png)  
+
 🚧 TODO
-(DEBUG)  
 
 (Dibujo señal de vídeo)  
 
-* Leds parpadeantes
+### Ejemplo 17: Señal de vídeo constante: Todos los LEDs parpadean
+
+
+
+🚧 TODO
+(DEBUG)  
+
+
+
 * Un led encendido
 * Dos leds encendidos
 * Dos leds alternantes  
