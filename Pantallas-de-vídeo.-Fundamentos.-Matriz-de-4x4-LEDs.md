@@ -756,7 +756,7 @@ El resultado ya lo conocemos: TODOS los LEDs se encienden
 
 ### Ejemplo 17: Señal de vídeo constante: Todos los LEDs parpadean
 
-Si la señal de vídeo es constante a `1`, todos los LEDs se encienden. Ya lo hemos visto. Si la señal fuese contante a `0`, todos los LEDs estarían apagados. En este ejemplo generamos una señal de vídeo que está medio segundo a `1` y medio segundo a `0`. Como es una variación **lenta**, frente al refresco que es de 3M frames/segundo. El resultado es que hay muchos frames en los que todos los LEDs están encendidos, y muchos frames en los que están todos apagados, generándose un efecto de parpadeo lento
+Si la señal de vídeo es constante a `1`, **todos los LEDs** se **encienden**. Ya lo hemos visto. Si la señal fuese contante a `0`, **todos los LEDs** estarían **apagados**. En este ejemplo generamos una **señal de vídeo** que está **medio segundo** a `1` y **medio segundo** a `0`. Como es una variación **lenta**, frente al refresco que es de 3M frames/segundo, el resultado es que hay **muchos frames** en los que **todos los LEDs están encendidos**, y muchos frames en los que **están todos apagados**, generándose un **efecto de parpadeo lento**
 
 (Circuito)  
 
