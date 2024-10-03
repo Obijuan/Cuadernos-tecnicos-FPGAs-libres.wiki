@@ -775,6 +775,14 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 18: Señal de vídeo constante: Un LED encendido
 
+En este ejemplo se enciende el **pixel 3**, generando directamente la señal de vídeo a partir del **ráster** de pantalla. La forma de hacerlo es muy sencilla, basta con conectar directamente el **bit 0** del ráster a la señal de vídeo
+
+(Dibujo)  
+
+(Señal de vídeo)  
+
+(Foto)  
+
 🚧 TODO
 (DEBUG)  
 
