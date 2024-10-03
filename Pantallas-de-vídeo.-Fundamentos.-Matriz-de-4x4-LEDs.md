@@ -764,11 +764,13 @@ Por supuesto que habrá frames transitorios en los habrá unos leds encendidos y
 
 Esta es la **señal de vídeo**:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-15-Ej-17-blink-video.svg)  
 
-(Vídeo youtube)
+No se muestran los frames transitorios
 
+En este **vídeo de Youtube** lo vemos en funcionamiento:
 
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
 
 
 🚧 TODO
