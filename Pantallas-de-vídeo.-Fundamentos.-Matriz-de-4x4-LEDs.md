@@ -770,15 +770,14 @@ No se muestran los frames transitorios
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+[![Click to see the youtube video](http://img.youtube.com/vi/omj0PQjWS0M/0.jpg)](https://www.youtube.com/watch?v=omj0PQjWS0M)   
 
+### Ejemplo 18: Señal de vídeo constante: Un LED encendido
 
 🚧 TODO
 (DEBUG)  
 
 
-
-* Un led encendido
 * Dos leds encendidos
 * Dos leds alternantes  
 * Otros casos... probar...
