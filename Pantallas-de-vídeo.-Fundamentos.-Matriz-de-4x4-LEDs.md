@@ -55,6 +55,7 @@
     * [Ejemplo 18: Señal de vídeo constante: Un LED encendido](#ejemplo-18-se%C3%B1al-de-v%C3%ADdeo-constante-un-led-encendido)  
     * [Ejemplo 19: Señal de vídeo constante: Dos LEDs encendidos](#ejemplo-19-se%C3%B1al-de-v%C3%ADdeo-constante-dos-leds-encendidos)  
     * [Ejemplo 20: LEDs alternantes](#ejemplo-20-leds-alternantes)  
+    * [Ejemplo 21: LEDs alternantes (Manualmente)](#ejemplo-21-leds-alternantes-manualmente)  
 
 # Introducción
 
