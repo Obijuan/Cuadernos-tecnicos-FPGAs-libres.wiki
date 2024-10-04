@@ -796,7 +796,7 @@ Si queremos mantener encendidos **dos o más LEDs**, sólo hay que **combinar** 
 
 Esta es la señal de vídeo que se obtiene. Todos los frames con iguales. Los píxeles 0 y 1 están siempre a `0` y los píxeles 2 y 3 están siempre a `1`
 
-(Señal de vídeo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-20-Ej-19-video.svg)  
 
 (Resultado)  
 
