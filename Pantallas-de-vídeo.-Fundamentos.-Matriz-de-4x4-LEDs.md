@@ -785,7 +785,7 @@ Esta es la señal de vídeo resultante. Sólo se activa el **pixel 3**, el resto
 
 En esta imagen se muestra el **resultado**. Sólo se enciende el LED derecho del display
 
-(Foto)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-18-Ej-18-resultado.png)   
 
 🚧 TODO
 (DEBUG)  
