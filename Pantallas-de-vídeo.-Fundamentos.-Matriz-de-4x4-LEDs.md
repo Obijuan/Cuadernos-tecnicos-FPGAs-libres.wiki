@@ -801,8 +801,7 @@ Si queremos mantener encendidos **dos o más LEDs**, sólo hay que **combinar** 
 🚧 TODO
 (DEBUG)  
 
-* Dos leds alternantes  
-* Otros casos... probar...
+### Ejemplo 20: Señal de vídeo constante: LEDs alternantes
 
 ## Cursor en LEDs
 
