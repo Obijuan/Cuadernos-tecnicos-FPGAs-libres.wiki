@@ -834,8 +834,15 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/7XBeFhRRNyo/0.jpg)](https://www.youtube.com/watch?v=7XBeFhRRNyo)   
 
- 
 ## Dibujando un Cursor
+
+El cursor es el **elemento visual** que nos indica la **posición activa** de la pantalla actualmente: Es el lugar donde se va a dibujar el siguiente pixel o carácter. En nuestro display 1x4, tenemos **4 posiciones**, por tanto el **cursor** se refiere al **LED activo**
+
+Este cursor lo creamos **directamente**, generando **la señal de vídeo**. En este apartado supondremos que **en la pantalla sólo está el cursor**. Pero esta señal de vídeo se puede combinar con otra que venga de la memoria de vídeo (como veremos en el siguiente apartado)
+
+Vamos a centrarnos en **crear la señal de vídeo directamente en hardware**, sin usar memoria de vídeo, para mostrar el cursor
+
+### Posición del cursor
 
 🚧 TODO
 (DEBUG) 
