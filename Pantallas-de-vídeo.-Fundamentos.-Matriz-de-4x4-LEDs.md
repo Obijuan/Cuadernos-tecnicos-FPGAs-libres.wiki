@@ -818,13 +818,12 @@ Esta es la **señal de vídeo** que se genera. En **régimen permanente** hay **
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+[![Click to see the youtube video](http://img.youtube.com/vi/_CnWP-s8yu8/0.jpg)](https://www.youtube.com/watch?v=_CnWP-s8yu8)   
+
+### Ejemplo 21: LEDs alternantes (Manualmente)  
 
 🚧 TODO
 (DEBUG)  
-
-
-### Ejemplo 21: LEDs alternantes (Manualmente)  
 
 ## Cursor en LEDs
 
