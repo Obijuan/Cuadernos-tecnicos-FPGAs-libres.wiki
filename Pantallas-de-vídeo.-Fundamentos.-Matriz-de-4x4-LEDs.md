@@ -810,7 +810,9 @@ El patrón ⚫⚫🔴🔴 es el que hemos creado en el ejemplo anterior: basta c
 
 Este bit que define **qué patrón** se muestra. Utilizaremos un **corazón de 1 Hz** para cambiar este bit, de manera que durante **medio segundo** sale el primer patrón y durante el otro medio segundo **el otro patrón**
 
-(Circuito)   
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-22-Ej-20-cto.png)  
+
+Esta es la **señal de vídeo** que se genera. En **régimen permanente** hay **dos frames**, cada uno para mostrar un patrón en los LEDs: `1100` y `0011`. Por supuesto aparecerá un **frame transitorio** entre cada dos estables donde este patrón puede cambiar, pero sólo será un frame, y no lo aprecia el ojo humano
 
 (Señal de vídeo)  
 
