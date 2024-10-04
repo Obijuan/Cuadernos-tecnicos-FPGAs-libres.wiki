@@ -816,6 +816,8 @@ Este bit que define **qué patrón** se muestra. Utilizaremos un **corazón de 1
 
 (Resultado)  
 
+### Ejemplo 21: LEDs alternantes (Manualmente)  
+
 🚧 TODO
 (DEBUG)  
 
