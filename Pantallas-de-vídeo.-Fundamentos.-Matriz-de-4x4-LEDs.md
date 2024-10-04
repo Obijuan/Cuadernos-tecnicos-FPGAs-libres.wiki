@@ -798,14 +798,18 @@ Esta es la señal de vídeo que se obtiene. Todos los frames con iguales. Los p�
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-20-Ej-19-video.svg)  
 
-(Resultado)  
+En esta image vemos **el resultado**: los LEDs correspondientes a los píxeles 2 y 3 están encendidos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-21-Ej-19-resultado.png)  
+
+### Ejemplo 20: Señal de vídeo constante: LEDs alternantes
 
 🚧 TODO
 (DEBUG)  
 
-### Ejemplo 20: Señal de vídeo constante: LEDs alternantes
-
 ## Cursor en LEDs
+
+
 
 ## Combinación de señales de vídeo
 
