@@ -787,11 +787,11 @@ En esta imagen se muestra el **resultado**. Sólo se enciende el LED derecho del
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-18-Ej-18-resultado.png)   
 
+### Ejemplo 19: Señal de vídeo constante: Dos LEDs encendidos
+
 🚧 TODO
 (DEBUG)  
 
-
-* Dos leds encendidos
 * Dos leds alternantes  
 * Otros casos... probar...
 
