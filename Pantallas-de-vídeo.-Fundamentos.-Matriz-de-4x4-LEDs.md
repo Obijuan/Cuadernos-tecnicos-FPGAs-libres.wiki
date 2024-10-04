@@ -779,9 +779,11 @@ En este ejemplo se enciende el **pixel 3**, generando directamente la señal de 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-16-Ej-18-cto.png)  
 
-Esta es la señal de vídeo resultante. Sólo se activa el **pixel 3**, el resto de píxeles se transmiten a `0`
+Esta es la señal de vídeo resultante. Sólo se activa el **pixel 3**, el resto de píxeles se transmiten a `0`. La señal de vídeo de todos los frames es la misma:
 
-(Señal de vídeo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-17-Ej-18-video.svg)  
+
+En esta imagen se muestra el **resultado**. Sólo se enciende el LED derecho del display
 
 (Foto)  
 
