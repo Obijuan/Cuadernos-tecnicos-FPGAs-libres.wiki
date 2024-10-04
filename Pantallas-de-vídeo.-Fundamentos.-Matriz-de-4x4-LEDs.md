@@ -57,6 +57,7 @@
     * [Ejemplo 20: LEDs alternantes](#ejemplo-20-leds-alternantes)  
     * [Ejemplo 21: LEDs alternantes (Manualmente)](#ejemplo-21-leds-alternantes-manualmente)  
   * [Dibujando un Cursor](#dibujando-un-cursor)  
+    * [Posición del cursor](#posici%C3%B3n-del-cursor)  
 
 # Introducción
 
