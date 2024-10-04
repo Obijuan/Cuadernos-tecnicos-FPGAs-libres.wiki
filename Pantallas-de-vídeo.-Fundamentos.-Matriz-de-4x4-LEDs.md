@@ -847,7 +847,9 @@ Vamos a centrarnos en **crear la señal de vídeo directamente en hardware**, si
 
 🚧 TODO
 (DEBUG) 
+* Posicion: 0 - 3, PERO EN UNARIO: 1000, 0100, 0010, 0001
 
+Otros:
 * Generar una señal de vídeo directa, que represente el cursor en la pantalla
 * Cursor fijo
 * Cursor parpadeante
