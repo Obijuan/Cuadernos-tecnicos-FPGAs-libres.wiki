@@ -814,14 +814,17 @@ Este bit que define **qué patrón** se muestra. Utilizaremos un **corazón de 1
 
 Esta es la **señal de vídeo** que se genera. En **régimen permanente** hay **dos frames**, cada uno para mostrar un patrón en los LEDs: `1100` y `0011`. Por supuesto aparecerá un **frame transitorio** entre cada dos estables donde este patrón puede cambiar, pero sólo será un frame, y no lo aprecia el ojo humano
 
-(Señal de vídeo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-23-Ej-20-video.svg)  
 
-(Resultado)  
+En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-### Ejemplo 21: LEDs alternantes (Manualmente)  
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
 
 🚧 TODO
 (DEBUG)  
+
+
+### Ejemplo 21: LEDs alternantes (Manualmente)  
 
 ## Cursor en LEDs
 
