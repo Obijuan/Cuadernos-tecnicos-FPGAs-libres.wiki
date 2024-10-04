@@ -777,7 +777,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 En este ejemplo se enciende el **pixel 3**, generando directamente la señal de vídeo a partir del **ráster** de pantalla. La forma de hacerlo es muy sencilla, basta con conectar directamente el **bit 0** del ráster a la señal de vídeo
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-16-Ej-18-cto.png)  
+
+Esta es la señal de vídeo resultante. Sólo se activa el **pixel 3**, el resto de píxeles se transmiten a `0`
 
 (Señal de vídeo)  
 
