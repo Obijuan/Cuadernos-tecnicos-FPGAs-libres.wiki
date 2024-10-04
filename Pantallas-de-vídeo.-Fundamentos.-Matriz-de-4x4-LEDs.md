@@ -823,6 +823,16 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 21: LEDs alternantes (Manualmente)  
 
+Este ejemplo es el mismo que antes: Se muestran dos patrones en los LEDs, pero ahora el cambio se produce al apretar el pulsador `SW1`. El circuito es el mismo, pero ahora la **entrada a la puerta XOR** proviene del **pulsador** en vez del corazón
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-24-Ej-21-cto.png)  
+
+La **señal de vídeo** es exactamente la misma que en el ejemplo anterior
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/7XBeFhRRNyo/0.jpg)](https://www.youtube.com/watch?v=7XBeFhRRNyo)   
+
 🚧 TODO
 (DEBUG)  
 
