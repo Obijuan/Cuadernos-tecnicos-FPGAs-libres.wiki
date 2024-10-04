@@ -840,10 +840,19 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 🚧 TODO
 (DEBUG) 
 
+* Generar una señal de vídeo directa, que represente el cursor en la pantalla
+* Cursor fijo
+* Cursor parpadeante
+* Ejemplos de cursor que se mueve con pulsadores
+
 ## Combinación de señales de vídeo
 
 
 ## Ejemplo: Aplicación HWPAINT 1x4!
+
+## Ejemplo: Terminal binario
+
+* Introducir 0s y 1s en la consola. (Sólo una vez,, o con repetición...)
 
 # Display matricial 2x2
 
