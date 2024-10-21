@@ -882,6 +882,8 @@ La combinación de las señales de vídeo puede ser **aditiva**, sumándose amba
 
 En esta figura se muestra la suma de dos señales de ejemplo. Una que enciende los LEDs 2 y 3: ⚫⚫🔴🔴 y otra que enciende el LED 0: 🔴⚫⚫⚫. El resultado es que se encienden 3 LEDs en total: 🔴⚫🔴🔴
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-27-Ej-24-or-video.svg)  
+
 🚧 TODO (Dibujo de la suma de señales)  
 
 🚧 TODO
