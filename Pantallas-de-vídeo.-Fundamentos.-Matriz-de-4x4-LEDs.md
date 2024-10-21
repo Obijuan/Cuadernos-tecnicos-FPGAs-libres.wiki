@@ -878,11 +878,11 @@ Podemos crear **señales de vídeo independientes** mediante diferentes circuito
 
 La combinación de las señales de vídeo puede ser **aditiva**, sumándose ambas señales mediante una **puerta OR**
 
-(Dibujo de un circuito con la puerta OR de las señales)
+🚧 TODO (Dibujo de un circuito con la puerta OR de las señales de vídeo)
 
 En esta figura se muestra la suma de dos señales de ejemplo. Una que enciende los LEDs 2 y 3: ⚫⚫🔴🔴 y otra que enciende el LED 0: 🔴⚫⚫⚫. El resultado es que se encienden 3 LEDs en total: 🔴⚫🔴🔴
 
-(Dibujo de la suma de señales)  
+🚧 TODO (Dibujo de la suma de señales)  
 
 🚧 TODO
 (DEBUG) 
