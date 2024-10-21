@@ -847,13 +847,18 @@ Vamos a centrarnos en **crear la señal de vídeo directamente en hardware**, si
 
 En nuestra pantalla de 1x4 LEDs tenemos un total de **4 posiciones**, desde la 0 hasta la 3. El cursor es la posición que se considera **activa**, y queda definida por su valor. Este valor se almacena en un un **registro unario de 4 bits**. Las posiciones del cursor pueden ser, en unario, `1000`, `0100`, `0010` y `0001`. A partir de este valor se genera una señal de vídeo que hace que se encienda el LED correspondiente a la posición del cursor
 
+Para generar esta señal de vídeo con la posición del cursor usamos un **multiplexor 4-1** unario, como vemos en los siguientes **ejemplos**
+
+### Ejemplo 22: Cursor fijo con movimiento hacia adelante
+
+En este ejemplo se genera una señal de vídeo directa con un `1` fijo en la posición actual del cursor. Al apretar el pulsador `SW1` se avanza el cursor a la siguiente posición
+
 🚧 TODO
 (DEBUG) 
-* Posicion: 0 - 3, PERO EN UNARIO: 1000, 0100, 0010, 0001
 
 Otros:
-* Generar una señal de vídeo directa, que represente el cursor en la pantalla
-* Cursor fijo
+### Ejemplo 23: Cursor parpadeante con movimiento adelante/atrás
+
 * Cursor parpadeante
 * Ejemplos de cursor que se mueve con pulsadores
 
