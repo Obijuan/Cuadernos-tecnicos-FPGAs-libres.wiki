@@ -874,6 +874,16 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Combinación de señales de vídeo
 
+Podemos crear **señales de vídeo independientes** mediante diferentes circuitos, y luego **combinarlas** para crear la **señal de vídeo final** que se muestra en los LEDs. Por ejemplo, estas señales pueden venir de una **memoria de vídeo**, de un circuito que genere la señal de vídeo **directamente** o bien del **circuito del Cursor**
+
+La combinación de las señales de vídeo puede ser **aditiva**, sumándose ambas señales mediante una **puerta OR**
+
+(Dibujo de un circuito con la puerta OR de las señales)
+
+En esta figura se muestra la suma de dos señales de ejemplo. Una que enciende los LEDs 2 y 3: ⚫⚫🔴🔴 y otra que enciende el LED 0: 🔴⚫⚫⚫. El resultado es que se encienden 3 LEDs en total: 🔴⚫🔴🔴
+
+(Dibujo de la suma de señales)  
+
 🚧 TODO
 (DEBUG) 
 
