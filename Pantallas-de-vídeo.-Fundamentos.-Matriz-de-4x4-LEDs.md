@@ -60,6 +60,7 @@
     * [Posición del cursor](#posici%C3%B3n-del-cursor)  
     * [Ejemplo 22: Cursor fijo con movimiento hacia adelante](#ejemplo-22-cursor-fijo-con-movimiento-hacia-adelante)  
     * [Ejemplo 23: Cursor parpadeante con movimiento delante/atrás](#ejemplo-23-cursor-parpadeante-con-movimiento-adelanteatr%C3%A1s)  
+  * [Combinación de señales de vídeo](#combinaci%C3%B3n-de-se%C3%B1ales-de-v%C3%ADdeo)  
 
 # Introducción
 
@@ -871,11 +872,10 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Dxt_YtfuvAw/0.jpg)](https://www.youtube.com/watch?v=Dxt_YtfuvAw)   
 
-🚧 TODO
-(DEBUG) 
-
 ## Combinación de señales de vídeo
 
+🚧 TODO
+(DEBUG) 
 
 ## Ejemplo: Aplicación HWPAINT 1x4!
 
