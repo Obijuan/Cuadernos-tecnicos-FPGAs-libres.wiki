@@ -869,7 +869,7 @@ En este ejemplo se genera una señal de vídeo con un cursor parpadeante que se 
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+[![Click to see the youtube video](http://img.youtube.com/vi/Dxt_YtfuvAw/0.jpg)](https://www.youtube.com/watch?v=Dxt_YtfuvAw)   
 
 🚧 TODO
 (DEBUG) 
