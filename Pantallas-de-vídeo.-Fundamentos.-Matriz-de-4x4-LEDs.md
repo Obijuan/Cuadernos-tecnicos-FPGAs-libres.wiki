@@ -863,9 +863,12 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 23: Cursor parpadeante con movimiento adelante/atrás
 
+En este ejemplo se genera una señal de vídeo con un cursor parpadeante que se mueve hacia adelante y atrás con las teclas `SW2` y `SW1` respectivamente. El parpadeo se genera mediante la **puerta AND** entre la señal de vídeo del cursor y un **corazón de 2 Hz**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-26-Ej-23-cto.png)  
+
 🚧 TODO
 (DEBUG) 
-
 
 ## Combinación de señales de vídeo
 
