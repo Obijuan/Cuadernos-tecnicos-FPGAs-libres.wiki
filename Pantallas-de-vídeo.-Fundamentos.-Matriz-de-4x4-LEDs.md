@@ -59,6 +59,7 @@
   * [Dibujando un Cursor](#dibujando-un-cursor)  
     * [Posición del cursor](#posici%C3%B3n-del-cursor)  
     * [Ejemplo 22: Cursor fijo con movimiento hacia adelante](#ejemplo-22-cursor-fijo-con-movimiento-hacia-adelante)  
+    * [Ejemplo 23: Cursor parpadeante con movimiento delante/atrás](#ejemplo-23-cursor-parpadeante-con-movimiento-adelanteatr%C3%A1s)  
 
 # Introducción
 
