@@ -858,16 +858,13 @@ En este ejemplo se genera una señal de vídeo directa con un `1` fijo en la pos
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+[![Click to see the youtube video](http://img.youtube.com/vi/2O6GDlkOxVE/0.jpg)](https://www.youtube.com/watch?v=2O6GDlkOxVE)   
+
+### Ejemplo 23: Cursor parpadeante con movimiento adelante/atrás
 
 🚧 TODO
 (DEBUG) 
 
-Otros:
-### Ejemplo 23: Cursor parpadeante con movimiento adelante/atrás
-
-* Cursor parpadeante
-* Ejemplos de cursor que se mueve con pulsadores
 
 ## Combinación de señales de vídeo
 
