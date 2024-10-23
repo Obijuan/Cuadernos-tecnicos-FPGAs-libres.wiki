@@ -62,7 +62,7 @@
     * [Ejemplo 23: Cursor parpadeante con movimiento delante/atrás](#ejemplo-23-cursor-parpadeante-con-movimiento-adelanteatr%C3%A1s)  
   * [Combinación de señales de vídeo](#combinaci%C3%B3n-de-se%C3%B1ales-de-v%C3%ADdeo)  
     * [Combinación con puerta OR](#combinaci%C3%B3n-con-puerta-or)  
-    * [Ejemplo 24: Combinando dos señales](#ejemplo-24-combinando-dos-se%C3%B1ales)  
+    * [Ejemplo 24: Combinando dos señales con una puerta OR](#ejemplo-24-combinando-dos-se%C3%B1ales-con-una-puerta-or)  
 
 # Introducción
 
