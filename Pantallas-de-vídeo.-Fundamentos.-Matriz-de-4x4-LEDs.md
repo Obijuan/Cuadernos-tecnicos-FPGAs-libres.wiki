@@ -877,6 +877,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 Podemos crear **señales de vídeo independientes** mediante diferentes circuitos, y luego **combinarlas** para crear la **señal de vídeo final** que se muestra en los LEDs. Por ejemplo, estas señales pueden venir de una **memoria de vídeo**, de un circuito que genere la señal de vídeo **directamente** o bien del **circuito del Cursor**
 
+### Combinación con puerta OR
+
 La combinación de las señales de vídeo puede ser **aditiva**, sumándose ambas señales mediante una **puerta OR**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-27-Ej-24-or-video.svg)  
