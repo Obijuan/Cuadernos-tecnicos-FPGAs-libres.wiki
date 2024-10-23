@@ -894,22 +894,21 @@ En este ejemplo se combinan las señales de la figura anterior, y se muestra la 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-29-Ej24-cto.png)  
 
-Este es el resultado:
+Este es el **resultado**:
 
-(imagen)
-
-🚧 TODO
-(DEBUG) 
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-30-Ej24-resultado.png)  
 
 ### Combinación con puerta XOR
 
-Otra forma de combinar las señales es mediante una **PUERTA XOR**. En este caso se cambia el estado de los bits de una señal según las posiciones activas de la otra señal. En esta figura se muestra la operación XOR entre las señales 🔴🔴⚫⚫ y 🔴⚫⚫🔴. El resultado es ⚫🔴⚫🔴. La señal 🔴⚫⚫🔴 indica que se cebe cambiar de estado el bit izquierdo y el derecho, dejando en su estado inicial los dos centrales
-
 🚧 TODO
 (DEBUG) 
 
-(Dibujo)  
+Otra forma de combinar las señales es mediante una **PUERTA XOR**. En este caso se cambia el estado de los bits de una señal según las posiciones activas de la otra señal. En esta figura se muestra la operación XOR entre las señales 🔴🔴⚫⚫ y 🔴⚫⚫🔴. El resultado es ⚫🔴⚫🔴. La señal 🔴⚫⚫🔴 indica que se cebe cambiar de estado el bit izquierdo y el derecho, dejando en su estado inicial los dos centrales
+
+
+
+🚧 TODO
+(DEBUG) 
 
 En el **Ejemplo 25** se muestra un circuito que implementa esta combinación y la muestra en los LEDs
 
