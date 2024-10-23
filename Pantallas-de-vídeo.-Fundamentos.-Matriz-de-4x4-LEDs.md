@@ -888,7 +888,18 @@ En esta figura se muestra la suma de dos señales de ejemplo. Una que enciende l
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-28-video-comb.svg)  
 
-En el **Ejemplo 24** se muestra un circuito que implementa esta combinación y la muestra en los LEDs
+### Ejemplo 24: Combinando dos señales con una puerta OR
+
+En este ejemplo se combinan las señales de la figura anterior, y se muestra la señal combinada en los LEDs: 🔴⚫🔴🔴
+
+🚧 TODO
+(DEBUG) 
+
+(circuito)  
+
+* Hacer el circuito que genera la señal de video combinada de la figura anterior
+
+### Combinación con puerta XOR
 
 Otra forma de combinar las señales es mediante una **PUERTA XOR**. En este caso se cambia el estado de los bits de una señal según las posiciones activas de la otra señal. En esta figura se muestra la operación XOR entre las señales 🔴🔴⚫⚫ y 🔴⚫⚫🔴. El resultado es ⚫🔴⚫🔴. La señal 🔴⚫⚫🔴 indica que se cebe cambiar de estado el bit izquierdo y el derecho, dejando en su estado inicial los dos centrales
 
@@ -899,12 +910,7 @@ Otra forma de combinar las señales es mediante una **PUERTA XOR**. En este caso
 
 En el **Ejemplo 25** se muestra un circuito que implementa esta combinación y la muestra en los LEDs
 
-### Ejemplo 24: Combinando dos señales con una puerta OR
 
-🚧 TODO
-(DEBUG) 
-
-* Hacer el circuito que genera la señal de video combinada de la figura anterior
 
 ### Ejemplo 25: Combinando dos señales con una puerta XOR
 
