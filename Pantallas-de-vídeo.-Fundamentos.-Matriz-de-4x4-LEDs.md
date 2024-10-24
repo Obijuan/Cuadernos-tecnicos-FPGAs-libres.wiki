@@ -903,7 +903,7 @@ Este es el **resultado**:
 
 Otra forma de combinar las señales es mediante una **PUERTA XOR**. En este caso se cambia el estado de los bits de una señal según las posiciones activas de la otra señal. 
 
-(Figura con la XOR)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-31-Xor-video.svg)  
 
 En esta figura se muestra la operación XOR entre las señales 🔴🔴⚫⚫ y 🔴⚫⚫🔴. El resultado es ⚫🔴⚫🔴. La señal 🔴⚫⚫🔴 indica que se cebe cambiar de estado el bit izquierdo y el derecho, dejando en su estado inicial los dos centrales
 
