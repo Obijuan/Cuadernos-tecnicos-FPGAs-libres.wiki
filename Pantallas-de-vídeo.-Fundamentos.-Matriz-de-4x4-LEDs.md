@@ -914,16 +914,14 @@ En esta figura se muestra la operación XOR entre las señales 🔴🔴⚫⚫ y 
 
 En este ejemplo se combinan las señales de la figura anterior, y se muestra la señal combinada en los LEDs: 🔴⚫🔴⚫
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-32-Ej25-cto.png)  
 
 Este es el **resultado**:
 
-![]() 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-33-Ej25-resultado.png)  
 
 🚧 TODO
 (DEBUG) 
-
-🚧 TODO
 
 ## Ejemplo: Aplicación HWPAINT 1x4!
 
