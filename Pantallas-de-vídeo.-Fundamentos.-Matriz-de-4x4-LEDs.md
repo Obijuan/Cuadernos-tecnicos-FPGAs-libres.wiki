@@ -912,6 +912,14 @@ En esta figura se muestra la operación XOR entre las señales 🔴🔴⚫⚫ y 
 
 ### Ejemplo 25: Combinando dos señales con una puerta XOR
 
+En este ejemplo se combinan las señales de la figura anterior, y se muestra la señal combinada en los LEDs: 🔴⚫🔴⚫
+
+![]()  
+
+Este es el **resultado**:
+
+![]() 
+
 🚧 TODO
 (DEBUG) 
 
