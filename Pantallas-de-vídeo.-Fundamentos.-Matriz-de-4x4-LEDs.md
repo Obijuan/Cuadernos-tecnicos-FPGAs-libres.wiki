@@ -64,6 +64,7 @@
     * [Combinación con puerta OR](#combinaci%C3%B3n-con-puerta-or)  
     * [Ejemplo 24: Combinando dos señales con una puerta OR](#ejemplo-24-combinando-dos-se%C3%B1ales-con-una-puerta-or)  
     * [Combinación con puerta XOR](#combinaci%C3%B3n-con-puerta-xor)  
+    * [Ejemplo 25: Combinando dos señales con una puerta XOR](#ejemplo-25-combinando-dos-se%C3%B1ales-con-una-puerta-xor)  
 
 # Introducción
 
