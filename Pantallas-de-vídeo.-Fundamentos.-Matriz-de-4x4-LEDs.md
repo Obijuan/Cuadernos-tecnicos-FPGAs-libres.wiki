@@ -926,7 +926,7 @@ Este es el **resultado**:
 🚧 TODO
 (DEBUG) 
 
-* Introducir 0s y 1s en la consola. (Sólo una vez,, o con repetición...)
+* Ejemplo 26 Terminado (y subido al repo)  
 
 ## Ejemplo 27: Aplicación HWPAINT 1x4!  
 
