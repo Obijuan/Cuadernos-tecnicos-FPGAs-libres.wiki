@@ -65,7 +65,7 @@
     * [Ejemplo 24: Combinando dos señales con una puerta OR](#ejemplo-24-combinando-dos-se%C3%B1ales-con-una-puerta-or)  
     * [Combinación con puerta XOR](#combinaci%C3%B3n-con-puerta-xor)  
     * [Ejemplo 25: Combinando dos señales con una puerta XOR](#ejemplo-25-combinando-dos-se%C3%B1ales-con-una-puerta-xor)  
-* [Ejemplo 26: Aplicación: Terminal binario](#ejemplo-26-aplicaci%C3%B3n-terminal-binario)  
+  * [Ejemplo 26: Aplicación: Terminal binario](#ejemplo-26-aplicaci%C3%B3n-terminal-binario)  
 
 # Introducción
 
