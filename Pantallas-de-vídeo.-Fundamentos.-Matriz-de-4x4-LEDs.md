@@ -920,14 +920,15 @@ Este es el **resultado**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-33-Ej25-resultado.png)  
 
+## Ejemplo 26: Aplicación: Terminal binario  
+
 🚧 TODO
 (DEBUG) 
 
-## Ejemplo: Aplicación HWPAINT 1x4!
-
-## Ejemplo: Terminal binario
-
 * Introducir 0s y 1s en la consola. (Sólo una vez,, o con repetición...)
+
+## Ejemplo 27: Aplicación HWPAINT 1x4!  
+
 
 # Display matricial 2x2
 
