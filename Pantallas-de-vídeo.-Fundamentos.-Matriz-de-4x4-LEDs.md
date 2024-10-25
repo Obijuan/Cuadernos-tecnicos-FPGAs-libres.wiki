@@ -928,7 +928,7 @@ Este es el **resultado**:
 
 Vamos a desarrollar algunos **ejemplos** más elaborados del uso del **display 1x4**
 
-## Ejemplo 26: Aplicación: Consola binaria sin edición
+## Ejemplo 26: Consola binaria sin edición
 
 En este ejemplo se presenta una **consola binaria**. Está formada por 3 botones: Uno para introducir el `1` binario, otro para el `0` y la tecla de `ENTER`. La consola nos permite introducir número en binario de 4 bits. Al apretar la tecla ENTER se captura este valor en un registro y se muestra en 4 LEDs
 
@@ -939,11 +939,21 @@ Como es una consola muy básica, **no** se permite mover el cursor hacia atrás 
 🚧 TODO
 (DEBUG) 
 
-(Pensar: Meto del??
+* Meter el registro buffer como una memoria con salida paralela
+* Pensar el autómata... Resolverlo como un autómata como los que ya sabemos hacer
+* Dibujar el diagrama de estados
+* Poner botones 1,0,ENTER
+* Mostrar el escenario
+* Captura del circuito
+* Video con el resultado
 
-* Ejemplo 26 Terminado (y subido al repo)  
+## Ejemplo 27: Consola binaria con edición
 
-## Ejemplo 27: Aplicación HWPAINT 1x4!  
+🚧 TODO
+
+* Mismo ejemplo anterior, pero añadiendo la tecla DEL
+
+## Ejemplo 28: Aplicación HWPAINT 1x4!  
 
 
 # Arquitectura de los sistemas de vídeo
