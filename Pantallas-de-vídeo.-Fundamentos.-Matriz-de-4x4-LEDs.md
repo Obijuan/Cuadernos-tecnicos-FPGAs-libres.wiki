@@ -923,7 +923,11 @@ Este es el **resultado**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-33-Ej25-resultado.png)  
 
-# Ejemplo 26: Aplicación: Consola binaria  
+# Aplicaciones
+
+Vamos a desarrollar algunos **ejemplos** más elaborados del uso del **display 1x4**
+
+## Ejemplo 26: Aplicación: Consola binaria sin edición
 
 En este ejemplo se presenta una **consola binaria**. Está formada por 3 botones: Uno para introducir el `1` binario, otro para el `0` y la tecla de `ENTER`. La consola nos permite introducir número en binario de 4 bits. Al apretar la tecla ENTER se captura este valor en un registro y se muestra en 4 LEDs
 
