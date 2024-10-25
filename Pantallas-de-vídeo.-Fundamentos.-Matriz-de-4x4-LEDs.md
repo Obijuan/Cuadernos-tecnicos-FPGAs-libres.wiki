@@ -2,6 +2,8 @@
 
 ![]()  
 
+* Propuesta de nuevo título: "Pantallas de vídeo. Fundamentos. Display de 1x4 LEDs"
+
 # Descripción
 
 🚧 TODO
@@ -921,24 +923,44 @@ Este es el **resultado**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-33-Ej25-resultado.png)  
 
-## Ejemplo 26: Aplicación: Terminal binario  
+# Ejemplo 26: Aplicación: Consola binaria  
+
+En este ejemplo se presenta una **consola binaria**. Está formada por 3 botones: Uno para introducir el `1` binario, otro para el `0` y la tecla de `ENTER`. La consola nos permite introducir número en binario de 4 bits. Al apretar la tecla ENTER se captura este valor en un registro y se muestra en 4 LEDs
+
+El **display** 1x4 se utiliza en la introducción de los datos. Hay un **LED parpadeante** que indica la posición actual: **el cursor**. Según se introducen los bits se encienden o apagan los leds correspondientes. Si ya se han introducido 4 bits, el sistema no admite más y El cursor desaparece. Al apretar enter se pone el valor a cero y se lleva el cursor a la izquierda para pedir el siguiente número
+
+Como es una consola muy básica, **no** se permite mover el cursor hacia atrás para borrar un bit
 
 🚧 TODO
 (DEBUG) 
+
+(Pensar: Meto del??
 
 * Ejemplo 26 Terminado (y subido al repo)  
 
 ## Ejemplo 27: Aplicación HWPAINT 1x4!  
 
 
-# Display matricial 2x2
-
-# Display matricial 4x4
-
 # Arquitectura de los sistemas de vídeo
 
 🚧 TODO
-
+* Hacer resumen gráfico de todos los conceptos vistos
+* Reflejar la arquitectura
+* Reflejar todas las maneras de generar la señal de vídeo:
+  * Vídeo procedente de memoria (Memoria de vídeo)
+    * ROM
+      * Sin bancos: Dibujo estático
+      * Con bancos: Varios dibujos estáticos. Se pinta el que se indique
+    * RAM (lectura y escritura). Un puerto de lectura para el refresco
+      (Con bancos: doble buffer. Se puede comentar... pero no implementar)
+      * Hay un "sistema" que escribe en la memoria, e implementa la lógica de escritura
+        * Software: Típicamente esto es lo que se "mapea" en la memoria de un micro para usar la pantalla
+            como periférico. Toda la lógica se hace por software
+        * HW: También se puedñe hacer por hardware. En este caso son autómatas que implementan las acciones
+           a realizar: Borrar la pantalla, dibujar en posicion la que sea... 
+  * Video generado directamente
+     * Cursor
+     * Otras condiciones: P.Ej: animación de una bolita por hardware
 
 # Enlaces
 
