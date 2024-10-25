@@ -68,7 +68,7 @@
     * [Combinación con puerta XOR](#combinaci%C3%B3n-con-puerta-xor)  
     * [Ejemplo 25: Combinando dos señales con una puerta XOR](#ejemplo-25-combinando-dos-se%C3%B1ales-con-una-puerta-xor)  
 * [Aplicaciones](#aplicaciones)  
-  * [Ejemplo 26: Aplicación: Consola binaria sin edición](#ejemplo-26-aplicaci%C3%B3n-consola-binaria-sin-edici%C3%B3n)  
+  * [Ejemplo 26: Aplicación: Consola binaria sin edición](#ejemplo-26-consola-binaria-sin-edici%C3%B3n)  
 
 # Introducción
 
