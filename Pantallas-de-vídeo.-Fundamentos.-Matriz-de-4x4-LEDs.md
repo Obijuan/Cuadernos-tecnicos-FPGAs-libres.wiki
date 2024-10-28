@@ -939,8 +939,6 @@ Como es una consola muy básica, **no** se permite mover el cursor hacia atrás 
 🚧 TODO
 (DEBUG) 
 
-* Pensar el autómata... Resolverlo como un autómata como los que ya sabemos hacer
-* Dibujar el diagrama de estados
 * Poner botones 1,0,ENTER
 * Mostrar el escenario
 * Captura del circuito
