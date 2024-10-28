@@ -936,11 +936,13 @@ El **display** 1x4 se utiliza en la introducción de los datos. Hay un **LED par
 
 Como es una consola muy básica, **no** se permite mover el cursor hacia atrás para borrar un bit
 
+Este es el **escenario**
+
+(dibujo)
+
 🚧 TODO
 (DEBUG) 
 
-* Poner botones 1,0,ENTER
-* Mostrar el escenario
 * Captura del circuito
 * Video con el resultado
 
