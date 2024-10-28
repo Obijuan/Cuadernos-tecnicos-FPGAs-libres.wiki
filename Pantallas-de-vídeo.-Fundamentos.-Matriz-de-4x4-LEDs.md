@@ -939,7 +939,6 @@ Como es una consola muy básica, **no** se permite mover el cursor hacia atrás 
 🚧 TODO
 (DEBUG) 
 
-* Meter el registro buffer como una memoria con salida paralela
 * Pensar el autómata... Resolverlo como un autómata como los que ya sabemos hacer
 * Dibujar el diagrama de estados
 * Poner botones 1,0,ENTER
