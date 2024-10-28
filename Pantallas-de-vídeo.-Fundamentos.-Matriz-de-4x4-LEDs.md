@@ -950,16 +950,12 @@ Se generan **dos señales de vídeo**, una con el cursor y otra con el número q
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
-
-🚧 TODO
-(DEBUG) 
-
-* Video con el resultado
+[![Click to see the youtube video](http://img.youtube.com/vi/iPQu_lsveu8/0.jpg)](https://www.youtube.com/watch?v=iPQu_lsveu8)   
 
 ## Ejemplo 27: Consola binaria con edición
 
 🚧 TODO
+(DEBUG) 
 
 * Mismo ejemplo anterior, pero añadiendo la tecla DEL
 
