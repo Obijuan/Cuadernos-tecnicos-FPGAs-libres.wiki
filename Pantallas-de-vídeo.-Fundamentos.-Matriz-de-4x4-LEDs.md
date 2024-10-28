@@ -930,20 +930,31 @@ Vamos a desarrollar algunos **ejemplos** más elaborados del uso del **display 1
 
 ## Ejemplo 26: Consola binaria sin edición
 
-En este ejemplo se presenta una **consola binaria**. Está formada por 3 botones: Uno para introducir el `1` binario, otro para el `0` y la tecla de `ENTER`. La consola nos permite introducir número en binario de 4 bits. Al apretar la tecla ENTER se captura este valor en un registro y se muestra en 4 LEDs
+En este ejemplo se presenta una **consola binaria**. Está formada por 3 botones: Uno para introducir el `1` binario, otro para el `0` y la tecla de `ENTER`. La consola nos permite introducir números en binario de 4 bits. Al apretar la tecla ENTER se captura este valor en un registro y se muestra en 4 LEDs
 
 El **display** 1x4 se utiliza en la introducción de los datos. Hay un **LED parpadeante** que indica la posición actual: **el cursor**. Según se introducen los bits se encienden o apagan los leds correspondientes. Si ya se han introducido 4 bits, el sistema no admite más y El cursor desaparece. Al apretar enter se pone el valor a cero y se lleva el cursor a la izquierda para pedir el siguiente número
 
 Como es una consola muy básica, **no** se permite mover el cursor hacia atrás para borrar un bit
 
-Este es el **escenario**
+Este es el **escenario**. Se ha colocado un **mini-teclado**, con las teclas `0`, `1` y `Enter` conectadas. La tecla `DEL` NO se usa en este ejemplo
 
-(dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-34-Ej26-escenario.png)  
+
+Este es el circuito
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-35-Ej26-cto.png)  
+
+El controlador lo forma un biestable que determina el modo de funcionamiento: **modo edición** (1) y dato introducido (0). Cuando el cursor está en la última posición y se introduce un número, se termina el modo edición. Cuando NO se está en modo edición, la señal del cursor parpadeante NO se envía al display, y tampoco se pueden introducir más dígitos
+
+Se generan **dos señales de vídeo**, una con el cursor y otra con el número que se introduce, que se **combinan** mediante una **puerta XOR** para apreciar el parpadeo del cursor. Los dígitos se introducen en una memoria con salida en paralelo. Al apretar la tecla ENTER se captura este valor en un registro para mostrarlo en otros 4 LEDs, y hacer un reset para volver al estado inicial
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
 
 🚧 TODO
 (DEBUG) 
 
-* Captura del circuito
 * Video con el resultado
 
 ## Ejemplo 27: Consola binaria con edición
