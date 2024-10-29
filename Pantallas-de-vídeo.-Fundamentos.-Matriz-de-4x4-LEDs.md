@@ -70,6 +70,7 @@
 * [Aplicaciones](#aplicaciones)  
   * [Ejemplo 26: Consola binaria sin edición](#ejemplo-26-consola-binaria-sin-edici%C3%B3n)  
   * [Ejemplo 27: Consola binaria con edición](#ejemplo-27-consola-binaria-con-edici%C3%B3n)  
+  * [Ejemplo 28: Aplicación HWpaint!](#ejemplo-28-aplicaci%C3%B3n-hwpaint-1x4)  
 
 # Introducción
 
