@@ -974,11 +974,15 @@ La aplicación **HWPaint** es un circuito para **pintar por hardware**. Mediante
 
 Este es el escenario:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-37-Ej28-cto.png)  
 
-(Circuito)  
+Este es el circuito:
 
-(Vídeo youtube)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-38-Ej28-cto.png)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
 
 🚧 TODO
 (DEBUG) 
