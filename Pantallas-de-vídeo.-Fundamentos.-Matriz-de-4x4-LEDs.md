@@ -970,6 +970,16 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Ejemplo 28: Aplicación HWPAINT 1x4  
 
+La aplicación **HWPaint** es un circuito para **pintar por hardware**. Mediante dos pulsadores el cursor se mueve hacia la **derecha** o la **izquierda**. Con otra tecla se cambia el estado del LED donde está el cursor, para **pintar** el pixel o **borrarlo**. Con otra tecla salimos o entramos en el **modo edición**. Fuera del modo edición podemos ver nuestros píxeles pintados, sin el cursor
+
+Este es el escenario:
+
+(Dibujo)
+
+(Circuito)  
+
+(Vídeo youtube)  
+
 🚧 TODO
 (DEBUG) 
 
