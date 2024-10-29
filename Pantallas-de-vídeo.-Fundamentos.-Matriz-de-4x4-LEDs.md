@@ -954,6 +954,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Ejemplo 27: Consola binaria con edición
 
+Esta es una **ampliación** de la consola: se añade la tecla `DEL` para eliminar el último bit introducido, y poder así **editar**. En vez de un biestable de RS para almacenar el estado del circuito se utiliza un **autómata**, con sus transiciones
+
 🚧 TODO
 (DEBUG) 
 
