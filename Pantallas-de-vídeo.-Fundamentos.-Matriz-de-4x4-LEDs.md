@@ -965,13 +965,12 @@ La información introducida se guarda en una memoria con salida paralelo, que es
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+[![Click to see the youtube video](http://img.youtube.com/vi/bRXiXsoHdzo/0.jpg)](https://www.youtube.com/watch?v=bRXiXsoHdzo)   
+
+## Ejemplo 28: Aplicación HWPAINT 1x4  
 
 🚧 TODO
 (DEBUG) 
-
-## Ejemplo 28: Aplicación HWPAINT 1x4!  
-
 
 # Arquitectura de los sistemas de vídeo
 
