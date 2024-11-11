@@ -225,7 +225,7 @@ La señal `write` es la que se usa para **mostrar nueva información**. Al activ
 
 🚧 (DEBUG) 🚧  
 
-En esta ejemplo mostramos otra vez el patrón `1101` en los LEDs, pero **a través de la memoria de vídeo** del display 1x4. Para mostrar información en el display hay que escribirla en su memoria de vídeo asociada
+En este ejemplo mostramos otra vez el patrón `1101` en los LEDs, pero **a través de la memoria de vídeo** del display 1x4. Para mostrar información en el display hay que escribirla en su memoria de vídeo asociada
 
 **Inicialmente** la memoria de vídeo está **limpia** (todos los biestables a `0`) por eso todos los LEDs están **apagados**. Al apretar el pulsador `SW1` se activa la señal de `Write` y se escribe el patrón `1101` en la memoria de vídeo (biestables). Los LEDs del display muestran la nueva información
 
