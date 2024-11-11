@@ -180,7 +180,7 @@ La pantalla con más baja resolución es el **Display de 7 segmentos**, que est�
 
 Aunque las pantallas son muy variadas en resolución, yendo desde **Decenas de millones de píxeles** (UHD) hasta unos pocos LEDs, los **principios de funcionamiento son comunes a todas**. Y son estos **principios fundamentales** los que vamos a estudiar en este cuaderno técnico
 
-Por ello utilizaremos las **pantallas de LEDs más básicas**, con resoluciones de **1x4**, **2x2**, **3x3** y **4x4 LEDs**. Todas ellos son **Monocromo**
+Por ello utilizaremos una **pantalla de LEDs miuy básica**, con una resolución de **1x4** píxeles, y con todos los LEDs del mismo color (pantalla monocromo)
 
 # Caso de estudio 1: Display de 1x4 LEDs
 
