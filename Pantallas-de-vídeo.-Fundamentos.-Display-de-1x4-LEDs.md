@@ -494,8 +494,6 @@ El comportamiento es igual al del controlador original, PERO se ha solucionado e
 
 ## Cableado: Vídeo serializado
 
-🚧 (DEBUG) 🚧  
-
 Lo siguiente es solucionar el **problema número 2**: El cableado. En el controlador que tenemos hasta ahora lleva la **información** desde la **memoria de vídeo** hasta **los LEDs** (pantalla) en **paralelo**. Para pocos píxeles está bien, pero NO si tenemos muchos
 
 Dado que ahora **sólo hay un píxel activo** cada vez, ya **NO es necesario** llevar esta información en **paralelo**. La podemos llevar **en serie**, usando **un único cable**
@@ -508,7 +506,10 @@ La **memoria envía en serie** los 4 valores para los LEDs. El **ráster** de la
 
 Este es el **circuito en Icestudio**:
 
+([Ej06-Disp1x4-v2-patron-video.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej06-Disp1x4-v2-patron-video.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-04-cto.png)  
+
+🚧 (DEBUG) 🚧  
 
 La memoria serie está implementada mediante un **registro de desplazamiento** a la derecha. Cada ciclo de reloj se envía un bit. El patrón de bits serie que se envía es `1101`. Como es un registro de desplazamiento a la derecha, el primer bit que se envía es el de más a la derecha, por lo que hay que inicializarlo con el valor `1011`
 
