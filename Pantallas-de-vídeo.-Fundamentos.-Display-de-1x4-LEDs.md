@@ -182,7 +182,9 @@ Aunque las pantallas son muy variadas en resolución, yendo desde **Decenas de m
 
 Por ello utilizaremos una **pantalla de LEDs miuy básica**, con una resolución de **1x4** píxeles, y con todos los LEDs del mismo color (pantalla monocromo)
 
-# Caso de estudio 1: Display de 1x4 LEDs
+# Display de 1x4 LEDs
+
+🚧 (DEBUG) 🚧  
 
 Comenzamos por el caso **más sencillo**. Una pantalla formada por **una única línea de 4 LEDs**. Este caso nos servirá para detectar los **problemas**, y endenter los porqués de la **arquitectura de los controladores** de las pantallas, que veremos en los siguientes apartados
 
