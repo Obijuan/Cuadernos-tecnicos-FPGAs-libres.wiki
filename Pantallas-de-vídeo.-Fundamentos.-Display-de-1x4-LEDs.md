@@ -176,7 +176,7 @@ La **placa IceFUN**, que lleva una FPGA Libre, incorpora una matriz de 8 x 4 LED
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-07-placas-matriz-leds.svg)  
 
-La pantalla con más baja resolución es el **Display de 7 segmentos**, que está formado por 8 LEDS (los 7 segmentos y el punto). En este caso los LEDs de los segmentos en realidad están alargados. Pero son un único LED, y se controlan igual que si fuesen LEDs
+La pantalla con más baja resolución es el **Display de 7 segmentos**, que está formado por 8 LEDS (los 7 segmentos y el punto). En este caso los LEDs de los segmentos en realidad están alargados. Pero son un único LED, y se controlan igual que si fuesen LEDs normales
 
 Aunque las pantallas son muy variadas en resolución, yendo desde **Decenas de millones de píxeles** (UHD) hasta unos pocos LEDs, los **principios de funcionamiento son comunes a todas**. Y son estos **principios fundamentales** los que vamos a estudiar en este cuaderno técnico
 
