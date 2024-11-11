@@ -509,8 +509,6 @@ Este es el **circuito en Icestudio**:
 ([Ej06-Disp1x4-v2-patron-video.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej06-Disp1x4-v2-patron-video.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-04-cto.png)  
 
-🚧 (DEBUG) 🚧  
-
 La memoria serie está implementada mediante un **registro de desplazamiento** a la derecha. Cada ciclo de reloj se envía un bit. El patrón de bits serie que se envía es `1101`. Como es un registro de desplazamiento a la derecha, el primer bit que se envía es el de más a la derecha, por lo que hay que inicializarlo con el valor `1011`
 
 Este es el **resultado**. Observamos el valor `1101` en los LEDs
@@ -520,6 +518,8 @@ Este es el **resultado**. Observamos el valor `1101` en los LEDs
 En este nuevo controlador ya está **solucionado el problema del cableado**. Ahora sólo hay **un único cable** entre la memoria de vídeo y la pantalla. La información que se envía por este cable serie se denomina **señal de vídeo**
 
 ## Señal de vídeo
+
+🚧 (DEBUG) 🚧  
 
 La **señal de vídeo** es una señal **serie** que lleva la información desde la memoria de vídeo a la pantalla. Contiene el valor de cada uno de los píxeles para cada **frame**. En nuestro caso del display de 1x4 LEDs, la señal lleva la información de los píxeles 0,1,2 y 3, para el frame0, luego para el frame1, el 2, etc...
 
