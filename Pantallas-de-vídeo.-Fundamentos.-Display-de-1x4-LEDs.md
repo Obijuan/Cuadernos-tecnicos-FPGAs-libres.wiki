@@ -373,7 +373,7 @@ El LED vuelve al comienzo al llegar al extremo derecho, debido al **bucle espaci
 
 * **Frecuencia de pantalla**, `fs`: Número de veces que el pixel recorre la pantalla completa en un segundo. Lo medimos en Hz, aunque su significado son **pantallas por segundo**. 
 
-Si por ejemplo `fs` es de 10Hz, significa que el LED recorre 10 pantallas en un segundo, y `Ts` es 1/10 = 100ms. Ed decir, que el LED tarda 100ms en recorrer una pantalla completa
+Si por ejemplo `fs` es de 10Hz, significa que el LED recorre 10 pantallas en un segundo, y `Ts` es 1/10 = 100ms. Es decir, que el LED tarda 100ms en recorrer una pantalla completa
 
 En esta figura se muestra el **screen clock** junto al resto de señales para compararlas, cuando el LED da 2 vueltas (pantalla 0 y pantalla 1)
 
