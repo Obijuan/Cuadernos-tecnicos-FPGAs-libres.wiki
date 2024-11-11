@@ -203,8 +203,6 @@ Con esto comprobamos si las conexiones funcionan. Este sería el circuito en Ice
 ([Ej01-Disp1x4-patron-cte.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej01-Disp1x4-patron-cte.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Caso-1-Disp1x4-03-Ej1-cto.png)  
 
-🚧 (DEBUG) 🚧  
-
 Lo cargamos y vemos el **resultado**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Caso-1-Disp1x4-04-Ej1-resultado.png)  
@@ -212,6 +210,8 @@ Lo cargamos y vemos el **resultado**:
 Comprobamos que nuestro cutre-display de 4 píxeles funciona. **¡Ya tenemos el display 1x4 listo!**
 
 ## Memoria de Vídeo
+
+🚧 (DEBUG) 🚧  
 
 Las pantallas se usan para **mostrar información**. Esta información está dentro del circuito, almacenada en algún lugar. Y en un momento determinado se muestra en la pantalla
 
