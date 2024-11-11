@@ -248,8 +248,6 @@ El controlador que hemos diseñado tiene **dos propiedades** con gran repercusi�
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Caso-1-Disp1x4-07-analisis.svg)  
 
-🚧 (DEBUG) 🚧  
-
 El sistema está formado por dos partes. Una es el **controlador de vídeo**, que de momento sólo incluye la **memoria de vídeo**. Y la otra es la **pantalla física**. Para **unir** ambas partes necesitamos tirar **4 cables**. En nuestro ejemplo estos 4 cables son los que van de la **Alhambra-II** hacia la **placa AP-LED8**. Están implementados en los **conectores D7-D4**
 
 Si esta **pantalla 1x4** la queremos llevar a más distancia, habría que **unir** ambas partes con los **4 cables de datos** más **1 de GND**
@@ -260,8 +258,10 @@ Típicamente tenemos por un lado **la pantalla**, que incluye los elementos fís
 
 2. **El consumo es proporcional** al número de LEDs. A más LEDs, mayor consumo
 
+🚧 (DEBUG) 🚧  
+
 El **consumo** de la pantalla **NO es constante**, sino que varía en función de **cuántos LEDs** están encendidos.
-Si **no** encendemos **ningún LED**, nuestra pantalla 1x4 **no consume**. Si sólo **encendemos 1 LED**, el consumo será el que nos diga el fabricante que tiene ese LED. Consideremos que ese consumo es **1 uc**: una **unidad de consumo**. Lo llamamos así porque para este análisis nos importa el valor exacto.
+Si **no** encendemos **ningún LED**, nuestra pantalla 1x4 **no consume**. Si sólo **encendemos 1 LED**, el consumo será el que nos diga el fabricante que tiene ese LED. Consideraremos que ese consumo es de **1 uc**: una **unidad de consumo**. Lo llamamos así porque para este análisis nos importa el valor exacto.
 
 Ahora **encedemos 2 LEDs**. Como todos los leds **son iguales** (del mismo fabricante), su consumo individual es el mismo (1 uc). Y como están **conectados en paralelo**, su consumo es la suma de ambos, es decir, **2 uc**
 
