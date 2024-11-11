@@ -429,8 +429,6 @@ Este es el **circuito en Icestudio**:
 ([Ej04-Disp1x4-raster-max.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej04-Disp1x4-raster-max.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-08-Ej04-raster-max.png)   
 
-🚧 (DEBUG) 🚧  
-
 Este es el **resultado**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-09-Ej04-raster-max-result.png)  
@@ -440,6 +438,8 @@ Los **4 LEDs** están encendidos... pero en realidad... ¡Sólo hay uno moviénd
 La frecuencia de pantalla es de **3Mhz**. ¡Es una velocidad altísima!. ¡Recorre 3 Millones de pantallas por segundo!
 
 ## Intensidad del LED en movimiento
+
+🚧 (DEBUG) 🚧  
 
 Vamos a fijarnos en el **tiempo de LED** y en el **Tiempo de pantalla**, de un único LED, para el display de 1x4 LEDs. Como referencia tomaremos el primer LED (LED 0). La pinta que tiene la **señal** es como se muestra en esta figura:
 
