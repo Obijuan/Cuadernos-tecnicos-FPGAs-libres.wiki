@@ -365,8 +365,6 @@ En esta figura se muestra el **pixel clock**, el parámetro `Tp` y el estado de 
 
 El LED vuelve al comienzo al llegar al extremo derecho, debido al **bucle espacial**. Hay una **repetición**. El LED da vueltas y vueltas. Definimos los siguientes **parámetros** y señales **asociados a esta repetición**:
 
-🚧 (DEBUG) 🚧  
-
 * **Reloj de pantalla** (Screen clock): Es la señal periódica que indica con un **tic** cuándo el LED ha vuelto a la posición inicial (el comienzo de la pantalla). La posición 0
 
 * **Tiempo de pantalla**, `Ts`: El tiempo que tarda el pixel en recorrer la pantalla completa (y volver al origen)
@@ -391,6 +389,8 @@ La **frecuencia de pantalla** es siempre **N veces menor** que la de **pixel**
 
 ## Experimentos: Reproduciendo la ilusión óptica en los LEDs
 
+
+🚧 (DEBUG) 🚧  
 
 Partimos del ejemplo 3, en el que se mueve el LED con una frecuencia de pixel de 1Hz. Como se mueve muy despacio, no hay ilusión óptica. Estos son los valores de todos los parámetros:
 
