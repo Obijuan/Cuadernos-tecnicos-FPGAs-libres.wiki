@@ -439,8 +439,6 @@ La frecuencia de pantalla es de **3Mhz**. ¡Es una velocidad altísima!. ¡Recor
 
 ## Intensidad del LED en movimiento
 
-🚧 (DEBUG) 🚧  
-
 Vamos a fijarnos en el **tiempo de LED** y en el **Tiempo de pantalla**, de un único LED, para el display de 1x4 LEDs. Como referencia tomaremos el primer LED (LED 0). La pinta que tiene la **señal** es como se muestra en esta figura:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-10-intesidad.svg)  
@@ -460,6 +458,8 @@ En general, si tenemos una pantalla de **N LEDs**, el tiempo de pantalla será $
 El **ciclo de trabajo** nos indica la cantidad de energía transmitida al LED, y nos da una idea del **brillo del LED**. Lo que vemos es que **al aumentar el número de LEDs, la intesidad será menor**
 
 # Display 1x4: Version 2
+
+🚧 (DEBUG) 🚧  
 
 Aplicando los conocimientos que tenemos sobre las **ilusiones ópticas** ya podemos solucionar los dos problemas que teníamos: **Consumo** y **cableado**. Y hacer así **escalables** los controladores
 
