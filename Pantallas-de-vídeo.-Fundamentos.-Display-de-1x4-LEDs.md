@@ -95,7 +95,7 @@ Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imá
 |  8K    |  8192 x 4320 | 35 Millones               |
 |  4K    |  4096 × 3112 | 12 Millones               |
 
-Las pantallas de **Ultra Alta definición** tiene decenas de millones de píxeles. Son las que se utilizan en las televisiones grandes. Ya hay muchos canales que retransmiten en 4K
+Las pantallas de **Ultra Alta definición** tienen decenas de millones de píxeles. Son las que se utilizan en las televisiones grandes. Ya hay muchos canales que retransmiten en 4K
 
 * **Alta definición** (HD)
 
