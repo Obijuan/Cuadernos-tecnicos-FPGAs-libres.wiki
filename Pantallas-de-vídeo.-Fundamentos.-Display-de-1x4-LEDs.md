@@ -2,7 +2,6 @@
 
 ![]()  
 
-* Propuesta de nuevo título: "Pantallas de vídeo. Fundamentos. Display de 1x4 LEDs"
 
 # Descripción
 
