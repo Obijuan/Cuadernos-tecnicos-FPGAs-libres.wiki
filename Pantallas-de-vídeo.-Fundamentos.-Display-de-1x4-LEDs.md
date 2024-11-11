@@ -486,8 +486,6 @@ Este es el **circuito en Icestudio**
 ([Ej05-Disp1x4-v2-patron-video.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej05-Disp1x4-v2-patron-video.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-03-cto.png)  
 
-🚧 (DEBUG) 🚧  
-
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/bfi0FaXNxqk/0.jpg)](https://www.youtube.com/watch?v=bfi0FaXNxqk)   
@@ -495,6 +493,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 El comportamiento es igual al del controlador original, PERO se ha solucionado el problema del **consumo**. Para ello hemos tenido que añadir **el ráster**, que indica el LED activo en cada momento. La imagen se dibuja **píxel a píxel**. Por eso se denomina **imagen rasterizada**. El ráster se encarga de recorrer los bits de la memoria de vídeo y de **refrescar** el estado de los LEDs. Por ello hablamos de la **tasa de refresco** de la pantalla, o de la **frecuencia de la pantalla**, medido en **frames por segundo**. En este ejemplo cada frame son 4 LEDs. La tasa de refresco es de **3 Millones de frames por segundo** (3.000.000 fps)
 
 ## Cableado: Vídeo serializado
+
+🚧 (DEBUG) 🚧  
 
 Lo siguiente es solucionar el **problema número 2**: El cableado. En el controlador que tenemos hasta ahora lleva la **información** desde la **memoria de vídeo** hasta **los LEDs** (pantalla) en **paralelo**. Para pocos píxeles está bien, pero NO si tenemos muchos
 
