@@ -291,11 +291,11 @@ Sin embargo si nos vamos ahora a HD, el **cable gordo** tiene en su interior **�
 
 # Ilusiones ópticas
 
-🚧 (DEBUG) 🚧  
-
 Nuestro **sistema visual** es muy complejo. Lo que percibimos no sólo depende de los ojos, sino también del cerebro y de cómo lo interpreta. Debido a eso, **NO percibimos la realidad** exactamente como es. Construimos una realidad diferente, **distorsionada**
 
-Una de estas ilusiones es la de **Percibir objetos que NO están presentes**. Su equivalente en el mundo de la fotografía se llama [Light painting](https://es.wikipedia.org/wiki/Fisiograma). Si el tiempo de exposición es muy alto y movemos una fuente de luz, no se observa un punto de luz sino una **línea continua de luz**. En esta foto se muestra un ejemplo, en la que se está **pintando con una bengala**
+Una de estas ilusiones es la de **Percibir objetos que NO están presentes**. Su equivalente en el mundo de la fotografía se llama [Light painting](https://es.wikipedia.org/wiki/Fisiograma). Si el tiempo de exposición es muy alto y movemos una fuente de luz, no se observa un punto de luz sino una **línea continua de luz**. En esta foto se muestra un ejemplo, en el que se está **pintando con una bengala**
+
+🚧 (DEBUG) 🚧  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-01-light-painting.png)  
 (Fuente: [Robert Knapp, Wikipedia](https://commons.wikimedia.org/w/index.php?curid=11862559))
