@@ -261,7 +261,7 @@ Típicamente tenemos por un lado **la pantalla**, que incluye los elementos fís
 🚧 (DEBUG) 🚧  
 
 El **consumo** de la pantalla **NO es constante**, sino que varía en función de **cuántos LEDs** están encendidos.
-Si **no** encendemos **ningún LED**, nuestra pantalla 1x4 **no consume**. Si sólo **encendemos 1 LED**, el consumo será el que nos diga el fabricante que tiene ese LED. Consideraremos que ese consumo es de **1 uc**: una **unidad de consumo**. Lo llamamos así porque para este análisis nos importa el valor exacto.
+Si **no** encendemos **ningún LED**, nuestra pantalla 1x4 **no consume**. Si sólo **encendemos 1 LED**, el consumo será el que nos diga el fabricante que tiene ese LED. Consideraremos que ese consumo es de **1 uc**: una **unidad de consumo**. Lo llamamos así porque para este análisis **NO importa** el valor exacto.
 
 Ahora **encedemos 2 LEDs**. Como todos los leds **son iguales** (del mismo fabricante), su consumo individual es el mismo (1 uc). Y como están **conectados en paralelo**, su consumo es la suma de ambos, es decir, **2 uc**
 
