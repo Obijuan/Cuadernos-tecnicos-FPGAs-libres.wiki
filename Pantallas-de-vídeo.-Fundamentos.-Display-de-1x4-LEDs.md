@@ -473,8 +473,6 @@ Esta es la **arquitectura** del nuevo controlador
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-01-cto.svg)  
 
-🚧 (DEBUG) 🚧  
-
 La **memoria de vídeo** contiene el valor `1101` que es el que se quiere **visualizar en los LEDs**. Si se activa la señal `write` se carga un nuevo valor. El **ráster** está en continuo movimiento, a la velocidad de **12Mhz** (pixel clock). Inicialmente (lo mostrado en la figura) el ráster está seleccionando el **primer pixel**. Como el valor del primer píxel es `1`, y es **el pixel activo**, mediante la **AND** correspondiente se activa. Por ello vemos cómo el primer LED está encendido (y el resto apagados)
 
 En esta **animación** se muestra el funcionamiento, a **baja velocidad**
@@ -485,7 +483,10 @@ El **raster** recorre todos los LEDs, uno a uno. Gracias a la **AND** se muestra
 
 Este es el **circuito en Icestudio**
 
+([Ej05-Disp1x4-v2-patron-video.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej05-Disp1x4-v2-patron-video.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-03-cto.png)  
+
+🚧 (DEBUG) 🚧  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
