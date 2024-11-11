@@ -267,8 +267,6 @@ Si encendemos **3 LEDs**, el consumo es de **3 uc**. El **caso peor**, el de may
 
 ## Problemas de escalado del controlador
 
-🚧 (DEBUG) 🚧  
-
 El **controlador** para la pantalla 1x4 **funciona**. Es muy básico, pero con esta arquitectura podríamos sacar por esa pantalla cualquier cosa: **información fija** o **animaciones**
 
 Sin embargo, si lo queremos usar para controlar pantallas con **mayor resolución**, aparecen **Problemas de escalado**. Vamos a analizar los dos problemas principales: el **consumo** y **el cable de conexión**. Debido a estos problemas, hay que elegir **otra arquitectura para los controladores de vídeo**
@@ -292,6 +290,8 @@ Sin embargo si nos vamos ahora a HD, el **cable gordo** tiene en su interior **�
 ¿Cómo lo solucionamos?
 
 # Ilusiones ópticas
+
+🚧 (DEBUG) 🚧  
 
 Nuestro **sistema visual** es muy complejo. Lo que percibimos no sólo depende de los ojos, sino también del cerebro y de cómo lo interpreta. Debido a eso, **NO percibimos la realidad** exactamente como es. Construimos una realidad diferente, **distorsionada**
 
