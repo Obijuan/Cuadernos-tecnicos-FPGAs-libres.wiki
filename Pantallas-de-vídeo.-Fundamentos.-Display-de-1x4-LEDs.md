@@ -414,7 +414,6 @@ A partir de una **frecuencia de pantalla de 50Hz** Ya no se nota absolutamente n
 
 ## Ejemplo 4: Máxima frecuencia de pantalla
 
-🚧 (DEBUG) 🚧  
 En este ejemplo se recorren todos los LEDs **a la máxima velocidad**. Se utilizan **biestables D del sistema**, que se actualizan a la frecuencia de 12Mhz (El pixel clock es de **12Mhz**)
 
 Estos son los valores de los **parámetros**:
@@ -427,7 +426,10 @@ La frecuencia de pantalla es de **3Mhz**, por tanto la **ilusión óptica** se p
 
 Este es el **circuito en Icestudio**:
 
+([Ej04-Disp1x4-raster-max.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej04-Disp1x4-raster-max.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-08-Ej04-raster-max.png)   
+
+🚧 (DEBUG) 🚧  
 
 Este es el **resultado**:
 
