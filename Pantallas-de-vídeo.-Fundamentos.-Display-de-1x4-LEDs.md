@@ -389,9 +389,6 @@ La **frecuencia de pantalla** es siempre **N veces menor** que la de **pixel**
 
 ## Experimentos: Reproduciendo la ilusión óptica en los LEDs
 
-
-🚧 (DEBUG) 🚧  
-
 Partimos del ejemplo 3, en el que se mueve el LED con una frecuencia de pixel de 1Hz. Como se mueve muy despacio, no hay ilusión óptica. Estos son los valores de todos los parámetros:
 
 | $f_p$ | $T_p$ | $T_s$ | $f_s$ | Resultado          |
@@ -413,10 +410,11 @@ El **parámetro importante** es la **frecuencia de pantalla** ($f_s$). Observamo
 A partir de una **frecuencia de pantalla de 50Hz** Ya no se nota absolutamente nada. Esta es la frecuencia usada típicamente en las televisiones y monitores retros. Es nuestra **frecuencia de corte**. En todo sistema de vídeo, tenemos que utilizar una **frecuencia de pantalla mayor o igual a 50Hz** 
 
 > [!NOTE]  
-> Esta **frecuencia de corte** de **50Hz** es para **Los humanos**. Si usamos una cámara para ver la pantalla, sí aparecerá tintineo o parpadeos aleatorios. Cuando mayor sea la frecuencia de pantalla, más estática estará la imagen de la pantalla al verla a través de cámaras
+> Esta **frecuencia de corte** de **50Hz** es para **Los humanos**. Si usamos una cámara para ver la pantalla, sí aparecerá tintineo o parpadeos aleatorios. Cuanto mayor sea la frecuencia de pantalla, más estática estará la imagen de la pantalla al verla a través de cámaras
 
 ## Ejemplo 4: Máxima frecuencia de pantalla
 
+🚧 (DEBUG) 🚧  
 En este ejemplo se recorren todos los LEDs **a la máxima velocidad**. Se utilizan **biestables D del sistema**, que se actualizan a la frecuencia de 12Mhz (El pixel clock es de **12Mhz**)
 
 Estos son los valores de los **parámetros**:
