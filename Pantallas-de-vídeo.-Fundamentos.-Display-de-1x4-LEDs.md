@@ -459,11 +459,11 @@ El **ciclo de trabajo** nos indica la cantidad de energía transmitida al LED, y
 
 # Display 1x4: Version 2
 
-🚧 (DEBUG) 🚧  
-
 Aplicando los conocimientos que tenemos sobre las **ilusiones ópticas** ya podemos solucionar los dos problemas que teníamos: **Consumo** y **cableado**. Y hacer así **escalables** los controladores
 
 ## Reduciendo el consumo: Imagen rasterizada y refresco
+
+🚧 (DEBUG) 🚧  
 
 Gracias a la **ilusión óptica**, podemos mostrar información en la pantalla **ENCENDIENDO SOLO 1 LED** cada vez. Con esto logramos un **consumo** muy bajo. Técnicamente el **consumo** es sólo el de **un LED** (el LED activo)
 
