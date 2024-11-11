@@ -231,6 +231,7 @@ En este ejemplo mostramos otra vez el patrón `1101` en los LEDs, pero **a trav�
 
 Este es el **circuito en Icestudio**:
 
+([Ejemplos/Ej02-Disp1x4-patron-video.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej02-Disp1x4-patron-video.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Caso-1-Disp1x4-06-Ej02-cto.png)  
 
 Como en este ejemplo la información que escribimos en la memoria de vídeo es siempre la misma, si volvemos a pulsaro `SW1` no ocurrirá nada. Si apretamos reset, le memoria de vídeo vuelve a su estado inicial con todo ceros y se apagan los LEDs
