@@ -2,7 +2,7 @@
 
 # Descripción
 
-Estudio de los **fundamentos** de los **sistemas de vídeo**, utilizando como ejemplo un **display mínimo** de **1x4 LEDs**. Se diseñan 3 versiones, añadiéndose progresivamente nuevos elementos para explicar todos los conceptos relacionados 
+Estudio de los **fundamentos** de los **sistemas de vídeo**, utilizando como ejemplo un **display mínimo** de **1x4 LEDs**. Se diseñan 3 versiones del controlador, añadiéndose progresivamente nuevos elementos para explicar todos los conceptos relacionados. Finalmente se construyen tres aplicaciones más avanzadas: dos consolas binarias y un circuito de dibujo 
 
 * **Icestudio**: Todos los ejemplos se han probado con **Icestudio-0.12**. Usa esta versión o superior  
 * **Ejemplos**: Todos los **ejemplos** de este cuaderno técnico están accesibles en [su repositorio en github](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT20-Matriz-4x4/Ejemplos) 
