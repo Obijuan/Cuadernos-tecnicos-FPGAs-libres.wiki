@@ -435,7 +435,7 @@ Este es el **resultado**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-09-Ej04-raster-max-result.png)  
 
-Los ***4 LEDs** están encendidos... pero en realidad... ¡Sólo hay uno moviéndose muy rápido!
+Los **4 LEDs** están encendidos... pero en realidad... ¡Sólo hay uno moviéndose muy rápido!
 
 La frecuencia de pantalla es de **3Mhz**. ¡Es una velocidad altísima!. ¡Recorre 3 Millones de pantallas por segundo!
 
