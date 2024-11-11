@@ -186,8 +186,6 @@ Por ello utilizaremos una **pantalla de LEDs miuy básica**, con una resolución
 
 Comenzamos por el caso **más sencillo**. Una pantalla formada por **una única línea de 4 LEDs**. Este caso nos servirá para detectar los **problemas**, y endenter los porqués de la **arquitectura de los controladores** de las pantallas de mayores resoluciones
 
-🚧 (DEBUG) 🚧  
-
 Este ejemplo de **cutre pantalla** de 4 píxeles (LEDs) nos servirá también para **aprender** la terminología y los conceptos de los **sistemas de visualización de vídeo**
 
 Para implementar los **4 píxeles** de nuestro cutre-display utilizamos **4 LEDs**. Ya sabemos cómo conectarlos a la placa Alhambra-II, como vimos en el [Cuaderno técnico 16: Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT). En los ejemplos vamos a utilizar la placa [AP-LED8-THT](https://github.com/FPGAwars/AP-LED8-THT). Usamos los **4 LEDs de mayor peso** e ignoramos el resto
@@ -195,6 +193,8 @@ Para implementar los **4 píxeles** de nuestro cutre-display utilizamos **4 LEDs
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Caso-1-Disp1x4-01-APLED.svg)  
 
 ## Ejemplo 1: Puesta en marcha. Patrón constante
+
+🚧 (DEBUG) 🚧  
 
 Vamos primero a mostrar el patrón `1101` en los LEDs, es decir, queremos que se enciendan los dos de la izquierda (D7 y D6), y el de la derecha (D4). Esto es muy fácil. Basta con hacer un circuito conectando directamente los bits `0` ó  `1` al LED que corresponda. Este sería el esquema:
 
