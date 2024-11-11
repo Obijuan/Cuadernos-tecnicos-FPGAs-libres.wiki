@@ -310,8 +310,6 @@ Esta ilusión óptica es la que usaremos para **solucionar** los dos problemas q
 
 ## Simulando el puntero láser
 
-🚧 (DEBUG) 🚧  
-
 Vamos a **simular el puntero láser**, para provocar la **aparición de la ilusión óptica**, y poder estudiarla
 
 Al apretar el botón del puntero láser, se envía el **rayo incidente** que **impacta** en un **punto de la pared**. La Luz se **refleja** en la pared en las diferentes direcciones. Es esta **luz reflejada** la que nos permite **ver** el punto en la pared
@@ -333,6 +331,8 @@ Ahora sustituimos los **puntos de luz reflejada** del puntero láser por los LED
 ¡Tenemos un LED en movimiento! Ahora tenemos que implementarlo en un circuito
 
 ## Ejemplo 3: Un LED en movimiento
+
+🚧 (DEBUG) 🚧  
 
 Ya sabemos cómo hacer un circuito como ese. De hecho ya lo hemos hecho en el [Cuaderno técnico 18: Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario), al implementar contadores cíclicos one-hot
 
