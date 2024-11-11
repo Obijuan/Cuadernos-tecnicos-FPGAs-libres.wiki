@@ -211,8 +211,6 @@ Comprobamos que nuestro cutre-display de 4 píxeles funciona. **¡Ya tenemos el 
 
 ## Memoria de Vídeo
 
-🚧 (DEBUG) 🚧  
-
 Las pantallas se usan para **mostrar información**. Esta información está dentro del circuito, almacenada en algún lugar. Y en un momento determinado se muestra en la pantalla
 
 En el ejemplo 1 estamos mostrando un patrón constante, que **NO** podemos cambiar. No es realmente un circuito útil. Necesitamos añadir un **elemento de memoria** que se cargue con la información a mostrar en el display. Y al que se le pueda escribir nueva información que modifique la anterior
@@ -224,6 +222,8 @@ En el **display 1x4** esto lo hacemos **añadiendo un Biestable D** a cada LED. 
 La señal `write` es la que se usa para **mostrar nueva información**. Al activarla se **escribe** en la memoria de Video. Y como la salida de la memoria de vídeo está conectada directamente a los LEDs, se muestra la **nueva información** escrita. En el esquema se están usando números constantes, pero en realidad esta información podría venir de **cualquier otra parte del circuito**
 
 ## Ejemplo 2: Escritura en memoria de Vídeo
+
+🚧 (DEBUG) 🚧  
 
 En esta ejemplo mostramos otra vez el patrón `1101` en los LEDs, pero **a través de la memoria de vídeo** del display 1x4. Para mostrar información en el display hay que escribirla en su memoria de vídeo asociada
 
