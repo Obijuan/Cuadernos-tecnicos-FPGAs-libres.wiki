@@ -340,6 +340,7 @@ Para lograr ese movimiento sólo hay que conectar **4 Biestables D en serie**, y
 
 Usamos **codificación one-hot**, por lo que **sólo habrá un LED encendido** en cada momento. Este es el **circuito en Icestudio**:
 
+([Ej03-Disp1x4-raster-1hz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej03-Disp1x4-raster-1hz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-06-Ej-03-raster-1Hz.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
