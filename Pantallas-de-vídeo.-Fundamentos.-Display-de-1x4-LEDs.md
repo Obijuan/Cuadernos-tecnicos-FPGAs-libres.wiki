@@ -349,8 +349,6 @@ Ya tenemos nuestro **puntero láser** simulado, a baja velocidad: es un punto ro
 
 ## Parámetros del movimiento
 
-🚧 (DEBUG) 🚧  
-
 Tenemos una **pantalla** formada por una única línea de `N` LEDs (`N`=4 en el ejemplo 3). Estos LEDs son nuestros **píxeles**. Tenemos que uno de los píxeles (LEDs) se **mueve** hacia la derecha, a **velocidad constante**. Observando el movimiento (ejemplo anterior) vemos que en cada momento **SOLO hay 1 LED encendido** cada vez
 
 **Definimos** los siguientes **parámetros** y **señales** asociados a este **pixel en movimiento**:
@@ -367,7 +365,9 @@ En esta figura se muestra el **pixel clock**, el parámetro `Tp` y el estado de 
 
 El LED vuelve al comienzo al llegar al extremo derecho, debido al **bucle espacial**. Hay una **repetición**. El LED da vueltas y vueltas. Definimos los siguientes **parámetros** y señales **asociados a esta repetición**:
 
-* **Reloj de pantalla** (Screen clcok): Es la señal periódica que indica con un **tic** cuándo el LED ha vuelto a la posición inicial (el comienzo de la pantalla). La posición 0
+🚧 (DEBUG) 🚧  
+
+* **Reloj de pantalla** (Screen clock): Es la señal periódica que indica con un **tic** cuándo el LED ha vuelto a la posición inicial (el comienzo de la pantalla). La posición 0
 
 * **Tiempo de pantalla**, `Ts`: El tiempo que tarda el pixel en recorrer la pantalla completa (y volver al origen)
 
