@@ -332,8 +332,6 @@ Ahora sustituimos los **puntos de luz reflejada** del puntero láser por los LED
 
 ## Ejemplo 3: Un LED en movimiento
 
-🚧 (DEBUG) 🚧  
-
 Ya sabemos cómo hacer un circuito como ese. De hecho ya lo hemos hecho en el [Cuaderno técnico 18: Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario), al implementar contadores cíclicos one-hot
 
 Para lograr ese movimiento sólo hay que conectar **4 Biestables D en serie**, y realizar un **bucle espacial** entre el último y el primero. Utilizamos un **Corazón** para actualizar los LEDs a una frecuencia baja. Por ejemplo **1Hz**
@@ -350,6 +348,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 Ya tenemos nuestro **puntero láser** simulado, a baja velocidad: es un punto rojo que se mueve. Lo siguiente que haremos será caracterizar este movimiento usando parámetros del circuito, para entender bien lo que está sucediendo
 
 ## Parámetros del movimiento
+
+🚧 (DEBUG) 🚧  
 
 Tenemos una **pantalla** formada por una única línea de `N` LEDs (`N`=4 en el ejemplo 3). Estos LEDs son nuestros **píxeles**. Tenemos que uno de los píxeles (LEDs) se **mueve** hacia la derecha, a **velocidad constante**. Observando el movimiento (ejemplo anterior) vemos que en cada momento **SOLO hay 1 LED encendido** cada vez
 
