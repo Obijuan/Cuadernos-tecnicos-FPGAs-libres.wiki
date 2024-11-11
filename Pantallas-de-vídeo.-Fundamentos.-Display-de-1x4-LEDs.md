@@ -5,7 +5,7 @@
 Implementación de **autómatas** a partir de su **diagrama de estado**, siguiendo unas sencillas **reglas**. Estudiamos su **funcionamiento**, sus **fundamentos** y su **implementación**
 
 * **Icestudio**: Todos los ejemplos se han probado con **Icestudio-0.12**. Usa esta versión o superior  
-* **Ejemplos**: Todos los **ejemplos** de este cuaderno técnico están accesibles en [su repositorio en github](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT19-Automatas/Ejemplos) 
+* **Ejemplos**: Todos los **ejemplos** de este cuaderno técnico están accesibles en [su repositorio en github](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT20-Matriz-4x4/Ejemplos) 
 
 
 # Contenido
