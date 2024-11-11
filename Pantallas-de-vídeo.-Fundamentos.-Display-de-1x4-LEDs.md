@@ -184,9 +184,9 @@ Por ello utilizaremos una **pantalla de LEDs miuy básica**, con una resolución
 
 # Display de 1x4 LEDs. Versión 1
 
-🚧 (DEBUG) 🚧  
+Comenzamos por el caso **más sencillo**. Una pantalla formada por **una única línea de 4 LEDs**. Este caso nos servirá para detectar los **problemas**, y endenter los porqués de la **arquitectura de los controladores** de las pantallas de mayores resoluciones
 
-Comenzamos por el caso **más sencillo**. Una pantalla formada por **una única línea de 4 LEDs**. Este caso nos servirá para detectar los **problemas**, y endenter los porqués de la **arquitectura de los controladores** de las pantallas, que veremos en los siguientes apartados
+🚧 (DEBUG) 🚧  
 
 Este ejemplo de **cutre pantalla** de 4 píxeles (LEDs) nos servirá también para **aprender** la terminología y los conceptos de los **sistemas de visualización de vídeo**
 
