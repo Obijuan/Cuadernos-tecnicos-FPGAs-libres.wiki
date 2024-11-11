@@ -517,7 +517,7 @@ Este es el **resultado**. Observamos el valor `1101` en los LEDs
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-05-resultado.png)  
 
-En este nuevo controlador ya está **solucionado el problema del cablead**. Ahora sólo hay **un único cable** entre la memoria de vídeo y la pantalla. La información que se envía por este cable serie se denomina **señal de vídeo**
+En este nuevo controlador ya está **solucionado el problema del cableado**. Ahora sólo hay **un único cable** entre la memoria de vídeo y la pantalla. La información que se envía por este cable serie se denomina **señal de vídeo**
 
 ## Señal de vídeo
 
