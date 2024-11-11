@@ -408,7 +408,7 @@ Partimos del ejemplo 3, en el que se mueve el LED con una frecuencia de pixel de
 | 160Hz | 6.25ms| 25ms  | **40Hz**  | **¡Línea fija! Todos los LEDs encendidos** |
 | 200Hz | 5ms   | 20ms  | **50Hz**  | **¡Línea fija! Todos los LEDs encendidos** |
 
-El **parámetro importante** es la **frecuencia de pantalla**. Observamos que para la medición de 40Hz, ya se ven todos los LEDs encendidos. No hay parpadeo. Según las condiciones de luminosidad sería posible todavía notar un ligerísimo tintineo
+El **parámetro importante** es la **frecuencia de pantalla** ($f_s$). Observamos que para la medición de 40Hz, ya se ven todos los LEDs encendidos. No hay parpadeo. Según las condiciones de luminosidad sería posible todavía notar un ligerísimo tintineo
 
 A partir de una **frecuencia de pantalla de 50Hz** Ya no se nota absolutamente nada. Esta es la frecuencia usada típicamente en las televisiones y monitores retros. Es nuestra **frecuencia de corte**. En todo sistema de vídeo, tenemos que utilizar una **frecuencia de pantalla mayor o igual a 50Hz** 
 
