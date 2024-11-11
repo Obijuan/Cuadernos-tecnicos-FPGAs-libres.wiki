@@ -84,7 +84,7 @@ En la actualidad se usan **Pantallas electrónicas**. Ejemplos típicos de estas
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Intro-02-pantalla-pixeles.svg)  
 
-Las **pantallas en color** tienen los 3 píxeles básicos de color agrupados: rojo, verde y azul (RGB). Al brillar cada uno con su propia intesidad, se generan todos los colores. Por el contrario las **pantallas monocromo** tienen todos sus píxeles de un único color
+Las **pantallas en color** tienen los 3 píxeles básicos de color agrupados: **rojo**, **verde** y **azul** (RGB). Al brillar cada uno con su propia intesidad, se generan todos los colores. Por el contrario las **pantallas monocromo** tienen todos sus píxeles de un único color
 
 Cuantos más píxeles haya, **mejor resolución** tendrá la pantalla y las imágenes se mostrarán más definidas. Encontramos pantallas con **resoluciones** desde unos **pocos píxeles** hasta **millones de ellos**. Aquí se recopilan algunas, para hacernos una idea
 
