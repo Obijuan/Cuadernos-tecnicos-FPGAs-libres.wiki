@@ -463,8 +463,6 @@ Aplicando los conocimientos que tenemos sobre las **ilusiones ópticas** ya pode
 
 ## Reduciendo el consumo: Imagen rasterizada y refresco
 
-🚧 (DEBUG) 🚧  
-
 Gracias a la **ilusión óptica**, podemos mostrar información en la pantalla **ENCENDIENDO SOLO 1 LED** cada vez. Con esto logramos un **consumo** muy bajo. Técnicamente el **consumo** es sólo el de **un LED** (el LED activo)
 
 Ahora tenemos un nuevo elemento: **el ráster** (Rasterizador) que nos **señala** el **pixel activo**. Es el pixel que debe tomar el **valor** correspondiente de **la memoria de vídeo** 
@@ -475,7 +473,9 @@ Esta es la **arquitectura** del nuevo controlador
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-01-cto.svg)  
 
-La **memoria de vídeo** contiene el valor `1101` que es el que se quiere **visualizar en los LEDs**. Si se activa la señal `write` se carga un nuevo valor. El **ráster** está en continuo movimiento, a la velocidad (pixel clock) de **12Mhz**. Inicialmente (lo mostrado en la figura) el ráster está seleccionando el **primer pixel**. Como el valor del primer píxel es `1`, y es **el pixel activo**, mediante la **AND** correspondiente se activa. Por ello vemos cómo el primer LED está encendido (y el resto apagados)
+🚧 (DEBUG) 🚧  
+
+La **memoria de vídeo** contiene el valor `1101` que es el que se quiere **visualizar en los LEDs**. Si se activa la señal `write` se carga un nuevo valor. El **ráster** está en continuo movimiento, a la velocidad de **12Mhz** (pixel clock). Inicialmente (lo mostrado en la figura) el ráster está seleccionando el **primer pixel**. Como el valor del primer píxel es `1`, y es **el pixel activo**, mediante la **AND** correspondiente se activa. Por ello vemos cómo el primer LED está encendido (y el resto apagados)
 
 En esta **animación** se muestra el funcionamiento, a **baja velocidad**
 
