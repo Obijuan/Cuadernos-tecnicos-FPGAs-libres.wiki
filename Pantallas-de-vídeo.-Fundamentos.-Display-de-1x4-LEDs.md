@@ -242,15 +242,15 @@ Con esto ya tenemos implementando un *mini-controlador* para nuestro *cutre-disp
 
 ## Analizando el controlador del display 1x4
 
-🚧 (DEBUG) 🚧  
-
 El controlador que hemos diseñado tiene **dos propiedades** con gran repercusión:
 
 1. La **conexión** entre la memoria de vídeo y la pantalla es en **PARALELO**. Se utiliza un cable para cada LED
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Caso-1-Disp1x4-07-analisis.svg)  
 
-El sistema está formado por dos partes. Una es el **controlador de vídeo**, que de momento sólo incluye la **memoria de vídeo**. Y la otra es la **pantalla física**. Para **unir** ambas partes necesitamos tirar **4 cables**. En nuestro ejemplos estos 4 cables son los que van de la **Alhambra-II** hacia la **placa AP-LED8**. Están implementados en los **conectores D7-D4**
+🚧 (DEBUG) 🚧  
+
+El sistema está formado por dos partes. Una es el **controlador de vídeo**, que de momento sólo incluye la **memoria de vídeo**. Y la otra es la **pantalla física**. Para **unir** ambas partes necesitamos tirar **4 cables**. En nuestro ejemplo estos 4 cables son los que van de la **Alhambra-II** hacia la **placa AP-LED8**. Están implementados en los **conectores D7-D4**
 
 Si esta **pantalla 1x4** la queremos llevar a más distancia, habría que **unir** ambas partes con los **4 cables de datos** más **1 de GND**
 
