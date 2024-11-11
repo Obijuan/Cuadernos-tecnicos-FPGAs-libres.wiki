@@ -295,8 +295,6 @@ Nuestro **sistema visual** es muy complejo. Lo que percibimos no sólo depende d
 
 Una de estas ilusiones es la de **Percibir objetos que NO están presentes**. Su equivalente en el mundo de la fotografía se llama [Light painting](https://es.wikipedia.org/wiki/Fisiograma). Si el tiempo de exposición es muy alto y movemos una fuente de luz, no se observa un punto de luz sino una **línea continua de luz**. En esta foto se muestra un ejemplo, en el que se está **pintando con una bengala**
 
-🚧 (DEBUG) 🚧  
-
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Ilusion-01-light-painting.png)  
 (Fuente: [Robert Knapp, Wikipedia](https://commons.wikimedia.org/w/index.php?curid=11862559))
 
@@ -311,6 +309,8 @@ En realidad **sólo hay un único punto de luz**, moviéndose rápidamente. Nues
 Esta ilusión óptica es la que usaremos para **solucionar** los dos problemas que tenemos 😎
 
 ## Simulando el puntero láser
+
+🚧 (DEBUG) 🚧  
 
 Vamos a **simular el puntero láser**, para provocar la **aparición de la ilusión óptica**, y poder estudiarla
 
