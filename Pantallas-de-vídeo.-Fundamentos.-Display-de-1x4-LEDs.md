@@ -258,8 +258,6 @@ Típicamente tenemos por un lado **la pantalla**, que incluye los elementos fís
 
 2. **El consumo es proporcional** al número de LEDs. A más LEDs, mayor consumo
 
-🚧 (DEBUG) 🚧  
-
 El **consumo** de la pantalla **NO es constante**, sino que varía en función de **cuántos LEDs** están encendidos.
 Si **no** encendemos **ningún LED**, nuestra pantalla 1x4 **no consume**. Si sólo **encendemos 1 LED**, el consumo será el que nos diga el fabricante que tiene ese LED. Consideraremos que ese consumo es de **1 uc**: una **unidad de consumo**. Lo llamamos así porque para este análisis **NO importa** el valor exacto.
 
@@ -268,6 +266,8 @@ Ahora **encedemos 2 LEDs**. Como todos los leds **son iguales** (del mismo fabri
 Si encendemos **3 LEDs**, el consumo es de **3 uc**. El **caso peor**, el de mayor consumo, es cuando **TODOS los LEDs están encendidos**. En este caso es de **4 uc**
 
 ## Problemas de escalado del controlador
+
+🚧 (DEBUG) 🚧  
 
 El **controlador** para la pantalla 1x4 **funciona**. Es muy básico, pero con esta arquitectura podríamos sacar por esa pantalla cualquier cosa: **información fija** o **animaciones**
 
