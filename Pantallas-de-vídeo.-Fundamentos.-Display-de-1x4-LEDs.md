@@ -688,8 +688,6 @@ El módulo incluye el **ráster** y la **puerta AND** de habilitación para acti
 
 ### Ejemplo 13: Lamp-test
 
-🚧 (DEBUG) 🚧  
-
 En este ejemplo se **encienden** todos los LEDs, para comprobar que el **circuito de refresco** funciona correctamente. 
 En paralelo se coloca una pantalla de 4 LEDs sin refresco. Se activa/desactiva con el pulsador `SW1`. De esta forma se puede **comprobar** que efectivamente el **brillo** de la **pantalla de refresco** es menor que **la pantalla sin refresco**
 
@@ -701,6 +699,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/VgfLUK--UVk/0.jpg)](https://www.youtube.com/watch?v=VgfLUK--UVk)   
 
 ## Controlador paralelo
+
+🚧 (DEBUG) 🚧  
 
 Este controlador ofrece una **interfaz paralela** de acceso a la pantalla, pudiendo escribir un **valor de 4 bits** directamente. Es el controlador más básico y sencillo. Al activarse su señal de escritura `write` se almacena el valor y se muestra en la pantalla
 
