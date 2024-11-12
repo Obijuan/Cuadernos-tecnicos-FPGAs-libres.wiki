@@ -906,8 +906,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Combinación de señales de vídeo
 
-🚧 (DEBUG) 🚧  
-
 Podemos crear **señales de vídeo independientes** mediante diferentes circuitos, y luego **combinarlas** para crear la **señal de vídeo final** que se muestra en los LEDs. Por ejemplo, estas señales pueden venir de una **memoria de vídeo**, de un circuito que genere la señal de vídeo **directamente** o bien del **circuito del Cursor**
 
 ### Combinación con puerta OR
@@ -921,6 +919,8 @@ En esta figura se muestra la suma de dos señales de ejemplo. Una que enciende l
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-28-video-comb.svg)  
 
 ### Ejemplo 24: Combinando dos señales con una puerta OR
+
+🚧 (DEBUG) 🚧  
 
 En este ejemplo se combinan las señales de la figura anterior, y se muestra la señal combinada en los LEDs: 🔴⚫🔴🔴
 
