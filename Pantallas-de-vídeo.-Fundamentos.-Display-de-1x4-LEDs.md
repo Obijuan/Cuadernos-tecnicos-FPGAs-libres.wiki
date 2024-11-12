@@ -560,8 +560,6 @@ Comprobamos que aparece la señal vídeo esperada. Cada frame tiene el valor `11
 
 ## Memoria de vídeo serie
 
-🚧 (DEBUG) 🚧  
-
 En el controlador actual para el display 1x4, hemos implementado la memoria de vídeo mediante un **registro de desplazamiento**, para que el dato se **serialice** y se envíe bit a bit hacia la pantalla
 
 Pero hay un **problema**. El valor almacenado en esta memoria **NO es un valor fijo**, sino que está constantemente desplazándose. ¿Qué biestable se corresponde con el pixel 0? Inicialmente el de la izquierda, pero en el instante siguiente contiene el pixel 1, y luego el 2... Y si ahora queremos meter otro valor en el pixel 0... ¿En qué biestable lo cargamos?
@@ -570,8 +568,11 @@ Lo que nos interesa es tener una **memoria de vídeo fija**, que se sepa en todo
 
 ### Ejemplo 9: Memoria de vídeo serie con ráster
 
+🚧 (DEBUG) 🚧  
+
 Este es el **nuevo circuito en Icestudio**
 
+([Ej09-Disp1x4-v2-memoria-video.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej09-Disp1x4-v2-memoria-video.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-11-Ej09-cto.png)  
 
 Ahora la memoria se divide en **3 elementos** independientes:
