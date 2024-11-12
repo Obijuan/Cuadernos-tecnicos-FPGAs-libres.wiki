@@ -614,8 +614,6 @@ Como ambos rásters están sincronizados, el patrón de la memoria de vídeo `11
 
 ### Rásters NO sincronizados
 
-🚧 (DEBUG) 🚧  
-
 Sin embargo, si los rásters no están sincronizados, la imagen mostrada en los LEDs NO será la misma que la que se encuentra en la **memoria de vídeo**. ¡El patrón saldrá desplazado!
 
 En esta **animación** vemos lo que ocurre. El ráster 2 está **adelantado** con respecto al ráster 1. Debido a ello, cuando el ráster 1 está "señalando" el dato del pixel 0, el ráster 2 está "apuntando" al pixel 1, por lo que se enciende el LED incorrecto
@@ -625,6 +623,8 @@ En esta **animación** vemos lo que ocurre. El ráster 2 está **adelantado** co
 El resultado de esta desincronización es que el patrón de la memoria de vídeo `1101` se visualiza en la pantalla como 🔴🔴🔴⚫
 
 ### Ejemplo 11: Efecto de los rásters NO sincronizados
+
+🚧 (DEBUG) 🚧  
 
 Este es el mismo ejemplo que el 10, pero los rásters están **desincronizados** para apreciar el efecto en los LEDs
 
