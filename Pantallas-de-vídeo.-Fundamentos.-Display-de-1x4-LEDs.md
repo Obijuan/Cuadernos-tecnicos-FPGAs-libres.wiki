@@ -983,7 +983,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 🚧 (DEBUG) 🚧  
 
-Esta es una **ampliación** de la consola: se añade la tecla `DEL` para eliminar el último bit introducido, y poder así **editar**. En vez de un biestable de RS para almacenar el estado del circuito se utiliza un **autómata**, con sus transiciones
+Esta es una **ampliación** de la consola: se añade la tecla `DEL` para eliminar el último bit introducido, y poder así **editar**. En vez de un biestable RS para almacenar el estado del circuito se utiliza un **autómata**, con sus transiciones
 
 El cursor se implementa con un registro de desplazamiento izquierda/derecha, ya que ahora se pude mover en ambas direcciones. Avanza hacia la derecha cuando se introducen dígito `0` ó `1`. Avanza hacia la izquierda cuando se aprieta la tecla `DEL` (y NO estamos en la posición inicial)
 
