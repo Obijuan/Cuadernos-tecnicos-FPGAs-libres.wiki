@@ -710,8 +710,6 @@ Veremos **dos implementaciones** de este controlador: una con **escritura direct
 
 ### Implementación 1
 
-🚧 (DEBUG) 🚧  
-
 Esta es la implementación directa. Se usa un **registro de 4 bits** como **memoria de vídeo**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-05-display-1x4-impl1.png)  
@@ -721,6 +719,8 @@ La escritura en la memoria de vídeo es **asíncrona**: se puede realizar en cua
 En Displays con muchos LEDs es algo que hay que tener en cuenta para que la imagen, o las animaciones mostradas, se vean perfectamente
 
 ### Implementación 2
+
+🚧 (DEBUG) 🚧  
 
 En esta segunda implementación la **escritura asíncrona** se realiza en un **registro buffer** intermedio. Cuándo se activa la señal `vsync` el buffer se escribe en la memoria de vídeo. De esta forma siempre se muestra el **frame completo**, con independencia de cuándo se hace la escritura en el controlador
 
