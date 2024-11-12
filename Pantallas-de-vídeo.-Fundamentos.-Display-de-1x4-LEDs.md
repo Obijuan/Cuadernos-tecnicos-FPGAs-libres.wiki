@@ -884,8 +884,6 @@ Para generar esta señal de vídeo con la posición del cursor usamos un **multi
 
 ### Ejemplo 22: Cursor fijo con movimiento hacia adelante
 
-🚧 (DEBUG) 🚧  
-
 En este ejemplo se genera una señal de vídeo directa con un `1` fijo en la posición actual del cursor. Al apretar el pulsador `SW1` se avanza el cursor a la siguiente posición
 
 ([Ej22-Disp1x4-v3-cursor.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej22-Disp1x4-v3-cursor.ice))  
@@ -896,6 +894,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/2O6GDlkOxVE/0.jpg)](https://www.youtube.com/watch?v=2O6GDlkOxVE)   
 
 ### Ejemplo 23: Cursor parpadeante con movimiento adelante/atrás
+
+🚧 (DEBUG) 🚧  
 
 En este ejemplo se genera una señal de vídeo con un cursor parpadeante que se mueve hacia adelante y atrás con las teclas `SW2` y `SW1` respectivamente. El parpadeo se genera mediante la **puerta AND** entre la señal de vídeo del cursor y un **corazón de 2 Hz**
 
