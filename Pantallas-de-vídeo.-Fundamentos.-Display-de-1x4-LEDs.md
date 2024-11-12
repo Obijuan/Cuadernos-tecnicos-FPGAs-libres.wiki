@@ -700,8 +700,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Controlador paralelo
 
-🚧 (DEBUG) 🚧  
-
 Este controlador ofrece una **interfaz paralela** de acceso a la pantalla, pudiendo escribir un **valor de 4 bits** directamente. Es el controlador más básico y sencillo. Al activarse su señal de escritura `write` se almacena el valor y se muestra en la pantalla
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-04-display-1x4.svg)  
@@ -711,6 +709,8 @@ El valor escrito se almacena en una memoria de vídeo 1x4 (Un registro de 4 bits
 Veremos **dos implementaciones** de este controlador: una con **escritura directa** y la otra **sincronizada** con vsync
 
 ### Implementación 1
+
+🚧 (DEBUG) 🚧  
 
 Esta es la implementación directa. Se usa un **registro de 4 bits** como **memoria de vídeo**
 
