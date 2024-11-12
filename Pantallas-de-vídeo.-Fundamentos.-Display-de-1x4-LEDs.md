@@ -755,8 +755,6 @@ Para la implementación se utiliza una **memoria 4x1 dual**, con direcciones **u
 
 ### Ejemplo 15: Animación
 
-🚧 (DEBUG) 🚧  
-
 En este ejemplo de uso del controlador se genera una secuencia de movimiento en los LEDs, pero escribiéndose los bits de manera independiente. Se utiliza un contador unario para poner a `1` todos los píxeles, secuencialmente. Al terminar se cambia el valor a `0` y se vuelve a recorrer la memoria apagando todos los LEDs. Finalmente se vuelve al comienzo
 
 La secuencia que se genera en los LEDs es: 🔴⚫⚫⚫, 🔴🔴⚫⚫, 🔴🔴🔴⚫, 🔴🔴🔴🔴, ⚫🔴🔴🔴, ⚫⚫🔴🔴, ⚫⚫⚫🔴 y ⚫⚫⚫⚫
@@ -769,6 +767,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/xlxs4OC3u5U/0.jpg)](https://www.youtube.com/watch?v=xlxs4OC3u5U)   
 
 ## Generación directa de la señal de vídeo
+
+🚧 (DEBUG) 🚧  
 
 Los controladores anteriores generan la señal de vídeo a partir de la **memoria de vídeo**, recorriéndola con el ráster. Sin embargo, en otros controladores podemos **generar la señal de vídeo directamente**, utilizando **circuitos combinacionales**
 
