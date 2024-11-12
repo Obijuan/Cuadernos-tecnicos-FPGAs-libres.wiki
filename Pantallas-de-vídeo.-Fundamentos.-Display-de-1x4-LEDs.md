@@ -728,8 +728,6 @@ Esta implementación depende del controlador de la implementación 1
 
 ### Ejemplo 14: Secuencia de dos valores en los LEDs
 
-🚧 (DEBUG) 🚧  
-
 En este ejemplo se prueba el **controlador paralelo** con escritura sincronizada (implementación 2). Se genera una secuencia de 2 valores, que cambia cada segundo. El primer valor escribe en el ciclo 0, al arrancar el circuito
 
 ([Ej14-Disp1x4-v3-sequence.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej14-Disp1x4-v3-sequence.ice))  
@@ -741,6 +739,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 
 ## Controlador de 4x1 bits
+
+🚧 (DEBUG) 🚧  
 
 En este controlador se acceden a los **pixels** de la pantalla **individualmente**. Cada pixel está mapeado en una dirección (0 - 3). La interfaz con este controlador es la misma que la de una **memoria de 4x1 bits**
 
