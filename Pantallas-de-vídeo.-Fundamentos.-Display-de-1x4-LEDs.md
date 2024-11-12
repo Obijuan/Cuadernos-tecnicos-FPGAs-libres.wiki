@@ -970,6 +970,7 @@ Este es el **escenario**. Se ha colocado un **mini-teclado**, con las teclas `0`
 
 Este es el circuito
 
+([Ej26-Disp1x4-v3-App-Terminal-binario.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej26-Disp1x4-v3-App-Terminal-binario.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-35-Ej26-cto.png)  
 
 El controlador lo forma un biestable que determina el modo de funcionamiento: **modo edición** (1) y dato introducido (0). Cuando el cursor está en la última posición y se introduce un número, se termina el modo edición. Cuando NO se está en modo edición, la señal del cursor parpadeante NO se envía al display, y tampoco se pueden introducir más dígitos
