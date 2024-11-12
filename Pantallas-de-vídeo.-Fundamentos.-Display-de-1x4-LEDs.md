@@ -888,6 +888,7 @@ Para generar esta señal de vídeo con la posición del cursor usamos un **multi
 
 En este ejemplo se genera una señal de vídeo directa con un `1` fijo en la posición actual del cursor. Al apretar el pulsador `SW1` se avanza el cursor a la siguiente posición
 
+([Ej22-Disp1x4-v3-cursor.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej22-Disp1x4-v3-cursor.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-25-Ej-22-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
