@@ -793,6 +793,7 @@ El resultado ya lo conocemos: TODOS los LEDs se encienden
 
 Si la señal de vídeo es constante a `1`, **todos los LEDs** se **encienden**. Ya lo hemos visto. Si la señal fuese contante a `0`, **todos los LEDs** estarían **apagados**. En este ejemplo generamos una **señal de vídeo** que está **medio segundo** a `1` y **medio segundo** a `0`. Como es una variación **lenta**, frente al refresco que es de 3M frames/segundo, el resultado es que hay **muchos frames** en los que **todos los LEDs están encendidos**, y muchos frames en los que **están todos apagados**, generándose un **efecto de parpadeo lento**
 
+([Ej17-Disp1x4-v3-direct-video.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej17-Disp1x4-v3-direct-video.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-14-Ej-17-blink.png)  
 
 Por supuesto que habrá frames transitorios en los habrá unos leds encendidos y otros apagados, pero no será apreciable por el ojo humano
