@@ -519,8 +519,6 @@ En este nuevo controlador ya está **solucionado el problema del cableado**. Aho
 
 ## Señal de vídeo
 
-🚧 (DEBUG) 🚧  
-
 La **señal de vídeo** es una señal **serie** que lleva la información desde la memoria de vídeo a la pantalla. Contiene el valor de cada uno de los píxeles para cada **frame**. En nuestro caso del display de 1x4 LEDs, la señal lleva la información de los píxeles 0,1,2 y 3, para el frame0, luego para el frame1, el 2, etc...
 
 Para el caso del controlador del **ejemplo 6**, en el que se visualiza el patrón `1101` en los LEDs, la señal de vídeo tiene esta pinta:
@@ -547,10 +545,13 @@ La señal de `video` la metemos en el **LEDOSCOPIO** para visualizarla en los LE
 
 ### Ejemplo 8: Visualizando la señal de vídeo en el analizador IceRok
 
+🚧 (DEBUG) 🚧  
+
 La **señal de vídeo** del display 1x4 tiene frames muy pequeños: de sólo 4 bits (1 bit por pixel). Con el LEDOscopio es suficiente para verlo. Sin embargo, para señales de vídeo con frames mayores, necesitamos otra manera de visualización: El analizador lógico
 
-Para saber cuándo **termina un freme**, y por tanto, saber que en el ciclo siguiente **empieza un frame**, utilizamos el bit de más a la derecha del **ráster**. Lo denominamos `frame`, precisamente porque nos indica el **fin del frame**
+Para saber cuándo **termina un frame**, y por tanto, saber que en el ciclo siguiente **empieza un frame**, utilizamos el bit de más a la derecha del **ráster**. Lo denominamos `frame`, precisamente porque nos indica el **fin del frame**
 
+([Ej08-Disp1x4-v2-icerok.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej08-Disp1x4-v2-icerok.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-10-Ej08-cto.png)  
 
 Capturamos ahora **dos señales**: la de `video` y `frame`. Esto es el **resultado**:
