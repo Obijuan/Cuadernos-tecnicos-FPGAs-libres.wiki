@@ -941,8 +941,6 @@ En esta figura se muestra la operación XOR entre las señales 🔴🔴⚫⚫ y 
 
 ### Ejemplo 25: Combinando dos señales con una puerta XOR
 
-🚧 (DEBUG) 🚧  
-
 En este ejemplo se combinan las señales de la figura anterior, y se muestra la señal combinada en los LEDs: 🔴⚫🔴⚫
 
 ([Ej25-Disp1x4-v3-combinacion-xor.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej25-Disp1x4-v3-combinacion-xor.ice))  
@@ -953,6 +951,8 @@ Este es el **resultado**:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-33-Ej25-resultado.png)  
 
 # Aplicaciones
+
+🚧 (DEBUG) 🚧  
 
 Vamos a desarrollar algunos **ejemplos** más elaborados del uso del **display 1x4**
 
