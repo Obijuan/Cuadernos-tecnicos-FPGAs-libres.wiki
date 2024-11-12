@@ -861,6 +861,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 Este ejemplo es el mismo que antes: Se muestran dos patrones en los LEDs, pero ahora el cambio se produce al apretar el pulsador `SW1`. El circuito es el mismo, pero ahora la **entrada a la puerta XOR** proviene del **pulsador** en vez del corazón
 
+([Ej21-Disp1x4-v3-direct-video.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej21-Disp1x4-v3-direct-video.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-24-Ej-21-cto.png)  
 
 La **señal de vídeo** es exactamente la misma que en el ejemplo anterior
