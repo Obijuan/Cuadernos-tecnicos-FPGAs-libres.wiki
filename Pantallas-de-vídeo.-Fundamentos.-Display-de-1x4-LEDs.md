@@ -857,8 +857,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 21: LEDs alternantes (Manualmente)  
 
-🚧 (DEBUG) 🚧  
-
 Este ejemplo es el mismo que antes: Se muestran dos patrones en los LEDs, pero ahora el cambio se produce al apretar el pulsador `SW1`. El circuito es el mismo, pero ahora la **entrada a la puerta XOR** proviene del **pulsador** en vez del corazón
 
 ([Ej21-Disp1x4-v3-direct-video.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej21-Disp1x4-v3-direct-video.ice))  
@@ -871,6 +869,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/7XBeFhRRNyo/0.jpg)](https://www.youtube.com/watch?v=7XBeFhRRNyo)   
 
 ## Dibujando un Cursor
+
+🚧 (DEBUG) 🚧  
 
 El cursor es el **elemento visual** que nos indica la **posición activa** de la pantalla actualmente: Es el lugar donde se va a dibujar el siguiente pixel o carácter. En nuestro display 1x4, tenemos **4 posiciones**, por tanto el **cursor** se refiere al **LED activo**
 
