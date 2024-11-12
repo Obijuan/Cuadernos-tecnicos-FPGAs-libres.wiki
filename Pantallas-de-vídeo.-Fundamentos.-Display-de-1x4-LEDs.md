@@ -537,6 +537,7 @@ El ráster es un **registro de desplazamiento a la derecha**, a la velocidad del
 
 Finalmente la memoria seria se implementa con un **registro de desplazamiento a la izquierda**, a la velocidad del reloj del sistema
 
+([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej07-Disp1x4-v2-LEDoscopio.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-07-Ej07-Ledoscopio.png)  
 
 El circuito es **equivalente** al **ejemplo 6**, pero mucho más compacto.  
