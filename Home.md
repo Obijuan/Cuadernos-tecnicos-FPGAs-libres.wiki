@@ -29,6 +29,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 | 17 | [Periféricos PMOD](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT17:-Perif%C3%A9ricos-PMOD)  |  
 | 18 | [Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario) |  
 | 19 | [Autómatas](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Aut%C3%B3matas)  |  
+| 20| [Pantallas de vídeo. Fundamentos. Display de 1x4 LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Pantallas-de-v%C3%ADdeo.-Fundamentos.-Display-de-1x4-LEDs) |
 
 ### Pendientes:
 
@@ -36,7 +37,6 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 
 | Numero  |  Título |
 |---|-----------------------------------------------|   
-| 20| [Pantallas de vídeo. Fundamentos. Display de 1x4 LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Pantallas-de-v%C3%ADdeo.-Fundamentos.-Display-de-1x4-LEDs) |
 |    | [Log: Pantalla OLED-SSH1106](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/OLED%E2%80%90ssh1106)  |
 |   | [Transmisión serie](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Transmisi%C3%B3n-serie-(TX)) |  
 |   | [Captura y visualización de señales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Captura-y-visualizaci%C3%B3n-de-se%C3%B1ales)  
