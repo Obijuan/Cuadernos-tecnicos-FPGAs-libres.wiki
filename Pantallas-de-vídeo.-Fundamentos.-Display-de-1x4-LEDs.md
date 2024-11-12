@@ -830,7 +830,7 @@ Si queremos mantener encendidos **dos o más LEDs**, sólo hay que **combinar** 
 ([Ej19-Disp1x4-v3-direct-video.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej19-Disp1x4-v3-direct-video.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-19-Ej-19-cto.png)  
 
-Esta es la señal de vídeo que se obtiene. Todos los frames con iguales. Los píxeles 0 y 1 están siempre a `0` y los píxeles 2 y 3 están siempre a `1`
+Esta es la señal de vídeo que se obtiene. Todos los frames son iguales. Los píxeles 0 y 1 están siempre a `0` y los píxeles 2 y 3 están siempre a `1`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-20-Ej-19-video.svg)  
 
