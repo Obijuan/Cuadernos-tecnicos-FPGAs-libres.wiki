@@ -996,8 +996,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Ejemplo 28: Aplicación HWPAINT 1x4  
 
-🚧 (DEBUG) 🚧  
-
 La aplicación **HWPaint** es un circuito para **pintar por hardware**. Mediante dos pulsadores el cursor se mueve hacia la **derecha** o la **izquierda**. Con otra tecla se cambia el estado del LED donde está el cursor, para **pintar** el pixel o **borrarlo**. Con otra tecla salimos o entramos en el **modo edición**. Fuera del modo edición podemos ver nuestros píxeles pintados, sin el cursor
 
 Este es el escenario:
@@ -1013,26 +1011,10 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/XzAalUVgVbk/0.jpg)](https://www.youtube.com/watch?v=XzAalUVgVbk)    
 
-# Arquitectura de los sistemas de vídeo
+# Conclusiones
 
-🚧 TODO
-* Hacer resumen gráfico de todos los conceptos vistos
-* Reflejar la arquitectura
-* Reflejar todas las maneras de generar la señal de vídeo:
-  * Vídeo procedente de memoria (Memoria de vídeo)
-    * ROM
-      * Sin bancos: Dibujo estático
-      * Con bancos: Varios dibujos estáticos. Se pinta el que se indique
-    * RAM (lectura y escritura). Un puerto de lectura para el refresco
-      (Con bancos: doble buffer. Se puede comentar... pero no implementar)
-      * Hay un "sistema" que escribe en la memoria, e implementa la lógica de escritura
-        * Software: Típicamente esto es lo que se "mapea" en la memoria de un micro para usar la pantalla
-            como periférico. Toda la lógica se hace por software
-        * HW: También se puedñe hacer por hardware. En este caso son autómatas que implementan las acciones
-           a realizar: Borrar la pantalla, dibujar en posicion la que sea... 
-  * Video generado directamente
-     * Cursor
-     * Otras condiciones: P.Ej: animación de una bolita por hardware
+🚧 (DEBUG) 🚧  
+
 
 # Enlaces
 
