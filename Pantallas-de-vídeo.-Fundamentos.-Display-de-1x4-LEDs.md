@@ -72,6 +72,10 @@ Estudio de los **fundamentos** de los **sistemas de vídeo**, utilizando como ej
   * [Ejemplo 27: Consola binaria con edición](#ejemplo-27-consola-binaria-con-edici%C3%B3n)  
   * [Ejemplo 28: Aplicación HWpaint!](#ejemplo-28-aplicaci%C3%B3n-hwpaint-1x4)  
 * [Conclusiones](#conclusiones)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
+* [Referencias](#referencias)  
+* [Enlaces](#enlaces)
 
 # Introducción
 
@@ -1035,12 +1039,14 @@ Insisto en que todo esto **NO es necesario para displays con pocos LEDs** como e
 
 En próximos Cuadernos técnicos seguiremos trabajando con pocos LEDs pero distribuidos en 2D, de forma matricial
 
-🚧 (DEBUG) 🚧  
+# Autor
 
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-# Enlaces
+# Licencia
 
-* Wikipedia: Resolución de pantalla: https://es.wikipedia.org/wiki/Resoluci%C3%B3n_de_pantalla  
+[![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/CC_BY-SA_icon.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
+
 
 # Atribuciones
 
@@ -1050,3 +1056,7 @@ En próximos Cuadernos técnicos seguiremos trabajando con pocos LEDs pero distr
 * Imagen Monitor LCD: De florisla from Mechelen, Belgium - LG L194WT-SF LCD monitor, CC BY-SA 2.0, https://commons.wikimedia.org/w/index.php?curid=3829386
 * Imagen semáforo: De Syafiqshahalam at en.wikipedia - Own Work, Dominio público, https://commons.wikimedia.org/w/index.php?curid=16068082
 * Light Paiting: De Robert Knapp Photographer www.modernartphotograph.com - Trabajo propio, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=11862559
+
+# Enlaces
+
+* Wikipedia: Resolución de pantalla: https://es.wikipedia.org/wiki/Resoluci%C3%B3n_de_pantalla  
