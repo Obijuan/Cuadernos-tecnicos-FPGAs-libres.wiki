@@ -768,8 +768,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Generación directa de la señal de vídeo
 
-🚧 (DEBUG) 🚧  
-
 Los controladores anteriores generan la señal de vídeo a partir de la **memoria de vídeo**, recorriéndola con el ráster. Sin embargo, en otros controladores podemos **generar la señal de vídeo directamente**, utilizando **circuitos combinacionales**
 
 Veremos ejemplos de cómo hacerlo, para el display 1x4
@@ -790,6 +788,8 @@ El resultado ya lo conocemos: TODOS los LEDs se encienden
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-12-Ej-16-direct-all-result.png)  
 
 ### Ejemplo 17: Señal de vídeo constante: Todos los LEDs parpadean
+
+🚧 (DEBUG) 🚧  
 
 Si la señal de vídeo es constante a `1`, **todos los LEDs** se **encienden**. Ya lo hemos visto. Si la señal fuese contante a `0`, **todos los LEDs** estarían **apagados**. En este ejemplo generamos una **señal de vídeo** que está **medio segundo** a `1` y **medio segundo** a `0`. Como es una variación **lenta**, frente al refresco que es de 3M frames/segundo, el resultado es que hay **muchos frames** en los que **todos los LEDs están encendidos**, y muchos frames en los que **están todos apagados**, generándose un **efecto de parpadeo lento**
 
