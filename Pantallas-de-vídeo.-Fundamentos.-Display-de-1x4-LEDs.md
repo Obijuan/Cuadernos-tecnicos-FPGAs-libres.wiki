@@ -635,8 +635,6 @@ Este es el resultado. Comprobamos que efectivamente el valor que se visualiza es
 
 ### Manteniendo la sincronización
 
-🚧 (DEBUG) 🚧  
-
 ¿Cómo mantener la sincronización entre la memoria de vídeo y la pantalla? Necesitamos enviar una **señal adicional de sincronización**, que llamaremos `vsync` (Syncronización vertical). Esta señal en realidad ya la hemos usado antes: es la que indica cuándo finaliza el frame, y por tanto, que en el siguiente ciclo comienza un **frame nuevo**
 
 Entre la memoria y la pantalla hay 2 hilos, uno con **la señal de vídeo** (`video`) y otra con la **señal de sincronización** (`vsync`)
@@ -655,8 +653,11 @@ El resultado es que **los rásteres se sincronizan**, aunque hay un frame al com
 
 ### Ejemplo 12: Implementación de la sincronización
 
+🚧 (DEBUG) 🚧  
+
 En este ejemplo se muestra la **implementación de la sincronización**. Inicialente los dos ráster están desincronizados. El ráster 2 se actualiza con el valor correcto cuando se recibe la señal `vsync`. Está implementando mediante un **registro de desplazamiento a la derecha del sistema**, con entrada de `load`. La señal de `vsync` está conectada directamente a `load`
 
+([Ej12-Disp1x4-v2-sync.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej12-Disp1x4-v2-sync.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-19-Ej-12-vsync.png)  
 
 Al ejecutarse efectivamente en los LEDs se ve el valor correcto: 🔴🔴⚫🔴
