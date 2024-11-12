@@ -808,10 +808,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 18: Señal de vídeo constante: Un LED encendido
 
-🚧 (DEBUG) 🚧  
-
 En este ejemplo se enciende el **pixel 3**, generando directamente la señal de vídeo a partir del **ráster** de pantalla. La forma de hacerlo es muy sencilla, basta con conectar directamente el **bit 0** del ráster a la señal de vídeo
 
+([Ej18-Disp1x4-v3-direct-video.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej18-Disp1x4-v3-direct-video.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-16-Ej-18-cto.png)  
 
 Esta es la señal de vídeo resultante. Sólo se activa el **pixel 3**, el resto de píxeles se transmiten a `0`. La señal de vídeo de todos los frames es la misma:
@@ -823,6 +822,8 @@ En esta imagen se muestra el **resultado**. Sólo se enciende el LED derecho del
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-18-Ej-18-resultado.png)   
 
 ### Ejemplo 19: Señal de vídeo constante: Dos LEDs encendidos
+
+🚧 (DEBUG) 🚧  
 
 Si queremos mantener encendidos **dos o más LEDs**, sólo hay que **combinar** las salidas correspondientes del ráster de pantalla con una o varias **puertas OR** para obtener la **señal de vídeo**. En este ejemplo se encienden los **LEDs 2** y **3**, manteniéndose a `0` los otros dos LEDs. La señal de vídeo la generamos aplicando la puerta OR entre las salidas 0 y 1 del **ráster de pantalla** (que se corresponden con los píxeles 3 y 2 respectivamente)
 
