@@ -761,7 +761,7 @@ En este ejemplo de uso del controlador se genera una secuencia de movimiento en 
 
 La secuencia que se genera en los LEDs es: 🔴⚫⚫⚫, 🔴🔴⚫⚫, 🔴🔴🔴⚫, 🔴🔴🔴🔴, ⚫🔴🔴🔴, ⚫⚫🔴🔴, ⚫⚫⚫🔴 y ⚫⚫⚫⚫
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej15-Disp1x4-v3-animacion.ice)  
+([Ej15-Disp1x4-v3-animacion.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej15-Disp1x4-v3-animacion.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-10-Ej-15-anim.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
