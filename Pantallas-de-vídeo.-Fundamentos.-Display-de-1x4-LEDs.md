@@ -624,8 +624,6 @@ El resultado de esta desincronización es que el patrón de la memoria de vídeo
 
 ### Ejemplo 11: Efecto de los rásters NO sincronizados
 
-🚧 (DEBUG) 🚧  
-
 Este es el mismo ejemplo que el 10, pero los rásters están **desincronizados** para apreciar el efecto en los LEDs
 
 ([Ej11-Disp1x4-v2-no-sync.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej11-Disp1x4-v2-no-sync.ice))  
@@ -636,6 +634,8 @@ Este es el resultado. Comprobamos que efectivamente el valor que se visualiza es
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-16-Ej-11-result.png)  
 
 ### Manteniendo la sincronización
+
+🚧 (DEBUG) 🚧  
 
 ¿Cómo mantener la sincronización entre la memoria de vídeo y la pantalla? Necesitamos enviar una **señal adicional de sincronización**, que llamaremos `vsync` (Syncronización vertical). Esta señal en realidad ya la hemos usado antes: es la que indica cuándo finaliza el frame, y por tanto, que en el siguiente ciclo comienza un **frame nuevo**
 
