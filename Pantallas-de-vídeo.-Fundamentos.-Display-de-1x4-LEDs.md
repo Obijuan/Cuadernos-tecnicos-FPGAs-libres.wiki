@@ -872,7 +872,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 🚧 (DEBUG) 🚧  
 
-El cursor es el **elemento visual** que nos indica la **posición activa** de la pantalla actualmente: Es el lugar donde se va a dibujar el siguiente pixel o carácter. En nuestro display 1x4, tenemos **4 posiciones**, por tanto el **cursor** se refiere al **LED activo**
+El cursor es el **elemento visual** que indica al **usuario** la **posición activa** de la pantalla: Es el lugar donde se va a dibujar el siguiente pixel o carácter indicado por el usuario. En nuestro display 1x4, tenemos **4 posiciones**, por tanto el **cursor** se refiere al **LED activo**
 
 Este cursor lo creamos **directamente**, generando **la señal de vídeo**. En este apartado supondremos que **en la pantalla sólo está el cursor**. Pero esta señal de vídeo se puede combinar con otra que venga de la memoria de vídeo (como veremos en el siguiente apartado)
 
