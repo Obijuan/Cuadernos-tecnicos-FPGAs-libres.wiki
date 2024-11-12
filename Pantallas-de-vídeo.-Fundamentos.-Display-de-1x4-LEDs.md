@@ -591,8 +591,6 @@ Observamos que ahora tenemos **2 Rásters**: uno para **la memoria de vídeo** y
 
 ### Ejemplo 10: Memoria de vídeo serie con ráster (Implementación 2)  
 
-🚧 (DEBUG) 🚧  
-
 Este es el mismo ejemplo 9: la memoria de vídeo con ráster, pero implementando usando registros de desplazamiento y un **multiplexor 2-1 unario**. El **raster de memoria** es exactamente igual que el de pantalla: un **registro de desplazamiento del sistema a la derecha**
 
 ([Ej10-Disp1x4-v2-memoria-video.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej10-Disp1x4-v2-memoria-video.ice))  
@@ -603,6 +601,8 @@ Ambos circuitos, de los ejemplos 9 y 10, **son equivalentes**, y ocupan los **mi
 Ya, por fin, tenemos un controlador final. Incluye todos **los conceptos** que necesitamos para **escalarlo** a pantallas más grandes: **Memoria de vídeo**, **señal de vídeo**, **refresco**, **frame**, **ráster**...
 
 ## El problema de la sincronización
+
+🚧 (DEBUG) 🚧  
 
 En la arquitectura de nuestro controlador tenemos ahora **2 rásters**: Uno para seleccionar **el valor del pixel** de la **memoria de vídeo**, y el otro para indicar **el pixel activo en la pantalla**. Para que se puedan visualizar correctamente patrones en la pantalla, **ambos rásters** tienen que **estar sincronizados**
 
