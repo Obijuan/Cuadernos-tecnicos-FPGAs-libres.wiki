@@ -602,8 +602,6 @@ Ya, por fin, tenemos un controlador final. Incluye todos **los conceptos** que n
 
 ## El problema de la sincronización
 
-🚧 (DEBUG) 🚧  
-
 En la arquitectura de nuestro controlador tenemos ahora **2 rásters**: Uno para seleccionar **el valor del pixel** de la **memoria de vídeo**, y el otro para indicar **el pixel activo en la pantalla**. Para que se puedan visualizar correctamente patrones en la pantalla, **ambos rásters** tienen que **estar sincronizados**
 
 ### Rásters sincronizados
@@ -615,6 +613,8 @@ Cuando **los dos rásters están sincronizados**, todo **funciona correctamente*
 Como ambos rásters están sincronizados, el patrón de la memoria de vídeo `1101` se visualiza correctamente en los LEDs de la pantalla: 🔴🔴⚫🔴
 
 ### Rásters NO sincronizados
+
+🚧 (DEBUG) 🚧  
 
 Sin embargo, si los rásters no están sincronizados, la imagen mostrada en los LEDs NO será la misma que la que se encuentra en la **memoria de vídeo**. ¡El patrón saldrá desplazado!
 
