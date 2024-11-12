@@ -987,6 +987,7 @@ Esta es una **ampliación** de la consola: se añade la tecla `DEL` para elimina
 
 El cursor se implementa con un registro de desplazamiento izquierda/derecha, ya que ahora se pude mover en ambas direcciones. Avanza hacia la derecha cuando se introducen dígito `0` ó `1`. Avanza hacia la izquierda cuando se aprieta la tecla `DEL` (y NO estamos en la posición inicial)
 
+([Ej27-Disp1x4-v3-App-Terminal-binario-del.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej27-Disp1x4-v3-App-Terminal-binario-del.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-36-Ej27-cto.png)  
 
 La información introducida se guarda en una memoria con salida paralelo, que es la que se serializa y se muestra en el display. En paralelo estos dígitos se introducen en otro registro para mostrarlos en los LEDs al apretar ENTER. Se usa otro registro para mostrarlos **alineados a la derecha**. Así, por ejemplo, si se pulsa `1` y `0`, en los LEDs del display vemos 🔴⚫ y el cursor parpadeando. Si se aprieta ENTER en los LEDs inferiores se muestra este número alineado a la derecha: ⚫⚫🔴⚫
