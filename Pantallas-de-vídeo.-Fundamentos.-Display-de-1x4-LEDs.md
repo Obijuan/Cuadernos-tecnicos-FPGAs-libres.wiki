@@ -931,8 +931,6 @@ Este es el **resultado**:
 
 ### Combinación con puerta XOR
 
-🚧 (DEBUG) 🚧  
-
 Otra forma de combinar las señales es mediante una **PUERTA XOR**. En este caso se cambia el estado de los bits de una señal según las posiciones activas de la otra señal. 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-31-Xor-video.svg)  
@@ -942,6 +940,8 @@ En esta figura se muestra la operación XOR entre las señales 🔴🔴⚫⚫ y 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-31-video-comb.svg)  
 
 ### Ejemplo 25: Combinando dos señales con una puerta XOR
+
+🚧 (DEBUG) 🚧  
 
 En este ejemplo se combinan las señales de la figura anterior, y se muestra la señal combinada en los LEDs: 🔴⚫🔴⚫
 
