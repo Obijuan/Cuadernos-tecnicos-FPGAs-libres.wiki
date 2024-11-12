@@ -706,7 +706,7 @@ Este controlador ofrece una **interfaz paralela** de acceso a la pantalla, pudie
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-04-display-1x4.svg)  
 
-El valor escrito se almacena en una memoria de vídeo 1x4 (Un registro de 4 bits) y se envía a los LEDs por **refresco**, usando un **pixel clock** de 12Mhz, lo que da un **framerate** de 3Mhzs
+El valor escrito se almacena en una memoria de vídeo 1x4 (Un registro de 4 bits) y se envía a los LEDs por **refresco**, usando un **pixel clock** de 12Mhz, lo que da un **framerate** de 3Mhz
 
 Veremos **dos implementaciones** de este controlador: una con **escritura directa** y la otra **sincronizada** con vsync
 
