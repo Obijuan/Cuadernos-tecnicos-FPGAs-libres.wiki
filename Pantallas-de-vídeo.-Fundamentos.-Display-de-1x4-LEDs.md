@@ -870,8 +870,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Dibujando un Cursor
 
-🚧 (DEBUG) 🚧  
-
 El cursor es el **elemento visual** que indica al **usuario** la **posición activa** de la pantalla: Es el lugar donde se va a dibujar el siguiente pixel o carácter indicado por el usuario. En nuestro display 1x4, tenemos **4 posiciones**, por tanto el **cursor** se refiere al **LED activo**
 
 Este cursor lo creamos **directamente**, generando **la señal de vídeo**. En este apartado supondremos que **en la pantalla sólo está el cursor**. Pero esta señal de vídeo se puede combinar con otra que venga de la memoria de vídeo (como veremos en el siguiente apartado)
@@ -885,6 +883,8 @@ En nuestra pantalla de 1x4 LEDs tenemos un total de **4 posiciones**, desde la 0
 Para generar esta señal de vídeo con la posición del cursor usamos un **multiplexor 4-1** unario, como vemos en los siguientes **ejemplos**
 
 ### Ejemplo 22: Cursor fijo con movimiento hacia adelante
+
+🚧 (DEBUG) 🚧  
 
 En este ejemplo se genera una señal de vídeo directa con un `1` fijo en la posición actual del cursor. Al apretar el pulsador `SW1` se avanza el cursor a la siguiente posición
 
