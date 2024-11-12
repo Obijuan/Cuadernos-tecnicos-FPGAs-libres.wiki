@@ -778,6 +778,7 @@ Veremos ejemplos de cómo hacerlo, para el display 1x4
 
 Este ejemplo ya lo conocemos, pero lo ponemos como ejemplo de **generación directa** de la señal de vídeo. Si esta señal la dejamos al valor `1` constante, entonces se encienden **todos los LEDs**
 
+([Ej16-Disp1x4-v3-direct-video.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej16-Disp1x4-v3-direct-video.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-11-Ej-16-direct-all.png)  
 
 La señal de vídeo que se genera es **constante**, con el valor `1`:
