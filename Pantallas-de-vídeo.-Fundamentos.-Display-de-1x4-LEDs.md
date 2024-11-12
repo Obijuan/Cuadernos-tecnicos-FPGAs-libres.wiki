@@ -74,8 +74,8 @@ Estudio de los **fundamentos** de los **sistemas de vídeo**, utilizando como ej
 * [Conclusiones](#conclusiones)  
 * [Autor](#autor)  
 * [Licencia](#licencia)  
-* [Referencias](#referencias)  
-* [Enlaces](#enlaces)
+* [Atribuciones](#atribuciones)  
+* [Enlaces](#enlaces)  
 
 # Introducción
 
