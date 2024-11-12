@@ -838,8 +838,6 @@ En esta image vemos **el resultado**: los LEDs correspondientes a los píxeles 2
 
 ### Ejemplo 20: LEDs alternantes
 
-🚧 (DEBUG) 🚧  
-
 Las señales de vídeo generadas directamente también podemos construirlas de manera que los **frames cambien** en función del estado de un bit. En este ejemplo generamos una secuencia de **dos LEDs Alternantes**. Se crean unos frames en los que la salida de los LEDs es 🔴🔴⚫⚫ y otros frames donde es la contraria: ⚫⚫🔴🔴
 
 El patrón ⚫⚫🔴🔴 es el que hemos creado en el ejemplo anterior: basta con hacer la operación OR entre los bits 0 y 1 del ráster de pantalla. Si aplicamos una puerta NOT a este resultado, obtenemos el complementario: 🔴🔴⚫⚫. Para alternar entre estas dos secuencias, utilizamos una puerta NOT "variable": Si hay puerta NOT obtenemos una secuencia, y si NO hay puerta NOT la otra. Esto se implementa con una **puerta XOR**. Por un lado se introduce el resultado de la OR, y por el otro si queremos negar (`1`) o NO (`0`) el patrón
@@ -858,6 +856,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/_CnWP-s8yu8/0.jpg)](https://www.youtube.com/watch?v=_CnWP-s8yu8)   
 
 ### Ejemplo 21: LEDs alternantes (Manualmente)  
+
+🚧 (DEBUG) 🚧  
 
 Este ejemplo es el mismo que antes: Se muestran dos patrones en los LEDs, pero ahora el cambio se produce al apretar el pulsador `SW1`. El circuito es el mismo, pero ahora la **entrada a la puerta XOR** proviene del **pulsador** en vez del corazón
 
