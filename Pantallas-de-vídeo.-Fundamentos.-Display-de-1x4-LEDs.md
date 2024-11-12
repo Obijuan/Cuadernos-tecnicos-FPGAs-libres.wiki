@@ -666,7 +666,7 @@ Al ejecutarse, efectivamente, se ve el valor correcto en los LEDs: 🔴🔴⚫�
 
 Ya tenemos todos los conocimientos para construir el **controlador de vídeo final**, para una **pantalla de 1x4 LEDs**. Construiremos 4 **controladores diferentes**, todos basados en las ideas discutidas previametne
 
-En todos ellos usaremos **un único ráster**, para seleccionar el **LED activo** de la pantalla, y el determinar el **valor del pixel activo**. De esta forma no tenemos problemas de sincronización. Esto lo podemos hacer porque tanto la **pantalla** como la **memoria de vídeo** están en la misma FPGA (y no hay que tirar cables)
+En todos ellos usaremos **un único ráster**, para seleccionar el **LED activo** de la pantalla, y determinar el **valor del pixel activo**. De esta forma no tenemos problemas de sincronización. Esto lo podemos hacer porque tanto la **pantalla** como la **memoria de vídeo** están en la misma FPGA (y no hay que tirar cables)
 
 ## Componente refresh 1x4
 
