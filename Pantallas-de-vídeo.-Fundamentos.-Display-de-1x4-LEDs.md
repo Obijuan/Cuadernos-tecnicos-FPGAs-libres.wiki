@@ -545,8 +545,6 @@ La señal de `video` la metemos en el **LEDOSCOPIO** para visualizarla en los LE
 
 ### Ejemplo 8: Visualizando la señal de vídeo en el analizador IceRok
 
-🚧 (DEBUG) 🚧  
-
 La **señal de vídeo** del display 1x4 tiene frames muy pequeños: de sólo 4 bits (1 bit por pixel). Con el LEDOscopio es suficiente para verlo. Sin embargo, para señales de vídeo con frames mayores, necesitamos otra manera de visualización: El analizador lógico
 
 Para saber cuándo **termina un frame**, y por tanto, saber que en el ciclo siguiente **empieza un frame**, utilizamos el bit de más a la derecha del **ráster**. Lo denominamos `frame`, precisamente porque nos indica el **fin del frame**
@@ -561,6 +559,8 @@ Capturamos ahora **dos señales**: la de `video` y `frame`. Esto es el **resulta
 Comprobamos que aparece la señal vídeo esperada. Cada frame tiene el valor `1101`. Y todos los frames son iguales (porque el patrón que se muestra en los LEDs es fijo)  
 
 ## Memoria de vídeo serie
+
+🚧 (DEBUG) 🚧  
 
 En el controlador actual para el display 1x4, hemos implementado la memoria de vídeo mediante un **registro de desplazamiento**, para que el dato se **serialice** y se envíe bit a bit hacia la pantalla
 
