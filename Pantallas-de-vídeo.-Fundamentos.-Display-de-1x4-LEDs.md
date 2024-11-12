@@ -827,6 +827,7 @@ En esta imagen se muestra el **resultado**. Sólo se enciende el LED derecho del
 
 Si queremos mantener encendidos **dos o más LEDs**, sólo hay que **combinar** las salidas correspondientes del ráster de pantalla con una o varias **puertas OR** para obtener la **señal de vídeo**. En este ejemplo se encienden los **LEDs 2** y **3**, manteniéndose a `0` los otros dos LEDs. La señal de vídeo la generamos aplicando la puerta OR entre las salidas 0 y 1 del **ráster de pantalla** (que se corresponden con los píxeles 3 y 2 respectivamente)
 
+([Ej19-Disp1x4-v3-direct-video.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej19-Disp1x4-v3-direct-video.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-19-Ej-19-cto.png)  
 
 Esta es la señal de vídeo que se obtiene. Todos los frames con iguales. Los píxeles 0 y 1 están siempre a `0` y los píxeles 2 y 3 están siempre a `1`
