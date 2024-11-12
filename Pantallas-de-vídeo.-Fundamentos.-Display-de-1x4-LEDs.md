@@ -844,8 +844,9 @@ Las señales de vídeo generadas directamente también podemos construirlas de m
 
 El patrón ⚫⚫🔴🔴 es el que hemos creado en el ejemplo anterior: basta con hacer la operación OR entre los bits 0 y 1 del ráster de pantalla. Si aplicamos una puerta NOT a este resultado, obtenemos el complementario: 🔴🔴⚫⚫. Para alternar entre estas dos secuencias, utilizamos una puerta NOT "variable": Si hay puerta NOT obtenemos una secuencia, y si NO hay puerta NOT la otra. Esto se implementa con una **puerta XOR**. Por un lado se introduce el resultado de la OR, y por el otro si queremos negar (`1`) o NO (`0`) el patrón
 
-Este bit que define **qué patrón** se muestra. Utilizaremos un **corazón de 1 Hz** para cambiar este bit, de manera que durante **medio segundo** sale el primer patrón y durante el otro medio segundo **el otro patrón**
+Este bitdefine **qué patrón** se muestra. Utilizaremos un **corazón de 1 Hz** para cambiarlo, de manera que durante **medio segundo** sale el primer patrón y durante el otro medio segundo **el otro patrón**
 
+([Ej20-Disp1x4-v3-direct-video.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej20-Disp1x4-v3-direct-video.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-22-Ej-20-cto.png)  
 
 Esta es la **señal de vídeo** que se genera. En **régimen permanente** hay **dos frames**, cada uno para mostrar un patrón en los LEDs: `1100` y `0011`. Por supuesto aparecerá un **frame transitorio** entre cada dos estables donde este patrón puede cambiar, pero sólo será un frame, y no lo aprecia el ojo humano
