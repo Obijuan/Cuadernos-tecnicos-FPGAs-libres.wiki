@@ -920,8 +920,6 @@ En esta figura se muestra la suma de dos señales de ejemplo. Una que enciende l
 
 ### Ejemplo 24: Combinando dos señales con una puerta OR
 
-🚧 (DEBUG) 🚧  
-
 En este ejemplo se combinan las señales de la figura anterior, y se muestra la señal combinada en los LEDs: 🔴⚫🔴🔴
 
 ([Ej24-Disp1x4-v3-combinacion-or.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej24-Disp1x4-v3-combinacion-or.ice))  
@@ -932,6 +930,8 @@ Este es el **resultado**:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-30-Ej24-resultado.png)  
 
 ### Combinación con puerta XOR
+
+🚧 (DEBUG) 🚧  
 
 Otra forma de combinar las señales es mediante una **PUERTA XOR**. En este caso se cambia el estado de los bits de una señal según las posiciones activas de la otra señal. 
 
