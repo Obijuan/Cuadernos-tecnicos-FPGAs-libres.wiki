@@ -1013,6 +1013,28 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 # Conclusiones
 
+Cuando trabajamos con pantallas de vídeo de **pocos píxeles** (LEDs), basta con usar un **registro de N bits** como **memoria de vídeo** y enviar la información en paralelo. El **consumo es bajo** y se usan **pocos cables**
+
+Sin embargo, para pantallas de **mayor resoluciòn** esta solución **NO escala** y tenemos que usar **otra arquitectura**. La información de vídeo se envía en **serie** de forma que en la pantalla **se activa un LED cada vez**. El sistema se complica pero **el consumo es muy bajo** y el **conexionado se simplifica** (un único cable de que transporta la **señal de vídeo**)
+
+Como sólo hay un LED activo cada vez, la pantalla se debe **refrescar** al menos a la **frecuencia de 50Hz**, para ver la información estable y sin parpadeos
+
+Hemos entendido los **fundamentos** usando un display de **1x4 LEDs**: Una única línea de 4 LEDs. Esto nos ha permitido estudiar los **conceptos** más importantes:
+
+* Frecuencia de refresco
+* Pixel clock
+* Ráster
+* Memoria de vídeo
+* Señal de vídeo
+* Frame
+* Cursro
+* Vsync
+* ...
+
+Insisto en que todo esto **NO es necesario para displays con pocos LEDs** como el que hemos usado de 1x4, pero sí es absolutamente necesario para trabajar con pantallas de más resolución
+
+En próximos Cuadernos técnicos seguiremos trabajando con pocos LEDs pero distribuidos en 2D, de forma matricial
+
 🚧 (DEBUG) 🚧  
 
 
