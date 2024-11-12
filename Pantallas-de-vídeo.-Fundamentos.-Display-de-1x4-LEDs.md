@@ -956,8 +956,6 @@ Vamos a desarrollar algunos **ejemplos** más elaborados del uso del **display 1
 
 ## Ejemplo 26: Consola binaria sin edición
 
-🚧 (DEBUG) 🚧  
-
 En este ejemplo se presenta una **consola binaria**. Está formada por 3 botones: Uno para introducir el `1` binario, otro para el `0` y la tecla de `ENTER`. La consola nos permite introducir números en binario de 4 bits. Al apretar la tecla ENTER se captura este valor en un registro y se muestra en 4 LEDs
 
 El **display** 1x4 se utiliza en la introducción de los datos. Hay un **LED parpadeante** que indica la posición actual: **el cursor**. Según se introducen los bits se encienden o apagan los leds correspondientes. Si ya se han introducido 4 bits, el sistema no admite más y el cursor desaparece. Al apretar enter se pone el valor a cero y se lleva el cursor a la izquierda para pedir el siguiente número
@@ -982,6 +980,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/iPQu_lsveu8/0.jpg)](https://www.youtube.com/watch?v=iPQu_lsveu8)   
 
 ## Ejemplo 27: Consola binaria con edición
+
+🚧 (DEBUG) 🚧  
 
 Esta es una **ampliación** de la consola: se añade la tecla `DEL` para eliminar el último bit introducido, y poder así **editar**. En vez de un biestable de RS para almacenar el estado del circuito se utiliza un **autómata**, con sus transiciones
 
