@@ -568,8 +568,6 @@ Lo que nos interesa es tener una **memoria de vídeo fija**, que se sepa en todo
 
 ### Ejemplo 9: Memoria de vídeo serie con ráster
 
-🚧 (DEBUG) 🚧  
-
 Este es el **nuevo circuito en Icestudio**
 
 ([Ej09-Disp1x4-v2-memoria-video.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej09-Disp1x4-v2-memoria-video.ice))  
@@ -593,8 +591,11 @@ Observamos que ahora tenemos **2 Rásters**: uno para **la memoria de vídeo** y
 
 ### Ejemplo 10: Memoria de vídeo serie con ráster (Implementación 2)  
 
+🚧 (DEBUG) 🚧  
+
 Este es el mismo ejemplo 9: la memoria de vídeo con ráster, pero implementando usando registros de desplazamiento y un **multiplexor 2-1 unario**. El **raster de memoria** es exactamente igual que el de pantalla: un **registro de desplazamiento del sistema a la derecha**
 
+([Ej10-Disp1x4-v2-memoria-video.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej10-Disp1x4-v2-memoria-video.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v2-12-Ej10-cto.png)  
 
 Ambos circuitos, de los ejemplos 9 y 10, **son equivalentes**, y ocupan los **mismos recursos**. Pero este último es **más compacto**
