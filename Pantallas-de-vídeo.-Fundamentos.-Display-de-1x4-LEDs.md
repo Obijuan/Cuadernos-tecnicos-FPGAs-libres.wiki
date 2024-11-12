@@ -662,8 +662,6 @@ Al ejecutarse, efectivamente, se ve el valor correcto en los LEDs: 🔴🔴⚫�
 
 # Display 1x4: Versión 3
 
-🚧 (DEBUG) 🚧  
-
 Ya tenemos todos los conocimientos para construir el **controlador de vídeo final**, para una **pantalla de 1x4 LEDs**. Construiremos 4 **controladores diferentes**, todos basados en las ideas discutidas previametne
 
 En todos ellos usaremos **un único ráster**, para seleccionar el **LED activo** de la pantalla, y determinar el **valor del pixel activo**. De esta forma no tenemos problemas de sincronización. Esto lo podemos hacer porque tanto la **pantalla** como la **memoria de vídeo** están en la misma FPGA (y no hay que tirar cables)
@@ -690,9 +688,12 @@ El módulo incluye el **ráster** y la **puerta AND** de habilitación para acti
 
 ### Ejemplo 13: Lamp-test
 
+🚧 (DEBUG) 🚧  
+
 En este ejemplo se **encienden** todos los LEDs, para comprobar que el **circuito de refresco** funciona correctamente. 
 En paralelo se coloca una pantalla de 4 LEDs sin refresco. Se activa/desactiva con el pulsador `SW1`. De esta forma se puede **comprobar** que efectivamente el **brillo** de la **pantalla de refresco** es menor que **la pantalla sin refresco**
 
+([Ej13-Disp1x4-v3-lamp-test.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT20-Matriz-4x4/Ejemplos/Ej13-Disp1x4-v3-lamp-test.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT20-Matriz-4x4/Disp1x4-v3-03-Ej-13-lamp-test.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
