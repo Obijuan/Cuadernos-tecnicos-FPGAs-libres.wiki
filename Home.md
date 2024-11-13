@@ -37,8 +37,9 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 
 | Numero  |  Título |
 |---|-----------------------------------------------|   
-|    | [Log: Pantalla OLED-SSH1106](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/OLED%E2%80%90ssh1106)  |
+|   | Pantallas de video. Fundamentos. Matriz de 4x4 LEDs   |  
 |   | [Transmisión serie](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Transmisi%C3%B3n-serie-(TX)) |  
+|   | [Log: Pantalla OLED-SSH1106](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/OLED%E2%80%90ssh1106)  |
 |   | [Captura y visualización de señales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Captura-y-visualizaci%C3%B3n-de-se%C3%B1ales)  
 |   | [Tarjeta ColorLight 5A-75B V8.0](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Tarjeta-ColorLight-5A-75B-V8.0) |
 |   | [Panel de 32x32 LEDs RGB](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Panel-de-32x32-LEDs-RGB)  |
@@ -48,7 +49,6 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 |   | I2C Esclavo |
 |   | I2C maestro |
 |   | Sensor capacitivo SPI CAP1188 |
-|   | Multiplexado de LEDs |
 |   | Matriz de 8x8 LEDs |
 |   | Cámara Términa SPI |
 |   | Cámara SPI |
