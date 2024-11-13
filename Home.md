@@ -64,4 +64,4 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 |--------|-------------|
 | [Memoria Flash Serie por SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Memoria-Flash-Serie-por-SPI)  | Trabajos preliminares para el cuaderno técnico 15 |  
 | [Memoria RAM serie por SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Memoria-RAM-serie-por-SPI) | Trabajos preliminales para el cuaderno técnico 17 |  
-| [Log:Fundamentos de Vídeo. Matriz 4x4 de LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Log:Fundamentos-de-V%C3%ADdeo.-Matriz-4x4-de-LEDs)  | 🚧 En construcción... | 
+| [Log:Fundamentos de Vídeo. Matriz 4x4 de LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Log:Fundamentos-de-V%C3%ADdeo.-Matriz-4x4-de-LEDs)  | Trabajos preliminares para los cuadernos téncios 20 y 21 | 
