@@ -34,11 +34,13 @@ Aunque en la pantalla real vemos una `A`, la realidad es que **sólo hay un pixe
 
 El **pixel activo** está movido por el **ráster**, y ahora **recorre** la matriz de LEDs línea a línea, de izquierda a derecha y de arriba a abajo. En esta **animación** se muestra el **ráster** recorriendo todos los LEDs, a baja velocidad:
 
-(Animación)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Intro-04-matriz-4x4-leds-raster.gif)  
 
 Si la frecuencia de refresco llega a los 50Hz, entonces veremos todos los píxeles de la pantalla encendidos
 
 Para entender bien el **funcionamiento del controlador** de esta pantalla empezaremos por lo más básico: **Encendiendo un LED**. Luego progresivamente iremos haciendo los controladores para las pantallas de **2x2**, **3x3** y finalmente **4x4 LEDs**
+
+# Encendiendo un LED
 
 🚧 TODO 🚧
 
