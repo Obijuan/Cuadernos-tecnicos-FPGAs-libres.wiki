@@ -77,8 +77,11 @@ Este es **el escenario**. Conectamos el LED directamente a los pines hembra `D0`
 
 En este ejemplo conectamos el pin de selección de columna (D1) al pulsador `SW1`
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/LED1-04-Ej-01-cto.png)  
+
+
+
 TODO
-* Circuito icestudio
 * vídeo con resultado  
 
 
