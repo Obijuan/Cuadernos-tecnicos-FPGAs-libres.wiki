@@ -88,6 +88,10 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 🚧 TODO 🚧
 
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/OchTRtVjI4I/0.jpg)](https://www.youtube.com/watch?v=OchTRtVjI4I)   
+
 * LEDs en una fila: Seleccion de fila y columna
 * LEDs en dos filas: Seleccion de fila y columna
 * Matriz 2x2
