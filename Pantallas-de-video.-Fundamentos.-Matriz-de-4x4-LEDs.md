@@ -22,7 +22,9 @@ Sin embargo, las pantallas presentan la información en **dos dimensiones** y po
 
 Así, el pixel de la esquina superior izquierda es el `(0,0)`, el de la esquina superior derecha el `(M-1, 0)`, el de la esquina inferior izquierda `(0, N-1)` y el de la esquina inferior derecha `(M-1, N-1)`  
 
+En este cuaderno técnico aprenderemos a controlar una **matriz de 4x4 LEDs**, que tiene 16 LEDs en total:
 
+(Dibujo)  
 
 🚧 TODO 🚧
 
