@@ -45,5 +45,17 @@ Para entender bien el **funcionamiento del controlador** de esta pantalla empeza
 
 🚧 TODO 🚧
 
+* Dibujo del encendido de un LED típico: Un único bit
+* Otra forma es usando 2 bits: Uno para cada pata del LED
+* El bit de la pata positiva lo llamamos selccion de fila, y el bit de la pata negativa selección de columna
+* Ejemplo de encendido del LED usando los dos bits
+* Solo se enciende cuando vale 10. En el resto de casos 00, 01, 11 NO se enciende
+* LEDs en una fila: Seleccion de fila y columna
+* LEDs en dos filas: Seleccion de fila y columna
+* Matriz 2x2
+* Matriz 3x3
+* Matriz 4x4
+
+
 
 
