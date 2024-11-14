@@ -24,6 +24,8 @@ Así, el pixel de la esquina superior izquierda es el `(0,0)`, el de la esquina 
 
 En este cuaderno técnico aprenderemos a controlar una **matriz de 4x4 LEDs**, que tiene 16 LEDs en total:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Intro-02-matriz-4x4-leds.svg)  
+
 (Dibujo)  
 
 🚧 TODO 🚧
