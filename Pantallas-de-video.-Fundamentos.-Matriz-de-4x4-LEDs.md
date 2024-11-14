@@ -66,10 +66,11 @@ Para encender el LED hay que poner un `1` en la selección de fila, y un `0` en 
 |  1                        |    0                     | Apagado  |
 |  1                        |    1                     | Apagado  |
 
+## Ejemplo 1: Encendiendo un LED con 2 pines (Lógica negativa)  
+
 🚧 TODO 🚧
 
-* Ejemplo de encendido del LED usando los dos bits
-* Solo se enciende cuando vale 10. En el resto de casos 00, 01, 11 NO se enciende
+* Ejemplo 2: Encendiendo el LED con lógica positiva
 * LEDs en una fila: Seleccion de fila y columna
 * LEDs en dos filas: Seleccion de fila y columna
 * Matriz 2x2
