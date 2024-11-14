@@ -32,6 +32,14 @@ En este cuaderno técnico aprenderemos a controlar una **matriz de 4x4 LEDs**, q
 
 Aunque en la pantalla real vemos una `A`, la realidad es que **sólo hay un pixel activo cada vez**, que se mueve una velocidad muy alta, como vimos en el cuaderno técnico 20. Si se recorre la pantalla a una velocidad mayor o igual a **50Hz**, entonces se verá la 'A' perfectamente. Esto es debido a la **ilusión óptica**
 
+El **pixel activo** está movido por el **ráster**, y ahora **recorre** la matriz de LEDs línea a línea, de izquierda a derecha y de arriba a abajo. En esta **animación** se muestra el **ráster** recorriendo todos los LEDs, a baja velocidad:
+
+(Animación)  
+
+Si la frecuencia de refresco llega a los 50Hz, entonces veremos todos los píxeles de la pantalla encendidos
+
+Para entender bien el **funcionamiento del controlador** de esta pantalla empezaremos por lo más básico: **Encendiendo un LED**. Luego progresivamente iremos haciendo los controladores para las pantallas de **2x2**, **3x3** y finalmente **4x4 LEDs**
+
 🚧 TODO 🚧
 
 
