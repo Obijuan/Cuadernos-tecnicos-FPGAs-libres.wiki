@@ -88,6 +88,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 🚧 TODO 🚧
 
+* Explicación  
+* Circuito en icestudio
+
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/OchTRtVjI4I/0.jpg)](https://www.youtube.com/watch?v=OchTRtVjI4I)   
