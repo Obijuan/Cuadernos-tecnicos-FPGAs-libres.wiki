@@ -71,14 +71,13 @@ Para encender el LED hay que poner un `1` en la selección de fila, y un `0` en 
 
 En este ejemplo encedemos el LED usando dos pines. El pin de selección de fila lo ponemos a `1`. En estas condiciones, si ponemos el pin de selección de columna a `0`, se enciende el LED, y si lo ponemos a `1` se apaga. Por ello, el LED se comporta con **Lógica negativa**
 
-En este ejemplo conectamos el pin de selección de columna (D1) al pulsador `SW1`
-
 Este es **el escenario**. Conectamos el LED directamente a los pines hembra `D0` y `D1` de la Alhambra II. El **pin positivo del LED** (la pata más larga) está conectada al **pin D0**
 
 (Foto escenario)  
 
+En este ejemplo conectamos el pin de selección de columna (D1) al pulsador `SW1`
+
 TODO
-* Escenario
 * Circuito icestudio
 * vídeo con resultado  
 
