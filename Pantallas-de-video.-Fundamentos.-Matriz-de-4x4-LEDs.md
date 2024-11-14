@@ -22,11 +22,13 @@ Sin embargo, las pantallas presentan la información en **dos dimensiones** y po
 
 Así, el pixel de la esquina superior izquierda es el `(0,0)`, el de la esquina superior derecha el `(M-1, 0)`, el de la esquina inferior izquierda `(0, N-1)` y el de la esquina inferior derecha `(M-1, N-1)`  
 
-En este cuaderno técnico aprenderemos a controlar una **matriz de 4x4 LEDs**, que tiene 16 LEDs en total:
+En este cuaderno técnico aprenderemos a controlar una **matriz de 4x4 LEDs**, que tiene 16 LEDs en total. Así la representamos cuando todos los LEDs están apagados:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Intro-02-matriz-4x4-leds.svg)  
 
-(Dibujo)  
+Encendiendo los LEDs que decidamos creamos la imagen a mostrar. En este ejemplo se muestra la imagen de la letra `A`, en resolución de 4x4 píxeles
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Intro-03-matriz-4x4-leds.svg)      
 
 🚧 TODO 🚧
 
