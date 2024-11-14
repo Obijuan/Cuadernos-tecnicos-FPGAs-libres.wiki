@@ -79,10 +79,10 @@ En este ejemplo conectamos el pin de selección de columna (D1) al pulsador `SW1
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/LED1-04-Ej-01-cto.png)  
 
+En este **vídeo de Youtube** lo vemos en funcionamiento:
 
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
 
-TODO
-* vídeo con resultado  
 
 
 🚧 TODO 🚧
