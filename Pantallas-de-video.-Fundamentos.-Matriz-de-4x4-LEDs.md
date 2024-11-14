@@ -51,6 +51,11 @@ El **esquema** para su conexionado es este:
 
 La pata positiva del LED se conecta a un pin de la FPGA, como por ejemplo el **Pin D0** de la Alhambra II. La otra pata se conecta directamente a GND. **Sólo necesitamos 1 pin** para encender/apagar el LED
 
+Para conectar los LEDs formando una matrix, necesitamos controlar el LED utilizando **2 pines**. El esquema de conexión es el mostrado en esta figura:
+
+(Dibujo)  
+
+La **pata positiva** la conectamos a un **pin** que llamamos **Selección de fila** y la **pata negativa** al pin de **Selección de columna**
 
 
 🚧 TODO 🚧
