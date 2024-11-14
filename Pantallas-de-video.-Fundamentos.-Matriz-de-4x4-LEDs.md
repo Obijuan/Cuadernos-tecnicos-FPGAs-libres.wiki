@@ -43,6 +43,16 @@ Para entender bien el **funcionamiento del controlador** de esta pantalla empeza
 
 # Encendiendo un LED
 
+El circuito típico para encender un LED ya lo conocemos. En el [Cuaderno Técnico 16: Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT)  vimos todo los detalles
+
+El **esquema** para su conexionado es este:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/LED1-01-esquema.svg)  
+
+La pata positiva del LED se conecta a un pin de la FPGA, como por ejemplo el **Pin D0** de la Alhambra II. La otra pata se conecta directamente a GND. **Sólo necesitamos 1 pin** para encender/apagar el LED
+
+
+
 🚧 TODO 🚧
 
 * Dibujo del encendido de un LED típico: Un único bit
