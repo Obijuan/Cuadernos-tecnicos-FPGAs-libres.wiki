@@ -12,7 +12,7 @@
 # Contenido
 * [Introducción](#introducci%C3%B3n)  
 * [Encendiendo un LED](#encendiendo-un-led)  
-  * [Ejemplo 1: Encendiendo un LED con 2 pines](#ejemplo-1-encendiendo-un-led-con-2-pines-l%C3%B3gica-negativa)  
+  * [Ejemplo 1: Encendiendo un LED con 2 pines (Lógica negativa)](#ejemplo-1-encendiendo-un-led-con-2-pines-l%C3%B3gica-negativa)  
 
 # Introducción
 
