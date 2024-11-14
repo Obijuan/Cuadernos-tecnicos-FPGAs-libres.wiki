@@ -53,7 +53,7 @@ La pata positiva del LED se conecta a un pin de la FPGA, como por ejemplo el **P
 
 Para conectar los LEDs formando una matrix, necesitamos controlar el LED utilizando **2 pines**. El esquema de conexión es el mostrado en esta figura:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/LED1-02-esquema.svg)  
 
 La **pata positiva** la conectamos a un **pin** que llamamos **Selección de fila** y la **pata negativa** al pin de **Selección de columna**
 
