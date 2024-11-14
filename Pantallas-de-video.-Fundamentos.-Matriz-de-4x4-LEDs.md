@@ -69,6 +69,12 @@ Para encender el LED hay que poner un `1` en la selección de fila, y un `0` en 
 
 ## Ejemplo 1: Encendiendo un LED con 2 pines (Lógica negativa)  
 
+TODO
+* Escenario
+* Circuito icestudio
+* Foto con resultado
+
+
 🚧 TODO 🚧
 
 * Ejemplo 2: Encendiendo el LED con lógica positiva
