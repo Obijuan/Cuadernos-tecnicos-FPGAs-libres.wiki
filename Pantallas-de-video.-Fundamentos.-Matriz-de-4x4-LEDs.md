@@ -57,12 +57,17 @@ Para conectar los LEDs formando una matrix, necesitamos controlar el LED utiliza
 
 La **pata positiva** la conectamos a un **pin** que llamamos **Selección de fila** y la **pata negativa** al pin de **Selección de columna**
 
+Para encender el LED hay que poner un `1` en la selección de fila, y un `0` en la selección de columna. El resto de valores NO hacen que se encienda el LED. Los mostramos en esta **tabla de verdad**
+
+| Selección de columna (D1) | Selección de fila (D0) + | LED     |
+|---------------------------|--------------------------|---------|
+|  0                        |    0                     | Apagado |
+|  0                        |    1                     | **Encendido** |
+|  1                        |    0                     | Apagado  |
+|  1                        |    1                     | Apagado  |
 
 🚧 TODO 🚧
 
-* Dibujo del encendido de un LED típico: Un único bit
-* Otra forma es usando 2 bits: Uno para cada pata del LED
-* El bit de la pata positiva lo llamamos selccion de fila, y el bit de la pata negativa selección de columna
 * Ejemplo de encendido del LED usando los dos bits
 * Solo se enciende cuando vale 10. En el resto de casos 00, 01, 11 NO se enciende
 * LEDs en una fila: Seleccion de fila y columna
