@@ -26,7 +26,7 @@ En este cuaderno técnico aprenderemos a controlar una **matriz de 4x4 LEDs**, q
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Intro-02-matriz-4x4-leds.svg)  
 
-Encendiendo los LEDs que decidamos creamos la imagen a mostrar. En este ejemplo se muestra la imagen de la letra `A`, en resolución de 4x4 píxeles
+**Encendiendo** los LEDs que decidamos creamos la **imagen** a mostrar. En este ejemplo se muestra la imagen de la letra `A`, en resolución de 4x4 píxeles
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Intro-03-matriz-4x4-leds.svg)      
 
