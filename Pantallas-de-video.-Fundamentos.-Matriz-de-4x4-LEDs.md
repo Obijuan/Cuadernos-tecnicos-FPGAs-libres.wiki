@@ -83,10 +83,10 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/0W24RyanCZw/0.jpg)](https://www.youtube.com/watch?v=0W24RyanCZw)   
 
+## Ejemplo 2: Encendiendo un LED con 2 pines (Lógica positiva)  
 
 🚧 TODO 🚧
 
-* Ejemplo 2: Encendiendo el LED con lógica positiva
 * LEDs en una fila: Seleccion de fila y columna
 * LEDs en dos filas: Seleccion de fila y columna
 * Matriz 2x2
