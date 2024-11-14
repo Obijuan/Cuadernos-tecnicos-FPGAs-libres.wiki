@@ -81,8 +81,7 @@ En este ejemplo conectamos el pin de selección de columna (D1) al pulsador `SW1
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
-
+[![Click to see the youtube video](http://img.youtube.com/vi/0W24RyanCZw/0.jpg)](https://www.youtube.com/watch?v=0W24RyanCZw)   
 
 
 🚧 TODO 🚧
