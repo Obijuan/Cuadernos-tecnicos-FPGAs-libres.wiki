@@ -18,6 +18,10 @@ En el [Cuaderno Técnico CT20: Pantallas de vídeo. Fundamentos. Display de 1x4 
 
 Sin embargo, las pantallas presentan la información en **dos dimensiones** y por ello tienen sus **píxeles** organizados en una **matriz** de MxN. Cada **fila** y cada **columna** de píxeles se identifican mediante un número. Y cada **pixel** queda unívocamente identificado por dos números: sus **coordenadas**, que indican en qué **fila** y en qué **columna** se encuentra
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Intro-01-matriz-mxn-leds.svg)  
+
+Así, el pixel de la esquina superior izquierda es el `(0,0)`, el de la esquina superior derecha el `(M-1, 0)`, el de la esquina inferior izquierda `(0, N-1)` y el de la esquina inferior derecha `(M-1, N-1)`  
+
 
 
 🚧 TODO 🚧
