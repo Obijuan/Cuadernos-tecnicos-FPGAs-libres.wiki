@@ -73,7 +73,7 @@ En este ejemplo encedemos el LED usando dos pines. El pin de selección de fila 
 
 Este es **el escenario**. Conectamos el LED directamente a los pines hembra `D0` y `D1` de la Alhambra II. El **pin positivo del LED** (la pata más larga) está conectada al **pin D0**
 
-(Foto escenario)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/LED1-03-Ej-01-escenario.svg)  
 
 En este ejemplo conectamos el pin de selección de columna (D1) al pulsador `SW1`
 
