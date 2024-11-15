@@ -116,6 +116,22 @@ Este es el **esquema**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Linea-2x1-01-esquema.svg)  
 
+Hemos añadido las **puertas NOT** para que la activación de las columnas sea en **Lógica positiva**
+
+Necesitamos **3 pines** en la FPGA para controlar este display. El pin de **fila0** sirve para activar la fila de LEDs. Como sólo hay una fila, la denotamos como la **fila 0**. Si `fila0=0` todos los LEDs de la fila está **deshabilitados** y no se pueden encender con independencia de cómo estén los pines de las columnas (col0 y col1). Si `fila=1` la fila está **activa** y el valor de sus LEDs ahora sí que está determinado por los **pines de activación de las columnas**: `col0` y `col1`
+
+Esta es la **tabla de verdad**:
+
+| Fila0 | Col0 | Col1 | LED0 | LED1 | Descripción |
+|-------|------|------|------|------|-------------|
+| 0     |  ❌  |  ❌   | OFF  |  OFF | Fila desactivada |
+| 1     |  0   |  0   | OFF  | OFF  | Fila activada   |
+| 1     |  0   |  **1**   | OFF  | **ON**| Fila activada  |
+| 1     |  **1**   |  0   | **ON**| **OFF**| Fila activada |
+| 1     |  **1**   |  **1**   | **ON**| **ON** | Fila activada |
+
+## Ejemplo 3: Fila 2x1: Encendido manual de los LEDs 
+
 🚧 TODO 🚧
 
 * Matriz 2x2
