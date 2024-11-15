@@ -15,6 +15,7 @@
   * [Ejemplo 1: Encendiendo un LED con 2 pines (Lógica negativa)](#ejemplo-1-encendiendo-un-led-con-2-pines-l%C3%B3gica-negativa)  
   * [Ejemplo 2: Encendiendo un LED con 2 pines (Lógica positiva)](#ejemplo-2-encendiendo-un-led-con-2-pines-l%C3%B3gica-positiva)  
 * [Fila de 2 LEDs](#fila-de-2-leds)  
+  * [Ejemplo 3: Fila 2x1: Encendido manual de los LEDs](#ejemplo-3-fila-2x1-encendido-manual-de-los-leds)  
 
 # Introducción
 
