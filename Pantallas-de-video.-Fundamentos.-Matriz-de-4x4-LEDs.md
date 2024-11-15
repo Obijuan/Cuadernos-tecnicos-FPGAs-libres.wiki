@@ -131,6 +131,12 @@ Esta es la **tabla de verdad**:
 | 1     |  **1**   |  0   | **ON**| **OFF**| Fila activada |
 | 1     |  **1**   |  **1**   | **ON**| **ON** | Fila activada |
 
+Para probar los ejemplos hemos construido una mini-placa con 2 LEDs, que tiene los 3 pines para conectarlo a la **Alhambra-II**
+
+🚧 TODO 🚧
+* Foto de la placa de LEDs, con el PINOUT
+* Foto de la placa de LEDs conectacata a la Alhambra
+
 ## Ejemplo 3: Fila 2x1: Encendido manual de los LEDs 
 
 🚧 TODO 🚧
