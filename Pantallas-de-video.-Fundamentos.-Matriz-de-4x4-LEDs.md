@@ -110,6 +110,12 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 # Fila de 2 LEDs
 
+Vamos a construir un **display 2x1**, formado por **2 LEDs** en la **misma línea**. Que estén en la misma línea significa que sus **patas positivas** (de selección de línea) están unidas, por lo que **activamos ambos LEDs** a la vez (adecimos que ctivamos la línea). Luego, en función de cómo estén **los pines de las columnas**, los LEDs estarán **encendidos** o **apagados**
+
+Este es el **esquema**:
+
+
+
 🚧 TODO 🚧
 
 * Matriz 2x2
