@@ -114,7 +114,7 @@ Vamos a construir un **display 2x1**, formado por **2 LEDs** en la **misma líne
 
 Este es el **esquema**:
 
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Linea-2x1-01-esquema.svg)  
 
 🚧 TODO 🚧
 
