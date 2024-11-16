@@ -143,7 +143,25 @@ Para probar los ejemplos hemos construido una **mini-placa** con 2 LEDs, que tie
 
 🚧 TODO 🚧
 
-* Matriz 2x2
+* Descripción del ejemplo
+* (Dibujo del circuito)
+* (Vídeo youtube)  
+
+## Ejemplo 4: Fila 2x1: Activación/desactivación de la fila
+
+🚧 TODO 🚧
+* Raster automatico en leds 0 y 1 (2hz?)
+* Con pulsador se deshabiita/habilita la fila
+* Circuito icestudio
+* Video youtube
+
+
+# Matriz de 2x2 LEDs
+🚧 TODO 🚧
+
+# OTROS
+
+🚧 TODO 🚧
 * Matriz 3x3
 * Matriz 4x4
 
