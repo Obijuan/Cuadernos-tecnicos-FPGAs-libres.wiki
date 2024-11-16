@@ -159,11 +159,39 @@ Para probar los ejemplos hemos construido una **mini-placa** con 2 LEDs, que tie
 # Matriz de 2x2 LEDs
 🚧 TODO 🚧
 
-# OTROS
+* Esquema de la matriz
+* Placa de 2x2 LEDs (la del led rojo)  
+* Dibujo de la pantalla (svg, con los 2x2 leds y sus posiciones)
+* Ejemplo: Encendido manual de un led (pasando coordenadas unarias constantes)  
+* Ejemplo: Raster horizontal lento. Linea fija
+* Ejemplo: Raster horizontal lento. Linea seleccionable con pulsador (raster v manual)
+* Ejemplo: Raster completo: movimiento por linea 1, por linea 2 y repetir
+* Ejemplo: Lamp-test: raster a su máxima velocidad
+* Crear componente (refresh?) o tal vez se deja para más adelante
+* Dibujar un fotograma fijo
+* Crear animacion de 4 fotogramas
+* Cursor
+* Movimiento del cursor con teclas
+
+# Matriz de 3x3 LEDs
 
 🚧 TODO 🚧
-* Matriz 3x3
-* Matriz 4x4
+
+* Circuito de animacion 2x2 en matriz 3x3
+* Animaciones 3x3 
+  * Un led rotando
+  * Una barra rotando
+  * Pensar otras!
+* Sprite moviendose pixel a pixel fuera de pantalla
+* Videojuego! (Tal vez sea de demasiado alto nivel)
+  * Pixel saltando cosas que llegan
+  * Laberinto!!
+
+# Matriz de 4x4 LEDs
+
+🚧 TODO 🚧
+
+* Aplicaciones!
 
 
 
