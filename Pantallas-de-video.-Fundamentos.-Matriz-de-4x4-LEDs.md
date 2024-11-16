@@ -137,9 +137,7 @@ Esta es la **tabla de verdad**:
 
 Para probar los ejemplos hemos construido una **mini-placa** con 2 LEDs, que tiene los **3 pines** para conectarlo a la **Alhambra-II**
 
-🚧 TODO 🚧
-* Foto de la placa de LEDs, con el PINOUT
-* Foto de la placa de LEDs conectacata a la Alhambra
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Linea-2x1-01-montaje.svg)  
 
 ## Ejemplo 3: Fila 2x1: Encendido manual de los LEDs 
 
