@@ -165,9 +165,13 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 # Matriz de 2x2 LEDs
 
-Vamos a construir una **matriz de 2x2 LEDs** para luego diseñar un **controlador** que nos permita mostrar **información** y **animaciones**. Este es el **esquema** de conexionado 
+Vamos a construir una **matriz de 2x2 LEDs** para luego diseñar un **controlador** que nos permita mostrar **información** y **animaciones**. Este es el **esquema** de conexionado: 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-01-esquema.svg)  
+
+Hay **dos cables horizontales** y **dos verticales**, que se cruzan pero sin estar conectados. Entre ellos se conectan los 4 LEDs. Las patas positivas se conecta a los cables de fila, y la negativas a los de columna. En las columnas añadimos las **puertas NOT** para trabajar con lógica positiva
+
+Para encender, por ejemplo, el LED de la parte superior derecha, hay que seleccionar la **fila 0**, poniendo un `1`, y la **columna 1**, poniendo otro `1`
 
 🚧 TODO 🚧 
 (DEBUG)  
