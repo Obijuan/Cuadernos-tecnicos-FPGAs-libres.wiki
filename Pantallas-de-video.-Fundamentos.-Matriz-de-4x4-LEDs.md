@@ -167,10 +167,11 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 Vamos a construir una **matriz de 2x2 LEDs** para luego diseñar un **controlador** que nos permita mostrar **información** y **animaciones**. Este es el **esquema** de conexionado 
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-01-esquema.svg)  
+
 🚧 TODO 🚧 
 (DEBUG)  
 
-* Esquema de la matriz
 * Placa de 2x2 LEDs (la del led rojo)  
 * Dibujo de la pantalla (svg, con los 2x2 leds y sus posiciones)
 * Ejemplo: Encendido manual de un led (pasando coordenadas unarias constantes)  
