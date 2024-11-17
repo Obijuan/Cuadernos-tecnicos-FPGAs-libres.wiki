@@ -141,10 +141,17 @@ Para probar los ejemplos hemos construido una **mini-placa** con 2 LEDs, que tie
 
 ## Ejemplo 3: Fila 2x1: Encendido manual de los LEDs 
 
-🚧 TODO 🚧
+Comprobamos que la placa funciona **encendiendo manualmente** los LEDs, con los pulsadores `SW1` y `SW2`. La fila se deja activada enviando un `1` constante por `fila0`  
 
-* Descripción del ejemplo
-* (Dibujo del circuito)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Linea-2x1-03-Ej-03-cto.png)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+
+🚧 TODO 🚧 
+(DEBUG)  
+
 * (Vídeo youtube)  
 
 ## Ejemplo 4: Fila 2x1: Activación/desactivación de la fila
