@@ -165,6 +165,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 # Matriz de 2x2 LEDs
 
+Vamos a construir una **matriz de 2x2 LEDs** para luego diseñar un **controlador** que nos permita mostrar **información** y **animaciones**. Este es el **esquema** de conexionado 
+
 🚧 TODO 🚧 
 (DEBUG)  
 
