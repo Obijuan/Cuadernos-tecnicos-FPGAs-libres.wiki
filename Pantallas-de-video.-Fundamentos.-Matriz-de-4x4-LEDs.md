@@ -155,6 +155,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 🚧 TODO 🚧 
 (DEBUG)  
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Linea-2x1-04-Ej-04-cto.png)  
+
 🚧 TODO 🚧
 * Raster automatico en leds 0 y 1 (2hz?)
 * Con pulsador se deshabiita/habilita la fila
