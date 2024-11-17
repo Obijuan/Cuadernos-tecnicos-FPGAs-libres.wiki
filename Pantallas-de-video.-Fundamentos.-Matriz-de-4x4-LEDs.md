@@ -160,18 +160,12 @@ También aprovechamos para ir separando las partes. El acceso a los LEDs del dis
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+[![Click to see the youtube video](http://img.youtube.com/vi/jiwPJPnDEXM/0.jpg)](https://www.youtube.com/watch?v=jiwPJPnDEXM)   
+
+# Matriz de 2x2 LEDs
 
 🚧 TODO 🚧 
 (DEBUG)  
-
-
-🚧 TODO 🚧
-* Video youtube
-
-
-# Matriz de 2x2 LEDs
-🚧 TODO 🚧
 
 * Esquema de la matriz
 * Placa de 2x2 LEDs (la del led rojo)  
