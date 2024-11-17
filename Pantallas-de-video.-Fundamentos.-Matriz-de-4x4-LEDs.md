@@ -171,14 +171,21 @@ Vamos a construir una **matriz de 2x2 LEDs** para luego diseñar un **controlado
 
 Hay **dos cables horizontales** y **dos verticales**, que se cruzan pero sin estar conectados. Entre ellos se conectan los 4 LEDs. Las patas positivas se conecta a los cables de fila, y la negativas a los de columna. En las columnas añadimos las **puertas NOT** para trabajar con lógica positiva
 
-Para encender, por ejemplo, el LED de la parte superior derecha, hay que seleccionar la **fila 0**, poniendo un `1`, y la **columna 1**, poniendo otro `1`
+Para encender, por ejemplo, el LED de la parte superior derecha, hay que seleccionar la **fila 0** y la **columna 1**, poniendo un `1` en ambos cables. El LED es el que está en la posición **(1,0)**
+
+Este es un **prototipo** de la **matriz de 2x2 LEDs** para conectar directamente a la **placa Alhambra-II**. Hay 3 LEDs verdes y una rojo. En un principio la placa se montó todo con LEDs verdes, pero uno se rompió y lo tuve que sustituir por otro. Ya no me quedaban LEDs verdes por lo que le puse uno rojo
+
+(Foto de la placa y de su pinout)
 
 🚧 TODO 🚧 
 (DEBUG)  
-
-* Placa de 2x2 LEDs (la del led rojo)  
+  
 * Dibujo de la pantalla (svg, con los 2x2 leds y sus posiciones)
-* Ejemplo: Encendido manual de un led (pasando coordenadas unarias constantes)  
+
+## Ejemplo 5: Encendido del LED de la columna 1 y fila 0 (1,0)  
+
+🚧 TODO 🚧 
+
 * Ejemplo: Raster horizontal lento. Linea fija
 * Ejemplo: Raster horizontal lento. Linea seleccionable con pulsador (raster v manual)
 * Ejemplo: Raster completo: movimiento por linea 1, por linea 2 y repetir
