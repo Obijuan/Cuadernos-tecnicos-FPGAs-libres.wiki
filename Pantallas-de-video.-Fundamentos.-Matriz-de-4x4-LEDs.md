@@ -156,7 +156,7 @@ En este ejemplo usamos un **contador unario one-hot de 2 bits** para mostrarlo e
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Linea-2x1-04-Ej-04-cto.png)  
 
-TAmbién aprovechamos para ir separando las partes. El acceso a los LEDs del display se hace mediante las etiquetas **col0**, **col1** y **fila0**. Por otro lado tenemos el **ráster x**, que recorre ambos LEDs a baja frecuencia. Y como circuito separado tenemos el que hace que se active/desactive la **fila 0**, mediante un biestable T
+También aprovechamos para ir separando las partes. El acceso a los LEDs del display se hace mediante las etiquetas **col0**, **col1** y **fila0**. Por otro lado tenemos el **ráster x**, que recorre ambos LEDs a baja frecuencia. Y como circuito separado tenemos el que hace que se active/desactive la **fila 0**, mediante un **biestable T**
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
