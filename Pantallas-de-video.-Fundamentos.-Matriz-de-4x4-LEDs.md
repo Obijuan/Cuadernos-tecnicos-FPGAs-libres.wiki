@@ -177,7 +177,7 @@ Este es un **prototipo** de la **matriz de 2x2 LEDs** para conectar directamente
 
 (Foto de la placa y de su pinout)
 
-🚧 TODO 🚧 
+🚧 TODO 🚧   
 (DEBUG)  
   
 * Dibujo de la pantalla (svg, con los 2x2 leds y sus posiciones)
