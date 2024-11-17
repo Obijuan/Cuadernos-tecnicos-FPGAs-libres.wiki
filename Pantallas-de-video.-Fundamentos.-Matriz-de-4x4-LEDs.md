@@ -147,14 +147,12 @@ Comprobamos que la placa funciona **encendiendo manualmente** los LEDs, con los 
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+[![Click to see the youtube video](http://img.youtube.com/vi/MtVZWVjVivg/0.jpg)](https://www.youtube.com/watch?v=MtVZWVjVivg)   
+
+## Ejemplo 4: Fila 2x1: Activación/desactivación de la fila
 
 🚧 TODO 🚧 
 (DEBUG)  
-
-* (Vídeo youtube)  
-
-## Ejemplo 4: Fila 2x1: Activación/desactivación de la fila
 
 🚧 TODO 🚧
 * Raster automatico en leds 0 y 1 (2hz?)
