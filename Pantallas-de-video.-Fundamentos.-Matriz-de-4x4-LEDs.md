@@ -190,12 +190,15 @@ Comenzamos a probar el display, encendiendo el **LED (1,0)**, que se encuentre e
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-04-Ej-05-led-1-0.png)  
 
+Este es el **resultado** al probarlo
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-05-Ej-05-resultado.png)  
+
+## Ejemplo 6: Ráster horizontal lento en fila 0
+
 🚧 TODO 🚧   
 (DEBUG)  
 
-* (Foto del funcionamiento)  
-
-* Ejemplo: Raster horizontal lento. Linea fija
 * Ejemplo: Raster horizontal lento. Linea seleccionable con pulsador (raster v manual)
 * Ejemplo: Raster completo: movimiento por linea 1, por linea 2 y repetir
 * Ejemplo: Lamp-test: raster a su máxima velocidad
