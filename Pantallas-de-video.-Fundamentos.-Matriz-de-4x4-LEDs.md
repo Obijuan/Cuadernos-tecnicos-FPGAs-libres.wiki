@@ -222,6 +222,10 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Ejemplo 8: Recorrido lento de la matriz 2x2
 
+El **raster** recorre ahora la **matriz completa**, a velocidad lenta (2Hz). Empieza barriendo de izquierda a derecha la fila 0, luego pasa a la fila 1 y vuelve a comenzar. El ráster Y se incrementa cuando el ráster X vuelve al comienzo, lo que ocurre cuando se activa la señal `endx` y llega el siguiente tick del corazón de 2 Hz
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-08-Ej-08-cto.png)  
+
 🚧 TODO 🚧   
 (DEBUG)  
 
