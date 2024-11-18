@@ -181,12 +181,16 @@ En total usamos **4 pines** para la conexión. **Dos** se corresponden con las *
 
 Este es el **mapa del display 2x2**, que se deja como referencia
 
-🚧 TODO 🚧   
-(DEBUG)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-03-mapa.svg)  
 
 ## Ejemplo 5: Encendido del LED de la columna 1 y fila 0 (1,0)  
 
+Comenzamos a probar el display, encendiendo el **LED (1,0)**, que se encuentre en la **columna 1** y la **fila 0** (Esquina superior derecha). En este ejemplo lo encendemos directamente poniendo su valor con **constantes**. Este es el **circuito** en icestudio:
+
+
+
 🚧 TODO 🚧 
+(DEBUG)  
 
 * Ejemplo: Raster horizontal lento. Linea fija
 * Ejemplo: Raster horizontal lento. Linea seleccionable con pulsador (raster v manual)
