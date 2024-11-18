@@ -19,6 +19,7 @@
   * [Ejemplo 4: Fila 2x1: Activación/Desactivación de la fila](#ejemplo-4-fila-2x1-activaci%C3%B3ndesactivaci%C3%B3n-de-la-fila)  
 * [Matriz de 2x2 LEDs](#matriz-de-2x2-leds)  
   * [Ejemplo 5: Encendido del LED de la columna 1 y fila 0 (1,0)](#ejemplo-5-encendido-del-led-de-la-columna-1-y-fila-0-10)  
+  * [Ejemplo 6: Ráster horizontal lento en fila 0](#ejemplo-6-r%C3%A1ster-horizontal-lento-en-fila-0)  
 
 # Introducción
 
