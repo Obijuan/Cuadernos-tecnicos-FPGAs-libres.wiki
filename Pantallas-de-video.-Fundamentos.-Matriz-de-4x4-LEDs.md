@@ -181,6 +181,7 @@ Este es un **prototipo** de la **matriz de 2x2 LEDs** para conectar directamente
 (DEBUG)  
   
 * Dibujo de la pantalla (svg, con los 2x2 leds y sus posiciones)
+* Con el display 2x2 usamos 4 pines... estamos al límite.. se consume lo mismo que si controlamos 4 LEDs directamente
 
 ## Ejemplo 5: Encendido del LED de la columna 1 y fila 0 (1,0)  
 
