@@ -231,11 +231,11 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/HsZY1u_Xu70/0.jpg)](https://www.youtube.com/watch?v=HsZY1u_Xu70) 
 
+## Ejemplo 9: Lamp-test
 
 🚧 TODO 🚧   
 (DEBUG)  
 
-* Ejemplo: Lamp-test: raster a su máxima velocidad
 * Crear componente (refresh?) o tal vez se deja para más adelante
 * Dibujar un fotograma fijo
 * Crear animacion de 4 fotogramas
