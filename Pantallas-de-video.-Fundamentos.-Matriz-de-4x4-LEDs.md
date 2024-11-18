@@ -177,11 +177,12 @@ Este es un **prototipo** de la **matriz de 2x2 LEDs** que se conecta directament
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-02-montaje.svg)  
 
+En total usamos **4 pines** para la conexión. **Dos** se corresponden con las **filas** (fila 0 y fila 1) y otros **dos** para las **columnas** (columna 0 y columna 1). El número de pines es igual al que necesitamos si conectásemos 4 LEDs de la manera tradicional (como en el cuaderno técnico 20).  Pero para matrices mayores a 2x2 ya empieza el **ahorro de pines** cuando se usan las matrices
+
+Este es el **mapa del display 2x2**, que se deja como referencia
+
 🚧 TODO 🚧   
 (DEBUG)  
-  
-* Dibujo de la pantalla (svg, con los 2x2 leds y sus posiciones)
-* Con el display 2x2 usamos 4 pines... estamos al límite.. se consume lo mismo que si controlamos 4 LEDs directamente
 
 ## Ejemplo 5: Encendido del LED de la columna 1 y fila 0 (1,0)  
 
