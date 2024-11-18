@@ -203,7 +203,7 @@ Hemos aprovechado para agrupar las columnas y filas en un **array dos arrays de 
 
 Este es el **circuito** en Icestudio
 
-(Circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-06-Ej-06-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
