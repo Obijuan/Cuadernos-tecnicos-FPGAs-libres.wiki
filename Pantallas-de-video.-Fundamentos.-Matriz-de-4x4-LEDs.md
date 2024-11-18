@@ -227,6 +227,10 @@ El **raster** recorre ahora la **matriz completa**, a velocidad lenta (2Hz). Emp
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-08-Ej-08-cto.png)  
 
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
+
 🚧 TODO 🚧   
 (DEBUG)  
 
