@@ -197,6 +197,11 @@ Este es el **resultado** al probarlo
 
 ## Ejemplo 6: Ráster horizontal lento en fila 0
 
+🚧 TODO 🚧  
+* Descripción
+* Circuito en Icestudio
+* Video en Youtube
+
 🚧 TODO 🚧   
 (DEBUG)  
 
