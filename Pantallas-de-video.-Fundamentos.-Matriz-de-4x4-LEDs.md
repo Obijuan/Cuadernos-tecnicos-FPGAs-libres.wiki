@@ -207,12 +207,13 @@ Este es el **circuito** en Icestudio
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
+[![Click to see the youtube video](http://img.youtube.com/vi/LUDWpSZaOX4/0.jpg)](https://www.youtube.com/watch?v=LUDWpSZaOX4) 
+
+## Ejemplo 7: Ráster horizontal lento. Ráster Y manual  
 
 🚧 TODO 🚧   
 (DEBUG)  
 
-* Ejemplo: Raster horizontal lento. Linea seleccionable con pulsador (raster v manual)
 * Ejemplo: Raster completo: movimiento por linea 1, por linea 2 y repetir
 * Ejemplo: Lamp-test: raster a su máxima velocidad
 * Crear componente (refresh?) o tal vez se deja para más adelante
