@@ -218,12 +218,13 @@ Ahora hacemos que el **ráster Y** sea también **variable**, pero activado el p
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
+[![Click to see the youtube video](http://img.youtube.com/vi/DwB5Lfb4oyE/0.jpg)](https://www.youtube.com/watch?v=DwB5Lfb4oyE) 
+
+## Ejemplo 8: Recorrido lento de la matriz 2x2
 
 🚧 TODO 🚧   
 (DEBUG)  
 
-* Ejemplo: Raster completo: movimiento por linea 1, por linea 2 y repetir
 * Ejemplo: Lamp-test: raster a su máxima velocidad
 * Crear componente (refresh?) o tal vez se deja para más adelante
 * Dibujar un fotograma fijo
