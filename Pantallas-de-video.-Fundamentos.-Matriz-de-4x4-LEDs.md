@@ -173,9 +173,9 @@ Hay **dos cables horizontales** y **dos verticales**, que se cruzan pero sin est
 
 Para encender, por ejemplo, el LED de la parte superior derecha, hay que seleccionar la **fila 0** y la **columna 1**, poniendo un `1` en ambos cables. El LED es el que está en la posición **(1,0)**
 
-Este es un **prototipo** de la **matriz de 2x2 LEDs** para conectar directamente a la **placa Alhambra-II**. Hay **3 LEDs verdes** y **una rojo**. En un principio la placa se montó todo con LEDs verdes, pero uno se rompió y lo tuve que sustituir por otro. Ya no me quedaban LEDs verdes por lo que le puse uno rojo
+Este es un **prototipo** de la **matriz de 2x2 LEDs** que se conecta directamente a la **placa Alhambra-II**
 
-(Foto de la placa y de su pinout)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-02-montaje.svg)  
 
 🚧 TODO 🚧   
 (DEBUG)  
