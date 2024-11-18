@@ -229,7 +229,8 @@ El **raster** recorre ahora la **matriz completa**, a velocidad lenta (2Hz). Emp
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
+[![Click to see the youtube video](http://img.youtube.com/vi/HsZY1u_Xu70/0.jpg)](https://www.youtube.com/watch?v=HsZY1u_Xu70) 
+
 
 🚧 TODO 🚧   
 (DEBUG)  
