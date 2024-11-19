@@ -228,7 +228,7 @@ El **raster** recorre ahora la **matriz completa**, a velocidad lenta (2Hz). Emp
 
 En esta **animación** se muestra el funcionamiento
 
-(Animación)  (🚧 TODO)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-09-animacion.gif)  
 
 Este es el **circuito** en Icestudio
 
