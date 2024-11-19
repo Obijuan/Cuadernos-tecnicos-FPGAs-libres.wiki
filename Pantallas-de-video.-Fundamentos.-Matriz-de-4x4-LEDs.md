@@ -255,6 +255,14 @@ Este es el resultado: se ven **todos los LEDs encendidos**, aunque con menor int
 
 ## Señal de vídeo y sincronización
 
+La señal que se muestra en los LEDs de la pantalla 2x2 provienen de una señal de vídeo, igual que la del display 1x4 del cuaderno técnico 20. El **pixel clock** utilizado es de **12Mhz**. Esta señal tiene **4 ciclos** por cada **frame**, ya que en cada frame hay **4 píxeles**. Los dos primeros ciclos se corresponden con los LEDs de las columnas 0 y 1 de la **fila 0**, y los dos siguientes los de la **fila 1**
+
+Hay **dos señales de sincronización**:
+* **SyncH**: Sincronización horizontal. Indica cuándo se termina de recorrer una fila, y en el próximo ciclo se comienza la siguiente
+* **SyncV**: Sincronización vertical: Indica el final del frame actual. En el próximo ciclo comienza un frame nuevo
+
+En esta figura se muestran una **señal de vídeo genérica** y las **señales de sincronización** para el **display 2x2**
+
 🚧 TODO 🚧   
 (DEBUG)  
 
