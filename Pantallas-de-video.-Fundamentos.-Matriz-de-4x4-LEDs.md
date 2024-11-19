@@ -263,6 +263,12 @@ Hay **dos señales de sincronización**:
 
 En esta figura se muestran una **señal de vídeo genérica** y las **señales de sincronización** para el **display 2x2**
 
+(Figura)  
+
+Este es el resultado de la medición del **ejemplo 9** anterior: el Lamp-test. La señal de vídeo está siempre a `1`
+
+(dibujo analizador)
+
 🚧 TODO 🚧   
 (DEBUG)  
 
