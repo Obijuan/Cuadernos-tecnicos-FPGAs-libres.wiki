@@ -258,7 +258,15 @@ Este es el resultado: se ven **todos los LEDs encendidos**, aunque con menor int
 🚧 TODO 🚧   
 (DEBUG)  
 
-* Crear componente (refresh?) o tal vez se deja para más adelante
+* Mediciones con el analizador
+* Documentar la señal de video (lamp-test) y las de sincronizacion
+* Componente Refresh
+* lamp-test2: mismo ejemplo pero usando el componente refresh
+
+# TODO
+
+🚧 TODO 🚧
+
 * Dibujar un fotograma fijo
 * Crear animacion de 4 fotogramas
 * Cursor
