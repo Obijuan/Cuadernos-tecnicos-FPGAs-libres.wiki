@@ -240,6 +240,10 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Ejemplo 9: Lamp-test
 
+En este ejemplo construimos el **primer controlador**, que tiene un **raster matricial** que recorre la pantalla línea a línea a la **máxima velocidad**. Se utiliza una señal de vídeo constante para **encender todos los LEDs** y comprobar que el refresco funciona. La señal de vídeo se demultiplexa y se envía a los LEDs
+
+Este es el **circuito** en icestudio
+
 🚧 TODO 🚧   
 (DEBUG)  
 
