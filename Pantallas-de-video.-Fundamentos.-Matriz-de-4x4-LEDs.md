@@ -299,6 +299,10 @@ La memoria de vídeo se puede **implementar** de diferentes maneras. Lo veremos 
 
 ### Ejemplo 11: Mostrando un frame fijo
 
+Como estamos trabajando con un display pequeño, de sólo 2 filas de 2 píxles cada una, implementamos la memoria de vídeo usando **registros de 2 bits**. Utilizamos **un registro por fila**. Inicialmente estos registros están a 0, por lo que la pantalla está apagada al arrancar. Al apretar el pulsador `SW1` se cargan los **registros-fila** con los valores correspondientes y se muestra la información en la pantalla (refrescándose continuamente)
+
+(dibujo del circuito)  
+
 🚧 TODO 🚧
 (DEBUG)  
 
