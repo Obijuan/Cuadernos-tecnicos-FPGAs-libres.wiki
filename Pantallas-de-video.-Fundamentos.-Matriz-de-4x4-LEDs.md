@@ -24,6 +24,7 @@
   * [Ejemplo 8: Recorrido lento de la matriz 2x2](#ejemplo-8-recorrido-lento-de-la-matriz-2x2)   
   * [Ejemplo 9: Lamp-test](#ejemplo-9-lamp-test)  
   * [Señal de vídeo y sincronización](#se%C3%B1al-de-v%C3%ADdeo-y-sincronizaci%C3%B3n)  
+  * [Componente Refresh 2x2](#componente-refresh-2x2)  
 
 # Introducción
 
