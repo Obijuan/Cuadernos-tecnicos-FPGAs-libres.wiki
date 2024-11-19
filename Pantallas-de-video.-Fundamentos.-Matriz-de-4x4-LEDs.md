@@ -25,7 +25,7 @@
   * [Ejemplo 9: Lamp-test](#ejemplo-9-lamp-test)  
   * [Señal de vídeo y sincronización](#se%C3%B1al-de-v%C3%ADdeo-y-sincronizaci%C3%B3n)  
   * [Componente Refresh 2x2](#componente-refresh-2x2)  
-  * [Ejemplo 10: Probando el componente Refresh](#ejemplo-10-probando-el-componente-regresh-2x2)  
+  * [Ejemplo 10: Probando el componente Refresh](#ejemplo-10-probando-el-componente-refresh-2x2)  
 
 # Introducción
 
@@ -281,7 +281,7 @@ Esta es la **implementación**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-14-refresh.png)  
 
-## Ejemplo 10: Probando el componente Regresh 2x2
+## Ejemplo 10: Probando el componente Refresh 2x2
 
 🚧 TODO 🚧   
 (DEBUG)  
