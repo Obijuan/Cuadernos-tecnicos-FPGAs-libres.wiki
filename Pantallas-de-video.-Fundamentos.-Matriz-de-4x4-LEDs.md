@@ -311,10 +311,9 @@ Al cargar el circuito y pulsar el botón `SW1` esto es lo que se muestra en la p
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
+[![Click to see the youtube video](http://img.youtube.com/vi/7uas8CxZldQ/0.jpg)](https://www.youtube.com/watch?v=7uas8CxZldQ) 
 
-
-(Vídeo youtube)  
+### Ejemplo 12: Mostrando un frame fijo desde memoria
 
 🚧 TODO 🚧
 (DEBUG)  
@@ -324,7 +323,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 🚧 TODO 🚧
 (DEBUG)  
 
-* Ejemplo de otro fotograma fijo pero desde una memoria
 * Crear animacion de 4 fotogramas, desde memoria
 * Cursor
 * Movimiento del cursor con teclas
