@@ -269,11 +269,11 @@ Este es el resultado de la medición del **ejemplo 9** anterior: el Lamp-test. L
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-12-Ej-09-video-analizador.png)  
 
+## Componente Refresh 2x2
 
 🚧 TODO 🚧   
 (DEBUG)  
 
-* Componente Refresh
 * lamp-test2: mismo ejemplo pero usando el componente refresh
 
 # TODO
