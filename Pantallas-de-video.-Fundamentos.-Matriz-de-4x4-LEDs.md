@@ -283,12 +283,18 @@ Esta es la **implementación**:
 
 ## Ejemplo 10: Probando el componente Refresh 2x2
 
-🚧 TODO 🚧   
-(DEBUG)  
+Probamos el componente **Refresh 2x2** haciendo un **lamp-test**, igual que en el ejemplo 9. Ahora queda todo mucho más simplificado, y listo para añadir circuitos más complejos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-15-Ej-10-cto.png)  
+
+El resultado es el mismo que el del ejemplo 9
+
+## Memoria de vídeo
 
 # TODO
 
 🚧 TODO 🚧
+(DEBUG)  
 
 * Dibujar un fotograma fijo
 * Crear animacion de 4 fotogramas
