@@ -301,7 +301,20 @@ La memoria de vídeo se puede **implementar** de diferentes maneras. Lo veremos 
 
 Como estamos trabajando con un display pequeño, de sólo 2 filas de 2 píxles cada una, implementamos la memoria de vídeo usando **registros de 2 bits**. Utilizamos **un registro por fila**. Inicialmente estos registros están a 0, por lo que la pantalla está apagada al arrancar. Al apretar el pulsador `SW1` se cargan los **registros-fila** con los valores correspondientes y se muestra la información en la pantalla (refrescándose continuamente)
 
-(dibujo del circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-16-Ej-11-cto.png)  
+
+Para generar la señal de vídeo se construye un **serializador** a partir de 3 multiplexores 2-1 unarios. Los dos primeros seleccionan de cada registro los bits de la columna actual, que está dada por el **raster x**. Luego, se usa otro multiplexor para seleccionar la fila, a partir del **ráster y**
+
+Al cargar el circuito y pulsador el botón `SW1` esto es lo que se muestra en la pantalla:
+
+(Foto)
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/HsZY1u_Xu70/0.jpg)](https://www.youtube.com/watch?v=HsZY1u_Xu70) 
+
+
+(Vídeo youtube)  
 
 🚧 TODO 🚧
 (DEBUG)  
@@ -311,8 +324,8 @@ Como estamos trabajando con un display pequeño, de sólo 2 filas de 2 píxles c
 🚧 TODO 🚧
 (DEBUG)  
 
-* Dibujar un fotograma fijo
-* Crear animacion de 4 fotogramas
+* Ejemplo de otro fotograma fijo pero desde una memoria
+* Crear animacion de 4 fotogramas, desde memoria
 * Cursor
 * Movimiento del cursor con teclas
 
