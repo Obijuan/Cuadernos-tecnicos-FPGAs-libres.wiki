@@ -292,6 +292,10 @@ El resultado es el mismo que el del ejemplo 9
 
 ## Memoria de vídeo
 
+La información a mostrar en las pantallas se almacena en una **memoria de vídeo**. De ahí se saca serializada para generar la **señal de vídeo** que llega al controlador de **refresco**
+
+La memoria de vídeo se puede **implementar** de diferentes maneras. Lo veremos en los siguientes ejemplos
+
 # TODO
 
 🚧 TODO 🚧
