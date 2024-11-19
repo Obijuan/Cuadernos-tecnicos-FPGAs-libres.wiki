@@ -311,7 +311,7 @@ Al cargar el circuito y pulsador el botón `SW1` esto es lo que se muestra en la
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi/HsZY1u_Xu70/0.jpg)](https://www.youtube.com/watch?v=HsZY1u_Xu70) 
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
 
 
 (Vídeo youtube)  
