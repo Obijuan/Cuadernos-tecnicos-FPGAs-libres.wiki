@@ -27,6 +27,7 @@
   * [Componente Refresh 2x2](#componente-refresh-2x2)  
   * [Ejemplo 10: Probando el componente Refresh](#ejemplo-10-probando-el-componente-refresh-2x2)  
   * [Memoria de vídeo](#memoria-de-v%C3%ADdeo)  
+    * [Ejemplo 11: Mostrando un frame fijo](#ejemplo-11-mostrando-un-frame-fijo)  
 
 # Introducción
 
