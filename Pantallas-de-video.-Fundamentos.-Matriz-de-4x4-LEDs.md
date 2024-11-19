@@ -296,6 +296,11 @@ La información a mostrar en las pantallas se almacena en una **memoria de víde
 
 La memoria de vídeo se puede **implementar** de diferentes maneras. Lo veremos en los siguientes ejemplos
 
+### Ejemplo 11: Mostrando un frame fijo
+
+🚧 TODO 🚧
+(DEBUG)  
+
 # TODO
 
 🚧 TODO 🚧
