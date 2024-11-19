@@ -267,13 +267,12 @@ En esta figura se muestran una **señal de vídeo genérica** y las **señales d
 
 Este es el resultado de la medición del **ejemplo 9** anterior: el Lamp-test. La señal de vídeo está siempre a `1`
 
-(dibujo analizador)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-12-Ej-09-video-analizador.png)  
+
 
 🚧 TODO 🚧   
 (DEBUG)  
 
-* Mediciones con el analizador
-* Documentar la señal de video (lamp-test) y las de sincronizacion
 * Componente Refresh
 * lamp-test2: mismo ejemplo pero usando el componente refresh
 
