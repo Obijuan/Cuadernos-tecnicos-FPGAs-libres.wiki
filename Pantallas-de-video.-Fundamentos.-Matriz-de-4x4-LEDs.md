@@ -23,6 +23,7 @@
   * [Ejemplo 7: Ráster horizontal lento. Ráster Y manual](#ejemplo-7-r%C3%A1ster-horizontal-lento-r%C3%A1ster-y-manual)  
   * [Ejemplo 8: Recorrido lento de la matriz 2x2](#ejemplo-8-recorrido-lento-de-la-matriz-2x2)   
   * [Ejemplo 9: Lamp-test](#ejemplo-9-lamp-test)  
+  * [Señal de vídeo y sincronización](#se%C3%B1al-de-v%C3%ADdeo-y-sincronizaci%C3%B3n)  
 
 # Introducción
 
