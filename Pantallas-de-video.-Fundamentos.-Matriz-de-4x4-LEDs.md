@@ -305,9 +305,9 @@ Como estamos trabajando con un display pequeño, de sólo 2 filas de 2 píxles c
 
 Para generar la señal de vídeo se construye un **serializador** a partir de 3 multiplexores 2-1 unarios. Los dos primeros seleccionan de cada registro los bits de la columna actual, que está dada por el **raster x**. Luego, se usa otro multiplexor para seleccionar la fila, a partir del **ráster y**
 
-Al cargar el circuito y pulsador el botón `SW1` esto es lo que se muestra en la pantalla:
+Al cargar el circuito y pulsar el botón `SW1` esto es lo que se muestra en la pantalla:
 
-(Foto)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-17-Ej-11-result.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
