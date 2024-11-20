@@ -314,7 +314,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/7uas8CxZldQ/0.jpg)](https://www.youtube.com/watch?v=7uas8CxZldQ) 
 
-### Ejemplo 12: Mostrando un frame fijo desde memoria
+### Ejemplo 12: Mostrando un frame fijo desde memoria ROM  
 
 🚧 TODO 🚧
 (DEBUG)  
