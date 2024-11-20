@@ -316,6 +316,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 12: Mostrando un frame fijo desde memoria ROM  
 
+Una forma muy común de mostrar información en los displays es utilizando una **memoria ROM** donde están almacenados los bits que indican el **estado de cada pixel**
+
 🚧 TODO 🚧
 (DEBUG)  
 
