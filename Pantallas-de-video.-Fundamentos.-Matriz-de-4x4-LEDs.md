@@ -310,6 +310,8 @@ Al cargar el circuito y pulsar el botón `SW1` esto es lo que se muestra en la p
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-17-Ej-11-result.png)  
 
+(TODO) 🚧:  Dibujar la señal de vídeo?? (Con los bits de sincronizacion??)
+
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/7uas8CxZldQ/0.jpg)](https://www.youtube.com/watch?v=7uas8CxZldQ) 
@@ -321,12 +323,18 @@ Una forma muy común de mostrar información en los displays es utilizando una *
 🚧 TODO 🚧
 (DEBUG)  
 
+* Utilizamos una memoria rom unaria (por hacer)...    
+* Circuito en Icestudio  
+* Foto con el resultado
+
 # TODO
 
 🚧 TODO 🚧
 (DEBUG)  
 
-* Crear animacion de 4 fotogramas, desde memoria
+* Ejemplo 13: Dos frames, con conmutación manual (Con el pulsador se cambia de un frame a otro)  
+* Ejemplo 14: Crear animacion de 4 fotogramas, desde memoria
+* Generación directo de vídeo? 
 * Cursor
 * Movimiento del cursor con teclas
 
