@@ -334,10 +334,16 @@ Una forma muy común de mostrar información en los displays es utilizando una *
 🚧 TODO 🚧
 (DEBUG)  
 
-* Ejemplo 13: Dos frames, con conmutación manual (Con el pulsador se cambia de un frame a otro)  
-* Ejemplo 14: Crear animacion de 4 fotogramas, desde memoria
+* Ejemplo 13: ROM 2x2. Un sprite
+* Ejemplo 14: ROM 2x2x2.Dos sprites, con conmutación manual (Con el pulsador se cambia de un frame a otro)  
+* Ejemplo 15: ROM 4x2x2. Cuatro sprites. Crear animacion de 4 fotogramas, desde memoria
 * Generación directo de vídeo? 
+  - Linea Horizontal
+  - Linea vertical
+  - Linea diagonal
 * Cursor
+  - Normal
+  - Parpadeante
 * Movimiento del cursor con teclas
 
 # Matriz de 3x3 LEDs
