@@ -320,7 +320,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 12: Mostrando un frame fijo desde memoria ROM 4x1 
 
-Una forma muy común de mostrar información en los displays es utilizando una **memoria ROM** donde están almacenados los bits que indican el **estado de cada pixel**. Se pueden utilizar ROMs con diferentes organizaciones. En este ejemplo se usa una ROM 4x1, que tiene 4 posiciones cada una de 1 bit. La **ventaja** de usar **memorias de 1 bit** es que a su salida obtenemos **directmente la señal de vídeo**, sin necesidad de añadir un **circuito serializador**
+Una forma muy común de mostrar información en los displays es utilizando una **memoria ROM** donde están almacenados los bits que indican el **estado de cada pixel**. Se pueden utilizar ROMs con diferentes organizaciones. En este ejemplo se usa una **ROM 4x1**, que tiene 4 posiciones cada una de 1 bit. La **ventaja** de usar **memorias de 1 bit** es que a su salida obtenemos **directmente la señal de vídeo**, sin necesidad de añadir un **circuito serializador**
 
 🚧 TODO 🚧
 (DEBUG)  
