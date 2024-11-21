@@ -310,7 +310,9 @@ Al cargar el circuito y pulsar el botón `SW1` esto es lo que se muestra en la p
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-17-Ej-11-result.png)  
 
-(TODO) 🚧:  Dibujar la señal de vídeo?? (Con los bits de sincronizacion??)
+La **señal de vídeo** generada tiene **4 bits por frame**, porque hay 4 píxeles en total. Como es un Frame fijo, siempre se muestra la misma imagen por lo que todos los frames son iguales. Tienen el valor: `1001`
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-18-Ej-11-video.svg)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
