@@ -312,6 +312,8 @@ Al cargar el circuito y pulsar el botón `SW1` esto es lo que se muestra en la p
 
 La **señal de vídeo** generada tiene **4 bits por frame**, porque hay 4 píxeles en total. Como es un Frame fijo, siempre se muestra la misma imagen por lo que todos los frames son iguales. Tienen el valor: `1001`
 
+(🚧 TODO: Añadir a la figura fila0 y fila1)  
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-18-Ej-11-video.svg)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
@@ -320,7 +322,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 12: Mostrando un frame fijo desde memoria ROM 4x1 
 
-Una forma muy común de mostrar información en los displays es utilizando una **memoria ROM** donde están almacenados los bits que indican el **estado de cada pixel**. Se pueden utilizar ROMs con diferentes organizaciones. En este ejemplo se usa una **ROM 4x1**, que tiene 4 posiciones cada una de 1 bit. La **ventaja** de usar **memorias de 1 bit** es que a su salida obtenemos **directmente la señal de vídeo**, sin necesidad de añadir un **circuito serializador**
+Una forma muy común de mostrar información en los displays es utilizando una **memoria ROM** donde están almacenados los bits que indican el **estado de cada pixel**. Se pueden utilizar ROMs con diferentes organizaciones. En este ejemplo se usa una **ROM 4x1**, que tiene 4 posiciones cada una de 1 bit. La **ventaja** de usar **memorias de 1 bit** es que a su salida obtenemos **directamente la señal de vídeo**, sin necesidad de añadir un **circuito serializador**
 
 🚧 TODO 🚧
 (DEBUG)  
