@@ -335,14 +335,14 @@ Este es el **circuito de ejemplo** que muestra este patrón en los LEDs:
 
 Este es el resultado al cargar el circuito en la **Alhambra-II**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-21-Ej-12-result.png)  
 
+Esta es la **señal de vídeo** generada:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-22-Ej-12-video.svg)  
 
 🚧 TODO 🚧
 (DEBUG)  
-
-* Foto con el resultado
-* Señal de vídeo
 
 # TODO
 
