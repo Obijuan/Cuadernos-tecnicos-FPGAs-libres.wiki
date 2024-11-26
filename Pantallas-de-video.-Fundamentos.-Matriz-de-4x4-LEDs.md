@@ -372,6 +372,14 @@ Esta es la **señal de vídeo** generada:
 
 ### Ejemplo 14: ROM 2x2x2. Animación manual de dos sprites
 
+En este ejemplo se guardan **dos sprites** de **2x2 píxeles** en una **memoria ROM de 4x2**. Estos son los dos **sprites**
+
+```
+Sprite 0  Sprite 1
+🔴⚫      ⚫🔴  
+⚫🔴      🔴⚫  
+``` 
+
 🚧 TODO 🚧
 (DEBUG)  
 
