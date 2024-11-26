@@ -351,9 +351,9 @@ En este ejemplos se muestra **este patrón fijo** en el display 2x2:
 
 Se utiliza una **memoria ROM 2x2**. Tiene dos direcciones **0** y **1**, correspondientes a las filas **0** y **1** respectivamente. Cada fila contiene los 2 bits de las columnas 0 y 1. A la salida de la memoria se añade un **multiplexor 2-1** (unario) para realizar la **rasterización** de los dos bits de la fila
 
-La memoria ROM 2x2 es **unaria**. Utilizamos el ráster y para direccionar la fila correspondiente. Es memoria se implementa a partir de una ROM 2x2 estándard, colocando un codificador para generar la dirección binaria
+La memoria ROM 2x2 es **unaria**. Utilizamos el **ráster y** para direccionar la fila correspondiente. Es memoria se implementa a partir de una **ROM 2x2 estándard**, colocando un **codificador** para generar la dirección binaria
 
-(Dibujo memoria rom 2x2 unaria)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-23-Ej-13-mem-2x2.png)  
 
 (Dibujo del circuito)  
 
