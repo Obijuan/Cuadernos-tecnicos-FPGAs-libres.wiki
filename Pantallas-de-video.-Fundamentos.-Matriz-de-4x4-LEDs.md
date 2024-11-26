@@ -341,6 +341,8 @@ Esta es la **señal de vídeo** generada:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-22-Ej-12-video.svg)  
 
+### Ejemplo 13: Mostrando un frame fijo desde una memoria ROM 4x2 
+
 🚧 TODO 🚧
 (DEBUG)  
 
