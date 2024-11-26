@@ -344,6 +344,23 @@ Esta es la **señal de vídeo** generada:
 
 ### Ejemplo 13: Mostrando un frame fijo desde una memoria ROM 4x2 
 
+En este ejemplos se muestra **este patrón fijo** en el display 2x2:
+
+⚫🔴  
+⚫🔴
+
+Se utiliza una **memoria ROM 2x2**. Tiene dos direcciones **0** y **1**, correspondientes a las filas **0** y **1** respectivamente. Cada fila contiene los 2 bits de las columnas 0 y 1. A la salida de la memoria se añade un **multiplexor 2-1** (unario) para realizar la **rasterización** de los dos bits de la fila
+
+La memoria ROM 2x2 es **unaria**. Utilizamos el ráster y para direccionar la fila correspondiente. Es memoria se implementa a partir de una ROM 2x2 estándard, colocando un codificador para generar la dirección binaria
+
+(Dibujo memoria rom 2x2 unaria)  
+
+(Dibujo del circuito)  
+
+(Foto)  
+
+(Señal de vídeo)  
+
 🚧 TODO 🚧
 (DEBUG)  
 
@@ -352,7 +369,6 @@ Esta es la **señal de vídeo** generada:
 🚧 TODO 🚧
 (DEBUG)  
 
-* Ejemplo 13: ROM 2x2. Un sprite
 * Ejemplo 14: ROM 2x2x2.Dos sprites, con conmutación manual (Con el pulsador se cambia de un frame a otro)  
 * Ejemplo 15: ROM 4x2x2. Cuatro sprites. Crear animacion de 4 fotogramas, desde memoria
 * Generación directo de vídeo? 
