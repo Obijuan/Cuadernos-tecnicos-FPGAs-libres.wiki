@@ -28,7 +28,8 @@
   * [Ejemplo 10: Probando el componente Refresh](#ejemplo-10-probando-el-componente-refresh-2x2)  
   * [Memoria de vídeo](#memoria-de-v%C3%ADdeo)  
     * [Ejemplo 11: Mostrando un frame fijo](#ejemplo-11-mostrando-un-frame-fijo)  
-    * [Ejemplo 12: Mostrando un frame fijo desde memoria ROM](#ejemplo-12-mostrando-un-frame-fijo-desde-memoria-rom-4x1)  
+    * [Ejemplo 12: Mostrando un frame fijo desde una memoria ROM-4x1](#ejemplo-12-mostrando-un-frame-fijo-desde-memoria-rom-4x1)  
+    * [Ejemplo 13: Mostrando un frame fijo desde una memoria ROM-2x2](#ejemplo-13-mostrando-un-frame-fijo-desde-una-memoria-rom-4x2)  
 
 # Introducción
 
