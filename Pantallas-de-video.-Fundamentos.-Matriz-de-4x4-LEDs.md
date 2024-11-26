@@ -29,7 +29,7 @@
   * [Memoria de vídeo](#memoria-de-v%C3%ADdeo)  
     * [Ejemplo 11: Mostrando un frame fijo](#ejemplo-11-mostrando-un-frame-fijo)  
     * [Ejemplo 12: Mostrando un frame fijo desde una memoria ROM-4x1](#ejemplo-12-mostrando-un-frame-fijo-desde-memoria-rom-4x1)  
-    * [Ejemplo 13: Mostrando un frame fijo desde una memoria ROM-2x2](#ejemplo-13-mostrando-un-frame-fijo-desde-una-memoria-rom-4x2)  
+    * [Ejemplo 13: Mostrando un frame fijo desde una memoria ROM-2x2](#ejemplo-13-mostrando-un-frame-fijo-desde-una-memoria-rom-2x2)  
 
 # Introducción
 
@@ -342,7 +342,7 @@ Esta es la **señal de vídeo** generada:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-22-Ej-12-video.svg)  
 
-### Ejemplo 13: Mostrando un frame fijo desde una memoria ROM 4x2 
+### Ejemplo 13: Mostrando un frame fijo desde una memoria ROM 2x2 
 
 En este ejemplos se muestra **este patrón fijo** en el display 2x2:
 
