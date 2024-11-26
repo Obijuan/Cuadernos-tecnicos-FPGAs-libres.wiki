@@ -326,10 +326,14 @@ La **memoria ROM** que utilizamos es **unaria**, organizada lógicamente en **2 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-19-Ej-12-unary-mem.png)  
 
-Este es el circuito de ejemplo que muestra este patrón en los LEDs:
+Este es el **circuito de ejemplo** que muestra este patrón en los LEDs:
 
 ⚫🔴  
 🔴⚫  
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-20-Ej-12-cto.png)  
+
+Este es el resultado al cargar el circuito en la **Alhambra-II**:
 
 
 
@@ -337,9 +341,8 @@ Este es el circuito de ejemplo que muestra este patrón en los LEDs:
 🚧 TODO 🚧
 (DEBUG)  
 
-* Utilizamos una memoria rom unaria (por hacer)...    
-* Circuito en Icestudio  
 * Foto con el resultado
+* Señal de vídeo
 
 # TODO
 
