@@ -390,7 +390,7 @@ Los dos **sprites** se almacenan en la memoria, uno a continuación del otro (en
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-28-Ej-14-mem2.png)  
 
-Aquí están en modo texto, para poder hacer copy y paste:
+Aquí están en **modo texto**, para poder hacer copy y paste:
 
 ```
 10 //-- Sprite 0
