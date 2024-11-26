@@ -404,14 +404,15 @@ Aquí están en **modo texto**, para poder hacer copy y paste:
 (DEBUG)  
 
 * Circuito
-* (Con el pulsador se cambia de un frame a otro)  
+* Video
+
+### Ejemplo 15: ROM 4x2x2. Animación de cuatro sprites
 
 # TODO
 
 🚧 TODO 🚧
 (DEBUG)  
 
-* Ejemplo 15: ROM 4x2x2. Cuatro sprites. Crear animacion de 4 fotogramas, desde memoria
 * Generación directo de vídeo? 
   - Linea Horizontal
   - Linea vertical
