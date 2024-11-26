@@ -30,6 +30,7 @@
     * [Ejemplo 11: Mostrando un frame fijo](#ejemplo-11-mostrando-un-frame-fijo)  
     * [Ejemplo 12: Mostrando un frame fijo desde una memoria ROM-4x1](#ejemplo-12-mostrando-un-frame-fijo-desde-memoria-rom-4x1)  
     * [Ejemplo 13: Mostrando un frame fijo desde una memoria ROM-2x2](#ejemplo-13-mostrando-un-frame-fijo-desde-una-memoria-rom-2x2)  
+    * [Ejemplo 14: ROM 2x2x2. Animación manual de dos sprites](#ejemplo-14-rom-2x2x2-animaci%C3%B3n-manual-de-dos-sprites)    
 
 # Introducción
 
