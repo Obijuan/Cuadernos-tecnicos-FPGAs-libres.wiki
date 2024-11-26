@@ -367,7 +367,8 @@ En esta foto se muestra el **resultado**
 
 Esta es la **señal de vídeo** generada:
 
-(Señal de vídeo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-26-Ej-13-video.svg)  
+
 
 🚧 TODO 🚧
 (DEBUG)  
