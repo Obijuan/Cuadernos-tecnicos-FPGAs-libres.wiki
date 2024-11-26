@@ -382,11 +382,16 @@ Sprite 0  Sprite 1
 
 Se utiliza una **memoria ROM unaria de 4x2 bits**, dividida en **dos bloques de 2x2**. Los bloques son el 0 y el 1, y en cada uno de ellos se almacena un **sprite**. La memoria tiene una entrada para indicar a qué **bloque** acceder, y otra entrada para especificar la **fila** dentro del **sprite** en ese bloque
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-27-Ej-14-mem.png)  
+
+Tanto la **fila** como el **bloque** están en **unario**. Se utilizan dos **codificadores** para generar la dirección de acceso a una **memoria ROM 4x2** convencional
+
 
 🚧 TODO 🚧
 (DEBUG)  
 
-* Dibujo de la memoria ROM
+* Mostrar la información almacenada en la memoria
+* Circuito
 * (Con el pulsador se cambia de un frame a otro)  
 
 # TODO
