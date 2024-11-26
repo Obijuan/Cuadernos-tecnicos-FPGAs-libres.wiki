@@ -369,16 +369,18 @@ Esta es la **señal de vídeo** generada:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-26-Ej-13-video.svg)  
 
+### Ejemplo 14: ROM 2x2x2. Animación manual de dos sprites
 
 🚧 TODO 🚧
 (DEBUG)  
+
+* (Con el pulsador se cambia de un frame a otro)  
 
 # TODO
 
 🚧 TODO 🚧
 (DEBUG)  
 
-* Ejemplo 14: ROM 2x2x2.Dos sprites, con conmutación manual (Con el pulsador se cambia de un frame a otro)  
 * Ejemplo 15: ROM 4x2x2. Cuatro sprites. Crear animacion de 4 fotogramas, desde memoria
 * Generación directo de vídeo? 
   - Linea Horizontal
