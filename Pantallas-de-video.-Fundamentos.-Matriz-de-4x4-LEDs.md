@@ -355,7 +355,11 @@ La memoria ROM 2x2 es **unaria**. Utilizamos el **ráster y** para direccionar l
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-23-Ej-13-mem-2x2.png)  
 
-(Dibujo del circuito)  
+Este es el **circuito de ejemplo**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-24-Ej-13-cto.png)  
+
+En esta foto se muestra el **resultado**
 
 (Foto)  
 
