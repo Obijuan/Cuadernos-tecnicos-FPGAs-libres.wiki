@@ -361,7 +361,9 @@ Este es el **circuito de ejemplo**
 
 En esta foto se muestra el **resultado**
 
-(Foto)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-25-Ej-13-result.png)  
+
+Esta es la **señal de vídeo** generada:
 
 (Señal de vídeo)  
 
