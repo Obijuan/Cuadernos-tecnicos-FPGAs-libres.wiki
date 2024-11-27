@@ -447,17 +447,13 @@ La **implementación del circuito** en Icestudio es prácticamente igual que en 
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
+[![Click to see the youtube video](http://img.youtube.com/vi/BVpF6xX8Da8/0.jpg)](https://www.youtube.com/watch?v=BVpF6xX8Da8) 
+
+# TODO
 
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Dibujo de la memoria ROM 4x2x2
-* Contenido de la memoria en texto
-* Circuito
-* Video youtubue
-
-# TODO
 
 🚧 TODO 🚧
 (DEBUG)  
