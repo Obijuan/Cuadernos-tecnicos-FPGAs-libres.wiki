@@ -420,11 +420,34 @@ Sprite 0  Sprite 1  Sprite 2  Sprite 3
 
 que se muestran en el **display 2x2** secuencialmente, a velocidad de 8Hz, generando la **animación** de un LED que rota por la mini-pantalla. Los 4 sprites que componente esta animación se almacenan en una **memoria ROM** de 8x2. Cada sprite está en su propio bloque de 2x2 bits, por lo que decimos que esta ROM es de 4x2x2 (4 bloques de 2x2)
 
-De momento seguimos utilizando **memorias UNARIAS**
+De momento seguimos utilizando **memorias UNARIAS**. Esta es **implementación** de la memoria ROM unaria 4x2x2:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-31-Ej-15-mem2.png)  
 
+Y esta es la **memoria rellena** con los 4 sprites:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-30-Ej-15-mem.png)  
 
+Este contenido de la memoria está disponible en **texto plano** para poder hacer copy y paste:
+
+```
+10 //-- Sprite 0
+00 
+01 //-- Sprite 1
+00
+00 //-- Sprite 2
+01
+00 //-- Sprite 3
+10 
+```
+
+La **implementación del circuito** en Icestudio es prácticamente igual que en el ejemplo 14, pero ahora añadimos un **corazón** de 8 Hz para generar la animación, y usamos la nueva memoria:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-32-Ej-15cto.png)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
 
 🚧 TODO 🚧  
 (DEBUG)  
