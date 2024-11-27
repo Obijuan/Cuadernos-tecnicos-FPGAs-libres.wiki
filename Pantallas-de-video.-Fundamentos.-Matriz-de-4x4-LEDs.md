@@ -449,19 +449,28 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/BVpF6xX8Da8/0.jpg)](https://www.youtube.com/watch?v=BVpF6xX8Da8) 
 
-# TODO
+## Generación directa de vídeo  
+
+  - Linea Horizontal
+  - Linea vertical
+  - Linea diagonal
 
 🚧 TODO 🚧  
 (DEBUG)  
+
+  - Linea Horizontal
+  - Linea vertical
+  - Linea diagonal
+
+# TODO
+
+
 
 
 🚧 TODO 🚧
 (DEBUG)  
 
-* Generación directo de vídeo? 
-  - Linea Horizontal
-  - Linea vertical
-  - Linea diagonal
+
 * Cursor
   - Normal
   - Parpadeante
