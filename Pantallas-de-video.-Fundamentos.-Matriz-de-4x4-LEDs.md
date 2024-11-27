@@ -405,7 +405,8 @@ Este es el **circuito** en Icestudio. Mediante el pulsador `SW1` se seleccionar 
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
+[![Click to see the youtube video](http://img.youtube.com/vi/hYHqTxnaAyI/0.jpg)](https://www.youtube.com/watch?v=hYHqTxnaAyI) 
+
 
 🚧 TODO 🚧
 (DEBUG)  
