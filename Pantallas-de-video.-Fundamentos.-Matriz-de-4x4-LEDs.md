@@ -410,9 +410,29 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 15: ROM 4x2x2. Animación de cuatro sprites
 
+En este ejemplo se implementa una **animación** de un LED giratorio (un spinner hardware). Esta animación está formada por los siguientes 4 sprites:
+
+```
+Sprite 0  Sprite 1  Sprite 2  Sprite 3
+🔴⚫      ⚫🔴      ⚫⚫     ⚫⚫ 
+⚫⚫      ⚫⚫      ⚫🔴     🔴⚫
+```
+
+que se muestran en el **display 2x2** secuencialmente, a velocidad de 8Hz, generando la **animación** de un LED que rota por la mini-pantalla. Los 4 sprites que componente esta animación se almacenan en una **memoria ROM** de 8x2. Cada sprite está en su propio bloque de 2x2 bits, por lo que decimos que esta ROM es de 4x2x2 (4 bloques de 2x2)
+
+De momento seguimos utilizando **memorias UNARIAS**
+
+
+
+
 
 🚧 TODO 🚧  
 (DEBUG)  
+
+* Dibujo de la memoria ROM 4x2x2
+* Contenido de la memoria en texto
+* Circuito
+* Video youtubue
 
 # TODO
 
