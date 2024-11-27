@@ -452,10 +452,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Generación directa de vídeo  
 
-  - Linea Horizontal
-  - Linea vertical
-  - Linea diagonal
-
 🚧 TODO 🚧  
 (DEBUG)  
 
@@ -464,9 +460,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
   - Linea diagonal
 
 # TODO
-
-
-
 
 🚧 TODO 🚧
 (DEBUG)  
