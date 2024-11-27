@@ -401,7 +401,7 @@ Aquí están en **modo texto**, para poder hacer copy y paste:
 
 Este es el **circuito** en Icestudio. Mediante el pulsador `SW1` se seleccionar qué **sprite** es el que se quiere mostrar en el display. La señal `sprite[1:0]` indica el bloque de memoria al que acceder (en unario one-hot). Este valor también se muestra en los LEDs, para depurar
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-29-Ej-14-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
