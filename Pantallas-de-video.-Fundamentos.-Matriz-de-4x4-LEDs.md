@@ -399,11 +399,17 @@ Aquí están en **modo texto**, para poder hacer copy y paste:
 10
 ```
 
+Este es el **circuito** en Icestudio. Mediante el pulsador `SW1` se seleccionar qué **sprite** es el que se quiere mostrar en el display. La señal `sprite[1:0]` indica el bloque de memoria al que acceder (en unario one-hot). Este valor también se muestra en los LEDs, para depurar
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
 
 🚧 TODO 🚧
 (DEBUG)  
 
-* Circuito
 * Video
 
 ### Ejemplo 15: ROM 4x2x2. Animación de cuatro sprites
