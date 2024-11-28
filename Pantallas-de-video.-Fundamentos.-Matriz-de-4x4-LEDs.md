@@ -497,7 +497,7 @@ Se dibuja una línea diagonal desde el pixel (0,0) (esquina superior izquierda) 
 
 Esta es la **señal de vídeo** que se genera, junto con los valores de los rásteres:
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-40-Ej-18-video.svg)  
 
 Este es el **resultado** en la pantalla
 
