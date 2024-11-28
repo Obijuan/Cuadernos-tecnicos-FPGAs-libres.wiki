@@ -452,6 +452,12 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Generación directa de vídeo  
 
+La **señal de vídeo** se puede generar directamente, sin usar memoria, a partir de la posición del **ráster**. En este ejemplo se dibuja una **línea horizontal** en la **fila 0** (fila superior). Para ello se usa directamente uno de los bits del ráster y, que indica precisamente cuándo se está en la fila 0. Si esa señal se usa directamente como señal de vídeo se encienden los dos LEDs horizontales, de la fila superior
+
+Este es el **circuito en Icestudio**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-33-Ej-16-lineah.png)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
