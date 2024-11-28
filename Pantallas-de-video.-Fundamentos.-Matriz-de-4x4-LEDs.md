@@ -34,6 +34,7 @@
     * [Ejemplo 15: ROM 4x2x2. Animación de 4 sprites](#ejemplo-15-rom-4x2x2-animaci%C3%B3n-de-cuatro-sprites)  
   * [Generación directa de vídeo](#generaci%C3%B3n-directa-de-v%C3%ADdeo)   
     * [Ejemplo 16: Línea horizontal](#ejemplo-16-l%C3%ADnea-horizontal)  
+    * [Ejemplo 17: Línea vertical](#ejemplo-17-l%C3%ADnea-vertical)  
 
 # Introducción
 
