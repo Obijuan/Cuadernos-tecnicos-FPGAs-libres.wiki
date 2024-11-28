@@ -565,6 +565,8 @@ Este es el **circuito en Icestudio**:
 
 Y este es el **resultado**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-05-Ej-21-resultado.png)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
