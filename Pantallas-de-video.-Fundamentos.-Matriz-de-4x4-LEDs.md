@@ -557,10 +557,19 @@ Este es el **mapa del display 3x3**, que se deja como referencia
 
 ## Ejemplo 21: Encendido del LED(0,0)  
 
+En este primer ejemplo se **enciende un LED** de la matriz 3x3. El LED que se enciende es el **(0,0)**, pero se puede cambiar simplemente poniendo el **número de fila** y **columna** (en unario one-hot) en las **constantes**
+
+* Circuito en Icestudio
+* Foto del resultado
+
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Circuito de animacion 2x2 en matriz 3x3
+* Ejemplo: Raster lento
+* Ejemplo: Lamp-test, usando el componente refresh
+* Ejemplo: Mostrando un sprite desde ROM
+* Ejemplo: Mostrando una animación
+* Ejemplo: Movimiento de un sprite 2x2 en el display 3x3 (Evaluar)  
 * Animaciones 3x3 
   * Un led rotando
   * Una barra rotando
