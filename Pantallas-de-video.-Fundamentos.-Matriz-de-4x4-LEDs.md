@@ -570,11 +570,6 @@ Y este es el **resultado**:
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Foto del resultado
-
-🚧 TODO 🚧  
-(DEBUG)  
-
 * Ejemplo: Raster lento
 * Ejemplo: Lamp-test, usando el componente refresh
 * Ejemplo: Mostrando un sprite desde ROM
