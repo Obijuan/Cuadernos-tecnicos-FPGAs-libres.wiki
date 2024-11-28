@@ -486,11 +486,12 @@ Esta es la **señal de vídeo** que se genera, junto con los valores de los rás
 
 El resultado es que se encienden los **dos LEDs** de la **columna 0**  
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-38-Ej-17-result.png)  
+
+### Ejemplo 18: Línea diagonal  
 
 🚧 TODO 🚧  
 (DEBUG)  
-  - Linea diagonal
 
 # TODO
 
