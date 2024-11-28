@@ -559,7 +559,13 @@ Este es el **mapa del display 3x3**, que se deja como referencia
 
 En este primer ejemplo se **enciende un LED** de la matriz 3x3. El LED que se enciende es el **(0,0)**, pero se puede cambiar simplemente poniendo el **número de fila** y **columna** (en unario one-hot) en las **constantes**
 
-* Circuito en Icestudio
+Este es el **circuito en Icestudio**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-04-Ej-21-cto.png)  
+
+🚧 TODO 🚧  
+(DEBUG)  
+
 * Foto del resultado
 
 🚧 TODO 🚧  
