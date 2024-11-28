@@ -41,7 +41,7 @@
     * [Ejemplo 20: Cursor parpadeante movido con teclas](#ejemplo-20-cursor-parpadeante-movido-con-teclas)  
 * [Matriz de 3x3 LEDs](#matriz-de-3x3-leds)  
   * [Ejemplo 21: Encendido del LED(0,0)](#ejemplo-21-encendido-del-led00)  
-  * [Ejemplo 22: Ráster lento](#ejemplo-22-raster-lento)  
+  * [Ejemplo 22: Recorrido lento de la matriz 3x3](#ejemplo-22-recorrido-lento-de-la-matriz-3x3)  
 
 
 # Introducción
