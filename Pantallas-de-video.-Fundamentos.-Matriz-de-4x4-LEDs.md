@@ -529,7 +529,15 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 20: Cursor parpadeante movido con teclas  
 
+Este ejemplo es igual que el anterior (19) pero el cursor parpadea. Para lograr este parpadeo basta con utilizar un **corazón de baja frecuencia** (2 Hz en el ejemplo) y aplicar una **AND** con la señal de vídeo del cursor
 
+Este es el **circuito en Icestudio**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-43-Ej-20-cto.png)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
 
 🚧 TODO 🚧  
 (DEBUG)  
