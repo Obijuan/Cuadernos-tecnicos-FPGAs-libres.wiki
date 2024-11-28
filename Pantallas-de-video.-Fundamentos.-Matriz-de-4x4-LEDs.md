@@ -554,6 +554,8 @@ Este es el **mapa del display 3x3**, que se deja como referencia
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-03-mapa.svg)  
 
+## Ejemplo 21: Encendido del LED(0,0)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
