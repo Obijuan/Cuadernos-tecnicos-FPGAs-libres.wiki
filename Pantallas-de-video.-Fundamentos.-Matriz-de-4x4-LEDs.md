@@ -471,9 +471,24 @@ El resultado es que se encienden los **dos LEDs** de la **fila 0**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-35-Ej-16-result.png)   
 
+### Ejemplo 17: Línea vertical
+
+Se dibuja una **línea vertical** en la **columna 0** (columna izquierda). Se utiliza directamente el bit del **ráster x** que indica cuándo se está en la **columna 0**. El resultado es que se encienden los dos LEDs de la **columna 0** 
+
+Este es el **circuito en Icestudio**:
+
+![]()  
+
+Esta es la señal de vídeo que se genera, junto con los valores de los rásteres:
+
+![]()  
+
+El resultado es que se encienden los **dos LEDs** de la **columna 0**  
+
+![]()  
+
 🚧 TODO 🚧  
 (DEBUG)  
-  - Linea vertical
   - Linea diagonal
 
 # TODO
