@@ -563,6 +563,8 @@ Este es el **circuito en Icestudio**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-04-Ej-21-cto.png)  
 
+Y este es el **resultado**:
+
 🚧 TODO 🚧  
 (DEBUG)  
 
