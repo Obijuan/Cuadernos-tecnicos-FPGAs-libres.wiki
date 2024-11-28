@@ -574,7 +574,7 @@ El **raster** recorre la **matriz completa**, a velocidad lenta (2Hz). Empieza b
 
 En esta **animación** se muestra el funcionamiento
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-06-animacion.gif)   
 
 Este es el **circuito** en Icestudio
 
