@@ -524,12 +524,11 @@ Este es el **circuito en Icestudio**:
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
-
-🚧 TODO 🚧  
-(DEBUG)  
+[![Click to see the youtube video](http://img.youtube.com/vi/n7pT8dGSNkE/0.jpg)](https://www.youtube.com/watch?v=n7pT8dGSNkE) 
 
 ### Ejemplo 20: Cursor parpadeante movido con teclas  
+
+
 
 🚧 TODO 🚧  
 (DEBUG)  
