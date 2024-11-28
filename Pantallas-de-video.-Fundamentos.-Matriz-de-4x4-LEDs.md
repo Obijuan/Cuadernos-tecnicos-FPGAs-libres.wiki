@@ -503,6 +503,14 @@ Este es el **resultado** en la pantalla
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-41-Ej-18-resultado.png)  
 
+## Generación del cursor
+
+El **cursor** indica la **posición actual** de la pantalla donde el **usuario** introducirá el siguiente dato. Típicamente se muestra su posición **encendiendo** el pixel correspondiente o haciéndolo **parpadear**
+
+El cursor **se genera directamente** en la señal de vídeo. No está almacenado en la memoria de vídeo, es ajeno a ella
+
+Para tener un cursor necesitamos **almacenar** sus posiciones **x** e **y** en registros. Estas posiciones se comparan con las del **ráster**. Si la **posición (x,y)** del ráster es **igual** a la **posición (xc,yc)** del cursor, el pixel en cuestión contiene el cursor (y por tanto se pone a uno o se hace parpadear)
+
 🚧 TODO 🚧  
 (DEBUG)  
 
