@@ -478,9 +478,9 @@ Se dibuja una **línea vertical** en la **columna 0** (columna izquierda). Se ut
 
 Este es el **circuito en Icestudio**:
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-36-Ej-17-cto.png)  
 
-Esta es la señal de vídeo que se genera, junto con los valores de los rásteres:
+Esta es la **señal de vídeo** que se genera, junto con los valores de los rásteres:
 
 ![]()  
 
