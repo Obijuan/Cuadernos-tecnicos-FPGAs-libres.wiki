@@ -542,6 +542,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 # Matriz de 3x3 LEDs
 
+El **conexionado** de la **matriz de 3x3** LEDs es como el mostrado en esta figura
+
 🚧 TODO 🚧  
 (DEBUG)  
 
@@ -550,10 +552,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
   * Un led rotando
   * Una barra rotando
   * Pensar otras!
-* Sprite moviendose pixel a pixel fuera de pantalla
-* Videojuego! (Tal vez sea de demasiado alto nivel)
-  * Pixel saltando cosas que llegan
-  * Laberinto!!
 
 # Matriz de 4x4 LEDs
 
