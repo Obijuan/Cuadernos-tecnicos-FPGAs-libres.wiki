@@ -568,7 +568,7 @@ Y este es el **resultado**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-05-Ej-21-resultado.png)  
 
-## Ejemplo 22: Raster lento
+## Ejemplo 22: Recorrido lento de la matriz 3x3  
 
 🚧 TODO 🚧  
 (DEBUG)  
