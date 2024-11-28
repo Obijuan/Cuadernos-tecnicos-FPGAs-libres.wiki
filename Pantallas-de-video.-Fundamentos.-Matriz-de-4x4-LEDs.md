@@ -516,6 +516,16 @@ Para tener un cursor necesitamos **almacenar** sus posiciones **x** e **y** en r
 
 ### Ejemplo 19: Cursor fijo movido con teclas
 
+Este circuito muestra un **cursor fijo** en la **posición (0,0)** inicialmente. Con la tecla `SW1` se desplaza hacia la derecha, volviendo a la izquierda cuando se llega al final. Con el botón `SW2` se mueve verticalmente hacia abajo, volviendo de nuevo a la fila 0 cuando se llega al final
+
+Este es el **circuito en Icestudio**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-42-Ej-19-cto.png)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
+
 🚧 TODO 🚧  
 (DEBUG)  
 
