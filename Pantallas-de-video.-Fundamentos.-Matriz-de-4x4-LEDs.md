@@ -501,7 +501,7 @@ Esta es la **señal de vídeo** que se genera, junto con los valores de los rás
 
 Este es el **resultado** en la pantalla
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-41-Ej-18-resultado.png)  
 
 🚧 TODO 🚧  
 (DEBUG)  
