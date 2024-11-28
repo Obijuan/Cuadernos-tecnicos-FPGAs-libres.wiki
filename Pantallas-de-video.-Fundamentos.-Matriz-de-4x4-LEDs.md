@@ -537,14 +537,12 @@ Este es el **circuito en Icestudio**:
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
-
-🚧 TODO 🚧  
-(DEBUG)  
+[![Click to see the youtube video](http://img.youtube.com/vi/luWU1KrbXkI/0.jpg)](https://www.youtube.com/watch?v=luWU1KrbXkI) 
 
 # Matriz de 3x3 LEDs
 
-🚧 TODO 🚧
+🚧 TODO 🚧  
+(DEBUG)  
 
 * Circuito de animacion 2x2 en matriz 3x3
 * Animaciones 3x3 
