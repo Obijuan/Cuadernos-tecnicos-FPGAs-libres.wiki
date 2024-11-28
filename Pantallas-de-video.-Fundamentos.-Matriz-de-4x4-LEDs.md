@@ -482,7 +482,7 @@ Este es el **circuito en Icestudio**:
 
 Esta es la **señal de vídeo** que se genera, junto con los valores de los rásteres:
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-37-Ej-17-video.svg)  
 
 El resultado es que se encienden los **dos LEDs** de la **columna 0**  
 
