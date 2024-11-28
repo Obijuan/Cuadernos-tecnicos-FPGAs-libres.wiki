@@ -35,6 +35,7 @@
   * [Generación directa de vídeo](#generaci%C3%B3n-directa-de-v%C3%ADdeo)   
     * [Ejemplo 16: Línea horizontal](#ejemplo-16-l%C3%ADnea-horizontal)  
     * [Ejemplo 17: Línea vertical](#ejemplo-17-l%C3%ADnea-vertical)  
+    * [Ejemplo 18: Línea diagonal](#ejemplo-18-l%C3%ADnea-diagonal)  
 
 # Introducción
 
