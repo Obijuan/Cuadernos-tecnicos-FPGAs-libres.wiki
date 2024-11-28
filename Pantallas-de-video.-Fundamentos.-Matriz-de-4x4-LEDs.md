@@ -570,6 +570,20 @@ Y este es el **resultado**:
 
 ## Ejemplo 22: Recorrido lento de la matriz 3x3  
 
+El **raster** recorre la **matriz completa**, a velocidad lenta (2Hz). Empieza barriendo de izquierda a derecha la fila 0, luego pasa a la fila 1, luego a la fila 2 y vuelve a comenzar. El ráster Y se incrementa cuando el ráster X vuelve al comienzo, lo que ocurre cuando se activa la señal `endx` y llega el siguiente tick del corazón de 2 Hz
+
+En esta **animación** se muestra el funcionamiento
+
+![]()  
+
+Este es el **circuito** en Icestudio
+
+![]()  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=) 
+
 🚧 TODO 🚧  
 (DEBUG)  
 
