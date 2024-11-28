@@ -512,19 +512,15 @@ El cursor **se genera directamente** en la señal de vídeo. No está almacenado
 
 Para tener un cursor necesitamos **almacenar** sus posiciones **x** e **y** en registros. Estas posiciones se comparan con las del **ráster**. Si la **posición (x,y)** del ráster es **igual** a la **posición (xc,yc)** del cursor, el pixel en cuestión contiene el cursor (y por tanto se pone a uno o se hace parpadear)
 
+### Ejemplo 19: Cursor fijo movido con teclas
+
 🚧 TODO 🚧  
 (DEBUG)  
 
-# TODO
+### Ejemplo 20: Cursor parpadeante movido con teclas  
 
-🚧 TODO 🚧
+🚧 TODO 🚧  
 (DEBUG)  
-
-
-* Cursor
-  - Normal
-  - Parpadeante
-* Movimiento del cursor con teclas
 
 # Matriz de 3x3 LEDs
 
