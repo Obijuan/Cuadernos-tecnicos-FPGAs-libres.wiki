@@ -544,6 +544,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 El **conexionado** de la **matriz de 3x3** LEDs es como el mostrado en esta figura
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-01-esquema.svg)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
