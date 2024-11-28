@@ -546,6 +546,10 @@ El **conexionado** de la **matriz de 3x3** LEDs es como el mostrado en esta figu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-01-esquema.svg)  
 
+Este es un **prototipo** de la **matriz de 3x3 LEDs** (rojos) que se conecta directamente a la **placa Alhambra-II**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-02-montaje.svg)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
