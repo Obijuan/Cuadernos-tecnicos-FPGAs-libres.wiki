@@ -578,7 +578,7 @@ En esta **animación** se muestra el funcionamiento
 
 Este es el **circuito** en Icestudio
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-07-Ej-22-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
