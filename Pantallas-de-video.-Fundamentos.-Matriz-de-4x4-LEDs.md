@@ -590,11 +590,11 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 La siguiente prueba es usar un ráster a su **máxima velocidad** para recorrer la matriz **encendiendo todos los LEDs**. Es decir, que se le envía la **señal de vídeo constante** `1`. La **implementación** del ráster, junto con sus señales de sincronización, lo hacemos en el **componente Refresh 3x3**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-08-Ej-23-refresh.png)  
 
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Implementación del refresh 3x3
 * (Nota: Guardar el refresh 3x3 en la colecciń iceLEDs)  
 * Circuito en Icestudio
 * Foto del resultado del lamp-test
