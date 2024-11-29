@@ -592,10 +592,11 @@ La siguiente prueba es usar un ráster a su **máxima velocidad** para recorrer 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-08-Ej-23-refresh.png)  
 
+Este es el **circuito en Icestudio**:
+
 🚧 TODO 🚧  
 (DEBUG)  
 
-* (Nota: Guardar el refresh 3x3 en la colecciń iceLEDs)  
 * Circuito en Icestudio
 * Foto del resultado del lamp-test
 
