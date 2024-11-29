@@ -42,6 +42,7 @@
 * [Matriz de 3x3 LEDs](#matriz-de-3x3-leds)  
   * [Ejemplo 21: Encendido del LED(0,0)](#ejemplo-21-encendido-del-led00)  
   * [Ejemplo 22: Recorrido lento de la matriz 3x3](#ejemplo-22-recorrido-lento-de-la-matriz-3x3)  
+  * [Ejemplo 23: Lamp-Test: Encendido de todos los LEDs](#ejemplo-23-lamp-test-encendido-de-todos-los-leds)  
 
 
 # Introducción
