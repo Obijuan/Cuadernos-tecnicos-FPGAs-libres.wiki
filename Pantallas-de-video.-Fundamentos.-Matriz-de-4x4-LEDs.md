@@ -588,10 +588,16 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Ejemplo 23: Lamp-test: Encendido de todos los LEDs
 
+La siguiente prueba es usar un ráster a su **máxima velocidad** para recorrer la matriz **encendiendo todos los LEDs**. Es decir, que se le envía la **señal de vídeo constante** `1`. La **implementación** del ráster, junto con sus señales de sincronización, lo hacemos en el **componente Refresh 3x3**:
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Ejemplo: Lamp-test, usando el componente refresh
+* Implementación del refresh 3x3
+* (Nota: Guardar el refresh 3x3 en la colecciń iceLEDs)  
+* Circuito en Icestudio
+* Foto del resultado del lamp-test
 
 ## Ejemplo 24: Dibujo de un sprite 3x3 desde ROM
 * Ejemplo: Mostrando un sprite desde ROM
