@@ -592,13 +592,22 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 (DEBUG)  
 
 * Ejemplo: Lamp-test, usando el componente refresh
+
+## Ejemplo 24: Dibujo de un sprite 3x3 desde ROM
 * Ejemplo: Mostrando un sprite desde ROM
+
+## Ejemplo 25: Sprites animados
 * Ejemplo: Mostrando una animación
-* Ejemplo: Movimiento de un sprite 2x2 en el display 3x3 (Evaluar)  
+
 * Animaciones 3x3 
   * Un led rotando
   * Una barra rotando
   * Pensar otras!
+
+## Ejemplo 26: Movimiento de un sprite 2x2 en display 3x3  
+* Ejemplo: Movimiento de un sprite 2x2 en el display 3x3 (Evaluar)  
+
+
 
 # Matriz de 4x4 LEDs
 
