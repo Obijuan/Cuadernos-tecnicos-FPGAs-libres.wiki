@@ -43,6 +43,7 @@
   * [Ejemplo 21: Encendido del LED(0,0)](#ejemplo-21-encendido-del-led00)  
   * [Ejemplo 22: Recorrido lento de la matriz 3x3](#ejemplo-22-recorrido-lento-de-la-matriz-3x3)  
   * [Ejemplo 23: Lamp-Test: Encendido de todos los LEDs](#ejemplo-23-lamp-test-encendido-de-todos-los-leds)  
+  * [Ejemplo 24: Dibujo de un sprite 3x3 desde memoria ROM](#ejemplo-24-dibujo-de-un-sprite-3x3-desde-rom)  
 
 
 # Introducción
