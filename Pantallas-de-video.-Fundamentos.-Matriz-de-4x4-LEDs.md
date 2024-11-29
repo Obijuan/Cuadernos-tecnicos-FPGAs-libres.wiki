@@ -594,6 +594,10 @@ La siguiente prueba es usar un ráster a su **máxima velocidad** para recorrer 
 
 Este es el **circuito en Icestudio**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-09-Ej-23-cto.png)  
+
+Y este es el resultado:  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
