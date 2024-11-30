@@ -616,6 +616,8 @@ En el caso de **otros ejemplos** la señal de vídeo alterna entre `0` y `1`, se
 
 ## Ejemplo 24: Dibujo de un sprite 3x3 desde ROM
 
+Vamos a dibujar un **sprite** de 3x3, del mismo tamaño que la pantalla. Utilizamos una **memoria ROM de 3x3** (unaria). En cada dirección está almacenada una fila del sprite, que se lee con el **ráster y**.  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
