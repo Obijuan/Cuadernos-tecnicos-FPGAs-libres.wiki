@@ -604,6 +604,8 @@ Y este es el resultado:
 
 ## Señal de vídeo  
 
+La **señal de vídeo** para la matriz 3x3 lleva la información del estado de cada uno de los 9 píxeles, en serie. La **señal hsync** indica el final de una fila, y se **repite** cada 3 píxeles. La **señal vsync** indica el final del frame, y que en el siguiente ciclo comienza uno nuevo. Se **repite** cada 9 píxeles
+
 🚧 TODO 🚧  
 (DEBUG)  
 
