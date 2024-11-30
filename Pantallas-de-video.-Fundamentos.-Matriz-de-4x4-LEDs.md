@@ -646,7 +646,15 @@ Esta es la **señal de vídeo** que se genera en el ejemplo, que transporta los 
 
 El sprite está almacenado en la memoria ROM 3x3:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-17-Ej-24-rom-3x3.png)  
 
+Este es el **contenido de la memoria** en formato **texto** para poder hacer un copy & paste
+
+```
+010 //-- Cruz
+111
+010
+```
 
 🚧 TODO 🚧  
 (DEBUG)  
