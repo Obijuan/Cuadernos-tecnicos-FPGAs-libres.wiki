@@ -630,6 +630,8 @@ El sprite que se muestra es **una cruz**. Está almacenada línea a línea en un
 
 Este es el **resultado** al sintetizar y cargar el circuito en la **Alhambra-II**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-15-Ej-24-result.png)  
+
 (Dibujo)  
 
 🚧 TODO 🚧  
