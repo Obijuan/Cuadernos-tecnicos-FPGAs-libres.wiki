@@ -601,6 +601,11 @@ Y este es el resultado:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-10-Ej-23-result.png)  
 
+## Señal de vídeo  
+
+🚧 TODO 🚧  
+(DEBUG)  
+
 ## Ejemplo 24: Dibujo de un sprite 3x3 desde ROM
 
 🚧 TODO 🚧  
