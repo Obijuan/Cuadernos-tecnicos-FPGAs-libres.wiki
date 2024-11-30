@@ -640,6 +640,10 @@ El sprite es esta **cruz**:
 ⚫🔴⚫
 ```
 
+Esta es la **señal de vídeo** que se genera en el ejemplo, que transporta los bits del sprite para ser visualizados en el display
+
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
