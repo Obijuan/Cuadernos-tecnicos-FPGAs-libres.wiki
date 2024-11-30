@@ -45,6 +45,7 @@
   * [Ejemplo 23: Lamp-Test: Encendido de todos los LEDs](#ejemplo-23-lamp-test-encendido-de-todos-los-leds)  
   * [Señal de vídeo](#se%C3%B1al-de-v%C3%ADdeo)  
   * [Ejemplo 24: Dibujo de un sprite 3x3 desde memoria ROM](#ejemplo-24-dibujo-de-un-sprite-3x3-desde-rom)  
+  * [Ejemplo 25: Ejemplos de sprites 3x3 para guardar en la memoria ROM](#ejemplo-25-ejemplos-de-sprites-3x3-para-guardar-en-la-memoria-rom)  
 
 
 # Introducción
