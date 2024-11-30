@@ -612,7 +612,7 @@ En el caso del ejemplo del **Lamp Test**, la señal de vídeo está a `1` para t
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-12-video-lamp-test.svg)  
 
-En el caso de **otros ejemplos** la señal de vídeo alterna entre `0`s y `1`s, según el valor de cada pixel de la pantalla
+En el caso de **otros ejemplos** la señal de vídeo alterna entre `0` y `1`, según el valor de cada pixel de la pantalla
 
 ## Ejemplo 24: Dibujo de un sprite 3x3 desde ROM
 
