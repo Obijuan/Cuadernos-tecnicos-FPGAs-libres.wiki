@@ -610,10 +610,9 @@ La **señal de vídeo** para la matriz 3x3 lleva la información del estado de c
 
 En el caso del ejemplo del **Lamp Test**, la señal de vídeo está a `1` para todos los píxeles. La velocidad del reloj (pixel clock) es de **12Mhz**
 
-(Dibujo señal video del lamp-test)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-11-video.svg)  
 
-🚧 TODO 🚧  
-(DEBUG)  
+En el caso de **otros ejemplos** la señal de vídeo alterna entre `0`s y `1`s, según el valor de cada pixel de la pantalla
 
 ## Ejemplo 24: Dibujo de un sprite 3x3 desde ROM
 
