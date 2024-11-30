@@ -656,11 +656,15 @@ Este es el **contenido de la memoria** en formato **texto** para poder hacer un 
 010
 ```
 
+## Ejemplo 25: Ejemplos de sprites 3x3 para guardar en la memoria ROM
+
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
 
-## Ejemplo 25: Sprites animados
+## Ejemplo 26: Sprites animados
 * Ejemplo: Mostrando una animación
 
 * Animaciones 3x3 
