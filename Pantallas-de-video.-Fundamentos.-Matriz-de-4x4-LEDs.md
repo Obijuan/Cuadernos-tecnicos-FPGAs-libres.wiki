@@ -642,6 +642,10 @@ El sprite es esta **cruz**:
 
 Esta es la **señal de vídeo** que se genera en el ejemplo, que transporta los bits del sprite para ser visualizados en el display
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-16-Ej-24-video.svg)  
+
+El sprite está almacenado en la memoria ROM 3x3:
+
 
 
 🚧 TODO 🚧  
