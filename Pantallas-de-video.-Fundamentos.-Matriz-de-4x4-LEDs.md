@@ -675,6 +675,24 @@ En esta imagen se muestran algunos de los sprites en la pantalla 3x3
 
 ## Ejemplo 26: Secuencia manual de 2 Sprites
 
+Para mostrar 2 sprites diferentes en la pantalla, uno cada vez, utilizamos una **memoria ROM 2x3x3**, que contiene **2 bloques** de **3x3 bits**: El bloque 0 y el bloque 1. Por ello la memoria tiene 2 entradas: una para especificar el **bloque** y otro para indicar **la fila** dentro del bloque
+
+Esta es la **implementación** de la memoria **ROM 2x3x3**:
+
+* Dibujo
+
+
+En este ejemplo se selecciona entre estos dos sprites con el pulsador `SW1`
+
+```
+Sprite 0    Sprite 1
+🔴🔴🔴     ⚫🔴⚫
+🔴⚫🔴     ⚫🔴⚫
+🔴🔴🔴     ⚫🔴⚫
+```
+
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
