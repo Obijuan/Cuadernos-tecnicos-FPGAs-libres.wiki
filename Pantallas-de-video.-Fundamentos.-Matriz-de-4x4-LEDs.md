@@ -696,15 +696,12 @@ Este es el **circuito** en Icestudio:
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+[![Click to see the youtube video](http://img.youtube.com/vi/hoMNDOH1Cp0/0.jpg)](https://www.youtube.com/watch?v=hoMNDOH1Cp0)   
+
+### Ejemplo 27: Animación de dos sprites: Trampa
 
 🚧 TODO 🚧  
 (DEBUG)  
-
-
-
-### Ejemplo 27: Animación
-* Ejemplo: Mostrando una animación
 
 * Animaciones 3x3 
   * Un led rotando
