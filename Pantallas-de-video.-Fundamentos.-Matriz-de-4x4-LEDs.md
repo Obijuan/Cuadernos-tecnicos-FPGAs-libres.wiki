@@ -679,19 +679,20 @@ Para mostrar 2 sprites diferentes en la pantalla, uno cada vez, utilizamos una *
 
 Esta es la **implementación** de la memoria **ROM 2x3x3**:
 
-* Dibujo
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-21-Ej-26-rom.png)  
 
-
-En este ejemplo se selecciona entre estos dos sprites con el pulsador `SW1`
+En este ejemplo se selecciona entre estos **dos sprites** con el pulsador `SW1`, correspondientes a los dígitos 0 y 1:
 
 ```
-Sprite 0    Sprite 1
+Sprite 0  Sprite 1
 🔴🔴🔴     ⚫🔴⚫
 🔴⚫🔴     ⚫🔴⚫
 🔴🔴🔴     ⚫🔴⚫
 ```
 
+Este es el **circuito** en Icestudio:  
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-22-Ej-26-cto.png)  
 
 🚧 TODO 🚧  
 (DEBUG)  
