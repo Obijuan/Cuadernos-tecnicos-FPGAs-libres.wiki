@@ -617,7 +617,15 @@ En el caso de **otros ejemplos** la señal de vídeo alterna entre `0` y `1`, se
 
 ## Ejemplo 24: Dibujo de un sprite 3x3 desde ROM
 
-Vamos a dibujar un **sprite** de 3x3, del mismo tamaño que la pantalla. Utilizamos una **memoria ROM de 3x3** (unaria). En cada dirección está almacenada una **fila** del sprite, que se lee con el **ráster y**.  Las direcciones son **0**, **1** y **2**, correspondientes a cada una de las filas de mismo número. Aunque las direcciones están en unario one-hot: **100**, **010** y **001**
+Vamos a dibujar un **sprite** de 3x3, del mismo tamaño que la pantalla. El sprite es esta **cruz**:
+
+```
+⚫🔴⚫
+🔴🔴🔴
+⚫🔴⚫
+```
+
+Utilizamos una **memoria ROM de 3x3** (unaria). En cada dirección está almacenada una **fila** del sprite, que se lee con el **ráster y**.  Las direcciones son **0**, **1** y **2**, correspondientes a cada una de las filas de mismo número. Aunque las direcciones están en unario one-hot: **100**, **010** y **001**
 
 En cada dirección se almacena una fila (3 píxeles), que luego se serializa con un **multplexor 3-1**, para generar la señal de vídeo que se muestra en la pantalla mediante **refresco**
 
@@ -632,14 +640,6 @@ El sprite que se muestra es **una cruz**. Está almacenada línea a línea en un
 Este es el **resultado** al sintetizar y cargar el circuito en la **Alhambra-II**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-15-Ej-24-result.png)  
-
-El sprite es esta **cruz**:
-
-```
-⚫🔴⚫
-🔴🔴🔴
-⚫🔴⚫
-```
 
 Esta es la **señal de vídeo** que se genera en el ejemplo, que transporta los bits del sprite para ser visualizados en el display
 
