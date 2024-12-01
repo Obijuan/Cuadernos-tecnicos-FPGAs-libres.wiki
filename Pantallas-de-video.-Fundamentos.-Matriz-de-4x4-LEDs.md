@@ -46,6 +46,7 @@
   * [Señal de vídeo](#se%C3%B1al-de-v%C3%ADdeo)  
   * [Ejemplo 24: Dibujo de un sprite 3x3 desde memoria ROM](#ejemplo-24-dibujo-de-un-sprite-3x3-desde-rom)  
   * [Ejemplo 25: Ejemplos de sprites 3x3 para guardar en la memoria ROM](#ejemplo-25-ejemplos-de-sprites-3x3-para-guardar-en-la-memoria-rom)  
+  * [Ejemplo 26: Secuencia manual de 2 sprites](#ejemplo-26-secuencia-manual-de-2-sprites)  
 
 
 # Introducción
