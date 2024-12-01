@@ -699,6 +699,18 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/hoMNDOH1Cp0/0.jpg)](https://www.youtube.com/watch?v=hoMNDOH1Cp0)   
 
+Este es el contenido de la memoria ROM:
+
+```
+111 // Sprite 0
+101
+111
+0 //-- sin usar
+010 // Sprite 1
+010
+010
+```
+
 ### Ejemplo 27: Animación de dos sprites: Trampa
 
 🚧 TODO 🚧  
