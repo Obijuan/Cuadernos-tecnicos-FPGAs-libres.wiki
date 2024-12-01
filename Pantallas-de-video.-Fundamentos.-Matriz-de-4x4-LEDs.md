@@ -668,7 +668,9 @@ En este circuito de Icestudio lo que se guardan son los **contenidos** de las **
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-19-Ej-25-cto.png)  
 
+En esta imagen se muestran algunos de los sprites en la pantalla 3x3
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-20-Ej-25-result.svg)  
 
 🚧 TODO 🚧  
 (DEBUG)  
