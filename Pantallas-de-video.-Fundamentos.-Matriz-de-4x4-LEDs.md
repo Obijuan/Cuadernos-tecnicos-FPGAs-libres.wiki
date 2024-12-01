@@ -713,6 +713,19 @@ Este es el contenido de la memoria ROM:
 
 ### Ejemplo 27: Animación de dos sprites: Trampa
 
+Para crear una animación automática basta con sustituir el pulsador por un **corazón**, para alternar periódicamente entre un sprite y otro. En este ejemplo se anima **una trampa** de un videojuego, constituida por estos **dos sprites**
+
+```
+Sprite 0    Sprite 1
+🔴🔴🔴     ⚫⚫⚫
+⚫🔴⚫     ⚫⚫⚫
+⚫🔴⚫     🔴🔴🔴
+```
+
+Este es **el circuito** en Icestudio:
+
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
