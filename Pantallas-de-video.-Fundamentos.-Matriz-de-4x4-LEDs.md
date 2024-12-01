@@ -664,6 +664,10 @@ Este es el **contenido de la memoria** en formato **texto** para poder hacer un 
 
 ## Ejemplo 25: Ejemplos de sprites 3x3 para guardar en la memoria ROM
 
+En este circuito de Icestudio lo que se guardan son los **contenidos** de las **memorias ROM 3x3** con diferentes sprites. Para utilizarlas hay que copiarlas y pegarlas en el ejemplo 24
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-19-Ej-25-cto.png)  
+
 
 
 🚧 TODO 🚧  
