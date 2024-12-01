@@ -672,11 +672,14 @@ En esta imagen se muestran algunos de los sprites en la pantalla 3x3
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-20-Ej-25-result.svg)  
 
+## Ejemplo 26: Secuencia manual de 2 Sprites
+
 🚧 TODO 🚧  
 (DEBUG)  
 
 
-## Ejemplo 26: Sprites animados
+
+### Ejemplo 27: Animación
 * Ejemplo: Mostrando una animación
 
 * Animaciones 3x3 
