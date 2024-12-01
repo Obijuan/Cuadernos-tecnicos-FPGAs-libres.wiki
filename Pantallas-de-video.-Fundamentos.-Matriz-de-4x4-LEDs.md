@@ -726,6 +726,22 @@ Este es **el circuito** en Icestudio:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-23-Ej-27-cto.png)  
 
+Este es el **contenido** de la memoria ROM:
+
+```
+111 // Sprite 0
+010
+010
+0 //-- sin usar
+000 // Sprite 1
+000
+111
+```
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+
 🚧 TODO 🚧  
 (DEBUG)  
 
