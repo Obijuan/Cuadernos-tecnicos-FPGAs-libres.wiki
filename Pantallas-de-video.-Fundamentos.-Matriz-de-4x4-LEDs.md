@@ -745,6 +745,21 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 28: Animación de cuatro sprites: Barra rotatoria
 
+Para generar animaciones de **4 sprites** necesitamos una memoria **ROM de 4x3x3**. En este ejemplo se muestra la **rotación** de una barra de 3 LEDs. Estos son los **sprites**
+
+```
+Sprite 0  Sprite 1  Sprite 2 Sprite 3
+⚫⚫⚫   🔴⚫⚫   ⚫🔴⚫   ⚫⚫🔴
+🔴🔴🔴   ⚫🔴⚫   ⚫🔴⚫   ⚫🔴⚫
+⚫⚫⚫   ⚫⚫🔴   ⚫🔴⚫   🔴⚫⚫
+```
+
+Este es el **circuito en Icestudio**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-24-Ej-28-cto.png)  
+
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
