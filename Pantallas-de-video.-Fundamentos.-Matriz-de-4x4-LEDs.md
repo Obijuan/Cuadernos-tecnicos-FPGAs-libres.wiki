@@ -743,7 +743,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/NTIhKm9JyQg/0.jpg)](https://www.youtube.com/watch?v=NTIhKm9JyQg)   
 
-### Ejemplo 28: Animación de cuatro sprites: pixel rotando
+### Ejemplo 28: Animación de cuatro sprites: Barra rotatoria
 
 🚧 TODO 🚧  
 (DEBUG)  
