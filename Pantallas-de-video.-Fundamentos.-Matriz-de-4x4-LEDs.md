@@ -49,6 +49,7 @@
   * [Ejemplo 26: Secuencia manual de 2 sprites](#ejemplo-26-secuencia-manual-de-2-sprites)  
   * [Ejemplo 27: Animación de dos sprites: trampa](#ejemplo-27-animaci%C3%B3n-de-dos-sprites-trampa)  
   * [Ejemplo 28: Animación de cuatro sprites: Pixel rotando](#ejemplo-28-animaci%C3%B3n-de-cuatro-sprites-barra-rotatoria)  
+  * [Ejemplo 29: Más animaciones](#ejemplo-29-m%C3%A1s-animaciones)  
 
 
 # Introducción
