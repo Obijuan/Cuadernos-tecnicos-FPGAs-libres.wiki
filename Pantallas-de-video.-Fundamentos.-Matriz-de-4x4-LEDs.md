@@ -751,18 +751,35 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 * Animaciones 3x3 
   * Un led rotando
   * Una barra rotando
-  * Pensar otras!
+  * pixel arriba-abajo
 
-## Ejemplo 26: Movimiento de un sprite 2x2 en display 3x3  
-* Ejemplo: Movimiento de un sprite 2x2 en el display 3x3 (Evaluar)  
-
-
+* Sprites y Fotogramas: Hacer animaciones que tienen más fotogramas que sprites. La animación queda definida por una rom que contiene el código del sprite, y se recorre a velocidad fija. Ej. Una animación de 2 sprites podríar ser así: 0,0,1... (Dos fotogramas para el sprite 0 y uno para el 1)
+* Movimiento de sprites. En este caso, como la pantalla es 3x3, por ella podemos mover un sprite de 2x2 (es el sprite bidimensional mínimo): Ej. Mover un pixe gordo 2x2 (4 leds encendidos) por la pantalla 3x3, mediante pulsadores o automáticamente
+* Generación directa de video:
+  * Linea horizontal
+  * Linea vertical
+  * Líneas diagonales
+* Cursor en pantalla 3x3
 
 # Matriz de 4x4 LEDs
 
 🚧 TODO 🚧
 
-* Aplicaciones!
+* Diagrama de conexionado 4x4
+* Construir el prototipo (documentar?)
+* Pinout
+* Encener un pixel
+* Recorrido lento de la pantalla (raster lento)
+* Componente refresh 4x4
+* Mostrar sprite 4x4
+* Animación sprite 4x4
+* Movimiento de sprites 2x2 en pantalla 4x4
+* Generación directa de video
+* Cursor
+* Aplicaciones??
+
+
+
 
 
 
