@@ -758,14 +758,36 @@ Este es el **circuito en Icestudio**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-24-Ej-28-cto.png)  
 
+Este es el contenido de la memoria ROM, en formato texto:
 
+```
+000 // Sprite 0
+111
+000
+0   //--------
+100 // Sprite 1
+010
+001
+0   //----------
+010 // Sprite 2
+010
+010 
+0   //----------
+001 // Sprite 3
+010
+100
+0
+```
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
 
 🚧 TODO 🚧  
 (DEBUG)  
 
 * Animaciones 3x3 
   * Un led rotando
-  * Una barra rotando
   * pixel arriba-abajo
 
 * Sprites y Fotogramas: Hacer animaciones que tienen más fotogramas que sprites. La animación queda definida por una rom que contiene el código del sprite, y se recorre a velocidad fija. Ej. Una animación de 2 sprites podríar ser así: 0,0,1... (Dos fotogramas para el sprite 0 y uno para el 1)
