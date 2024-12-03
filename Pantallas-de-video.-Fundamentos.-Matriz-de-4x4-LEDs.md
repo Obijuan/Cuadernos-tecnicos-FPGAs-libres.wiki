@@ -826,6 +826,10 @@ Sprite 0  Sprite 1  Sprite 2  Sprite 3
 
 ## Sprites y Fotogramas
 
+Las **animaciones** las dividimos en sus dos componentes: **Sprites** y **fotogramas**. Los sprites son los elementos visuales y los **fotogramas** indican qué se visualiza en cada instante
+
+Así por ejemplo, si queremos animar una **Trampa** de un videojuego....
+
 
 🚧 TODO 🚧  
 (DEBUG)  
