@@ -842,22 +842,37 @@ Estos sprites los almacenamos en una **ROM**
 Para hacer la animación completa usamos **8 fotogramas**: 4 con la trampa arriba (Sprite 0), uno en medio (Sprite 1), dos abajo (Sprite 2) y uno en medio:
 
 ```
-  0          1         2         3          4         5          6         7
-🔴🔴🔴    🔴🔴🔴    🔴🔴🔴    🔴🔴🔴    ⚫⚫⚫    ⚫⚫⚫     ⚫⚫⚫    ⚫⚫⚫
-⚫🔴⚫    ⚫🔴⚫    ⚫🔴⚫    ⚫🔴⚫    🔴🔴🔴    ⚫⚫⚫     ⚫⚫⚫    🔴🔴🔴
-⚫🔴⚫    ⚫🔴⚫    ⚫🔴⚫    ⚫🔴⚫    ⚫🔴⚫    🔴🔴🔴     🔴🔴🔴    ⚫🔴⚫
-Sprite 0  Sprite 0   Sprite 0  Sprite 0  Sprite 1  Sprite 2   Sprite 2   Sprite 1
+  0         1         2         3         4         5          6         7
+🔴🔴🔴     🔴🔴🔴     🔴🔴🔴     🔴🔴🔴     ⚫⚫⚫     ⚫⚫⚫      ⚫⚫⚫     ⚫⚫⚫
+⚫🔴⚫     ⚫🔴⚫     ⚫🔴⚫     ⚫🔴⚫     🔴🔴🔴     ⚫⚫⚫      ⚫⚫⚫     🔴🔴🔴
+⚫🔴⚫     ⚫🔴⚫     ⚫🔴⚫     ⚫🔴⚫     ⚫🔴⚫     🔴🔴🔴      🔴🔴🔴     ⚫🔴⚫
+Sprite 0  Sprite 0  Sprite 0  Sprite 0  Sprite 1  Sprite 2   Sprite 2  Sprite 1
 ```
 
+En otra ROM almacenamos la **animación**, definida como una secuencia de fotogramas. Cada dirección es el número de fotograma y su contenido es el número de sprite. Así, la ROM que define esta animación es como la siguiente:
 
+| Direccion |  0  |  1  |  2  |  3  |  4  |  5  |  6  | 7 |
+|-----------|-----|-----|-----|-----|-----|-----|-----|---|
+| Nº sprite |  0  |  0  |  0  |  0  |  1  |  2  |  2  | 1 |
 
-* Sprites
+De esta forma podemos crear **animaciones más largas** y **complejas**, consumiendo menos espacio
 
+### Ejemplo 30: Animación de ocho fotogramas: trampa
+
+Este es el circuito que implementa la **animación de la trampa**, con las **dos memorias ROM**, una para los números de los fotogramas y otra con los bits de los sprites
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-26-Ej-30-cto.png)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
+## Movimiento de un sprite 2x2
 
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Sprites y Fotogramas: Hacer animaciones que tienen más fotogramas que sprites. La animación queda definida por una rom que contiene el código del sprite, y se recorre a velocidad fija. Ej. Una animación de 2 sprites podríar ser así: 0,0,1... (Dos fotogramas para el sprite 0 y uno para el 1)
+
 * Movimiento de sprites. En este caso, como la pantalla es 3x3, por ella podemos mover un sprite de 2x2 (es el sprite bidimensional mínimo): Ej. Mover un pixe gordo 2x2 (4 leds encendidos) por la pantalla 3x3, mediante pulsadores o automáticamente
 * Generación directa de video:
   * Linea horizontal
