@@ -866,7 +866,7 @@ Este es el circuito que implementa la **animación de la trampa**, con las **dos
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/4kBhBq3pag0/0.jpg)](https://www.youtube.com/watch?v=4kBhBq3pag0)  
 
 ## Movimiento de un sprite 2x2
 
