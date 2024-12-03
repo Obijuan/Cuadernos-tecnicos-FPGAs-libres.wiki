@@ -810,7 +810,8 @@ Sprite 0  Sprite 1  Sprite 2 Sprite 3
 ⚫🔴⚫   ⚫⚫⚫   ⚫⚫⚫   ⚫⚫⚫
 ```
 
-(Video)  
+[![Click to see the youtube video](http://img.youtube.com/vi/yfGW1TH8tPU/0.jpg)](https://www.youtube.com/watch?v=yfGW1TH8tPU)  
+
 
 * Trampa. Dibujo sprites. Vídeo!
 
