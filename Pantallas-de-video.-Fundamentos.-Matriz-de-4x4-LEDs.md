@@ -799,7 +799,7 @@ Sprite 0    Sprite 1   Sprite 2   Sprite 3
 ⚫⚫⚫     ⚫⚫⚫     ⚫⚫⚫     ⚫🔴⚫
 ```
 
-![](https://www.youtube.com/watch?v=4h5ZRm15GoQ)  
+[![Click to see the youtube video](http://img.youtube.com/vi/4h5ZRm15GoQ/0.jpg)](https://www.youtube.com/watch?v=4h5ZRm15GoQ)  
 
 * **Animación 2**: Pixel rebotando arriba y abajo
 
