@@ -799,9 +799,19 @@ Sprite 0    Sprite 1   Sprite 2   Sprite 3
 ⚫⚫⚫     ⚫⚫⚫     ⚫⚫⚫     ⚫🔴⚫
 ```
 
+![](https://www.youtube.com/watch?v=4h5ZRm15GoQ)  
 
+* **Animación 2**: Pixel rebotando arriba y abajo
 
-* Pixel arriba-abajo. Dibujo sprites. Vídeo!
+```
+Sprite 0  Sprite 1  Sprite 2 Sprite 3
+⚫⚫⚫   ⚫⚫⚫   ⚫🔴⚫   ⚫⚫⚫
+⚫⚫⚫   ⚫🔴⚫   ⚫⚫⚫   ⚫🔴⚫
+⚫🔴⚫   ⚫⚫⚫   ⚫⚫⚫   ⚫⚫⚫
+```
+
+(Video)  
+
 * Trampa. Dibujo sprites. Vídeo!
 
 
