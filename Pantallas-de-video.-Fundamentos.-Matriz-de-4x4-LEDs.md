@@ -713,7 +713,7 @@ Este es el contenido de la memoria ROM:
 010
 ```
 
-### Ejemplo 27: Animación de dos sprites: Trampa
+## Ejemplo 27: Animación de dos sprites: Trampa
 
 Para crear una animación automática basta con sustituir el pulsador por un **corazón**, para alternar periódicamente entre un sprite y otro. En este ejemplo se anima **una trampa** de un videojuego, constituida por estos **dos sprites**
 
@@ -744,7 +744,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/NTIhKm9JyQg/0.jpg)](https://www.youtube.com/watch?v=NTIhKm9JyQg)   
 
-### Ejemplo 28: Animación de cuatro sprites: Barra rotatoria
+## Ejemplo 28: Animación de cuatro sprites: Barra rotatoria
 
 Para generar animaciones de **4 sprites** necesitamos una memoria **ROM de 4x3x3**. En este ejemplo se muestra la **rotación** de una barra de 3 LEDs. Estos son los **sprites**
 
@@ -784,7 +784,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/UWdS_PYgMbo/0.jpg)](https://www.youtube.com/watch?v=UWdS_PYgMbo)  
 
-### Ejemplo 29: Más animaciones
+## Ejemplo 29: Más animaciones
 
 En el **ejemplo 29** se han **recopilado** 3 animaciones más, formadas por **4 sprites**. Basta con hacer **copy & paste** del contenido de la memoria y llevarlo al **ejemplo 28**
 
@@ -821,15 +821,13 @@ Sprite 0  Sprite 1  Sprite 2  Sprite 3
 ⚫🔴⚫   ⚫🔴⚫    🔴🔴🔴   ⚫🔴⚫
 ```
 
-* Video
+[![Click to see the youtube video](http://img.youtube.com/vi/6PhK43Bo5bk/0.jpg)](https://www.youtube.com/watch?v=6PhK43Bo5bk)  
+
+## Sprites y Fotogramas
 
 
 🚧 TODO 🚧  
 (DEBUG)  
-
-* Animaciones 3x3 
-  * Un led rotando
-  * pixel arriba-abajo
 
 * Sprites y Fotogramas: Hacer animaciones que tienen más fotogramas que sprites. La animación queda definida por una rom que contiene el código del sprite, y se recorre a velocidad fija. Ej. Una animación de 2 sprites podríar ser así: 0,0,1... (Dos fotogramas para el sprite 0 y uno para el 1)
 * Movimiento de sprites. En este caso, como la pantalla es 3x3, por ella podemos mover un sprite de 2x2 (es el sprite bidimensional mínimo): Ej. Mover un pixe gordo 2x2 (4 leds encendidos) por la pantalla 3x3, mediante pulsadores o automáticamente
