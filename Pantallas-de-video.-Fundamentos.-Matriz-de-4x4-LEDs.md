@@ -830,6 +830,27 @@ Las **animaciones** las dividimos en sus dos componentes: **Sprites** y **fotogr
 
 Así por ejemplo, si queremos animar una **Trampa** de un videojuego primero cremos los **sprites**. En nuestro caso necesitamos 3, que representan la trampa en la situación inicial de reposo, bajando y abajo del todo. Los llamamos sprites 0, 1 y 2:
 
+```
+prite 0  Sprite 1  Sprite 2 
+🔴🔴🔴    ⚫⚫⚫     ⚫⚫⚫  
+⚫🔴⚫    🔴🔴🔴     ⚫⚫⚫  
+⚫🔴⚫    ⚫🔴⚫     🔴🔴🔴  
+```
+
+Estos sprites los almacenamos en una **ROM**
+
+Para hacer la animación completa usamos **8 fotogramas**: 4 con la trampa arriba (Sprite 0), uno en medio (Sprite 1), dos abajo (Sprite 2) y uno en medio:
+
+```
+  0          1         2         3          4         5          6         7
+🔴🔴🔴    🔴🔴🔴    🔴🔴🔴    🔴🔴🔴    ⚫⚫⚫    ⚫⚫⚫     ⚫⚫⚫    ⚫⚫⚫
+⚫🔴⚫    ⚫🔴⚫    ⚫🔴⚫    ⚫🔴⚫    🔴🔴🔴    ⚫⚫⚫     ⚫⚫⚫    🔴🔴🔴
+⚫🔴⚫    ⚫🔴⚫    ⚫🔴⚫    ⚫🔴⚫    ⚫🔴⚫    🔴🔴🔴     🔴🔴🔴    ⚫🔴⚫
+Sprite 0  Sprite 0   Sprite 0  Sprite 0  Sprite 1  Sprite 2   Sprite 2   Sprite 1
+```
+
+
+
 * Sprites
 
 
