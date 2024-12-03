@@ -788,9 +788,19 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 En el **ejemplo 29** se han **recopilado** 3 animaciones más, formadas por **4 sprites**. Basta con hacer **copy & paste** del contenido de la memoria y llevarlo al **ejemplo 28**
 
-* Circuito 29
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-25-Ej-29-cto.png)  
 
-* Pixel rotando. Dibujo sprites. Vídeo!
+* **Animación 1**: Pixel rotando en sentido horario
+
+```
+Sprite 0    Sprite 1   Sprite 2   Sprite 3
+⚫⚫⚫     ⚫🔴⚫     ⚫⚫⚫     ⚫⚫⚫
+🔴⚫⚫     ⚫⚫⚫     ⚫⚫🔴     ⚫⚫⚫
+⚫⚫⚫     ⚫⚫⚫     ⚫⚫⚫     ⚫🔴⚫
+```
+
+
+
 * Pixel arriba-abajo. Dibujo sprites. Vídeo!
 * Trampa. Dibujo sprites. Vídeo!
 
