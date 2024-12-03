@@ -812,8 +812,16 @@ Sprite 0  Sprite 1  Sprite 2 Sprite 3
 
 [![Click to see the youtube video](http://img.youtube.com/vi/yfGW1TH8tPU/0.jpg)](https://www.youtube.com/watch?v=yfGW1TH8tPU)  
 
+* **Animación 3**: Trampa
 
-* Trampa. Dibujo sprites. Vídeo!
+```
+Sprite 0  Sprite 1  Sprite 2  Sprite 3
+🔴🔴🔴   ⚫⚫⚫    ⚫⚫⚫   ⚫⚫⚫
+⚫🔴⚫   🔴🔴🔴    ⚫⚫⚫   🔴🔴🔴
+⚫🔴⚫   ⚫🔴⚫    🔴🔴🔴   ⚫🔴⚫
+```
+
+* Video
 
 
 🚧 TODO 🚧  
