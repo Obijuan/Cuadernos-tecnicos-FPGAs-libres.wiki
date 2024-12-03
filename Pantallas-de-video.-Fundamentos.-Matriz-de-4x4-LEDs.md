@@ -786,6 +786,15 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 29: Más animaciones
 
+En el **ejemplo 29** se han **recopilado** 3 animaciones más, formadas por **4 sprites**. Basta con hacer **copy & paste** del contenido de la memoria y llevarlo al **ejemplo 28**
+
+* Circuito 29
+
+* Pixel rotando. Dibujo sprites. Vídeo!
+* Pixel arriba-abajo. Dibujo sprites. Vídeo!
+* Trampa. Dibujo sprites. Vídeo!
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
