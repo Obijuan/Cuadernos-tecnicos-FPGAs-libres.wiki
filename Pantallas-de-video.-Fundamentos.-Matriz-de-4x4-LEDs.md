@@ -50,6 +50,7 @@
   * [Ejemplo 27: Animación de dos sprites: trampa](#ejemplo-27-animaci%C3%B3n-de-dos-sprites-trampa)  
   * [Ejemplo 28: Animación de cuatro sprites: Pixel rotando](#ejemplo-28-animaci%C3%B3n-de-cuatro-sprites-barra-rotatoria)  
   * [Ejemplo 29: Más animaciones](#ejemplo-29-m%C3%A1s-animaciones)  
+  * [Sprites y fotogramas](#sprites-y-fotogramas)  
 
 
 # Introducción
