@@ -828,7 +828,9 @@ Sprite 0  Sprite 1  Sprite 2  Sprite 3
 
 Las **animaciones** las dividimos en sus dos componentes: **Sprites** y **fotogramas**. Los sprites son los elementos visuales y los **fotogramas** indican qué se visualiza en cada instante
 
-Así por ejemplo, si queremos animar una **Trampa** de un videojuego....
+Así por ejemplo, si queremos animar una **Trampa** de un videojuego primero cremos los **sprites**. En nuestro caso necesitamos 3, que representan la trampa en la situación inicial de reposo, bajando y abajo del todo. Los llamamos sprites 0, 1 y 2:
+
+* Sprites
 
 
 🚧 TODO 🚧  
