@@ -876,6 +876,13 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 
 * Movimiento de sprites. En este caso, como la pantalla es 3x3, por ella podemos mover un sprite de 2x2 (es el sprite bidimensional mínimo): Ej. Mover un pixe gordo 2x2 (4 leds encendidos) por la pantalla 3x3, mediante pulsadores o automáticamente
+* Arreglar bug: sprite 2x2 se debe poder mover por las posiciones x: 0, 1 y 2 (En la posicion 2 la segunda columna sale fuera de la pantalla y no se renderiza)
+* Ejemplo: Movimiento de un sprite 2x2 fijo con teclas
+* Ejemplo: Animación de un sprite 2x2 (2 estados) y movimiento
+
+🚧 TODO 🚧  
+(DEBUG)  
+
 * Generación directa de video:
   * Linea horizontal
   * Linea vertical
@@ -892,9 +899,11 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 * Encener un pixel
 * Recorrido lento de la pantalla (raster lento)
 * Componente refresh 4x4
+* PASAMOS DE UNARIO A BINARIO!!!! Generar componente refresh 4x4 en binario
 * Mostrar sprite 4x4
 * Animación sprite 4x4
 * Movimiento de sprites 2x2 en pantalla 4x4
+* Pantalla virtual grande... pantalla física menor: Moverse por el entorno (cocoball)
 * Generación directa de video
 * Cursor
 * Aplicaciones??
