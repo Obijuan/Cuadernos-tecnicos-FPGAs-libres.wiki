@@ -871,6 +871,18 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Movimiento de un sprite 2x2
 
+La **pantalla 3x3** es todavía pequeña. Sin embargo tiene el suficiente tamaño como para **pintar** en su interior **sprites 2x2**, de dos dimensiones. Podemos pintar cualquier sprite 2x2 (de los 16 posibles). Este es el que elegimos para las pruebas:
+
+```
+🔴⚫
+⚫🔴
+```
+
+En la pantalla 3x3 tenemos **9 posiciones** diferentes. Este es el aspecto de la matriz cuando el sprite de prueba está situado en todas las posciones:
+
+(Dibujo)  
+* Posiciones visibles... y posiciones donde es sprite está truncado
+
 🚧 TODO 🚧  
 (DEBUG)  
 
