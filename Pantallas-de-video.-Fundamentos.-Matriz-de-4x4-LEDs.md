@@ -885,8 +885,9 @@ En la pantalla 3x3 tenemos **9 posiciones** diferentes. Este es el aspecto de la
 
 En las posiciones (0,0), (1,0), (0,1) y (1,1) el sprite está totalmente visible. Hay 2 posiciones donde sólo se ve al primera columna del sprite, 2 posiciones donde sólo se ve su fila 0 y una donde sólo se ve el pixel de su parte superior izquierda
 
+El **sprite 2x2** está almacenado en una **ROM 2x2**. Para leer de ella el pixel que toque dibujar utilizamos dos registros, **Xoff** y **Yoff**. Con **Yoff** se direcciona la fila, y con **Xoff** el pixel de esa fila. Este es el esquema:
+
 (Dibujo)  
-* Posiciones visibles... y posiciones donde es sprite está truncado
 
 🚧 TODO 🚧  
 (DEBUG)  
