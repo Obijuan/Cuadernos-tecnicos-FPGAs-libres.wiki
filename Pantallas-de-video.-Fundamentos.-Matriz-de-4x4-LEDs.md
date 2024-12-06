@@ -883,7 +883,7 @@ En la pantalla 3x3 tenemos **9 posiciones** diferentes. Este es el aspecto de la
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-27-sprite-2x2-01.svg)  
 
-En las posiciones (0,0), (1,0), (0,1) y (1,1) el sprite está totalmente visible. Hay 2 posiciones donde sólo se ve al primera columna del sprite, 2 posiciones sólo se ve su fila 0 y una donde sólo se ve el pixel de su parte superior izquierda
+En las posiciones (0,0), (1,0), (0,1) y (1,1) el sprite está totalmente visible. Hay 2 posiciones donde sólo se ve al primera columna del sprite, 2 posiciones donde sólo se ve su fila 0 y una donde sólo se ve el pixel de su parte superior izquierda
 
 (Dibujo)  
 * Posiciones visibles... y posiciones donde es sprite está truncado
