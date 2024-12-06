@@ -887,7 +887,8 @@ En las posiciones (0,0), (1,0), (0,1) y (1,1) el sprite está totalmente visible
 
 El **sprite 2x2** está almacenado en una **ROM 2x2**. Para leer de ella el pixel que toque dibujar utilizamos dos registros, **Xoff** y **Yoff**. Con **Yoff** se direcciona la fila, y con **Xoff** el pixel de esa fila. Este es el esquema:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-28-sprite-2x2-02-cto.svg)  
+
 
 🚧 TODO 🚧  
 (DEBUG)  
