@@ -878,7 +878,12 @@ La **pantalla 3x3** es todavía pequeña. Sin embargo tiene el suficiente tamañ
 ⚫🔴
 ```
 
-En la pantalla 3x3 tenemos **9 posiciones** diferentes. Este es el aspecto de la matriz cuando el sprite de prueba está situado en todas las posciones:
+De los **4 pixeles** del sprite, utilizamos el que está en la parte **superior izquierda** para definir la posición del sprite en la pantalla  
+En la pantalla 3x3 tenemos **9 posiciones** diferentes. Este es el aspecto de la matriz cuando el sprite de prueba está situado en todas las posiciones:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-27-sprite-2x2-01.svg)  
+
+En las posiciones (0,0), (1,0), (0,1) y (1,1) el sprite está totalmente visible. Hay 2 posiciones donde sólo se ve al primera columna del sprite, 2 posiciones sólo se ve su fila 0 y una donde sólo se ve el pixel de su parte superior izquierda
 
 (Dibujo)  
 * Posiciones visibles... y posiciones donde es sprite está truncado
