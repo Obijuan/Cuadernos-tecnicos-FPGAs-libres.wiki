@@ -922,6 +922,10 @@ Este es el circuito completo para calcular **Yoff**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-33-sprite-2x2-07-cto-yoff.svg)  
 
+Este es el circuito para calcular la señal **on_sprite**
+
+* Dibujo
+
 🚧 TODO 🚧  
 (DEBUG)  
 
