@@ -53,6 +53,7 @@
   * [Sprites y fotogramas](#sprites-y-fotogramas)  
     * [Ejemplo 30: Animación de 8 fotogramas: Trampa](#ejemplo-30-animaci%C3%B3n-de-ocho-fotogramas-trampa)  
   * [Movimiento de un sprite 2x2](#movimiento-de-un-sprite-2x2)  
+    * [Ejemplo 31: Movimiento de un sprite con los pulsadores](#ejemplo-31-movimiento-de-un-sprite-con-los-pulsadores)  
 
 
 # Introducción
