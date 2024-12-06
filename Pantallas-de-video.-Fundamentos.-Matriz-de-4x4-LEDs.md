@@ -926,13 +926,13 @@ Este es el circuito para calcular la señal **on_sprite**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-34-sprite-2x2-08-on-sprite.svg)  
 
+### Ejemplo 31: Movimiento de un sprite con los pulsadores
+
 * Dibujo
 
 🚧 TODO 🚧  
 (DEBUG)  
 
-
-* Movimiento de sprites. En este caso, como la pantalla es 3x3, por ella podemos mover un sprite de 2x2 (es el sprite bidimensional mínimo): Ej. Mover un pixe gordo 2x2 (4 leds encendidos) por la pantalla 3x3, mediante pulsadores o automáticamente
 * Ejemplo: Movimiento de un sprite 2x2 fijo con teclas
 * Ejemplo: Animación de un sprite 2x2 (2 estados) y movimiento
 
