@@ -897,6 +897,9 @@ En esta figura se representa la **posición de ráster** cuando está en dos zon
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-29-sprite-2x2-03-zonas.svg)  
 
+La señal **on_sprite** se pone a `1` cuando el ráster está sobre el sprite, y a `0` cuando está fuera del sprite. Para pintar el sprite en la pantalla utilizamos esta señal **on_sprite**. Es la encargada de seleccionar el pixel que viene del sprite o el que utilizamos para el fondo. Este es **el circuito de renderizado**
+
+* (Dibujo)  
 
 🚧 TODO 🚧  
 (DEBUG)  
