@@ -893,7 +893,10 @@ Cuando este sprite lo visualizamos en una **pantalla 2x2**, utilizamos directame
 
 Supongamos que tenemos una **pantalla 3x3**, y que en ella pintamos un **sprite 2x2** en la posición dada por las coordenadas del sprite, que denotaremos por **(Sx, SY)**. El ráster recorre la pantalla. Las coordenadas del ráster son (rasX, rasY). En estas circunstancias podemos dividir la pantalla en **2 zonas**: una en la que **el ráster está sobre el sprite** y otra donde **el ráster está fuera del sprite**. Esta segunda zona la llamamos **Fondo**
 
-* (Dibujo representando esta idea)  
+En esta figura se representa la **posición de ráster** cuando está en dos zonas. En la izquierda el ráster está **fuera del sprite**, en la posición (1,0). En la derecha se encuentra **dentro del sprite**, en la posición (2,2)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-29-sprite-2x2-03-zonas.svg)  
+
 
 🚧 TODO 🚧  
 (DEBUG)  
