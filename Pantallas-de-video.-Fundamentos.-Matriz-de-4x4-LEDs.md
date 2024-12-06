@@ -914,13 +914,13 @@ El **cálculo de yoff** es un poco más complicado. Es necesario asignar un **es
 
 En esta figura se muestra el **diagrama de estados**. Inicialmente el sprite está **desactivado**. Cuando el ráster alcanza la primera línea del sprite se pasa al estado activo. La condición para que ocurra esto es: **rasY = Sy**, donde Sy es la coordenada Y del sprite. 
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-32-sprite-2x2-06-automata.svg)  
 
-Las **reglas** para el **cálculo de yoff** son:
+Cuando el ráster alcanza la última línea del sprite (la segunda) y se activa **hsync** significa que se ha alcanzado la primera línea fuera del sprite. Por tanto el sprite ya se ha renderizado por completo y se desactiva
 
-* Inicialmente Yoff está a 0
-* El sprite tiene asignado un **estado**:
-  * El sprite
+Este es el circuito completo para calcular **Yoff**
 
+* Dibujo
 
 🚧 TODO 🚧  
 (DEBUG)  
