@@ -910,6 +910,16 @@ Este es el circuito completo para calcular **Xoff**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-31-sprite-2x2-05-cto-xoff.svg)    
 
+El **cálculo de yoff** es un poco más complicado. Es necesario asignar un **estado** al sprite, que indica si está **activo** o no. El estado activo indica que este sprite está en proceso de renderizado. Es decir, que se está pintando. Se pinta línea a linea. Cuando el estado está **activo** significa que todavía **quedan líneas por pintar**
+
+En esta figura se muestra el **diagrama de estados**. Inicialmente el sprite está **desactivado**. Cuando el ráster alcanza la primera línea del sprite se pasa al estado activo. La condición para que ocurra esto es: **rasY = Sy**, donde Sy es la coordenada Y del sprite. 
+
+
+Las **reglas** para el **cálculo de yoff** son:
+
+* Inicialmente Yoff está a 0
+* El sprite tiene asignado un **estado**:
+  * El sprite
 
 
 🚧 TODO 🚧  
