@@ -916,7 +916,7 @@ En esta figura se muestra el **diagrama de estados**. Inicialmente el sprite est
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-32-sprite-2x2-06-automata.svg)  
 
-Cuando el ráster alcanza la última línea del sprite (la segunda) y se activa **hsync** significa que se ha alcanzado la primera línea fuera del sprite. Por tanto el sprite ya se ha renderizado por completo y se desactiva
+Cuando el ráster alcanza la última línea del sprite (la segunda) y se activa **hsync** significa que se ha alcanzado la primera línea fuera del sprite. Por tanto el sprite ya se ha renderizado por completo y se desactiva. El contador **Yoff** se puede inicializar de diferentes formas. La que vamos a usar es mediante la señal **vsync** que indica que el frame actual se ha completado, por tanto se aprovecha para inicializar **Yoff**
 
 Este es el circuito completo para calcular **Yoff**
 
