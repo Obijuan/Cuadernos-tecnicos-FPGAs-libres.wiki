@@ -908,7 +908,9 @@ Lo siguiente es calcular **Xoff** e **Yoff** en función de la posición del rá
 
 Este es el circuito completo para calcular **Xoff**
 
-(Dibujo circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-31-sprite-2x2-05-cto-xoff.svg)    
+
+
 
 🚧 TODO 🚧  
 (DEBUG)  
