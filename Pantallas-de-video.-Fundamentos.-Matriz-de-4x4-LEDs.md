@@ -901,6 +901,14 @@ La señal **on_sprite** se pone a `1` cuando el ráster está sobre el sprite, y
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-30-sprite-2x2-04-cto-render.svg)  
 
+Lo siguiente es calcular **Xoff** e **Yoff** en función de la posición del ráster. Inicialmente están a cero. Las reglas para el cálculo de **Xoff** son:
+* Xoff inicialmente está a 0
+* Si el ráster está dentro del sprite (on_sprite=1) Xoff se debe incrementar
+* Cuando el ráster llega al extremo derecho (fin de fila) Xoff se debe inicializar a 0. La señal que indica cuándo ocurre esto es **hsync**
+
+Este es el circuito completo para calcular **Xoff**
+
+(Dibujo circuito)  
 
 🚧 TODO 🚧  
 (DEBUG)  
