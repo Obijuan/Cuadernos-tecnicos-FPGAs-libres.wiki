@@ -889,6 +889,11 @@ El **sprite 2x2** está almacenado en una **ROM 2x2**. Para leer de ella el pixe
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-28-sprite-2x2-02-cto.svg)  
 
+Cuando este sprite lo visualizamos en una **pantalla 2x2**, utilizamos directamente los dos componentes del ráster: rasX y rasY para direccionar la memoria. Sin embargo, para visualizarlo en una **pantalla 3x3** o de mayor resolución, hay que **calcular** Xoff e Yoff en función de la **posición actual del ráster**
+
+Supongamos que tenemos una **pantalla 3x3**, y que en ella pintamos un **sprite 2x2** en la posición dada por las coordenadas del sprite, que denotaremos por **(Sx, SY)**. El ráster recorre la pantalla. Las coordenadas del ráster son (rasX, rasY). En estas circunstancias podemos dividir la pantalla en **2 zonas**: una en la que **el ráster está sobre el sprite** y otra donde **el ráster está fuera del sprite**. Esta segunda zona la llamamos **Fondo**
+
+* (Dibujo representando esta idea)  
 
 🚧 TODO 🚧  
 (DEBUG)  
