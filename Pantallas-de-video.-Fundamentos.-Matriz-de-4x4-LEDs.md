@@ -962,10 +962,14 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/3vOWrfwSYHY/0.jpg)](https://www.youtube.com/watch?v=3vOWrfwSYHY)   
 
-🚧 TODO 🚧  
-(DEBUG)  
+### Ejemplo 32: Movimiento de un sprite animado, con los pulsadores
 
-* Ejemplo: Animación de un sprite 2x2 (2 estados) y movimiento
+Este ejemplo es igual que el anterior, pero ahora el **personaje** está **animado**. Está formado por estos **dos sprites** que se alternan a baja frecuencia:
+
+```
+🔴⚫   ⚫🔴
+🔴🔴   🔴🔴
+```
 
 🚧 TODO 🚧  
 (DEBUG)  
