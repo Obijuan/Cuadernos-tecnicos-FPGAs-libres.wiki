@@ -960,7 +960,8 @@ Si apretamos `SW2` baja un pixel, y se coloca en la **posición (1,1)**
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+[![Click to see the youtube video](http://img.youtube.com/vi/3vOWrfwSYHY/0.jpg)](https://www.youtube.com/watch?v=3vOWrfwSYHY)   
+
 
 🚧 TODO 🚧  
 (DEBUG) 
