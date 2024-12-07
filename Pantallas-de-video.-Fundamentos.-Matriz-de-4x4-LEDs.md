@@ -985,10 +985,15 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Generación directo de vídeo
 
+En la pantalla 3x3 podemos dibujar **directamente** sin necesidad de usar una memoria ROM. Este método se basa en especificar **condiciones geométricas** que debe cumplir el **raster**. Según estas condiciones se pueden generar fácilente líneas horizontales, verticales, diagonales, cuadrados, rectángulos...
+
+Veremos algunos ejemplos
+
+### Ejemplo 33: Línea horizontal
+
 🚧 TODO 🚧  
 (DEBUG)  
 
-  * Linea horizontal
   * Linea vertical
   * Líneas diagonales
 
