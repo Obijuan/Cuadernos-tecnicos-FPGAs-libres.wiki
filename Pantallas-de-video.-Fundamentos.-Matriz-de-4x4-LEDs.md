@@ -992,6 +992,16 @@ Veremos algunos ejemplos
 
 ### Ejemplo 33: Línea horizontal
 
+Para dibujar una línea horizontal utilizamos la condición `rasY=Y`, donde `Y` es la **cordenada vertical** donde situar la **línea horizontal**
+
+Este es el **circuito en Icestudio**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-direct-Ej-33-cto.png)  
+
+El resultado es que se dibuja una línea horizontal en y = 1 (que en unario one-hot es 010)
+
+(Dibujo)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
