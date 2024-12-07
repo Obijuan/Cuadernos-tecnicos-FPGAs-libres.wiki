@@ -980,8 +980,7 @@ Este es el **circuito en Icestudio**:
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
-
+[![Click to see the youtube video](http://img.youtube.com/vi/Ld814y7v3mY/0.jpg)](https://www.youtube.com/watch?v=Ld814y7v3mY)   
 
 
 🚧 TODO 🚧  
