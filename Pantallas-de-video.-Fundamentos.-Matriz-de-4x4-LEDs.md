@@ -948,12 +948,15 @@ Este es el **circuito completo** en Icestudio:
 
 Inicialmente el sprite está en la **posición (0,0)**
 
-🚧 TODO 🚧  
-(DEBUG) 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-37-sprite-2x2-Ej-31-result-1.png)  
 
-* (Foto en pos (0,0))
-* (Foto en pos (1,0)
-* (Foto en pos (1,1)
+Si apretamos `SW1` avanza un pixel hacia la derecha, hacia la **posición (1,0)**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-38-sprite-2x2-Ej-31-result-2.png)  
+
+Si apretamos `SW2` baja un pixel, y se coloca en la **posición (1,1)**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-39-sprite-2x2-Ej-31-result-3.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
