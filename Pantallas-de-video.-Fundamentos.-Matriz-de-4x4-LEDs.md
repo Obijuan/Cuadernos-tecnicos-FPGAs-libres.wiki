@@ -929,12 +929,16 @@ Este es el circuito para calcular la señal **on_sprite**
 
 ### Ejemplo 31: Movimiento de un sprite con los pulsadores
 
-* Dibujo
+🚧 TODO 🚧  
+(DEBUG) 
+
+* Componente sprite-control
+* Circuito
+* Video
 
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Ejemplo: Movimiento de un sprite 2x2 fijo con teclas
 * Ejemplo: Animación de un sprite 2x2 (2 estados) y movimiento
 
 🚧 TODO 🚧  
