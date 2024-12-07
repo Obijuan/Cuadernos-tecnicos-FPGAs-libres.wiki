@@ -1000,12 +1000,12 @@ Este es el **circuito en Icestudio**:
 
 El resultado es que se dibuja una línea horizontal en y = 1 (que en unario one-hot es 010)
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-41-direct-Ej-33-result.png)   
+
+### Ejemplo 34: Línea vertical
 
 🚧 TODO 🚧  
 (DEBUG)  
-
-  * Linea vertical
   * Líneas diagonales
 
 ## Cursor en pantalla 3x3
