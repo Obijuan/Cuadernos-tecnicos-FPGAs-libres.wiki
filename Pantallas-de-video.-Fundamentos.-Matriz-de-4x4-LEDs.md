@@ -982,15 +982,19 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Ld814y7v3mY/0.jpg)](https://www.youtube.com/watch?v=Ld814y7v3mY)   
 
+## Generación directo de vídeo
 
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Generación directa de video:
   * Linea horizontal
   * Linea vertical
   * Líneas diagonales
-* Cursor en pantalla 3x3
+
+## Cursor en pantalla 3x3
+
+🚧 TODO 🚧  
+(DEBUG)  
 
 # Matriz de 4x4 LEDs
 
