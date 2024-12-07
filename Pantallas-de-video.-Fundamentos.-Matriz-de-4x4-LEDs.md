@@ -929,6 +929,36 @@ Este es el circuito para calcular la señal **on_sprite**
 
 ### Ejemplo 31: Movimiento de un sprite con los pulsadores
 
+En este ejemplo se mueve un sprite 2x2 por toda la pantalla usando los pulsadores `SW1` y `SW2`. Con el primero se incrementa la posición en X volviéndose a 0 al llegar al extremo derecho: 0,1,2,0...  Con el segundo se hace lo mismo pero en la coordenada Y
+
+Este es el sprite dibujado, inicialmente en la posición (0,0)
+
+```
+🔴⚫
+🔴🔴
+```
+
+Los cálculos de la señales **on_sprite** y **active** se han insertado en el bloque **Sprite-control**. Esta es su implementación:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-35-sprite-2x2-Ej-31-cto.png)  
+
+Este es el **circuito completo** en Icestudio:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-36-sprite-2x2-Ej-31-cto.png)    
+
+Inicialmente el sprite está en la **posición (0,0)**
+
+🚧 TODO 🚧  
+(DEBUG) 
+
+* (Foto en pos (0,0))
+* (Foto en pos (1,0)
+* (Foto en pos (1,1)
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+
 🚧 TODO 🚧  
 (DEBUG) 
 
