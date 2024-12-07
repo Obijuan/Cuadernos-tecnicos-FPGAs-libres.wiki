@@ -55,6 +55,7 @@
   * [Movimiento de un sprite 2x2](#movimiento-de-un-sprite-2x2)  
     * [Ejemplo 31: Movimiento de un sprite con los pulsadores](#ejemplo-31-movimiento-de-un-sprite-con-los-pulsadores)  
     * [Ejemplo 32: Movimiento de un sprite animado, con los pulsadores](#ejemplo-32-movimiento-de-un-sprite-animado-con-los-pulsadores)  
+  * [Generación directa de vídeo](#generaci%C3%B3n-directo-de-v%C3%ADdeo)  
 
 
 # Introducción
