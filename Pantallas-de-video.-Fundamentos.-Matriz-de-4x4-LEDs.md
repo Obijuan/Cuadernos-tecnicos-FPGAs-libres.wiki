@@ -972,6 +972,18 @@ Este ejemplo es igual que el anterior, pero ahora el **personaje** está **anima
 🔴🔴   🔴🔴
 ```
 
+Con los pulsadores `SW1` y `SW2` lo desplazamos por la pantalla
+
+Este es el **circuito en Icestudio**:
+
+* Dibujo
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
