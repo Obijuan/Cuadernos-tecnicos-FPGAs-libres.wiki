@@ -1018,6 +1018,15 @@ El resultado es que se dibuja una línea vertical en x = 1 (que en unario one-ho
 
 ### Ejemplo 35: Línea diagonal
 
+Para dibujar una línea diagonal utilizamos la condición `rasX=rasY`
+
+Este es el **circuito en Icestudio**:
+
+![]()  
+
+El resultado es que se dibuja una línea diagonal que pasa por los puntos (0,0), (1,1) y (2,2)  
+
+![]()  
 
 🚧 TODO 🚧  
 (DEBUG)  
