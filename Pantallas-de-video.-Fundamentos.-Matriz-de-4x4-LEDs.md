@@ -1031,6 +1031,20 @@ El resultado es que se dibuja una línea diagonal que pasa por los puntos (0,0),
 
 ## Cursor en pantalla 3x3
 
+El cursor está constituido por **dos registros** que almacenan sus **coordenadas** x e y. Cuando la posición actual del ráster (rasX, rasY) coincide con la del cursor (Cx,Cy) se activa el LED correspondiente. El cursor se genera directamente por hardware
+
+### Ejemplo 36: Posicionamiento del cursor con teclas
+
+En este ejemplo se utilizan 4 pulsadores externos para mover el cursor por la pantalla. Las coordenadas del cursor se almacenan en dos registros de desplazamiento a izquierda-derecha, en unario (one-hot), porque el raster de la pantalla 3x3 está en unario
+
+Este es el **Circuito en Icestudio**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-46-cursor-Ej-36-cto.png)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+
 🚧 TODO 🚧  
 (DEBUG)  
 
