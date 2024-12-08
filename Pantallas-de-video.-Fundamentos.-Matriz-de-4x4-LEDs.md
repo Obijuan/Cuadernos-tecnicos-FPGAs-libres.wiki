@@ -1026,10 +1026,7 @@ Este es el **circuito en Icestudio**:
 
 El resultado es que se dibuja una línea diagonal que pasa por los puntos (0,0), (1,1) y (2,2)  
 
-![]()  
-
-🚧 TODO 🚧  
-(DEBUG)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-45-direct-Ej-35-result.png)  
 
 ## Cursor en pantalla 3x3
 
