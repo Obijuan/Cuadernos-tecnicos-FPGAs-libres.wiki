@@ -1044,14 +1044,12 @@ Este es el **Circuito en Icestudio**
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
-
-🚧 TODO 🚧  
-(DEBUG)  
+[![Click to see the youtube video](http://img.youtube.com/vi/IRd1EQ23awA/0.jpg)](https://www.youtube.com/watch?v=IRd1EQ23awA)   
 
 # Matriz de 4x4 LEDs
 
-🚧 TODO 🚧
+🚧 TODO 🚧  
+(DEBUG)  
 
 * Diagrama de conexionado 4x4
 * Construir el prototipo (documentar?)
