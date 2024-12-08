@@ -61,6 +61,7 @@
     * [Ejemplo 35: Línea diagonal](#ejemplo-35-l%C3%ADnea-diagonal)  
   * [Cursor en pantalla 3x3](#cursor-en-pantalla-3x3)  
     * [Ejemplo 36: Posicionamiento del cursor con teclas](#ejemplo-36-posicionamiento-del-cursor-con-teclas)  
+* [Matriz de 4x4 LEDs](#matriz-de-4x4-leds)  
 
 
 # Introducción
