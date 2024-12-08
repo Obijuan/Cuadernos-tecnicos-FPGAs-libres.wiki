@@ -1005,6 +1005,16 @@ El resultado es que se dibuja una línea horizontal en y = 1 (que en unario one-
 
 ### Ejemplo 34: Línea vertical
 
+Para dibujar una línea vertical utilizamos la condición `rasX=X`, donde `X` es la **cordenada horizontal** donde situar la **línea vertical**
+
+Este es el **circuito en Icestudio**:
+
+![]()  
+
+El resultado es que se dibuja una línea vertical en x = 1 (que en unario one-hot es 010)
+
+![]()   
+
 🚧 TODO 🚧  
 (DEBUG)  
   * Líneas diagonales
