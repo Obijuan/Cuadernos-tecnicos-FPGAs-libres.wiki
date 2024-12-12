@@ -1077,7 +1077,8 @@ En esta foto está la matriz 4x4 conectada a la **Alhambra II**, en los pines **
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Encener un pixel
+* Encener un pixel en unario
+* Encender un pixel en binario
 * Recorrido lento de la pantalla (raster lento)
 * Componente refresh 4x4
 * PASAMOS DE UNARIO A BINARIO!!!! Generar componente refresh 4x4 en binario
