@@ -1063,6 +1063,8 @@ Se utilizan **puertas NOT** para introducir por las columnas bits en **lógica p
 
 ## Prototipo
 
+El prototipo construido tiene **16 LEDs rojos**, y **8 pines** para conectarlo directamente a la placa **Alhambra II**
+
 🚧 TODO 🚧  
 (DEBUG)  
 
