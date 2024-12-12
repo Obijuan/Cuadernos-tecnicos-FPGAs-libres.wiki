@@ -1065,6 +1065,8 @@ Se utilizan **puertas NOT** para introducir por las columnas bits en **lógica p
 
 El prototipo construido tiene **16 LEDs rojos**, y **8 pines** para conectarlo directamente a la placa **Alhambra II**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-02-pinout.svg)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
