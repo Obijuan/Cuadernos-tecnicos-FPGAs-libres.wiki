@@ -1054,6 +1054,14 @@ Ya por fin vamos a trabajar con la **matriz de 4x4**. Sigue siendo de **muy baja
 
 ## Conexionado
 
+La matriz está formada por **4 filas** y **4 columnas**, numeradas de 0 a 3. Este es el conexionado
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-01-esquema.svg)  
+
+Se utilizan **puertas NOT** para introducir por las columnas bits en **lógica positiva**
+
+## Prototipo
+
 🚧 TODO 🚧  
 (DEBUG)  
 
