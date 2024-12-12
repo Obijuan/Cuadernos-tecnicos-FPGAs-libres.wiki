@@ -1067,11 +1067,15 @@ El prototipo construido tiene **16 LEDs rojos**, y **8 pines** para conectarlo d
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-02-pinout.svg)  
 
+En esta foto está la matriz 4x4 conectada a la **Alhambra II**, en los pines **D0** - **D7**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-03-conexion.png)  
+
+## Encendiendo LEDs
+
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Construir el prototipo (documentar?)
-* Pinout
 * Encener un pixel
 * Recorrido lento de la pantalla (raster lento)
 * Componente refresh 4x4
