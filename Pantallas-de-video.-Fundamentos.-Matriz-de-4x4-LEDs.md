@@ -64,6 +64,7 @@
 * [Matriz de 4x4 LEDs](#matriz-de-4x4-leds)  
   * [Conexionado](#conexionado)  
   * [Prototipo](#prototipo)  
+  * [Encendiendo LEDs](#encendiendo-leds)  
 
 
 # Introducción
