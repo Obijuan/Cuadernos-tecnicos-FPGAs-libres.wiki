@@ -1176,6 +1176,12 @@ Para encender todos los LEDs y ver cómo la pantalla está totalmente encendida 
 
 Este es el **circuito en Icestudio**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-09-Ej-41-cto.png)  
+
+Este es el **resultado**:
+
+
+
 ## Componente refresh 4x4
 
 🚧 TODO 🚧  
