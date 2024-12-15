@@ -1110,7 +1110,7 @@ Este es el **resultado**
 
 Para comprobar que todos los LEDs de nuestra matriz funcionan, y que están bien conectados, la recorremos encendiendo todos ellos, uno cada vez. Como estamos trabajando en **unario**, que es lo natural con matrices, para recorrer las columnas usamos un **registro de desplazamiento** en anillo. Cuando se llega al LED del extremo derecho, se incrementa la fila, que es a su vez otro **registro de desplazamiento**
 
-Utilizando un Corazón que genere pulsos a una velocidad lenta (4 Hz en el ejemplo), logramos este efecto de recorrer la matriz
+Utilizando un **Corazón** que genere pulsos a una **velocidad lenta** (4 Hz en el ejemplo), logramos este efecto de recorrer la matriz
 
 Este es el **circuito en Icestudio**
 
