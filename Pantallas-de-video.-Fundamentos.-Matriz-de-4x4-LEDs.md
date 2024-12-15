@@ -1114,10 +1114,11 @@ Utilizando un **Corazón** que genere pulsos a una **velocidad lenta** (4 Hz en 
 
 Este es el **circuito en Icestudio**
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-06-Ej-38-cto.png)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Recorrer la matriz en unario
 * Encender un pixel en binario
 * Recorrido lento de la pantalla (raster lento) con contadores
 * Lamp-test
