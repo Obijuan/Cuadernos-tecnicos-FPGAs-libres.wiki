@@ -1161,10 +1161,19 @@ Este es el **resultado**
 
 ### Ejemplo 40: Recorrer la matriz (en binario) lentamente
 
+En este ejemplo se **recorren** todos los LEDs de la matriz 4x4 especificando **las filas** y **las columnas** mediante **números binarios**, a la velocidad de 4Hz. Como estamos trabajando en binario se utilizan **contadores** para recorrer todas las filas y columnas
+
+Este es el **circuito en Icestudio**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-08-Ej-40-cto.png)  
+
+El resultado es exactamente el mismo que el del ejemplo 38
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Recorrido lento de la pantalla (raster lento) con contadores
+
 * Lamp-test
 * Componente refresh 4x4 (directamente en binario)
 * Mostrar sprite 4x4
