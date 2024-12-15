@@ -67,6 +67,7 @@
   * [Encendiendo LEDs](#encendiendo-leds)  
     * [Ejemplo 37: Encender un LED en unario](#ejemplo-37-encender-un-led-en-unario)  
     * [Ejemplo 38: Recorrer la matriz en unario lentamente](#ejemplo-38-recorrer-la-matriz-en-unario-lentamente)  
+    * [Pasando del sistema unario al binario](#pasando-del-sistema-unario-al-binario)  
 
 
 # Introducción
