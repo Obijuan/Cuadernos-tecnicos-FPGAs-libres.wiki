@@ -1134,12 +1134,34 @@ Ahora, para recorrer la matriz ya no usamos registro de desplazamiento, sino **c
 
 ### Ejemplo 39: Encender un LED en binario
 
+En este ejemplo encendemos el mismo LED que el de ejemplo 37, el que está en la **posición (2,1)**, pero esta vez tanto la fila como la columna están especificadas en **binario**:
+* Columna 2
+* Fila 1
+
+Este es el LED que se quiere encender:
+
+```
+            Columna  
+           0 1 2 3  (columna 2)  
+  F      0 ⚫⚫⚫⚫  
+  i      1 ⚫⚫🔴⚫  
+  l      2 ⚫⚫⚫⚫  
+  a      3 ⚫⚫⚫⚫  
+(Fila 1)  
+```
+
+Este es el **circuito en Icestudio**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-07-Ej-39-cto.png)  
+
+Este es el **resultado**  
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-05-Ej-37-result.svg)  
 
 
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Encender un pixel en binario
 * Recorrido lento de la pantalla (raster lento) con contadores
 * Lamp-test
 * Componente refresh 4x4 (directamente en binario)
