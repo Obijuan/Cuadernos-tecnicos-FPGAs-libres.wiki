@@ -1169,6 +1169,9 @@ Este es el **circuito en Icestudio**
 
 El resultado es exactamente el mismo que el del ejemplo 38
 
+### Ejemplo 41: Lamp-test: encendiendo todos los LEDs
+
+## Componente refresh 4x4
 
 🚧 TODO 🚧  
 (DEBUG)  
