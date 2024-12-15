@@ -1185,12 +1185,12 @@ Este es el **resultado**:
 
 ## Componente refresh 4x4
 
+* Dibujo del bloque refresh 4x4
+* Ejemplo del lamp-test
+
 🚧 TODO 🚧  
 (DEBUG)  
 
-
-* Lamp-test
-* Componente refresh 4x4 (directamente en binario)
 * Mostrar sprite 4x4
 * Animación sprite 4x4
 * Movimiento de sprites 2x2 en pantalla 4x4
