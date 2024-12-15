@@ -1074,10 +1074,23 @@ En esta foto está la matriz 4x4 conectada a la **Alhambra II**, en los pines **
 
 ## Encendiendo LEDs
 
+Una vez construido el prototipo, el siguiente paso es comprobar si funciona. Encenderemos LEDs aislados y recorreremos toda la matriz
+
+### Ejemplo 37: Encender un LED en unario
+
+Empezamos encendiendo un único LED. Esto ya lo sabemos hacer. Basta con especificar el bit correspondiente de la fila y de la columna. La forma natural de hacerlo es en el **sistema unario** (con codificación one-hot)
+
+En este ejemplo encendemos el pixel de la posición (2,1): Columna 2 y fila 1. Lo especificamos directamente con un **valor en unario** de 4 bit (one-hot):
+* Columna 2:  `0010`
+* Fila 1: `0100`
+
+Este es el **circuito en Icestudio**:
+
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Encener un pixel en unario
 * Recorrer la matriz en unario
 * Encender un pixel en binario
 * Recorrido lento de la pantalla (raster lento) con contadores
