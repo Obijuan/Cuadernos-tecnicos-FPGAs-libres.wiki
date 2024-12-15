@@ -70,6 +70,7 @@
     * [Pasando del sistema unario al binario](#pasando-del-sistema-unario-al-binario)  
     * [Ejemplo 39: Encender un LED en binario](#ejemplo-39-encender-un-led-en-binario)  
     * [Ejemplo 40: Recorrar la matriz en binario lentamente](#ejemplo-40-recorrer-la-matriz-en-binario-lentamente)  
+    * [Ejemplo 41: Lamp-Test: Encendiendo todos los LEDs](#ejemplo-41-lamp-test-encendiendo-todos-los-leds)  
 
 
 # Introducción
