@@ -1131,6 +1131,8 @@ Asi que, a partir de ahora, las **coordenadas** (columana, fila) las expresaremo
 
 Ahora, para recorrer la matriz ya no usamos registro de desplazamiento, sino **contadores**
 
+### Ejemplo 39: Encender un LED en binario
+
 
 
 🚧 TODO 🚧  
