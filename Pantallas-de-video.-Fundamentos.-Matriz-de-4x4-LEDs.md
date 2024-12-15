@@ -1085,9 +1085,23 @@ En este ejemplo encendemos el pixel de la **posición (2,1)**: Columna 2 y fila 
 * Columna 2:  `0010`
 * Fila 1: `0100`
 
+Este es el LED que se quiere encender:
+
+```
+            Columna  
+            0 0 1 0  (columna 2)  
+  F      0 ⚫⚫⚫⚫  
+  i      1 ⚫⚫🔴⚫  
+  l      0 ⚫⚫⚫⚫  
+  a      0 ⚫⚫⚫⚫  
+(Fila 1)  
+```
+
 Este es el **circuito en Icestudio**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-04-Ej-37-LED-unario.png)  
 
+Este es el **resultado**  
 
 🚧 TODO 🚧  
 (DEBUG)  
