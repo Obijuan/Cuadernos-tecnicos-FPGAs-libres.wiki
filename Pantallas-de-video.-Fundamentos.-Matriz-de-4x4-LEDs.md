@@ -69,6 +69,7 @@
     * [Ejemplo 38: Recorrer la matriz en unario lentamente](#ejemplo-38-recorrer-la-matriz-en-unario-lentamente)  
     * [Pasando del sistema unario al binario](#pasando-del-sistema-unario-al-binario)  
     * [Ejemplo 39: Encender un LED en binario](#ejemplo-39-encender-un-led-en-binario)  
+    * [Ejemplo 40: Recorrar la matriz en binario lentamente](#ejemplo-40-recorrer-la-matriz-en-binario-lentamente)  
 
 
 # Introducción
