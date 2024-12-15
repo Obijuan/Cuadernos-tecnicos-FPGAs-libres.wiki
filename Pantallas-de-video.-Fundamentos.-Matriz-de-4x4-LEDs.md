@@ -1156,8 +1156,9 @@ Este es el **circuito en Icestudio**:
 
 Este es el **resultado**  
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-05-Ej-37-result.svg)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-08-Ej-39-result.svg)  
 
+### Ejemplo 40: Recorrer la matriz (en binario) lentamente
 
 🚧 TODO 🚧  
 (DEBUG)  
