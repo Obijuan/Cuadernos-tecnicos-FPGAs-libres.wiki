@@ -1118,7 +1118,9 @@ Este es el **circuito en Icestudio**
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+[![Click to see the youtube video](http://img.youtube.com/vi/YLOUsI6m0bo/0.jpg)](https://www.youtube.com/watch?v=YLOUsI6m0bo)   
+
+### Pasando del sistema unario al binario
 
 🚧 TODO 🚧  
 (DEBUG)  
