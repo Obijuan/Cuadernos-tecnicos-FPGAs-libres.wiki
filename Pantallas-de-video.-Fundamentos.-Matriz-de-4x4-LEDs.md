@@ -1172,6 +1172,10 @@ El resultado es exactamente el mismo que el del ejemplo 38
 
 ### Ejemplo 41: Lamp-test: encendiendo todos los LEDs
 
+Para encender todos los LEDs y ver cómo la pantalla está totalmente encendida movemos el ráster a la **máxima velocidad**. Para ello utilizamos un **contador del sistema** que recorre las columnas y cuando llega al extremo derecho activa la señal **HSync**. Esta señal es la que se usa para incrementar el **contador de filas**
+
+Este es el **circuito en Icestudio**:
+
 ## Componente refresh 4x4
 
 🚧 TODO 🚧  
