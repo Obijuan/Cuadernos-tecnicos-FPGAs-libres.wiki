@@ -1185,12 +1185,21 @@ Este es el **resultado**:
 
 ## Componente refresh 4x4
 
-* Dibujo del bloque refresh 4x4
-* Ejemplo del lamp-test
+El componente **Refresh 4x4** recibe la señal de vídeo por la entrada y refresca la matriz de 4x4 LEDs. Este componente, además, saca las **señales de sincronización**, VSync, HSync, así como el ráster x y el ráster y que serán necesarios para los circuitos de generación del vídeo
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-11-refresh.svg)  
+
+La diferencia con los componentes refresh anteriores es que ahora los ráster x e y son en **binario**, en vez de unario
+
+Esta es la **implementación**:
+
+(Circuito)  
+
 
 🚧 TODO 🚧  
 (DEBUG)  
 
+* Ejemplo del lamp-test
 * Mostrar sprite 4x4
 * Animación sprite 4x4
 * Movimiento de sprites 2x2 en pantalla 4x4
