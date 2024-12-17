@@ -1202,7 +1202,10 @@ Para probar el componente **refresh 4x4** encendemos todos los LEDs. La señal d
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-13-Ej-42-cto.png)  
 
-* Foto (con el papel encima)  
+Este es el **resultado**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-14-Ej-42-result.png)  
+
 
 🚧 TODO 🚧  
 (DEBUG)  
