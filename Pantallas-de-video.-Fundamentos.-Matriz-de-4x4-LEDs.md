@@ -1199,6 +1199,9 @@ Esta es la **implementación**:
 
 Para probar el componente **refresh 4x4** encendemos todos los LEDs. La señal de vídeo la ponemos a `1`constante
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-13-Ej-42-cto.png)  
+
+* Foto (con el papel encima)  
 
 🚧 TODO 🚧  
 (DEBUG)  
