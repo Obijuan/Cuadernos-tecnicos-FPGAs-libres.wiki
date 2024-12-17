@@ -1209,6 +1209,14 @@ Este es el **resultado**:
 
 ## Señal de vídeo
 
+La **señal de vídeo** para la matriz 4x4 lleva la información del estado de cada uno de los 16 píxeles, en serie. La **señal hsync** indica el final de una fila, y se **repite** cada 4 píxeles. La **señal vsync** indica el final del frame, y que en el siguiente ciclo comienza uno nuevo. Se **repite** cada 16 píxeles
+
+![]()  
+
+En el caso del ejemplo del **Lamp Test**, la señal de vídeo está a `1` para todos los píxeles. La velocidad del reloj (pixel clock) es de **12Mhz**
+
+![]()  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
