@@ -1220,6 +1220,8 @@ En el caso del ejemplo del **Lamp Test**, la señal de vídeo está a `1` para t
 🚧 TODO 🚧  
 (DEBUG)  
 
+## Dibujando sprites de 4x4
+
 * Mostrar sprite 4x4
 * Animación sprite 4x4
 * Movimiento de sprites 2x2 en pantalla 4x4
