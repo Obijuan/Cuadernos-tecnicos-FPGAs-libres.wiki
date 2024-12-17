@@ -1195,13 +1195,15 @@ Esta es la **implementación**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-12-refresh-imp.png)  
 
+### Ejemplo 42: Lamp-test con refresh 4x4
 
+Para probar el componente **refresh 4x4** encendemos todos los LEDs. La señal de vídeo la ponemos a `1`constante
 
 
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Ejemplo del lamp-test
+* Señal de vídeo
 * Mostrar sprite 4x4
 * Animación sprite 4x4
 * Movimiento de sprites 2x2 en pantalla 4x4
