@@ -1185,7 +1185,7 @@ Este es el **resultado**:
 
 ## Componente refresh 4x4
 
-El componente **Refresh 4x4** recibe la señal de vídeo por la entrada y refresca la matriz de 4x4 LEDs. Este componente, además, saca las **señales de sincronización**, VSync, HSync, así como el ráster x y el ráster y que serán necesarios para los circuitos de generación del vídeo
+El componente **Refresh 4x4** recibe la señal de vídeo por la entrada y refresca la matriz de 4x4 LEDs. Este componente, además, saca las **señales de sincronización**, VSync, HSync, así como el **ráster x** y el **ráster y** que serán necesarios para los circuitos de generación del vídeo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-11-refresh.svg)  
 
