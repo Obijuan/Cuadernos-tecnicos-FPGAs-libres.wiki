@@ -1193,7 +1193,9 @@ La diferencia con los componentes refresh anteriores es que ahora los ráster x 
 
 Esta es la **implementación**:
 
-(Circuito)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-12-refresh-imp.png)  
+
+
 
 
 🚧 TODO 🚧  
