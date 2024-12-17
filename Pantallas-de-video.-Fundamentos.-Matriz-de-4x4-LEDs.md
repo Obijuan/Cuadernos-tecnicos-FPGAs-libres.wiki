@@ -1206,11 +1206,11 @@ Este es el **resultado**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-14-Ej-42-result.png)  
 
+## Señal de vídeo
 
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Señal de vídeo
 * Mostrar sprite 4x4
 * Animación sprite 4x4
 * Movimiento de sprites 2x2 en pantalla 4x4
