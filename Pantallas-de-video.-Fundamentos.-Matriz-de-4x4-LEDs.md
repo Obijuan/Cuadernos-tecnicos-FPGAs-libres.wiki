@@ -1229,6 +1229,7 @@ Por ello, la **dirección** de la memoria de vídeo se descompone en **2 campos*
 
 🚧 TODO 🚧  
 * Direccion de la memoria de vídeo....
+* Dibujo de los campos de la direción de la memoria de vídeo
 
 ### Ejemplo 43: Dibujo de un Sprite
 
