@@ -1211,6 +1211,8 @@ Este es el **resultado**:
 
 La **señal de vídeo** para la matriz 4x4 lleva la información del estado de cada uno de los 16 píxeles, en serie. La **señal hsync** indica el final de una fila, y se **repite** cada 4 píxeles. La **señal vsync** indica el final del frame, y que en el siguiente ciclo comienza uno nuevo. Se **repite** cada 16 píxeles
 
+En esta figura se muestra **un frame** de una **señal de vídeo genérica**. Las señales de sincronización son iguales en cada frame. Lo que cambia de un frame a otro es la propia señal de vídeo, que llevará unos bits u otros
+
 🚧 TODO 🚧  
 ![]()  
 
