@@ -1217,15 +1217,10 @@ En esta figura se muestra **un frame** de una **señal de vídeo genérica**. La
 
 En el caso del ejemplo del **Lamp Test**, la señal de vídeo está a `1` para todos los píxeles. La velocidad del reloj (pixel clock) es de **12Mhz**
 
-🚧 TODO 🚧  
-![]()  
-
-🚧 TODO 🚧  
-(DEBUG)  
-
 ## Dibujando sprites de 4x4
 
 🚧 TODO 🚧  
+(DEBUG)  
 
 * Mostrar sprite 4x4
 * Animación sprite 4x4
