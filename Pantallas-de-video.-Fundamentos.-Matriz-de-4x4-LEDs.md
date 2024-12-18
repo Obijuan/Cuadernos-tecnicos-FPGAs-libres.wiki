@@ -74,6 +74,7 @@
   * [Componente Refresh 4x4](#componente-refresh-4x4)  
     * [Ejemplo 42: Lamp-Test con refresh 4x4](#ejemplo-42-lamp-test-con-refresh-4x4)  
   * [Señal de vídeo](#se%C3%B1al-de-v%C3%ADdeo-1)  
+  * [Dibujando sprites de 4x4](#dibujando-sprites-de-4x4)  
 
 
 # Introducción
