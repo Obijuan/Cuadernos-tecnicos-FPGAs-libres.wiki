@@ -1222,21 +1222,18 @@ En el caso del ejemplo del **Lamp Test**, la señal de vídeo está a `1` para t
 
 Como el tamaño de la pantalla es de 4x4, el **sprite** más grande que podemos dibujar es de 4x4 píxeles. Utilizamos una **memoria ROM** de 4x4 para almacer este esprite. Para realizar **animaciones** necesitamos almacenar más de un sprite para lo que añadimos más bits en la entrada de direcciones de la memoria. Por cada bit nuevo que añadimos duplicamos la cantidad de sprites. Para reprsentar 1 sprite las direcciones son de 2 bits. Al pasar a 3 bits podemos almacenar 2 sprites. Con 4 bits 4 sprites. Con 5 bits 8 sprites...  
 
-Por ello, la **dirección** de la memoria de vídeo se descompone en **2 campos**. Supongamos una dirección de **N bits**: An, An-1,...,A2, A1, A0
+Por ello, la **dirección** de la memoria de vídeo se descompone en **2 campos**. Supongamos una dirección de **N bits**: An-1, An-2,...,A2, A1, A0
 
-* Dos bits menos significativos (A1 y A0): Indican la **fila** dentro del sprite, a dibujar
-* Los **bits de mayor peso** (Desde An hasta A2) indican el **número de sprite** a dibujar
+* **Número de sprite**: (N-2) bits de mayor peso. Indica el número de sprite (An-1...A2)
+* **Fila del sprite**: Los 2 bits de menos peso (A1 A0)
 
-🚧 TODO 🚧  
-* Direccion de la memoria de vídeo....
-* Dibujo de los campos de la direción de la memoria de vídeo
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-16-memoria-video.svg)  
 
 ### Ejemplo 43: Dibujo de un Sprite
 
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Mostrar sprite 4x4
 * Animación sprite 4x4
 
 ## CGROM: ROM del generador de caracteres
