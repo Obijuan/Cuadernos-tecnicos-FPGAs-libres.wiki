@@ -1211,10 +1211,12 @@ Este es el **resultado**:
 
 La **señal de vídeo** para la matriz 4x4 lleva la información del estado de cada uno de los 16 píxeles, en serie. La **señal hsync** indica el final de una fila, y se **repite** cada 4 píxeles. La **señal vsync** indica el final del frame, y que en el siguiente ciclo comienza uno nuevo. Se **repite** cada 16 píxeles
 
+🚧 TODO 🚧  
 ![]()  
 
 En el caso del ejemplo del **Lamp Test**, la señal de vídeo está a `1` para todos los píxeles. La velocidad del reloj (pixel clock) es de **12Mhz**
 
+🚧 TODO 🚧  
 ![]()  
 
 🚧 TODO 🚧  
@@ -1222,14 +1224,36 @@ En el caso del ejemplo del **Lamp Test**, la señal de vídeo está a `1` para t
 
 ## Dibujando sprites de 4x4
 
+🚧 TODO 🚧  
+
 * Mostrar sprite 4x4
 * Animación sprite 4x4
-* Movimiento de sprites 2x2 en pantalla 4x4
-* Pantalla virtual grande... pantalla física menor: Moverse por el entorno (cocoball)
-* Generación directa de video
-* Cursor
-* Aplicaciones??
 
+## CGROM: ROM del generador de caracteres
+
+🚧 TODO 🚧  
+https://www.crystalfontz.com/blog/glossary/cgrom/?srsltid=AfmBOooiadK-wOGgDapnEhRdh-q7NhzQIzG3sftzGNc7g7NY7qXQOX_e
+* CGROM stands for Character Generator ROM
+
+
+## Movimiento de sprites por la pantalla
+
+🚧 TODO 🚧  
+* Movimiento de sprites 2x2 en pantalla 4x4
+
+## Pantalla de caracteres
+🚧 TODO 🚧  
+
+## Pantalla virtual
+🚧 TODO 🚧  
+* Pantalla virtual grande... pantalla física menor: Moverse por el entorno (cocoball)
+
+## Generación directa de vídeo
+🚧 TODO 🚧  
+* Cursor
+
+## Aplicaciones??
+🚧 TODO 🚧  
 
 
 
