@@ -75,6 +75,7 @@
     * [Ejemplo 42: Lamp-Test con refresh 4x4](#ejemplo-42-lamp-test-con-refresh-4x4)  
   * [Señal de vídeo](#se%C3%B1al-de-v%C3%ADdeo-1)  
   * [Dibujando sprites de 4x4](#dibujando-sprites-de-4x4)  
+    * [Ejemplo 43: Dibujo de un sprite](#ejemplo-43-dibujo-de-un-sprite)  
 
 
 # Introducción
