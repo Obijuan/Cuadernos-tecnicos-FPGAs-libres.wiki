@@ -77,6 +77,7 @@
   * [Dibujando sprites de 4x4](#dibujando-sprites-de-4x4)  
     * [Ejemplo 43: Dibujo de un sprite](#ejemplo-43-dibujo-de-un-sprite)  
     * [Ejemplo 44: Animación de dos sprites](#ejemplo-44-animaci%C3%B3n-de-dos-sprites)  
+    * [Ejemplo 45: Animación de 9 sprites](#ejemplo-45-animaci%C3%B3n-de-9-sprites)  
 
 
 # Introducción
