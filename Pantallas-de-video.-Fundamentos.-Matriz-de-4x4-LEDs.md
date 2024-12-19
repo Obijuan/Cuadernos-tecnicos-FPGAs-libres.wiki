@@ -1251,7 +1251,7 @@ La memoria ROM contiene las filas del sprite. El **raster Y** selecciona la fila
 
 Este es el **resultado**
 
-(Foto de la bola)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-18-Ej-43-result.png)  
 
 
 🚧 TODO 🚧  
