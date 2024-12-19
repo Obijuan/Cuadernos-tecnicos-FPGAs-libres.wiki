@@ -1292,7 +1292,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 🚧 TODO 🚧  
 (DEBUG)  
-* Animación de x fotogramas  
+* Ejemplo 46: Animación de x fotogramas: trampa que sube y baja  
 
 ## CGROM: ROM del generador de caracteres
 
