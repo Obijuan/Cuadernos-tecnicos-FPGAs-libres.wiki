@@ -1272,7 +1272,7 @@ En este ejemplo se muestra una **animación** de 2 sprites, que están almacenad
 Estos son los **dos sprites** de la animación:
 
 ```
-Sprite 0  Sprite 1
+Sprite 0   Sprite 1
 🔴⚫🔴⚫    ⚫🔴⚫🔴  
 ⚫🔴⚫🔴    🔴⚫🔴⚫  
 🔴⚫🔴⚫    ⚫🔴⚫🔴  
