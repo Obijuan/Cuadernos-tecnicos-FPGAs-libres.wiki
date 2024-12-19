@@ -1253,12 +1253,10 @@ Este es el **resultado**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-18-Ej-43-result.png)  
 
+### Ejemplo 44: Animación de dos sprites
 
 🚧 TODO 🚧  
 (DEBUG)  
-
-* Ejemplo 44: Animación sprite 4x4
-* Seleccionar una animación de 2 sprites
 
 ## CGROM: ROM del generador de caracteres
 
