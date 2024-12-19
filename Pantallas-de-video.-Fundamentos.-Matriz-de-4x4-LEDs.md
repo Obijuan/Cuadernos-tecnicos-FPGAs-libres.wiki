@@ -76,6 +76,7 @@
   * [Señal de vídeo](#se%C3%B1al-de-v%C3%ADdeo-1)  
   * [Dibujando sprites de 4x4](#dibujando-sprites-de-4x4)  
     * [Ejemplo 43: Dibujo de un sprite](#ejemplo-43-dibujo-de-un-sprite)  
+    * [Ejemplo 44: Animación de dos sprites](#ejemplo-44-animaci%C3%B3n-de-dos-sprites)  
 
 
 # Introducción
