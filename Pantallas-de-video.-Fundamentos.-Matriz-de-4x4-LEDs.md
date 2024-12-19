@@ -1273,10 +1273,10 @@ Estos son los **dos sprites** de la animación:
 
 ```
 Sprite 0   Sprite 1
-🔴⚫🔴⚫  ⚫🔴⚫🔴  
-⚫🔴⚫🔴  🔴⚫🔴⚫  
-🔴⚫🔴⚫  ⚫🔴⚫🔴  
-⚫🔴⚫🔴  🔴⚫🔴⚫  
+🔴⚫🔴⚫   ⚫🔴⚫🔴  
+⚫🔴⚫🔴   🔴⚫🔴⚫  
+🔴⚫🔴⚫   ⚫🔴⚫🔴  
+⚫🔴⚫🔴   🔴⚫🔴⚫  
 ```
   
 Este es el **circuito en Icestudio**
