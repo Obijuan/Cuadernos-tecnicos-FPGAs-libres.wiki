@@ -1256,6 +1256,40 @@ Este es el **resultado**
 
 ### Ejemplo 44: Animación de dos sprites
 
+En este ejemplo se muestra una **animación** de 2 sprites, que están almacenados en una ROM 8x4 (ROM 2x4x4). El bit de mayor peso se utiliza para seleccionar el sprite (0 ó 1). Así, el sprite 0 empieza en la **dirección 0** (000), y el sprite 1 en la **4** (100)
+
+| Direccion | Sprite | Fila |
+|-----------|--------|------|
+| 000       |  0     |  0   |
+| 001       |  0     |  1   |
+| 010       |  0     |  2   |
+| 011       |  0     |  3   |
+| 100       |  1     |  0   |
+| 101       |  1     |  1   |
+| 110       |  1     |  2   |
+| 111       |  1     |  3   |
+
+Estos son los **dos sprites** de la animación:
+
+```
+Sprite 0   Sprite 1
+🔴⚫🔴⚫  ⚫🔴⚫🔴  
+⚫🔴⚫🔴  🔴⚫🔴⚫  
+🔴⚫🔴⚫  ⚫🔴⚫🔴  
+⚫🔴⚫🔴  🔴⚫🔴⚫  
+```
+  
+Este es el **circuito en Icestudio**
+
+(Fotos)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+
+
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
