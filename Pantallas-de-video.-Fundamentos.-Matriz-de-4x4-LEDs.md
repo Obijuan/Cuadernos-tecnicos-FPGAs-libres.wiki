@@ -1291,6 +1291,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 🚧 TODO 🚧  
 (DEBUG)  
+* Animación de x sprites  
+* Animación de x fotogramas  
 
 ## CGROM: ROM del generador de caracteres
 
