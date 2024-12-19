@@ -1232,10 +1232,21 @@ Por ello, la **dirección** de la memoria de vídeo se descompone en **2 campos*
 
 ### Ejemplo 43: Dibujo de un Sprite
 
+Comenzamos con el ejemplo más sencillo: Dibujar un único sprite de 4x4. Como sólo es 1 sprite, necesitamos una **memoria ROM de 4x4**
+
+
+🚧 TODO 🚧  
+(DEBUG)  
+* Poner el sprite: Bola
+* Poner el circuito icestudio
+* Explicar funcionamiento del circuito
+* Poner foto del resultado
+
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Animación sprite 4x4
+* Ejemplo 44: Animación sprite 4x4
+* Seleccionar una animación de 2 sprites
 
 ## CGROM: ROM del generador de caracteres
 
