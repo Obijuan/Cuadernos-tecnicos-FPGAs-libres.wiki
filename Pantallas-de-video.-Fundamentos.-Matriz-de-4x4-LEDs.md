@@ -1287,11 +1287,10 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/pkD97xH-WvU/0.jpg)](https://www.youtube.com/watch?v=pkD97xH-WvU)   
 
-### Ejemplo 45: Animación xxxxx
+### Ejemplo 45: Animación de 9 sprites
 
 🚧 TODO 🚧  
 (DEBUG)  
-* Animación de x sprites  
 * Animación de x fotogramas  
 
 ## CGROM: ROM del generador de caracteres
