@@ -1234,7 +1234,7 @@ Por ello, la **dirección** de la memoria de vídeo se descompone en **2 campos*
 
 Comenzamos con el ejemplo más sencillo: Dibujar un único **sprite de 4x4**. Como sólo es 1 sprite, necesitamos una **memoria ROM de 4x4**
 
-Este es el **sprite** que se muestra en el ejemplo:
+Este es el **sprite** que se muestra en el ejemplo: una bola
 
 ```
 ⚫🔴🔴⚫  
@@ -1243,13 +1243,16 @@ Este es el **sprite** que se muestra en el ejemplo:
 ⚫🔴🔴⚫  
 ```
 
+Este es el **circuito en Icestudio**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-17-Ej-43-cto.png)  
 
-🚧 TODO 🚧  
-(DEBUG)  
-* Poner el circuito icestudio
-* Explicar funcionamiento del circuito
-* Poner foto del resultado
+La memoria ROM contiene las filas del sprite. El **raster Y** selecciona la fila en cada momento. Cada fila se **serializa** mediante un **multiplexor 4-1**, generando la **señal de vídeo**
+
+Este es el **resultado**
+
+(Foto de la bola)  
+
 
 🚧 TODO 🚧  
 (DEBUG)  
