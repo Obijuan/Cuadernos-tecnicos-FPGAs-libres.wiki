@@ -1290,6 +1290,19 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 45: Animación de 9 sprites
 
+Este ejemplo es una **animación** de **9 sprites**, que están almacenados en una ROM 16x4x4 (ROM 2x4x4). Los 4 bits de mayor peso  de la dirección se utilizan para seleccionar el sprite (0-8). Estos son los 9 sprites de la animación:
+
+```
+⚫⚫⚫⚫  ⚫⚫⚫⚫  ⚫⚫⚫⚫  🔴⚫⚫⚫  ⚫🔴⚫⚫  ⚫⚫🔴⚫  ⚫⚫⚫🔴  ⚫⚫⚫⚫  ⚫⚫⚫⚫
+⚫⚫⚫⚫  ⚫⚫⚫⚫  🔴⚫⚫⚫  ⚫🔴⚫⚫  🔴⚫🔴⚫  ⚫🔴⚫🔴  ⚫⚫🔴⚫  ⚫⚫⚫🔴  ⚫⚫⚫⚫
+⚫⚫⚫⚫  🔴⚫⚫⚫  ⚫🔴⚫⚫  ⚫⚫🔴⚫  ⚫⚫⚫🔴  🔴⚫⚫⚫  ⚫🔴⚫⚫  ⚫⚫🔴⚫  ⚫⚫⚫🔴
+🔴🔴🔴🔴  ⚫🔴🔴🔴  ⚫⚫🔴🔴  ⚫⚫⚫🔴  ⚫⚫⚫⚫  ⚫⚫⚫⚫  🔴⚫⚫⚫  🔴🔴⚫⚫  🔴🔴🔴⚫
+```
+
+Este es el **circuito en Icestudio**:
+
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 * Ejemplo 46: Animación de x fotogramas: trampa que sube y baja  
