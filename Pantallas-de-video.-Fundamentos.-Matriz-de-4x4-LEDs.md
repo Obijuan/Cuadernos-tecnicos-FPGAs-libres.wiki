@@ -1369,7 +1369,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 🚧 TODO 🚧  
 https://www.crystalfontz.com/blog/glossary/cgrom/?srsltid=AfmBOooiadK-wOGgDapnEhRdh-q7NhzQIzG3sftzGNc7g7NY7qXQOX_e
 * CGROM stands for Character Generator ROM
-
+* Ejemplo: Mostrar alfabeto
+* Ejemplo: Mostrar un mensaje (mensaje = ROM con los códigos de los caracteres del mensaje)
 
 ## Movimiento de sprites por la pantalla
 
