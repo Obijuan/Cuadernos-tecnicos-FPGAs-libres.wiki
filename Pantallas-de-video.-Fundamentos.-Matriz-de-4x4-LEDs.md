@@ -1354,10 +1354,14 @@ Aquí se muestra el contenido de la memoria ROM, con los 9 sprites:
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+[![Click to see the youtube video](http://img.youtube.com/vi/mTY4OMvNQZk/0.jpg)](https://www.youtube.com/watch?v=mTY4OMvNQZk)   
+
 
 🚧 TODO 🚧  
 (DEBUG)  
+
+### Ejemplo 46: Animación de x fotogramas
+
 * Ejemplo 46: Animación de x fotogramas: trampa que sube y baja  
 
 ## CGROM: ROM del generador de caracteres
