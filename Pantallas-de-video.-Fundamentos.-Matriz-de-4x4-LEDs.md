@@ -1386,12 +1386,14 @@ Ahora utilizamos **dos memorias ROM**. Una ROM de 4x4x4 (16x4) para almacenar lo
 
 Este es **el circuito en Icestudio**:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-21-Ej-46-cto.png)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
 
 🚧 TODO 🚧  
 (DEBUG)  
-
-* Ejemplo 46: Animación de x fotogramas: trampa que sube y baja  
 
 ## CGROM: ROM del generador de caracteres
 
