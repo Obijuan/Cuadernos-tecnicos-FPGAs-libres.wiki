@@ -1390,14 +1390,13 @@ Este es **el circuito en Icestudio**:
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
-
-🚧 TODO 🚧  
-(DEBUG)  
+[![Click to see the youtube video](http://img.youtube.com/vi/qwVaLfH7Oa4/0.jpg)](https://www.youtube.com/watch?v=qwVaLfH7Oa4)   
 
 ## CGROM: ROM del generador de caracteres
 
 🚧 TODO 🚧  
+(DEBUG)  
+
 https://www.crystalfontz.com/blog/glossary/cgrom/?srsltid=AfmBOooiadK-wOGgDapnEhRdh-q7NhzQIzG3sftzGNc7g7NY7qXQOX_e
 * CGROM stands for Character Generator ROM
 * Ejemplo: Mostrar alfabeto
