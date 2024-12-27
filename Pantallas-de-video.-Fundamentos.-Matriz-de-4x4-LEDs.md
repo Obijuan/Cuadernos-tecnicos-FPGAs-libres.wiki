@@ -1359,6 +1359,35 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 46: Animación de 10 fotogramas: Trampa
 
+En este ejemplo se realiza una **animación** de una **trampa de videojuego** que sube y baja. Se utilizan **4 sprites** para definir las posiciones de la trampa, y la animación consta de **10 fotogramas**
+
+Estos son los **4 sprites** utilizados para la animación de la trampa, numerados del **0** al **3**
+
+```
+Sprite 0   Sprite 1  Sprite 2  Sprite 3
+🔴🔴🔴🔴  ⚫⚫⚫⚫  ⚫⚫⚫⚫  ⚫⚫⚫⚫
+⚫🔴🔴⚫  🔴🔴🔴🔴  ⚫⚫⚫⚫  ⚫⚫⚫⚫
+⚫🔴🔴⚫  ⚫🔴🔴⚫  🔴🔴🔴🔴  ⚫⚫⚫⚫
+⚫🔴🔴⚫  ⚫🔴🔴⚫  ⚫🔴🔴⚫  🔴🔴🔴🔴
+```
+
+La animación está formada por **10 fotogramas**. Los 4 primeros se corresponden con el **sprite 0**, hay 2 con el **sprite 1**, dos con el **sprite 2** y otros dos con el **sprite 3**
+
+```
+    0         1          2         3         4         5          6         7          8         9
+🔴🔴🔴🔴    🔴🔴🔴🔴    🔴🔴🔴🔴    🔴🔴🔴🔴   ⚫⚫⚫⚫    ⚫⚫⚫⚫   ⚫⚫⚫⚫    ⚫⚫⚫⚫    ⚫⚫⚫⚫    ⚫⚫⚫⚫
+⚫🔴🔴⚫    ⚫🔴🔴⚫    ⚫🔴🔴⚫    ⚫🔴🔴⚫   🔴🔴🔴🔴    ⚫⚫⚫⚫   ⚫⚫⚫⚫    ⚫⚫⚫⚫    ⚫⚫⚫⚫    🔴🔴🔴🔴
+⚫🔴🔴⚫    ⚫🔴🔴⚫    ⚫🔴🔴⚫    ⚫🔴🔴⚫   ⚫🔴🔴⚫    🔴🔴🔴🔴   ⚫⚫⚫⚫    ⚫⚫⚫⚫    🔴🔴🔴🔴    ⚫🔴🔴⚫
+⚫🔴🔴⚫    ⚫🔴🔴⚫    ⚫🔴🔴⚫    ⚫🔴🔴⚫   ⚫🔴🔴⚫    ⚫🔴🔴⚫   🔴🔴🔴🔴    🔴🔴🔴🔴    ⚫🔴🔴⚫    ⚫🔴🔴⚫
+Sprite 0   Sprite 0  Sprite 0  Sprite 0  Sprite 1   Sprite 2  Sprite 3   Sprite 3  Sprite 2   Sprite 1
+```
+
+Ahora utilizamos **dos memorias ROM**. Una ROM de 4x4x4 (16x4) para almacenar los 4 sprites, y otra de 16x2 para indicar qué sprite se corresponde con cada uno de los 10 fotogramas
+
+Este es **el circuito en Icestudio**:
+
+(Dibujo)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
