@@ -1389,7 +1389,7 @@ Este es **el circuito en Icestudio**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-21-Ej-46-cto.png)  
 
-* Contenido de la ROM de sprites:
+* Contenido de la **ROM de sprites**:
 
 ```
 1111 //--Sprite 0
@@ -1413,7 +1413,7 @@ Este es **el circuito en Icestudio**:
 1111
 ```
 
-* Contenido de la ROM de fotogramas:
+* Contenido de la **ROM de fotogramas**:
 
 ```
 //--Sprite
