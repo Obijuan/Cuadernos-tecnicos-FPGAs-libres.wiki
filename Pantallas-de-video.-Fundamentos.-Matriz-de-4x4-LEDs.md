@@ -1478,6 +1478,8 @@ En esta página encontramos un juego de caracteres de 4x4: [Fontstruct.com](http
 ⚫🔴🔴⚫  ⚫🔴🔴⚫  🔴⚫⚫🔴  🔴⚫⚫🔴  ⚫🔴⚫⚫  🔴🔴🔴🔴
 ```
 
+* **Letras minúsculas**:
+
 🚧 TODO 🚧  
 (DEBUG)  
 
