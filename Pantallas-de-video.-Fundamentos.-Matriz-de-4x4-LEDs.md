@@ -1435,7 +1435,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## CGROM: ROM del generador de caracteres
 
-Una pantalla de 4x4 LEDs tiene una **resolución muy baja**, sin embargo es suficiente para representar **caracteres** (letras, números y signos de puntuación) de una manera "primitiva". Algunas letras no se distinguen bien, pero otras sí
+Una **pantalla de 4x4** LEDs tiene una **resolución muy baja**, sin embargo es suficiente para representar **caracteres** (letras, números y signos de puntuación) de una manera "primitiva". Algunas letras no se distinguen bien, pero otras sí
 
 En esta página encontramos un juego de caracteres de 4x4: [Fontstruct.com](https://fontstruct.com/fontstructions/show/1818638/4x4-font-3)
 
