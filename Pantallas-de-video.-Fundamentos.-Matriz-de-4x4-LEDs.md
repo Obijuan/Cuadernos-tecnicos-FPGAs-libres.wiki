@@ -1438,6 +1438,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 🚧 TODO 🚧  
 (DEBUG)  
 
+* Letras 4x4: https://fontstruct.com/fontstructions/show/1818638/4x4-font-3
+
 https://www.crystalfontz.com/blog/glossary/cgrom/?srsltid=AfmBOooiadK-wOGgDapnEhRdh-q7NhzQIzG3sftzGNc7g7NY7qXQOX_e
 * CGROM stands for Character Generator ROM
 * Ejemplo: Mostrar alfabeto
