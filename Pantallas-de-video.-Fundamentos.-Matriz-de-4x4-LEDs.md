@@ -1437,6 +1437,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 Una **pantalla de 4x4** LEDs tiene una **resolución muy baja**, sin embargo es suficiente para representar **caracteres** (letras, números y signos de puntuación) de una manera "primitiva". Algunas letras no se distinguen bien, pero otras sí
 
+### Caracteres 4x4
+
 En esta página encontramos un juego de caracteres de 4x4: [Fontstruct.com](https://fontstruct.com/fontstructions/show/1818638/4x4-font-3). Tiene letras **mayúsculas**, **minúsculas** y **números**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-22-font-4x4.png)  
