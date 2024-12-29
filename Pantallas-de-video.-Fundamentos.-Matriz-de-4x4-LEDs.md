@@ -2001,6 +2001,7 @@ Este es el contenido en formato texto para almacenar en una **memoria ROM**
 //
 ```
 
+### Ejemplo 47: Mostrar todos los caracteres de la CGROM
 
 🚧 TODO 🚧  
 (DEBUG)  
