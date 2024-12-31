@@ -2012,6 +2012,10 @@ Se utiliza un **contador de 7 bits** para establecer el código del carácter a 
 
 Este es **el circuito en Icestudio**:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-23-Ej-47-cto.png)  
+
+El contenido de la **CGROM** está disponible en este fichero: [cgrom-4x4-font.list](). En el circuito de Icestudio el contenido de este fichero está copiado en el parámetro de la memoria ROM. Se podría incluir el fichero directamente, pero se ha dejado así para que el proyecto sólo dependa de un único fichero icestudio (y no haya que estar trabajando con el .ice y el .list)
+
 (Dibujo)  
 
 🚧 TODO 🚧  
