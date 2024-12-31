@@ -2014,9 +2014,11 @@ Este es **el circuito en Icestudio**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-23-Ej-47-cto.png)  
 
-El contenido de la **CGROM** está disponible en este fichero: [cgrom-4x4-font.list](). En el circuito de Icestudio el contenido de este fichero está copiado en el parámetro de la memoria ROM. Se podría incluir el fichero directamente, pero se ha dejado así para que el proyecto sólo dependa de un único fichero icestudio (y no haya que estar trabajando con el .ice y el .list)
+El contenido de la **CGROM** está disponible en este fichero: [cgrom-4x4-font.list](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/cgrom-4x4-font.list). En el circuito de Icestudio el contenido de este fichero está copiado en el parámetro de la memoria ROM. Se podría incluir el fichero directamente, pero se ha dejado así para que el proyecto sólo dependa de un único fichero icestudio (y no haya que estar trabajando con el .ice y el .list)
 
-(Dibujo)  
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
 
 🚧 TODO 🚧  
 (DEBUG)  
