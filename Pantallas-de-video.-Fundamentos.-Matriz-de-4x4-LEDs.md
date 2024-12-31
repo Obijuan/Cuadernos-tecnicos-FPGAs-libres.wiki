@@ -2018,7 +2018,8 @@ El contenido de la **CGROM** está disponible en este fichero: [cgrom-4x4-font.l
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+[![Click to see the youtube video](http://img.youtube.com/vi/q1w_ASgUWEs/0.jpg)](https://www.youtube.com/watch?v=q1w_ASgUWEs)   
+
 
 🚧 TODO 🚧  
 (DEBUG)  
