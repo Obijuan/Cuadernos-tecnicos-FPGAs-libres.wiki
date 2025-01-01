@@ -1435,7 +1435,19 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/qwVaLfH7Oa4/0.jpg)](https://www.youtube.com/watch?v=qwVaLfH7Oa4)   
 
-## CGROM: ROM del generador de caracteres
+## Generador de caracteres
+
+Un uso muy importante de las pantallas es mostrar **información textual**. Se imitan las páginas de los libros, pero dibujando los caracteres electrónicamente, en vez de impresos en papel
+
+La **información textual** está compuesta por **caracteres**, que representan las letras mayúsculas, mínúsculas, números, símbolos de puntuación, símbolos matemáticos etc.
+
+Los caracteres no son más que **sprites** como los que ya conocemos: matrices de bits que indican el estado de los LEDs. El circuito que dibuja los caracteres lo denominamos el **generador de caracteres**. Tiene una **memoria ROM** donde se almacenan todos los caracteres, que denominamos **CGROM**. Cada carácter queda unívocamente representado por un **número**: el **código del carácter**
+
+### Caracteres 4x4
+
+🚧 TODO 🚧  
+(DEBUG)  
+
 
 Una **pantalla de 4x4** LEDs tiene una **resolución muy baja**, sin embargo es suficiente para representar **caracteres** (letras, números y signos de puntuación) de una manera "primitiva". Algunas letras no se distinguen bien, pero otras sí
 
