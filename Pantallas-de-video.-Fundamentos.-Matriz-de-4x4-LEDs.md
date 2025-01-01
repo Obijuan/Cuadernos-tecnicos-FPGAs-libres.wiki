@@ -1455,7 +1455,11 @@ En esta página encontramos un juego de caracteres de 4x4: [Fontstruct.com](http
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-22-font-4x4.png)  
 
-Nuestro juego de caracteres tiene **85 símbolos**: `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,'?!*%()+_-/:<>=[]\^º `
+Nuestro juego de caracteres tiene **85 símbolos**: `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,'?!*%()+_-/:<>=[]\^º `, con los siguientes códigos:
+
+| Carácter | A  | B |
+|----------|----|---|
+| Código   | 0  | 1 |
 
 ### Letras mayúsculas
 
