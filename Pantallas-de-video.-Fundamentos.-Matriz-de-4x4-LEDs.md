@@ -1443,7 +1443,7 @@ La **información textual** está compuesta por **caracteres**, que representan 
 
 Los caracteres no son más que **sprites** como los que ya conocemos: matrices de bits que indican el estado de los LEDs. El circuito que dibuja los caracteres lo denominamos el **generador de caracteres**. Tiene una **memoria ROM** donde se almacenan todos los caracteres, que denominamos **CGROM**. Cada carácter queda unívocamente representado por un **número**: el **código del carácter**
 
-### Caracteres 4x4
+### Juego de caracteres 4x4
 
 🚧 TODO 🚧  
 (DEBUG)  
