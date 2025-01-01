@@ -84,6 +84,7 @@
       * [Letras mayúsculas](#letras-may%C3%BAsculas)  
       * [Letras minúsculas](#letras-min%C3%BAsculas)  
       * [Dígitos](#d%C3%ADgitos)  
+      * [Símbolos especiales](#s%C3%ADmbolos-especiales)  
     * [Ejemplo 47: Mostrar todos los caracteres de la CGROM](#ejemplo-47-mostrar-todos-los-caracteres-de-la-cgrom)  
 
 
