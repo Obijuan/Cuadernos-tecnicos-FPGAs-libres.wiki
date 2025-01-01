@@ -1451,7 +1451,11 @@ En esta página encontramos un juego de caracteres de 4x4: [Fontstruct.com](http
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-22-font-4x4.png)  
 
-* **Letras mayúsculas**:
+Nuestro juego de caracteres tiene **85 símbolos**: `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,'?!*%()+_-/:<>=[]\^º `
+
+### Letras mayúsculas
+
+En total tenemos 26 letras mayúsculas en nuestro juego de caracteres. Esta es la pinta que tienen
 
 ```
   A        B        C       D        E
@@ -1485,7 +1489,7 @@ En esta página encontramos un juego de caracteres de 4x4: [Fontstruct.com](http
 ⚫🔴🔴⚫  ⚫🔴🔴⚫  🔴⚫⚫🔴  🔴⚫⚫🔴  ⚫🔴⚫⚫  🔴🔴🔴🔴
 ```
 
-Este es el contenido en formato texto para almacenar en una **memoria ROM**
+Este es el contenido en **formato texto** para almacenar en una **memoria ROM** (CGROM)
 
 ```
 //-- Caracteres: Letras mayusculas 4x4
@@ -1620,7 +1624,7 @@ Este es el contenido en formato texto para almacenar en una **memoria ROM**
 1111
 ```
 
-* **Letras minúsculas**:
+* **Letras minúsculas** (26):
 ```
    a       b        c       d         e
 ⚫⚫⚫⚫  🔴⚫⚫⚫  ⚫⚫⚫⚫  ⚫⚫⚫🔴  ⚫⚫⚫⚫
@@ -1788,7 +1792,7 @@ Este es el contenido en formato texto para almacenar en una **memoria ROM**
 //
 ```
 
-* **Números**:
+* **Números** (10):
 
 ```
    0       1        2       3        4     
@@ -1858,7 +1862,7 @@ Este es el contenido en formato texto para almacenar en una **memoria ROM**
 0001
 ```
 
-* **Símbolos especiales**:
+* **Símbolos especiales** (22):
 
 ```
    .       ,        '        ?       !
