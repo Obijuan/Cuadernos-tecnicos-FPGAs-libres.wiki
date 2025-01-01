@@ -1494,9 +1494,6 @@ Nuestro juego de caracteres tiene **85 símbolos**: `ABCDEFGHIJKLMNOPQRSTUVWXYZa
 | Código   | 80 | 81| 82| 83| 84       | 
 
 
-(DEBUG)
-
-
 ### Letras mayúsculas
 
 En total tenemos 26 letras mayúsculas en nuestro juego de caracteres. Esta es la pinta que tienen
