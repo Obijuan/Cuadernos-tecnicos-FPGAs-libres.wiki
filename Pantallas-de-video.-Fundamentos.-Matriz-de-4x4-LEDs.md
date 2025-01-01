@@ -2064,6 +2064,11 @@ En total hay **23 caracteres** usados como símbolos de puntuación, operaciones
 0000
 ```
 
+### CGROM
+
+🚧 TODO 🚧  
+(DEBUG)  
+
 ### Ejemplo 47: Mostrar todos los caracteres de la CGROM
 
 En este ejemplo se muestran **TODOS los caracteres** almacenados en la **CGROM**: letras mayúsculas, minúsculas, números y símbolos especiales. Hay un total de **84 caracteres**. Cada carácter tiene su propio código, comenzando por el 0
