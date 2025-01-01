@@ -1800,7 +1800,7 @@ Este es el contenido en formato texto para almacenar en una **memoria ROM** (CGR
 
 ### Dígitos
 
-Esta es la pinta que tienen los 10 dígitos del **sistema decimal**
+Esta es la pinta que tienen los **10 dígitos** del **sistema decimal**
 
 ```
    0       1        2       3        4     
@@ -1816,7 +1816,7 @@ Esta es la pinta que tienen los 10 dígitos del **sistema decimal**
 🔴🔴🔴⚫  ⚫🔴🔴⚫  ⚫⚫⚫🔴  ⚫🔴🔴⚫  ⚫⚫⚫🔴
 ```
 
-Este es el contenido en formato texto para almacenar en una **memoria ROM**
+Este es el contenido en formato texto para almacenar en una **memoria ROM** (CGROM)
 
 ```
 0110 //-- 0
@@ -1870,7 +1870,9 @@ Este es el contenido en formato texto para almacenar en una **memoria ROM**
 0001
 ```
 
-* **Símbolos especiales** (22):
+### Símbolos especiales
+
+En total hay **23 caracteres** usados como símbolos de puntuación, operaciones matemáticas, etc... Entre estos símbolos está contenido el **espacio**, que en este juego de caracteres se ha puesto el último
 
 ```
    .       ,        '        ?       !
@@ -1897,11 +1899,11 @@ Este es el contenido en formato texto para almacenar en una **memoria ROM**
 ⚫⚫🔴⚫  ⚫⚫⚫⚫  ⚫🔴⚫⚫  ⚫⚫🔴⚫  ⚫⚫🔴⚫
 🔴🔴⚫⚫  🔴🔴🔴🔴  ⚫🔴🔴⚫  ⚫🔴🔴⚫  ⚫⚫⚫🔴
 
-   ^       º
-⚫🔴⚫⚫  ⚫🔴⚫⚫  
-🔴⚫🔴⚫  🔴⚫🔴⚫
-⚫⚫⚫⚫  ⚫🔴⚫⚫
-⚫⚫⚫⚫  ⚫⚫⚫⚫
+   ^       º     espacio
+⚫🔴⚫⚫  ⚫🔴⚫⚫  ⚫⚫⚫⚫
+🔴⚫🔴⚫  🔴⚫🔴⚫  ⚫⚫⚫⚫
+⚫⚫⚫⚫  ⚫🔴⚫⚫  ⚫⚫⚫⚫
+⚫⚫⚫⚫  ⚫⚫⚫⚫  ⚫⚫⚫⚫
 ```
 
 * Este es el contenido en formato texto para almacenar en una **memoria ROM**
@@ -2018,6 +2020,10 @@ Este es el contenido en formato texto para almacenar en una **memoria ROM**
 0100
 0000
 //
+0000 //-- Espacio
+0000
+0000
+0000
 ```
 
 ### Ejemplo 47: Mostrar todos los caracteres de la CGROM
