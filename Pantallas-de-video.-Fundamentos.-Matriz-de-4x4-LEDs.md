@@ -1457,9 +1457,16 @@ En esta página encontramos un juego de caracteres de 4x4: [Fontstruct.com](http
 
 Nuestro juego de caracteres tiene **85 símbolos**: `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,'?!*%()+_-/:<>=[]\^º `, con los siguientes códigos:
 
-| Carácter | A  | B |
-|----------|----|---|
-| Código   | 0  | 1 |
+| Carácter | A  | B | C | D | E | F | G | H | I | J |
+|----------|----|---|---|---|---|---|---|---|---|---|
+| Código   | 0  | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+
+| Carácter | K  | L | M | N | O | P | Q | R | S | T |
+|----------|----|---|---|---|---|---|---|---|---|---|
+| Código   | 10 | 11| 12| 13| 14| 15| 16| 17| 18| 19|
+
+
+
 
 ### Letras mayúsculas
 
