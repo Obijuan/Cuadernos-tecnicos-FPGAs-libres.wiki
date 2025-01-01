@@ -2067,6 +2067,15 @@ En total hay **23 caracteres** usados como símbolos de puntuación, operaciones
 
 ### CGROM
 
+La CGROM es la **memoria ROM** que contiene todo el **juego de caracteres**, que en nuestro caso es de 85 caracteres. Para identificar cada carácter necesitamos por tanto un **código de 7 bits**. Esto nos permite numerar los caracteres del 0 a. 127, pero en nuestro caso sólo llegamos al 85
+
+Cada carácter está formado por **4 filas** de 4 bits. Para representar cada fila necesitamos **2 bits**. En la CGROM almacenamos las 4 filas de todos los caracteres
+
+La **dirección de la CGROM** se descompone en **2 campos**: los **7 bits más significativos** contienen el código del carácter y los **2 de menor peso** el número de fila:
+
+(Dibujo)
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
