@@ -79,7 +79,7 @@
     * [Ejemplo 44: Animación de dos sprites](#ejemplo-44-animaci%C3%B3n-de-dos-sprites)  
     * [Ejemplo 45: Animación de 9 sprites](#ejemplo-45-animaci%C3%B3n-de-9-sprites)  
     * [Ejemplo 46: Animación de 10 fotogramas: Trampa](#ejemplo-46-animaci%C3%B3n-de-10-fotogramas-trampa)  
-  * [CGROM: ROM del generador de caracteres](#cgrom-rom-del-generador-de-caracteres)  
+  * [Generador de caracteres](#generador-de-caracteres)  
     * [Caracteres 4x4](#caracteres-4x4)  
     * [Ejemplo 47: Mostrar todos los caracteres de la CGROM](#ejemplo-47-mostrar-todos-los-caracteres-de-la-cgrom)  
 
