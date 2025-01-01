@@ -1797,7 +1797,9 @@ Este es el contenido en formato texto para almacenar en una **memoria ROM** (CGR
 //
 ```
 
-* **Números** (10):
+### Dígitos
+
+Esta es la pinta que tienen los 10 dígitos del **sistema decimal**
 
 ```
    0       1        2       3        4     
