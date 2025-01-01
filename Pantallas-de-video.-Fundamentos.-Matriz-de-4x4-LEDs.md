@@ -81,6 +81,7 @@
     * [Ejemplo 46: Animación de 10 fotogramas: Trampa](#ejemplo-46-animaci%C3%B3n-de-10-fotogramas-trampa)  
   * [Generador de caracteres](#generador-de-caracteres)  
     * [Juego de caracteres 4x4](#juego-de-caracteres-4x4)  
+      * [Letras mayúsculas](#letras-may%C3%BAsculas)  
     * [Ejemplo 47: Mostrar todos los caracteres de la CGROM](#ejemplo-47-mostrar-todos-los-caracteres-de-la-cgrom)  
 
 
