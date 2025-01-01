@@ -1625,7 +1625,10 @@ Este es el contenido en **formato texto** para almacenar en una **memoria ROM** 
 1111
 ```
 
-* **Letras minúsculas** (26):
+### Letras minúsculas
+
+Las mismas 26 letras mayúsculas tienen su correspondiente letra minúscula
+
 ```
    a       b        c       d         e
 ⚫⚫⚫⚫  🔴⚫⚫⚫  ⚫⚫⚫⚫  ⚫⚫⚫🔴  ⚫⚫⚫⚫
@@ -1658,7 +1661,7 @@ Este es el contenido en **formato texto** para almacenar en una **memoria ROM** 
 ⚫🔴🔴🔴  ⚫🔴🔴⚫  🔴⚫⚫🔴  🔴⚫⚫🔴  ⚫⚫⚫🔴  🔴🔴🔴⚫
 ```
 
-Este es el contenido en formato texto para almacenar en una **memoria ROM**
+Este es el contenido en formato texto para almacenar en una **memoria ROM** (CGROM)
 
 ```
 //-- LETRAS MINUSCULAS
