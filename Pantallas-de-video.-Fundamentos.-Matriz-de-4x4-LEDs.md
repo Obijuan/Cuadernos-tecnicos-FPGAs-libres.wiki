@@ -83,6 +83,7 @@
     * [Juego de caracteres 4x4](#juego-de-caracteres-4x4)  
       * [Letras mayúsculas](#letras-may%C3%BAsculas)  
       * [Letras minúsculas](#letras-min%C3%BAsculas)  
+      * [Dígitos](#d%C3%ADgitos)  
     * [Ejemplo 47: Mostrar todos los caracteres de la CGROM](#ejemplo-47-mostrar-todos-los-caracteres-de-la-cgrom)  
 
 
