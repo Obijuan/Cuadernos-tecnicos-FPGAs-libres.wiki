@@ -2067,7 +2067,7 @@ En total hay **23 caracteres** usados como símbolos de puntuación, operaciones
 
 ### CGROM
 
-La CGROM es la **memoria ROM** que contiene todo el **juego de caracteres**, que en nuestro caso es de 85 caracteres. Para identificar cada carácter necesitamos por tanto un **código de 7 bits**. Esto nos permite numerar los caracteres del 0 a. 127, pero en nuestro caso sólo llegamos al 85
+La CGROM (Character Generator ROM) es la **memoria ROM** que contiene todo el **juego de caracteres**, que en nuestro caso es de 85 caracteres. Para identificar cada carácter necesitamos por tanto un **código de 7 bits**. Esto nos permite numerar los caracteres del 0 a. 127, pero en nuestro caso sólo llegamos al 85
 
 Cada carácter está formado por **4 filas** de 4 bits. Para representar cada fila necesitamos **2 bits**. En la CGROM almacenamos las 4 filas de todos los caracteres
 
@@ -2104,8 +2104,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 * Refactor!
 * Poner post en twitter y mastodon
-https://www.crystalfontz.com/blog/glossary/cgrom/?srsltid=AfmBOooiadK-wOGgDapnEhRdh-q7NhzQIzG3sftzGNc7g7NY7qXQOX_e
-* CGROM stands for Character Generator ROM
 * Memoria de vídeo de caracteres
 * Ejemplo: Mostrar un mensaje (mensaje = ROM con los códigos de los caracteres del mensaje)
 
@@ -2128,6 +2126,8 @@ https://www.crystalfontz.com/blog/glossary/cgrom/?srsltid=AfmBOooiadK-wOGgDapnEh
 ## Aplicaciones??
 🚧 TODO 🚧  
 
+CGROM:  
+https://www.crystalfontz.com/blog/glossary/cgrom/?srsltid=AfmBOooiadK-wOGgDapnEhRdh-q7NhzQIzG3sftzGNc7g7NY7qXQOX_e
 
 
 
