@@ -2073,13 +2073,14 @@ Cada carácter está formado por **4 filas** de 4 bits. Para representar cada fi
 
 La **dirección de la CGROM** se descompone en **2 campos**: los **7 bits más significativos** contienen el código del carácter y los **2 de menor peso** el número de fila:
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-24-CGROM-address.svg)  
 
-
-🚧 TODO 🚧  
-(DEBUG)  
+La CGROM consiste en una **memoria ROM** de 512x4 (128x4x4), que tiene direcciones de **9 bits**. Su contenido está disponible en este fichero: [cgrom-4x4-font.list](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/cgrom-4x4-font.list). 
 
 ### Ejemplo 47: Mostrar todos los caracteres de la CGROM
+
+🚧 TODO 🚧  
+(DEBUG) 
 
 En este ejemplo se muestran **TODOS los caracteres** almacenados en la **CGROM**: letras mayúsculas, minúsculas, números y símbolos especiales. Hay un total de **84 caracteres**. Cada carácter tiene su propio código, comenzando por el 0
 
@@ -2091,7 +2092,7 @@ Este es **el circuito en Icestudio**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-23-Ej-47-cto.png)  
 
-El contenido de la **CGROM** está disponible en este fichero: [cgrom-4x4-font.list](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/cgrom-4x4-font.list). En el circuito de Icestudio el contenido de este fichero está copiado en el parámetro de la memoria ROM. Se podría incluir el fichero directamente, pero se ha dejado así para que el proyecto sólo dependa de un único fichero icestudio (y no haya que estar trabajando con el .ice y el .list)
+ En el circuito de Icestudio el contenido de este fichero está copiado en el parámetro de la memoria ROM. Se podría incluir el fichero directamente, pero se ha dejado así para que el proyecto sólo dependa de un único fichero icestudio (y no haya que estar trabajando con el .ice y el .list)
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
