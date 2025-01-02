@@ -95,6 +95,7 @@
     * [Ruta de datos para el renderizado del sprite](#ruta-de-datos-para-el-renderizado-del-sprite)  
     * [Cálculo de la señal on-sprite](#c%C3%A1lculo-de-la-se%C3%B1al-on-sprite)  
     * [Cálculo de la señal active](#c%C3%A1lculo-de-la-se%C3%B1al-active)  
+    * [Ejemplo 49: Movimiento del sprite con los pulsadores](#ejemplo-49-movimimiento-del-sprite-con-los-pulsadores)  
 
 
 # Introducción
