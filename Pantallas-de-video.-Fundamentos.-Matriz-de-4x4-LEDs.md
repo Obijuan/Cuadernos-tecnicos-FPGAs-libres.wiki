@@ -93,6 +93,7 @@
     * [Posiciones de un sprite 2x2 en la pantalla 4x4](#posiciones-de-un-sprite-2x2-en-la-pantalla-4x4)  
     * [Señales de control del renderizado del sprite](#se%C3%B1ales-de-control-del-renderizado-del-sprite)  
     * [Ruta de datos para el renderizado del sprite](#ruta-de-datos-para-el-renderizado-del-sprite)  
+    * [Cálculo de la señal on-sprite](#c%C3%A1lculo-de-la-se%C3%B1al-on-sprite)  
 
 
 # Introducción
