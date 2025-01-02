@@ -2203,6 +2203,8 @@ La señal **active** es una señal de estado, que se activa cuando el ráster en
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-33-sprite-2x2-cto-4.svg)  
 
+### Ejemplo 49: Movimimiento del sprite con los pulsadores
+
 🚧 TODO 🚧  
 (DEBUG)  
 
