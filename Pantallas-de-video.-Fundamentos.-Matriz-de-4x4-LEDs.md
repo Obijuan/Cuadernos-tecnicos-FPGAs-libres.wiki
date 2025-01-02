@@ -2135,7 +2135,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Movimiento de sprites por la pantalla
 
-Típicamente los sprites que se dibujan son más pequeños que la propia pantalla. En los ejemplos de este cuaderno como trabajamos con bajas resoluciones, los sprites son del mismo tamaño que ellas
+Típicamente los sprites que se dibujan son más pequeños que la propia pantalla. En los ejemplos de este cuaderno como trabajamos con bajas resoluciones, los sprites son del mismo tamaño que ellas  
 
 En este apartado vamos a dibujar **sprites 2x2** en la **pantalla 4x4**. A diferencia de la pantalla 3x3, ahora utilizamos **rásteres binarios** en vez de unarios. Por esto los circuitos cambian
 
@@ -2148,7 +2148,7 @@ Para los experimentos vamos a utilizar el mismo **sprite** de prueba que usamos 
 
 ### Posiciones de un sprite 2x2 en la pantalla 4x4
 
-El **sprite 2x2** puede estar en un total de **9 posiciones** en las que es **totalmente visible**. Hay 5 posiciones adicionales donde NO sería visible, pero estos casos **NO** los comtemplamos. Siempre queremos que se vea el **sprite completo**. Tampoco queremos que se vea partido: un trozo por la derecha y otro por la izquierda
+El **sprite 2x2** puede estar en un total de **9 posiciones** en las que es **totalmente visible**. Hay 5 posiciones adicionales donde NO sería visible, pero estos casos **NO** los comtemplamos. Siempre queremos que se vea el **sprite completo**. Tampoco queremos que se vea partido: un trozo por la derecha y otro por la izquierda  
 
 Estas son las **9 posiciones visibles**: (0,0), (1,0), (2,0), (0,1), (1,1), (2,1), (0,2), (1,2) y (2,2)
 
