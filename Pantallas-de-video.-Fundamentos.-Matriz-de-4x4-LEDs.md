@@ -2179,6 +2179,10 @@ El sprite se almacena en una **memoria ROM 2x2**, que tiene 1 bit para indicar l
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-29-sprite-2x2-cto.svg)  
 
+El contador **offset_X** se pone a **0** cuando el ráster alcanza el extremo derecho mediante la señal **Hsync**. El contador **offset_Y** se pone a 0 cuando el ráster termina de recorrer la pantalla, con la señal **Vsync**
+
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
