@@ -89,6 +89,7 @@
     * [Ejemplo 47: Mostrar todos los caracteres de la CGROM](#ejemplo-47-mostrar-todos-los-caracteres-de-la-cgrom)  
     * [Memoria de vídeo para texto](#memoria-de-v%C3%ADdeo-para-texto)  
     * [Ejemplo 48: Mostrando un mensaje de texto en la pantalla](#ejemplo-48-mostrando-un-mensaje-de-texto-en-la-pantalla)  
+  * [Movimiento de sprites por la pantalla](#movimiento-de-sprites-por-la-pantalla)  
 
 
 # Introducción
