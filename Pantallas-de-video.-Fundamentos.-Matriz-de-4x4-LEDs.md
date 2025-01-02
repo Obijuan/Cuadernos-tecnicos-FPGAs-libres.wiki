@@ -2097,7 +2097,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Poner post en twitter y mastodon
 * Ejemplo: Mostrar un mensaje (mensaje = ROM con los códigos de los caracteres del mensaje)
 
 ## Movimiento de sprites por la pantalla
