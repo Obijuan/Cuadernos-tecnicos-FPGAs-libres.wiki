@@ -2152,12 +2152,10 @@ El **sprite 2x2** puede estar en un total de **9 posiciones** en las que es **to
 
 Estas son las **9 posiciones visibles**: (0,0), (1,0), (2,0), (0,1), (1,1), (2,1), (0,2), (1,2) y (2,2)
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-26-sprite-2x2.svg)  
 
 🚧 TODO 🚧  
 (DEBUG)  
-
-* Movimiento de sprites 2x2 en pantalla 4x4
 
 ## Pantalla de caracteres
 🚧 TODO 🚧  
