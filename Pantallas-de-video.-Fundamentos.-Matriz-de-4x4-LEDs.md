@@ -2189,6 +2189,8 @@ Por último queda el incremento de los contadores offset_x y offset_y. El contad
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-32-sprite-2x2-cto-3.svg)  
 
+### Cálculo de la señal on-sprite
+
 🚧 TODO 🚧  
 (DEBUG)  
 
