@@ -2175,6 +2175,10 @@ En esta figura se muestra el **estado** de todas estas señales según va avanza
 
 ### Ruta de datos para el renderizado del sprite
 
+El sprite se almacena en una **memoria ROM 2x2**, que tiene 1 bit para indicar la dirección (0, 1) y dos bits de salida con los pixeles de la fila. Se direcciona mediante un **contador de 1 bit** (que es un biestable T), llamado **Offset_Y**. La salida se lleva a un **multiplexor 2-1** para sacar el pixel correspondiente según el valor del **contador de 1 bit**, llamadp **Offset_X**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-29-sprite-2x2-cto.svg)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
