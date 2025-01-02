@@ -2202,7 +2202,7 @@ La señal **on-sprite** se calcula a partir del **ráster** (rasX, rasY) y de la
 
 La señal **active** es una señal de estado, que se activa cuando el ráster entra en el sprite, por la esquina superior izquierda, y se mantiene activa hasta que el ráster sale por el extremo derecho izquierdo del sprite. Su significado es: "El sprite actual está siendo renderizado"
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-33-sprite-2x2-cto-4.svg)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-34-sprite-2x2-cto-5.svg)  
 
 ### Ejemplo 49: Movimimiento del sprite con los pulsadores
 
