@@ -2091,12 +2091,12 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/q1w_ASgUWEs/0.jpg)](https://www.youtube.com/watch?v=q1w_ASgUWEs)   
 
+### Memoria de vídeo para texto
 
 🚧 TODO 🚧  
 (DEBUG)  
 
 * Poner post en twitter y mastodon
-* Memoria de vídeo de caracteres
 * Ejemplo: Mostrar un mensaje (mensaje = ROM con los códigos de los caracteres del mensaje)
 
 ## Movimiento de sprites por la pantalla
