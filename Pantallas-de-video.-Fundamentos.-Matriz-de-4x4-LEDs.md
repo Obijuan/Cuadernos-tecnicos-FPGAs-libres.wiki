@@ -2185,9 +2185,9 @@ La señal **On_sprite** se utiliza para sacar los bits del sprite cuando el rás
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-31-sprite-2x2-cto-2.svg)  
 
-Por último queda el incremento de los contadores offset_x y offset_y. El contador **offset_X** se incrementa siempre que el ráster está sobre el sprite. El contador **offset_Y** se incrementa cuando el sprite está **activo** (Señal active a 1) y se alcanza el extremo derecho de la pantalla (señal HSync a on). Este es el circuito completo de la ruta de datos:
+Por último queda el incremento de los contadores offset_x y offset_y. El contador **offset_X** se incrementa siempre que el ráster está sobre el sprite. El contador **offset_Y** se incrementa cuando el sprite está **activo** (Señal active a 1) y se alcanza el extremo derecho de la pantalla (señal HSync a on). Este es el **circuito completo** de la ruta de datos:
 
-
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-32-sprite-2x2-cto-3.svg)  
 
 🚧 TODO 🚧  
 (DEBUG)  
