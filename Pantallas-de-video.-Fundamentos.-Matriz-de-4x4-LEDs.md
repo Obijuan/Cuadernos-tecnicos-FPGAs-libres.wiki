@@ -2192,6 +2192,10 @@ Por último queda el incremento de los contadores offset_x y offset_y. El contad
 
 ### Cálculo de la señal on-sprite
 
+La señal **on-sprite** se calcula a partir del **ráster** (rasX, rasY) y de la posición actual del sprite, que está dada por las etiquetas Sx y Sy
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-33-sprite-2x2-cto-4.svg)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
