@@ -2079,14 +2079,7 @@ La CGROM consiste en una **memoria ROM** de 512x4 (128x4x4), que tiene direccion
 
 ### Ejemplo 47: Mostrar todos los caracteres de la CGROM
 
-🚧 TODO 🚧  
-(DEBUG) 
-
-En este ejemplo se muestran **TODOS los caracteres** almacenados en la **CGROM**: letras mayúsculas, minúsculas, números y símbolos especiales. Hay un total de **84 caracteres**. Cada carácter tiene su propio código, comenzando por el 0
-
-La CGROM consiste en una **memoria ROM** de 512x4. Tiene direcciones de **9 bits**. Los 7 bits de mayor peso indican **el código del carácter** (0-127), y los 2 bits de menor peso **la fila** dentro del carácter
-
-Se utiliza un **contador de 7 bits** para establecer el código del carácter a visualizar. Se comienza con el código 0 que se corresponde con la letra `A`. Con el pulsador `SW1` se incrementa este contador, visualizándose el siguiente carácter de la ROM. Como el contador es **módulo 84**, al llegar al último se comienza de nuevo por el primero
+En este ejemplo se muestran **TODOS los caracteres** almacenados en la **CGROM**. Cada vez que se aprieta el pulsador `SW1` se muestra el siguiente carácter, hasta llegar al último (espacio) donde se vuelve a comenzar
 
 Este es **el circuito en Icestudio**:
 
@@ -2102,7 +2095,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Refactor!
 * Poner post en twitter y mastodon
 * Memoria de vídeo de caracteres
 * Ejemplo: Mostrar un mensaje (mensaje = ROM con los códigos de los caracteres del mensaje)
