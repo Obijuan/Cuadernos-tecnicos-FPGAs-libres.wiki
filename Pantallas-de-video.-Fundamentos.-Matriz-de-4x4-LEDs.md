@@ -2110,9 +2110,31 @@ La anchura de esta memoria es de **7 bits**, que se corresponde con el **tamaño
 
 ### Ejemplo 48: Mostrando un mensaje de texto en la pantalla
 
+En este ejemplo se muestra en la pantalla el mensaje `HOLA ` de forma automática, enseñando un carácter cada segundo. Este mensaje se almacena en la **Memoria de Vídeo de texto**. Utilizamos una memoria ROM de **3x7**. En ella almacenamos los **códigos de los caracteres** del mensaje. Este es el contenido de la memoria
+
+```
+//-- Mensaje de texto
+0x07  // 'H'
+0x0E  // 'O'
+0x0B  // 'L'
+0x00  // 'A'
+0x55  // ' '
+```
+
+Esta memoria de texto se conecta directamente a la CGROM. Se direcciona con un **contador de 3 bits módulo 5**, porque el mensaje tiene en total 5 caracteres. El contador se incrementa a la frecuencia de 1Hz, por lo que se muestra un carácter por segundo
+
+Este es el **circuito en Icestudio**
+
+(Dibujo)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)   
+
 🚧 TODO 🚧  
 (DEBUG)  
-
+* Post en mastodon
+* Post en twitter
 
 ## Movimiento de sprites por la pantalla
 
