@@ -2125,7 +2125,7 @@ Esta memoria de texto se conecta directamente a la CGROM. Se direcciona con un *
 
 Este es el **circuito en Icestudio**
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-25-Ej-48.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
