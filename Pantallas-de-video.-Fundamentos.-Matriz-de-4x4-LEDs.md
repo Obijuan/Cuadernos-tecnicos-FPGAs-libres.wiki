@@ -2175,10 +2175,13 @@ En esta figura se muestra el **estado** de todas estas señales según va avanza
 
 ### Ruta de datos para el renderizado del sprite
 
-
-
 🚧 TODO 🚧  
 (DEBUG)  
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-29-sprite-2x2-cto.svg)  
+
+
+
 
 ## Pantalla de caracteres
 🚧 TODO 🚧  
