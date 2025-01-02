@@ -2134,6 +2134,14 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Movimiento de sprites por la pantalla
 
+Típicamente los sprites que se dibujan son más pequeños que la propia pantalla. En los ejemplos de este cuaderno como trabajamos con bajas resoluciones, los sprites son del mismo tamaño que ellas
+
+En este apartado vamos a dibujar **sprites 2x2** en la **pantalla 4x4**. A diferencia de la pantalla 3x3, ahora utilizamos **rásteres binarios** en vez de unarios. Por esto los circuitos cambian
+
+### Posiciones de un sprite 2x2 en la pantalla 4x4
+
+
+
 
 🚧 TODO 🚧  
 (DEBUG)  
