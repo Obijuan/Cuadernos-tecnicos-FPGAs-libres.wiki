@@ -2103,10 +2103,15 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Memoria de vídeo para texto
 
+Para mostrar mensajes de texto en las pantallas lo que hacemos es escribir los caracteres (sus códigos) en una memoria que denominamos **memoria de vídeo de texto**. En ella se almacenan los códigos de los caracteres que queremos mostrar en la pantalla
+
+La anchura de esta memoria es de **7 bits**, que se corresponde con el **tamaño del código de caracteres**. El tamaño de la memoria depende de la longitud del mensaje a almacenar. La salida de la memoria de vídeo de texto se conecta directamente a la **CGROM**. Así podemos tener memorias de 3x7 (para mensajes cortos de hasta 8 caracteres), de 4x7 (hasta 16 caracteres), de 5x7 (hasta 32 caracteres), etc...
+
+### Ejemplo 48: Mostrando un mensaje de texto en la pantalla
+
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Ejemplo: Mostrar un mensaje (mensaje = ROM con los códigos de los caracteres del mensaje)
 
 ## Movimiento de sprites por la pantalla
 
