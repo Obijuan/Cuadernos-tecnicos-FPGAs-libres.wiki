@@ -2181,6 +2181,12 @@ El sprite se almacena en una **memoria ROM 2x2**, que tiene 1 bit para indicar l
 
 El contador **offset_X** se pone a **0** cuando el ráster alcanza el extremo derecho mediante la señal **Hsync**. El contador **offset_Y** se pone a 0 cuando el ráster termina de recorrer la pantalla, con la señal **Vsync**
 
+La señal **On_sprite** se utiliza para sacar los bits del sprite cuando el ráster está sobre el sprite, y 0 en cuando está fuera del sprite
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-31-sprite-2x2-cto-2.svg)  
+
+Por último queda el incremento de los contadores offset_x y offset_y. El contador **offset_X** se incrementa siempre que el ráster está sobre el sprite. El contador **offset_Y** se incrementa cuando el sprite está **activo** (Señal active a 1) y se alcanza el extremo derecho de la pantalla (señal HSync a on). Este es el circuito completo de la ruta de datos:
+
 
 
 🚧 TODO 🚧  
