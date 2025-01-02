@@ -2158,6 +2158,23 @@ Estas son las **9 posiciones visibles**: (0,0), (1,0), (2,0), (0,1), (1,1), (2,1
 
 ### Señales de control del renderizado del sprite
 
+Para realizar el **renderizado del sprite** se utilizan varias señales, que dependen de la **posición del ráster**:
+
+* **Offset_X**: Posición x dentro del sprite. El valor de 0 se corresponde con la columna izquierda
+* **Offset_Y**: Posición y dentro del sprite. El valor de 0 se corresponde con la fila superior
+* **Hsync**: Se activa cuando el raster alcanza la columan del extremo derecho
+* **Vsync**: Se activa cuando el ráster alcanza la última posición de la pantalla (3,3)
+* **On-sprite**: Se activa cuando el ráster están sobre las posiciones del sprite
+* **Active**: Se activa al entrar en el sprite (esquina superior izquierda) y permanece a 1 durante todo su renderizado. Se desactiva cuando se alcanza la esquina inferior derecha del sprite 
+
+En esta figura se muestra el **estado** de todas estas señales según va avanzando el ráster por la pantalla
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-30-sprite-control.svg)  
+
+### Ruta de datos para el renderizado del sprite
+
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
