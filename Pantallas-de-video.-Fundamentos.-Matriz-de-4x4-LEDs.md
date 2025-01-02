@@ -90,6 +90,7 @@
     * [Memoria de vídeo para texto](#memoria-de-v%C3%ADdeo-para-texto)  
     * [Ejemplo 48: Mostrando un mensaje de texto en la pantalla](#ejemplo-48-mostrando-un-mensaje-de-texto-en-la-pantalla)  
   * [Movimiento de sprites por la pantalla](#movimiento-de-sprites-por-la-pantalla)  
+    * [Posiciones de un sprite 2x2 en la pantalla 4x4](#posiciones-de-un-sprite-2x2-en-la-pantalla-4x4)  
 
 
 # Introducción
