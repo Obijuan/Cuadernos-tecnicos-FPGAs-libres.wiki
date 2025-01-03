@@ -2262,8 +2262,55 @@ Nuestra pantalla tiene una resolución de pixeles (modo gráfico) de 4x4. La vam
 
 Los caracteres que vamos a usar tiene sólo una **resolución de 2x2 píxeles**. Es muy baja, por lo que no podemos representar letras ni números. No pasa nada. Definiremos otros símbolos de 2x2 píxeles
 
-Este es nuestro **repertorio de caracteres**:
+Este es nuestro **repertorio de caracteres**. En total hay **10 caracteres**
 
+```  
+ ┌    ┐     └     ┘
+🔴🔴  🔴🔴  🔴⚫  ⚫🔴
+🔴⚫  ⚫🔴  🔴🔴  🔴🔴
+
+ -    _    🟥    Blank
+🔴🔴  ⚫⚫  🔴🔴  ⚫⚫  
+⚫⚫  🔴🔴  🔴🔴  ⚫⚫
+
+  \     /
+🔴⚫  ⚫🔴
+⚫🔴  🔴⚫
+```
+
+Los almacenamos en una **CGROM de 16x2x2**, que tiene capacidad para 16 caracteres, pero sólo hemos implementando 10. Este es el **contenido de la memoria**:
+
+```
+11 // S0: ┌
+10
+//
+11 // S1: ┐
+01
+//
+10 // S2: └
+11
+// 
+01 // S3: ┘ 
+11
+//
+11 // S4: -
+00
+//
+00 // S5: _
+11
+//
+11 // S6: 🟥
+11
+//
+00 // S7: Blank
+00
+//
+10 // S8: \
+01
+//
+01 // S9: /
+10
+```
 
 
 🚧 TODO 🚧  
