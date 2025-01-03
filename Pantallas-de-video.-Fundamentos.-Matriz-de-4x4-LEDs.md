@@ -2206,9 +2206,22 @@ La señal **active** es una señal de estado, que se activa cuando el ráster en
 
 ### Ejemplo 49: Movimimiento del sprite con los pulsadores
 
+En este ejemplo se mueve el sprite de prueba por todas las 9 posiciones donde es visible. Con el pulsador `SW1` se incrementa la posición x. Cuando llega al extremo derecho vuelve a la columna inicial. Con el pulsador `SW2` se incrementa la posición y. Cuando llega al extremo inferior vuelve a la fila inicial
+
+Como las direcciones de la memoria del sprite 2x2 son de 1 bit, se utilizan **biestables T** como los contadores **offX** y **offY**
+
+Este es el **circuito en Icestudio**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-35-Ej-49-cto.png)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
+* Ejemplo 50: Animación...
 
 ## Pantalla de caracteres
 🚧 TODO 🚧  
