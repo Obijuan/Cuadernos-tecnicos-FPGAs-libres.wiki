@@ -2313,6 +2313,28 @@ Los almacenamos en una **CGROM de 16x2x2**, que tiene capacidad para 16 caracter
 10
 ```
 
+### Dibujando los caracteres en la pantalla
+
+Los caracteres a dibujar en la pantalla se encuentran almacenados en **la memoria de vídeo del modo texto**. En casa posición se encuentra el código del carácter. Las **posiciones 0 y 1** se corresponden con la **primera fila**, y las **posiciones 2 y 3** con la **segunda fila**
+
+La pantalla se refresca fila a fila, utilizando el **ráster**. Cuando el ráster x está en las posiciones 0 y 1 de la primera fila, lo que hay que renderizar es la primera fila del primer carácter de la memoria de texto. Cuando el ráster x está en las posiciones 2 y 3 de la misma fila, se renderiza la primera fila del segundo carácter
+
+Por tanto, de los **2 bits** del ráster, utilizamos el de **menor peso** para seleccionar el **pixel dentro de cada carácter**, y el de **mayor peso** para seleccionar el carácter de la **fila actual**
+
+Con el ráster y ocurre lo mismo: el bit de menor peso para seleccionar la fila dentro del carácter y el de mayor peso indica la fila de caracteres a usar
+
+### Ejemplo 51: Dibujando 4 caracteres en la pantalla
+
+En este ejemplo se pintan los 4 caracters almacenados en la memoria de texto. Por defecto se dibujan los caracters 0,1,2 y 3 que se corresponden con las esquinas de un rectángulo. Por tanto se muestra un **rectángulo** en la pantalla. Pero se han añadido otros contenidos que imprimen otros caracteres, para mostrar diferentes figuras
+
+Este es el **circuito en Icestudio**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-38-Ej-51-pantalla-texto.png)  
+
+Este es el **resultado**:
+
+(Dibujo)  
+
 
 🚧 TODO 🚧  
 
