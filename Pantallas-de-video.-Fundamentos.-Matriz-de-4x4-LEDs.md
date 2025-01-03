@@ -100,6 +100,7 @@
   * [Pantalla de Caracteres](#pantalla-de-caracteres)  
     * [Modo texto 2x2](#modo-texto-2x2)  
     * [Juego de caracteres de 2x2](#juego-de-caracteres-2x2)  
+    * [Dibujando los caracteres en la pantalla](#dibujando-los-caracteres-en-la-pantalla)  
 
 
 # Introducción
