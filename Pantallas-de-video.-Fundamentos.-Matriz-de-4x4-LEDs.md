@@ -2244,6 +2244,14 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/9tTlSs9UUA4/0.jpg)](https://www.youtube.com/watch?v=9tTlSs9UUA4)     
 
 ## Pantalla de caracteres
+
+Las pantallas antiguas utilizadas para los **primeros terminales** de vídeo NO permitían acceso directo a los píxeles, sino que en ellas se muestran **caracteres** en **posiciones fijas** de la pantalla. La resolución se expresa en **caracteres**. Así por ejemplo podemos tener una pantalla de **40x20 caracteres**. Significa que hay 40 columnas y 20 filas. En cada posición se almacena un carácter
+
+Actualmente las pantallas de los ordenadores permiten acceso a los píxeles, pero también acceso caracteres. Esto es lo que se llama **modo texto** y **modo gráfico**. Cuando se trabaja en modo texto, se especifican las coordenadas de los caracteres. Cuando se trabaja en modo gráfico se indican las coordenadas de cada pixel individual
+
+Estos caracteres, a su vez, tiene una resolución en píxeles. Por ejemplo 8x8. Pero cuando se trabaja **en modo texto** no se tiene acceso a estos píxeles, ni tampoco se puede dibujar el carácter en cualquier posición de píxel
+
+
 🚧 TODO 🚧  
 
 ## Pantalla virtual
