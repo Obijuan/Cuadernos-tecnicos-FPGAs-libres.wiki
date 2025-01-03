@@ -2335,14 +2335,14 @@ Este es el **circuito en Icestudio**:
 
 Este es el **resultado**:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-39-Ej-51-resultado.png)  
 
-
-🚧 TODO 🚧  
-
-## Pantalla virtual
+## Pantalla gráfica virtual
 🚧 TODO 🚧  
 * Pantalla virtual grande... pantalla física menor: Moverse por el entorno (cocoball)
+
+## Pantalla de texto virtual
+🚧 TODO 🚧
 
 ## Generación directa de vídeo
 🚧 TODO 🚧  
