@@ -2210,18 +2210,20 @@ En este ejemplo se mueve el sprite de prueba por todas las 9 posiciones donde es
 
 Como las direcciones de la memoria del sprite 2x2 son de 1 bit, se utilizan **biestables T** como los contadores **offX** y **offY**
 
+Para la posición actual del sprite se utilizan dos contadores de 2 bits, uno para la coordenada X (Sx) y otro para la coordenada Y (Sy). Ambos contadores son **módulo 3** y se incrementan manualmente con los pulsadores `SW1` y `SW2`
+
 Este es el **circuito en Icestudio**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-35-Ej-49-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)  
+[![Click to see the youtube video](http://img.youtube.com/vi/MRP2zADRw9M/0.jpg)](https://www.youtube.com/watch?v=MRP2zADRw9M)  
+
+### Ejemplo 50: Movimimiento de un sprite animado con los pulsadores
 
 🚧 TODO 🚧  
 (DEBUG)  
-
-* Ejemplo 50: Animación...
 
 ## Pantalla de caracteres
 🚧 TODO 🚧  
