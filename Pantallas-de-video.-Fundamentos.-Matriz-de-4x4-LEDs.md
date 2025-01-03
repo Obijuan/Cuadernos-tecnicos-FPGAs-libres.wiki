@@ -2254,11 +2254,17 @@ Estos caracteres, a su vez, tiene una resolución en píxeles. Por ejemplo 8x8. 
 
 ### Modo texto 2x2
 
-Nuestra pantalla tiene una resolución de pixeles (modo gráfico) de 4x4. La vamos a convertir en una **pantalla de texto** para trabajar en el **modo texto**. La vamos a dividir en 2 filas de 2 caracteres cada una. Es decir, que el modo texto tiene una resolución de 2x2 (caracteres)
+Nuestra pantalla tiene una resolución de pixeles (modo gráfico) de 4x4. La vamos a convertir en una **pantalla de texto** para trabajar en el **modo texto**. Para ello la dividimos en **2 filas** de **2 caracteres** cada una. Es decir, que el **modo texto** tiene una **resolución de 2x2** (caracteres)
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-37-pantalla-texto.svg)  
 
-Los caracteres que vamos a usar tiene sólo una resolución de 2x2 píxeles. Es muy baja, por lo que no podemos representar letras ni números. No pasa nada. Definiremos símbolos de 2x2 píxeles
+### Juego de caracteres 2x2
+
+Los caracteres que vamos a usar tiene sólo una **resolución de 2x2 píxeles**. Es muy baja, por lo que no podemos representar letras ni números. No pasa nada. Definiremos otros símbolos de 2x2 píxeles
+
+Este es nuestro **repertorio de caracteres**:
+
+
 
 🚧 TODO 🚧  
 
