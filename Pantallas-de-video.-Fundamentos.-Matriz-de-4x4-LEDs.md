@@ -2223,8 +2223,24 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 50: Movimiento de un sprite animado con los pulsadores
 
-🚧 TODO 🚧  
-(DEBUG)  
+Este ejemplo es igual que el anterior, pero ahora el **personaje** está **animado**. Está formado por estos **dos sprites** que se alternan a baja frecuencia:
+
+```
+🔴⚫   ⚫🔴
+🔴🔴   🔴🔴
+```
+
+Con los pulsadores `SW1` y `SW2` lo desplazamos por la pantalla
+
+Este es el **circuito en Icestudio**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-36-Ej-50-cto.png)   
+
+La diferencia es que ahora en la ROM 2x2x2 tenemos almacenados los 2 sprites 2x2. Utilizamos un corazón que selecciona entre uno u otro, cada segundo. El que está seleccionado es el que se renderiza
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/9tTlSs9UUA4/0.jpg)](https://www.youtube.com/watch?v=9tTlSs9UUA4)     
 
 ## Pantalla de caracteres
 🚧 TODO 🚧  
