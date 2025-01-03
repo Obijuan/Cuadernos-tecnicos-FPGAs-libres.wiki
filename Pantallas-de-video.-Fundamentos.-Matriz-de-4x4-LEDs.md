@@ -102,6 +102,7 @@
     * [Juego de caracteres de 2x2](#juego-de-caracteres-2x2)  
     * [Dibujando los caracteres en la pantalla](#dibujando-los-caracteres-en-la-pantalla)  
     * [Ejemplo 51: Dibujando 4 caracteres en la pantalla](#ejemplo-51-dibujando-4-caracteres-en-la-pantalla)  
+  * [Pantalla gráfica virtual](#pantalla-gr%C3%A1fica-virtual)  
 
 
 # Introducción
