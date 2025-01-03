@@ -99,6 +99,7 @@
     * [Ejemplo 50: Movimiento de un sprite animado con los pulsadores](#ejemplo-50-movimiento-de-un-sprite-animado-con-los-pulsadores)  
   * [Pantalla de Caracteres](#pantalla-de-caracteres)  
     * [Modo texto 2x2](#modo-texto-2x2)  
+    * [Juego de caracteres de 2x2](#juego-de-caracteres-2x2)  
 
 
 # Introducción
