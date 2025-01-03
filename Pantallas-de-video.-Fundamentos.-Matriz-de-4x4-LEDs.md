@@ -96,7 +96,7 @@
     * [Cálculo de la señal on-sprite](#c%C3%A1lculo-de-la-se%C3%B1al-on-sprite)  
     * [Cálculo de la señal active](#c%C3%A1lculo-de-la-se%C3%B1al-active)  
     * [Ejemplo 49: Movimiento del sprite con los pulsadores](#ejemplo-49-movimimiento-del-sprite-con-los-pulsadores)  
-    * [Ejemplo 50: Movimiento de un sprite animado con los pulsadores](#ejemplo-50-movimimiento-de-un-sprite-animado-con-los-pulsadores)  
+    * [Ejemplo 50: Movimiento de un sprite animado con los pulsadores](#ejemplo-50-movimiento-de-un-sprite-animado-con-los-pulsadores)  
 
 
 # Introducción
