@@ -2221,7 +2221,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/MRP2zADRw9M/0.jpg)](https://www.youtube.com/watch?v=MRP2zADRw9M)  
 
-### Ejemplo 50: Movimimiento de un sprite animado con los pulsadores
+### Ejemplo 50: Movimiento de un sprite animado con los pulsadores
 
 🚧 TODO 🚧  
 (DEBUG)  
