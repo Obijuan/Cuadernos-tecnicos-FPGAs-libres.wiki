@@ -2251,6 +2251,13 @@ Actualmente las pantallas de los ordenadores permiten acceso a los píxeles, per
 
 Estos caracteres, a su vez, tiene una resolución en píxeles. Por ejemplo 8x8. Pero cuando se trabaja **en modo texto** no se tiene acceso a estos píxeles, ni tampoco se puede dibujar el carácter en cualquier posición de píxel
 
+### Modo texto 2x2
+
+Nuestra pantalla tiene una resolución de pixeles (modo gráfico) de 4x4. La vamos a convertir en una **pantalla de texto** para trabajar en el **modo texto**. La vamos a dividir en 2 filas de 2 caracteres cada una. Es decir, que el modo texto tiene una resolución de 2x2 (caracteres)
+
+(Dibujo)  
+
+Los caracteres que vamos a usar tiene sólo una resolución de 2x2 píxeles. Es muy baja, por lo que no podemos representar letras ni números. No pasa nada. Definiremos símbolos de 2x2 píxeles
 
 🚧 TODO 🚧  
 
