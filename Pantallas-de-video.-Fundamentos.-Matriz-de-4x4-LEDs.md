@@ -2358,7 +2358,7 @@ El **ráster X** se mueve horizontalmente en las coordenadas locales de la panta
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Pantalla virtual grande... pantalla física menor: Moverse por el entorno (cocoball)
+* Mostrar un mensaje de texto en movimiento
 
 ## Pantalla de texto virtual
 🚧 TODO 🚧
