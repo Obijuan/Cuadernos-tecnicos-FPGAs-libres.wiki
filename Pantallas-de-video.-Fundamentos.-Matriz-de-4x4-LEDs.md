@@ -2339,7 +2339,14 @@ Este es el **resultado**:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-39-Ej-51-resultado.png)  
 
 ## Pantalla gráfica virtual
+
+Aunque nuestra pantalla tiene una **resolución muy baja**, de 4x4 píxeles, podemos definir una **pantalla virtual mayor** y mostrar en nuestra **pantalla física** sólo una parte de la virtual. En realidad la pantalla virtual es una especie de **mundo virtual** que lo visualizamos a través de la pantalla física, que llamaremos **cámara**
+
+(Dibujo)  
+
 🚧 TODO 🚧  
+(DEBUG)  
+
 * Pantalla virtual grande... pantalla física menor: Moverse por el entorno (cocoball)
 
 ## Pantalla de texto virtual
