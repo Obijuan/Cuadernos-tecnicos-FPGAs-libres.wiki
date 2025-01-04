@@ -2342,6 +2342,8 @@ Este es el **resultado**:
 
 Aunque nuestra pantalla tiene una **resolución muy baja**, de 4x4 píxeles, podemos definir una **pantalla virtual mayor** y mostrar en nuestra **pantalla física** sólo una parte de la virtual. En realidad la pantalla virtual es una especie de **mundo virtual** que lo visualizamos a través de la pantalla física, que llamaremos **cámara**
 
+La cámara está situada en la **posición (offX, offY)**. En esta figura se muestra un **mundo virtual** de **16x8 píxeles**, y la **cámara 4x4** está situada en la **posición (7,4)**
+
 (Dibujo)  
 
 🚧 TODO 🚧  
