@@ -104,6 +104,7 @@
     * [Ejemplo 51: Dibujando 4 caracteres en la pantalla](#ejemplo-51-dibujando-4-caracteres-en-la-pantalla)  
   * [Pantalla gráfica virtual](#pantalla-gr%C3%A1fica-virtual)  
     * [Ejemplo 52: Desplazamiento por un mundo virtual de 12x8](#ejemplo-52-desplazamiento-por-un-mundo-virtual-de-12x8)  
+    * [Ejemplo 53: Desplazamiento de un mensaje por la pantalla](#ejemplo-53-desplazamiento-de-un-mensaje-por-la-pantalla)  
 
 
 # Introducción
