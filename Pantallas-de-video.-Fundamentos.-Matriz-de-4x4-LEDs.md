@@ -2393,7 +2393,7 @@ Este es el **circuito en Icestudio**:
 
 Utilizando los pulsadores nos vemos por el mundo virtual: izquierda, derecha, arriba y abajo. Este es el **escenario**
 
-(Foto)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-44-Ej-52-result.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
