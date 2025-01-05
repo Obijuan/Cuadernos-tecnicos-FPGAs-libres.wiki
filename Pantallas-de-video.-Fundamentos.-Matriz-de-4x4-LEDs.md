@@ -2403,11 +2403,10 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/vF7JREjanmQ/0.jpg)](https://www.youtube.com/watch?v=vF7JREjanmQ)    
 
+### Ejemplo 53: Desplazamiento de un mensaje por la pantalla
 
 🚧 TODO 🚧  
 (DEBUG)  
-
-* Ejemplo 53: Mostrar un mensaje de texto en movimiento
 
 ## Generación directa de vídeo
 🚧 TODO 🚧  
