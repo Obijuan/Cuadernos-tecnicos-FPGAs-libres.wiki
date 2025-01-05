@@ -2357,7 +2357,9 @@ El **ráster X** se mueve horizontalmente en las coordenadas locales de la panta
 
 En este ejemplo construimos un **mundo virtual** con **resolución de 12x8**, que representa unos pasadizos. Los píexeles encendidos representan **muros** o piedras, y los apagados son espacios libres para moverse: **pasillos**
 
-(Dibujo)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-41-Ej-52-laberinto.svg)  
+
+
 
 🚧 TODO 🚧  
 (DEBUG)  
