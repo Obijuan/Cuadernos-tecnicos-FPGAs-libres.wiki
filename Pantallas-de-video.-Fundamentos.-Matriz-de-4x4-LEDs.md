@@ -2401,7 +2401,8 @@ En esta figura se muestra el escenario cuando la cámara está en la posición (
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)    
+[![Click to see the youtube video](http://img.youtube.com/vi/vF7JREjanmQ/0.jpg)](https://www.youtube.com/watch?v=vF7JREjanmQ)    
+
 
 🚧 TODO 🚧  
 (DEBUG)  
