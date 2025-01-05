@@ -2359,7 +2359,9 @@ En este ejemplo construimos un **mundo virtual** con **resolución de 12x8**, qu
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-41-Ej-52-laberinto.svg)  
 
+Cuando la cámara está en la posición (5,2) esto es lo que se muestra en la pantalla física:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-42-Ej-52-pantalla-fisica.svg)  
 
 🚧 TODO 🚧  
 (DEBUG)  
