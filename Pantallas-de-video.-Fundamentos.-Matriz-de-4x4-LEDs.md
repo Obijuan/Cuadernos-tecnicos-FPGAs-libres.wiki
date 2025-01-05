@@ -2355,6 +2355,10 @@ El **ráster X** se mueve horizontalmente en las coordenadas locales de la panta
 
 ### Ejemplo 52: Desplazamiento por un mundo virtual de 12x8
 
+En este ejemplo construimos un **mundo virtual** con **resolución de 12x8**, que representa unos pasadizos. Los píexeles encendidos representan **muros** o piedras, y los apagados son espacios libres para moverse: **pasillos**
+
+(Dibujo)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
