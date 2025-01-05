@@ -2397,7 +2397,7 @@ Utilizando los pulsadores nos vemos por el mundo virtual: izquierda, derecha, ar
 
 En esta figura se muestra el escenario cuando la cámara está en la posición (5,2)
 
-(Dibujo)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-45-Ej-52-result2.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
