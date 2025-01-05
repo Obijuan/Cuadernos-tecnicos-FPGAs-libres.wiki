@@ -2409,6 +2409,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 🚧 TODO 🚧  
 (DEBUG)  
 
+* Ejemplo 52: Mastodon
+* Ejemplo 52: Twitter
+
 ## Generación directa de vídeo
 🚧 TODO 🚧  
 * Cursor
@@ -2416,8 +2419,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 ## Aplicaciones??
 🚧 TODO 🚧  
 
-CGROM:  
-https://www.crystalfontz.com/blog/glossary/cgrom/?srsltid=AfmBOooiadK-wOGgDapnEhRdh-q7NhzQIzG3sftzGNc7g7NY7qXQOX_e
 
 
 
