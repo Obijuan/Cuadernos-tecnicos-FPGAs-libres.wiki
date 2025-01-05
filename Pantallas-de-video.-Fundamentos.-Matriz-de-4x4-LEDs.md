@@ -2391,9 +2391,13 @@ Este es el **circuito en Icestudio**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-43-Ej-52-cto.png)  
 
-Utilizando los pulsadores nos vemos por el mundo virtual: izquierda, derecha, arriba y abajo. Este es el **escenario**
+Utilizando los pulsadores nos vemos por el mundo virtual: izquierda, derecha, arriba y abajo. Este es el **escenario**. Inicialmente la cámara está en la posición (0,0)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-44-Ej-52-result.png)  
+
+En esta figura se muestra el escenario cuando la cámara está en la posición (5,2)
+
+(Dibujo)
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
