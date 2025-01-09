@@ -2457,31 +2457,32 @@ Este es el **circuito en Icestudio**:
 
 El resultado es que se dibuja una línea horizontal en y = 1 
 
-![]()   
-
-🚧 TODO 🚧  
-(DEBUG)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-48-Ej-54-resultado.png)   
 
 ### Ejemplo 55: Línea vertical
 
 🚧 TODO 🚧 
+(DEBUG)  
 
 ### Ejemplo 56: Línea diagonal
 
 🚧 TODO 🚧 
+(DEBUG)  
 
 ### Cursor en pantalla 4x4
 
 🚧 TODO 🚧 
+(DEBUG)  
 
 #### Ejemplo 57: Posicionamiento del cursor con teclas
 
 🚧 TODO 🚧 
+(DEBUG)  
 
 ## Ejemplo 58: Aplicación HWPaint!
 
 🚧 TODO 🚧 
-
+(DEBUG)  
 
 
 
