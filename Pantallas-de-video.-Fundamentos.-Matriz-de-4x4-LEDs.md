@@ -2406,11 +2406,36 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 53: Desplazamiento de un mensaje por la pantalla
 
+Una de las aplicaciones de la **pantalla virtual** es desplazar la cámara hacia la derecha para generar un efecto de **desplazamiento del texto** por la pantalla. En este ejemplo se muestra el texto "HOLA!!" desplazándose por la **pantalla física 4x4**
+
+El **mundo virtual** es de **32x4** (32 columnas y 4 líneas). En él se activan los píxeles correspondientes al texto a mostrar:
+
+```
+⚫⚫⚫⚫🔴⚫⚫🔴⚫⚫🔴🔴⚫⚫🔴⚫⚫⚫⚫⚫🔴🔴⚫⚫🔴⚫🔴⚫⚫⚫⚫⚫
+⚫⚫⚫⚫🔴🔴🔴🔴⚫🔴⚫⚫🔴⚫🔴⚫⚫⚫⚫🔴⚫⚫🔴⚫🔴⚫🔴⚫⚫⚫⚫⚫
+⚫⚫⚫⚫🔴⚫⚫🔴⚫🔴⚫⚫🔴⚫🔴⚫⚫⚫⚫🔴🔴🔴🔴⚫⚫⚫⚫⚫⚫⚫⚫⚫
+⚫⚫⚫⚫🔴⚫⚫🔴⚫⚫🔴🔴⚫⚫🔴🔴🔴🔴⚫🔴⚫⚫🔴⚫🔴⚫🔴⚫⚫⚫⚫⚫
+```
+
+La altura de la pantalla física (cámara) es la misma que la de la virtual. De esta forma simplemente moviendo la cárama hacia la derecha (incrementando su coordenada offx) se visualiza la siguiente parte del texto (y genera el efecto del texto desplazándose hacia la izquierda)
+
+Este mundo virtual se almacena en una **memoria ROM 4x32**:
+
+```
+// | H  | O  |  L | A  |!|!| space
+00001001001100100000110010100000
+00001111010010100001001010100000
+00001001010010100001111000000000
+00001001001100111101001010100000
+```
+
+Este es el **circuito en Icestudio**:
+
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
-* Ejemplo 52: Mastodon
-* Ejemplo 52: Twitter
 
 ## Generación directa de vídeo
 🚧 TODO 🚧  
