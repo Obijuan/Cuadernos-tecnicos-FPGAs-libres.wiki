@@ -2449,6 +2449,16 @@ La **señal de vídeo** se puede generar directamente, sin usar memoria, a parti
 
 ### Ejemplo 54: Línea horizontal
 
+Para dibujar una línea horizontal utilizamos la condición `rasY=Y`, donde `Y` es la **cordenada vertical** donde situar la **línea horizontal**
+
+Este es el **circuito en Icestudio**:
+
+![]()  
+
+El resultado es que se dibuja una línea horizontal en y = 1 
+
+![]()   
+
 🚧 TODO 🚧  
 (DEBUG)  
 
