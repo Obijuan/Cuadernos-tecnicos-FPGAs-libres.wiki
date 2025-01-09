@@ -107,6 +107,7 @@
     * [Ejemplo 53: Desplazamiento de un mensaje por la pantalla](#ejemplo-53-desplazamiento-de-un-mensaje-por-la-pantalla)  
   * [Generación directa de vídeo](#generaci%C3%B3n-directa-de-v%C3%ADdeo-1)  
     * [Ejemplo 54: Línea horizontal](#ejemplo-54-l%C3%ADnea-horizontal)  
+    * [Ejemplo 55: Línea vertical](#ejemplo-55-l%C3%ADnea-vertical)  
 
 
 # Introducción
