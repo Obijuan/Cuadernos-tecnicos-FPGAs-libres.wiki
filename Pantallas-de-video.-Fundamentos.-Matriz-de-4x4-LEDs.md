@@ -2453,7 +2453,7 @@ Para dibujar una línea horizontal utilizamos la condición `rasY=Y`, donde `Y` 
 
 Este es el **circuito en Icestudio**:
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-47-Ej-54-cto.png)  
 
 El resultado es que se dibuja una línea horizontal en y = 1 
 
