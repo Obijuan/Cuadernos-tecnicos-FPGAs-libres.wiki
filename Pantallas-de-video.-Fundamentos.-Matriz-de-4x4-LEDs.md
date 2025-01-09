@@ -2439,14 +2439,12 @@ Este contador empieza en 0 y se incrementa a la **frecuencia de 4 Hz**. Con cada
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)    
-
-🚧 TODO 🚧  
-(DEBUG)  
+[![Click to see the youtube video](http://img.youtube.com/vi/FPhF64M9NU4/0.jpg)](https://www.youtube.com/watch?v=FPhF64M9NU4)    
 
 
 ## Generación directa de vídeo
 🚧 TODO 🚧  
+(DEBUG)  
 * Cursor
 
 ## Aplicaciones??
