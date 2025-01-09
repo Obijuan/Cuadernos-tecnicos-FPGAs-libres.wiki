@@ -2442,14 +2442,35 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/FPhF64M9NU4/0.jpg)](https://www.youtube.com/watch?v=FPhF64M9NU4)    
 
-
 ## Generación directa de vídeo
+
+La **señal de vídeo** se puede generar directamente, sin usar memoria, a partir de la posición del **ráster**. En los siguientes ejemplos se genera una línea horizontal, una línea vertical y una diagonal a partir de los rásteres x e y, usando **puertas lógicas**. La diferencia con la pantalla 3x3 es que ahora el ráster está en binario en vez de unario, y por tanto escala bien para otros tamaños de pantallas
+
+### Ejemplo 54: Línea horizontal
+
 🚧 TODO 🚧  
 (DEBUG)  
-* Cursor
 
-## Aplicaciones??
-🚧 TODO 🚧  
+### Ejemplo 55: Línea vertical
+
+🚧 TODO 🚧 
+
+### Ejemplo 56: Línea diagonal
+
+🚧 TODO 🚧 
+
+### Cursor en pantalla 4x4
+
+🚧 TODO 🚧 
+
+#### Ejemplo 57: Posicionamiento del cursor con teclas
+
+🚧 TODO 🚧 
+
+## Ejemplo 58: Aplicación HWPaint!
+
+🚧 TODO 🚧 
+
 
 
 
