@@ -2504,13 +2504,32 @@ El resultado es que se dibuja la **línea diagonal** secundaria
 
 ### Geometría constructiva 2D
 
+Ya sabemos crear **objetos geométricos sencillos**, mediante la implementación de sus ecuaciones. Lo hemos aplicado a **rectas**. Lo que obtenemos es una **señal de vídeo** que al enviársela al display nos dibuja ese elemento gráfico
+
+Estos elementos gráficos primitivos los podemos **combinar** entre ellos para crear elementos **más complejos**. Utilizaremos dos operaciones: la **unión** y la **intersección**
+
+Esta técnica se denomina **geometría constructiva**
+
 #### Unión de elementos gráficos
+
+La operación de **unión** lo que hace es **superponer** las dos señales de vídeo procedentes de dos objetos gráficos. El resultado es que vemos en el display ambas imágenes superpuestas. Por ejemplo, podemos dibujar una `X` mediante la unión de sus dos diagonales: `/` U `\` = `X`
+
+La unión se **implementa** en hardware mediante una **puerta OR**
 
 #### Ejemplo 58: Dibujo de una X
 
+🚧 TODO 🚧  
+(DEBUG)  
+
 #### Ejemplo 59: Dibujo de dos líneas perpendiculares
 
+🚧 TODO 🚧  
+(DEBUG)  
+
 #### Intersección de elementos gráficos
+
+🚧 TODO 🚧  
+(DEBUG)  
 
 #### Ejemplo 59: Dibujo de un pixel
 
