@@ -2475,7 +2475,7 @@ El resultado es que se dibuja una línea vertical en x = 2
 
 ### Ejemplo 56: Línea diagonal principal (\\)
 
-¿Y cómo se podría dibujar una línea diagonal que vaya desde la esquina superior izquierda (0,0) a la esquina inferior derecha (3,3)?. En este caso la condición a cumplir es que el píxel actual se encienda cuando las coordenadas X e Y del ráster (rasX, rasY) sean igual. Es decir, la condición `rasX=rasY`
+¿Y cómo se podría dibujar una **línea diagonal** que vaya desde la **esquina superior izquierda (0,0)** a la **esquina inferior derecha (3,3)**?. En este caso la condición a cumplir es que el píxel actual se encienda cuando las coordenadas X e Y del ráster (rasX, rasY) sean igual. Es decir, la condición `rasX=rasY`
 
 Este es el **circuito en Icestudio**:
 
