@@ -2519,13 +2519,13 @@ La unión se **implementa** en hardware mediante una **puerta OR**
 
 #### Ejemplo 58: Dibujo de una X
 
-Dibujamos una 'X' mediante geometría constructiva. Como ya sabemos dibujar las dos diagonales, para obtener la X no hay más realizar la **unión** entre ambas. Esto se implementan mediante la **operación lógica OR** entre sus señales de vídeo
+Dibujamos una 'X' mediante **geometría constructiva**. Como ya sabemos dibujar las dos diagonales, para obtener la X no hay más realizar la **unión** entre ambas. Esto se implementan mediante la **operación lógica OR** entre sus **señales de vídeo**
 
 Este es el **circuito en Icestudio**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-55-Ej-58-cto-X.png)  
 
-El resultado es que se dibuja la X
+El resultado es que **se dibuja la X**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-55-Ej-58-result.png)  
 
