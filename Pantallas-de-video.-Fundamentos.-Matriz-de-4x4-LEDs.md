@@ -2479,7 +2479,7 @@ El resultado es que se dibuja una línea vertical en x = 2
 
 Este es el **circuito en Icestudio**:
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-51-Ej-56-cto.png)  
 
 El resultado es que se dibuja la línea diagonal indicada
 
