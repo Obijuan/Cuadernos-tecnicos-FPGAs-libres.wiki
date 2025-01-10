@@ -2466,9 +2466,9 @@ Para dibujar una **línea vertical** utilizamos la condición `rasX=X`, donde `X
 
 Este es el **circuito en Icestudio**:
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-49-Ej-55-cto.png)  
 
-El resultado es que se dibuja una línea horizontal en x = 2 
+El resultado es que se dibuja una línea vertical en x = 2 
 
 ![]()
 
