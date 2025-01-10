@@ -2498,7 +2498,7 @@ Este es el **circuito en Icestudio**:
 
 El resultado es que se dibuja la **línea diagonal** secundaria
 
-![]()  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-54-Ej-57-result.png)  
 
 ### Cursor en pantalla 4x4
 
