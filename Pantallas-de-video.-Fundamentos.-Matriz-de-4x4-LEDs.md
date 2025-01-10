@@ -2481,12 +2481,10 @@ Este es el **circuito en Icestudio**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-51-Ej-56-cto.png)  
 
-El resultado es que se dibuja la línea diagonal indicada
+El resultado es que se dibuja la **línea diagonal** principal
 
-![]()
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-52-Ej-56-resultado.png)  
 
-🚧 TODO 🚧 
-(DEBUG)  
 
 ### Cursor en pantalla 4x4
 
