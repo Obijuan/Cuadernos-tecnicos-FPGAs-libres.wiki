@@ -2501,7 +2501,17 @@ El resultado es que se dibuja la **línea diagonal** secundaria
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-54-Ej-57-result.png)  
 
-### Ejemplo 58: Unión de elementos: Dibujo de una X
+### Geometría constructiva 2D
+
+#### Unión de elementos gráficos
+
+#### Ejemplo 58: Dibujo de una X
+
+#### Ejemplo 59: Dibujo de dos líneas perpendiculares
+
+#### Intersección de elementos gráficos
+
+#### Ejemplo 59: Dibujo de un pixel
 
 🚧 TODO 🚧  
 (DEBUG)  
