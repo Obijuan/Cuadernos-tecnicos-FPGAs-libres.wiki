@@ -108,7 +108,7 @@
   * [Generación directa de vídeo](#generaci%C3%B3n-directa-de-v%C3%ADdeo-1)  
     * [Ejemplo 54: Línea horizontal](#ejemplo-54-l%C3%ADnea-horizontal)  
     * [Ejemplo 55: Línea vertical](#ejemplo-55-l%C3%ADnea-vertical)  
-    * [Ejemplo 56: Línea diagonal](#ejemplo-56-l%C3%ADnea-diagonal-)  
+    * [Ejemplo 56: Línea diagonal principal (\\)](#ejemplo-56-l%C3%ADnea-diagonal-principal-)  
 
 
 # Introducción
