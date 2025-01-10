@@ -2503,22 +2503,22 @@ El resultado es que se dibuja la **línea diagonal** secundaria
 
 ### Ejemplo 58: Unión de elementos: Dibujo de una X
 
-🚧 TODO 🚧 
-(DEBUG)
+🚧 TODO 🚧  
+(DEBUG)  
 
 ### Cursor en pantalla 4x4
 
-🚧 TODO 🚧 
+🚧 TODO 🚧  
 (DEBUG)  
 
 #### Ejemplo 57: Posicionamiento del cursor con teclas
 
-🚧 TODO 🚧 
+🚧 TODO 🚧  
 (DEBUG)  
 
 ## Ejemplo 58: Aplicación HWPaint!
 
-🚧 TODO 🚧 
+🚧 TODO 🚧  
 (DEBUG)  
 
 
