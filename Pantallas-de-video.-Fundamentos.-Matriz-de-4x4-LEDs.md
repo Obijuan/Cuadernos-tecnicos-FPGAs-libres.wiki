@@ -2500,6 +2500,11 @@ El resultado es que se dibuja la **línea diagonal** secundaria
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-54-Ej-57-result.png)  
 
+### Ejemplo 58: Unión de elementos: Dibujo de una X
+
+🚧 TODO 🚧 
+(DEBUG)
+
 ### Cursor en pantalla 4x4
 
 🚧 TODO 🚧 
