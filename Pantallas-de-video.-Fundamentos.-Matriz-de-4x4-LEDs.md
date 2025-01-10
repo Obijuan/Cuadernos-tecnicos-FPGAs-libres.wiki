@@ -2485,6 +2485,19 @@ El resultado es que se dibuja la **línea diagonal** principal
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-52-Ej-56-resultado.png)  
 
+### Ejemplo 57: Línea diagonal secundaria (/)  
+
+Para dibujar la diagonal contraria, la que va desde la esquina superior derecha (3,0) hasta la esquina inferior izquierda (0,3), la condición que se debe cumplir es `rasY = 3 - rasX`
+
+Para ello es necesario convertir rasX a valor negativo y luego sumar la constante `3`. Esto lo hacemos con los bloques `-A` y `+`. Una vez calculado ese término, se compara con `rasY`
+
+Este es el **circuito en Icestudio**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-53-Ej-57-cto.png)  
+
+El resultado es que se dibuja la **línea diagonal** secundaria
+
+![]()  
 
 ### Cursor en pantalla 4x4
 
