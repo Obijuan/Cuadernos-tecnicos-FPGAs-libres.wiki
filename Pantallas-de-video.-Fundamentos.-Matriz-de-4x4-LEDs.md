@@ -113,6 +113,7 @@
     * [Geometría constructiva 2D](#geometr%C3%ADa-constructiva-2d)  
       * [Unión de elementos gráficos](#uni%C3%B3n-de-elementos-gr%C3%A1ficos)  
       * [Ejemplo 58: Dibujo de una X](#ejemplo-58-dibujo-de-una-x)  
+      * [ejemplo 59: Dibujo de dos líneas perpendiculares](#ejemplo-59-dibujo-de-dos-l%C3%ADneas-perpendiculares)  
 
 
 # Introducción
