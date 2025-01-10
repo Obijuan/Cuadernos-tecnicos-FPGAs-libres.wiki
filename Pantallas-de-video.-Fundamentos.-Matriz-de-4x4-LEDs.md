@@ -2450,7 +2450,7 @@ La **señal de vídeo** se puede generar directamente, sin usar memoria, a parti
 
 ### Ejemplo 54: Línea horizontal
 
-Para dibujar una línea horizontal utilizamos la condición `rasY=Y`, donde `Y` es la **cordenada vertical** donde situar la **línea horizontal**
+Para dibujar una **línea horizontal** utilizamos la condición `rasY=Y`, donde `Y` es la **cordenada vertical** donde situar la **línea horizontal**
 
 Este es el **circuito en Icestudio**:
 
@@ -2461,6 +2461,16 @@ El resultado es que se dibuja una línea horizontal en y = 1
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-48-Ej-54-resultado.png)   
 
 ### Ejemplo 55: Línea vertical
+
+Para dibujar una **línea vertical** utilizamos la condición `rasX=X`, donde `X` es la **cordenada horizontal** donde situar la **línea vertical**
+
+Este es el **circuito en Icestudio**:
+
+![]()  
+
+El resultado es que se dibuja una línea horizontal en x = 2 
+
+![]()
 
 🚧 TODO 🚧 
 (DEBUG)  
