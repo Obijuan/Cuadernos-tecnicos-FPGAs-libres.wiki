@@ -110,7 +110,8 @@
     * [Ejemplo 55: Línea vertical](#ejemplo-55-l%C3%ADnea-vertical)  
     * [Ejemplo 56: Línea diagonal principal (\\)](#ejemplo-56-l%C3%ADnea-diagonal-principal-)  
     * [Ejemplo 57: Línea diagonal secundaria (/)](#ejemplo-57-l%C3%ADnea-diagonal-secundaria-)  
-    * [Ejemplo 58: Unión de elementos: Dibujo de una X](#ejemplo-58-uni%C3%B3n-de-elementos-dibujo-de-una-x)  
+    * [Geometría constructiva 2D](#geometr%C3%ADa-constructiva-2d)  
+      * [Ejemplo 58: Unión de elementos: Dibujo de una X](#ejemplo-58-uni%C3%B3n-de-elementos-dibujo-de-una-x)  
 
 
 # Introducción
