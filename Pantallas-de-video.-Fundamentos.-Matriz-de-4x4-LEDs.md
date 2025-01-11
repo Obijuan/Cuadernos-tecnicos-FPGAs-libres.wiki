@@ -2572,8 +2572,7 @@ En este ejemplo se dibuja la intersección de dos línea verticales, que es un p
 
 Este es el **resultado**
 
-🚧 TODO 🚧  
-(DEBUG)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-59-Ej-60-result.png)   
 
 ### Cursor en pantalla 4x4
 
