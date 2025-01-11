@@ -2530,8 +2530,24 @@ El resultado es que **se dibuja la X**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-55-Ej-58-result.png)  
 
-
 #### Ejemplo 59: Dibujo de dos líneas perpendiculares
+
+Dibujamos **dos líneas perpendiculares** mediante **geometría constructiva**, en las coordenadas (2,1)
+
+```
+⚫⚫🔴⚫
+🔴🔴🔴🔴
+⚫⚫🔴⚫
+⚫⚫🔴⚫
+```
+
+Este es el **circuito en Icestudio**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-56-Ej-59-cto.png)  
+
+El resultado es que **se dibuja la cruz**
+
+![]()  
 
 🚧 TODO 🚧  
 (DEBUG)  
