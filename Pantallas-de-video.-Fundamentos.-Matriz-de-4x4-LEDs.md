@@ -2547,10 +2547,7 @@ Este es el **circuito en Icestudio**
 
 El resultado es que **se dibuja la cruz**
 
-![]()  
-
-🚧 TODO 🚧  
-(DEBUG)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-57-Ej-59-result.png)   
 
 #### Intersección de elementos gráficos
 
