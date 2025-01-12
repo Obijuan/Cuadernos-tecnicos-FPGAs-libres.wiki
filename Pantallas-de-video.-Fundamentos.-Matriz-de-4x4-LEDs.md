@@ -120,6 +120,7 @@
       * [Ejemplo 61: Posicionamiento del cursor con teclas](#ejemplo-61-posicionamiento-del-cursor-con-teclas)  
   * [Ejemplo 62: Aplicación HWPaint!](#ejemplo-62-aplicaci%C3%B3n-hwpaint)  
     * [Circuito de pantalla](#circuito-de-pantalla)  
+    * [Señal de vídeo del cursor](#se%C3%B1al-de-v%C3%ADdeo-del-cursor)  
 
 
 # Introducción
