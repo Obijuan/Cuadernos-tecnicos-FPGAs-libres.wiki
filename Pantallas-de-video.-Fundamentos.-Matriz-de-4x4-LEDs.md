@@ -2592,12 +2592,9 @@ Este es el **circuito en Icestudio**
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)    
+[![Click to see the youtube video](http://img.youtube.com/vi/nZHs6ciihm8/0.jpg)](https://www.youtube.com/watch?v=nZHs6ciihm8)    
 
-🚧 TODO 🚧  
-(DEBUG)  
-
-## Ejemplo 58: Aplicación HWPaint!
+## Ejemplo 62: Aplicación HWPaint
 
 🚧 TODO 🚧  
 (DEBUG)  
