@@ -119,6 +119,7 @@
     * [Cursor en pantalla 4x4](#cursor-en-pantalla-4x4)  
       * [Ejemplo 61: Posicionamiento del cursor con teclas](#ejemplo-61-posicionamiento-del-cursor-con-teclas)  
   * [Ejemplo 62: Aplicación HWPaint!](#ejemplo-62-aplicaci%C3%B3n-hwpaint)  
+    * [Circuito de pantalla](#circuito-de-pantalla)  
 
 
 # Introducción
