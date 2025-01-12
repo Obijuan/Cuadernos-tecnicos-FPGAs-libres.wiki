@@ -2599,6 +2599,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 🚧 TODO 🚧  
 (DEBUG)  
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-61-Ej-62-cto.png)  
 
 
 
