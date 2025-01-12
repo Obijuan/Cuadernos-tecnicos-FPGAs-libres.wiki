@@ -2613,6 +2613,16 @@ Este es **el circuito en Icestudio**, que iremos desgranando poco a poco
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-61-Ej-62-cto.png)  
 
+### Circuito de pantalla
+
+El circuito de pantalla es el que ya conocemos. Pero ahora le introducimos una **señal de vídeo** que es la combinación de la del **cursor** y de la que viene de la **memoria de vídeo** 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-63-hwpaint-refresh.png)  
+
+Utilizamos una **puerta XOR** para permitir que el cursor parpadee, incluso si en la posición actual el pixel está ya a `1`
+
+### dddd
+
 🚧 TODO 🚧  
 (DEBUG)  
 
