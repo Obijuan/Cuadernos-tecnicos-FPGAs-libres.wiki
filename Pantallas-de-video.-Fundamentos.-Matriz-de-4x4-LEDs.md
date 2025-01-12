@@ -2623,6 +2623,12 @@ El circuito de pantalla es el que ya conocemos. Pero ahora le introducimos una *
 
 Utilizamos una **puerta XOR** para permitir que el cursor parpadee, incluso si en la posición actual el pixel está ya a `1`
 
+### Teclas de desplazamiento del cursor
+
+🚧 TODO 🚧  
+(DEBUG)  
+
+
 ### Señal de vídeo del cursor
 
 🚧 TODO 🚧  
@@ -2650,10 +2656,6 @@ Utilizamos una **puerta XOR** para permitir que el cursor parpadee, incluso si e
 🚧 TODO 🚧  
 (DEBUG)  
 
-### Teclas de desplazamiento del cursor
-
-🚧 TODO 🚧  
-(DEBUG)  
 
 
 
