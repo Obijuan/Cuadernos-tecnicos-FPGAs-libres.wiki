@@ -2584,7 +2584,15 @@ También se puede ver desde el punto de vista de la **geometría constructiva**.
 
 #### Ejemplo 61: Posicionamiento del cursor con teclas
 
+En este ejemplo se mueve **un cursor** mediante **4 teclas**: arriba, abajo, izquierda y derecha. La posición del cursor (Cx,Cy) se almacena en dos **contadores de 2 bits**, con valores límites. El cursor no puede sobrepasar los límites del rectángulo de la pantalla
+
+Este es el **circuito en Icestudio**
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-60-Ej-61-cto.png)  
+
+En este **vídeo de Youtube** lo vemos en funcionamiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)    
 
 🚧 TODO 🚧  
 (DEBUG)  
