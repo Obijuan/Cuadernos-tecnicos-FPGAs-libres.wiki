@@ -2605,6 +2605,8 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/yYayqMyDytI/0.jpg)](https://www.youtube.com/watch?v=yYayqMyDytI)    
 
+En el **escenario** tenemos el **display 4x4** conectado a la tarjeta **Alhambra II**, 4 pulsadores para el movimiento del cursor y otro pulsador externo para el **cambio de modo**
+
 (Escenario de pruebas)  
 
 🚧 TODO 🚧  
