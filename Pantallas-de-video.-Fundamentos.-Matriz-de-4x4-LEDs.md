@@ -2577,10 +2577,14 @@ Este es el **resultado**
 
 ### Cursor en pantalla 4x4
 
+
+
 🚧 TODO 🚧  
 (DEBUG)  
 
-#### Ejemplo 57: Posicionamiento del cursor con teclas
+#### Ejemplo 61: Posicionamiento del cursor con teclas
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-60-Ej-61-cto.png)  
 
 🚧 TODO 🚧  
 (DEBUG)  
