@@ -2622,10 +2622,14 @@ El circuito de pantalla es el que ya conocemos. Pero ahora le introducimos una *
 
 Utilizamos una **puerta XOR** para permitir que el cursor parpadee, incluso si en la posición actual el pixel está ya a `1`
 
-### dddd
+### Señal de vídeo del cursor
 
 🚧 TODO 🚧  
 (DEBUG)  
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-64-hwpaint-cursor-video.png)  
+
+
 
 
 
