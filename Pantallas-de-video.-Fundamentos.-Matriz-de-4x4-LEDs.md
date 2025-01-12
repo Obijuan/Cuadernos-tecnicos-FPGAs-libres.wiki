@@ -2609,10 +2609,14 @@ En el **escenario** tenemos el **display 4x4** conectado a la tarjeta **Alhambra
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-62-Ej-62-escenario.png)  
 
+Este es **el circuito en Icestudio**, que iremos desgranando poco a poco
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-61-Ej-62-cto.png)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-61-Ej-62-cto.png)  
+
 
 
 
