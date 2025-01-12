@@ -117,6 +117,7 @@
       * [Intersección de elementos gráficos](#intersecci%C3%B3n-de-elementos-gr%C3%A1ficos)  
       * [Ejemplo 60: Intersección de dos líneas perpendiculares](#ejemplo-60-intersecci%C3%B3n-de-dos-l%C3%ADneas-perpendiculares)  
     * [Cursor en pantalla 4x4](#cursor-en-pantalla-4x4)  
+      * [Ejemplo 61: Posicionamiento del cursor con teclas](#ejemplo-61-posicionamiento-del-cursor-con-teclas)  
 
 
 # Introducción
