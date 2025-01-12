@@ -2607,7 +2607,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 En el **escenario** tenemos el **display 4x4** conectado a la tarjeta **Alhambra II**, 4 pulsadores para el movimiento del cursor y otro pulsador externo para el **cambio de modo**
 
-(Escenario de pruebas)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-62-Ej-62-escenario.png)  
 
 🚧 TODO 🚧  
 (DEBUG)  
