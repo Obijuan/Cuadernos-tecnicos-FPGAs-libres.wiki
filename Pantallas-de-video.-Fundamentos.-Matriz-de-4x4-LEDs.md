@@ -2629,6 +2629,8 @@ Utilizamos una **puerta XOR** para permitir que el cursor parpadee, incluso si e
 🚧 TODO 🚧  
 (DEBUG)  
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-65-hwpaint-cursor-botones.png)    
+
 
 ### Señal de vídeo del cursor
 
