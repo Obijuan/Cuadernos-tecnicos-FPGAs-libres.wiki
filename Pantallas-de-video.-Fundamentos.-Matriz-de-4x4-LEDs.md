@@ -2577,10 +2577,9 @@ Este es el **resultado**
 
 ### Cursor en pantalla 4x4
 
+El cursor está constituido por **dos registros** que almacenan sus **coordenadas** x e y. Cuando la posición actual del ráster (rasX, rasY) coincide con la del cursor (Cx,Cy) se activa el LED correspondiente. El cursor se genera directamente por hardware
 
-
-🚧 TODO 🚧  
-(DEBUG)  
+También se puede ver desde el punto de vista de la **geometría constructiva**. La señal de vídeo del cursor es un pixel generado a partir de la intersección de una **línea vertical** y una **horizontal**, determinadas por su posición (Cx,Cy)
 
 #### Ejemplo 61: Posicionamiento del cursor con teclas
 
