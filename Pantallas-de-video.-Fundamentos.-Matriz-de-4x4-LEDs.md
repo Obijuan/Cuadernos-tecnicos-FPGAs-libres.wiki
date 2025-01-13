@@ -4,6 +4,8 @@
 
 🚧 TODO 🚧
 
+Estudio de los **fundamentos** de los **sistemas de vídeo**, utilizando como ejemplo un **display mínimo** de **4x4 LEDs**. Se diseñan progresivamente los controladores, partiendo de un LED y construyendo las matrices de 2x2, 3x3 y finalmente la matriz de 4x4 LEDs. En este último display se muestras sprites, animaciones, caracteres y mundos virtuales mayores de 4x4 
+
 * **Icestudio**: Todos los ejemplos se han probado con **Icestudio-0.12**. Usa esta versión o superior  
 * **Ejemplos**: Todos los **ejemplos** de este cuaderno técnico están accesibles en [su repositorio en github](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/CT20-Display-1x4/Ejemplos) 
 
