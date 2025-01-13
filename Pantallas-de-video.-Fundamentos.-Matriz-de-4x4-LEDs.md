@@ -2678,6 +2678,25 @@ El **puerto 2** es de **escritura** y lectura (aunque la lectura no se usa). Se 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-69-hwpaint-video-memory.png)  
 
 
+# Conclusiones
+
+🚧️ TODO 🚧️  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/CC_BY-SA_icon.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
+
+# Atribuciones
+
+🚧️ TODO 🚧️  
+
+# Enlaces
+
+🚧️ TODO 🚧️  
 
 
 
