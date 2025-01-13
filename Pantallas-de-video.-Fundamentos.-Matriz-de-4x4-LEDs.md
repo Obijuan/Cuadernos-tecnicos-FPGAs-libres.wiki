@@ -130,9 +130,6 @@ Estudio de los **fundamentos** de los **sistemas de vídeo**, utilizando como ej
 
 En el [Cuaderno Técnico CT20: Pantallas de vídeo. Fundamentos. Display de 1x4 LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Pantallas-de-v%C3%ADdeo.-Fundamentos.-Display-de-1x4-LEDs) aprendimos los **conceptos básicos** sobre los sistemas de vídeo, aplicados a un display muy sencillo de **1x4 LEDs**: Una única fila de 4 LEDs 
 
-🚧️ TODO 🚧️  
-(DEBUG)  
-
 Sin embargo, las pantallas presentan la información en **dos dimensiones** y por ello tienen sus **píxeles** organizados en una **matriz** de MxN (Columnas x Filas). Cada **fila** y cada **columna** de píxeles se identifican mediante un número. Y cada **pixel** queda unívocamente identificado por dos números: sus **coordenadas**, que indican en qué **fila** y en qué **columna** se encuentra
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Intro-01-matriz-mxn-leds.svg)  
@@ -146,6 +143,9 @@ En este cuaderno técnico aprenderemos a controlar una **matriz de 4x4 LEDs**, q
 **Encendiendo** los LEDs que decidamos creamos la **imagen** a mostrar. En este ejemplo se muestra la imagen de la letra `A`, en resolución de 4x4 píxeles
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Intro-03-matriz-4x4-leds.svg)      
+
+🚧️ TODO 🚧️  
+(DEBUG)  
 
 Aunque en la pantalla real vemos una `A`, la realidad es que **sólo hay un pixel activo cada vez**, que se mueve una velocidad muy alta, como vimos en el cuaderno técnico 20. Si se recorre la pantalla a una velocidad mayor o igual a **50Hz**, entonces se verá la 'A' perfectamente. Esto es debido a la **ilusión óptica**
 
