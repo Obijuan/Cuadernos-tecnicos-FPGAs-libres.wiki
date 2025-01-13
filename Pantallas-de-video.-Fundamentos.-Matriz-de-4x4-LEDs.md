@@ -181,9 +181,6 @@ Para encender el LED hay que poner un `1` en la selección de fila, y un `0` en 
 
 ## Ejemplo 1: Encendiendo un LED con 2 pines (Lógica negativa)  
 
-🚧️ TODO 🚧️  
-(DEBUG)  
-
 En este ejemplo encedemos el LED usando dos pines. El pin de selección de fila lo ponemos a `1`. En estas condiciones, si ponemos el pin de selección de columna a `0`, se enciende el LED, y si lo ponemos a `1` se apaga. Por ello, el LED se comporta con **Lógica negativa**
 
 Este es **el escenario**. Conectamos el LED directamente a los pines hembra `D0` y `D1` de la Alhambra II. El **pin positivo del LED** (la pata más larga) está conectada al **pin D0**
@@ -191,6 +188,9 @@ Este es **el escenario**. Conectamos el LED directamente a los pines hembra `D0`
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/LED1-03-Ej-01-escenario.svg)  
 
 En este ejemplo conectamos el pin de selección de columna (D1) al pulsador `SW1`
+
+🚧️ TODO 🚧️  
+(DEBUG)  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/LED1-04-Ej-01-cto.png)  
 
