@@ -123,6 +123,7 @@
     * [Teclas de desplazamiento del cursor](#teclas-de-desplazamiento-del-cursor)  
     * [Cursor](#cursor)  
     * [Señal de vídeo del cursor](#se%C3%B1al-de-v%C3%ADdeo-del-cursor)  
+    * [Modos normal / edición](#modos-normaledicion)  
 
 
 
