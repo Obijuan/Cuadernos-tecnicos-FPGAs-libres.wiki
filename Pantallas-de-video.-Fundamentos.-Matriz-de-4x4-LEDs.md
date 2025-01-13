@@ -2642,8 +2642,11 @@ El **límite superior es 3**, para que el cursor no pueda moverse más hacia la 
 
 ### Señal de vídeo del cursor
 
-🚧 TODO 🚧  
-(DEBUG)  
+Este circuito genera la señal de vídeo del cursor. Empezamos el circuito de izquierda a derecha. Por defecto la señal de cursor es `0`. Cuando se cumple que **el ráster está sobre la posición del cursor** (ambas componentes rasX,rasY == Cx,Cy), la señal se pone a 1 durante un ciclo. Esta es la señal a la salida de la **primera AND**. Y es la que hemos usados en el ejemplo 61 para mostrar un cursor que siempre está encendido en su posición
+
+En la aplicación HWPaint queremos que el cursor **parpadee** por lo que le aplicamos una **segunda AND** con un pulso de mayor anchura (Frecuencia de 2Hz --> Anchura de 1/2 --> Periodo de 500ms. Está a `1` durante 1/4 --> 250ms)
+
+Por último, esta señal la pasamos por una **tercera AND** para sólo dejarla pasar si estamos en **modo edición**. En caso de estar en **modo normal**, la señal del cursor se deja a `0` (no se visualiza el cursor). En modo edición se envía un `1` o un `0` alternativamente (porque el cursor parpadea) 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-64-hwpaint-cursor-video.png)  
 
