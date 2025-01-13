@@ -2630,6 +2630,10 @@ Las teclas de movimiento del cursor son externas, y se conectan utilizando los p
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-65-hwpaint-cursor-botones.png)    
 
+### Cursor
+
+🚧 TODO 🚧  
+(DEBUG)  
 
 ### Señal de vídeo del cursor
 
@@ -2638,10 +2642,6 @@ Las teclas de movimiento del cursor son externas, y se conectan utilizando los p
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-64-hwpaint-cursor-video.png)  
 
-### Cursor
-
-🚧 TODO 🚧  
-(DEBUG)  
 
 ### Memoria de vídeo
 
