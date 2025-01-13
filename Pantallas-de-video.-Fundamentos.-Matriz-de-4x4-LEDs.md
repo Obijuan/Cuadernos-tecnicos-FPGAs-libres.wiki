@@ -2660,10 +2660,13 @@ Mediante un **pulsador externo** se alterna entre los dos modos de funcionamient
 
 ### Encendido/apagado de píxeles
 
-https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-68-hwpaint-piexel-on-off.png
+Mediante los pulsadores `SW1` y `SW2` se enciende o apaga el pixel que está en la posición actual del cursor. El primer paso es codificar estos dos bits en uno sólo que indica el valor del pixel: `0` ó `1`. Esto se consigue mediante un **codificador de 2 a 1**. Su salida se lleva a la etiqueta `value`
 
-🚧 TODO 🚧  
-(DEBUG)  
+Si NO hay ningún botón pulsado, la señal `nz` está a `0`, por lo que la señal de `write` está siempre a 0 y no se escribe nada en la memoria de vídeo
+
+Cuando se apritea algún botón, la señal `nz` se pone a `1`, y la señal `write` se activa o no dependiente del modo. Sólo en el **modo edición** se genera la señal de `write` para escribir en la memoria de vídeo
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-68-hwpaint-piexel-on-off.png)   
 
 ### Memoria de vídeo
 
