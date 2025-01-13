@@ -164,9 +164,6 @@ El **esquema** para su conexionado es este:
 
 La pata positiva del LED se conecta a un pin de la FPGA, como por ejemplo el **Pin D0** de la Alhambra II. La otra pata se conecta directamente a GND. **Sólo necesitamos 1 pin** para encender/apagar el LED
 
-🚧️ TODO 🚧️  
-(DEBUG)  
-
 Para **conectar** los LEDs **formando una matriz**, necesitamos controlar el LED utilizando **2 pines**. El esquema de conexión es el mostrado en esta figura:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/LED1-02-esquema.svg)  
@@ -183,6 +180,9 @@ Para encender el LED hay que poner un `1` en la selección de fila, y un `0` en 
 |  1                        |    1                     | Apagado  |
 
 ## Ejemplo 1: Encendiendo un LED con 2 pines (Lógica negativa)  
+
+🚧️ TODO 🚧️  
+(DEBUG)  
 
 En este ejemplo encedemos el LED usando dos pines. El pin de selección de fila lo ponemos a `1`. En estas condiciones, si ponemos el pin de selección de columna a `0`, se enciende el LED, y si lo ponemos a `1` se apaga. Por ello, el LED se comporta con **Lógica negativa**
 
