@@ -132,7 +132,7 @@ Estudio de los **fundamentos** de los **sistemas de vídeo**, utilizando como ej
 
 En el [Cuaderno Técnico CT20: Pantallas de vídeo. Fundamentos. Display de 1x4 LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Pantallas-de-v%C3%ADdeo.-Fundamentos.-Display-de-1x4-LEDs) aprendimos los **conceptos básicos** sobre los sistemas de vídeo, aplicados a un display muy sencillo de **1x4 LEDs**: Una única fila de 4 LEDs 
 
-Sin embargo, las pantallas presentan la información en **dos dimensiones** y por ello tienen sus **píxeles** organizados en una **matriz** de MxN. Cada **fila** y cada **columna** de píxeles se identifican mediante un número. Y cada **pixel** queda unívocamente identificado por dos números: sus **coordenadas**, que indican en qué **fila** y en qué **columna** se encuentra
+Sin embargo, las pantallas presentan la información en **dos dimensiones** y por ello tienen sus **píxeles** organizados en una **matriz** de MxN (Columnas x Filas). Cada **fila** y cada **columna** de píxeles se identifican mediante un número. Y cada **pixel** queda unívocamente identificado por dos números: sus **coordenadas**, que indican en qué **fila** y en qué **columna** se encuentra
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Intro-01-matriz-mxn-leds.svg)  
 
