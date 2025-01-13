@@ -193,14 +193,14 @@ En este ejemplo conectamos el pin de selección de columna (D1) al pulsador `SW1
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/LED1-04-Ej-01-cto.png)  
 
-🚧️ TODO 🚧️  
-(DEBUG)  
-
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/0W24RyanCZw/0.jpg)](https://www.youtube.com/watch?v=0W24RyanCZw)   
 
 ## Ejemplo 2: Encendiendo un LED con 2 pines (Lógica positiva)  
+
+🚧️ TODO 🚧️  
+(DEBUG)  
 
 Para encender los LEDs es más cómo utilizar la **lógica positiva**. La selección de la fila ya está con lógica positiva: al aplicar `1` se activa el LED, y en función de la otra pata se enciende o se apaga. Queremos que la columna también se seleccione con un `1`, por lo que añadimos una **puerta NOT**
 
