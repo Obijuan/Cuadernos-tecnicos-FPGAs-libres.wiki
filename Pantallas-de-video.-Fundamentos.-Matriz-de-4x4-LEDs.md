@@ -2653,10 +2653,9 @@ Por último, esta señal la pasamos por una **tercera AND** para sólo dejarla p
 
 ### Modos normal/edicion
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-67-hwpaint-modo.png)  
+Mediante un **pulsador externo** se alterna entre los dos modos de funcionamiento: `Normal` / `Edición`. Este modo se encuentra almacenado en un **biestable T**, que por defecto está en modo edición. Adicionalmente este modo se muestra en un LED
 
-🚧 TODO 🚧  
-(DEBUG)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-67-hwpaint-modo.png)  
 
 
 ### Memoria de vídeo
