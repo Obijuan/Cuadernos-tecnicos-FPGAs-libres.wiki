@@ -153,7 +153,7 @@ El **pixel activo** está movido por el **ráster**, y ahora **recorre** la matr
 🚧️ TODO 🚧️  
 (DEBUG)  
 
-Si la **frecuencia de refresco** llega a los 50Hz, entonces veremos todos los píxeles de la pantalla encendidos
+Si la **frecuencia de refresco** llega a los **50Hz**, entonces veremos todos los píxeles de la pantalla encendidos
 
 Para entender bien el **funcionamiento del controlador** de esta pantalla empezaremos por lo más básico: **Encendiendo un LED**. Luego progresivamente iremos haciendo los controladores para las pantallas de **2x2**, **3x3** y finalmente **4x4 LEDs**
 
