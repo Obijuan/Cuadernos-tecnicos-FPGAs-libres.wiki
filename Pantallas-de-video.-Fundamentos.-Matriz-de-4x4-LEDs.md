@@ -150,14 +150,14 @@ El **pixel activo** está movido por el **ráster**, y ahora **recorre** la matr
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Intro-04-matriz-4x4-leds-raster.gif)  
 
-🚧️ TODO 🚧️  
-(DEBUG)  
-
 Si la **frecuencia de refresco** llega a los **50Hz**, entonces veremos todos los píxeles de la pantalla encendidos
 
 Para entender bien el **funcionamiento del controlador** de esta pantalla empezaremos por lo más básico: **Encendiendo un LED**. Luego progresivamente iremos haciendo los controladores para las pantallas de **2x2**, **3x3** y finalmente **4x4 LEDs**
 
 # Encendiendo un LED
+
+🚧️ TODO 🚧️  
+(DEBUG)  
 
 El circuito típico para encender un LED ya lo conocemos. En el [Cuaderno Técnico 16: Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT)  vimos todo los detalles
 
