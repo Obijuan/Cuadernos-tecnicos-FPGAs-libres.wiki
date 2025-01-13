@@ -2650,16 +2650,19 @@ Por último, esta señal la pasamos por una **tercera AND** para sólo dejarla p
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-64-hwpaint-cursor-video.png)  
 
+### Modos normal/edicion
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-67-hwpaint-modo.png)  
+
+🚧 TODO 🚧  
+(DEBUG)  
+
 
 ### Memoria de vídeo
 
 🚧 TODO 🚧  
 (DEBUG)  
 
-### Modos normal/edicion
-
-🚧 TODO 🚧  
-(DEBUG)  
 
 ### Encendido/apagado de píxeles
 
