@@ -125,6 +125,7 @@
     * [Señal de vídeo del cursor](#se%C3%B1al-de-v%C3%ADdeo-del-cursor)  
     * [Modos normal / edición](#modos-normaledicion)  
     * [Encendido / Apagado de píxeles](#encendidoapagado-de-p%C3%ADxeles)  
+    * [Memoria de vídeo](#memoria-de-v%C3%ADdeo-1)  
 
 
 
