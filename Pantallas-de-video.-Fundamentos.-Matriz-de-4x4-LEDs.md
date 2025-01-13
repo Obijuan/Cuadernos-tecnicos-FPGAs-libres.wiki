@@ -2634,8 +2634,11 @@ Las teclas de movimiento del cursor son externas, y se conectan utilizando los p
 
 ### Cursor
 
-🚧 TODO 🚧  
-(DEBUG)  
+Las dos coordenadas del cursor (Cx,Cy) están almacenadas en dos contadores de 2-bits con límites. Con las teclas correspondientes estos contadores se incrementan o decrementan. El **límite inferior es 0**, lo que causa que el cursor no pueda moverse más hacia la izquierda cuando está en la primera columan, o que no pueda moverse más hacia arriba cuando está en la primera fila
+
+El **límite superior es 3**, para que el cursor no pueda moverse más hacia la derecha cuando esté en la columan 3, ó más hacia abajo cuando está en la fila 3
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-66-hwpaint-cursor.png)  
 
 ### Señal de vídeo del cursor
 
