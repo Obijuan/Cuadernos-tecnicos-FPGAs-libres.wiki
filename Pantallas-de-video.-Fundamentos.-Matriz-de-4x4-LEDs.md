@@ -2671,10 +2671,13 @@ Cuando se apritea algún botón, la señal `nz` se pone a `1`, y la señal `writ
 
 ### Memoria de vídeo
 
+Finalmente tenemos la **memoria de vídeo**. Es una memoria de **doble puerto**. El **puerto 1** es de sólo lectura. Esta lectura es **combinacional**, y se direcciona mediante el **ráster**. La componente x del ráster se usa como los bits de menor peso, y la componente y como los de mayor
+
+El **puerto 2** es de **escritura** y lectura (aunque la lectura no se usa). Se direcciona mediante la **posición del cursor**: Los bits de menor peso vienen de `Cx` y los de mayor de `Cy`. En esta dirección se **escribe** el **valor** actual del píxel (que depende de qué pulsador se haya apretado: sw1 o sw2)
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-69-hwpaint-video-memory.png)  
 
-🚧 TODO 🚧  
-(DEBUG)  
+
 
 
 
