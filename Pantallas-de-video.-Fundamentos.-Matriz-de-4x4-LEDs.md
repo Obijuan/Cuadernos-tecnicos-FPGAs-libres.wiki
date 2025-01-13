@@ -2626,8 +2626,7 @@ Utilizamos una **puerta XOR** para permitir que el cursor parpadee, incluso si e
 
 ### Teclas de desplazamiento del cursor
 
-🚧 TODO 🚧  
-(DEBUG)  
+Las teclas de movimiento del cursor son externas, y se conectan utilizando los pull-ups internos de la FPGA. Los tics generados al apretar las teclas se reciben por las etiquetas `left`, `right`, `up` y `down`
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-65-hwpaint-cursor-botones.png)    
 
