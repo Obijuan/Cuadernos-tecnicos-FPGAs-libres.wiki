@@ -2670,6 +2670,8 @@ Cuando se apritea algún botón, la señal `nz` se pone a `1`, y la señal `writ
 
 ### Memoria de vídeo
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-69-hwpaint-video-memory.png)  
+
 🚧 TODO 🚧  
 (DEBUG)  
 
