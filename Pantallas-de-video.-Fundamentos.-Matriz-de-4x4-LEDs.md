@@ -199,9 +199,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Ejemplo 2: Encendiendo un LED con 2 pines (Lógica positiva)  
 
-🚧️ TODO 🚧️  
-(DEBUG)  
-
 Para encender los LEDs es más cómodo utilizar la **lógica positiva**. La selección de la fila ya está con lógica positiva: al aplicar `1` se activa el LED, y en función de la otra pata se enciende o se apaga. Queremos que la columna también se seleccione con un `1`, por lo que añadimos una **puerta NOT**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/LED1-06-Ej-02-esquema.svg)  
@@ -218,6 +215,9 @@ Así es como queda la **tabla de verdad**:
 Sólo si la fila está a `1` y la columna también está a `1` se enciende el LED
 
 Este es el nuevo circuito:
+
+🚧️ TODO 🚧️  
+(DEBUG)  
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/LED1-05-Ej-02-cto.png)  
 
