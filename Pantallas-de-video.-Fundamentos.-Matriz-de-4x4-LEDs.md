@@ -216,10 +216,11 @@ Sólo si la fila está a `1` y la columna también está a `1` se enciende el LE
 
 Este es el nuevo circuito:
 
+([Ej-02-LED-2pines-boton-logic-positiva.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-02-LED-2pines-boton-logic-positiva.ice))  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/LED1-05-Ej-02-cto.png)  
+
 🚧️ TODO 🚧️  
 (DEBUG)  
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/LED1-05-Ej-02-cto.png)  
 
 Ahora al apretar el pulsador `SW1` se enciende el LED, y al soltarlo se apaga. Efectivamente funciona con **lógica positiva**
 
