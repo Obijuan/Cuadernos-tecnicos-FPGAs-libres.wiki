@@ -269,9 +269,6 @@ En este ejemplo usamos un **contador unario one-hot de 2 bits** para mostrarlo e
 ([Ej-04-Fila-2x1-fila-on-off.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-04-Fila-2x1-fila-on-off.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Linea-2x1-04-Ej-04-cto.png)  
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 También aprovechamos para ir separando las partes. El acceso a los LEDs del display se hace mediante las etiquetas **col0**, **col1** y **fila0**. Por otro lado tenemos el **ráster x**, que recorre ambos LEDs a baja frecuencia. Y como circuito separado tenemos el que hace que se active/desactive la **fila 0**, mediante un **biestable T**
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
@@ -279,6 +276,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/jiwPJPnDEXM/0.jpg)](https://www.youtube.com/watch?v=jiwPJPnDEXM)   
 
 # Matriz de 2x2 LEDs
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 Vamos a construir una **matriz de 2x2 LEDs** para luego diseñar un **controlador** que nos permita mostrar **información** y **animaciones**. Este es el **esquema** de conexionado: 
 
