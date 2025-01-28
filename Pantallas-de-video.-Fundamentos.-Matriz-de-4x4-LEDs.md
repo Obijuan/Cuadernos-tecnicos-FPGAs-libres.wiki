@@ -347,6 +347,7 @@ En esta **animación** se muestra el funcionamiento
 
 Este es el **circuito** en Icestudio
 
+([Ej-08-M-2x2-recorrido-matriz.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-08-M-2x2-recorrido-matriz.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-08-Ej-08-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
