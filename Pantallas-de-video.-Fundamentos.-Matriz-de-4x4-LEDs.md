@@ -892,9 +892,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Ejemplo 29: Más animaciones
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 En el **ejemplo 29** se han **recopilado** 3 animaciones más, formadas por **4 sprites**. Basta con hacer **copy & paste** del contenido de la memoria y llevarlo al **ejemplo 28**
 
 ([Ej-29-M-3x3-almacen-animaciones.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-29-M-3x3-almacen-animaciones.ice))  
@@ -934,6 +931,9 @@ Sprite 0  Sprite 1  Sprite 2  Sprite 3
 [![Click to see the youtube video](http://img.youtube.com/vi/6PhK43Bo5bk/0.jpg)](https://www.youtube.com/watch?v=6PhK43Bo5bk)  
 
 ## Sprites y Fotogramas
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 Las **animaciones** las dividimos en sus dos componentes: **Sprites** y **fotogramas**. Los sprites son los elementos visuales y los **fotogramas** indican qué se visualiza en cada instante
 
