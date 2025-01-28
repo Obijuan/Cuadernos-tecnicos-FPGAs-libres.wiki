@@ -453,11 +453,7 @@ Esta es la **señal de vídeo** generada:
 
 ### Ejemplo 13: Mostrando un frame fijo desde una memoria ROM 2x2 
 
-
-🚧️ TODO 🚧️  
-(DEBUG) 
-
-En este ejemplos se muestra **este patrón fijo** en el display 2x2:
+En este ejemplo se muestra **este patrón fijo** en el display 2x2:
 
 ⚫🔴  
 ⚫🔴
@@ -484,6 +480,10 @@ Esta es la **señal de vídeo** generada:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-26-Ej-13-video.svg)  
 
 ### Ejemplo 14: ROM 2x2x2. Animación manual de dos sprites
+
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 En este ejemplo se guardan **dos sprites** de **2x2 píxeles** en una **memoria ROM de 4x2**. Estos son los dos **sprites**
 
