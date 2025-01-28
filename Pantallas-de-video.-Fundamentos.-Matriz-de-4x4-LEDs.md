@@ -722,9 +722,6 @@ En el caso de **otros ejemplos** la señal de vídeo alterna entre `0` y `1`, se
 
 ## Ejemplo 24: Dibujo de un sprite 3x3 desde ROM
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 Vamos a dibujar un **sprite** de 3x3, del mismo tamaño que la pantalla. El sprite es esta **cruz**:
 
 ```
@@ -772,6 +769,10 @@ Este es el **contenido de la memoria** en formato **texto** para poder hacer un 
 ```
 
 ## Ejemplo 25: Ejemplos de sprites 3x3 para guardar en la memoria ROM
+
+🚧️ TODO 🚧️  
+(DEBUG) 
+
 
 En este circuito de Icestudio lo que se guardan son los **contenidos** de las **memorias ROM 3x3** con diferentes sprites. Para utilizarlas hay que copiarlas y pegarlas en el ejemplo 24
 
