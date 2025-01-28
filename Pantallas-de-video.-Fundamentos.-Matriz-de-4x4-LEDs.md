@@ -616,9 +616,6 @@ Este es el **resultado** en la pantalla
 
 ## Generación del cursor
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 El **cursor** indica la **posición actual** de la pantalla donde el **usuario** introducirá el siguiente dato. Típicamente se muestra su posición **encendiendo** el pixel correspondiente o haciéndolo **parpadear**
 
 El cursor **se genera directamente** en la señal de vídeo. No está almacenado en la memoria de vídeo, es ajeno a ella
@@ -626,6 +623,10 @@ El cursor **se genera directamente** en la señal de vídeo. No está almacenado
 Para tener un cursor necesitamos **almacenar** sus posiciones **x** e **y** en registros. Estas posiciones se comparan con las del **ráster**. Si la **posición (x,y)** del ráster es **igual** a la **posición (xc,yc)** del cursor, el pixel en cuestión contiene el cursor (y por tanto se pone a uno o se hace parpadear)
 
 ### Ejemplo 19: Cursor fijo movido con teclas
+
+🚧️ TODO 🚧️  
+(DEBUG) 
+
 
 Este circuito muestra un **cursor fijo** en la **posición (0,0)** inicialmente. Con la tecla `SW1` se desplaza hacia la derecha, volviendo a la izquierda cuando se llega al final. Con el botón `SW2` se mueve verticalmente hacia abajo, volviendo de nuevo a la fila 0 cuando se llega al final
 
