@@ -318,14 +318,14 @@ Este es el **circuito** en Icestudio
 ([Ej-06-M-2x2-linea0-rasterx-lento.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-06-M-2x2-linea0-rasterx-lento.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-06-Ej-06-cto.png)  
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/LUDWpSZaOX4/0.jpg)](https://www.youtube.com/watch?v=LUDWpSZaOX4) 
 
 ## Ejemplo 7: Ráster horizontal lento. Ráster Y manual  
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 Ahora hacemos que el **ráster Y** sea también **variable**, pero activado el pulsador `SW1`. Cada vez que se aprieta el pulsador se selecciona la **fila** siguiente (Se conmuta entre las fila 0 y 1). El **Ráster X** se mueve autónomamente, a la frecuencia de 2 Hz
 
