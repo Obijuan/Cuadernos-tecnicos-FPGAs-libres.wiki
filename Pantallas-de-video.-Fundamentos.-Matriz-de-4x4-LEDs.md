@@ -481,10 +481,6 @@ Esta es la **señal de vídeo** generada:
 
 ### Ejemplo 14: ROM 2x2x2. Animación manual de dos sprites
 
-
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 En este ejemplo se guardan **dos sprites** de **2x2 píxeles** en una **memoria ROM de 4x2**. Estos son los dos **sprites**
 
 ```
@@ -514,6 +510,7 @@ Aquí están en **modo texto**, para poder hacer copy y paste:
 
 Este es el **circuito** en Icestudio. Mediante el pulsador `SW1` se seleccionar qué **sprite** es el que se quiere mostrar en el display. La señal `sprite[1:0]` indica el bloque de memoria al que acceder (en unario one-hot). Este valor también se muestra en los LEDs, para depurar
 
+([Ej-14-M-2x2-dos-sprites-manual.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-14-M-2x2-dos-sprites-manual.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-29-Ej-14-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
@@ -521,6 +518,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/hYHqTxnaAyI/0.jpg)](https://www.youtube.com/watch?v=hYHqTxnaAyI) 
 
 ### Ejemplo 15: ROM 4x2x2. Animación de cuatro sprites
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 En este ejemplo se implementa una **animación** de un LED giratorio (un spinner hardware). Esta animación está formada por los siguientes 4 sprites:
 
