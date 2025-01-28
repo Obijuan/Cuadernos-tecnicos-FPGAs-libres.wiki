@@ -219,9 +219,6 @@ Este es el nuevo circuito:
 ([Ej-02-LED-2pines-boton-logic-positiva.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-02-LED-2pines-boton-logic-positiva.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/LED1-05-Ej-02-cto.png)  
 
-🚧️ TODO 🚧️  
-(DEBUG)  
-
 Ahora al apretar el pulsador `SW1` se enciende el LED, y al soltarlo se apaga. Efectivamente funciona con **lógica positiva**
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
@@ -229,6 +226,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/OchTRtVjI4I/0.jpg)](https://www.youtube.com/watch?v=OchTRtVjI4I)   
 
 # Fila de 2 LEDs
+
+🚧️ TODO 🚧️  
+(DEBUG)  
 
 Vamos a construir un **display 2x1**, formado por **2 LEDs** en la **misma fila**. Que estén en la misma fila significa que sus **patas positivas** (de selección de fila) están unidas, por lo que **activamos ambos LEDs** a la vez (decimos que activamos la fila). Luego, en función de cómo estén **los pines de las columnas**, los LEDs estarán **encendidos** o **apagados**
 
