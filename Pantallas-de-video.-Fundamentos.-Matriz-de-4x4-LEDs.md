@@ -750,7 +750,7 @@ Este es el **resultado** al sintetizar y cargar el circuito en la **Alhambra-II*
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-15-Ej-24-result.png)  
 
-Si colocamos un **papel** encima de la pantalla se verá mejor el sprite (aunque en las fotos se ve con menor intensidad, en la realidad se aprecio mucho mejor)
+Si colocamos un **papel** encima de la pantalla se verá mejor el sprite (aunque en las fotos se ve con menor intensidad, en la realidad se aprecia mucho mejor)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-18-Ej-24-result-2.svg)  
 
