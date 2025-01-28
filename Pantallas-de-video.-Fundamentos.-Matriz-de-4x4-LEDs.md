@@ -227,9 +227,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 # Fila de 2 LEDs
 
-🚧️ TODO 🚧️  
-(DEBUG)  
-
 Vamos a construir un **display 2x1**, formado por **2 LEDs** en la **misma fila**. Que estén en la misma fila significa que sus **patas positivas** (de selección de fila) están unidas, por lo que **activamos ambos LEDs** a la vez (decimos que activamos la fila). Luego, en función de cómo estén **los pines de las columnas**, los LEDs estarán **encendidos** o **apagados**
 
 Este es el **esquema**:
@@ -256,8 +253,12 @@ Para probar los ejemplos hemos construido una **mini-placa** con 2 LEDs, que tie
 
 ## Ejemplo 3: Fila 2x1: Encendido manual de los LEDs 
 
+🚧️ TODO 🚧️  
+(DEBUG)  
+
 Comprobamos que la placa funciona **encendiendo manualmente** los LEDs, con los pulsadores `SW1` y `SW2`. La fila se deja activada enviando un `1` constante por `fila0`  
 
+([Ej-03-Fila-2x1-LEDs-manual.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-03-Fila-2x1-LEDs-manual.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Linea-2x1-03-Ej-03-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
