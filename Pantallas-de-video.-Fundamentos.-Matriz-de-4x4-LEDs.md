@@ -606,9 +606,6 @@ Se dibuja una línea diagonal desde el pixel (0,0) (esquina superior izquierda) 
 ([Ej-18-M-2x2-Video-direct-diagonal.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-18-M-2x2-Video-direct-diagonal.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-39-Ej-18-cto.png)   
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 Esta es la **señal de vídeo** que se genera, junto con los valores de los rásteres:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-40-Ej-18-video.svg)  
@@ -618,6 +615,9 @@ Este es el **resultado** en la pantalla
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-41-Ej-18-resultado.png)  
 
 ## Generación del cursor
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 El **cursor** indica la **posición actual** de la pantalla donde el **usuario** introducirá el siguiente dato. Típicamente se muestra su posición **encendiendo** el pixel correspondiente o haciéndolo **parpadear**
 
