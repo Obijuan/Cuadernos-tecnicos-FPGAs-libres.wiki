@@ -329,6 +329,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 Ahora hacemos que el **ráster Y** sea también **variable**, pero activado con el pulsador `SW1`. Cada vez que se aprieta el pulsador se selecciona la **fila** siguiente (Se conmuta entre las fila 0 y 1). El **Ráster X** se mueve autónomamente, a la frecuencia de 2 Hz
 
+([Ej-07-M-2x2-rasx-lento-rasy-manual.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-07-M-2x2-rasx-lento-rasy-manual.ice)  )  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-07-Ej-07-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
