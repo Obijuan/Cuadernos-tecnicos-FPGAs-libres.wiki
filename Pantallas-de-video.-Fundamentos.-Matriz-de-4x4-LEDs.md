@@ -429,10 +429,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 12: Mostrando un frame fijo desde memoria ROM 4x1 
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
-
 Una forma muy común de mostrar información en los displays es utilizando una **memoria ROM** donde están almacenados los bits que indican el **estado de cada pixel**. Se pueden utilizar ROMs con diferentes organizaciones. En este ejemplo se usa una **ROM 4x1**, que tiene 4 posiciones cada una de 1 bit. La **ventaja** de usar **memorias de 1 bit** es que a su salida obtenemos **directamente la señal de vídeo**, sin necesidad de añadir un **circuito serializador**
 
 La **memoria ROM** que utilizamos es **unaria**, organizada lógicamente en **2 filas** y **2 columnas**. Por su entrada se reciben los dos rásteres, x e y, en unario (one-hot), y se convierten a una dirección de **2 bits** que se usa para direccionar una **memoria estándard 4x1**
@@ -456,6 +452,10 @@ Esta es la **señal de vídeo** generada:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-22-Ej-12-video.svg)  
 
 ### Ejemplo 13: Mostrando un frame fijo desde una memoria ROM 2x2 
+
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 En este ejemplos se muestra **este patrón fijo** en el display 2x2:
 
