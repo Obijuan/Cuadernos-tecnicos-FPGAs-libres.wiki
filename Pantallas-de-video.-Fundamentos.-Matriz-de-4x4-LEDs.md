@@ -437,6 +437,7 @@ Una forma muy común de mostrar información en los displays es utilizando una *
 
 La **memoria ROM** que utilizamos es **unaria**, organizada lógicamente en **2 filas** y **2 columnas**. Por su entrada se reciben los dos rásteres, x e y, en unario (one-hot), y se convierten a una dirección de **2 bits** que se usa para direccionar una **memoria estándard 4x1**
 
+([Ej-12-M-2x2-memoria-ROM.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-12-M-2x2-memoria-ROM.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-19-Ej-12-unary-mem.png)  
 
 Este es el **circuito de ejemplo** que muestra este patrón en los LEDs:
