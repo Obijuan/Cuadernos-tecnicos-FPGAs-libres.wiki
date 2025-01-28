@@ -710,9 +710,6 @@ Y este es el resultado:
 
 ## Señal de vídeo  
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 La **señal de vídeo** para la matriz 3x3 lleva la información del estado de cada uno de los 9 píxeles, en serie. La **señal hsync** indica el final de una fila, y se **repite** cada 3 píxeles. La **señal vsync** indica el final del frame, y que en el siguiente ciclo comienza uno nuevo. Se **repite** cada 9 píxeles
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-11-video.svg)  
@@ -724,6 +721,9 @@ En el caso del ejemplo del **Lamp Test**, la señal de vídeo está a `1` para t
 En el caso de **otros ejemplos** la señal de vídeo alterna entre `0` y `1`, según el valor de cada pixel de la pantalla
 
 ## Ejemplo 24: Dibujo de un sprite 3x3 desde ROM
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 Vamos a dibujar un **sprite** de 3x3, del mismo tamaño que la pantalla. El sprite es esta **cruz**:
 
