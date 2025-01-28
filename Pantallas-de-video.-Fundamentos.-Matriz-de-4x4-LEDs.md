@@ -600,13 +600,14 @@ El resultado es que se encienden los **dos LEDs** de la **columna 0**
 
 ### Ejemplo 18: Línea diagonal  
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 
 Se dibuja una línea diagonal desde el pixel (0,0) (esquina superior izquierda) hacia el pixel (1,1) (Esquina inferior derecha). Cada uno de los dos píxeles se detecta que pertenecen a la línea diagonal comprobando si la fila y la columna son iguales. Así, el pixel (0,0) se activa si el **ráster x** apunta a la **columna 0**. Y el **ráster y** a la fila 0. Y de forma similar con el pixel (1,1): que el **ráster x** apunte a la columna 1 y el **raster y** a la fila 1. Para ello utilizamos puertas AND, y finalmente combinamos el resultado con una puerta OR. Este es el **circuito en Icestudio**
 
+([Ej-18-M-2x2-Video-direct-diagonal.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-18-M-2x2-Video-direct-diagonal.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-39-Ej-18-cto.png)   
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 Esta es la **señal de vídeo** que se genera, junto con los valores de los rásteres:
 
