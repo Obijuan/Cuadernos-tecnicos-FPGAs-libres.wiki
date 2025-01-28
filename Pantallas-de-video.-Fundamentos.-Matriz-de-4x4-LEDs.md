@@ -819,9 +819,6 @@ Este es el contenido de la memoria ROM:
 
 ## Ejemplo 27: Animación de dos sprites: Trampa
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 Para crear una animación automática basta con sustituir el pulsador por un **corazón**, para alternar periódicamente entre un sprite y otro. En este ejemplo se anima **una trampa** de un videojuego, constituida por estos **dos sprites**
 
 ```
@@ -853,6 +850,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/NTIhKm9JyQg/0.jpg)](https://www.youtube.com/watch?v=NTIhKm9JyQg)   
 
 ## Ejemplo 28: Animación de cuatro sprites: Barra rotatoria
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 Para generar animaciones de **4 sprites** necesitamos una memoria **ROM de 4x3x3**. En este ejemplo se muestra la **rotación** de una barra de 3 LEDs. Estos son los **sprites**
 
