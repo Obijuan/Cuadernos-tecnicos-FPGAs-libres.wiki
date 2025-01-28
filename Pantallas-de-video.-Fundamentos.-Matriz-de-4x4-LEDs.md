@@ -383,9 +383,6 @@ Este es el resultado de la medición del **ejemplo 9** anterior: el Lamp-test. L
 
 ## Componente Refresh 2x2
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 El componente **Refresh 2x2** recibe la señal de vídeo por la entrada y refresca la matriz de 2x2 LEDs. Este componente, además, saca las señales de sincronización, **VSync**, **HSync**, así como el **ráster x** y el **ráster y** que serán necesarios para los circuitos de **generación del vídeo**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-13-refresh.svg)  
@@ -396,8 +393,13 @@ Esta es la **implementación**:
 
 ## Ejemplo 10: Probando el componente Refresh 2x2
 
+🚧️ TODO 🚧️  
+(DEBUG) 
+
+
 Probamos el componente **Refresh 2x2** haciendo un **lamp-test**, igual que en el ejemplo 9. Ahora queda todo mucho más simplificado, y listo para añadir circuitos más complejos
 
+([Ej-10-M-2x2-lamp-test.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-10-M-2x2-lamp-test.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-15-Ej-10-cto.png)  
 
 El resultado es el mismo que el del ejemplo 9
