@@ -561,12 +561,12 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Generación directa de vídeo  
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 La **señal de vídeo** se puede generar directamente, sin usar memoria, a partir de la posición del **ráster**. En los siguientes ejemplos se genera una línea horizontal, una línea vertical y una diagonal a partir de los rásteres x e y, usando **puertas lógicas**
 
 ### Ejemplo 16: Línea horizontal
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 Se dibuja una **línea horizontal** en la **fila 0** (fila superior). Para ello se usa directamente uno de los bits del **ráster y**, que indica cuándo se está en la fila 0. Si esa señal se usa directamente como señal de vídeo se encienden los dos LEDs horizontales, de la fila superior
 
