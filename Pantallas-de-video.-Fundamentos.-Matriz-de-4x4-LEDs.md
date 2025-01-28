@@ -781,9 +781,6 @@ En esta imagen se muestran algunos de los sprites en la pantalla 3x3
 
 ## Ejemplo 26: Secuencia manual de 2 Sprites
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 Para mostrar 2 sprites diferentes en la pantalla, uno cada vez, utilizamos una **memoria ROM 2x3x3**, que contiene **2 bloques** de **3x3 bits**: El bloque 0 y el bloque 1. Por ello la memoria tiene 2 entradas: una para especificar el **bloque** y otro para indicar **la fila** dentro del bloque
 
 Esta es la **implementación** de la memoria **ROM 2x3x3**:
@@ -821,6 +818,9 @@ Este es el contenido de la memoria ROM:
 ```
 
 ## Ejemplo 27: Animación de dos sprites: Trampa
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 Para crear una animación automática basta con sustituir el pulsador por un **corazón**, para alternar periódicamente entre un sprite y otro. En este ejemplo se anima **una trampa** de un videojuego, constituida por estos **dos sprites**
 
