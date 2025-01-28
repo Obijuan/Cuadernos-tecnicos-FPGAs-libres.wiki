@@ -367,10 +367,6 @@ Este es el resultado: se ven **todos los LEDs encendidos**, aunque con menor int
 
 ## Señal de vídeo y sincronización
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
-
 La señal que se muestra en los LEDs de la pantalla 2x2 provienen de una **señal de vídeo**, igual que la del display 1x4 del cuaderno técnico 20. El **pixel clock** utilizado es de **12Mhz**. Esta señal tiene **4 ciclos** por cada **frame**, ya que en cada frame hay **4 píxeles**. Los dos primeros ciclos se corresponden con los LEDs de las columnas 0 y 1 de la **fila 0**, y los dos siguientes los de la **fila 1**
 
 Hay **dos señales de sincronización**:
@@ -386,6 +382,9 @@ Este es el resultado de la medición del **ejemplo 9** anterior: el Lamp-test. L
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-12-Ej-09-video-analizador.png)  
 
 ## Componente Refresh 2x2
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 El componente **Refresh 2x2** recibe la señal de vídeo por la entrada y refresca la matriz de 2x2 LEDs. Este componente, además, saca las señales de sincronización, **VSync**, **HSync**, así como el **ráster x** y el **ráster y** que serán necesarios para los circuitos de **generación del vídeo**
 
