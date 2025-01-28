@@ -297,13 +297,14 @@ Este es el **mapa del display 2x2**, que se deja como referencia
 
 ## Ejemplo 5: Encendido del LED de la columna 1 y fila 0 (1,0)  
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 
 Comenzamos a probar el display, encendiendo el **LED (1,0)**, que se encuentre en la **columna 1** y la **fila 0** (Esquina superior derecha). En este ejemplo lo encendemos directamente poniendo su valor con **constantes**. Este es el **circuito** en icestudio:
 
+([Ej-05-M-2x2-Led-on.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-05-M-2x2-Led-on.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-04-Ej-05-led-1-0.png)  
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 Este es el **resultado** al probarlo
 
