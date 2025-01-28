@@ -624,14 +624,12 @@ Para tener un cursor necesitamos **almacenar** sus posiciones **x** e **y** en r
 
 ### Ejemplo 19: Cursor fijo movido con teclas
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 
 Este circuito muestra un **cursor fijo** en la **posición (0,0)** inicialmente. Con la tecla `SW1` se desplaza hacia la derecha, volviendo a la izquierda cuando se llega al final. Con el botón `SW2` se mueve verticalmente hacia abajo, volviendo de nuevo a la fila 0 cuando se llega al final
 
 Este es el **circuito en Icestudio**:
 
+([Ej-19-M-2x2-Video-direct-cursor.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-19-M-2x2-Video-direct-cursor.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-42-Ej-19-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
@@ -639,6 +637,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/n7pT8dGSNkE/0.jpg)](https://www.youtube.com/watch?v=n7pT8dGSNkE) 
 
 ### Ejemplo 20: Cursor parpadeante movido con teclas  
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 Este ejemplo es igual que el anterior (19) pero el cursor parpadea. Para lograr este parpadeo basta con utilizar un **corazón de baja frecuencia** (2 Hz en el ejemplo) y aplicar una **AND** con la señal de vídeo del cursor
 
