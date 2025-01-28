@@ -361,6 +361,7 @@ En este ejemplo construimos el **primer controlador**, que tiene un **raster mat
 
 Este es el **circuito** en icestudio
 
+([Ej-09-M-2x2-lamp-test.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-09-M-2x2-lamp-test.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-10-Ej-09-cto.png)  
 
 Las **señales de sincronización** se miden con el analizador lógico. las veremos en el próximo apartado
