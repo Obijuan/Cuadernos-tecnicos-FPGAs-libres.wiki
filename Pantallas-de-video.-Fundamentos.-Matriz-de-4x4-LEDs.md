@@ -776,6 +776,7 @@ Este es el **contenido de la memoria** en formato **texto** para poder hacer un 
 
 En este circuito de Icestudio lo que se guardan son los **contenidos** de las **memorias ROM 3x3** con diferentes sprites. Para utilizarlas hay que copiarlas y pegarlas en el ejemplo 24
 
+([Ej-25-M-3x3-almacen-sprites.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-25-M-3x3-almacen-sprites.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-19-Ej-25-cto.png)  
 
 En esta imagen se muestran algunos de los sprites en la pantalla 3x3
