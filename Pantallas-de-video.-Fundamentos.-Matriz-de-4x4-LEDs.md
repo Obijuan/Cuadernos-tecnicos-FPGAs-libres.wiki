@@ -665,13 +665,11 @@ Este es el **mapa del display 3x3**, que se deja como referencia
 
 ## Ejemplo 21: Encendido del LED(0,0)  
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 En este primer ejemplo se **enciende un LED** de la matriz 3x3. El LED que se enciende es el **(0,0)**, pero se puede cambiar simplemente poniendo el **número de fila** y **columna** (en unario one-hot) en las **constantes**
 
 Este es el **circuito en Icestudio**:
 
+([Ej-21-M-3x3-led.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-21-M-3x3-led.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-04-Ej-21-cto.png)  
 
 Y este es el **resultado**:
@@ -679,6 +677,9 @@ Y este es el **resultado**:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-05-Ej-21-resultado.png)  
 
 ## Ejemplo 22: Recorrido lento de la matriz 3x3  
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 El **raster** recorre la **matriz completa**, a velocidad lenta (2Hz). Empieza barriendo de izquierda a derecha la fila 0, luego pasa a la fila 1, luego a la fila 2 y vuelve a comenzar. El ráster Y se incrementa cuando el ráster X vuelve al comienzo, lo que ocurre cuando se activa la señal `endx` y llega el siguiente tick del corazón de 2 Hz
 
