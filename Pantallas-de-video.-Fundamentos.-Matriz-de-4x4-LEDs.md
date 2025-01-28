@@ -519,9 +519,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 15: ROM 4x2x2. Animación de cuatro sprites
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 En este ejemplo se implementa una **animación** de un LED giratorio (un spinner hardware). Esta animación está formada por los siguientes 4 sprites:
 
 ```
@@ -555,6 +552,7 @@ Este contenido de la memoria está disponible en **texto plano** para poder hace
 
 La **implementación del circuito** en Icestudio es prácticamente igual que en el ejemplo 14, pero ahora añadimos un **corazón** de 8 Hz para generar la animación, y usamos la nueva memoria:
 
+([Ej-15-M-2x2-4-sprites-animacion.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-15-M-2x2-4-sprites-animacion.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-32-Ej-15cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
@@ -562,6 +560,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/BVpF6xX8Da8/0.jpg)](https://www.youtube.com/watch?v=BVpF6xX8Da8) 
 
 ## Generación directa de vídeo  
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 La **señal de vídeo** se puede generar directamente, sin usar memoria, a partir de la posición del **ráster**. En los siguientes ejemplos se genera una línea horizontal, una línea vertical y una diagonal a partir de los rásteres x e y, usando **puertas lógicas**
 
