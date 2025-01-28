@@ -470,6 +470,7 @@ La memoria ROM 2x2 es **unaria**. Utilizamos el **ráster y** para direccionar l
 
 Este es el **circuito de ejemplo**
 
+([Ej-13-M-2x2-memoria-ROM-2x2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-13-M-2x2-memoria-ROM-2x2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-24-Ej-13-cto.png)  
 
 Utilizar una **memoria ROM 2x2** es más cómodo en Icestudio porque se usa una dirección por cada fila. Así es más fácil dibujar los **sprites**
