@@ -851,9 +851,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Ejemplo 28: Animación de cuatro sprites: Barra rotatoria
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 Para generar animaciones de **4 sprites** necesitamos una memoria **ROM de 4x3x3**. En este ejemplo se muestra la **rotación** de una barra de 3 LEDs. Estos son los **sprites**
 
 ```
@@ -894,6 +891,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/UWdS_PYgMbo/0.jpg)](https://www.youtube.com/watch?v=UWdS_PYgMbo)  
 
 ## Ejemplo 29: Más animaciones
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 En el **ejemplo 29** se han **recopilado** 3 animaciones más, formadas por **4 sprites**. Basta con hacer **copy & paste** del contenido de la memoria y llevarlo al **ejemplo 28**
 
