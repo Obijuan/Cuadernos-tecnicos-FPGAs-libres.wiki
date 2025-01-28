@@ -833,6 +833,7 @@ Sprite 0    Sprite 1
 
 Este es **el circuito** en Icestudio:
 
+([Ej-27-M-3x3-animacion-2-sprites-trampa.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-27-M-3x3-animacion-2-sprites-trampa.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-23-Ej-27-cto.png)  
 
 Este es el **contenido** de la memoria ROM:
