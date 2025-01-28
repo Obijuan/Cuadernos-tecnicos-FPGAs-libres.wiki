@@ -801,6 +801,7 @@ Sprite 0  Sprite 1
 
 Este es el **circuito** en Icestudio:  
 
+([Ej-26-M-3x3-animacion-2-sprites-manual.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-26-M-3x3-animacion-2-sprites-manual.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-22-Ej-26-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
