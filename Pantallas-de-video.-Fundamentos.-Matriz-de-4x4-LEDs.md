@@ -251,10 +251,7 @@ Para probar los ejemplos hemos construido una **mini-placa** con 2 LEDs, que tie
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Linea-2x1-01-montaje.svg)  
 
-## Ejemplo 3: Fila 2x1: Encendido manual de los LEDs 
-
-🚧️ TODO 🚧️  
-(DEBUG)  
+## Ejemplo 3: Fila 2x1: Encendido manual de los LEDs  
 
 Comprobamos que la placa funciona **encendiendo manualmente** los LEDs, con los pulsadores `SW1` y `SW2`. La fila se deja activada enviando un `1` constante por `fila0`  
 
@@ -266,6 +263,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/MtVZWVjVivg/0.jpg)](https://www.youtube.com/watch?v=MtVZWVjVivg)   
 
 ## Ejemplo 4: Fila 2x1: Activación/desactivación de la fila
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 En este ejemplo usamos un **contador unario one-hot de 2 bits** para mostrarlo en los LEDs. El efecto que se consigue es que los LEDs se encienden **alternativamente**, a la frecuencia de **2 Hz**.  Con el pulsador `SW1` se selecciona/deselecciona la **fila 0**. Cuando está **seleccionada** se muestra la **animación** en los LEDs. Cuando se **desactiva** ambos LEDs quedan **apagados**
 
