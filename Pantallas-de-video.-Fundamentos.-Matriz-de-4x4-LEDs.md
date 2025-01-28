@@ -651,9 +651,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 # Matriz de 3x3 LEDs
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 El **conexionado** de la **matriz de 3x3** LEDs es como el mostrado en esta figura
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-01-esquema.svg)  
@@ -667,6 +664,9 @@ Este es el **mapa del display 3x3**, que se deja como referencia
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-03-mapa.svg)  
 
 ## Ejemplo 21: Encendido del LED(0,0)  
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 En este primer ejemplo se **enciende un LED** de la matriz 3x3. El LED que se enciende es el **(0,0)**, pero se puede cambiar simplemente poniendo el **número de fila** y **columna** (en unario one-hot) en las **constantes**
 
