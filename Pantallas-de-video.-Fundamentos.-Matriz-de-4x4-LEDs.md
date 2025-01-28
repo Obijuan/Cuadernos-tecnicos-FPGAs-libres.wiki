@@ -897,6 +897,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 En el **ejemplo 29** se han **recopilado** 3 animaciones más, formadas por **4 sprites**. Basta con hacer **copy & paste** del contenido de la memoria y llevarlo al **ejemplo 28**
 
+([Ej-29-M-3x3-almacen-animaciones.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-29-M-3x3-almacen-animaciones.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-25-Ej-29-cto.png)  
 
 * **Animación 1**: Pixel rotando en sentido horario
