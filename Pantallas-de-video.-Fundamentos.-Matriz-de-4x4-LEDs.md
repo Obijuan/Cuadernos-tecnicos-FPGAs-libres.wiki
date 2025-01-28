@@ -393,10 +393,6 @@ Esta es la **implementación**:
 
 ## Ejemplo 10: Probando el componente Refresh 2x2
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
-
 Probamos el componente **Refresh 2x2** haciendo un **lamp-test**, igual que en el ejemplo 9. Ahora queda todo mucho más simplificado, y listo para añadir circuitos más complejos
 
 ([Ej-10-M-2x2-lamp-test.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-10-M-2x2-lamp-test.ice))  
@@ -405,6 +401,10 @@ Probamos el componente **Refresh 2x2** haciendo un **lamp-test**, igual que en e
 El resultado es el mismo que el del ejemplo 9
 
 ## Memoria de vídeo
+
+🚧️ TODO 🚧️  
+(DEBUG) 
+
 
 La información a mostrar en las pantallas se almacena en una **memoria de vídeo**. De ahí se saca serializada para generar la **señal de vídeo** que llega al controlador de **refresco**
 
