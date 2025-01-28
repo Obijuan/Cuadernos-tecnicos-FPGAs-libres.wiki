@@ -335,10 +335,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Ejemplo 8: Recorrido lento de la matriz 2x2
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
-
 El **raster** recorre ahora la **matriz completa**, a velocidad lenta (2Hz). Empieza barriendo de izquierda a derecha la fila 0, luego pasa a la fila 1 y vuelve a comenzar. El ráster Y se incrementa cuando el ráster X vuelve al comienzo, lo que ocurre cuando se activa la señal `endx` y llega el siguiente tick del corazón de 2 Hz
 
 En esta **animación** se muestra el funcionamiento
@@ -355,6 +351,11 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/HsZY1u_Xu70/0.jpg)](https://www.youtube.com/watch?v=HsZY1u_Xu70) 
 
 ## Ejemplo 9: Lamp-test
+
+
+🚧️ TODO 🚧️  
+(DEBUG) 
+
 
 En este ejemplo construimos el **primer controlador**, que tiene un **raster matricial** que recorre la pantalla línea a línea a la **máxima velocidad**. Se utiliza una señal de vídeo constante para **encender todos los LEDs** y comprobar que el refresco funciona. La señal de vídeo se demultiplexa y se envía a los LEDs
 
