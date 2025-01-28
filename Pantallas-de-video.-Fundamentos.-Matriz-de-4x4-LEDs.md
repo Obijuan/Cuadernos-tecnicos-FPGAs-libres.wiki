@@ -695,15 +695,13 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Ejemplo 23: Lamp-test: Encendido de todos los LEDs
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 La siguiente prueba es usar un ráster a su **máxima velocidad** para recorrer la matriz **encendiendo todos los LEDs**. Es decir, que se le envía la **señal de vídeo constante** `1`. La **implementación** del ráster, junto con sus señales de sincronización, lo hacemos en el **componente Refresh 3x3**:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-08-Ej-23-refresh.png)  
 
 Este es el **circuito en Icestudio**:
 
+([Ej-23-M-3x3-lamp-test.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-23-M-3x3-lamp-test.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-09-Ej-23-cto.png)  
 
 Y este es el resultado:  
@@ -711,6 +709,9 @@ Y este es el resultado:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-10-Ej-23-result.png)  
 
 ## Señal de vídeo  
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 La **señal de vídeo** para la matriz 3x3 lleva la información del estado de cada uno de los 9 píxeles, en serie. La **señal hsync** indica el final de una fila, y se **repite** cada 3 píxeles. La **señal vsync** indica el final del frame, y que en el siguiente ciclo comienza uno nuevo. Se **repite** cada 9 píxeles
 
