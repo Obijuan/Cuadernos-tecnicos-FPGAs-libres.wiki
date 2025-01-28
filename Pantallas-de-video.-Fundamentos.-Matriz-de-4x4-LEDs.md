@@ -312,7 +312,7 @@ Este es el **resultado** al probarlo
 🚧️ TODO 🚧️  
 (DEBUG) 
 
-Para recorrer toda la matriz de LEDs ahora hay **2 Rásters**, uno para las **columnas** y otro para las **filas**. En este ejemplo se mueve el ráster X a baja frecuencia (2Hz), por lo que se están activando alternativamente las columnas 0 y 1. La fila 0 está todo el rato seleccionada, mediante un ráster Y constante
+Para recorrer toda la matriz de LEDs ahora hay **2 Rásters**, uno para las **columnas** y otro para las **filas**. En este ejemplo se mueve el **ráster X** a baja frecuencia (2Hz), por lo que se están activando alternativamente las columnas 0 y 1. La fila 0 está todo el rato seleccionada, mediante un ráster Y constante
 
 Hemos aprovechado para agrupar las columnas y filas en un **array dos arrays de 2 pines**. El **Ráster X** está formado por un **registro de desplazamiento** a la derecha de **2 bits**. Su salida la conectamos directamente a los pines de las columnas. El **Ráster Y** está formado por una **constante de dos bits**, con un valor fijo (en unario) para dejar seleccionada la **fila 0** todo el rato
 
