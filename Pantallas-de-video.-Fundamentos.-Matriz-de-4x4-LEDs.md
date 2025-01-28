@@ -572,10 +572,11 @@ Se dibuja una **línea horizontal** en la **fila 0** (fila superior). Para ello 
 
 Este es el **circuito en Icestudio**:
 
+([Ej-16-M-2x2-Video-direct-lineah.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-16-M-2x2-Video-direct-lineah.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-33-Ej-16-lineah.png)  
 
 Esta es la señal de vídeo que se genera, junto con los valores de los rásteres:
-
+ 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-34-Ej-16-video.svg)  
 
 El resultado es que se encienden los **dos LEDs** de la **fila 0**  
