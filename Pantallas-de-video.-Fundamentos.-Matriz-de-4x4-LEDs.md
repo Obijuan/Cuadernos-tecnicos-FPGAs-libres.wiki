@@ -414,6 +414,7 @@ La memoria de vídeo se puede **implementar** de diferentes maneras. Lo veremos 
 
 Como estamos trabajando con un display pequeño, de sólo 2 filas de 2 píxles cada una, implementamos la memoria de vídeo usando **registros de 2 bits**. Utilizamos **un registro por fila**. Inicialmente estos registros están a 0, por lo que la pantalla está apagada al arrancar. Al apretar el pulsador `SW1` se cargan los **registros-fila** con los valores correspondientes y se muestra la información en la pantalla (refrescándose continuamente)
 
+([Ej-11-M-2x2-memoria-regs.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-11-M-2x2-memoria-regs.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-16-Ej-11-cto.png)  
 
 Para generar la señal de vídeo se construye un **serializador** a partir de 3 multiplexores 2-1 unarios. Los dos primeros seleccionan de cada registro los bits de la columna actual, que está dada por el **raster x**. Luego, se usa otro multiplexor para seleccionar la fila, a partir del **ráster y**
