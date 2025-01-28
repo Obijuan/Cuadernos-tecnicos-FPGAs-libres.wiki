@@ -565,9 +565,6 @@ La **señal de vídeo** se puede generar directamente, sin usar memoria, a parti
 
 ### Ejemplo 16: Línea horizontal
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 Se dibuja una **línea horizontal** en la **fila 0** (fila superior). Para ello se usa directamente uno de los bits del **ráster y**, que indica cuándo se está en la fila 0. Si esa señal se usa directamente como señal de vídeo se encienden los dos LEDs horizontales, de la fila superior
 
 Este es el **circuito en Icestudio**:
@@ -584,6 +581,10 @@ El resultado es que se encienden los **dos LEDs** de la **fila 0**
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-35-Ej-16-result.png)   
 
 ### Ejemplo 17: Línea vertical
+
+🚧️ TODO 🚧️  
+(DEBUG) 
+
 
 Se dibuja una **línea vertical** en la **columna 0** (columna izquierda). Se utiliza directamente el bit del **ráster x** que indica cuándo se está en la **columna 0**. El resultado es que se encienden los dos LEDs de la **columna 0** 
 
