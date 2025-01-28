@@ -865,6 +865,7 @@ Sprite 0  Sprite 1  Sprite 2 Sprite 3
 
 Este es el **circuito en Icestudio**
 
+([Ej-28-M-3x3-animacion-4-spiner-led.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-28-M-3x3-animacion-4-spiner-led.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-24-Ej-28-cto.png)  
 
 Este es el contenido de la memoria ROM, en formato texto:
