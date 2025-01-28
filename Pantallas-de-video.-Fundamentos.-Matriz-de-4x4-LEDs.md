@@ -402,10 +402,6 @@ El resultado es el mismo que el del ejemplo 9
 
 ## Memoria de vídeo
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
-
 La información a mostrar en las pantallas se almacena en una **memoria de vídeo**. De ahí se saca serializada para generar la **señal de vídeo** que llega al controlador de **refresco**
 
 La memoria de vídeo se puede **implementar** de diferentes maneras. Lo veremos en los siguientes ejemplos
@@ -432,6 +428,10 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/7uas8CxZldQ/0.jpg)](https://www.youtube.com/watch?v=7uas8CxZldQ) 
 
 ### Ejemplo 12: Mostrando un frame fijo desde memoria ROM 4x1 
+
+🚧️ TODO 🚧️  
+(DEBUG) 
+
 
 Una forma muy común de mostrar información en los displays es utilizando una **memoria ROM** donde están almacenados los bits que indican el **estado de cada pixel**. Se pueden utilizar ROMs con diferentes organizaciones. En este ejemplo se usa una **ROM 4x1**, que tiene 4 posiciones cada una de 1 bit. La **ventaja** de usar **memorias de 1 bit** es que a su salida obtenemos **directamente la señal de vídeo**, sin necesidad de añadir un **circuito serializador**
 
