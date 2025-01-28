@@ -770,10 +770,6 @@ Este es el **contenido de la memoria** en formato **texto** para poder hacer un 
 
 ## Ejemplo 25: Ejemplos de sprites 3x3 para guardar en la memoria ROM
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
-
 En este circuito de Icestudio lo que se guardan son los **contenidos** de las **memorias ROM 3x3** con diferentes sprites. Para utilizarlas hay que copiarlas y pegarlas en el ejemplo 24
 
 ([Ej-25-M-3x3-almacen-sprites.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-25-M-3x3-almacen-sprites.ice))  
@@ -784,6 +780,9 @@ En esta imagen se muestran algunos de los sprites en la pantalla 3x3
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-20-Ej-25-result.svg)  
 
 ## Ejemplo 26: Secuencia manual de 2 Sprites
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 Para mostrar 2 sprites diferentes en la pantalla, uno cada vez, utilizamos una **memoria ROM 2x3x3**, que contiene **2 bloques** de **3x3 bits**: El bloque 0 y el bloque 1. Por ello la memoria tiene 2 entradas: una para especificar el **bloque** y otro para indicar **la fila** dentro del bloque
 
