@@ -238,7 +238,7 @@ Este es el **esquema**:
 
 Hemos añadido las **puertas NOT** para que la activación de las columnas sea en **Lógica positiva**
 
-Necesitamos **3 pines** en la FPGA para controlar este display. El pin de **fila0** sirve para activar la fila de LEDs. Como sólo hay una fila, la denotamos como la **fila 0**. Si `fila0=0` todos los LEDs de la fila está **deshabilitados** y no se pueden encender con independencia de cómo estén los pines de las columnas (col0 y col1). Si `fila=1` la fila está **activa** y el valor de sus LEDs ahora sí que está determinado por los **pines de activación de las columnas**: `col0` y `col1`
+Necesitamos **3 pines** en la FPGA para controlar este display. El pin de **fila0** sirve para activar la fila de LEDs. Como sólo hay una fila, la denotamos como la **fila 0**. Si `fila0=0` todos los LEDs de la fila están **deshabilitados** y no se pueden encender con independencia de cómo estén los pines de las columnas (col0 y col1). Si `fila=1` la fila está **activa** y el valor de sus LEDs ahora sí que está determinado por los **pines de activación de las columnas**: `col0` y `col1`
 
 Esta es la **tabla de verdad**:
 
