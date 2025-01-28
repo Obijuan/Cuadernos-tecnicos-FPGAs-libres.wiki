@@ -678,9 +678,6 @@ Y este es el **resultado**:
 
 ## Ejemplo 22: Recorrido lento de la matriz 3x3  
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 El **raster** recorre la **matriz completa**, a velocidad lenta (2Hz). Empieza barriendo de izquierda a derecha la fila 0, luego pasa a la fila 1, luego a la fila 2 y vuelve a comenzar. El ráster Y se incrementa cuando el ráster X vuelve al comienzo, lo que ocurre cuando se activa la señal `endx` y llega el siguiente tick del corazón de 2 Hz
 
 En esta **animación** se muestra el funcionamiento
@@ -689,14 +686,17 @@ En esta **animación** se muestra el funcionamiento
 
 Este es el **circuito** en Icestudio
 
+([Ej-22-M-3x3-raster-lento.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-22-M-3x3-raster-lento.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-07-Ej-22-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/TtCe--FZGzQ/0.jpg)](https://www.youtube.com/watch?v=TtCe--FZGzQ) 
 
-
 ## Ejemplo 23: Lamp-test: Encendido de todos los LEDs
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 La siguiente prueba es usar un ráster a su **máxima velocidad** para recorrer la matriz **encendiendo todos los LEDs**. Es decir, que se le envía la **señal de vídeo constante** `1`. La **implementación** del ráster, junto con sus señales de sincronización, lo hacemos en el **componente Refresh 3x3**:
 
