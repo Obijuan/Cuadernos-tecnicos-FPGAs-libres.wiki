@@ -303,14 +303,14 @@ Comenzamos a probar el display, encendiendo el **LED (1,0)**, que se encuentre e
 ([Ej-05-M-2x2-Led-on.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-05-M-2x2-Led-on.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-04-Ej-05-led-1-0.png)  
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 Este es el **resultado** al probarlo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-2x2-05-Ej-05-resultado.png)  
 
 ## Ejemplo 6: Ráster horizontal lento en fila 0
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 Para recorrer toda la matriz de LEDs ahora hay **2 Rásters**, uno para las **columnas** y otro para las **filas**. En este ejemplo se mueve el ráster X a baja frecuencia (2Hz), por lo que se están activando alternativamente las columnas 0 y 1. La fila 0 está todo el rato seleccionada, mediante un ráster Y constante
 
