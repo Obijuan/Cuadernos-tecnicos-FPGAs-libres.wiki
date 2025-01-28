@@ -739,6 +739,7 @@ En cada dirección se almacena una fila (3 píxeles), que luego se serializa con
 
 Este es el **circuito en Icestudio**
 
+([Ej-24-M-3x3-sprite.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-24-M-3x3-sprite.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-13-Ej-24-cto.png)  
 
 El sprite que se muestra es **una cruz**. Está almacenada línea a línea en una **ROM de 3x3**. Un bit a `1` significa que el pixel (LED) correspondiente está encendido y `0` que está apagado
