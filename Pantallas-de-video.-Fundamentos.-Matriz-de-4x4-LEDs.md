@@ -2553,9 +2553,6 @@ El resultado es que se dibuja una línea vertical en x = 2
 
 ### Ejemplo 56: Línea diagonal principal (\\)
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 ¿Y cómo se podría dibujar una **línea diagonal** que vaya desde la **esquina superior izquierda (0,0)** a la **esquina inferior derecha (3,3)**?. En este caso la condición a cumplir es que el píxel actual se encienda cuando las coordenadas X e Y del ráster (rasX, rasY) sean igual. Es decir, la condición `rasX=rasY`
 
 Este es el **circuito en Icestudio**:
@@ -2569,12 +2566,16 @@ El resultado es que se dibuja la **línea diagonal** principal
 
 ### Ejemplo 57: Línea diagonal secundaria (/)  
 
+🚧️ TODO 🚧️  
+(DEBUG)
+
 Para dibujar la diagonal contraria, la que va desde la esquina superior derecha (3,0) hasta la esquina inferior izquierda (0,3), la condición que se debe cumplir es `rasY = 3 - rasX`
 
 Para ello es necesario convertir rasX a valor negativo y luego sumar la constante `3`. Esto lo hacemos con los bloques `-A` y `+`. Una vez calculado ese término, se compara con `rasY`
 
 Este es el **circuito en Icestudio**:
 
+([Ej-57-M-4x4-linea-diagonal-secundaria.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-57-M-4x4-linea-diagonal-secundaria.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-53-Ej-57-cto.png)  
 
 El resultado es que se dibuja la **línea diagonal** secundaria
