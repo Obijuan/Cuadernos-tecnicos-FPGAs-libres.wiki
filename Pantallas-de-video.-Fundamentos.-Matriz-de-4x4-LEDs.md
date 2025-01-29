@@ -2581,9 +2581,6 @@ El resultado es que se dibuja la **línea diagonal** secundaria
 
 ### Geometría constructiva 2D
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 Ya sabemos crear **objetos geométricos sencillos**, mediante la implementación de sus ecuaciones. Lo hemos aplicado a **rectas**. Lo que obtenemos es una **señal de vídeo** que al enviársela al display nos dibuja ese elemento gráfico
 
 Estos elementos gráficos primitivos los podemos **combinar** entre ellos para crear elementos **más complejos**. Utilizaremos dos operaciones: la **unión** y la **intersección**
@@ -2598,10 +2595,14 @@ La unión se **implementa** en hardware mediante una **puerta OR**
 
 #### Ejemplo 58: Dibujo de una X
 
+🚧️ TODO 🚧️  
+(DEBUG)
+
 Dibujamos una 'X' mediante **geometría constructiva**. Como ya sabemos dibujar las dos diagonales, para obtener la X no hay más realizar la **unión** entre ambas. Esto se implementan mediante la **operación lógica OR** entre sus **señales de vídeo**
 
 Este es el **circuito en Icestudio**
 
+([Ej-58-M-4x4-Dibujo-X.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-58-M-4x4-Dibujo-X.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-55-Ej-58-cto-X.png)  
 
 El resultado es que **se dibuja la X**
