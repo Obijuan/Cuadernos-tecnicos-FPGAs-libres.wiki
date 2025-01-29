@@ -2485,9 +2485,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 53: Desplazamiento de un mensaje por la pantalla
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 Una de las aplicaciones de la **pantalla virtual** es desplazar la cámara hacia la derecha para generar un efecto de **desplazamiento del texto** por la pantalla. En este ejemplo se muestra el texto "HOLA!!" desplazándose por la **pantalla física 4x4**
 
 El **mundo virtual** es de **32x4** (32 columnas y 4 líneas). En él se activan los píxeles correspondientes al texto a mostrar:
@@ -2525,6 +2522,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/FPhF64M9NU4/0.jpg)](https://www.youtube.com/watch?v=FPhF64M9NU4)    
 
 ## Generación directa de vídeo
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 La **señal de vídeo** se puede generar directamente, sin usar memoria, a partir de la posición del **ráster**. En los siguientes ejemplos se genera una línea horizontal, una línea vertical y una diagonal a partir de los rásteres x e y, usando **puertas lógicas**. La diferencia con la pantalla 3x3 es que ahora el ráster está en **binario** en vez de unario, y por tanto escala bien para otros tamaños de pantallas
 
