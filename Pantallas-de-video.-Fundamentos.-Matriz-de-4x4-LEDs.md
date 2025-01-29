@@ -2434,9 +2434,6 @@ El **ráster X** se mueve horizontalmente en las coordenadas locales de la panta
 
 ### Ejemplo 52: Desplazamiento por un mundo virtual de 12x8
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 En este ejemplo construimos un **mundo virtual** con **resolución de 12x8**, que representa unos pasadizos. Los píexeles encendidos representan **muros** o piedras, y los apagados son espacios libres para moverse: **pasillos**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-41-Ej-52-laberinto.svg)  
@@ -2488,6 +2485,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 53: Desplazamiento de un mensaje por la pantalla
 
+🚧️ TODO 🚧️  
+(DEBUG)
+
 Una de las aplicaciones de la **pantalla virtual** es desplazar la cámara hacia la derecha para generar un efecto de **desplazamiento del texto** por la pantalla. En este ejemplo se muestra el texto "HOLA!!" desplazándose por la **pantalla física 4x4**
 
 El **mundo virtual** es de **32x4** (32 columnas y 4 líneas). En él se activan los píxeles correspondientes al texto a mostrar:
@@ -2513,6 +2513,7 @@ Este mundo virtual se almacena en una **memoria ROM 4x32**:
 
 Este es el **circuito en Icestudio**:
 
+([Ej-53-M-4x4-Pantalla-virtual-mensaje.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-53-M-4x4-Pantalla-virtual-mensaje.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-46-Ej-53-cto.png)  
 
 Se utiliza un **contador módulo 29** de **5 bits** que representa la coordenada **offX** de la cámara. Los límites de la cámara son desde la posición 0 hasta la 28. En esa última posición se muestran los píxeles del 28 al 31 (28 + 0, 28 + 1, 28 + 2 y 28 + 3)
