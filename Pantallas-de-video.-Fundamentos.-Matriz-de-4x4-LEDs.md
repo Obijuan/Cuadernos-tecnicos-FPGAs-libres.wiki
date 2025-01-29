@@ -976,9 +976,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Movimiento de un sprite 2x2
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 La **pantalla 3x3** es todavía pequeña. Sin embargo tiene el suficiente tamaño como para **pintar** en su interior **sprites 2x2**, de dos dimensiones. Podemos pintar cualquier sprite 2x2 (de los 16 posibles). Este es el que elegimos para las pruebas:
 
 ```
@@ -991,7 +988,10 @@ En la pantalla 3x3 tenemos **9 posiciones** diferentes. Este es el aspecto de la
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-27-sprite-2x2-01.svg)  
 
-En las posiciones (0,0), (1,0), (0,1) y (1,1) el sprite está totalmente visible. Hay 2 posiciones donde sólo se ve al primera columna del sprite, 2 posiciones donde sólo se ve su fila 0 y una donde sólo se ve el pixel de su parte superior izquierda
+🚧️ TODO 🚧️  
+(DEBUG) 
+
+En las posiciones (0,0), (1,0), (0,1) y (1,1) el sprite está totalmente visible. Hay 2 posiciones donde sólo se ve la primera columna del sprite, 2 posiciones donde sólo se ve su fila 0 y una donde sólo se ve el pixel de su parte superior izquierda
 
 El **sprite 2x2** está almacenado en una **ROM 2x2**. Para leer de ella el pixel que toque dibujar utilizamos dos registros, **Xoff** y **Yoff**. Con **Yoff** se direcciona la fila, y con **Xoff** el pixel de esa fila. Este es el esquema:
 
