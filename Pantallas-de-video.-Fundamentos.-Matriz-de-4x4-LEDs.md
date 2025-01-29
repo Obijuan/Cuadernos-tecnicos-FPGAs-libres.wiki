@@ -1178,10 +1178,6 @@ Una vez construido el prototipo, el siguiente paso es comprobar si funciona. Enc
 
 ### Ejemplo 37: Encender un LED en unario
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
-
 Empezamos encendiendo **un único LED**. Esto ya lo sabemos hacer. Basta con especificar el bit correspondiente de la fila y de la columna. La forma natural de hacerlo es en el **sistema unario** (con codificación one-hot)
 
 En este ejemplo encendemos el pixel de la **posición (2,1)**: Columna 2 y fila 1. Lo especificamos directamente con un **valor en unario** de 4 bit (one-hot):
@@ -1210,6 +1206,10 @@ Este es el **resultado**
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-05-Ej-37-result.svg)  
 
 ### Ejemplo 38: Recorrer la matriz (en unario) lentamente
+
+🚧️ TODO 🚧️  
+(DEBUG)
+
 
 Para comprobar que todos los LEDs de nuestra matriz funcionan, y que están bien conectados, la recorremos encendiendo todos ellos, uno cada vez. Como estamos trabajando en **unario**, que es lo natural con matrices, para recorrer las columnas usamos un **registro de desplazamiento** en anillo. Cuando se llega al LED del extremo derecho, se incrementa la fila, que es a su vez otro **registro de desplazamiento**
 
