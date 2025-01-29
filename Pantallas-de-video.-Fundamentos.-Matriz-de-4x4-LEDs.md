@@ -958,7 +958,7 @@ Para hacer la animación completa usamos **8 fotogramas**: 4 con la trampa arrib
 Sprite 0  Sprite 0  Sprite 0  Sprite 0  Sprite 1  Sprite 2   Sprite 2  Sprite 1
 ```
 
-En otra ROM almacenamos la **animación**, definida como una secuencia de fotogramas. Cada dirección es el número de fotograma y su contenido es el número de sprite. Así, la ROM que define esta animación es como la siguiente:
+En otra ROM almacenamos la **animación**, definida como una **secuencia de fotogramas**. Cada dirección es el número de fotograma y su contenido es el número de sprite. Así, la ROM que define esta animación es como la siguiente:
 
 | Direccion |  0  |  1  |  2  |  3  |  4  |  5  |  6  | 7 |
 |-----------|-----|-----|-----|-----|-----|-----|-----|---|
