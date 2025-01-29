@@ -2641,9 +2641,6 @@ La intersección se **implementa** en hardware mediante una **puerta AND**
 
 #### Ejemplo 60: Intersección de dos líneas perpendiculares
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 En este ejemplo se dibuja la intersección de dos línea verticales, que es un pixel. Se usan las mismas líneas del ejemplo 59, que están en las coordenadas (2,1)
 
 ([Ej-60-M-4x4-Interseccion-pixel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-60-M-4x4-Interseccion-pixel.ice))  
@@ -2654,6 +2651,9 @@ Este es el **resultado**
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-59-Ej-60-result.png)   
 
 ### Cursor en pantalla 4x4
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 El cursor está constituido por **dos registros** que almacenan sus **coordenadas** x e y. Cuando la posición actual del ráster (rasX, rasY) coincide con la del cursor (Cx,Cy) se activa el LED correspondiente. El cursor se genera directamente por hardware
 
