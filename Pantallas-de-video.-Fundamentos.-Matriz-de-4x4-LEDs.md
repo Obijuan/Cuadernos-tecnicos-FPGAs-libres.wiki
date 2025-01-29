@@ -2608,9 +2608,6 @@ El resultado es que **se dibuja la X**
 
 #### Ejemplo 59: Dibujo de dos líneas perpendiculares
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 Dibujamos **dos líneas perpendiculares** mediante **geometría constructiva**, en las coordenadas (2,1)
 
 ```
@@ -2630,6 +2627,9 @@ El resultado es que **se dibuja la cruz**
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-57-Ej-59-result.png)   
 
 #### Intersección de elementos gráficos
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 La operación de **intersección** muestra las **partes comunes** de ambos elementos gráficos, y elimina el resto. Por ejemplo, si hacemos la intersección de las dos líneas perpendiculares del ejemplo 59, lo que obtenemos es un **pixel** encendido:
 
