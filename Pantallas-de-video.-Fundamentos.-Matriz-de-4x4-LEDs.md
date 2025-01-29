@@ -1352,9 +1352,6 @@ Este es el **resultado**
 
 ### Ejemplo 44: Animación de dos sprites
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 En este ejemplo se muestra una **animación** de 2 sprites, que están almacenados en una ROM 8x4 (ROM 2x4x4). El bit de mayor peso se utiliza para seleccionar el sprite (0 ó 1). Así, el sprite 0 empieza en la **dirección 0** (000), y el sprite 1 en la **4** (100)
 
 | Direccion | Sprite | Fila |
@@ -1388,6 +1385,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/pkD97xH-WvU/0.jpg)](https://www.youtube.com/watch?v=pkD97xH-WvU)   
 
 ### Ejemplo 45: Animación de 9 sprites
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 Este ejemplo es una **animación** de **9 sprites**, que están almacenados en una ROM 16x4x4 (ROM 2x4x4). Los 4 bits de mayor peso  de la dirección se utilizan para seleccionar el sprite (0-8). Estos son los 9 sprites de la animación:
 
