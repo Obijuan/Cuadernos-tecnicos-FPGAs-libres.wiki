@@ -2343,9 +2343,6 @@ Nuestra pantalla tiene una resolución de pixeles (modo gráfico) de 4x4. La vam
 
 ### Juego de caracteres 2x2
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 Los caracteres que vamos a usar tiene sólo una **resolución de 2x2 píxeles**. Es muy baja, por lo que no podemos representar letras ni números. No pasa nada. Definiremos otros símbolos de 2x2 píxeles
 
 Este es nuestro **repertorio de caracteres**. En total hay **10 caracteres**
@@ -2399,6 +2396,9 @@ Los almacenamos en una **CGROM de 16x2x2**, que tiene capacidad para 16 caracter
 ```
 
 ### Dibujando los caracteres en la pantalla
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 Los caracteres a dibujar en la pantalla se encuentran almacenados en **la memoria de vídeo del modo texto**. En casa posición se encuentra el código del carácter. Las **posiciones 0 y 1** se corresponden con la **primera fila**, y las **posiciones 2 y 3** con la **segunda fila**
 
