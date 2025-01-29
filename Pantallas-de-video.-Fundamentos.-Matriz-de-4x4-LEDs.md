@@ -2307,10 +2307,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 50: Movimiento de un sprite animado con los pulsadores
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
-
 Este ejemplo es igual que el anterior, pero ahora el **personaje** está **animado**. Está formado por estos **dos sprites** que se alternan a baja frecuencia:
 
 ```
@@ -2332,6 +2328,10 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/9tTlSs9UUA4/0.jpg)](https://www.youtube.com/watch?v=9tTlSs9UUA4)     
 
 ## Pantalla de caracteres
+
+🚧️ TODO 🚧️  
+(DEBUG)
+
 
 Las pantallas antiguas utilizadas para los **primeros terminales** de vídeo NO permitían acceso directo a los píxeles, sino que en ellas se muestran **caracteres** en **posiciones fijas** de la pantalla. La resolución se expresa en **caracteres**. Así por ejemplo podemos tener una pantalla de **40x20 caracteres**. Significa que hay 40 columnas y 20 filas. En cada posición se almacena un carácter
 
