@@ -988,8 +988,6 @@ En la pantalla 3x3 tenemos **9 posiciones** diferentes. Este es el aspecto de la
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-27-sprite-2x2-01.svg)  
 
-🚧️ TODO 🚧️  
-(DEBUG) 
 
 En las posiciones (0,0), (1,0), (0,1) y (1,1) el sprite está totalmente visible. Hay 2 posiciones donde sólo se ve la primera columna del sprite, 2 posiciones donde sólo se ve su fila 0 y una donde sólo se ve el pixel de su parte superior izquierda
 
@@ -1035,6 +1033,9 @@ Este es el circuito para calcular la señal **on_sprite**
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-34-sprite-2x2-08-on-sprite.svg)  
 
 ### Ejemplo 31: Movimiento de un sprite con los pulsadores
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 En este ejemplo se mueve un sprite 2x2 por toda la pantalla usando los pulsadores `SW1` y `SW2`. Con el primero se incrementa la posición en X volviéndose a 0 al llegar al extremo derecho: 0,1,2,0...  Con el segundo se hace lo mismo pero en la coordenada Y
 
