@@ -948,7 +948,7 @@ Sprite 0  Sprite 1  Sprite 2
 
 Estos sprites los almacenamos en una **ROM**
 
-Para hacer la animación completa usamos **8 fotogramas**: 4 con la trampa arriba (Sprite 0), uno en medio (Sprite 1), dos abajo (Sprite 2) y uno en medio:
+Para hacer la animación completa usamos **8 fotogramas**: 4 con la trampa arriba (Sprite 0), uno en medio (Sprite 1), dos abajo (Sprite 2) y otro en medio:
 
 ```
   0         1         2         3         4         5          6         7
