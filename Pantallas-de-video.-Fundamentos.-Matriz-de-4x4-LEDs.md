@@ -2200,10 +2200,6 @@ La anchura de esta memoria es de **7 bits**, que se corresponde con el **tamaño
 ### Ejemplo 48: Mostrando un mensaje de texto en la pantalla
 
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
-
 En este ejemplo se muestra en la pantalla el mensaje `HOLA ` de forma automática, enseñando un carácter cada segundo. Este mensaje se almacena en la **Memoria de Vídeo de texto**. Utilizamos una memoria ROM de **3x7**. En ella almacenamos los **códigos de los caracteres** del mensaje. Este es el contenido de la memoria
 
 ```
@@ -2227,6 +2223,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/fOeNSzBn9x8/0.jpg)](https://www.youtube.com/watch?v=fOeNSzBn9x8)   
 
 ## Movimiento de sprites por la pantalla
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 Típicamente los sprites que se dibujan son más pequeños que la propia pantalla. En los ejemplos de este cuaderno como trabajamos con bajas resoluciones, los sprites son del mismo tamaño que ellas  
 
