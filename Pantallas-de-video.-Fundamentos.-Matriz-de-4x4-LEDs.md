@@ -2675,7 +2675,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 (DEBUG)
 
 
-Como último ejemplo vamos a implementar la aplicación *HWPAINT** para el display 4x4. Es un circuito que nos permite **dibujar**, píxel a píxel, en la matrix de 4x4 LEDs. Mediante **4 teclas** se **mueve el cursor** y se lleva a la posición donde queremos encender/apagar el LED. Con el pulsador `SW1` se enciende. Con `SW2` se apaga. Hay un tercer pulsador para alternar entre los dos modos de funcionamiento: **Modo normal** y **modo edición**
+Como último ejemplo vamos a implementar la aplicación **HWPAINT** para el display 4x4. Es un circuito que nos permite **dibujar**, píxel a píxel, en la matrix de 4x4 LEDs. Mediante **4 teclas** se **mueve el cursor** y se lleva a la posición donde queremos encender/apagar el LED. Con el pulsador `SW1` se enciende. Con `SW2` se apaga. Hay un tercer pulsador para alternar entre los dos modos de funcionamiento: **Modo normal** y **modo edición**
 
 En el **modo normal** simplemente se visualiza el dibujo que está almacenado en la memoria de Vídeo. En el **modo edición** se muestra el cursor y se permite modificar el estado de los píxeles
 
