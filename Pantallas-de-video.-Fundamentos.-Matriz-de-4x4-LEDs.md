@@ -1456,9 +1456,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 46: Animación de 10 fotogramas: Trampa
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 En este ejemplo se realiza una **animación** de una **trampa de videojuego** que sube y baja. Se utilizan **4 sprites** para definir las posiciones de la trampa, y la animación consta de **10 fotogramas**
 
 Estos son los **4 sprites** utilizados para la animación de la trampa, numerados del **0** al **3**
@@ -1534,6 +1531,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/qwVaLfH7Oa4/0.jpg)](https://www.youtube.com/watch?v=qwVaLfH7Oa4)   
 
 ## Generador de caracteres
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 Un uso muy importante de las pantallas es mostrar **información textual**. Se imitan las páginas de los libros, pero dibujando los caracteres electrónicamente, en vez de impresos en papel
 
