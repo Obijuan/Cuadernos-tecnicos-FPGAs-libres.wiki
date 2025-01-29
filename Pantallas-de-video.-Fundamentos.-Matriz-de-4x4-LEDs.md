@@ -1267,6 +1267,7 @@ En este ejemplo se **recorren** todos los LEDs de la matriz 4x4 especificando **
 
 Este es el **circuito en Icestudio**
 
+([Ej-40-M-4x4-Recorrido-lento-binario.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-40-M-4x4-Recorrido-lento-binario.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-08-Ej-40-cto.png)  
 
 El resultado es exactamente el mismo que el del ejemplo 38
