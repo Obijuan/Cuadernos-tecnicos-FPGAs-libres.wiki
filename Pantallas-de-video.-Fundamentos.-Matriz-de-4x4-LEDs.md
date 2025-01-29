@@ -1320,7 +1320,7 @@ En el caso del ejemplo del **Lamp Test**, la señal de vídeo está a `1` para t
 🚧️ TODO 🚧️  
 (DEBUG)
 
-Como el tamaño de la pantalla es de 4x4, el **sprite** más grande que podemos dibujar es de 4x4 píxeles. Utilizamos una **memoria ROM** de 4x4 para almacer este esprite. Para realizar **animaciones** necesitamos almacenar más de un sprite para lo que añadimos más bits en la entrada de direcciones de la memoria. Por cada bit nuevo que añadimos duplicamos la cantidad de sprites. Para reprsentar 1 sprite las direcciones son de 2 bits. Al pasar a 3 bits podemos almacenar 2 sprites. Con 4 bits 4 sprites. Con 5 bits 8 sprites...  
+Como el tamaño de la pantalla es de 4x4, el **sprite** más grande que podemos dibujar es de 4x4 píxeles. Utilizamos una **memoria ROM** de 4x4 para almacer este sprite. Para realizar **animaciones** necesitamos almacenar más de un sprite para lo que añadimos más bits en la entrada de direcciones de la memoria. Por cada bit nuevo que añadimos duplicamos la cantidad de sprites. Para reprsentar 1 sprite las direcciones son de 2 bits. Al pasar a 3 bits podemos almacenar 2 sprites. Con 4 bits 4 sprites. Con 5 bits 8 sprites...  
 
 Por ello, la **dirección** de la memoria de vídeo se descompone en **2 campos**. Supongamos una dirección de **N bits**: An-1, An-2,...,A2, A1, A0
 
