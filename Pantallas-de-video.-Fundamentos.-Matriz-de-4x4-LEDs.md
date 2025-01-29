@@ -965,9 +965,6 @@ De esta forma podemos crear **animaciones más largas** y **complejas**, consumi
 
 ### Ejemplo 30: Animación de ocho fotogramas: trampa
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 Este es el circuito que implementa la **animación de la trampa**, con las **dos memorias ROM**, una para los números de los fotogramas y otra con los bits de los sprites
 
 ([Ej-30-M-3x3-animacion-8-fotogramas-trampa.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-30-M-3x3-animacion-8-fotogramas-trampa.ice))  
@@ -978,6 +975,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/4kBhBq3pag0/0.jpg)](https://www.youtube.com/watch?v=4kBhBq3pag0)  
 
 ## Movimiento de un sprite 2x2
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 La **pantalla 3x3** es todavía pequeña. Sin embargo tiene el suficiente tamaño como para **pintar** en su interior **sprites 2x2**, de dos dimensiones. Podemos pintar cualquier sprite 2x2 (de los 16 posibles). Este es el que elegimos para las pruebas:
 
