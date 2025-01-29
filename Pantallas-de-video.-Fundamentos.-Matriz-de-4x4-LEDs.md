@@ -2420,16 +2420,16 @@ Este es el **resultado**:
 
 ## Pantalla gráfica virtual
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 Aunque nuestra pantalla tiene una **resolución muy baja**, de 4x4 píxeles, podemos definir una **pantalla virtual mayor** y mostrar en nuestra **pantalla física** sólo una parte de la virtual. En realidad la pantalla virtual es una especie de **mundo virtual** que lo visualizamos a través de la pantalla física, que llamaremos **cámara**
 
 La cámara está situada en la **posición (offX, offY)**. En esta figura se muestra un **mundo virtual** de **12x8 píxeles**, y la **cámara 4x4** está situada en la **posición (5,2)**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-40-pantalla-virtual.svg)  
 
-Toda la información del **mundo virtual** se sitúa en la **memoria de VIDEO** pero sólo se **renderiza** en la pantalla física la parción visible. Para una pantalla virtual de 12x8 (columnas, filas) utilizamos una **ROM de 8x12** (8 direcciones, palabras de 12 bits). Cada fila de la pantalla virtual se mapean en una dirección de la ROM
+🚧️ TODO 🚧️  
+(DEBUG)
+
+Toda la información del **mundo virtual** se sitúa en la **memoria de VIDEO** pero sólo se **renderiza** en la pantalla física la porción visible. Para una pantalla virtual de 12x8 (columnas, filas) utilizamos una **ROM de 8x12** (8 direcciones, palabras de 12 bits). Cada fila de la pantalla virtual se mapean en una dirección de la ROM
 
 El **ráster Y** de la pantalla física toma los valores 0,1,2 y 3. Pasa saber a qué dirección de memoria se correspode la fila actual sólo hay que sumar la **coordenada y** de la cámara al **ráster Y**. Es decir, que la dirección a leer es: `rasY + off_y`
 
