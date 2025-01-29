@@ -2622,6 +2622,7 @@ Dibujamos **dos líneas perpendiculares** mediante **geometría constructiva**, 
 
 Este es el **circuito en Icestudio**
 
+([Ej-59-M-4x4-Dibujo-perpendiculares.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-59-M-4x4-Dibujo-perpendiculares.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-56-Ej-59-cto.png)  
 
 El resultado es que **se dibuja la cruz**
