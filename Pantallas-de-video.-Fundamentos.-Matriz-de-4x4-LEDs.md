@@ -1400,6 +1400,8 @@ Este ejemplo es una **animación** de **9 sprites**, que están almacenados en u
 
 Este es el **circuito en Icestudio**:
 
+
+([](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-45-M-4x4-sprite-x9.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-20-Ej-45-cto.png)  
 
 Aquí se muestra el contenido de la memoria ROM, con los 9 sprites:
