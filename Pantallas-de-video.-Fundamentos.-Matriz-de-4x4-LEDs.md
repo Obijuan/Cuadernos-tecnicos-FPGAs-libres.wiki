@@ -1386,9 +1386,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 45: Animación de 9 sprites
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 Este ejemplo es una **animación** de **9 sprites**, que están almacenados en una ROM 16x4x4 (ROM 2x4x4). Los 4 bits de mayor peso  de la dirección se utilizan para seleccionar el sprite (0-8). Estos son los 9 sprites de la animación:
 
 ```
@@ -1458,6 +1455,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/mTY4OMvNQZk/0.jpg)](https://www.youtube.com/watch?v=mTY4OMvNQZk)   
 
 ### Ejemplo 46: Animación de 10 fotogramas: Trampa
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 En este ejemplo se realiza una **animación** de una **trampa de videojuego** que sube y baja. Se utilizan **4 sprites** para definir las posiciones de la trampa, y la animación consta de **10 fotogramas**
 
