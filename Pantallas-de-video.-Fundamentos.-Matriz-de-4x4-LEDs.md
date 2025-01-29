@@ -2540,9 +2540,6 @@ El resultado es que se dibuja una línea horizontal en y = 1
 
 ### Ejemplo 55: Línea vertical
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 Para dibujar una **línea vertical** utilizamos la condición `rasX=X`, donde `X` es la **cordenada horizontal** donde situar la **línea vertical**
 
 Este es el **circuito en Icestudio**:
@@ -2556,10 +2553,14 @@ El resultado es que se dibuja una línea vertical en x = 2
 
 ### Ejemplo 56: Línea diagonal principal (\\)
 
+🚧️ TODO 🚧️  
+(DEBUG)
+
 ¿Y cómo se podría dibujar una **línea diagonal** que vaya desde la **esquina superior izquierda (0,0)** a la **esquina inferior derecha (3,3)**?. En este caso la condición a cumplir es que el píxel actual se encienda cuando las coordenadas X e Y del ráster (rasX, rasY) sean igual. Es decir, la condición `rasX=rasY`
 
 Este es el **circuito en Icestudio**:
 
+([Ej-56-M-4x4-linea-diagonal-principal.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-56-M-4x4-linea-diagonal-principal.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-51-Ej-56-cto.png)  
 
 El resultado es que se dibuja la **línea diagonal** principal
