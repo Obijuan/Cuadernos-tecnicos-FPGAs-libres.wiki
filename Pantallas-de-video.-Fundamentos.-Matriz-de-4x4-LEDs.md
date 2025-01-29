@@ -1103,6 +1103,7 @@ Para dibujar una línea horizontal utilizamos la condición `rasY=Y`, donde `Y` 
 
 Este es el **circuito en Icestudio**:
 
+([Ej-33-M-3x3-linea-h.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-33-M-3x3-linea-h.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-direct-Ej-33-cto.png)  
 
 El resultado es que se dibuja una línea horizontal en y = 1 (que en unario one-hot es 010)
