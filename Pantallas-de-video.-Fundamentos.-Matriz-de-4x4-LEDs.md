@@ -2178,9 +2178,6 @@ La CGROM consiste en una **memoria ROM** de 512x4 (128x4x4), que tiene direccion
 
 ### Ejemplo 47: Mostrar todos los caracteres de la CGROM
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 En este ejemplo se muestran **TODOS los caracteres** almacenados en la **CGROM**. Cada vez que se aprieta el pulsador `SW1` se muestra el siguiente carácter, hasta llegar al último (espacio) donde se vuelve a comenzar
 
 Este es **el circuito en Icestudio**:
@@ -2201,6 +2198,11 @@ Para mostrar mensajes de texto en las pantallas lo que hacemos es escribir los c
 La anchura de esta memoria es de **7 bits**, que se corresponde con el **tamaño del código de caracteres**. El tamaño de la memoria depende de la longitud del mensaje a almacenar. La salida de la memoria de vídeo de texto se conecta directamente a la **CGROM**. Así podemos tener memorias de 3x7 (para mensajes cortos de hasta 8 caracteres), de 4x7 (hasta 16 caracteres), de 5x7 (hasta 32 caracteres), etc...
 
 ### Ejemplo 48: Mostrando un mensaje de texto en la pantalla
+
+
+🚧️ TODO 🚧️  
+(DEBUG)
+
 
 En este ejemplo se muestra en la pantalla el mensaje `HOLA ` de forma automática, enseñando un carácter cada segundo. Este mensaje se almacena en la **Memoria de Vídeo de texto**. Utilizamos una memoria ROM de **3x7**. En ella almacenamos los **códigos de los caracteres** del mensaje. Este es el contenido de la memoria
 
