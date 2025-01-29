@@ -1296,10 +1296,6 @@ Esta es la **implementación**:
 
 ### Ejemplo 42: Lamp-test con refresh 4x4
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
-
 Para probar el componente **refresh 4x4** encendemos todos los LEDs. La señal de vídeo la ponemos a `1`constante
 
 ([Ej-42-M-4x4-refresh-lamp-test.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-42-M-4x4-refresh-lamp-test.ice))  
@@ -1310,6 +1306,9 @@ Este es el **resultado**:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-14-Ej-42-result.png)  
 
 ## Señal de vídeo
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 La **señal de vídeo** para la matriz 4x4 lleva la información del estado de cada uno de los 16 píxeles, en serie. La **señal hsync** indica el final de una fila, y se **repite** cada 4 píxeles. La **señal vsync** indica el final del frame, y que en el siguiente ciclo comienza uno nuevo. Se **repite** cada 16 píxeles
 
