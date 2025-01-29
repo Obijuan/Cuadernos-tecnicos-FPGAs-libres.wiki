@@ -1486,6 +1486,7 @@ Ahora utilizamos **dos memorias ROM**. Una ROM de 4x4x4 (16x4) para almacenar lo
 
 Este es **el circuito en Icestudio**:
 
+([Ej-46-M-4x4-fotograma-10.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-46-M-4x4-fotograma-10.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-21-Ej-46-cto.png)  
 
 * Contenido de la **ROM de sprites**:
