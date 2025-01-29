@@ -2652,9 +2652,6 @@ Este es el **resultado**
 
 ### Cursor en pantalla 4x4
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 El cursor está constituido por **dos registros** que almacenan sus **coordenadas** x e y. Cuando la posición actual del ráster (rasX, rasY) coincide con la del cursor (Cx,Cy) se activa el LED correspondiente. El cursor se genera directamente por hardware
 
 También se puede ver desde el punto de vista de la **geometría constructiva**. La señal de vídeo del cursor es un pixel generado a partir de la intersección de una **línea vertical** y una **horizontal**, determinadas por su posición (Cx,Cy)
@@ -2674,6 +2671,10 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Ejemplo 62: Aplicación HWPaint
 
+🚧️ TODO 🚧️  
+(DEBUG)
+
+
 Como último ejemplo vamos a implementar la aplicación *HWPAINT** para el display 4x4. Es un circuito que nos permite **dibujar**, píxel a píxel, en la matrix de 4x4 LEDs. Mediante **4 teclas** se **mueve el cursor** y se lleva a la posición donde queremos encender/apagar el LED. Con el pulsador `SW1` se enciende. Con `SW2` se apaga. Hay un tercer pulsador para alternar entre los dos modos de funcionamiento: **Modo normal** y **modo edición**
 
 En el **modo normal** simplemente se visualiza el dibujo que está almacenado en la memoria de Vídeo. En el **modo edición** se muestra el cursor y se permite modificar el estado de los píxeles
@@ -2688,6 +2689,7 @@ En el **escenario** tenemos el **display 4x4** conectado a la tarjeta **Alhambra
 
 Este es **el circuito en Icestudio**, que iremos desgranando poco a poco
 
+([Ej-62-M-4x4-HWpaint.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-62-M-4x4-HWpaint.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-61-Ej-62-cto.png)  
 
 ### Circuito de pantalla
