@@ -2329,10 +2329,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Pantalla de caracteres
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
-
 Las pantallas antiguas utilizadas para los **primeros terminales** de vídeo NO permitían acceso directo a los píxeles, sino que en ellas se mostraban **caracteres** en **posiciones fijas** de la pantalla. En este tipo de pantallas la resolución se expresa en **caracteres**. Así por ejemplo podemos tener una pantalla de **40x20 caracteres**. Significa que hay 40 columnas y 20 filas. En cada posición se almacena un carácter
 
 Actualmente las pantallas de los ordenadores permiten acceso a los píxeles, pero también acceso caracteres. Esto es lo que se llama **modo texto** y **modo gráfico**. Cuando se trabaja en **modo texto**, se especifican las **coordenadas de los caracteres**. Cuando se trabaja en **modo gráfico** se indican las coordenadas de cada pixel individual
@@ -2346,6 +2342,9 @@ Nuestra pantalla tiene una resolución de pixeles (modo gráfico) de 4x4. La vam
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-37-pantalla-texto.svg)  
 
 ### Juego de caracteres 2x2
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 Los caracteres que vamos a usar tiene sólo una **resolución de 2x2 píxeles**. Es muy baja, por lo que no podemos representar letras ni números. No pasa nada. Definiremos otros símbolos de 2x2 píxeles
 
