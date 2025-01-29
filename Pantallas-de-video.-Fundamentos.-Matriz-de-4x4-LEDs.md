@@ -1254,6 +1254,7 @@ Este es el LED que se quiere encender:
 
 Este es el **circuito en Icestudio**:
 
+([Ej-39-M-4x4-un-LED-binario.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-39-M-4x4-un-LED-binario.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-07-Ej-39-cto.png)  
 
 Este es el **resultado**  
