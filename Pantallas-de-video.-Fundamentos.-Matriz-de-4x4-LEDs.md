@@ -1152,12 +1152,13 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 # Matriz de 4x4 LEDs
 
+Ya por fin vamos a trabajar con la **matriz de 4x4**. Sigue siendo de **muy baja resolución**, pero con 4x4 ya se pueden representar **letras** y **números**. Esto nos permite introducir nuevos conceptos
+
+## Conexionado
+
 🚧️ TODO 🚧️  
 (DEBUG)
 
-Ya por fin vamos a trabajar con la **matriz de 4x4**. Sigue siendo de **muy baja resolución**, pero con 4x4 ya se pueden representar letras y números. Esto nos permite introducir nuevos conceptos
-
-## Conexionado
 
 La matriz está formada por **4 filas** y **4 columnas**, numeradas de 0 a 3. Este es el conexionado
 
