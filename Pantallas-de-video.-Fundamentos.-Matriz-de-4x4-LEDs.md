@@ -1109,9 +1109,6 @@ El resultado es que se dibuja una línea horizontal en y = 1 (que en unario one-
 
 ### Ejemplo 34: Línea vertical
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 Para dibujar una línea vertical utilizamos la condición `rasX=X`, donde `X` es la **cordenada horizontal** donde situar la **línea vertical**
 
 Este es el **circuito en Icestudio**:
@@ -1124,6 +1121,9 @@ El resultado es que se dibuja una línea vertical en x = 1 (que en unario one-ho
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-43-direct-Ej-34-result.png)   
 
 ### Ejemplo 35: Línea diagonal
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 Para dibujar una línea diagonal utilizamos la condición `rasX=rasY`
 
