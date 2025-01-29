@@ -2303,6 +2303,7 @@ Para la posición actual del sprite se utilizan dos contadores de 2 bits, uno pa
 
 Este es el **circuito en Icestudio**:
 
+([Ej-49-M-4x4-sprite-2x2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-49-M-4x4-sprite-2x2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-35-Ej-49-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
