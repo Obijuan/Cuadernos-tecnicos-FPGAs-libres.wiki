@@ -1260,9 +1260,6 @@ Este es el **resultado**
 
 ### Ejemplo 40: Recorrer la matriz (en binario) lentamente
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 En este ejemplo se **recorren** todos los LEDs de la matriz 4x4 especificando **las filas** y **las columnas** mediante **números binarios**, a la velocidad de 4Hz. Como estamos trabajando en binario se utilizan **contadores** para recorrer todas las filas y columnas
 
 Este es el **circuito en Icestudio**
@@ -1273,6 +1270,9 @@ Este es el **circuito en Icestudio**
 El resultado es exactamente el mismo que el del ejemplo 38
 
 ### Ejemplo 41: Lamp-test: encendiendo todos los LEDs
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 Para encender todos los LEDs y ver cómo la pantalla está totalmente encendida movemos el ráster a la **máxima velocidad**. Para ello utilizamos un **contador del sistema** que recorre las columnas y cuando llega al extremo derecho activa la señal **HSync**. Esta señal es la que se usa para incrementar el **contador de filas**
 
