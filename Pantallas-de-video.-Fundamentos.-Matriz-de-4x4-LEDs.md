@@ -2185,6 +2185,7 @@ En este ejemplo se muestran **TODOS los caracteres** almacenados en la **CGROM**
 
 Este es **el circuito en Icestudio**:
 
+([Ej-47-bis-M-4x4-cgrom.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-47-bis-M-4x4-cgrom.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-23-Ej-47-cto.png)  
 
  En el circuito de Icestudio el contenido de este fichero está copiado en el parámetro de la memoria ROM. Se podría incluir el fichero directamente, pero se ha dejado así para que el proyecto sólo dependa de un único fichero icestudio (y no haya que estar trabajando con el .ice y el .list)
