@@ -932,9 +932,6 @@ Sprite 0  Sprite 1  Sprite 2  Sprite 3
 
 ## Sprites y Fotogramas
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 Las **animaciones** las dividimos en sus dos componentes: **Sprites** y **fotogramas**. Los sprites son los elementos visuales y los **fotogramas** indican qué se visualiza en cada instante
 
 Así por ejemplo, si queremos animar una **Trampa** de un videojuego primero cremos los **sprites**. En nuestro caso necesitamos 3, que representan la trampa en la situación inicial de reposo, bajando y abajo del todo. Los llamamos sprites 0, 1 y 2:
@@ -967,6 +964,9 @@ En otra ROM almacenamos la **animación**, definida como una **secuencia de foto
 De esta forma podemos crear **animaciones más largas** y **complejas**, consumiendo menos espacio
 
 ### Ejemplo 30: Animación de ocho fotogramas: trampa
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 Este es el circuito que implementa la **animación de la trampa**, con las **dos memorias ROM**, una para los números de los fotogramas y otra con los bits de los sprites
 
