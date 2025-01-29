@@ -2523,17 +2523,18 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Generación directa de vídeo
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 La **señal de vídeo** se puede generar directamente, sin usar memoria, a partir de la posición del **ráster**. En los siguientes ejemplos se genera una línea horizontal, una línea vertical y una diagonal a partir de los rásteres x e y, usando **puertas lógicas**. La diferencia con la pantalla 3x3 es que ahora el ráster está en **binario** en vez de unario, y por tanto escala bien para otros tamaños de pantallas
 
 ### Ejemplo 54: Línea horizontal
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 Para dibujar una **línea horizontal** utilizamos la condición `rasY=Y`, donde `Y` es la **cordenada vertical** donde situar la **línea horizontal**
 
 Este es el **circuito en Icestudio**:
 
+([Ej-54-M-4x4-linea-horizontal.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-54-M-4x4-linea-horizontal.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-47-Ej-54-cto.png)  
 
 El resultado es que se dibuja una línea horizontal en y = 1 
