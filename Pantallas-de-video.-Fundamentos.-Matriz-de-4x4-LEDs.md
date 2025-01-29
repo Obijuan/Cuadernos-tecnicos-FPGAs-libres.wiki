@@ -2239,9 +2239,6 @@ Vamos a ir describiendo el circuito necesario para dibujar y mover el sprite, pa
 
 ### Posiciones de un sprite 2x2 en la pantalla 4x4
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 El **sprite 2x2** puede estar en un total de **9 posiciones** en las que es **totalmente visible**. Hay 5 posiciones adicionales donde NO sería visible, pero estos casos **NO** los comtemplamos. Siempre queremos que se vea el **sprite completo**. Tampoco queremos que se vea partido: un trozo por la derecha y otro por la izquierda  
 
 Estas son las **9 posiciones visibles**: (0,0), (1,0), (2,0), (0,1), (1,1), (2,1), (0,2), (1,2) y (2,2)
@@ -2264,6 +2261,10 @@ En esta figura se muestra el **estado** de todas estas señales según va avanza
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-30-sprite-control.svg)  
 
 ### Ruta de datos para el renderizado del sprite
+
+🚧️ TODO 🚧️  
+(DEBUG)
+
 
 El sprite se almacena en una **memoria ROM 2x2**, que tiene 1 bit para indicar la dirección (0, 1) y dos bits de salida con los pixeles de la fila. Se direcciona mediante un **contador de 1 bit** (que es un biestable T), llamado **Offset_Y**. La salida se lleva a un **multiplexor 2-1** para sacar el pixel correspondiente según el valor del **contador de 1 bit**, llamado **Offset_X**
 
