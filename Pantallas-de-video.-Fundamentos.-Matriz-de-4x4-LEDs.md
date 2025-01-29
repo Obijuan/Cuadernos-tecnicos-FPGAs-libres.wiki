@@ -1223,18 +1223,18 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 ### Pasando del sistema unario al binario
 
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 A bajo nivel, las matrices de LEDs se controlan mediante **números codificados en unario** (one-hot), de forma que sólo hay activa una fila y una columna en un instante dado. Sin embargo, los números unarios **escalan muy mal**. Para manejar una pantalla de 32x32 LEDs, por ejemplo, necesitamos en total 64 bits, frente a los 10 que se necesitarían si usamos una codificación en binario. Y si la pantalla es por ejemplo de 640x400, necesitamos unos mil bits en unario, frente a los 19 que se usarían en sistema binario
 
 El ahorro es grande si nos pasamos al **sistema binario**. Y eso es lo que vamos a hacer. Con una matriz de 4x4 el ahorro es bajo: 8 bits frente a 4, pero nos permitirá **escalar** hacia pantalla más grandes
 
 Asi que, a partir de ahora, las **coordenadas** (columana, fila) las expresaremos en **binario natural**. En el caso de la matrix 4x4, estas dos coordenadas se expresan con **números de 2 bits**. Utilizando **decodificadores 2 a 4** pasamos del **sistema binario** al **unario**
 
-Ahora, para recorrer la matriz ya no usamos registro de desplazamiento, sino **contadores**
+Ahora, para recorrer la matriz ya no usamos registros de desplazamiento, sino **contadores**
 
 ### Ejemplo 39: Encender un LED en binario
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 En este ejemplo encendemos el mismo LED que el de ejemplo 37, el que está en la **posición (2,1)**, pero esta vez tanto la fila como la columna están especificadas en **binario**:
 * Columna 2
