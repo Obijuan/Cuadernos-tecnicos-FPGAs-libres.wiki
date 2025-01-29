@@ -1317,12 +1317,9 @@ En el caso del ejemplo del **Lamp Test**, la señal de vídeo está a `1` para t
 
 ## Dibujando sprites de 4x4
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 Como el tamaño de la pantalla es de 4x4, el **sprite** más grande que podemos dibujar es de 4x4 píxeles. Utilizamos una **memoria ROM** de 4x4 para almacer este sprite. Para realizar **animaciones** necesitamos almacenar más de un sprite para lo que añadimos más bits en la entrada de direcciones de la memoria. Por cada bit nuevo que añadimos duplicamos la cantidad de sprites. Para representar un sprite las direcciones son de 2 bits. Al pasar a 3 bits podemos almacenar 2 sprites. Con 4 bits 4 sprites. Con 5 bits 8 sprites...  
 
-Por ello, la **dirección** de la memoria de vídeo se descompone en **2 campos**. Supongamos una dirección de **N bits**: An-1, An-2,...,A2, A1, A0
+Por ello, la **dirección** de la memoria de vídeo se descompone en **2 campos**. Supongamos una dirección de **N bits**: AN-1, AN-2,...,A2, A1, A0
 
 * **Número de sprite**: (N-2) bits de mayor peso. Indica el número de sprite (An-1...A2)
 * **Fila del sprite**: Los 2 bits de menos peso (A1 A0)
@@ -1330,6 +1327,9 @@ Por ello, la **dirección** de la memoria de vídeo se descompone en **2 campos*
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-16-memoria-video.svg)  
 
 ### Ejemplo 43: Dibujo de un Sprite
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 Comenzamos con el ejemplo más sencillo: Dibujar un único **sprite de 4x4**. Como sólo es 1 sprite, necesitamos una **memoria ROM de 4x4**
 
