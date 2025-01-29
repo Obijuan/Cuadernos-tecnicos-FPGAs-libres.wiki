@@ -1532,9 +1532,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ## Generador de caracteres
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 Un uso muy importante de las pantallas es mostrar **información textual**. Se imitan las páginas de los libros, pero dibujando los caracteres electrónicamente, en vez de impresos en papel
 
 La **información textual** está compuesta por **caracteres**, que representan las letras mayúsculas, mínúsculas, números, símbolos de puntuación, símbolos matemáticos etc.
@@ -2168,6 +2165,9 @@ En total hay **23 caracteres** usados como símbolos de puntuación, operaciones
 ```
 
 ### CGROM
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 La CGROM (Character Generator ROM) es la **memoria ROM** que contiene todo el **juego de caracteres**, que en nuestro caso es de 85 caracteres. Para identificar cada carácter necesitamos por tanto un **código de 7 bits**. Esto nos permite numerar los caracteres del 0 a. 127, pero en nuestro caso sólo llegamos al 85
 
