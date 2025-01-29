@@ -1174,14 +1174,13 @@ En esta foto está la matriz 4x4 conectada a la **Alhambra II**, en los pines **
 
 ## Encendiendo LEDs
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
-
-
 Una vez construido el prototipo, el siguiente paso es comprobar si funciona. Encenderemos LEDs aislados y recorreremos toda la matriz
 
 ### Ejemplo 37: Encender un LED en unario
+
+🚧️ TODO 🚧️  
+(DEBUG)
+
 
 Empezamos encendiendo **un único LED**. Esto ya lo sabemos hacer. Basta con especificar el bit correspondiente de la fila y de la columna. La forma natural de hacerlo es en el **sistema unario** (con codificación one-hot)
 
@@ -1203,6 +1202,7 @@ Este es el LED que se quiere encender:
 
 Este es el **circuito en Icestudio**:
 
+([Ej-37-M-4x4-un-LED-unario.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-37-M-4x4-un-LED-unario.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-04-Ej-37-LED-unario.png)  
 
 Este es el **resultado**  
