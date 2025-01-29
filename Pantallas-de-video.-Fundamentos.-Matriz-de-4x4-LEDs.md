@@ -2471,6 +2471,7 @@ Pero en formato binario:
 ```
 Este es el **circuito en Icestudio**:
 
+([Ej-52-M-4x4-Pantalla-virtual.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-52-M-4x4-Pantalla-virtual.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-43-Ej-52-cto.png)  
 
 Utilizando los pulsadores nos vemos por el mundo virtual: izquierda, derecha, arriba y abajo. Este es el **escenario**. Inicialmente la cámara está en la posición (0,0)
