@@ -1122,9 +1122,6 @@ El resultado es que se dibuja una línea vertical en x = 1 (que en unario one-ho
 
 ### Ejemplo 35: Línea diagonal
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 Para dibujar una línea diagonal utilizamos la condición `rasX=rasY`
 
 Este es el **circuito en Icestudio**:
@@ -1137,6 +1134,10 @@ El resultado es que se dibuja una línea diagonal que pasa por los puntos (0,0),
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-45-direct-Ej-35-result.png)  
 
 ## Cursor en pantalla 3x3
+
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 El cursor está constituido por **dos registros** que almacenan sus **coordenadas** x e y. Cuando la posición actual del ráster (rasX, rasY) coincide con la del cursor (Cx,Cy) se activa el LED correspondiente. El cursor se genera directamente por hardware
 
