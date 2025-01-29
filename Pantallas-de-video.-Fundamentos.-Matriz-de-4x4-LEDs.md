@@ -1328,9 +1328,6 @@ Por ello, la **dirección** de la memoria de vídeo se descompone en **2 campos*
 
 ### Ejemplo 43: Dibujo de un Sprite
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 Comenzamos con el ejemplo más sencillo: Dibujar un único **sprite de 4x4**. Como sólo es 1 sprite, necesitamos una **memoria ROM de 4x4**
 
 Este es el **sprite** que se muestra en el ejemplo: una bola
@@ -1354,6 +1351,9 @@ Este es el **resultado**
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-18-Ej-43-result.png)  
 
 ### Ejemplo 44: Animación de dos sprites
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 En este ejemplo se muestra una **animación** de 2 sprites, que están almacenados en una ROM 8x4 (ROM 2x4x4). El bit de mayor peso se utiliza para seleccionar el sprite (0 ó 1). Así, el sprite 0 empieza en la **dirección 0** (000), y el sprite 1 en la **4** (100)
 
