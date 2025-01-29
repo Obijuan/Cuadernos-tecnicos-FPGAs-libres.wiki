@@ -1070,9 +1070,6 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 
 ### Ejemplo 32: Movimiento de un sprite animado, con los pulsadores
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 Este ejemplo es igual que el anterior, pero ahora el **personaje** está **animado**. Está formado por estos **dos sprites** que se alternan a baja frecuencia:
 
 ```
@@ -1092,6 +1089,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/Ld814y7v3mY/0.jpg)](https://www.youtube.com/watch?v=Ld814y7v3mY)   
 
 ## Generación directo de vídeo
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 En la pantalla 3x3 podemos dibujar **directamente** sin necesidad de usar una memoria ROM. Este método se basa en especificar **condiciones geométricas** que debe cumplir el **raster**. Según estas condiciones se pueden generar fácilente líneas horizontales, verticales, diagonales, cuadrados, rectángulos...
 
