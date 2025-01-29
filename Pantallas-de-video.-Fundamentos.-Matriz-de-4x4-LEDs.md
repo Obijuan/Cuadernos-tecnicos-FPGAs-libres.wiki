@@ -1380,6 +1380,7 @@ Sprite 0   Sprite 1
   
 Este es el **circuito en Icestudio**
 
+([Ej-44-M-4x4-sprite-x2-manual.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-44-M-4x4-sprite-x2-manual.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-19-Ej-44-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
