@@ -1344,6 +1344,7 @@ Este es el **sprite** que se muestra en el ejemplo: una bola
 
 Este es el **circuito en Icestudio**:
 
+([Ej-43-M-4x4-sprite.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-43-M-4x4-sprite.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-17-Ej-43-cto.png)  
 
 La memoria ROM contiene las filas del sprite. El **raster Y** selecciona la fila en cada momento. Cada fila se **serializa** mediante un **multiplexor 4-1**, generando la **señal de vídeo**
