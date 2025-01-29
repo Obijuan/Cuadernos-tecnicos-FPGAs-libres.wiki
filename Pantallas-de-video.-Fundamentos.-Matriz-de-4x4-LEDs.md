@@ -1217,6 +1217,7 @@ Utilizando un **Corazón** que genere pulsos a una **velocidad lenta** (4 Hz en 
 
 Este es el **circuito en Icestudio**
 
+([Ej-38-M-4x4-Recorrido-lento-unario.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-38-M-4x4-Recorrido-lento-unario.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-06-Ej-38-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
