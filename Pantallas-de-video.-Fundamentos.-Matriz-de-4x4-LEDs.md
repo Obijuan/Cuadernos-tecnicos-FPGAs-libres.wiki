@@ -1093,7 +1093,7 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 🚧️ TODO 🚧️  
 (DEBUG) 
 
-En la pantalla 3x3 podemos dibujar **directamente** sin necesidad de usar una memoria ROM. Este método se basa en especificar **condiciones geométricas** que debe cumplir el **raster**. Según estas condiciones se pueden generar fácilente líneas horizontales, verticales, diagonales, cuadrados, rectángulos...
+En la pantalla 3x3 podemos dibujar **directamente** sin necesidad de usar una memoria ROM. Este método se basa en especificar **condiciones geométricas** que debe cumplir el **raster**. Según estas condiciones se pueden generar fácilmente líneas horizontales, verticales, diagonales, cuadrados, rectángulos...
 
 Veremos algunos ejemplos
 
