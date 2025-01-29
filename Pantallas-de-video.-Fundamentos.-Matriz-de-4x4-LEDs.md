@@ -1207,10 +1207,6 @@ Este es el **resultado**
 
 ### Ejemplo 38: Recorrer la matriz (en unario) lentamente
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
-
 Para comprobar que todos los LEDs de nuestra matriz funcionan, y que están bien conectados, la recorremos encendiendo todos ellos, uno cada vez. Como estamos trabajando en **unario**, que es lo natural con matrices, para recorrer las columnas usamos un **registro de desplazamiento** en anillo. Cuando se llega al LED del extremo derecho, se incrementa la fila, que es a su vez otro **registro de desplazamiento**
 
 Utilizando un **Corazón** que genere pulsos a una **velocidad lenta** (4 Hz en el ejemplo), logramos este efecto de recorrer la matriz
@@ -1225,6 +1221,10 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/YLOUsI6m0bo/0.jpg)](https://www.youtube.com/watch?v=YLOUsI6m0bo)   
 
 ### Pasando del sistema unario al binario
+
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 A bajo nivel, las matrices de LEDs se controlan mediante **números codificados en unario** (one-hot), de forma que sólo hay activa una fila y una columna en un instante dado. Sin embargo, los números unarios **escalan muy mal**. Para manejar una pantalla de 32x32 LEDs, por ejemplo, necesitamos en total 64 bits, frente a los 10 que se necesitarían si usamos una codificación en binario. Y si la pantalla es por ejemplo de 640x400, necesitamos unos mil bits en unario, frente a los 19 que se usarían en sistema binario
 
