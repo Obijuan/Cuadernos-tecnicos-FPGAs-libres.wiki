@@ -1156,10 +1156,6 @@ Ya por fin vamos a trabajar con la **matriz de 4x4**. Sigue siendo de **muy baja
 
 ## Conexionado
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
-
 La matriz está formada por **4 filas** y **4 columnas**, numeradas de 0 a 3. Este es el conexionado
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-01-esquema.svg)  
@@ -1177,6 +1173,11 @@ En esta foto está la matriz 4x4 conectada a la **Alhambra II**, en los pines **
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-03-conexion.png)  
 
 ## Encendiendo LEDs
+
+🚧️ TODO 🚧️  
+(DEBUG)
+
+
 
 Una vez construido el prototipo, el siguiente paso es comprobar si funciona. Encenderemos LEDs aislados y recorreremos toda la matriz
 
