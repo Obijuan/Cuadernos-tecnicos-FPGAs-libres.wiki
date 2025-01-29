@@ -2322,6 +2322,7 @@ Con los pulsadores `SW1` y `SW2` lo desplazamos por la pantalla
 
 Este es el **circuito en Icestudio**:
 
+([Ej-50-M-4x4-sprite-2x2-anim.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-50-M-4x4-sprite-2x2-anim.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-36-Ej-50-cto.png)   
 
 La diferencia es que ahora en la ROM 2x2x2 tenemos almacenados los 2 sprites 2x2. Utilizamos un corazón que selecciona entre uno u otro, cada segundo. El que está seleccionado es el que se renderiza
