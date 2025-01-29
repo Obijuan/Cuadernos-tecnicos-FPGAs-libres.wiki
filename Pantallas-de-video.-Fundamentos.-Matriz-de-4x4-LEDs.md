@@ -1135,10 +1135,6 @@ El resultado es que se dibuja una línea diagonal que pasa por los puntos (0,0),
 
 ## Cursor en pantalla 3x3
 
-
-🚧️ TODO 🚧️  
-(DEBUG)
-
 El cursor está constituido por **dos registros** que almacenan sus **coordenadas** x e y. Cuando la posición actual del ráster (rasX, rasY) coincide con la del cursor (Cx,Cy) se activa el LED correspondiente. El cursor se genera directamente por hardware
 
 ### Ejemplo 36: Posicionamiento del cursor con teclas
@@ -1155,6 +1151,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/IRd1EQ23awA/0.jpg)](https://www.youtube.com/watch?v=IRd1EQ23awA)   
 
 # Matriz de 4x4 LEDs
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 Ya por fin vamos a trabajar con la **matriz de 4x4**. Sigue siendo de **muy baja resolución**, pero con 4x4 ya se pueden representar letras y números. Esto nos permite introducir nuevos conceptos
 
