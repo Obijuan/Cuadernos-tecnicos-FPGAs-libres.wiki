@@ -1147,6 +1147,7 @@ En este ejemplo se utilizan 4 pulsadores externos para mover el cursor por la pa
 
 Este es el **Circuito en Icestudio**
 
+([Ej-36-M-3x3-cursor.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-36-M-3x3-cursor.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-46-cursor-Ej-36-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
