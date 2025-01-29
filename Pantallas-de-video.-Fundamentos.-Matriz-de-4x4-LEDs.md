@@ -2628,9 +2628,6 @@ El resultado es que **se dibuja la cruz**
 
 #### Intersección de elementos gráficos
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 La operación de **intersección** muestra las **partes comunes** de ambos elementos gráficos, y elimina el resto. Por ejemplo, si hacemos la intersección de las dos líneas perpendiculares del ejemplo 59, lo que obtenemos es un **pixel** encendido:
 
 ```
@@ -2644,8 +2641,12 @@ La intersección se **implementa** en hardware mediante una **puerta AND**
 
 #### Ejemplo 60: Intersección de dos líneas perpendiculares
 
+🚧️ TODO 🚧️  
+(DEBUG)
+
 En este ejemplo se dibuja la intersección de dos línea verticales, que es un pixel. Se usan las mismas líneas del ejemplo 59, que están en las coordenadas (2,1)
 
+([Ej-60-M-4x4-Interseccion-pixel.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-60-M-4x4-Interseccion-pixel.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-58-Ej-60-cto.png)  
 
 Este es el **resultado**
