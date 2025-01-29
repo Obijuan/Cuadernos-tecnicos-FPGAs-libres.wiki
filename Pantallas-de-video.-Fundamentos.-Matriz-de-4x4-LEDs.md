@@ -1052,6 +1052,7 @@ Los cálculos de la señales **on_sprite** y **active** se han insertado en el b
 
 Este es el **circuito completo** en Icestudio:
 
+([Ej-31-M-3x3-sprite-2x2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-31-M-3x3-sprite-2x2.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-36-sprite-2x2-Ej-31-cto.png)    
 
 Inicialmente el sprite está en la **posición (0,0)**
