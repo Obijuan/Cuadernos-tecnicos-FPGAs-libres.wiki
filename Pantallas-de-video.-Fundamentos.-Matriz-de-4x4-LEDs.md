@@ -1278,6 +1278,7 @@ Para encender todos los LEDs y ver cómo la pantalla está totalmente encendida 
 
 Este es el **circuito en Icestudio**:
 
+([Ej-41-M-4x4-lamp-test.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-41-M-4x4-lamp-test.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-09-Ej-41-cto.png)  
 
 Este es el **resultado**:
