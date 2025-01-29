@@ -1284,9 +1284,6 @@ Este es el **resultado**:
 
 ## Componente refresh 4x4
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 El componente **Refresh 4x4** recibe la señal de vídeo por la entrada y refresca la matriz de 4x4 LEDs. Este componente, además, saca las **señales de sincronización**, VSync, HSync, así como el **ráster x** y el **ráster y** que serán necesarios para los circuitos de generación del vídeo
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-11-refresh.svg)  
@@ -1299,8 +1296,13 @@ Esta es la **implementación**:
 
 ### Ejemplo 42: Lamp-test con refresh 4x4
 
+🚧️ TODO 🚧️  
+(DEBUG)
+
+
 Para probar el componente **refresh 4x4** encendemos todos los LEDs. La señal de vídeo la ponemos a `1`constante
 
+([Ej-42-M-4x4-refresh-lamp-test.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-42-M-4x4-refresh-lamp-test.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-13-Ej-42-cto.png)  
 
 Este es el **resultado**:
