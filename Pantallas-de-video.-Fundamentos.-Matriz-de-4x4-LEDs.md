@@ -1034,9 +1034,6 @@ Este es el circuito para calcular la señal **on_sprite**
 
 ### Ejemplo 31: Movimiento de un sprite con los pulsadores
 
-🚧️ TODO 🚧️  
-(DEBUG) 
-
 En este ejemplo se mueve un sprite 2x2 por toda la pantalla usando los pulsadores `SW1` y `SW2`. Con el primero se incrementa la posición en X volviéndose a 0 al llegar al extremo derecho: 0,1,2,0...  Con el segundo se hace lo mismo pero en la coordenada Y
 
 Este es el sprite dibujado, inicialmente en la posición (0,0)
@@ -1072,6 +1069,9 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/3vOWrfwSYHY/0.jpg)](https://www.youtube.com/watch?v=3vOWrfwSYHY)   
 
 ### Ejemplo 32: Movimiento de un sprite animado, con los pulsadores
+
+🚧️ TODO 🚧️  
+(DEBUG) 
 
 Este ejemplo es igual que el anterior, pero ahora el **personaje** está **animado**. Está formado por estos **dos sprites** que se alternan a baja frecuencia:
 
