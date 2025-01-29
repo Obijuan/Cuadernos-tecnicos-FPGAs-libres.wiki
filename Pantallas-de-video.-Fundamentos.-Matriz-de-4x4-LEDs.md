@@ -2166,9 +2166,6 @@ En total hay **23 caracteres** usados como símbolos de puntuación, operaciones
 
 ### CGROM
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 La CGROM (Character Generator ROM) es la **memoria ROM** que contiene todo el **juego de caracteres**, que en nuestro caso es de 85 caracteres. Para identificar cada carácter necesitamos por tanto un **código de 7 bits**. Esto nos permite numerar los caracteres del 0 a. 127, pero en nuestro caso sólo llegamos al 85
 
 Cada carácter está formado por **4 filas** de 4 bits. Para representar cada fila necesitamos **2 bits**. En la CGROM almacenamos las 4 filas de todos los caracteres
@@ -2180,6 +2177,9 @@ La **dirección de la CGROM** se descompone en **2 campos**: los **7 bits más s
 La CGROM consiste en una **memoria ROM** de 512x4 (128x4x4), que tiene direcciones de **9 bits**. Su contenido está disponible en este fichero: [cgrom-4x4-font.list](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/cgrom-4x4-font.list). 
 
 ### Ejemplo 47: Mostrar todos los caracteres de la CGROM
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 En este ejemplo se muestran **TODOS los caracteres** almacenados en la **CGROM**. Cada vez que se aprieta el pulsador `SW1` se muestra el siguiente carácter, hasta llegar al último (espacio) donde se vuelve a comenzar
 
