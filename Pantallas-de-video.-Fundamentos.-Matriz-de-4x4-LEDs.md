@@ -1116,6 +1116,7 @@ Para dibujar una línea vertical utilizamos la condición `rasX=X`, donde `X` es
 
 Este es el **circuito en Icestudio**:
 
+([Ej-34-M-3x3-linea-v.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-34-M-3x3-linea-v.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-42-direct-Ej-34-cto.png)  
 
 El resultado es que se dibuja una línea vertical en x = 1 (que en unario one-hot es 010)
