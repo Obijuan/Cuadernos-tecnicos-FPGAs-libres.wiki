@@ -1084,6 +1084,7 @@ Con los pulsadores `SW1` y `SW2` lo desplazamos por la pantalla
 
 Este es el **circuito en Icestudio**:
 
+([Ej-32-M-3x3-sprite-2x2-animacion.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-32-M-3x3-sprite-2x2-animacion.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-40-sprite-2x2-Ej-32-cto.png)   
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
