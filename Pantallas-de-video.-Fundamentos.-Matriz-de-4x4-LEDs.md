@@ -1307,9 +1307,6 @@ Este es el **resultado**:
 
 ## Señal de vídeo
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 La **señal de vídeo** para la matriz 4x4 lleva la información del estado de cada uno de los 16 píxeles, en serie. La **señal hsync** indica el final de una fila, y se **repite** cada 4 píxeles. La **señal vsync** indica el final del frame, y que en el siguiente ciclo comienza uno nuevo. Se **repite** cada 16 píxeles
 
 En esta figura se muestra **un frame** de una **señal de vídeo genérica**. Las señales de sincronización son iguales en cada frame. Lo que cambia de un frame a otro es la propia señal de vídeo, que llevará unos bits u otros. También se han incluido los valores de los rásteres X e Y
@@ -1319,6 +1316,9 @@ En esta figura se muestra **un frame** de una **señal de vídeo genérica**. La
 En el caso del ejemplo del **Lamp Test**, la señal de vídeo está a `1` para todos los píxeles. La velocidad del reloj (pixel clock) es de **12Mhz**
 
 ## Dibujando sprites de 4x4
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 Como el tamaño de la pantalla es de 4x4, el **sprite** más grande que podemos dibujar es de 4x4 píxeles. Utilizamos una **memoria ROM** de 4x4 para almacer este esprite. Para realizar **animaciones** necesitamos almacenar más de un sprite para lo que añadimos más bits en la entrada de direcciones de la memoria. Por cada bit nuevo que añadimos duplicamos la cantidad de sprites. Para reprsentar 1 sprite las direcciones son de 2 bits. Al pasar a 3 bits podemos almacenar 2 sprites. Con 4 bits 4 sprites. Con 5 bits 8 sprites...  
 
