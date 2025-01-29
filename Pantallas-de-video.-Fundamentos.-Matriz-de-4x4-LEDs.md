@@ -2262,10 +2262,6 @@ En esta figura se muestra el **estado** de todas estas señales según va avanza
 
 ### Ruta de datos para el renderizado del sprite
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
-
 El sprite se almacena en una **memoria ROM 2x2**, que tiene 1 bit para indicar la dirección (0, 1) y dos bits de salida con los pixeles de la fila. Se direcciona mediante un **contador de 1 bit** (que es un biestable T), llamado **Offset_Y**. La salida se lleva a un **multiplexor 2-1** para sacar el pixel correspondiente según el valor del **contador de 1 bit**, llamado **Offset_X**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-29-sprite-2x2-cto.svg)  
@@ -2276,11 +2272,15 @@ La señal **On_sprite** se utiliza para sacar los bits del sprite cuando el rás
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-31-sprite-2x2-cto-2.svg)  
 
-Por último queda el incremento de los contadores offset_x y offset_y. El contador **offset_X** se incrementa siempre que el ráster está sobre el sprite. El contador **offset_Y** se incrementa cuando el sprite está **activo** (Señal active a 1) y se alcanza el extremo derecho de la pantalla (señal HSync a on). Este es el **circuito completo** de la ruta de datos:
+Por último queda el incremento de los contadores offset_x y offset_y. El contador **offset_X** se incrementa siempre que el ráster está sobre el sprite. El contador **offset_Y** se incrementa cuando el sprite está **activo** (Señal active a 1) y se alcanza el extremo inferior derecho de la pantalla (señal HSync a on). Este es el **circuito completo** de la ruta de datos:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-32-sprite-2x2-cto-3.svg)  
 
 ### Cálculo de la señal on-sprite
+
+🚧️ TODO 🚧️  
+(DEBUG)
+
 
 La señal **on-sprite** se calcula a partir del **ráster** (rasX, rasY) y de la **posición actual del sprite**, que está dada por las etiquetas **Sx** y **Sy**
 
