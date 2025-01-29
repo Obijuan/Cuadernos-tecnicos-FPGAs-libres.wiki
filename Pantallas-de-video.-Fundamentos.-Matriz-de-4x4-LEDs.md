@@ -2278,21 +2278,22 @@ Por último queda el incremento de los contadores offset_x y offset_y. El contad
 
 ### Cálculo de la señal on-sprite
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
-
 La señal **on-sprite** se calcula a partir del **ráster** (rasX, rasY) y de la **posición actual del sprite**, que está dada por las etiquetas **Sx** y **Sy**
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-33-sprite-2x2-cto-4.svg)  
 
 ### Cálculo de la señal active
 
-La señal **active** es una señal de estado, que se activa cuando el ráster entra en el sprite, por la esquina superior izquierda, y se mantiene activa hasta que el ráster sale por el extremo derecho izquierdo del sprite. Su significado es: "El sprite actual está siendo renderizado"
+La señal **active** es una señal de estado, que se activa cuando el ráster entra en el sprite, por la esquina superior izquierda, y se mantiene activa hasta que el ráster sale por el extremo inferior derecho del sprite. Su significado es: "El sprite actual está siendo renderizado"
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-34-sprite-2x2-cto-5.svg)  
 
 ### Ejemplo 49: Movimimiento del sprite con los pulsadores
+
+
+🚧️ TODO 🚧️  
+(DEBUG)
+
 
 En este ejemplo se mueve el sprite de prueba por todas las 9 posiciones donde es visible. Con el pulsador `SW1` se incrementa la posición x. Cuando llega al extremo derecho vuelve a la columna inicial. Con el pulsador `SW2` se incrementa la posición y. Cuando llega al extremo inferior vuelve a la fila inicial
 
