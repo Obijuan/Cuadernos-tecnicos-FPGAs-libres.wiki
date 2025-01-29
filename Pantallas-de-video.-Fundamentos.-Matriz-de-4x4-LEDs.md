@@ -1233,9 +1233,6 @@ Ahora, para recorrer la matriz ya no usamos registros de desplazamiento, sino **
 
 ### Ejemplo 39: Encender un LED en binario
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 En este ejemplo encendemos el mismo LED que el de ejemplo 37, el que está en la **posición (2,1)**, pero esta vez tanto la fila como la columna están especificadas en **binario**:
 * Columna 2
 * Fila 1
@@ -1262,6 +1259,9 @@ Este es el **resultado**
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-08-Ej-39-result.svg)  
 
 ### Ejemplo 40: Recorrer la matriz (en binario) lentamente
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 En este ejemplo se **recorren** todos los LEDs de la matriz 4x4 especificando **las filas** y **las columnas** mediante **números binarios**, a la velocidad de 4Hz. Como estamos trabajando en binario se utilizan **contadores** para recorrer todas las filas y columnas
 
