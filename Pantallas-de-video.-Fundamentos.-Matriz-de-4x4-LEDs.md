@@ -970,6 +970,7 @@ De esta forma podemos crear **animaciones más largas** y **complejas**, consumi
 
 Este es el circuito que implementa la **animación de la trampa**, con las **dos memorias ROM**, una para los números de los fotogramas y otra con los bits de los sprites
 
+([Ej-30-M-3x3-animacion-8-fotogramas-trampa.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/CT21-Matrix-4x4-LEDs/Ejemplos/Ej-30-M-3x3-animacion-8-fotogramas-trampa.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-3x3-26-Ej-30-cto.png)  
 
 En este **vídeo de Youtube** lo vemos en funcionamiento:
