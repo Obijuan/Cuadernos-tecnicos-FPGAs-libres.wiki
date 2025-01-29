@@ -2290,11 +2290,6 @@ La señal **active** es una señal de estado, que se activa cuando el ráster en
 
 ### Ejemplo 49: Movimimiento del sprite con los pulsadores
 
-
-🚧️ TODO 🚧️  
-(DEBUG)
-
-
 En este ejemplo se mueve el sprite de prueba por todas las 9 posiciones donde es visible. Con el pulsador `SW1` se incrementa la posición x. Cuando llega al extremo derecho vuelve a la columna inicial. Con el pulsador `SW2` se incrementa la posición y. Cuando llega al extremo inferior vuelve a la fila inicial
 
 Como las direcciones de la memoria del sprite 2x2 son de 1 bit, se utilizan **biestables T** como los contadores **offX** y **offY**
@@ -2311,6 +2306,10 @@ En este **vídeo de Youtube** lo vemos en funcionamiento:
 [![Click to see the youtube video](http://img.youtube.com/vi/MRP2zADRw9M/0.jpg)](https://www.youtube.com/watch?v=MRP2zADRw9M)  
 
 ### Ejemplo 50: Movimiento de un sprite animado con los pulsadores
+
+🚧️ TODO 🚧️  
+(DEBUG)
+
 
 Este ejemplo es igual que el anterior, pero ahora el **personaje** está **animado**. Está formado por estos **dos sprites** que se alternan a baja frecuencia:
 
