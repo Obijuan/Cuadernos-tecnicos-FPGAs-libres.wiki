@@ -2407,9 +2407,6 @@ Con el ráster y ocurre lo mismo: el bit de menor peso para seleccionar la fila 
 
 ### Ejemplo 51: Dibujando 4 caracteres en la pantalla
 
-🚧️ TODO 🚧️  
-(DEBUG)
-
 En este ejemplo se pintan los 4 caracters almacenados en la **memoria de texto**. Por defecto se dibujan los caracteres 0,1,2 y 3 que se corresponden con las esquinas de un rectángulo. Por tanto se muestra un **rectángulo** en la pantalla. Pero se han añadido otros contenidos que imprimen otros caracteres, para mostrar diferentes figuras
 
 Este es el **circuito en Icestudio**:
@@ -2422,6 +2419,9 @@ Este es el **resultado**:
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-39-Ej-51-resultado.png)  
 
 ## Pantalla gráfica virtual
+
+🚧️ TODO 🚧️  
+(DEBUG)
 
 Aunque nuestra pantalla tiene una **resolución muy baja**, de 4x4 píxeles, podemos definir una **pantalla virtual mayor** y mostrar en nuestra **pantalla física** sólo una parte de la virtual. En realidad la pantalla virtual es una especie de **mundo virtual** que lo visualizamos a través de la pantalla física, que llamaremos **cámara**
 
