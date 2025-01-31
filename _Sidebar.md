@@ -22,3 +22,4 @@
 18. [Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
 19. [Autómatas](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Aut%C3%B3matas)  
 20. [Pantallas de vídeo. Fundamentos. Display de 1x4 LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Pantallas-de-v%C3%ADdeo.-Fundamentos.-Display-de-1x4-LEDs)  
+21. [Pantallas de vídeo. Fundamentos. Matriz de 4x4 LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Pantallas-de-video.-Fundamentos.-Matriz-de-4x4-LEDs)  
