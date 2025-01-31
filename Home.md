@@ -37,7 +37,7 @@ Si te gustan la **electrónica digital**, las **FPGAs** y quieres aprender los f
 (No necesariamente en este orden)
 
 | Numero  |  Título |
-
+|---------|---------|
 |   | [Transmisión serie](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Transmisi%C3%B3n-serie-(TX)) |  
 |   | [Log: Pantalla OLED-SSH1106](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/OLED%E2%80%90ssh1106)  |
 |   | [Captura y visualización de señales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Captura-y-visualizaci%C3%B3n-de-se%C3%B1ales)  
