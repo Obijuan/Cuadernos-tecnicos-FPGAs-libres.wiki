@@ -125,6 +125,7 @@ Estudio de los **fundamentos** de los **sistemas de vídeo**, utilizando como ej
     * [Modos normal / edición](#modos-normaledicion)  
     * [Encendido / Apagado de píxeles](#encendidoapagado-de-p%C3%ADxeles)  
     * [Memoria de vídeo](#memoria-de-v%C3%ADdeo-1)  
+* [Conclusiones](#conclusiones)  
 
 # Introducción
 
