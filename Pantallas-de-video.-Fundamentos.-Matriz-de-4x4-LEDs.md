@@ -2767,7 +2767,7 @@ Ya sabemos cómo **construir una pantalla desde cero**, con su controlador asoci
 
 # Enlaces
 
-*  [Fontstruct.com](https://fontstruct.com/fontstructions/show/1818638/4x4-font-3)
+* Fuentes de letras de 4x4 píxeles:  [Fontstruct.com](https://fontstruct.com/fontstructions/show/1818638/4x4-font-3)
 
 
 
