@@ -126,6 +126,9 @@ Estudio de los **fundamentos** de los **sistemas de vídeo**, utilizando como ej
     * [Encendido / Apagado de píxeles](#encendidoapagado-de-p%C3%ADxeles)  
     * [Memoria de vídeo](#memoria-de-v%C3%ADdeo-1)  
 * [Conclusiones](#conclusiones)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
+* [Enlaces](#enlaces)  
 
 # Introducción
 
@@ -2746,13 +2749,13 @@ El **puerto 2** es de **escritura** y lectura (aunque la lectura no se usa). Se 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT21-Matrix-4x4-LEDs/Matriz-4x4-69-hwpaint-video-memory.png)  
 
-
 # Conclusiones
 
-🚧️ TODO 🚧️  
-(DEBUG)
+Hemos aprendido a organizador los **LEDs** en una **matriz bidimensional** con la podemos **mostrar información**. Aunque la matriz de 4x4 tiene una resolución muy baja, nos ha permitido presentar todos los conceptos importantes, junto con ejemplo de uso. La información se muestra por refresco, a partir de una señal de vídeo. En cada instante sólo hay un pixel activo
 
-🚧️ TODO 🚧️  
+Ahora ya tenemos el poder de mostrar información gráfica, sprites y texto. Y lo podemos hacer con **pantallas de cualquier resolución**. Los **principios de funcionamiento** son los mismos que para la matriz 4x4
+
+Ya sabemos cómo **construir una pantalla desde cero**, con su controlador asociado. Un paso más hacia el diseño de nuestro propio ordenador desde cero...
 
 # Autor
 
