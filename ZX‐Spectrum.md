@@ -77,6 +77,13 @@ cdone: high
 obijuan@JANEL:~/Develop/Cuadernos-tecnicos-FPGAs-libres/wiki/ZX-Spectrum/Bitstreams$ 
 ```
 
+Al los pocos segundos se empiezan a ver cosas en el monitor hasta que se alcanza la página de TEST. Todo ello sin emitir ningún sonido
 
+Esto es lo primero que se ve:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-14-foto-03-inicio1.png)  
+
+Luego cambia a esta otra imagen, para indicar que se han pasado los tests
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-14-foto-04-inicio2.png)  
 
