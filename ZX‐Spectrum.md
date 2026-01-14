@@ -20,4 +20,7 @@ Para ponerlo en marcha necesito:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-14-Alhambra2-Multimedia-shield.jpg)  
 
+En este hilo de FPGAwars es donde Jesús comentó el diseño de la Multimedia Shield para la Alhambra-II: https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/RlrsWJvY4Zk/m/j6bV3Q12AwAJ
+
+
 
