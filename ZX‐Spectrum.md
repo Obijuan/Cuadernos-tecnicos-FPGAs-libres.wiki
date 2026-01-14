@@ -40,13 +40,42 @@ Tengo que localizar ese teclado ps2...Listo! Lo tenía en el trastero
 
 * ✅Monitor VGA
 
-* Ampli de audio conectado al jack "AOUT":
+* ✅Ampli de audio conectado al jack "AOUT":
 
 No tengo amplificador, pero voy a usar unos cascos con jack. Me imagino que servirán
 
 Este es el escenario que tengo montado:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-14-foto-02-entorno1.jpg)  
 
+En la derecha tengo el portátil, que sólo lo uso para cargar el bitstream en la FPGA, mediante un cable USB. La placa multimedia está conectada al monitor VGA, al teclado PS2 y a los cascos para el sonido
+
+Me he descargado el fichero bitstream (combi.bin) de Jesús y lo he renombrado a **defender-1.bin**. Lo cargo en la FPGA con este comando:
+
+```bash
+apio raw "iceprog defender-1.bin"
+```
+
+Este es el comando completo con el resultado:
+
+```bash
+obijuan@JANEL:~/Develop/Cuadernos-tecnicos-FPGAs-libres/wiki/ZX-Spectrum/Bitstreams$ apio raw "iceprog defender-1.bin"
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0xEF 0x40 0x16 0x00
+file size: 161724
+erase 64kB sector at 0x000000..
+erase 64kB sector at 0x010000..
+erase 64kB sector at 0x020000..
+programming..
+done.                 
+reading..
+VERIFY OK             
+cdone: high
+obijuan@JANEL:~/Develop/Cuadernos-tecnicos-FPGAs-libres/wiki/ZX-Spectrum/Bitstreams$ 
+```
 
 
 
