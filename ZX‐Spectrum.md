@@ -139,7 +139,7 @@ Este es un **pantallazo** del juego:
 
 En este **Vídeo** de Youtube lo vemos en acción, con sonido:
 
-[![Click to see the youtube video](http://img.youtube.com/vi/y6EyQ0SQuXQ/0.jpg)](https://www.youtube.com/shorts/y6EyQ0SQuXQ)   
+[![Click to see the youtube video](http://img.youtube.com/vi/XGTCcUD8b2o/0.jpg)](https://www.youtube.com/shorts/XGTCcUD8b2o)   
 
 🚧 TODO 🚧  
 
