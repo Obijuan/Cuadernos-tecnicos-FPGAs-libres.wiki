@@ -14,6 +14,10 @@ En este post de FPGAWARs Jesús empezó a enviar "juegos" en ordenadores retro:
 
 https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/WhI3DWmgQOk
 
+El primero que ha puesto es el [DEFENDER](https://en.wikipedia.org/wiki/Defender_(1981_video_game))  
+
+### Defender: Puesta en marcha
+
 Para ponerlo en marcha necesito:
 
 * ✅Alhambra-II con la placa multimedia
@@ -111,6 +115,10 @@ Y tras esta comimenza una mini-demo del juego (sin sonido también)
 En este **vídeo de youtube** vemos esta parte, y escuchamos el sonido inicial
 
 [![Click to see the youtube video](http://img.youtube.com/vi/y6EyQ0SQuXQ/0.jpg)](https://www.youtube.com/shorts/y6EyQ0SQuXQ)   
+
+### Jugando al Defender
+
+
 
 🚧 TODO 🚧  
 
