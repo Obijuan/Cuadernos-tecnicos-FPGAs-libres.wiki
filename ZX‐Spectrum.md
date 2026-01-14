@@ -181,11 +181,12 @@ obijuan@JANEL:~/Develop/Cuadernos-tecnicos-FPGAs-libres/wiki/ZX-Spectrum/Bitstre
 
 En cuanto acaba la carga aparece la pantalla de inicio del ZX-Spectrum!!
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-14-foto-10-zx-spectrum-inicio.png)  
 
+Además, el LED 2 de la Alhambra estará parpadeando, para indicar que el sistema está vivo
 
 🚧 TODO 🚧  
-
-(Fotos!!)
+* Video escribiendo algunos comandos...
 
 
 
