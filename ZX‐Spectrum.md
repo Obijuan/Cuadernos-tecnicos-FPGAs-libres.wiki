@@ -143,7 +143,7 @@ En este **Vídeo** de Youtube lo vemos en acción, con sonido:
 
 ### Fuentes y documentación del Defender
 
-* Las fuentes están en el repositorio de los cuadernos técnicos: https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/ZX-Spectrum/src-defender
+* Las fuentes están en el repositorio de los cuadernos técnicos (Autor: Jesús Arias): https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/tree/master/wiki/ZX-Spectrum/src-defender
 * La documentación técnica está en este fichero PDF (por Jesus Arias): [defrdx.pdf](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/src-defender/defrdx.pdf?raw=true)  
 
 
