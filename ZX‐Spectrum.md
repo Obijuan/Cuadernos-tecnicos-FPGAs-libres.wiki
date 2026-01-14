@@ -26,7 +26,7 @@ En este repo de Github está la información de la placa: https://github.com/jes
 
 Estoy siguiendo las instrucciones del primer mensaje del hilo **Videojuego en Alhambra II** de FPGAwars, que comienza con el **DEFENDER**. He colcado el jumper que está junto al PS2 en la posición PS2 (Venía en la posición USB)
 
-* Teclado PS2
+* ✅Teclado PS2
 
 Yo en su momento estuvo trabajando con el ps2, y tenía un teclado PS2 (que no se donde está). Voy a localizar primero esa documentación...
 
@@ -34,7 +34,13 @@ Este es el hilo de FPGAwars donde lo comenté: https://groups.google.com/g/fpga-
 
 La documentación está aquí:  https://github.com/Obijuan/PS2-KeyBoard-FPGA/wiki
 
-Tengo que localizar ese teclado ps2...
+Tengo que localizar ese teclado ps2...Listo! Lo tenía en el trastero
+
+* ✅Ninguna tarjeta SD insertada
+
+* Monitor VGA
+
+
 
 
 
