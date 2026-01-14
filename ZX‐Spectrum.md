@@ -91,5 +91,7 @@ Y termina en esta otra pantalla, que es el menú principal de tests:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-14-foto-05-inicio3.png)  
 
+En este vídeo se muestra el proceso hasta llegar a esta pantalla. No se ve en el vídeo, pero con la mano derecha estoy enchufando la placa al USB del portátil para alimentarlo. A partir de ahí comienza a funcionar
 
+(Video)  
 
