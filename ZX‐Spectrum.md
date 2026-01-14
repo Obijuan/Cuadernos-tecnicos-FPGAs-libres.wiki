@@ -99,4 +99,6 @@ En este vídeo se muestra el proceso hasta llegar a esta pantalla. No se ve en e
 
 Pulsamos la **tecla F12**. Se realiza un nuevo test, mostrando las mismas pantallas anteriores, pero ahora se reproduce un sonido y aparece esta pantalla:
 
-(Pantalla)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-14-foto-06-inicio4.png)  
+
+
