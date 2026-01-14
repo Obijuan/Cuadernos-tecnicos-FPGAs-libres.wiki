@@ -30,6 +30,10 @@ Estoy siguiendo las instrucciones del primer mensaje del hilo **Videojuego en Al
 
 Yo en su momento estuvo trabajando con el ps2, y tenía un teclado PS2 (que no se donde está). Voy a localizar primero esa documentación...
 
+Este es el hilo de FPGAwars donde lo comenté: https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/ysO-TZn8sEo/m/jZxRR-KRBgAJ
+
+La documentación está aquí:  https://github.com/Obijuan/PS2-KeyBoard-FPGA/wiki
+
 
 
 
