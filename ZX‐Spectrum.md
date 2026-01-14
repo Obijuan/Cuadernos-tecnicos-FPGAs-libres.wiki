@@ -111,7 +111,7 @@ Y tras esta comimenza una mini-demo del juego (sin sonido también)
 
 🚧 TODO 🚧  
 
-(video en youtube)  
+(video en youtube, desde el paso del test hasta el comienzo de la demo)  
 
 
 
