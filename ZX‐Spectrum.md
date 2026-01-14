@@ -34,7 +34,7 @@ Este es el hilo de FPGAwars donde lo comenté: https://groups.google.com/g/fpga-
 
 La documentación está aquí:  https://github.com/Obijuan/PS2-KeyBoard-FPGA/wiki
 
-
+Tengo que localizar ese teclado ps2...
 
 
 
