@@ -151,9 +151,41 @@ En este **Vídeo** de Youtube lo vemos en acción, con sonido:
 
 Para tener un ZX Spectrum con la Alhambra-II + Multimedia shield se usa la misma configuración que con el defender. La única diferencia es que ahora hay que cargar este otro bitstream: [zx-spectrum-1.bin](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/ZX-Spectrum/Bitstreams/zx-spectrum-1.bin)   
 
+Para configura la FPGA se usa este comando:
+
+```bash
+apio raw "iceprog zx-spectrum-1.bin"
+```
+
+Esto es lo que ocurre al ejecutarlo:
+
+```bash
+obijuan@JANEL:~/Develop/Cuadernos-tecnicos-FPGAs-libres/wiki/ZX-Spectrum/Bitstreams$ apio raw "iceprog zx-spectrum-1.bin"
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0xEF 0x40 0x16 0x00
+file size: 151484
+erase 64kB sector at 0x000000..
+erase 64kB sector at 0x010000..
+erase 64kB sector at 0x020000..
+programming..
+done.                 
+reading..
+VERIFY OK             
+cdone: high
+Bye.
+obijuan@JANEL:~/Develop/Cuadernos-tecnicos-FPGAs-libres/wiki/ZX-Spectrum/Bitstreams$
+```
+
+En cuanto acaba la carga aparece la pantalla de inicio del ZX-Spectrum!!
+
+
+
 🚧 TODO 🚧  
 
-
+(Fotos!!)
 
 
 
