@@ -14,3 +14,7 @@ En este post de FPGAWARs Jesús empezó a enviar "juegos" en ordenadores retro:
 
 https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/WhI3DWmgQOk
 
+Para ponerlo en marcha necesito:
+
+* Alhambra-II con la placa multimedia
+
