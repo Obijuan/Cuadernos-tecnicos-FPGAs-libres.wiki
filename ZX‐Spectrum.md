@@ -149,7 +149,7 @@ En este **Vídeo** de Youtube lo vemos en acción, con sonido:
 
 ## ZX Spectrum
 
-
+Para tener un ZX Spectrum con la Alhambra-II + Multimedia shield se usa la misma configuración que con el defender. La única diferencia es que ahora hay que cargar este otro bitstream: [zx-spectrum-1.bin](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/ZX-Spectrum/Bitstreams/zx-spectrum-1.bin)   
 
 🚧 TODO 🚧  
 
