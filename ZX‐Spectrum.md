@@ -76,8 +76,7 @@ VERIFY OK
 cdone: high
 obijuan@JANEL:~/Develop/Cuadernos-tecnicos-FPGAs-libres/wiki/ZX-Spectrum/Bitstreams$ 
 ```
-
-Al los pocos segundos se empiezan a ver cosas en el monitor hasta que se alcanza la página de TEST. Todo ello sin emitir ningún sonido
+Nada más cargarse el LED 7 se pone a parpadear. A los pocos segundos se empiezan a ver cosas en el monitor hasta que se alcanza la página de TEST. Todo ello sin emitir ningún sonido
 
 Esto es lo primero que se ve:
 
@@ -109,9 +108,13 @@ Y tras esta comimenza una mini-demo del juego (sin sonido también)
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-14-foto-08-inicio6.png)  
 
+En este **vídeo de youtube** vemos esta parte, y escuchamos el sonido inicial
+
+[![Click to see the youtube video](http://img.youtube.com/vi/y6EyQ0SQuXQ/0.jpg)](https://www.youtube.com/shorts/y6EyQ0SQuXQ)   
+
 🚧 TODO 🚧  
 
-(video en youtube, desde el paso del test hasta el comienzo de la demo)  
+
 
 
 
