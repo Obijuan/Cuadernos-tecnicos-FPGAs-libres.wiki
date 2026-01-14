@@ -93,7 +93,7 @@ Y termina en esta otra pantalla, que es el menú principal de tests:
 
 En este vídeo se muestra el proceso hasta llegar a esta pantalla. No se ve en el vídeo, pero con la mano derecha estoy enchufando la placa al USB del portátil para alimentarlo. A partir de ahí comienza a funcionar
 
-[(Video)  ](https://www.youtube.com/shorts/Njp6bU555Yg)
+**vídeo de Youtube**:
 
-
+[![Click to see the youtube video](http://img.youtube.com/vi/Njp6bU555Yg/0.jpg)](https://www.youtube.com/shorts/Njp6bU555Yg)   
 
