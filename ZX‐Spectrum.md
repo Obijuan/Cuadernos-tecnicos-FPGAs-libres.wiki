@@ -107,9 +107,13 @@ El sonido desaparece, y la máquina entra en el modo demo (en silencio), en el q
 
 Y tras esta comimenza una mini-demo del juego (sin sonido también)
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-14-foto-08-inicio6.png)  
+
+🚧 TODO 🚧  
+
+(video en youtube)  
 
 
-(screenshot)  
 
 
 
