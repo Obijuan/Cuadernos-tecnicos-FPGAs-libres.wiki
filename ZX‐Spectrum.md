@@ -118,7 +118,28 @@ En este **vídeo de youtube** vemos esta parte, y escuchamos el sonido inicial
 
 ### Jugando al Defender
 
+Las teclas del juego son las siguientes:
 
+* **F1**, **F2**, **F3**: Insertar moneda
+* **1**: Arrancar la partida con 1 jugador
+* **2**: Arrancar la partida con 2 jugadores
+* **Q**: Subir
+* **A**: Bajar
+* **Alt**: Propulsión
+* **Shift derecho**: Cambio de sentido de la nave
+* **Ctrl**: Disparo
+* **B**: Bomba
+* **H**: Hiperespacio
+
+Para jugar primero apretamos **F1**, que simula la introducción de una moneda, y luego pulsamos en **1** para comenzar la partida con 1 jugador
+
+Este es un **pantallazo** del juego:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-14-foto-09-juego1.png)  
+
+En este **Vídeo** de Youtube lo vemos en acción, con sonido:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/y6EyQ0SQuXQ/0.jpg)](https://www.youtube.com/shorts/y6EyQ0SQuXQ)   
 
 🚧 TODO 🚧  
 
