@@ -24,6 +24,9 @@ En este hilo de FPGAwars es donde Jesús comentó el diseño de la Multimedia Sh
 
 En este repo de Github está la información de la placa: https://github.com/jesari-git/Alhambra2media
 
+Estoy siguiendo las instrucciones del primer mensaje del hilo **Videojuego en Alhambra II** de FPGAwars, que comienza con el **DEFENDER**. He colcado el jumper que está junto al PS2 en la posición PS2 (Venía en la posición USB)
+
+
 
 
 
