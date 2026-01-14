@@ -97,8 +97,13 @@ En este vídeo se muestra el proceso hasta llegar a esta pantalla. No se ve en e
 
 [![Click to see the youtube video](http://img.youtube.com/vi/Njp6bU555Yg/0.jpg)](https://www.youtube.com/shorts/Njp6bU555Yg)   
 
-Pulsamos la **tecla F12**. Se realiza un nuevo test, mostrando las mismas pantallas anteriores, pero ahora se reproduce un sonido y aparece esta pantalla:
+Pulsamos la **tecla F12**. Se realiza un nuevo test, mostrando las mismas pantallas anteriores, pero ahora se reproduce un sonido al comienzo y aparece esta pantalla:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-14-foto-06-inicio4.png)  
+
+El sonido desaparece, y la máquina entra en el modo demo (en silencio), en el que se muestran diferentes pantallas cíclicamente. Comienza por la de los records:
+
+(screenshot)  
+
 
 
