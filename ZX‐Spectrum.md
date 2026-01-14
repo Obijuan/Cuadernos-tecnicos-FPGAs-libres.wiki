@@ -22,5 +22,8 @@ Para ponerlo en marcha necesito:
 
 En este hilo de FPGAwars es donde Jesús comentó el diseño de la Multimedia Shield para la Alhambra-II: https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/RlrsWJvY4Zk/m/j6bV3Q12AwAJ
 
+En este repo de Github está la información de la placa: https://github.com/jesari-git/Alhambra2media
+
+
 
 
