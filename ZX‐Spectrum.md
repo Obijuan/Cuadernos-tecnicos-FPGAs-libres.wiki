@@ -10,3 +10,7 @@ El objetivo de esta documentación es crear un log con las pruebas para ponerlo 
 
 ## 2026-01-14
 
+En este post de FPGAWARs Jesús empezó a enviar "juegos" en ordenadores retro:
+
+https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/WhI3DWmgQOk
+
