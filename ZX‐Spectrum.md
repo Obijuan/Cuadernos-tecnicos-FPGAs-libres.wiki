@@ -38,7 +38,13 @@ Tengo que localizar ese teclado ps2...Listo! Lo tenía en el trastero
 
 * ✅Ninguna tarjeta SD insertada
 
-* Monitor VGA
+* ✅Monitor VGA
+
+* Ampli de audio conectado al jack "AOUT":
+
+No tengo amplificador, pero voy a usar unos cascos con jack. Me imagino que servirán
+
+Este es el escenario que tengo montado:
 
 
 
