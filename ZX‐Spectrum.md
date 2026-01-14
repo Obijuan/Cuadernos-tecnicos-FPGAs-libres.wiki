@@ -87,3 +87,9 @@ Luego cambia a esta otra imagen, para indicar que se han pasado los tests
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-14-foto-04-inicio2.png)  
 
+Y termina en esta otra pantalla, que es el menú principal de tests:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-14-foto-05-inicio3.png)  
+
+
+
