@@ -103,6 +103,12 @@ Pulsamos la **tecla F12**. Se realiza un nuevo test, mostrando las mismas pantal
 
 El sonido desaparece, y la máquina entra en el modo demo (en silencio), en el que se muestran diferentes pantallas cíclicamente. Comienza por la de los records:
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-14-foto-07-inicio5.png)  
+
+Y tras esta comimenza una mini-demo del juego (sin sonido también)
+
+
+
 (screenshot)  
 
 
