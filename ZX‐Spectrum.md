@@ -1,0 +1,12 @@
+# Introducción
+
+Gracias a los trabajos de [Jesús Arias](https://www.ele.uva.es/~jesus/), y a la nueva placa que ha creado, es posible construir ordenadores retro con la tarjeta Alhambra-II. En el grupo de FPGA está la información
+
+Una de las cosas que ha realizado es la creación de un ZX-Spectrum capaz de ejecutar el juego Knight-Lore
+
+El objetivo de esta documentación es crear un log con las pruebas para ponerlo en marcha en mi Alhambra-II
+
+# LOG
+
+## 2026-01-14
+
