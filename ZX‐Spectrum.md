@@ -18,3 +18,5 @@ Para ponerlo en marcha necesito:
 
 * Alhambra-II con la placa multimedia
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-14-Alhambra2-Multimedia-shield.jpg)  
+
