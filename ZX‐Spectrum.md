@@ -186,7 +186,7 @@ En cuanto acaba la carga aparece la pantalla de inicio del ZX-Spectrum!!
 Además, el LED 2 de la Alhambra estará parpadeando, para indicar que el sistema está vivo
 
 
-En este vídeo de youtube se puede ver en acción. Conecto la Alhambra-II a la alimentación (por USB), y aparece el flamante ZX-Spectrum!. Escribo un mini-programa de pruebas y lo ejecuta. Luego se resetea la placa para volver al comienzo
+En este **vídeo de youtube** se puede ver en acción. Conecto la Alhambra-II a la alimentación (por USB), y aparece el flamante ZX-Spectrum!. Escribo un mini-programa de pruebas y lo ejecuta. Luego se resetea la placa para volver al comienzo
 
 
 [![Click to see the youtube video](http://img.youtube.com/vi/g-PgDOuNOKU/0.jpg)](https://www.youtube.com/shorts/g-PgDOuNOKU)   
