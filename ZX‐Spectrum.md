@@ -194,7 +194,10 @@ En este **vídeo de youtube** se puede ver en acción. Conecto la Alhambra-II a 
 
 
 🚧 TODO 🚧  
-* Video escribiendo algunos comandos...
+* Documentar cable de audio
+* Carga del knight Lore
+* Video del Knight lore en acción
+
 
 
 
