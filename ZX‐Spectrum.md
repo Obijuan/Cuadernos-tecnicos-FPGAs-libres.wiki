@@ -281,6 +281,11 @@ En el PC cargamos el fichero de audio del Knith-Lore ([loreturbo.wav](https://gi
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img05-audacity1.png)  
 
+Tiene una duración de 3 minutos, que es lo que tarda en cargarse
+
+En el Spectrum tecleamos el comando **LOAD ""** (Teclas: J<Ctrl-P><Ctrl-P>), y desde el Audacity pulsamos el botón de Play. El volumen es importante. En mi caso lo tengo que poner casi al máximo. Los LEDs3-7 de la Alhambra II marcan el nivel recibido. Para que la carga sea correcta tienen que encenderse entre 3 y 4 leds (Leds de 3 al 6)
+
+
 
 🚧 TODO 🚧  
 * Documentar cable de audio
