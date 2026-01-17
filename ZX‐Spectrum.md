@@ -297,8 +297,13 @@ Se carga la pantalla de inicio, y comienza el último bloque con el juego
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img08-knight-lore-carga3.png)  
 
+Al cabo de 3 minutos desde el comienzo, y si todo ha ido bien, ¡ya tenemos el knight lore cargado!
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img09-knight-lore-carga4.png)  
+
+
+
 🚧 TODO 🚧  
-* Carga del knight Lore
 * Video del Knight lore en acción
 
 
