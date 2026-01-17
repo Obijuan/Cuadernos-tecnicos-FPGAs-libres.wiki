@@ -285,6 +285,10 @@ Tiene una duración de 3 minutos, que es lo que tarda en cargarse
 
 En el Spectrum tecleamos el comando **LOAD ""** (Teclas: `J<Ctrl-P><Ctrl-P>`), y desde el Audacity pulsamos el botón de Play. El volumen es importante. En mi caso lo tengo que poner casi al máximo. Los LEDs3-7 de la Alhambra II marcan el nivel recibido. Para que la carga sea correcta tienen que encenderse entre 3 y 4 leds (Leds de 3 al 6)
 
+Empieza la típica carga del Spectrum!. No oiremos nada durante la carga
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img06-knight-lore-carga1.png)  
+
 
 
 🚧 TODO 🚧  
