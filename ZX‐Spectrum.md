@@ -251,6 +251,7 @@ Se teclea apretando las siguientes teclas:
 20P<Ctrl-P>Hola Mundo<Ctrl-P>
 ```
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img02-Hola-mundo.jpg)  
 
 
 
