@@ -204,7 +204,8 @@ Esta es la correspondencia de teclas entre el teclado PS2 y el del Spectrum real
 
 Este es el teclado del **spectrum 48k+**. Algunas de las funciones que más se usan se han metido en su propia tecla, como por ejemplo borrar, mover el cursor, break...
 
-(Foto)  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img01-Teclado-spectrum-plus.jpg)  
+
 
 
 🚧 TODO 🚧  
