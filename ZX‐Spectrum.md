@@ -301,6 +301,13 @@ Al cabo de 3 minutos desde el comienzo, y si todo ha ido bien, ¡ya tenemos el k
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img09-knight-lore-carga4.png)  
 
+Y aquí ya estamos jugando
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img10-knight-lore-carga5.png)  
+
+En este vídeo se puede ver en acción:
+
+(Video)
 
 
 🚧 TODO 🚧  
