@@ -232,6 +232,11 @@ Por defecto el spectrum funciona en modo intérprete de basic. En este modo pode
 * **LIST** -> K. Mostrar el listo del programa actual
 * **LOAD** -> J. Cargar un programa desde la cinta
 * **RUN** -> R. Ejecutar el programa actual
+* **PAUSE n** -> M. Realizar una pausa. Si es 0, se hace una pausa hasta que se apriete una tecla. Este comando es muy util para depurar y hacer pruebas con el código
+
+## Mi primer programa de ejemplo
+
+
 
 🚧 TODO 🚧  
 * Documentar cable de audio
