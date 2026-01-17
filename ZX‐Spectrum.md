@@ -224,7 +224,7 @@ Estas son algunas de las combinaciones frecuencias, que conviene conocer:
 * **Control-M**: Punto `.`
 * **Control-N**: Coma `,`
 
-## Intérprete de instrucciones
+### Intérprete de instrucciones
 
 Por defecto el spectrum funciona en modo intérprete de basic. En este modo podemos ejecutar directamente instrucciones basic. Aquí se resumen algunas de las más usas:
 
@@ -236,7 +236,7 @@ Por defecto el spectrum funciona en modo intérprete de basic. En este modo pode
 * **PAUSE n** -> M. Realizar una pausa. Si es 0, se hace una pausa hasta que se apriete una tecla. Este comando es muy util para depurar y hacer pruebas con el código
 * **NEW** -> Hacer un reset
 
-## Mi primer programa de ejemplo
+### Mi primer programa de ejemplo
 
 Comenzamos por el **Hola mundo**. El programa es este
 
@@ -251,9 +251,23 @@ Se teclea apretando las siguientes teclas:
 20P<Ctrl-P>Hola Mundo<Ctrl-P>
 ```
 
+El programa queda así:
+
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img02-Hola-mundo.jpg)  
 
+Ahora lo ejecutamos con el comando **RUN**. Pulsamos **R** + ENTER
 
+Este es el resultado:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img03-Hola-mundo2.jpg)  
+
+### Cargando el Knight Lore
+
+Vamos a cargar el juego del [Knight Lore](https://en.wikipedia.org/wiki/Knight_Lore). El proceso de carga es exactamente igual que en el Spectrum original. Hay que emitir la señal de audio del juego, con el volumen correcto, y meterla por la entrada de audio de la Multimedia shield
+
+Lo que necesitamos es un **cable de audio** desde el **PC** hacia la **Multimedia-Shield** que termine en un conector **Jack macho**. En mi caso voy a usar la salida **USB C** del portátil, por lo que primero uso un **conversor USB-C** a conector **jack hembra**. Además uso un **cable** con dos terminadores jack-macho:
+
+(Foto) 
 
 🚧 TODO 🚧  
 * Documentar cable de audio
