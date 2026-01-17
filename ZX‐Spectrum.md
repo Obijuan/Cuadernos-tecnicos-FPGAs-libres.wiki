@@ -289,6 +289,10 @@ Empieza la típica carga del Spectrum!. No oiremos nada durante la carga
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img06-knight-lore-carga1.png)  
 
+Carga del primer bloque de datos
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img07-knight-lore-carga2.png)  
+
 
 
 🚧 TODO 🚧  
