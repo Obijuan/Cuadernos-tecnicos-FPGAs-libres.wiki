@@ -267,7 +267,12 @@ Vamos a cargar el juego del [Knight Lore](https://en.wikipedia.org/wiki/Knight_L
 
 Lo que necesitamos es un **cable de audio** desde el **PC** hacia la **Multimedia-Shield** que termine en un conector **Jack macho**. En mi caso voy a usar la salida **USB C** del portátil, por lo que primero uso un **conversor USB-C** a conector **jack hembra**. Además uso un **cable** con dos terminadores jack-macho:
 
-(Foto) 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/cable-audio-01.svg)  
+
+Este es el **cable final**, que se conecta por un lado al USB-C del portátil y por el otro a la Multimedia Shield:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img04-Cable-audio.jpg)  
+
 
 🚧 TODO 🚧  
 * Documentar cable de audio
