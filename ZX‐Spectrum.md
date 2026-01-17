@@ -191,7 +191,11 @@ En este **vídeo de youtube** se puede ver en acción. Conecto la Alhambra-II a 
 
 [![Click to see the youtube video](http://img.youtube.com/vi/g-PgDOuNOKU/0.jpg)](https://www.youtube.com/shorts/g-PgDOuNOKU)   
 
+### Teclado
 
+Este es el teclado original del spectrum 48k. Es necesario tenerlo a mano para saber qué símbolo e instrucción está asociado a cada tecla
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img00-Teclado-spectrum-48k.jpg)  
 
 🚧 TODO 🚧  
 * Documentar cable de audio
