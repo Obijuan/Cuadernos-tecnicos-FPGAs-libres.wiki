@@ -208,6 +208,7 @@ Este es el teclado del **spectrum 48k+**. Algunas de las funciones que más se u
 
 Estas son algunas de las combinaciones frecuencias, que conviene conocer:
 
+* **ESC**: RESET! Es el pulsador de reset para inicializar el spectrum (CUIDADO!!!)
 * **Control-Shift**: Pasar al modo extendido
 * **Shift-0**: Delete: Borrar el carácter que está a la izquierda del cursor
 * **Shift-space**: BREAK
@@ -233,6 +234,7 @@ Por defecto el spectrum funciona en modo intérprete de basic. En este modo pode
 * **LOAD** -> J. Cargar un programa desde la cinta
 * **RUN** -> R. Ejecutar el programa actual
 * **PAUSE n** -> M. Realizar una pausa. Si es 0, se hace una pausa hasta que se apriete una tecla. Este comando es muy util para depurar y hacer pruebas con el código
+* **NEW** -> Hacer un reset
 
 ## Mi primer programa de ejemplo
 
