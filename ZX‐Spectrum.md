@@ -238,6 +238,20 @@ Por defecto el spectrum funciona en modo intérprete de basic. En este modo pode
 
 ## Mi primer programa de ejemplo
 
+Comenzamos por el **Hola mundo**. El programa es este
+
+```
+10 CLS
+20 PRINT "Hola Mundo"
+```
+
+Se teclea apretando las siguientes teclas:
+```
+10V
+20P<Ctrl-P>Hola Mundo<Ctrl-P>
+```
+
+
 
 
 🚧 TODO 🚧  
