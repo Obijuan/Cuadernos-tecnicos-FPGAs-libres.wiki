@@ -200,7 +200,9 @@ Este es el teclado original del spectrum 48k. Es necesario tenerlo a mano para s
 Esta es la correspondencia de teclas entre el teclado PS2 y el del Spectrum real:
 
 * **SHIFT** -> **CAPS SHIFT**: Seleccionar la letra en mayúsculas. Para los números permite realizar una acción: Mover cursor, borrar, editar, cambiar atributos, fijar las mayúsculas
-* **Control** -> **SYMBOL shift**
+* **Control** -> **SYMBOL shift**: Selecciona los símbolos en rojo
+
+
 
 🚧 TODO 🚧  
 * Documentar cable de audio
