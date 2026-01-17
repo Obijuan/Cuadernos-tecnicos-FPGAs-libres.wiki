@@ -223,7 +223,15 @@ Estas son algunas de las combinaciones frecuencias, que conviene conocer:
 * **Control-M**: Punto `.`
 * **Control-N**: Coma `,`
 
+## Intérprete de instrucciones
 
+Por defecto el spectrum funciona en modo intérprete de basic. En este modo podemos ejecutar directamente instrucciones basic. Aquí se resumen algunas de las más usas:
+
+* **CLS** -> V. Borrar la pantalla y llevar el cursor a la esquina superior izquierda
+* **BORDER** -> B. Cambiar el color del borde de la pantalla
+* **LIST** -> K. Mostrar el listo del programa actual
+* **LOAD** -> J. Cargar un programa desde la cinta
+* **RUN** -> R. Ejecutar el programa actual
 
 🚧 TODO 🚧  
 * Documentar cable de audio
