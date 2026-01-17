@@ -202,6 +202,9 @@ Esta es la correspondencia de teclas entre el teclado PS2 y el del Spectrum real
 * **SHIFT** -> **CAPS SHIFT**: Seleccionar la letra en mayúsculas. Para los números permite realizar una acción: Mover cursor, borrar, editar, cambiar atributos, fijar las mayúsculas
 * **Control** -> **SYMBOL shift**: Selecciona los símbolos en rojo
 
+Este es el teclado del **spectrum 48k+**. Algunas de las funciones que más se usan se han metido en su propia tecla, como por ejemplo borrar, mover el cursor, break...
+
+(Foto)  
 
 
 🚧 TODO 🚧  
