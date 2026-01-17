@@ -206,6 +206,23 @@ Este es el teclado del **spectrum 48k+**. Algunas de las funciones que más se u
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img01-Teclado-spectrum-plus.jpg)  
 
+Estas son algunas de las combinaciones frecuencias, que conviene conocer:
+
+* **Control-Shift**: Pasar al modo extendido
+* **Shift-0**: Delete: Borrar el carácter que está a la izquierda del cursor
+* **Shift-space**: BREAK
+* **Shift-2**: CAPS LOCK: Fijar a mayúsculas
+* **Shift-5**: Cursor izquierda
+* **Shift-8**: Cursor derecha
+* **Shift-6**: Cursor abajo
+* **Shift-7**: Cursor arriba
+* **Shift-1**: EDIT
+* **Shift-9**: Pasar a modo gráfico (para pintar caracteres)
+* **Control-P**: Comillas `"`
+* **Control-O**: Punto y coma `;`
+* **Control-M**: Punto `.`
+* **Control-N**: Coma `,`
+
 
 
 🚧 TODO 🚧  
