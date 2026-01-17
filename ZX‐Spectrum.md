@@ -191,6 +191,12 @@ En este **vídeo de youtube** se puede ver en acción. Conecto la Alhambra-II a 
 
 [![Click to see the youtube video](http://img.youtube.com/vi/g-PgDOuNOKU/0.jpg)](https://www.youtube.com/shorts/g-PgDOuNOKU)   
 
+### Documentación técnica
+
+En este documento de Jesús Arias, se puede encontrar información técnica sobre la implementación del ZX-Spectrum en la FPGA:
+
+* [ZX.pdf](https://www.ele.uva.es/~jesus/SIMRETRO/ZX.pdf)  
+
 ### Teclado
 
 Este es el teclado original del spectrum 48k. Es necesario tenerlo a mano para saber qué símbolo e instrucción está asociado a cada tecla
