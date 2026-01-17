@@ -277,6 +277,10 @@ Esta es la conexión a la Multimedia-Shield:
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/cable-audio-02.svg)  
 
+En el PC cargamos el fichero de audio del Knith-Lore ([loreturbo.wav](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/refs/heads/master/wiki/ZX-Spectrum/src-zx-spectrum/loreturbo.wav)) con el programa **Audacity**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img05-audacity1.png)  
+
 
 🚧 TODO 🚧  
 * Documentar cable de audio
