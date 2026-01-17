@@ -197,6 +197,11 @@ Este es el teclado original del spectrum 48k. Es necesario tenerlo a mano para s
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img00-Teclado-spectrum-48k.jpg)  
 
+Esta es la correspondencia de teclas entre el teclado PS2 y el del Spectrum real:
+
+* **SHIFT** -> **CAPS SHIFT**: Seleccionar la letra en mayúsculas. Para los números permite realizar una acción: Mover cursor, borrar, editar, cambiar atributos, fijar las mayúsculas
+* **Control** -> **SYMBOL shift**
+
 🚧 TODO 🚧  
 * Documentar cable de audio
 * Carga del knight Lore
