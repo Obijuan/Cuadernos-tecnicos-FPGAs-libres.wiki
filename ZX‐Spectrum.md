@@ -305,13 +305,14 @@ Y aquí ya estamos jugando
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img10-knight-lore-carga5.png)  
 
-En este vídeo se puede ver en acción:
+En este **vídeo** se puede ver en acción:
 
-(Video)
+[![Click to see the youtube video](http://img.youtube.com/vi/TJ9eJFhPvxE/0.jpg)](https://www.youtube.com/shorts/TJ9eJFhPvxE)   
+
 
 
 🚧 TODO 🚧  
-* Video del Knight lore en acción
+
 
 
 
