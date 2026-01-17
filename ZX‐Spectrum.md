@@ -293,10 +293,11 @@ Carga del primer bloque de datos
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img07-knight-lore-carga2.png)  
 
+Se carga la pantalla de inicio, y comienza el último bloque con el juego
 
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img08-knight-lore-carga3.png)  
 
 🚧 TODO 🚧  
-* Documentar cable de audio
 * Carga del knight Lore
 * Video del Knight lore en acción
 
