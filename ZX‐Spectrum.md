@@ -273,6 +273,10 @@ Este es el **cable final**, que se conecta por un lado al USB-C del portátil y 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-17-Img04-Cable-audio.jpg)  
 
+Esta es la conexión a la Multimedia-Shield:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/cable-audio-02.svg)  
+
 
 🚧 TODO 🚧  
 * Documentar cable de audio
