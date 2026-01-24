@@ -364,7 +364,7 @@ Estas son algunas teclas remapeadas en el teclado PS2:
 * Ç -> @ |
 * Bloq. Desp -> Reset
 
-
+Documentación técnica: [ZX_CPC_Alhambra.pdf](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/src-cpc/ZX_CPC_Alhambra.pdf)   
 
 
 🚧 TODO 🚧  
