@@ -355,6 +355,17 @@ Una vez grabado el bitstream y las conexiones con el Teclado y la pantalla hecha
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-24-foto-01-cpc.png)  
 
+#### Teclas
+
+Estas son algunas teclas remapeadas en el teclado PS2:
+
+* AltGr -> ; +
+* Windows -> :
+* Ç -> @ |
+* Bloq. Desp -> Reset
+
+
+
 
 🚧 TODO 🚧  
 
