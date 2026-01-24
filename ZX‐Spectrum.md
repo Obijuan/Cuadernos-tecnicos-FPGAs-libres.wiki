@@ -320,6 +320,40 @@ En este **vídeo** se puede ver en acción:
 ### Amstrad CPC
 
 
+Jesús Arias lo ha vuelto a hacer. Ha crado una réplica del ordenador [Amstrad CPC](https://es.wikipedia.org/wiki/Amstrad_CPC) que se puede meter en la **FPGA** de la Alhambra-II con la **Multimedia Shield**
+
+Esta vez el fichero .bin lo he grabado con el **OpenFPGALoader**. Este es el comando para grabarlo con apio, desde la versión 0.95
+
+```bash
+apio raw "openFPGALoader -b ice40_generic -f CPC-1.bin"
+```
+
+Este es el resultado. Tarde muy poco en grabarse:
+
+```bash
+obijuan@JANEL:~/Develop/Cuadernos-tecnicos-FPGAs-libres/wiki/ZX-Spectrum/Bitstreams$ apio raw "openFPGALoader -b ice40_generic -f CPC-1.bin"
+empty
+write to flash
+Can't read iSerialNumber field from FTDI: considered as empty string
+Jtag frequency : requested 6.00MHz   -> real 6.00MHz  
+Parse file DONE
+JEDEC ID: 0xef4016
+Detected: Winbond W25Q32 64 sectors size: 32Mb
+00
+JEDEC ID: 0xef4016
+Detected: Winbond W25Q32 64 sectors size: 32Mb
+00000000 00000000 00000000 00
+start addr: 00000000, end_addr: 00030000
+Erasing: [==================================================] 100.00%
+Done
+Writing: [==================================================] 100.00%
+Done
+Wait for CDONE DONE
+obijuan@JANEL:~/Develop/Cuadernos-tecnicos-FPGAs-libres/wiki/ZX-Spectrum/Bitstreams$
+```
+Una vez grabado el bitstream y las conexiones con el Teclado y la pantalla hechas, aparece el flamante CPC!!!
+
+(pantallazos)
 
 🚧 TODO 🚧  
 
