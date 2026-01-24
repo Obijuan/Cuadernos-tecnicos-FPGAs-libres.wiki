@@ -353,7 +353,8 @@ obijuan@JANEL:~/Develop/Cuadernos-tecnicos-FPGAs-libres/wiki/ZX-Spectrum/Bitstre
 ```
 Una vez grabado el bitstream y las conexiones con el Teclado y la pantalla hechas, aparece el flamante CPC!!!
 
-(pantallazos)
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-24-foto-01-cpc.png)  
+
 
 🚧 TODO 🚧  
 
