@@ -366,6 +366,17 @@ Estas son algunas teclas remapeadas en el teclado PS2:
 
 Documentación técnica: [ZX_CPC_Alhambra.pdf](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/src-cpc/ZX_CPC_Alhambra.pdf)   
 
+#### Jugando al Kight Lore
+
+La carga del knight lore es similar a la del spectrum. Usamos el mismo cable de audio y el mismo reproductor. En el Amstrad CPC tecleamos este comando:
+
+* RUN"
+
+Y reproducimos la cinta: [Knight_Lore.wav](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/src-cpc/tapes/Knight_Lore.wav)  
+
+Al cabo de 5 minutos ya lo tenemos cargado, y podemos jugar!!
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/ZX-Spectrum/2026-01-24-foto-02-cpc-knight-lore.png)  
 
 🚧 TODO 🚧  
 
